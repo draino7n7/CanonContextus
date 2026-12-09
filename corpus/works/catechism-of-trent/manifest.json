@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "work": "catechism-of-trent",
+  "work_title": "Catechism of the Council of Trent (1923)",
+  "text_status": "public_domain",
+  "language": "en",
+  "edition": "Catechism of the Council of Trent for Parish Priests, Issued by Order of Pope Pius V, translated into English with notes by John A. McHugh, O.P., and Charles J. Callan, O.P. (Joseph F. Wagner, Inc., New York; B. Herder, London, 1923)",
+  "imprimatur": "Patrick Cardinal Hayes, Archbishop of New York (January 3, 1923); Nihil Obstat: Arthur J. Scanlan, S.T.D.; V. F. O'Daniel, O.P., S.T.M.; T. M. Schwertner, O.P., S.T.Lr.; Imprimi Potest: J. R. Meagher, O.P., S.T.Lr.",
+  "citation_scheme": "vulgate",
+  "primary_sources": [
+    "https://archive.org/details/catechismofcounc0000jose",
+    "https://archive.org/download/catechismofcounc0000jose/catechismofcounc0000jose_chocr.html.gz",
+    "https://archive.org/download/catechismofcounc0000jose/catechismofcounc0000jose_page_numbers.json"
+  ],
+  "division_count": 5,
+  "chapter_count": 42,
+  "node_count": 2143,
+  "footnote_count": 1751,
+  "citation_count": 1584,
+  "files": [
+    "00_Introductory.json",
+    "01_Part-1_The-Creed.json",
+    "02_Part-2_The-Sacraments.json",
+    "03_Part-3_The-Commandments.json",
+    "04_Part-4_Prayer.json"
+  ]
+}
