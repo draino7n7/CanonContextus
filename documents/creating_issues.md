@@ -11,6 +11,7 @@ This document defines the structure, naming conventions, and `gh` CLI workflow f
 3. **Explicit Dependencies:** Note any prerequisite issues at the very top (`**Depends on #<issue_number>**`).
 4. **No Duplicates:** Always run `gh issue list --state all --json number,title,state` before filing a new issue.
 5. **Writing Style:** Never use em-dashes or parenthetical en-dashes in issue titles or bodies.
+6. **One Issue Per Subagent Invocation:** Each `issue_creator` subagent invocation must create **exactly one** GitHub issue so the subagent only needs to focus on a single self-contained specification.
 
 ---
 
@@ -82,4 +83,4 @@ gh issue create --title "Pipeline - Add Catholic Scripture Citation Parser" --bo
 Remove-Item -Force issue_body.md
 ```
 
-When creating multiple issues in a single batch, combine all body generations and `gh issue create` commands into one temporary PowerShell script (`tmp_create_issues.ps1`), run it once, and delete all temporary files afterward.
+Each `issue_creator` subagent invocation must create **only one issue** (never batch multiple issues into a single subagent run or multi-issue script). When multiple issues need to be logged, the orchestrator spawns a dedicated `issue_creator` subagent sequentially for each individual issue, passing any newly created upstream issue numbers for `Depends on #<issue_number>` links.

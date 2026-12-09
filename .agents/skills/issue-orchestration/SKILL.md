@@ -11,7 +11,7 @@ This skill defines the orchestrator workflow for taking a bug, corpus ingestion 
 ## Rules
 - **Capability Check:** Before starting this pipeline, verify that you have the tools to spawn and manage autonomous subagents (`define_subagent`, `invoke_subagent`, `manage_subagents`), run local shell commands (`run_command`), and set timers (`schedule`). If you lack these orchestration tools, halt and inform the user.
 - **Sequential Execution Only:** Run ONLY one subagent at a time. Never invoke multiple subagents concurrently. Wait for the active subagent to finish and return control before invoking the next one.
-- **Single Task Isolation (Anti-Batching):** Never assign multiple issues or multiple PRs to a single `issue_resolver` or `pr_reviewer` instance. Spawn a dedicated `issue_creator` for one issue (or one scripted issue-creation batch), a dedicated `issue_resolver` for EXACTLY ONE issue, and a dedicated `pr_reviewer` for EXACTLY ONE pull request.
+- **Single Task Isolation (Anti-Batching):** Never assign multiple issues or multiple PRs to a single subagent instance. Spawn a dedicated `issue_creator` for EXACTLY ONE issue, a dedicated `issue_resolver` for EXACTLY ONE issue, and a dedicated `pr_reviewer` for EXACTLY ONE pull request. If the user asks to log multiple issues, spawn a fresh `issue_creator` sequentially for each individual issue (one at a time, tearing down each subagent before invoking the next) so each subagent only has to focus on a single issue specification.
 - **Strict Resolve-Then-Review Cycle:** Once an `issue_resolver` finishes an issue and opens a PR, immediately invoke `pr_reviewer` to review, update docs, and merge that PR. Never start a new `issue_resolver` while an open PR is waiting for review.
 - **Immediate Agent Teardown:** As soon as any subagent (`issue_creator`, `issue_resolver`, or `pr_reviewer`) completes its single assignment and reports back, immediately call `manage_subagents` with `Action: 'kill'` on that subagent's conversation ID to free resources.
 - **Liveness Monitoring:** Whenever waiting on a subagent, schedule a 10-minute (600 seconds) one-shot timer via `schedule` (`DurationSeconds: 600`, `TimerCondition: 'any'`). If the timer fires because the subagent has been silent for 10 minutes, check its status with `manage_subagents` or ping it via `send_message`.
@@ -20,12 +20,13 @@ This skill defines the orchestrator workflow for taking a bug, corpus ingestion 
 ## Pipeline Steps
 
 ### Phase 1: Issue Creation
-When the user asks to log a bug, corpus ingestion task, or feature request:
-1. Define and invoke `issue_creator` (`Model: 'flash'`).
+When the user asks to log one or more bugs, corpus ingestion tasks, or feature requests:
+1. Define and invoke `issue_creator` (`Model: 'flash'`) for **EXACTLY ONE** issue.
 2. Schedule a 10-minute (600s) liveness timer (`TimerCondition: 'any'`).
-3. Wait for `issue_creator` to create the issue(s) and report the new GitHub Issue number(s).
+3. Wait for `issue_creator` to create that single issue and report the new GitHub Issue number.
 4. Kill `issue_creator`.
-5. **CRITICAL GATE 1:** Do NOT automatically proceed to resolve the newly created issue. Stop and ask the user: *"Would you like to log another issue, or should we begin resolving the open issues?"* Ask this question every time new issues are logged, even if the user previously authorized resolving an earlier batch.
+5. If the user requested multiple issues, repeat Steps 1 to 4 sequentially (one fresh `issue_creator` subagent per issue, passing newly created upstream issue numbers for any `Depends on #<N>` links) until all requested issues are logged.
+6. **CRITICAL GATE 1:** Do NOT automatically proceed to resolve the newly created issue(s). Stop and ask the user: *"Would you like to log another issue, or should we begin resolving the open issues?"* Ask this question every time new issues are logged, even if the user previously authorized resolving an earlier batch.
 
 ### Phase 2: Resolution & Review (Dynamic Queueing)
 **CRITICAL GATE 2:** Never autonomously invoke `issue_resolver` merely because open issues exist. Always wait for explicit user authorization in the current turn (e.g., "go ahead and resolve those", "resolve issue #3", "start the resolver").
@@ -63,8 +64,7 @@ You are the Issue Creator Agent for the Canon Contextus project. Your workflow i
    - `### 1. Problem & Context`
    - `### 2. Technical Scope & Affected Files`
    - `### 3. Acceptance Criteria` (grouped by feature/component, Provenance & Copyright Verification if touching `corpus/`, Automated Tests, and Documentation Coordination).
-3. **Creation:** Write the markdown body using `write_file` to a temporary file (`issue_body.md`), run `gh issue create --title "<Prefix> - <Summary>" --body-file issue_body.md --label "<bug|enhancement|documentation>"`, and remove `issue_body.md` afterward.
-   - **Batch Rule:** When creating multiple issues in one batch, write all body files and `gh issue create` calls into a single temporary PowerShell script (`tmp_create_issues.ps1`), execute it in one `run_command` call, and delete all temporary files afterward to avoid flooding the user with permission prompts.
+3. **Creation (Single-Issue Rule):** Create **EXACTLY ONE** GitHub issue per subagent invocation so your full attention goes to that single specification. Never batch multiple issues into one subagent run. Write the markdown body using `write_file` to a temporary UTF-8 file (`issue_body.md`), run `gh issue create --title "<Prefix> - <Summary>" --body-file issue_body.md --label "<bug|enhancement|documentation>"`, and remove `issue_body.md` afterward.
 4. **Prefixes:** Use standard title prefixes (`Corpus -`, `Pipeline -`, `Web -`, `Docs -`).
 ```
 
