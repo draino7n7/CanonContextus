@@ -78,11 +78,17 @@ def _check_forbidden_source_markers(
 
 
 def _check_external_copyright_nodes(
-    nodes: List[Dict[str, Any]], file_label: str, errors: List[str]
+    nodes: List[Dict[str, Any]],
+    file_label: str,
+    errors: List[str],
+    pending_citation_checks: Optional[List[Tuple[str, str]]] = None,
 ) -> None:
     """Verify that external_copyrighted nodes never bundle prose text or footnotes."""
-    forbidden_fields = ("text", "body", "footnotes", "question")
+    forbidden_fields = ("text", "body", "footnotes", "notes", "question")
     for idx, node in enumerate(nodes):
+        if not isinstance(node, dict):
+            errors.append(f"{file_label}[{idx}]: node entry must be an object")
+            continue
         node_id = node.get("id", f"index-{idx}")
         for field in forbidden_fields:
             if field in node and node[field]:
@@ -95,6 +101,79 @@ def _check_external_copyright_nodes(
             errors.append(
                 f"{file_label} ({node_id}): external_copyrighted node requires an https:// 'external_url'"
             )
+        if "citations" in node and pending_citation_checks is not None:
+            _validate_citations_array(
+                node["citations"],
+                f"{file_label} ({node_id})",
+                errors,
+                pending_citation_checks,
+                allow_empty=True,
+            )
+
+
+def _validate_clean_prose(
+    value: Any, field_name: str, loc_label: str, errors: List[str]
+) -> None:
+    """Validate a required non-empty prose field is free of raw HTML and USFM markers."""
+    if not isinstance(value, str) or not value.strip():
+        errors.append(f"{loc_label}: missing non-empty '{field_name}'")
+        return
+    if HTML_TAG_RE.search(value):
+        errors.append(f"{loc_label}: '{field_name}' must not contain HTML tags")
+    if USFM_BACKSLASH_RE.search(value):
+        errors.append(f"{loc_label}: '{field_name}' must not contain raw USFM markers")
+
+
+def _validate_string_list_field(
+    value: Any, field_name: str, loc_label: str, errors: List[str]
+) -> None:
+    """Validate an optional non-empty list of clean prose strings."""
+    if not isinstance(value, list) or not value:
+        errors.append(
+            f"{loc_label}: '{field_name}' must be omitted if empty or be a non-empty list"
+        )
+        return
+    for idx, item in enumerate(value):
+        if not isinstance(item, str) or not item.strip():
+            errors.append(f"{loc_label}.{field_name}[{idx}]: must be a non-empty string")
+        elif HTML_TAG_RE.search(item):
+            errors.append(f"{loc_label}.{field_name}[{idx}]: must not contain HTML tags")
+        elif USFM_BACKSLASH_RE.search(item):
+            errors.append(f"{loc_label}.{field_name}[{idx}]: must not contain raw USFM markers")
+
+
+def _validate_citations_array(
+    cits: Any,
+    loc_label: str,
+    errors: List[str],
+    pending_citation_checks: List[Tuple[str, str]],
+    allow_empty: bool = False,
+) -> None:
+    """Validate an optional 'citations' array and queue targets for cross-work resolution."""
+    if not isinstance(cits, list) or (not allow_empty and not cits):
+        errors.append(f"{loc_label}: 'citations' must be omitted if empty or be a non-empty list")
+        return
+    for c_idx, cit in enumerate(cits):
+        if not isinstance(cit, dict):
+            errors.append(f"{loc_label}.citations[{c_idx}]: must be an object")
+            continue
+        tgt = cit.get("target")
+        if not isinstance(tgt, str) or not CANONICAL_NODE_ID_RE.match(tgt):
+            errors.append(f"{loc_label}.citations[{c_idx}]: invalid 'target' {tgt!r}")
+        else:
+            pending_citation_checks.append((f"{loc_label}.citations[{c_idx}]", tgt))
+        tgts = cit.get("targets")
+        if tgts is not None:
+            if not isinstance(tgts, list) or not tgts:
+                errors.append(f"{loc_label}.citations[{c_idx}]: 'targets' must be a non-empty list")
+            else:
+                for sub_t in tgts:
+                    if not isinstance(sub_t, str) or not CANONICAL_NODE_ID_RE.match(sub_t):
+                        errors.append(
+                            f"{loc_label}.citations[{c_idx}]: invalid target in 'targets': {sub_t!r}"
+                        )
+                    else:
+                        pending_citation_checks.append((f"{loc_label}.citations[{c_idx}]", sub_t))
 
 
 def _validate_public_domain_chapters(
@@ -127,50 +206,67 @@ def _validate_public_domain_chapters(
             if isinstance(book_id, str) and book_id:
                 work_nodes.add(f"{slug}:{book_id}.{ch_key}.{v_key}")
 
-            v_text = v_obj.get("text")
-            if not isinstance(v_text, str) or not v_text.strip():
-                errors.append(f"{file_label} {ch_key}:{v_key}: missing non-empty 'text'")
-            else:
-                if HTML_TAG_RE.search(v_text):
-                    errors.append(f"{file_label} {ch_key}:{v_key}: 'text' must not contain HTML tags")
-                if USFM_BACKSLASH_RE.search(v_text):
-                    errors.append(f"{file_label} {ch_key}:{v_key}: 'text' must not contain raw USFM markers")
+            loc_label = f"{file_label} {ch_key}:{v_key}"
+            _validate_clean_prose(v_obj.get("text"), "text", loc_label, errors)
 
             if "footnotes" in v_obj:
-                fns = v_obj["footnotes"]
-                if not isinstance(fns, list) or not fns:
-                    errors.append(f"{file_label} {ch_key}:{v_key}: 'footnotes' must be omitted if empty or be a non-empty list")
-                else:
-                    for f_idx, fn_text in enumerate(fns):
-                        if not isinstance(fn_text, str) or not fn_text.strip():
-                            errors.append(f"{file_label} {ch_key}:{v_key}.footnotes[{f_idx}]: must be a non-empty string")
-                        elif HTML_TAG_RE.search(fn_text):
-                            errors.append(f"{file_label} {ch_key}:{v_key}.footnotes[{f_idx}]: must not contain HTML tags")
+                _validate_string_list_field(v_obj["footnotes"], "footnotes", loc_label, errors)
 
             if "citations" in v_obj:
-                cits = v_obj["citations"]
-                if not isinstance(cits, list) or not cits:
-                    errors.append(f"{file_label} {ch_key}:{v_key}: 'citations' must be omitted if empty or be a non-empty list")
-                else:
-                    for c_idx, cit in enumerate(cits):
-                        if not isinstance(cit, dict):
-                            errors.append(f"{file_label} {ch_key}:{v_key}.citations[{c_idx}]: must be an object")
-                            continue
-                        tgt = cit.get("target")
-                        if not isinstance(tgt, str) or not CANONICAL_NODE_ID_RE.match(tgt):
-                            errors.append(f"{file_label} {ch_key}:{v_key}.citations[{c_idx}]: invalid 'target' {tgt!r}")
-                        else:
-                            pending_citation_checks.append((f"{file_label} {ch_key}:{v_key}.citations[{c_idx}]", tgt))
-                        tgts = cit.get("targets")
-                        if tgts is not None:
-                            if not isinstance(tgts, list) or not tgts:
-                                errors.append(f"{file_label} {ch_key}:{v_key}.citations[{c_idx}]: 'targets' must be a non-empty list")
-                            else:
-                                for sub_t in tgts:
-                                    if not isinstance(sub_t, str) or not CANONICAL_NODE_ID_RE.match(sub_t):
-                                        errors.append(f"{file_label} {ch_key}:{v_key}.citations[{c_idx}]: invalid target in 'targets': {sub_t!r}")
-                                    else:
-                                        pending_citation_checks.append((f"{file_label} {ch_key}:{v_key}.citations[{c_idx}]", sub_t))
+                _validate_citations_array(
+                    v_obj["citations"], loc_label, errors, pending_citation_checks
+                )
+
+
+def _validate_public_domain_nodes(
+    slug: str,
+    payload: Dict[str, Any],
+    file_label: str,
+    errors: List[str],
+    work_nodes: Set[str],
+    pending_citation_checks: List[Tuple[str, str]],
+) -> None:
+    """Validate clean prose, Q&A fields, notes, and citations inside a node-based work JSON file."""
+    nodes = payload.get("nodes")
+    if not isinstance(nodes, list) or not nodes:
+        errors.append(f"{file_label}: 'nodes' must be a non-empty list")
+        return
+
+    for idx, node in enumerate(nodes):
+        if not isinstance(node, dict):
+            errors.append(f"{file_label}.nodes[{idx}]: node entry must be an object")
+            continue
+
+        node_id = node.get("id")
+        loc_label = f"{file_label} ({node_id if isinstance(node_id, str) else f'nodes[{idx}]'})"
+        if not isinstance(node_id, str):
+            errors.append(f"{loc_label}: missing string 'id'")
+        else:
+            id_match = CANONICAL_NODE_ID_RE.match(node_id)
+            if not id_match or id_match.group(1) != slug:
+                errors.append(
+                    f"{loc_label}: invalid canonical node ID {node_id!r} for work '{slug}'"
+                )
+            elif node_id in work_nodes:
+                errors.append(f"{loc_label}: duplicate canonical node ID {node_id!r}")
+            else:
+                work_nodes.add(node_id)
+
+        _validate_clean_prose(node.get("text"), "text", loc_label, errors)
+
+        if "question" in node:
+            _validate_clean_prose(node["question"], "question", loc_label, errors)
+        if "title" in node:
+            _validate_clean_prose(node["title"], "title", loc_label, errors)
+
+        for list_field in ("notes", "footnotes"):
+            if list_field in node:
+                _validate_string_list_field(node[list_field], list_field, loc_label, errors)
+
+        if "citations" in node:
+            _validate_citations_array(
+                node["citations"], loc_label, errors, pending_citation_checks
+            )
 
 
 def validate_work(
@@ -261,40 +357,57 @@ def validate_work(
             if not isinstance(nodes, list):
                 errors.append(f"{file_label}: 'nodes' must be a list")
             else:
-                _check_external_copyright_nodes(nodes, file_label, errors)
+                checks = pending_citation_checks if pending_citation_checks is not None else []
+                _check_external_copyright_nodes(
+                    nodes, file_label, errors, pending_citation_checks=checks
+                )
                 if known_nodes is not None:
                     bucket = known_nodes.setdefault(slug, set())
                     for node in nodes:
                         if isinstance(node, dict) and isinstance(node.get("id"), str):
                             bucket.add(node["id"])
-        elif text_status == "public_domain" and "chapters" in payload:
+        elif text_status == "public_domain":
             bucket = known_nodes.setdefault(slug, set()) if known_nodes is not None else set()
             checks = pending_citation_checks if pending_citation_checks is not None else []
-            _validate_public_domain_chapters(
-                slug=slug,
-                payload=payload,
-                file_label=file_label,
-                errors=errors,
-                work_nodes=bucket,
-                pending_citation_checks=checks,
-            )
-            if (
-                slug == "douay-rheims"
-                and books_by_osis
-                and len(files) == 73
-                and isinstance(payload.get("osis"), str)
-                and payload["osis"] in books_by_osis
-            ):
-                bmeta = books_by_osis[payload["osis"]]
-                chapters_obj = payload.get("chapters", {})
-                if isinstance(chapters_obj, dict):
-                    for ch_str, exp_cnt in bmeta.get("vulgate_chapter_verses", {}).items():
-                        got_ch = chapters_obj.get(ch_str)
-                        if not isinstance(got_ch, dict) or len(got_ch) != exp_cnt:
-                            errors.append(
-                                f"{file_label} chapter {ch_str}: expected {exp_cnt} verses per books.json, "
-                                f"found {len(got_ch) if isinstance(got_ch, dict) else 'missing'}"
-                            )
+            if "chapters" in payload:
+                _validate_public_domain_chapters(
+                    slug=slug,
+                    payload=payload,
+                    file_label=file_label,
+                    errors=errors,
+                    work_nodes=bucket,
+                    pending_citation_checks=checks,
+                )
+                if (
+                    slug == "douay-rheims"
+                    and books_by_osis
+                    and len(files) == 73
+                    and isinstance(payload.get("osis"), str)
+                    and payload["osis"] in books_by_osis
+                ):
+                    bmeta = books_by_osis[payload["osis"]]
+                    chapters_obj = payload.get("chapters", {})
+                    if isinstance(chapters_obj, dict):
+                        for ch_str, exp_cnt in bmeta.get("vulgate_chapter_verses", {}).items():
+                            got_ch = chapters_obj.get(ch_str)
+                            if not isinstance(got_ch, dict) or len(got_ch) != exp_cnt:
+                                errors.append(
+                                    f"{file_label} chapter {ch_str}: expected {exp_cnt} verses per books.json, "
+                                    f"found {len(got_ch) if isinstance(got_ch, dict) else 'missing'}"
+                                )
+            elif "nodes" in payload:
+                _validate_public_domain_nodes(
+                    slug=slug,
+                    payload=payload,
+                    file_label=file_label,
+                    errors=errors,
+                    work_nodes=bucket,
+                    pending_citation_checks=checks,
+                )
+            else:
+                errors.append(
+                    f"{file_label}: public_domain work file must contain 'chapters' or 'nodes'"
+                )
 
 
 def _validate_non_empty_str_list(value: Any, label: str, errors: List[str], allow_empty: bool = False) -> None:
