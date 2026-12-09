@@ -1,0 +1,4469 @@
+{
+  "schema_version": "1.0.0",
+  "title": "Canon Contextus Vulgate (1899 Douay-Rheims) to Modern Catholic Versification Map",
+  "vulgate_scheme": "vulgate",
+  "modern_scheme": "modern",
+  "vulgate_edition": "Douay-Rheims Catholic Bible (1899 American Edition)",
+  "modern_edition": "Modern Catholic / Hebrew Versification (NABRE / Nova Vulgata / 1992 CCC)",
+  "psalms": {
+    "description": "Complete 150-Psalm bidirectional mapping accounting for Vulgate-Modern splits/merges (Ps 9/10, 113/114-115, 114-115/116, 146-147/147) and 1899 Douay-Rheims superscription verse numbering.",
+    "entries": [
+      {
+        "vulgate_chapter": 1,
+        "vulgate_verses": 6,
+        "modern_chapters": [
+          1
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 1,
+            "v_start": 1,
+            "v_end": 6,
+            "m_chapter": 1,
+            "m_start": 1,
+            "m_end": 6
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 2,
+        "vulgate_verses": 13,
+        "modern_chapters": [
+          2
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 2,
+            "v_start": 1,
+            "v_end": 11,
+            "m_chapter": 2,
+            "m_start": 1,
+            "m_end": 11
+          },
+          {
+            "v_chapter": 2,
+            "v_start": 12,
+            "v_end": 13,
+            "m_chapter": 2,
+            "m_start": 12,
+            "m_end": 12
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 3,
+        "vulgate_verses": 9,
+        "modern_chapters": [
+          3
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 3,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 3,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 3,
+            "v_start": 2,
+            "v_end": 9,
+            "m_chapter": 3,
+            "m_start": 1,
+            "m_end": 8
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 4,
+        "vulgate_verses": 10,
+        "modern_chapters": [
+          4
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 4,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 4,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 4,
+            "v_start": 2,
+            "v_end": 8,
+            "m_chapter": 4,
+            "m_start": 1,
+            "m_end": 7
+          },
+          {
+            "v_chapter": 4,
+            "v_start": 9,
+            "v_end": 10,
+            "m_chapter": 4,
+            "m_start": 8,
+            "m_end": 8
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 5,
+        "vulgate_verses": 13,
+        "modern_chapters": [
+          5
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 5,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 5,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 5,
+            "v_start": 2,
+            "v_end": 13,
+            "m_chapter": 5,
+            "m_start": 1,
+            "m_end": 12
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 6,
+        "vulgate_verses": 11,
+        "modern_chapters": [
+          6
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 6,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 6,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 6,
+            "v_start": 2,
+            "v_end": 11,
+            "m_chapter": 6,
+            "m_start": 1,
+            "m_end": 10
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 7,
+        "vulgate_verses": 18,
+        "modern_chapters": [
+          7
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 7,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 7,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 7,
+            "v_start": 2,
+            "v_end": 18,
+            "m_chapter": 7,
+            "m_start": 1,
+            "m_end": 17
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 8,
+        "vulgate_verses": 10,
+        "modern_chapters": [
+          8
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 8,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 8,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 8,
+            "v_start": 2,
+            "v_end": 10,
+            "m_chapter": 8,
+            "m_start": 1,
+            "m_end": 9
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 9,
+        "vulgate_verses": 39,
+        "modern_chapters": [
+          9,
+          10
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 9,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 9,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 9,
+            "v_start": 2,
+            "v_end": 21,
+            "m_chapter": 9,
+            "m_start": 1,
+            "m_end": 20
+          },
+          {
+            "v_chapter": 9,
+            "v_start": 22,
+            "v_end": 39,
+            "m_chapter": 10,
+            "m_start": 1,
+            "m_end": 18
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 10,
+        "vulgate_verses": 8,
+        "modern_chapters": [
+          11
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 10,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 11,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 10,
+            "v_start": 2,
+            "v_end": 8,
+            "m_chapter": 11,
+            "m_start": 1,
+            "m_end": 7
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 11,
+        "vulgate_verses": 9,
+        "modern_chapters": [
+          12
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 11,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 12,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 11,
+            "v_start": 2,
+            "v_end": 9,
+            "m_chapter": 12,
+            "m_start": 1,
+            "m_end": 8
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 12,
+        "vulgate_verses": 6,
+        "modern_chapters": [
+          13
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 12,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 13,
+            "m_start": 1,
+            "m_end": 1
+          },
+          {
+            "v_chapter": 12,
+            "v_start": 2,
+            "v_end": 3,
+            "m_chapter": 13,
+            "m_start": 2,
+            "m_end": 2
+          },
+          {
+            "v_chapter": 12,
+            "v_start": 4,
+            "v_end": 5,
+            "m_chapter": 13,
+            "m_start": 3,
+            "m_end": 4
+          },
+          {
+            "v_chapter": 12,
+            "v_start": 6,
+            "v_end": 6,
+            "m_chapter": 13,
+            "m_start": 5,
+            "m_end": 6
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 13,
+        "vulgate_verses": 7,
+        "modern_chapters": [
+          14
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 13,
+            "v_start": 1,
+            "v_end": 7,
+            "m_chapter": 14,
+            "m_start": 1,
+            "m_end": 7
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 14,
+        "vulgate_verses": 5,
+        "modern_chapters": [
+          15
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 14,
+            "v_start": 1,
+            "v_end": 5,
+            "m_chapter": 15,
+            "m_start": 1,
+            "m_end": 5
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 15,
+        "vulgate_verses": 11,
+        "modern_chapters": [
+          16
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 15,
+            "v_start": 1,
+            "v_end": 11,
+            "m_chapter": 16,
+            "m_start": 1,
+            "m_end": 11
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 16,
+        "vulgate_verses": 15,
+        "modern_chapters": [
+          17
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 16,
+            "v_start": 1,
+            "v_end": 15,
+            "m_chapter": 17,
+            "m_start": 1,
+            "m_end": 15
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 17,
+        "vulgate_verses": 51,
+        "modern_chapters": [
+          18
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 17,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 18,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 17,
+            "v_start": 2,
+            "v_end": 51,
+            "m_chapter": 18,
+            "m_start": 1,
+            "m_end": 50
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 18,
+        "vulgate_verses": 15,
+        "modern_chapters": [
+          19
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 18,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 19,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 18,
+            "v_start": 2,
+            "v_end": 15,
+            "m_chapter": 19,
+            "m_start": 1,
+            "m_end": 14
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 19,
+        "vulgate_verses": 9,
+        "modern_chapters": [
+          20
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 19,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 20,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 19,
+            "v_start": 2,
+            "v_end": 8,
+            "m_chapter": 20,
+            "m_start": 1,
+            "m_end": 7
+          },
+          {
+            "v_chapter": 19,
+            "v_start": 9,
+            "v_end": 9,
+            "m_chapter": 20,
+            "m_start": 8,
+            "m_end": 9
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 20,
+        "vulgate_verses": 14,
+        "modern_chapters": [
+          21
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 20,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 21,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 20,
+            "v_start": 2,
+            "v_end": 14,
+            "m_chapter": 21,
+            "m_start": 1,
+            "m_end": 13
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 21,
+        "vulgate_verses": 32,
+        "modern_chapters": [
+          22
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 21,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 22,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 21,
+            "v_start": 2,
+            "v_end": 32,
+            "m_chapter": 22,
+            "m_start": 1,
+            "m_end": 31
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 22,
+        "vulgate_verses": 6,
+        "modern_chapters": [
+          23
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 22,
+            "v_start": 1,
+            "v_end": 6,
+            "m_chapter": 23,
+            "m_start": 1,
+            "m_end": 6
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 23,
+        "vulgate_verses": 10,
+        "modern_chapters": [
+          24
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 23,
+            "v_start": 1,
+            "v_end": 10,
+            "m_chapter": 24,
+            "m_start": 1,
+            "m_end": 10
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 24,
+        "vulgate_verses": 22,
+        "modern_chapters": [
+          25
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 24,
+            "v_start": 1,
+            "v_end": 22,
+            "m_chapter": 25,
+            "m_start": 1,
+            "m_end": 22
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 25,
+        "vulgate_verses": 12,
+        "modern_chapters": [
+          26
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 25,
+            "v_start": 1,
+            "v_end": 12,
+            "m_chapter": 26,
+            "m_start": 1,
+            "m_end": 12
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 26,
+        "vulgate_verses": 14,
+        "modern_chapters": [
+          27
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 26,
+            "v_start": 1,
+            "v_end": 14,
+            "m_chapter": 27,
+            "m_start": 1,
+            "m_end": 14
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 27,
+        "vulgate_verses": 9,
+        "modern_chapters": [
+          28
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 27,
+            "v_start": 1,
+            "v_end": 9,
+            "m_chapter": 28,
+            "m_start": 1,
+            "m_end": 9
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 28,
+        "vulgate_verses": 11,
+        "modern_chapters": [
+          29
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 28,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 29,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 28,
+            "v_start": 2,
+            "v_end": 2,
+            "m_chapter": 29,
+            "m_start": 1,
+            "m_end": 2
+          },
+          {
+            "v_chapter": 28,
+            "v_start": 3,
+            "v_end": 11,
+            "m_chapter": 29,
+            "m_start": 3,
+            "m_end": 11
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 29,
+        "vulgate_verses": 13,
+        "modern_chapters": [
+          30
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 29,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 30,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 29,
+            "v_start": 2,
+            "v_end": 13,
+            "m_chapter": 30,
+            "m_start": 1,
+            "m_end": 12
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 30,
+        "vulgate_verses": 25,
+        "modern_chapters": [
+          31
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 30,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 31,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 30,
+            "v_start": 2,
+            "v_end": 25,
+            "m_chapter": 31,
+            "m_start": 1,
+            "m_end": 24
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 31,
+        "vulgate_verses": 11,
+        "modern_chapters": [
+          32
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 31,
+            "v_start": 1,
+            "v_end": 11,
+            "m_chapter": 32,
+            "m_start": 1,
+            "m_end": 11
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 32,
+        "vulgate_verses": 22,
+        "modern_chapters": [
+          33
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 32,
+            "v_start": 1,
+            "v_end": 22,
+            "m_chapter": 33,
+            "m_start": 1,
+            "m_end": 22
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 33,
+        "vulgate_verses": 23,
+        "modern_chapters": [
+          34
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 33,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 34,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 33,
+            "v_start": 2,
+            "v_end": 23,
+            "m_chapter": 34,
+            "m_start": 1,
+            "m_end": 22
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 34,
+        "vulgate_verses": 28,
+        "modern_chapters": [
+          35
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 34,
+            "v_start": 1,
+            "v_end": 28,
+            "m_chapter": 35,
+            "m_start": 1,
+            "m_end": 28
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 35,
+        "vulgate_verses": 13,
+        "modern_chapters": [
+          36
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 35,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 36,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 35,
+            "v_start": 2,
+            "v_end": 13,
+            "m_chapter": 36,
+            "m_start": 1,
+            "m_end": 12
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 36,
+        "vulgate_verses": 40,
+        "modern_chapters": [
+          37
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 36,
+            "v_start": 1,
+            "v_end": 40,
+            "m_chapter": 37,
+            "m_start": 1,
+            "m_end": 40
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 37,
+        "vulgate_verses": 23,
+        "modern_chapters": [
+          38
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 37,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 38,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 37,
+            "v_start": 2,
+            "v_end": 23,
+            "m_chapter": 38,
+            "m_start": 1,
+            "m_end": 22
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 38,
+        "vulgate_verses": 14,
+        "modern_chapters": [
+          39
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 38,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 39,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 38,
+            "v_start": 2,
+            "v_end": 14,
+            "m_chapter": 39,
+            "m_start": 1,
+            "m_end": 13
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 39,
+        "vulgate_verses": 18,
+        "modern_chapters": [
+          40
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 39,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 40,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 39,
+            "v_start": 2,
+            "v_end": 18,
+            "m_chapter": 40,
+            "m_start": 1,
+            "m_end": 17
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 40,
+        "vulgate_verses": 14,
+        "modern_chapters": [
+          41
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 40,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 41,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 40,
+            "v_start": 2,
+            "v_end": 14,
+            "m_chapter": 41,
+            "m_start": 1,
+            "m_end": 13
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 41,
+        "vulgate_verses": 12,
+        "modern_chapters": [
+          42
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 41,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 42,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 41,
+            "v_start": 2,
+            "v_end": 12,
+            "m_chapter": 42,
+            "m_start": 1,
+            "m_end": 11
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 42,
+        "vulgate_verses": 6,
+        "modern_chapters": [
+          43
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 42,
+            "v_start": 1,
+            "v_end": 4,
+            "m_chapter": 43,
+            "m_start": 1,
+            "m_end": 4
+          },
+          {
+            "v_chapter": 42,
+            "v_start": 5,
+            "v_end": 6,
+            "m_chapter": 43,
+            "m_start": 5,
+            "m_end": 5
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 43,
+        "vulgate_verses": 26,
+        "modern_chapters": [
+          44
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 43,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 44,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 43,
+            "v_start": 2,
+            "v_end": 21,
+            "m_chapter": 44,
+            "m_start": 1,
+            "m_end": 20
+          },
+          {
+            "v_chapter": 43,
+            "v_start": 22,
+            "v_end": 22,
+            "m_chapter": 44,
+            "m_start": 21,
+            "m_end": 22
+          },
+          {
+            "v_chapter": 43,
+            "v_start": 23,
+            "v_end": 26,
+            "m_chapter": 44,
+            "m_start": 23,
+            "m_end": 26
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 44,
+        "vulgate_verses": 18,
+        "modern_chapters": [
+          45
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 44,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 45,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 44,
+            "v_start": 2,
+            "v_end": 18,
+            "m_chapter": 45,
+            "m_start": 1,
+            "m_end": 17
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 45,
+        "vulgate_verses": 12,
+        "modern_chapters": [
+          46
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 45,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 46,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 45,
+            "v_start": 2,
+            "v_end": 12,
+            "m_chapter": 46,
+            "m_start": 1,
+            "m_end": 11
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 46,
+        "vulgate_verses": 10,
+        "modern_chapters": [
+          47
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 46,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 47,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 46,
+            "v_start": 2,
+            "v_end": 10,
+            "m_chapter": 47,
+            "m_start": 1,
+            "m_end": 9
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 47,
+        "vulgate_verses": 15,
+        "modern_chapters": [
+          48
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 47,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 48,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 47,
+            "v_start": 2,
+            "v_end": 15,
+            "m_chapter": 48,
+            "m_start": 1,
+            "m_end": 14
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 48,
+        "vulgate_verses": 21,
+        "modern_chapters": [
+          49
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 48,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 49,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 48,
+            "v_start": 2,
+            "v_end": 21,
+            "m_chapter": 49,
+            "m_start": 1,
+            "m_end": 20
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 49,
+        "vulgate_verses": 23,
+        "modern_chapters": [
+          50
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 49,
+            "v_start": 1,
+            "v_end": 23,
+            "m_chapter": 50,
+            "m_start": 1,
+            "m_end": 23
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 50,
+        "vulgate_verses": 21,
+        "modern_chapters": [
+          51
+        ],
+        "superscription_mode": "separate_v1_v2",
+        "segments": [
+          {
+            "v_chapter": 50,
+            "v_start": 1,
+            "v_end": 2,
+            "m_chapter": 51,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Two-verse Psalm superscription"
+          },
+          {
+            "v_chapter": 50,
+            "v_start": 3,
+            "v_end": 21,
+            "m_chapter": 51,
+            "m_start": 1,
+            "m_end": 19
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 51,
+        "vulgate_verses": 11,
+        "modern_chapters": [
+          52
+        ],
+        "superscription_mode": "separate_v1_v2",
+        "segments": [
+          {
+            "v_chapter": 51,
+            "v_start": 1,
+            "v_end": 2,
+            "m_chapter": 52,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Two-verse Psalm superscription"
+          },
+          {
+            "v_chapter": 51,
+            "v_start": 3,
+            "v_end": 11,
+            "m_chapter": 52,
+            "m_start": 1,
+            "m_end": 9
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 52,
+        "vulgate_verses": 7,
+        "modern_chapters": [
+          53
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 52,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 53,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 52,
+            "v_start": 2,
+            "v_end": 7,
+            "m_chapter": 53,
+            "m_start": 1,
+            "m_end": 6
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 53,
+        "vulgate_verses": 9,
+        "modern_chapters": [
+          54
+        ],
+        "superscription_mode": "separate_v1_v2",
+        "segments": [
+          {
+            "v_chapter": 53,
+            "v_start": 1,
+            "v_end": 2,
+            "m_chapter": 54,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Two-verse Psalm superscription"
+          },
+          {
+            "v_chapter": 53,
+            "v_start": 3,
+            "v_end": 9,
+            "m_chapter": 54,
+            "m_start": 1,
+            "m_end": 7
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 54,
+        "vulgate_verses": 24,
+        "modern_chapters": [
+          55
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 54,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 55,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 54,
+            "v_start": 2,
+            "v_end": 24,
+            "m_chapter": 55,
+            "m_start": 1,
+            "m_end": 23
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 55,
+        "vulgate_verses": 13,
+        "modern_chapters": [
+          56
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 55,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 56,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 55,
+            "v_start": 2,
+            "v_end": 10,
+            "m_chapter": 56,
+            "m_start": 1,
+            "m_end": 9
+          },
+          {
+            "v_chapter": 55,
+            "v_start": 11,
+            "v_end": 11,
+            "m_chapter": 56,
+            "m_start": 10,
+            "m_end": 11
+          },
+          {
+            "v_chapter": 55,
+            "v_start": 12,
+            "v_end": 13,
+            "m_chapter": 56,
+            "m_start": 12,
+            "m_end": 13
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 56,
+        "vulgate_verses": 12,
+        "modern_chapters": [
+          57
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 56,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 57,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 56,
+            "v_start": 2,
+            "v_end": 12,
+            "m_chapter": 57,
+            "m_start": 1,
+            "m_end": 11
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 57,
+        "vulgate_verses": 12,
+        "modern_chapters": [
+          58
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 57,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 58,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 57,
+            "v_start": 2,
+            "v_end": 12,
+            "m_chapter": 58,
+            "m_start": 1,
+            "m_end": 11
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 58,
+        "vulgate_verses": 18,
+        "modern_chapters": [
+          59
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 58,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 59,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 58,
+            "v_start": 2,
+            "v_end": 18,
+            "m_chapter": 59,
+            "m_start": 1,
+            "m_end": 17
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 59,
+        "vulgate_verses": 14,
+        "modern_chapters": [
+          60
+        ],
+        "superscription_mode": "separate_v1_v2",
+        "segments": [
+          {
+            "v_chapter": 59,
+            "v_start": 1,
+            "v_end": 2,
+            "m_chapter": 60,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Two-verse Psalm superscription"
+          },
+          {
+            "v_chapter": 59,
+            "v_start": 3,
+            "v_end": 14,
+            "m_chapter": 60,
+            "m_start": 1,
+            "m_end": 12
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 60,
+        "vulgate_verses": 9,
+        "modern_chapters": [
+          61
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 60,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 61,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 60,
+            "v_start": 2,
+            "v_end": 9,
+            "m_chapter": 61,
+            "m_start": 1,
+            "m_end": 8
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 61,
+        "vulgate_verses": 13,
+        "modern_chapters": [
+          62
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 61,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 62,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 61,
+            "v_start": 2,
+            "v_end": 13,
+            "m_chapter": 62,
+            "m_start": 1,
+            "m_end": 12
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 62,
+        "vulgate_verses": 12,
+        "modern_chapters": [
+          63
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 62,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 63,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 62,
+            "v_start": 2,
+            "v_end": 12,
+            "m_chapter": 63,
+            "m_start": 1,
+            "m_end": 11
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 63,
+        "vulgate_verses": 11,
+        "modern_chapters": [
+          64
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 63,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 64,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 63,
+            "v_start": 2,
+            "v_end": 11,
+            "m_chapter": 64,
+            "m_start": 1,
+            "m_end": 10
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 64,
+        "vulgate_verses": 14,
+        "modern_chapters": [
+          65
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 64,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 65,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 64,
+            "v_start": 2,
+            "v_end": 14,
+            "m_chapter": 65,
+            "m_start": 1,
+            "m_end": 13
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 65,
+        "vulgate_verses": 20,
+        "modern_chapters": [
+          66
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 65,
+            "v_start": 1,
+            "v_end": 20,
+            "m_chapter": 66,
+            "m_start": 1,
+            "m_end": 20
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 66,
+        "vulgate_verses": 8,
+        "modern_chapters": [
+          67
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 66,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 67,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 66,
+            "v_start": 2,
+            "v_end": 8,
+            "m_chapter": 67,
+            "m_start": 1,
+            "m_end": 7
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 67,
+        "vulgate_verses": 36,
+        "modern_chapters": [
+          68
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 67,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 68,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 67,
+            "v_start": 2,
+            "v_end": 36,
+            "m_chapter": 68,
+            "m_start": 1,
+            "m_end": 35
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 68,
+        "vulgate_verses": 37,
+        "modern_chapters": [
+          69
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 68,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 69,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 68,
+            "v_start": 2,
+            "v_end": 37,
+            "m_chapter": 69,
+            "m_start": 1,
+            "m_end": 36
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 69,
+        "vulgate_verses": 6,
+        "modern_chapters": [
+          70
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 69,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 70,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 69,
+            "v_start": 2,
+            "v_end": 6,
+            "m_chapter": 70,
+            "m_start": 1,
+            "m_end": 5
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 70,
+        "vulgate_verses": 24,
+        "modern_chapters": [
+          71
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 70,
+            "v_start": 1,
+            "v_end": 24,
+            "m_chapter": 71,
+            "m_start": 1,
+            "m_end": 24
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 71,
+        "vulgate_verses": 20,
+        "modern_chapters": [
+          72
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 71,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 72,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 71,
+            "v_start": 2,
+            "v_end": 2,
+            "m_chapter": 72,
+            "m_start": 1,
+            "m_end": 2
+          },
+          {
+            "v_chapter": 71,
+            "v_start": 3,
+            "v_end": 20,
+            "m_chapter": 72,
+            "m_start": 3,
+            "m_end": 20
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 72,
+        "vulgate_verses": 28,
+        "modern_chapters": [
+          73
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 72,
+            "v_start": 1,
+            "v_end": 28,
+            "m_chapter": 73,
+            "m_start": 1,
+            "m_end": 28
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 73,
+        "vulgate_verses": 23,
+        "modern_chapters": [
+          74
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 73,
+            "v_start": 1,
+            "v_end": 23,
+            "m_chapter": 74,
+            "m_start": 1,
+            "m_end": 23
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 74,
+        "vulgate_verses": 11,
+        "modern_chapters": [
+          75
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 74,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 75,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 74,
+            "v_start": 2,
+            "v_end": 11,
+            "m_chapter": 75,
+            "m_start": 1,
+            "m_end": 10
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 75,
+        "vulgate_verses": 13,
+        "modern_chapters": [
+          76
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 75,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 76,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 75,
+            "v_start": 2,
+            "v_end": 13,
+            "m_chapter": 76,
+            "m_start": 1,
+            "m_end": 12
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 76,
+        "vulgate_verses": 21,
+        "modern_chapters": [
+          77
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 76,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 77,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 76,
+            "v_start": 2,
+            "v_end": 21,
+            "m_chapter": 77,
+            "m_start": 1,
+            "m_end": 20
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 77,
+        "vulgate_verses": 72,
+        "modern_chapters": [
+          78
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 77,
+            "v_start": 1,
+            "v_end": 72,
+            "m_chapter": 78,
+            "m_start": 1,
+            "m_end": 72
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 78,
+        "vulgate_verses": 13,
+        "modern_chapters": [
+          79
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 78,
+            "v_start": 1,
+            "v_end": 13,
+            "m_chapter": 79,
+            "m_start": 1,
+            "m_end": 13
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 79,
+        "vulgate_verses": 20,
+        "modern_chapters": [
+          80
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 79,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 80,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 79,
+            "v_start": 2,
+            "v_end": 20,
+            "m_chapter": 80,
+            "m_start": 1,
+            "m_end": 19
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 80,
+        "vulgate_verses": 17,
+        "modern_chapters": [
+          81
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 80,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 81,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 80,
+            "v_start": 2,
+            "v_end": 17,
+            "m_chapter": 81,
+            "m_start": 1,
+            "m_end": 16
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 81,
+        "vulgate_verses": 8,
+        "modern_chapters": [
+          82
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 81,
+            "v_start": 1,
+            "v_end": 8,
+            "m_chapter": 82,
+            "m_start": 1,
+            "m_end": 8
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 82,
+        "vulgate_verses": 19,
+        "modern_chapters": [
+          83
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 82,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 83,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 82,
+            "v_start": 2,
+            "v_end": 19,
+            "m_chapter": 83,
+            "m_start": 1,
+            "m_end": 18
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 83,
+        "vulgate_verses": 13,
+        "modern_chapters": [
+          84
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 83,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 84,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 83,
+            "v_start": 2,
+            "v_end": 13,
+            "m_chapter": 84,
+            "m_start": 1,
+            "m_end": 12
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 84,
+        "vulgate_verses": 14,
+        "modern_chapters": [
+          85
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 84,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 85,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 84,
+            "v_start": 2,
+            "v_end": 14,
+            "m_chapter": 85,
+            "m_start": 1,
+            "m_end": 13
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 85,
+        "vulgate_verses": 17,
+        "modern_chapters": [
+          86
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 85,
+            "v_start": 1,
+            "v_end": 17,
+            "m_chapter": 86,
+            "m_start": 1,
+            "m_end": 17
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 86,
+        "vulgate_verses": 7,
+        "modern_chapters": [
+          87
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 86,
+            "v_start": 1,
+            "v_end": 7,
+            "m_chapter": 87,
+            "m_start": 1,
+            "m_end": 7
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 87,
+        "vulgate_verses": 19,
+        "modern_chapters": [
+          88
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 87,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 88,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 87,
+            "v_start": 2,
+            "v_end": 19,
+            "m_chapter": 88,
+            "m_start": 1,
+            "m_end": 18
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 88,
+        "vulgate_verses": 53,
+        "modern_chapters": [
+          89
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 88,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 89,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 88,
+            "v_start": 2,
+            "v_end": 53,
+            "m_chapter": 89,
+            "m_start": 1,
+            "m_end": 52
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 89,
+        "vulgate_verses": 17,
+        "modern_chapters": [
+          90
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 89,
+            "v_start": 1,
+            "v_end": 17,
+            "m_chapter": 90,
+            "m_start": 1,
+            "m_end": 17
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 90,
+        "vulgate_verses": 16,
+        "modern_chapters": [
+          91
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 90,
+            "v_start": 1,
+            "v_end": 16,
+            "m_chapter": 91,
+            "m_start": 1,
+            "m_end": 16
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 91,
+        "vulgate_verses": 16,
+        "modern_chapters": [
+          92
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 91,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 92,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 91,
+            "v_start": 2,
+            "v_end": 16,
+            "m_chapter": 92,
+            "m_start": 1,
+            "m_end": 15
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 92,
+        "vulgate_verses": 5,
+        "modern_chapters": [
+          93
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 92,
+            "v_start": 1,
+            "v_end": 5,
+            "m_chapter": 93,
+            "m_start": 1,
+            "m_end": 5
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 93,
+        "vulgate_verses": 23,
+        "modern_chapters": [
+          94
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 93,
+            "v_start": 1,
+            "v_end": 23,
+            "m_chapter": 94,
+            "m_start": 1,
+            "m_end": 23
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 94,
+        "vulgate_verses": 11,
+        "modern_chapters": [
+          95
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 94,
+            "v_start": 1,
+            "v_end": 11,
+            "m_chapter": 95,
+            "m_start": 1,
+            "m_end": 11
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 95,
+        "vulgate_verses": 13,
+        "modern_chapters": [
+          96
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 95,
+            "v_start": 1,
+            "v_end": 13,
+            "m_chapter": 96,
+            "m_start": 1,
+            "m_end": 13
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 96,
+        "vulgate_verses": 12,
+        "modern_chapters": [
+          97
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 96,
+            "v_start": 1,
+            "v_end": 12,
+            "m_chapter": 97,
+            "m_start": 1,
+            "m_end": 12
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 97,
+        "vulgate_verses": 9,
+        "modern_chapters": [
+          98
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 97,
+            "v_start": 1,
+            "v_end": 9,
+            "m_chapter": 98,
+            "m_start": 1,
+            "m_end": 9
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 98,
+        "vulgate_verses": 9,
+        "modern_chapters": [
+          99
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 98,
+            "v_start": 1,
+            "v_end": 9,
+            "m_chapter": 99,
+            "m_start": 1,
+            "m_end": 9
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 99,
+        "vulgate_verses": 5,
+        "modern_chapters": [
+          100
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 99,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 100,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 99,
+            "v_start": 2,
+            "v_end": 2,
+            "m_chapter": 100,
+            "m_start": 1,
+            "m_end": 2
+          },
+          {
+            "v_chapter": 99,
+            "v_start": 3,
+            "v_end": 5,
+            "m_chapter": 100,
+            "m_start": 3,
+            "m_end": 5
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 100,
+        "vulgate_verses": 8,
+        "modern_chapters": [
+          101
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 100,
+            "v_start": 1,
+            "v_end": 8,
+            "m_chapter": 101,
+            "m_start": 1,
+            "m_end": 8
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 101,
+        "vulgate_verses": 29,
+        "modern_chapters": [
+          102
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 101,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 102,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 101,
+            "v_start": 2,
+            "v_end": 29,
+            "m_chapter": 102,
+            "m_start": 1,
+            "m_end": 28
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 102,
+        "vulgate_verses": 22,
+        "modern_chapters": [
+          103
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 102,
+            "v_start": 1,
+            "v_end": 22,
+            "m_chapter": 103,
+            "m_start": 1,
+            "m_end": 22
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 103,
+        "vulgate_verses": 35,
+        "modern_chapters": [
+          104
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 103,
+            "v_start": 1,
+            "v_end": 35,
+            "m_chapter": 104,
+            "m_start": 1,
+            "m_end": 35
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 104,
+        "vulgate_verses": 45,
+        "modern_chapters": [
+          105
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 104,
+            "v_start": 1,
+            "v_end": 45,
+            "m_chapter": 105,
+            "m_start": 1,
+            "m_end": 45
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 105,
+        "vulgate_verses": 48,
+        "modern_chapters": [
+          106
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 105,
+            "v_start": 1,
+            "v_end": 48,
+            "m_chapter": 106,
+            "m_start": 1,
+            "m_end": 48
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 106,
+        "vulgate_verses": 43,
+        "modern_chapters": [
+          107
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 106,
+            "v_start": 1,
+            "v_end": 43,
+            "m_chapter": 107,
+            "m_start": 1,
+            "m_end": 43
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 107,
+        "vulgate_verses": 14,
+        "modern_chapters": [
+          108
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 107,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 108,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 107,
+            "v_start": 2,
+            "v_end": 14,
+            "m_chapter": 108,
+            "m_start": 1,
+            "m_end": 13
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 108,
+        "vulgate_verses": 31,
+        "modern_chapters": [
+          109
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 108,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 109,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 108,
+            "v_start": 2,
+            "v_end": 2,
+            "m_chapter": 109,
+            "m_start": 1,
+            "m_end": 2
+          },
+          {
+            "v_chapter": 108,
+            "v_start": 3,
+            "v_end": 31,
+            "m_chapter": 109,
+            "m_start": 3,
+            "m_end": 31
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 109,
+        "vulgate_verses": 7,
+        "modern_chapters": [
+          110
+        ],
+        "superscription_mode": "inline_v1",
+        "segments": [
+          {
+            "v_chapter": 109,
+            "v_start": 1,
+            "v_end": 7,
+            "m_chapter": 110,
+            "m_start": 1,
+            "m_end": 7
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 110,
+        "vulgate_verses": 10,
+        "modern_chapters": [
+          111
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 110,
+            "v_start": 1,
+            "v_end": 10,
+            "m_chapter": 111,
+            "m_start": 1,
+            "m_end": 10
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 111,
+        "vulgate_verses": 10,
+        "modern_chapters": [
+          112
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 111,
+            "v_start": 1,
+            "v_end": 10,
+            "m_chapter": 112,
+            "m_start": 1,
+            "m_end": 10
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 112,
+        "vulgate_verses": 9,
+        "modern_chapters": [
+          113
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 112,
+            "v_start": 1,
+            "v_end": 9,
+            "m_chapter": 113,
+            "m_start": 1,
+            "m_end": 9
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 113,
+        "vulgate_verses": 26,
+        "modern_chapters": [
+          114,
+          115
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 113,
+            "v_start": 1,
+            "v_end": 8,
+            "m_chapter": 114,
+            "m_start": 1,
+            "m_end": 8
+          },
+          {
+            "v_chapter": 113,
+            "v_start": 9,
+            "v_end": 26,
+            "m_chapter": 115,
+            "m_start": 1,
+            "m_end": 18
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 114,
+        "vulgate_verses": 9,
+        "modern_chapters": [
+          116
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 114,
+            "v_start": 1,
+            "v_end": 9,
+            "m_chapter": 116,
+            "m_start": 1,
+            "m_end": 9
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 115,
+        "vulgate_verses": 10,
+        "modern_chapters": [
+          116
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 115,
+            "v_start": 1,
+            "v_end": 10,
+            "m_chapter": 116,
+            "m_start": 10,
+            "m_end": 19
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 116,
+        "vulgate_verses": 2,
+        "modern_chapters": [
+          117
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 116,
+            "v_start": 1,
+            "v_end": 2,
+            "m_chapter": 117,
+            "m_start": 1,
+            "m_end": 2
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 117,
+        "vulgate_verses": 29,
+        "modern_chapters": [
+          118
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 117,
+            "v_start": 1,
+            "v_end": 29,
+            "m_chapter": 118,
+            "m_start": 1,
+            "m_end": 29
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 118,
+        "vulgate_verses": 176,
+        "modern_chapters": [
+          119
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 118,
+            "v_start": 1,
+            "v_end": 176,
+            "m_chapter": 119,
+            "m_start": 1,
+            "m_end": 176
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 119,
+        "vulgate_verses": 7,
+        "modern_chapters": [
+          120
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 119,
+            "v_start": 1,
+            "v_end": 7,
+            "m_chapter": 120,
+            "m_start": 1,
+            "m_end": 7
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 120,
+        "vulgate_verses": 8,
+        "modern_chapters": [
+          121
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 120,
+            "v_start": 1,
+            "v_end": 8,
+            "m_chapter": 121,
+            "m_start": 1,
+            "m_end": 8
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 121,
+        "vulgate_verses": 9,
+        "modern_chapters": [
+          122
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 121,
+            "v_start": 1,
+            "v_end": 9,
+            "m_chapter": 122,
+            "m_start": 1,
+            "m_end": 9
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 122,
+        "vulgate_verses": 4,
+        "modern_chapters": [
+          123
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 122,
+            "v_start": 1,
+            "v_end": 4,
+            "m_chapter": 123,
+            "m_start": 1,
+            "m_end": 4
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 123,
+        "vulgate_verses": 8,
+        "modern_chapters": [
+          124
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 123,
+            "v_start": 1,
+            "v_end": 8,
+            "m_chapter": 124,
+            "m_start": 1,
+            "m_end": 8
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 124,
+        "vulgate_verses": 5,
+        "modern_chapters": [
+          125
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 124,
+            "v_start": 1,
+            "v_end": 5,
+            "m_chapter": 125,
+            "m_start": 1,
+            "m_end": 5
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 125,
+        "vulgate_verses": 7,
+        "modern_chapters": [
+          126
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 125,
+            "v_start": 1,
+            "v_end": 5,
+            "m_chapter": 126,
+            "m_start": 1,
+            "m_end": 5
+          },
+          {
+            "v_chapter": 125,
+            "v_start": 6,
+            "v_end": 7,
+            "m_chapter": 126,
+            "m_start": 6,
+            "m_end": 6
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 126,
+        "vulgate_verses": 5,
+        "modern_chapters": [
+          127
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 126,
+            "v_start": 1,
+            "v_end": 5,
+            "m_chapter": 127,
+            "m_start": 1,
+            "m_end": 5
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 127,
+        "vulgate_verses": 6,
+        "modern_chapters": [
+          128
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 127,
+            "v_start": 1,
+            "v_end": 6,
+            "m_chapter": 128,
+            "m_start": 1,
+            "m_end": 6
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 128,
+        "vulgate_verses": 8,
+        "modern_chapters": [
+          129
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 128,
+            "v_start": 1,
+            "v_end": 8,
+            "m_chapter": 129,
+            "m_start": 1,
+            "m_end": 8
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 129,
+        "vulgate_verses": 8,
+        "modern_chapters": [
+          130
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 129,
+            "v_start": 1,
+            "v_end": 8,
+            "m_chapter": 130,
+            "m_start": 1,
+            "m_end": 8
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 130,
+        "vulgate_verses": 3,
+        "modern_chapters": [
+          131
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 130,
+            "v_start": 1,
+            "v_end": 3,
+            "m_chapter": 131,
+            "m_start": 1,
+            "m_end": 3
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 131,
+        "vulgate_verses": 18,
+        "modern_chapters": [
+          132
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 131,
+            "v_start": 1,
+            "v_end": 18,
+            "m_chapter": 132,
+            "m_start": 1,
+            "m_end": 18
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 132,
+        "vulgate_verses": 3,
+        "modern_chapters": [
+          133
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 132,
+            "v_start": 1,
+            "v_end": 3,
+            "m_chapter": 133,
+            "m_start": 1,
+            "m_end": 3
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 133,
+        "vulgate_verses": 3,
+        "modern_chapters": [
+          134
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 133,
+            "v_start": 1,
+            "v_end": 3,
+            "m_chapter": 134,
+            "m_start": 1,
+            "m_end": 3
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 134,
+        "vulgate_verses": 21,
+        "modern_chapters": [
+          135
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 134,
+            "v_start": 1,
+            "v_end": 21,
+            "m_chapter": 135,
+            "m_start": 1,
+            "m_end": 21
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 135,
+        "vulgate_verses": 27,
+        "modern_chapters": [
+          136
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 135,
+            "v_start": 1,
+            "v_end": 25,
+            "m_chapter": 136,
+            "m_start": 1,
+            "m_end": 25
+          },
+          {
+            "v_chapter": 135,
+            "v_start": 26,
+            "v_end": 27,
+            "m_chapter": 136,
+            "m_start": 26,
+            "m_end": 26
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 136,
+        "vulgate_verses": 9,
+        "modern_chapters": [
+          137
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 136,
+            "v_start": 1,
+            "v_end": 9,
+            "m_chapter": 137,
+            "m_start": 1,
+            "m_end": 9
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 137,
+        "vulgate_verses": 8,
+        "modern_chapters": [
+          138
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 137,
+            "v_start": 1,
+            "v_end": 8,
+            "m_chapter": 138,
+            "m_start": 1,
+            "m_end": 8
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 138,
+        "vulgate_verses": 24,
+        "modern_chapters": [
+          139
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 138,
+            "v_start": 1,
+            "v_end": 24,
+            "m_chapter": 139,
+            "m_start": 1,
+            "m_end": 24
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 139,
+        "vulgate_verses": 14,
+        "modern_chapters": [
+          140
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 139,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 140,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 139,
+            "v_start": 2,
+            "v_end": 14,
+            "m_chapter": 140,
+            "m_start": 1,
+            "m_end": 13
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 140,
+        "vulgate_verses": 10,
+        "modern_chapters": [
+          141
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 140,
+            "v_start": 1,
+            "v_end": 10,
+            "m_chapter": 141,
+            "m_start": 1,
+            "m_end": 10
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 141,
+        "vulgate_verses": 8,
+        "modern_chapters": [
+          142
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 141,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 142,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 141,
+            "v_start": 2,
+            "v_end": 8,
+            "m_chapter": 142,
+            "m_start": 1,
+            "m_end": 7
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 142,
+        "vulgate_verses": 12,
+        "modern_chapters": [
+          143
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 142,
+            "v_start": 1,
+            "v_end": 12,
+            "m_chapter": 143,
+            "m_start": 1,
+            "m_end": 12
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 143,
+        "vulgate_verses": 15,
+        "modern_chapters": [
+          144
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 143,
+            "v_start": 1,
+            "v_end": 15,
+            "m_chapter": 144,
+            "m_start": 1,
+            "m_end": 15
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 144,
+        "vulgate_verses": 21,
+        "modern_chapters": [
+          145
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 144,
+            "v_start": 1,
+            "v_end": 21,
+            "m_chapter": 145,
+            "m_start": 1,
+            "m_end": 21
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 145,
+        "vulgate_verses": 10,
+        "modern_chapters": [
+          146
+        ],
+        "superscription_mode": "separate_v1",
+        "segments": [
+          {
+            "v_chapter": 145,
+            "v_start": 1,
+            "v_end": 1,
+            "m_chapter": 146,
+            "m_start": 0,
+            "m_end": 0,
+            "note": "Psalm superscription"
+          },
+          {
+            "v_chapter": 145,
+            "v_start": 2,
+            "v_end": 2,
+            "m_chapter": 146,
+            "m_start": 1,
+            "m_end": 2
+          },
+          {
+            "v_chapter": 145,
+            "v_start": 3,
+            "v_end": 10,
+            "m_chapter": 146,
+            "m_start": 3,
+            "m_end": 10
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 146,
+        "vulgate_verses": 11,
+        "modern_chapters": [
+          147
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 146,
+            "v_start": 1,
+            "v_end": 11,
+            "m_chapter": 147,
+            "m_start": 1,
+            "m_end": 11
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 147,
+        "vulgate_verses": 9,
+        "modern_chapters": [
+          147
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 147,
+            "v_start": 1,
+            "v_end": 9,
+            "m_chapter": 147,
+            "m_start": 12,
+            "m_end": 20
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 148,
+        "vulgate_verses": 14,
+        "modern_chapters": [
+          148
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 148,
+            "v_start": 1,
+            "v_end": 14,
+            "m_chapter": 148,
+            "m_start": 1,
+            "m_end": 14
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 149,
+        "vulgate_verses": 9,
+        "modern_chapters": [
+          149
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 149,
+            "v_start": 1,
+            "v_end": 9,
+            "m_chapter": 149,
+            "m_start": 1,
+            "m_end": 9
+          }
+        ]
+      },
+      {
+        "vulgate_chapter": 150,
+        "vulgate_verses": 6,
+        "modern_chapters": [
+          150
+        ],
+        "superscription_mode": "none",
+        "segments": [
+          {
+            "v_chapter": 150,
+            "v_start": 1,
+            "v_end": 6,
+            "m_chapter": 150,
+            "m_start": 1,
+            "m_end": 6
+          }
+        ]
+      }
+    ]
+  },
+  "book_rules": [
+    {
+      "osis": "Gen",
+      "description": "Hebrew and Modern Catholic Genesis moves Vulgate 31:55 to 32:1 (shifting chapter 32 by +1); Douay-Rheims combines 49:31-32 and 50:22-23.",
+      "segments": [
+        {
+          "v_chapter": 31,
+          "v_start": 55,
+          "v_end": 55,
+          "m_chapter": 32,
+          "m_start": 1,
+          "m_end": 1
+        },
+        {
+          "v_chapter": 32,
+          "v_start": 1,
+          "v_end": 32,
+          "m_chapter": 32,
+          "m_start": 2,
+          "m_end": 33
+        },
+        {
+          "v_chapter": 49,
+          "v_start": 31,
+          "v_end": 31,
+          "m_chapter": 49,
+          "m_start": 31,
+          "m_end": 32
+        },
+        {
+          "v_chapter": 49,
+          "v_start": 32,
+          "v_end": 32,
+          "m_chapter": 49,
+          "m_start": 33,
+          "m_end": 33
+        },
+        {
+          "v_chapter": 50,
+          "v_start": 22,
+          "v_end": 22,
+          "m_chapter": 50,
+          "m_start": 22,
+          "m_end": 23
+        },
+        {
+          "v_chapter": 50,
+          "v_start": 23,
+          "v_end": 25,
+          "m_chapter": 50,
+          "m_start": 24,
+          "m_end": 26
+        }
+      ]
+    },
+    {
+      "osis": "Exod",
+      "description": "Hebrew and Modern Catholic Exodus places Vulgate 8:1-4 at 7:26-29 and Vulgate 22:1 at 21:37.",
+      "segments": [
+        {
+          "v_chapter": 8,
+          "v_start": 1,
+          "v_end": 4,
+          "m_chapter": 7,
+          "m_start": 26,
+          "m_end": 29
+        },
+        {
+          "v_chapter": 8,
+          "v_start": 5,
+          "v_end": 32,
+          "m_chapter": 8,
+          "m_start": 1,
+          "m_end": 28
+        },
+        {
+          "v_chapter": 22,
+          "v_start": 1,
+          "v_end": 1,
+          "m_chapter": 21,
+          "m_start": 37,
+          "m_end": 37
+        },
+        {
+          "v_chapter": 22,
+          "v_start": 2,
+          "v_end": 31,
+          "m_chapter": 22,
+          "m_start": 1,
+          "m_end": 30
+        }
+      ]
+    },
+    {
+      "osis": "Lev",
+      "description": "Hebrew and Modern Catholic Leviticus places Vulgate 6:1-7 at 5:20-26, shifting 6:8-30 to 6:1-23.",
+      "segments": [
+        {
+          "v_chapter": 6,
+          "v_start": 1,
+          "v_end": 7,
+          "m_chapter": 5,
+          "m_start": 20,
+          "m_end": 26
+        },
+        {
+          "v_chapter": 6,
+          "v_start": 8,
+          "v_end": 30,
+          "m_chapter": 6,
+          "m_start": 1,
+          "m_end": 23
+        }
+      ]
+    },
+    {
+      "osis": "Num",
+      "description": "Douay-Rheims places Modern 12:16 at 13:1, Hebrew 17:1-15 at 16:36-50, and Modern 29:40 at 30:1.",
+      "segments": [
+        {
+          "v_chapter": 13,
+          "v_start": 1,
+          "v_end": 1,
+          "m_chapter": 12,
+          "m_start": 16,
+          "m_end": 16
+        },
+        {
+          "v_chapter": 13,
+          "v_start": 2,
+          "v_end": 34,
+          "m_chapter": 13,
+          "m_start": 1,
+          "m_end": 33
+        },
+        {
+          "v_chapter": 16,
+          "v_start": 36,
+          "v_end": 50,
+          "m_chapter": 17,
+          "m_start": 1,
+          "m_end": 15
+        },
+        {
+          "v_chapter": 17,
+          "v_start": 1,
+          "v_end": 13,
+          "m_chapter": 17,
+          "m_start": 16,
+          "m_end": 28
+        },
+        {
+          "v_chapter": 30,
+          "v_start": 1,
+          "v_end": 1,
+          "m_chapter": 29,
+          "m_start": 40,
+          "m_end": 40
+        },
+        {
+          "v_chapter": 30,
+          "v_start": 2,
+          "v_end": 17,
+          "m_chapter": 30,
+          "m_start": 1,
+          "m_end": 16
+        }
+      ]
+    },
+    {
+      "osis": "Deut",
+      "description": "Hebrew and Modern Catholic Deuteronomy shifts 12:32 to 13:1, 22:30 to 23:1, and 29:1 to 28:69.",
+      "segments": [
+        {
+          "v_chapter": 12,
+          "v_start": 32,
+          "v_end": 32,
+          "m_chapter": 13,
+          "m_start": 1,
+          "m_end": 1
+        },
+        {
+          "v_chapter": 13,
+          "v_start": 1,
+          "v_end": 18,
+          "m_chapter": 13,
+          "m_start": 2,
+          "m_end": 19
+        },
+        {
+          "v_chapter": 22,
+          "v_start": 30,
+          "v_end": 30,
+          "m_chapter": 23,
+          "m_start": 1,
+          "m_end": 1
+        },
+        {
+          "v_chapter": 23,
+          "v_start": 1,
+          "v_end": 25,
+          "m_chapter": 23,
+          "m_start": 2,
+          "m_end": 26
+        },
+        {
+          "v_chapter": 29,
+          "v_start": 1,
+          "v_end": 1,
+          "m_chapter": 28,
+          "m_start": 69,
+          "m_end": 69
+        },
+        {
+          "v_chapter": 29,
+          "v_start": 2,
+          "v_end": 29,
+          "m_chapter": 29,
+          "m_start": 1,
+          "m_end": 28
+        }
+      ]
+    },
+    {
+      "osis": "1Sam",
+      "description": "Douay-Rheims (1 Kings) splits Modern 20:42 into 20:42-43 and begins chapter 24 at Modern 23:29.",
+      "segments": [
+        {
+          "v_chapter": 20,
+          "v_start": 42,
+          "v_end": 43,
+          "m_chapter": 20,
+          "m_start": 42,
+          "m_end": 42
+        },
+        {
+          "v_chapter": 24,
+          "v_start": 1,
+          "v_end": 1,
+          "m_chapter": 23,
+          "m_start": 29,
+          "m_end": 29
+        },
+        {
+          "v_chapter": 24,
+          "v_start": 2,
+          "v_end": 23,
+          "m_chapter": 24,
+          "m_start": 1,
+          "m_end": 22
+        }
+      ]
+    },
+    {
+      "osis": "1Kgs",
+      "description": "Hebrew and Modern Catholic 1 Kings places Vulgate 4:21-34 (3 Kings) at 5:1-14; Douay-Rheims splits 22:43 into 22:43-44.",
+      "segments": [
+        {
+          "v_chapter": 4,
+          "v_start": 21,
+          "v_end": 34,
+          "m_chapter": 5,
+          "m_start": 1,
+          "m_end": 14
+        },
+        {
+          "v_chapter": 5,
+          "v_start": 1,
+          "v_end": 18,
+          "m_chapter": 5,
+          "m_start": 15,
+          "m_end": 32
+        },
+        {
+          "v_chapter": 22,
+          "v_start": 43,
+          "v_end": 44,
+          "m_chapter": 22,
+          "m_start": 43,
+          "m_end": 43
+        },
+        {
+          "v_chapter": 22,
+          "v_start": 45,
+          "v_end": 54,
+          "m_chapter": 22,
+          "m_start": 44,
+          "m_end": 53
+        }
+      ]
+    },
+    {
+      "osis": "Neh",
+      "description": "Hebrew and Modern Catholic Nehemiah places Vulgate 4:1-6 (2 Esdras) at 3:33-38 and Vulgate 9:38 at 10:1.",
+      "segments": [
+        {
+          "v_chapter": 4,
+          "v_start": 1,
+          "v_end": 6,
+          "m_chapter": 3,
+          "m_start": 33,
+          "m_end": 38
+        },
+        {
+          "v_chapter": 4,
+          "v_start": 7,
+          "v_end": 23,
+          "m_chapter": 4,
+          "m_start": 1,
+          "m_end": 17
+        },
+        {
+          "v_chapter": 9,
+          "v_start": 38,
+          "v_end": 38,
+          "m_chapter": 10,
+          "m_start": 1,
+          "m_end": 1
+        },
+        {
+          "v_chapter": 10,
+          "v_start": 1,
+          "v_end": 39,
+          "m_chapter": 10,
+          "m_start": 2,
+          "m_end": 40
+        }
+      ]
+    },
+    {
+      "osis": "Esth",
+      "description": "Vulgate Esther collects Greek Deuterocanonical Additions A through F in 10:4-16:24.",
+      "segments": [
+        {
+          "v_chapter": 10,
+          "v_start": 4,
+          "v_end": 13,
+          "m_chapter": "F",
+          "m_start": 1,
+          "m_end": 10,
+          "note": "Addition F: Mordecai's interpretation"
+        },
+        {
+          "v_chapter": 11,
+          "v_start": 1,
+          "v_end": 1,
+          "m_chapter": "F",
+          "m_start": 11,
+          "m_end": 11,
+          "note": "Addition F: Colophon"
+        },
+        {
+          "v_chapter": 11,
+          "v_start": 2,
+          "v_end": 12,
+          "m_chapter": "A",
+          "m_start": 1,
+          "m_end": 11,
+          "note": "Addition A: Mordecai's dream"
+        },
+        {
+          "v_chapter": 12,
+          "v_start": 1,
+          "v_end": 6,
+          "m_chapter": "A",
+          "m_start": 12,
+          "m_end": 17,
+          "note": "Addition A: Plot against the king"
+        },
+        {
+          "v_chapter": 13,
+          "v_start": 1,
+          "v_end": 7,
+          "m_chapter": "B",
+          "m_start": 1,
+          "m_end": 7,
+          "note": "Addition B: First royal decree"
+        },
+        {
+          "v_chapter": 13,
+          "v_start": 8,
+          "v_end": 18,
+          "m_chapter": "C",
+          "m_start": 1,
+          "m_end": 11,
+          "note": "Addition C: Prayer of Mordecai"
+        },
+        {
+          "v_chapter": 14,
+          "v_start": 1,
+          "v_end": 19,
+          "m_chapter": "C",
+          "m_start": 12,
+          "m_end": 30,
+          "note": "Addition C: Prayer of Esther"
+        },
+        {
+          "v_chapter": 15,
+          "v_start": 1,
+          "v_end": 3,
+          "m_chapter": "D",
+          "m_start": 0,
+          "m_end": 0,
+          "note": "Vulgate bridge into Addition D"
+        },
+        {
+          "v_chapter": 15,
+          "v_start": 4,
+          "v_end": 19,
+          "m_chapter": "D",
+          "m_start": 1,
+          "m_end": 16,
+          "note": "Addition D: Esther before the king"
+        },
+        {
+          "v_chapter": 16,
+          "v_start": 1,
+          "v_end": 24,
+          "m_chapter": "E",
+          "m_start": 1,
+          "m_end": 24,
+          "note": "Addition E: Second royal decree"
+        }
+      ]
+    },
+    {
+      "osis": "Job",
+      "description": "Douay-Rheims shifts Job 39:31-35 to Modern 40:1-5, 40:1-19 to 40:6-24, 40:20-28 to 41:1-9, and 41:1-25 to 41:10-34.",
+      "segments": [
+        {
+          "v_chapter": 16,
+          "v_start": 5,
+          "v_end": 6,
+          "m_chapter": 16,
+          "m_start": 5,
+          "m_end": 5
+        },
+        {
+          "v_chapter": 16,
+          "v_start": 7,
+          "v_end": 23,
+          "m_chapter": 16,
+          "m_start": 6,
+          "m_end": 22
+        },
+        {
+          "v_chapter": 39,
+          "v_start": 31,
+          "v_end": 35,
+          "m_chapter": 40,
+          "m_start": 1,
+          "m_end": 5
+        },
+        {
+          "v_chapter": 40,
+          "v_start": 1,
+          "v_end": 19,
+          "m_chapter": 40,
+          "m_start": 6,
+          "m_end": 24
+        },
+        {
+          "v_chapter": 40,
+          "v_start": 20,
+          "v_end": 28,
+          "m_chapter": 41,
+          "m_start": 1,
+          "m_end": 9
+        },
+        {
+          "v_chapter": 41,
+          "v_start": 1,
+          "v_end": 25,
+          "m_chapter": 41,
+          "m_start": 10,
+          "m_end": 34
+        },
+        {
+          "v_chapter": 42,
+          "v_start": 16,
+          "v_end": 16,
+          "m_chapter": 42,
+          "m_start": 16,
+          "m_end": 17
+        }
+      ]
+    },
+    {
+      "osis": "Eccl",
+      "description": "Douay-Rheims places Modern Eccl 5:1 at 4:17 and Modern 6:12 at 7:1.",
+      "segments": [
+        {
+          "v_chapter": 4,
+          "v_start": 17,
+          "v_end": 17,
+          "m_chapter": 5,
+          "m_start": 1,
+          "m_end": 1
+        },
+        {
+          "v_chapter": 5,
+          "v_start": 1,
+          "v_end": 19,
+          "m_chapter": 5,
+          "m_start": 2,
+          "m_end": 20
+        },
+        {
+          "v_chapter": 7,
+          "v_start": 1,
+          "v_end": 1,
+          "m_chapter": 6,
+          "m_start": 12,
+          "m_end": 12
+        },
+        {
+          "v_chapter": 7,
+          "v_start": 2,
+          "v_end": 30,
+          "m_chapter": 7,
+          "m_start": 1,
+          "m_end": 29
+        }
+      ]
+    },
+    {
+      "osis": "Song",
+      "description": "Modern Song of Songs includes superscription at 1:1 and places Vulgate 5:17 at 6:1.",
+      "segments": [
+        {
+          "v_chapter": 1,
+          "v_start": 1,
+          "v_end": 1,
+          "m_chapter": 1,
+          "m_start": 1,
+          "m_end": 2,
+          "note": "Modern Song 1:1 is the superscription; Douay-Rheims starts at 1:1 (Modern 1:2)"
+        },
+        {
+          "v_chapter": 1,
+          "v_start": 2,
+          "v_end": 16,
+          "m_chapter": 1,
+          "m_start": 3,
+          "m_end": 17
+        },
+        {
+          "v_chapter": 5,
+          "v_start": 17,
+          "v_end": 17,
+          "m_chapter": 6,
+          "m_start": 1,
+          "m_end": 1
+        },
+        {
+          "v_chapter": 6,
+          "v_start": 1,
+          "v_end": 12,
+          "m_chapter": 6,
+          "m_start": 2,
+          "m_end": 13
+        }
+      ]
+    },
+    {
+      "osis": "Isa",
+      "description": "Hebrew and Modern Catholic Isaiah places Vulgate 9:1 at 8:23 and combines 45:25-26.",
+      "segments": [
+        {
+          "v_chapter": 9,
+          "v_start": 1,
+          "v_end": 1,
+          "m_chapter": 8,
+          "m_start": 23,
+          "m_end": 23
+        },
+        {
+          "v_chapter": 9,
+          "v_start": 2,
+          "v_end": 21,
+          "m_chapter": 9,
+          "m_start": 1,
+          "m_end": 20
+        },
+        {
+          "v_chapter": 45,
+          "v_start": 25,
+          "v_end": 26,
+          "m_chapter": 45,
+          "m_start": 25,
+          "m_end": 25
+        }
+      ]
+    },
+    {
+      "osis": "Jer",
+      "description": "Hebrew and Modern Catholic Jeremiah places Vulgate 9:1 at 8:23; Douay-Rheims combines 37:4-5.",
+      "segments": [
+        {
+          "v_chapter": 9,
+          "v_start": 1,
+          "v_end": 1,
+          "m_chapter": 8,
+          "m_start": 23,
+          "m_end": 23
+        },
+        {
+          "v_chapter": 9,
+          "v_start": 2,
+          "v_end": 26,
+          "m_chapter": 9,
+          "m_start": 1,
+          "m_end": 25
+        },
+        {
+          "v_chapter": 37,
+          "v_start": 4,
+          "v_end": 4,
+          "m_chapter": 37,
+          "m_start": 4,
+          "m_end": 5
+        },
+        {
+          "v_chapter": 37,
+          "v_start": 5,
+          "v_end": 20,
+          "m_chapter": 37,
+          "m_start": 6,
+          "m_end": 21
+        }
+      ]
+    },
+    {
+      "osis": "Bar",
+      "description": "Modern Catholic Baruch chapter 6 (Letter of Jeremiah) includes the heading as verse 1, shifting verses 1-72 to 2-73.",
+      "segments": [
+        {
+          "v_chapter": 6,
+          "v_start": 1,
+          "v_end": 1,
+          "m_chapter": 6,
+          "m_start": 1,
+          "m_end": 2,
+          "note": "Modern Baruch 6:1 is the epistle heading; Douay-Rheims starts at 6:1 (Modern 6:2)"
+        },
+        {
+          "v_chapter": 6,
+          "v_start": 2,
+          "v_end": 72,
+          "m_chapter": 6,
+          "m_start": 3,
+          "m_end": 73
+        }
+      ]
+    },
+    {
+      "osis": "Dan",
+      "description": "Catholic Daniel retains Greek sections in 3:24-90, 13 (Susanna), and 14 (Bel); Modern English shifts Vulgate 3:98-100 to 4:1-3 and Hebrew shifts 5:31 to 6:1.",
+      "segments": [
+        {
+          "v_chapter": 3,
+          "v_start": 24,
+          "v_end": 90,
+          "m_chapter": 3,
+          "m_start": 24,
+          "m_end": 90,
+          "note": "Greek section: Prayer of Azariah and Song of the Three Young Men"
+        },
+        {
+          "v_chapter": 3,
+          "v_start": 91,
+          "v_end": 97,
+          "m_chapter": 3,
+          "m_start": 91,
+          "m_end": 97
+        },
+        {
+          "v_chapter": 3,
+          "v_start": 98,
+          "v_end": 100,
+          "m_chapter": 4,
+          "m_start": 1,
+          "m_end": 3
+        },
+        {
+          "v_chapter": 4,
+          "v_start": 1,
+          "v_end": 34,
+          "m_chapter": 4,
+          "m_start": 4,
+          "m_end": 37
+        },
+        {
+          "v_chapter": 5,
+          "v_start": 31,
+          "v_end": 31,
+          "m_chapter": 6,
+          "m_start": 1,
+          "m_end": 1
+        },
+        {
+          "v_chapter": 6,
+          "v_start": 1,
+          "v_end": 28,
+          "m_chapter": 6,
+          "m_start": 2,
+          "m_end": 29
+        },
+        {
+          "v_chapter": 13,
+          "v_start": 1,
+          "v_end": 63,
+          "m_chapter": 13,
+          "m_start": 1,
+          "m_end": 63,
+          "note": "Greek section: Susanna"
+        },
+        {
+          "v_chapter": 13,
+          "v_start": 64,
+          "v_end": 65,
+          "m_chapter": 13,
+          "m_start": 64,
+          "m_end": 64,
+          "note": "Greek section: Susanna conclusion"
+        },
+        {
+          "v_chapter": 14,
+          "v_start": 1,
+          "v_end": 42,
+          "m_chapter": 14,
+          "m_start": 1,
+          "m_end": 42,
+          "note": "Greek section: Bel and the Dragon"
+        }
+      ]
+    },
+    {
+      "osis": "Joel",
+      "description": "Hebrew and Modern Catholic Joel splits Vulgate 2:28-32 into chapter 3 (3:1-5) and moves Vulgate chapter 3 to chapter 4 (4:1-21).",
+      "segments": [
+        {
+          "v_chapter": 2,
+          "v_start": 28,
+          "v_end": 32,
+          "m_chapter": 3,
+          "m_start": 1,
+          "m_end": 5
+        },
+        {
+          "v_chapter": 3,
+          "v_start": 1,
+          "v_end": 21,
+          "m_chapter": 4,
+          "m_start": 1,
+          "m_end": 21
+        }
+      ]
+    },
+    {
+      "osis": "Hag",
+      "description": "Douay-Rheims places Modern Haggai 1:15 at 2:1, shifting chapter 2 by +1.",
+      "segments": [
+        {
+          "v_chapter": 2,
+          "v_start": 1,
+          "v_end": 1,
+          "m_chapter": 1,
+          "m_start": 15,
+          "m_end": 15
+        },
+        {
+          "v_chapter": 2,
+          "v_start": 2,
+          "v_end": 24,
+          "m_chapter": 2,
+          "m_start": 1,
+          "m_end": 23
+        }
+      ]
+    },
+    {
+      "osis": "Mal",
+      "description": "Hebrew and Modern Catholic Malachi appends Vulgate chapter 4 (4:1-6) to chapter 3 as 3:19-24.",
+      "segments": [
+        {
+          "v_chapter": 4,
+          "v_start": 1,
+          "v_end": 6,
+          "m_chapter": 3,
+          "m_start": 19,
+          "m_end": 24
+        }
+      ]
+    },
+    {
+      "osis": "Matt",
+      "description": "Douay-Rheims combines Modern Matt 17:14-15 into 17:14, shifting 17:16-27 to 17:15-26.",
+      "segments": [
+        {
+          "v_chapter": 17,
+          "v_start": 14,
+          "v_end": 14,
+          "m_chapter": 17,
+          "m_start": 14,
+          "m_end": 15
+        },
+        {
+          "v_chapter": 17,
+          "v_start": 15,
+          "v_end": 26,
+          "m_chapter": 17,
+          "m_start": 16,
+          "m_end": 27
+        }
+      ]
+    },
+    {
+      "osis": "Mark",
+      "description": "Douay-Rheims combines Mark 4:40-41 and places Modern Mark 9:1 at 8:39, shifting chapter 9 by -1.",
+      "segments": [
+        {
+          "v_chapter": 4,
+          "v_start": 40,
+          "v_end": 40,
+          "m_chapter": 4,
+          "m_start": 40,
+          "m_end": 41
+        },
+        {
+          "v_chapter": 8,
+          "v_start": 39,
+          "v_end": 39,
+          "m_chapter": 9,
+          "m_start": 1,
+          "m_end": 1
+        },
+        {
+          "v_chapter": 9,
+          "v_start": 1,
+          "v_end": 49,
+          "m_chapter": 9,
+          "m_start": 2,
+          "m_end": 50
+        }
+      ]
+    },
+    {
+      "osis": "John",
+      "description": "Douay-Rheims splits Modern John 6:51 into 6:51-52, shifting Modern 6:52-71 to Douay-Rheims 6:53-72 (Modern John 6:53 <-> Vulgate John 6:54).",
+      "segments": [
+        {
+          "v_chapter": 6,
+          "v_start": 51,
+          "v_end": 52,
+          "m_chapter": 6,
+          "m_start": 51,
+          "m_end": 51
+        },
+        {
+          "v_chapter": 6,
+          "v_start": 53,
+          "v_end": 72,
+          "m_chapter": 6,
+          "m_start": 52,
+          "m_end": 71
+        }
+      ]
+    },
+    {
+      "osis": "Acts",
+      "description": "Douay-Rheims combines Modern Acts 7:55-56, 14:6-7, and 19:40-41.",
+      "segments": [
+        {
+          "v_chapter": 7,
+          "v_start": 55,
+          "v_end": 55,
+          "m_chapter": 7,
+          "m_start": 55,
+          "m_end": 56
+        },
+        {
+          "v_chapter": 7,
+          "v_start": 56,
+          "v_end": 59,
+          "m_chapter": 7,
+          "m_start": 57,
+          "m_end": 60
+        },
+        {
+          "v_chapter": 14,
+          "v_start": 6,
+          "v_end": 6,
+          "m_chapter": 14,
+          "m_start": 6,
+          "m_end": 7
+        },
+        {
+          "v_chapter": 14,
+          "v_start": 7,
+          "v_end": 27,
+          "m_chapter": 14,
+          "m_start": 8,
+          "m_end": 28
+        },
+        {
+          "v_chapter": 19,
+          "v_start": 40,
+          "v_end": 40,
+          "m_chapter": 19,
+          "m_start": 40,
+          "m_end": 41
+        }
+      ]
+    },
+    {
+      "osis": "2Cor",
+      "description": "Douay-Rheims combines Modern 2 Cor 13:12-13 into 13:12, shifting Modern 13:14 to Vulgate 13:13.",
+      "segments": [
+        {
+          "v_chapter": 13,
+          "v_start": 12,
+          "v_end": 12,
+          "m_chapter": 13,
+          "m_start": 12,
+          "m_end": 13
+        },
+        {
+          "v_chapter": 13,
+          "v_start": 13,
+          "v_end": 13,
+          "m_chapter": 13,
+          "m_start": 14,
+          "m_end": 14
+        }
+      ]
+    },
+    {
+      "osis": "1Thess",
+      "description": "Douay-Rheims combines Modern 1 Thess 4:11-12 into 4:11, shifting 4:13-18 to 4:12-17.",
+      "segments": [
+        {
+          "v_chapter": 4,
+          "v_start": 11,
+          "v_end": 11,
+          "m_chapter": 4,
+          "m_start": 11,
+          "m_end": 12
+        },
+        {
+          "v_chapter": 4,
+          "v_start": 12,
+          "v_end": 17,
+          "m_chapter": 4,
+          "m_start": 13,
+          "m_end": 18
+        }
+      ]
+    },
+    {
+      "osis": "2Thess",
+      "description": "Douay-Rheims combines Modern 2 Thess 2:10-11 into 2:10, shifting 2:12-17 to 2:11-16.",
+      "segments": [
+        {
+          "v_chapter": 2,
+          "v_start": 10,
+          "v_end": 10,
+          "m_chapter": 2,
+          "m_start": 10,
+          "m_end": 11
+        },
+        {
+          "v_chapter": 2,
+          "v_start": 11,
+          "v_end": 16,
+          "m_chapter": 2,
+          "m_start": 12,
+          "m_end": 17
+        }
+      ]
+    }
+  ]
+}
