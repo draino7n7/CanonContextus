@@ -89,7 +89,7 @@ _QUALIFIER_RE = re.compile(
     re.IGNORECASE,
 )
 _IBID_RE = re.compile(r"(?:ibidem|ibid\.?|ib\.?|id\.?)(?![A-Za-z])", re.IGNORECASE)
-_CHAP_KW_RE = re.compile(r"(?:chap\.?|ch\.?|cap\.?|c\.)(?![A-Za-z])", re.IGNORECASE)
+_CHAP_KW_RE = re.compile(r"(?:chapter|chap\.?|ch\.?|cap\.?|c\.)(?![A-Za-z])", re.IGNORECASE)
 _VERSE_KW_RE = re.compile(r"(?:vers\.?|ver\.?|vv\.?|v\.)(?![A-Za-z])", re.IGNORECASE)
 _PROL_RE = re.compile(
     r"(?:[Pp][Rr][Oo][Ll][Oo][Gg][Uu][Ee]|[Pp][Rr][Oo][Ll]\.?|P(?=\s*[:.,]|\s+\d|$)|p(?=\s*:))"
@@ -147,7 +147,13 @@ _NON_SCRIPTURE_RESET_RE = re.compile(
     r"Basil|Cyprian|Irenaeus|Ignatius|Athanasius)\b|\bOrigen\b|\bTertullian\b|\bEusebius\b)"
 )
 _PROSE_CARRY_ANCHOR_RE = re.compile(
-    r"(?<![A-Za-z0-9])(?:(?:ibidem|ibid\.?|ib\.?)|(?:vers\.?|ver\.?|vv\.?|v\.)\s*\d+)",
+    r"(?<![A-Za-z0-9])(?:(?:ibidem|ibid\.?|ib\.?)|"
+    r"(?:vers\.?|ver\.?|vv\.?|v\.)\s*\d+|"
+    r"(?:chapter|chap\.?|ch\.?|cap\.?)\s*(?:\d+|[IVXLCDM]+\b))",
+    re.IGNORECASE,
+)
+_RELATIVE_CHAPTER_RESET_RE = re.compile(
+    r"\b(?:following|next|preceding|previous)\s+chapter\b",
     re.IGNORECASE,
 )
 
@@ -1830,6 +1836,11 @@ class CitationParser:
                 if kind == "carry":
                     pos = next_pos + 1
                     continue
+
+            if kind == "carry" and _RELATIVE_CHAPTER_RESET_RE.search(gap):
+                ctx.chapter = None
+                pos = next_pos + 1
+                continue
 
             if kind == "carry" and ctx.book is None:
                 pos = next_pos + 1

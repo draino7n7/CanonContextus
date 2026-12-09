@@ -28,6 +28,8 @@ HTTP_LINK_RE = re.compile(r"http://[^\s)\]>\"']+", re.IGNORECASE)
 MD_LINK_UNENCODED_PAREN_RE = re.compile(r"\[[^\]]+\]\((https?://[^)\s]*\([^)]*)\)")
 CANONICAL_NODE_ID_RE = re.compile(r"^([a-z0-9]+(?:-[a-z0-9]+)*):([^\s]+)$")
 HTML_TAG_RE = re.compile(r"<[A-Za-z/][^>]*>")
+USFM_BACKSLASH_RE = re.compile(r"\\[A-Za-z0-9+*_-]+")
+MAX_LINK_FILE_BYTES = 50 * 1024 * 1024
 FORBIDDEN_CPDV_MARKERS = (
     "sacredbible.org/catholic",
     "catholic public domain version",
@@ -95,7 +97,90 @@ def _check_external_copyright_nodes(
             )
 
 
-def validate_work(corpus_dir: Path, entry: Dict[str, Any], errors: List[str]) -> None:
+def _validate_public_domain_chapters(
+    slug: str,
+    payload: Dict[str, Any],
+    file_label: str,
+    errors: List[str],
+    work_nodes: Set[str],
+    pending_citation_checks: List[Tuple[str, str]],
+) -> None:
+    """Validate clean prose, footnotes, and citations inside a chapter-based work JSON file."""
+    chapters = payload.get("chapters")
+    if not isinstance(chapters, dict) or not chapters:
+        errors.append(f"{file_label}: 'chapters' must be a non-empty object")
+        return
+
+    book_id = payload.get("osis") or payload.get("book")
+    for ch_key, ch_map in chapters.items():
+        if not isinstance(ch_key, str) or not isinstance(ch_map, dict) or not ch_map:
+            errors.append(f"{file_label} chapter {ch_key!r}: must be a non-empty verse object")
+            continue
+        if isinstance(book_id, str) and book_id:
+            work_nodes.add(f"{slug}:{book_id}.{ch_key}")
+
+        for v_key, v_obj in ch_map.items():
+            if not isinstance(v_key, str) or not isinstance(v_obj, dict):
+                errors.append(f"{file_label} {ch_key}:{v_key}: verse entry must be an object")
+                continue
+
+            if isinstance(book_id, str) and book_id:
+                work_nodes.add(f"{slug}:{book_id}.{ch_key}.{v_key}")
+
+            v_text = v_obj.get("text")
+            if not isinstance(v_text, str) or not v_text.strip():
+                errors.append(f"{file_label} {ch_key}:{v_key}: missing non-empty 'text'")
+            else:
+                if HTML_TAG_RE.search(v_text):
+                    errors.append(f"{file_label} {ch_key}:{v_key}: 'text' must not contain HTML tags")
+                if USFM_BACKSLASH_RE.search(v_text):
+                    errors.append(f"{file_label} {ch_key}:{v_key}: 'text' must not contain raw USFM markers")
+
+            if "footnotes" in v_obj:
+                fns = v_obj["footnotes"]
+                if not isinstance(fns, list) or not fns:
+                    errors.append(f"{file_label} {ch_key}:{v_key}: 'footnotes' must be omitted if empty or be a non-empty list")
+                else:
+                    for f_idx, fn_text in enumerate(fns):
+                        if not isinstance(fn_text, str) or not fn_text.strip():
+                            errors.append(f"{file_label} {ch_key}:{v_key}.footnotes[{f_idx}]: must be a non-empty string")
+                        elif HTML_TAG_RE.search(fn_text):
+                            errors.append(f"{file_label} {ch_key}:{v_key}.footnotes[{f_idx}]: must not contain HTML tags")
+
+            if "citations" in v_obj:
+                cits = v_obj["citations"]
+                if not isinstance(cits, list) or not cits:
+                    errors.append(f"{file_label} {ch_key}:{v_key}: 'citations' must be omitted if empty or be a non-empty list")
+                else:
+                    for c_idx, cit in enumerate(cits):
+                        if not isinstance(cit, dict):
+                            errors.append(f"{file_label} {ch_key}:{v_key}.citations[{c_idx}]: must be an object")
+                            continue
+                        tgt = cit.get("target")
+                        if not isinstance(tgt, str) or not CANONICAL_NODE_ID_RE.match(tgt):
+                            errors.append(f"{file_label} {ch_key}:{v_key}.citations[{c_idx}]: invalid 'target' {tgt!r}")
+                        else:
+                            pending_citation_checks.append((f"{file_label} {ch_key}:{v_key}.citations[{c_idx}]", tgt))
+                        tgts = cit.get("targets")
+                        if tgts is not None:
+                            if not isinstance(tgts, list) or not tgts:
+                                errors.append(f"{file_label} {ch_key}:{v_key}.citations[{c_idx}]: 'targets' must be a non-empty list")
+                            else:
+                                for sub_t in tgts:
+                                    if not isinstance(sub_t, str) or not CANONICAL_NODE_ID_RE.match(sub_t):
+                                        errors.append(f"{file_label} {ch_key}:{v_key}.citations[{c_idx}]: invalid target in 'targets': {sub_t!r}")
+                                    else:
+                                        pending_citation_checks.append((f"{file_label} {ch_key}:{v_key}.citations[{c_idx}]", sub_t))
+
+
+def validate_work(
+    corpus_dir: Path,
+    entry: Dict[str, Any],
+    errors: List[str],
+    books_by_osis: Optional[Dict[str, Dict[str, Any]]] = None,
+    known_nodes: Optional[Dict[str, Set[str]]] = None,
+    pending_citation_checks: Optional[List[Tuple[str, str]]] = None,
+) -> None:
     """Validate a single registered work's manifest and data files."""
     slug = entry.get("work", "")
     work_title = entry.get("work_title", "")
@@ -177,6 +262,39 @@ def validate_work(corpus_dir: Path, entry: Dict[str, Any], errors: List[str]) ->
                 errors.append(f"{file_label}: 'nodes' must be a list")
             else:
                 _check_external_copyright_nodes(nodes, file_label, errors)
+                if known_nodes is not None:
+                    bucket = known_nodes.setdefault(slug, set())
+                    for node in nodes:
+                        if isinstance(node, dict) and isinstance(node.get("id"), str):
+                            bucket.add(node["id"])
+        elif text_status == "public_domain" and "chapters" in payload:
+            bucket = known_nodes.setdefault(slug, set()) if known_nodes is not None else set()
+            checks = pending_citation_checks if pending_citation_checks is not None else []
+            _validate_public_domain_chapters(
+                slug=slug,
+                payload=payload,
+                file_label=file_label,
+                errors=errors,
+                work_nodes=bucket,
+                pending_citation_checks=checks,
+            )
+            if (
+                slug == "douay-rheims"
+                and books_by_osis
+                and len(files) == 73
+                and isinstance(payload.get("osis"), str)
+                and payload["osis"] in books_by_osis
+            ):
+                bmeta = books_by_osis[payload["osis"]]
+                chapters_obj = payload.get("chapters", {})
+                if isinstance(chapters_obj, dict):
+                    for ch_str, exp_cnt in bmeta.get("vulgate_chapter_verses", {}).items():
+                        got_ch = chapters_obj.get(ch_str)
+                        if not isinstance(got_ch, dict) or len(got_ch) != exp_cnt:
+                            errors.append(
+                                f"{file_label} chapter {ch_str}: expected {exp_cnt} verses per books.json, "
+                                f"found {len(got_ch) if isinstance(got_ch, dict) else 'missing'}"
+                            )
 
 
 def _validate_non_empty_str_list(value: Any, label: str, errors: List[str], allow_empty: bool = False) -> None:
@@ -542,13 +660,21 @@ def validate_versification_map(
         )
 
 
-def validate_links_dir(links_dir: Path, errors: List[str]) -> None:
+def validate_links_dir(
+    links_dir: Path,
+    errors: List[str],
+    known_nodes: Optional[Dict[str, Set[str]]] = None,
+) -> None:
     """Validate standalone JSON link sets under corpus/links/ when present."""
     if not links_dir.exists():
         return
 
     for link_path in sorted(links_dir.glob("*.json")):
         file_label = f"links/{link_path.name}"
+        if link_path.stat().st_size >= MAX_LINK_FILE_BYTES:
+            errors.append(
+                f"{file_label}: file size {link_path.stat().st_size} bytes exceeds {MAX_LINK_FILE_BYTES} byte limit"
+            )
         try:
             raw = link_path.read_text(encoding="utf-8")
             _check_forbidden_source_markers(raw, file_label, errors)
@@ -569,6 +695,10 @@ def validate_links_dir(links_dir: Path, errors: List[str]) -> None:
         title = payload.get("title") or payload.get("link_set")
         if not isinstance(title, str) or not title.strip():
             errors.append(f"{file_label}: missing non-empty 'title' or 'link_set' identifier")
+
+        prov_url = payload.get("provenance_url")
+        if prov_url is not None and (not isinstance(prov_url, str) or not prov_url.startswith("https://")):
+            errors.append(f"{file_label}: 'provenance_url' must start with https://")
 
         for forbidden_top in ("text", "body", "chapters"):
             if forbidden_top in payload:
@@ -599,6 +729,10 @@ def validate_links_dir(links_dir: Path, errors: List[str]) -> None:
                 if not match or len(match.group(1)) < MIN_WORK_SLUG_LEN:
                     errors.append(
                         f"{file_label}.links[{idx}]: invalid canonical node ID {val!r} for '{endpoint}'"
+                    )
+                elif known_nodes and match.group(1) in known_nodes and val not in known_nodes[match.group(1)]:
+                    errors.append(
+                        f"{file_label}.links[{idx}]: '{endpoint}' node {val!r} does not exist in work '{match.group(1)}'"
                     )
 
             rel = edge.get("relationship", edge.get("type"))
@@ -647,6 +781,17 @@ def verify_corpus(repo_root: Path, require_versification: bool = False) -> List[
         errors.append("catalog.json: 'works' must be a list")
         return errors
 
+    books_by_osis: Dict[str, Dict[str, Any]] = {}
+    versification_dir = corpus_dir / "versification"
+    if versification_dir.exists() or require_versification:
+        if not versification_dir.exists():
+            errors.append(f"Missing versification directory: {versification_dir}")
+        else:
+            books_by_osis = validate_versification_books(versification_dir / "books.json", errors)
+            validate_versification_map(versification_dir / "vulgate_modern_map.json", books_by_osis, errors)
+
+    known_nodes: Dict[str, Set[str]] = {}
+    pending_citation_checks: List[Tuple[str, str]] = []
     seen_slugs: Set[str] = set()
     for entry in works:
         if not isinstance(entry, dict):
@@ -658,17 +803,21 @@ def verify_corpus(repo_root: Path, require_versification: bool = False) -> List[
             continue
         if isinstance(slug, str) and slug:
             seen_slugs.add(slug)
-        validate_work(corpus_dir, entry, errors)
+        validate_work(
+            corpus_dir,
+            entry,
+            errors,
+            books_by_osis=books_by_osis,
+            known_nodes=known_nodes,
+            pending_citation_checks=pending_citation_checks,
+        )
 
-    versification_dir = corpus_dir / "versification"
-    if versification_dir.exists() or require_versification:
-        if not versification_dir.exists():
-            errors.append(f"Missing versification directory: {versification_dir}")
-        else:
-            books_by_osis = validate_versification_books(versification_dir / "books.json", errors)
-            validate_versification_map(versification_dir / "vulgate_modern_map.json", books_by_osis, errors)
+    for loc_label, target_id in pending_citation_checks:
+        t_match = CANONICAL_NODE_ID_RE.match(target_id)
+        if t_match and t_match.group(1) in known_nodes and target_id not in known_nodes[t_match.group(1)]:
+            errors.append(f"{loc_label}: target node {target_id!r} does not exist in work '{t_match.group(1)}'")
 
-    validate_links_dir(corpus_dir / "links", errors)
+    validate_links_dir(corpus_dir / "links", errors, known_nodes=known_nodes)
     validate_references_doc(references_path, seen_slugs, errors)
     return errors
 

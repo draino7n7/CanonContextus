@@ -365,6 +365,19 @@ class CitationParserTests(unittest.TestCase):
         trap_hits_mod = self.parser.extract_citations(traps, scheme="modern")
         self.assertEqual([c.target for c in trap_hits_mod], ["douay-rheims:1John.4.8"])
 
+        # Contextual chapter + verse carry-overs inside Challoner-style footnotes
+        gen_book = self.parser.catalog.get_book("Gen")
+        fn_ctx = cit.CitationContext(scheme="vulgate", book=gen_book, chapter=42)
+        fn_hits = self.parser.extract_citations(
+            "As above, chapter 37. ver. 35; see also chap. 9, 7, and in the following chapter, ver. 5.",
+            scheme="vulgate",
+            context=fn_ctx,
+        )
+        self.assertEqual(
+            [c.target for c in fn_hits],
+            ["douay-rheims:Gen.37.35", "douay-rheims:Gen.9.7"],
+        )
+
     def test_serialization_superscriptions_canonical_ids_and_errors(self) -> None:
         # Psalm superscription flag
         sup = self.parser.parse_citation("Ps. l. 1", scheme="vulgate")

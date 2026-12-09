@@ -319,6 +319,87 @@ class VerifyCorpusTests(unittest.TestCase):
         errors = verify_corpus(root)
         self.assertTrue(any("Prohibited source marker" in err for err in errors))
 
+    def test_rejects_broken_link_targets_and_raw_markup_in_public_domain_work(self) -> None:
+        root = self._create_temp_repo()
+        pd_dir = root / "corpus" / "works" / "douay-rheims"
+        pd_dir.mkdir(parents=True)
+        links_dir = root / "corpus" / "links"
+        links_dir.mkdir(parents=True)
+
+        catalog_path = root / "corpus" / "catalog.json"
+        catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+        catalog["works"] = [
+            {
+                "work": "douay-rheims",
+                "work_title": "Douay-Rheims Catholic Bible (1899)",
+                "text_status": "public_domain",
+            }
+        ]
+        catalog_path.write_text(json.dumps(catalog, indent=2), encoding="utf-8")
+        (pd_dir / "manifest.json").write_text(
+            json.dumps(
+                {
+                    "work": "douay-rheims",
+                    "work_title": "Douay-Rheims Catholic Bible (1899)",
+                    "text_status": "public_domain",
+                    "files": ["NT-04_John.json"],
+                },
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+        (pd_dir / "NT-04_John.json").write_text(
+            json.dumps(
+                {
+                    "work": "douay-rheims",
+                    "work_title": "Douay-Rheims Catholic Bible (1899)",
+                    "osis": "John",
+                    "chapters": {
+                        "6": {
+                            "54": {
+                                "text": "<p>Raw HTML</p> \\v 54 marker",
+                                "footnotes": [],
+                                "citations": [
+                                    {"target": "douay-rheims:John.6.999"}
+                                ],
+                            }
+                        }
+                    },
+                },
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+        (links_dir / "broken.json").write_text(
+            json.dumps(
+                {
+                    "schema_version": "1.0.0",
+                    "title": "Broken Edge Test",
+                    "provenance_url": "http://insecure.example.com",
+                    "links": [
+                        {
+                            "source": "douay-rheims:John.6.54",
+                            "target": "douay-rheims:John.99.99",
+                        }
+                    ],
+                },
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+        (root / "documents" / "references.md").write_text(
+            "# Ledger\n- `douay-rheims`: [eBible](https://ebible.org/find/details.php?id=engDRA)\n",
+            encoding="utf-8",
+        )
+
+        errors = verify_corpus(root)
+        self.assertTrue(any("must not contain HTML tags" in err for err in errors))
+        self.assertTrue(any("must not contain raw USFM markers" in err for err in errors))
+        self.assertTrue(any("'footnotes' must be omitted if empty" in err for err in errors))
+        self.assertTrue(any("douay-rheims:John.6.999" in err and "does not exist" in err for err in errors))
+        self.assertTrue(any("'provenance_url' must start with https://" in err for err in errors))
+        self.assertTrue(any("douay-rheims:John.99.99" in err and "does not exist" in err for err in errors))
+
 
 if __name__ == "__main__":
     unittest.main()
