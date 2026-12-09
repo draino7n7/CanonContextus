@@ -12,14 +12,14 @@ This document lists manual verification checklists for **Canon Contextus** acros
    ```powershell
    python pipeline/verify_corpus.py
    ```
-3. **Expected Result:** Script exits with code `0` and prints `ALL CORPUS VERIFICATION CHECKS PASSED (1 registered work(s)).`, validating `corpus/catalog.json`, `corpus/works/douay-rheims/` (73 books, clean UTF-8 prose, Challoner footnotes, and citation targets), `corpus/versification/books.json` (73 books: 46 OT + 27 NT), `corpus/versification/vulgate_modern_map.json` (150 Psalms + `book_rules`), the 6 standalone `corpus/links/scripture_cross_references_*.json` files (376,242 verified edges under 50 MB each), and `documents/references.md`.
+3. **Expected Result:** Script exits with code `0` and prints `ALL CORPUS VERIFICATION CHECKS PASSED (2 registered work(s)).`, validating `corpus/catalog.json`, `corpus/works/douay-rheims/` (73 books, clean UTF-8 prose, Challoner footnotes, and citation targets), `corpus/works/baltimore-catechism/` (38 section files, 1,423 canonical nodes, clean UTF-8 prose/notes, and resolved `douay-rheims` citations), `corpus/versification/books.json` (73 books: 46 OT + 27 NT), `corpus/versification/vulgate_modern_map.json` (150 Psalms + `book_rules`), the 6 standalone `corpus/links/scripture_cross_references_*.json` files (376,242 verified edges under 50 MB each), and `documents/references.md`.
 
 ### MT-PIPE-02: Python Unit Test Discovery
 1. From the repository root, run:
    ```powershell
    python -m unittest discover -s pipeline -p "test_*.py" -v
    ```
-2. **Expected Result:** All 35 test cases across `test_verify_corpus.py`, `test_versification.py`, `test_citations.py`, and `test_douay_rheims.py` report `ok` with `0` failures and exit code `0`, confirming that cryptic short work codes are rejected, `external_copyrighted` nodes cannot store `"text"`, `documents/references.md` enforces `https://` URL hygiene, malformed versification/link schemas and broken targets/raw markup are rejected, all 73-book lookups and Vulgate/Modern conversions round-trip accurately, the citation parser handles Roman numerals, carry-overs, sub-verses, English chapter-boundary fallbacks, prose false-positive avoidance, and CLI entry points, and the `douay-rheims` corpus plus TSK cross-references pass integrity checks.
+2. **Expected Result:** All 44 test cases across `test_verify_corpus.py`, `test_versification.py`, `test_citations.py`, `test_douay_rheims.py`, and `test_baltimore_catechism.py` report `ok` with `0` failures and exit code `0`, confirming that cryptic short work codes are rejected, `external_copyrighted` nodes cannot store `"text"`, public-domain node works validate canonical IDs and citations, `documents/references.md` enforces `https://` URL hygiene, malformed versification/link schemas and broken targets/raw markup are rejected, all 73-book lookups and Vulgate/Modern conversions round-trip accurately, the citation parser handles Roman numerals, carry-overs, sub-verses, English chapter-boundary fallbacks, prose false-positive avoidance (including `"Sir, I..."` dialogue), and CLI entry points, and both `douay-rheims` (plus TSK cross-references) and `baltimore-catechism` pass integrity checks.
 
 ### MT-PIPE-03: Versification CLI Resolution & Dual-Label Checks
 1. From the repository root, run the following CLI commands:
@@ -60,6 +60,22 @@ This document lists manual verification checklists for **Canon Contextus** acros
    - `OT-21_Psalms.json` chapter `"22"` verse `"1"` uses Vulgate numbering (`"The Lord ruleth me: and I shall want nothing."`), `OT-26_Sirach.json` and `OT-29_Lamentations.json` include `"P"` prologue entries, and `NT-04_John.json` chapter `"6"` verse `"54"` includes Bishop Challoner's footnote and parsed `"citations"` pointing to `douay-rheims:John.6.52`, `douay-rheims:John.6.58`, and `douay-rheims:John.6.59`.
    - Each `corpus/links/scripture_cross_references_*.json` file is well below 50 MB (6.83 MB to 11.22 MB), includes `provenance_url` (`https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=TSK`) and `edge_count`, and totals 376,242 verified edges.
    - Re-running `ingest_douay_rheims.py` with cached sources writes identical deterministic UTF-8 JSON with no unintended diffs.
+
+### MT-PIPE-06: Baltimore Catechism No. 3 Corpus, Pre-1931 Restoration & Citations
+1. Inspect `corpus/works/baltimore-catechism/manifest.json` and spot-check:
+   - `00_Prayers.json` (`baltimore-catechism:P.1` through `P.11`, `L0.Intro`, and `L0.Q1` through `L0.Q125`).
+   - `23_On-the-Ends-for-which-the-Holy-Eucharist-was-Instituted.json` (`baltimore-catechism:L23.Q905`) and `35_On-the-First-and-Second-Commandments-of-the-Church.json` (`baltimore-catechism:L35.Q1338`) for pre-1931 Benziger Brothers Eucharistic fast and Lenten discipline wording.
+   - `37_On-the-Last-Judgment-and-the-Resurrection-Hell-Purgatory-and-Heaven.json` (`baltimore-catechism:L37.Q1397`) for Scripture citation resolution.
+2. *(Optional, if local `.cache/` archives `pg14553.txt` and `pg14554.txt` are present or network download is intended)* Run:
+   ```powershell
+   python pipeline/ingest_baltimore_catechism.py --skip-download
+   ```
+   Then run `git status --short` to confirm deterministic serialization produces zero diff on `corpus/`.
+3. **Expected Result:**
+   - `manifest.json` lists `section_count: 38`, `lesson_count: 37`, `prayer_count: 11`, `intro_count: 12`, `question_count: 1400`, `council_question_count: 421`, `node_count: 1423`, `note_count: 642`, and `citation_count: 90`.
+   - `L23.Q905` reflects pre-1931 midnight Eucharistic fast discipline (`"abstaining from midnight from everything which is taken as food or drink"`) and `L35.Q1338` reflects pre-1931 two-ounce/eight-ounce Lenten fast wording, with zero `{T.N.: ...}` or post-1930 `[In 1966 ...]` artifacts.
+   - `L37.Q1397` includes parsed `"citations"` pointing to `"target": "douay-rheims:1Cor.2.9"`.
+   - Re-running `ingest_baltimore_catechism.py` with cached sources writes identical deterministic UTF-8 JSON with no unintended diffs.
 
 ---
 
