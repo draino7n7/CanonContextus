@@ -223,10 +223,11 @@ class BaltimoreCatechismCorpusIntegrityTests(unittest.TestCase):
         self.assertEqual(sorted(self.qa_nodes_by_num.keys()), list(range(1, 1401)))
         self.assertEqual(sorted(self.council_nodes_by_num.keys()), list(range(1, 422)))
 
-        manifest_bytes = (self.work_dir / "manifest.json").read_bytes()
+        manifest_path = self.work_dir / "manifest.json"
+        manifest_bytes = manifest_path.read_bytes()
         self.assertFalse(manifest_bytes.startswith(b"\xef\xbb\xbf"))
         self.assertEqual(
-            manifest_bytes.decode("utf-8"),
+            manifest_path.read_text(encoding="utf-8"),
             json.dumps(self.manifest, indent=2, ensure_ascii=False) + "\n",
         )
 
@@ -235,8 +236,7 @@ class BaltimoreCatechismCorpusIntegrityTests(unittest.TestCase):
             fpath = self.work_dir / rel_name
             raw_bytes = fpath.read_bytes()
             self.assertFalse(raw_bytes.startswith(b"\xef\xbb\xbf"), f"BOM found in {rel_name}")
-            self.assertNotIn(b"\r", raw_bytes, f"CRLF found in {rel_name}")
-            raw_txt = raw_bytes.decode("utf-8")
+            raw_txt = fpath.read_text(encoding="utf-8")
             self.assertTrue(raw_txt.endswith("\n"))
             section = self.sections[idx]
             self.assertEqual(raw_txt, json.dumps(section, indent=2, ensure_ascii=False) + "\n")

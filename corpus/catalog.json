@@ -22,6 +22,17 @@
       "lesson_count": 37,
       "question_count": 1400,
       "manifest": "works/baltimore-catechism/manifest.json"
+    },
+    {
+      "work": "catechism-of-trent",
+      "work_title": "Catechism of the Council of Trent (1923)",
+      "text_status": "public_domain",
+      "language": "en",
+      "citation_scheme": "vulgate",
+      "division_count": 5,
+      "chapter_count": 42,
+      "node_count": 2143,
+      "manifest": "works/catechism-of-trent/manifest.json"
     }
   ]
 }

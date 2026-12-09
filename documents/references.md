@@ -35,7 +35,18 @@ This document serves as the authoritative provenance and copyright verification 
   - Fr. Thomas L. Kinkead's 1891 study explanations and Scripture references: [Project Gutenberg eBook #14554](https://www.gutenberg.org/ebooks/14554) and [Plain-Text Edition](https://www.gutenberg.org/cache/epub/14554/pg14554.txt) (Public Domain).
   - Pre-1931 Benziger Brothers print verification scans used to strip post-1930 reprint notes and restore authentic pre-1931 Eucharistic fast (`Q. 901`, `Q. 905`, `Q. 906`, `Q. 907`, Council `Q. 254`) and Lenten discipline (`Q. 1338`, `Q. 1339`, `Q. 1341`, `Q. 1344`, Council `Q. 393`) wording: [Internet Archive: Baltimore Catechism No. 3 (Kinkead, 1921)](https://archive.org/details/baltimore-catechism-no.-3-kinkead-1921) and [Internet Archive: An Explanation of the Baltimore Catechism (Kinkead, 1891)](https://archive.org/details/explanationofbal00kinkiala).
 
-### C. Standalone Cross-Reference Datasets (`corpus/links/`)
+### C. Catechism of the Council of Trent (1923 Translation)
+- **Work Slug:** `catechism-of-trent`
+- **Work Title:** `Catechism of the Council of Trent (1923)`
+- **Files:** `corpus/works/catechism-of-trent/manifest.json`, `00_Introductory.json` through `04_Part-4_Prayer.json`
+- **Text Status:** `public_domain` (1923 First Edition pre-1931 U.S. copyright domain, unrestricted scan).
+- **Print Edition & Translators:** *Catechism of the Council of Trent for Parish Priests*, issued by Order of Pope Pius V, translated into English with notes by John A. McHugh, O.P., and Charles J. Callan, O.P., published by Joseph F. Wagner, Inc., New York (B. Herder, London), copyright 1923. Notice: later 1934 Second Revised Editions (`Copyright, 1934`) and 1999 third-party web transcriptions were explicitly excluded in favor of this 1923 First Edition.
+- **Ecclesiastical Approval (*Imprimatur*):** Patrick Cardinal Hayes, Archbishop of New York, January 3, 1923 (*Nihil Obstat*: Arthur J. Scanlan, S.T.D.; *Imprimi Potest*: F. Raymond Meagher, O.P., S.T.Lr., LL.D., December 23, 1922).
+- **Primary Digital Sources:**
+  - [Internet Archive: Catechism of the Council of Trent for Parish Priests, 1923 First Edition](https://archive.org/details/catechismofcounc0000jose) (unrestricted pre-1931 digitized scan of the 1923 Joseph F. Wagner first edition).
+  - [Internet Archive hOCR Layer (`catechismofcounc0000jose_chocr.html.gz`)](https://archive.org/download/catechismofcounc0000jose/catechismofcounc0000jose_chocr.html.gz) and [Page Number Metadata (`catechismofcounc0000jose_page_numbers.json`)](https://archive.org/download/catechismofcounc0000jose/catechismofcounc0000jose_page_numbers.json).
+
+### D. Standalone Cross-Reference Datasets (`corpus/links/`)
 - **Link Sets:** `corpus/links/scripture_cross_references_01_pentateuch.json` through `corpus/links/scripture_cross_references_06_epistles_apocalypse.json`
 - **Text Status:** `public_domain` (zero prose stored; canonical `douay-rheims:<OSIS>.<Chapter>.<Verse>` edges and range labels only).
 - **Source Compilation:** *The Treasury of Scripture Knowledge* (compiled by John Canne, John Brown, Benjamin Blayney, Thomas Scott, et al., c. 1880; 376,242 cross-reference edges across 66 protocanonical books mapped to 1899 Douay-Rheims Vulgate coordinates via `pipeline/versification.py`).
@@ -47,17 +58,9 @@ This document serves as the authoritative provenance and copyright verification 
 
 ## 3. Planned Wave 1 Works (Target Source Dossiers)
 
-*(Remaining Wave 1 works queued for ingestion below. `douay-rheims` and `baltimore-catechism` have been promoted to Section 2 above.)*
+*(Remaining Wave 1 work queued for ingestion below. `douay-rheims`, `baltimore-catechism`, and `catechism-of-trent` have been promoted to Section 2 above.)*
 
-### A. Catechism of the Council of Trent (1923 Translation)
-- **Target Work Slug:** `catechism-of-trent`
-- **Target Work Title:** `Catechism of the Council of Trent (1923)`
-- **Text Status:** `public_domain`
-- **Print Edition & Translators:** *Catechism of the Council of Trent for Parish Priests*, translated into English with notes by John A. McHugh, O.P., and Charles J. Callan, O.P., published by Joseph F. Wagner, Inc., New York, 1923.
-- **Ecclesiastical Approval (*Imprimatur*):** Patrick Cardinal Hayes, Archbishop of New York, 1923 (*Nihil Obstat*: Arthur J. Scanlan, S.T.D.).
-- **Primary Archival Verification:** Pre-1931 print scans verified via [Internet Archive](https://archive.org/details/catechismofcounc00cath) and [Wikisource](https://en.wikisource.org/wiki/Main_Page).
-
-### B. Catechism of the Catholic Church (1992 Factual Citation Index)
+### A. Catechism of the Catholic Church (1992 Factual Citation Index)
 - **Target Work Slug:** `catechism-ccc`
 - **Target Work Title:** `Catechism of the Catholic Church (1992 Citation Index)`
 - **Text Status:** `external_copyrighted` (zero prose stored in repository; factual paragraph numbers `1` to `2865`, structural headings, citation graph, and official deep links only).

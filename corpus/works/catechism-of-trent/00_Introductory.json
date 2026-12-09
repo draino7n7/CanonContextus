@@ -1,0 +1,871 @@
+{
+  "schema_version": "1.0.0",
+  "work": "catechism-of-trent",
+  "work_title": "Catechism of the Council of Trent (1923)",
+  "text_status": "public_domain",
+  "part": 0,
+  "part_title": "Introductory",
+  "chapter_index": [
+    {
+      "chapter": 1,
+      "chapter_title": "Introductory"
+    }
+  ],
+  "node_count": 24,
+  "nodes": [
+    {
+      "id": "catechism-of-trent:0.1.1",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 1,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "The Necessity of Religious Instruction",
+      "breadcrumb": "Introductory > Introductory > The Necessity of Religious Instruction",
+      "text": "Such is the nature of the human mind and intellect that, although by means of diligent and laborious inquiry it has of itself investigated and discovered many other things pertaining to a knowledge of divine truths; yet guided by its natural lights it never could have known or perceived most of those things by which is attained eternal salvation, the principal end of man's creation and formation to the image and likeness of God."
+    },
+    {
+      "id": "catechism-of-trent:0.1.2",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 2,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "The Necessity of Religious Instruction",
+      "breadcrumb": "Introductory > Introductory > The Necessity of Religious Instruction",
+      "text": "It is true that the invisible things of God from the creation of the world are, as the Apostle teaches, clearly seen, being understood by the things that are made: his eternal power also, and divinity But the mystery which hath been hidden from ages and generations so far transcends the reach of man's understanding, that were it not made manifest by God to His Saints, to whom He willed to make known by the gift of faith, the riches of the glory of this mystery among the Gentiles, which is Christ, man could by no effort attain to such wisdom.",
+      "footnotes": [
+        "2 Rom. i. 20.",
+        "2 Coloss. i. 26, 27.",
+        "On the necessity of revelation see St. Thomas, Summa Theol. i. i. 1,"
+      ],
+      "citations": [
+        {
+          "raw": "Rom. i. 20",
+          "label": "Romans 1:20",
+          "scheme": "vulgate",
+          "osis": "Rom",
+          "chapter": 1,
+          "verse": 20,
+          "target": "douay-rheims:Rom.1.20",
+          "targets": [
+            "douay-rheims:Rom.1.20"
+          ]
+        },
+        {
+          "raw": "Coloss. i. 26",
+          "label": "Colossians 1:26",
+          "scheme": "vulgate",
+          "osis": "Col",
+          "chapter": 1,
+          "verse": 26,
+          "target": "douay-rheims:Col.1.26",
+          "targets": [
+            "douay-rheims:Col.1.26"
+          ]
+        },
+        {
+          "raw": "27",
+          "label": "Colossians 1:27",
+          "scheme": "vulgate",
+          "osis": "Col",
+          "chapter": 1,
+          "verse": 27,
+          "target": "douay-rheims:Col.1.27",
+          "targets": [
+            "douay-rheims:Col.1.27"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catechism-of-trent:0.1.3",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 3,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "The Necessity of Religious Instruction",
+      "breadcrumb": "Introductory > Introductory > The Necessity of Religious Instruction",
+      "text": "But, as faith cometh by hearing, it is clear how necessary at all times for the attainment of eternal salvation has been the labor and faithful ministry of an authorized teacher; for it is written, how shall they hear, without a preacher? And how shall they preach unless they be sent?",
+      "footnotes": [
+        "Rom. x. 17. 2 Pet. i. 17.",
+        "Rom. x. 14, 15."
+      ],
+      "citations": [
+        {
+          "raw": "Rom. x. 17",
+          "label": "Romans 10:17",
+          "scheme": "vulgate",
+          "osis": "Rom",
+          "chapter": 10,
+          "verse": 17,
+          "target": "douay-rheims:Rom.10.17",
+          "targets": [
+            "douay-rheims:Rom.10.17"
+          ]
+        },
+        {
+          "raw": "2 Pet. i. 17",
+          "label": "2 Peter 1:17",
+          "scheme": "vulgate",
+          "osis": "2Pet",
+          "chapter": 1,
+          "verse": 17,
+          "target": "douay-rheims:2Pet.1.17",
+          "targets": [
+            "douay-rheims:2Pet.1.17"
+          ]
+        },
+        {
+          "raw": "Rom. x. 14",
+          "label": "Romans 10:14",
+          "scheme": "vulgate",
+          "osis": "Rom",
+          "chapter": 10,
+          "verse": 14,
+          "target": "douay-rheims:Rom.10.14",
+          "targets": [
+            "douay-rheims:Rom.10.14"
+          ]
+        },
+        {
+          "raw": "15",
+          "label": "Romans 10:15",
+          "scheme": "vulgate",
+          "osis": "Rom",
+          "chapter": 10,
+          "verse": 15,
+          "target": "douay-rheims:Rom.10.15",
+          "targets": [
+            "douay-rheims:Rom.10.15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catechism-of-trent:0.1.4",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 4,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "The Necessity of Religious Instruction",
+      "breadcrumb": "Introductory > Introductory > The Necessity of Religious Instruction",
+      "text": "And, indeed, never, from the very creation of the world, has God, most merciful and benignant, been wanting to His own; but at sundry times and in divers manners spoke to the fathers by the prophets, and pointed out to them in a manner suited to the times and circumstances, a sure and direct path to the happiness of heaven. But, as He had foretold that He would give a teacher of justice to be the light of the Gentiles, that His salvation might reach even to the ends of the earth, in these last days he hath spoken to us by his Son,\" whom also by a voice from heaven, from the excellent glory, He has commanded all to hear and to obey. Furthermore, the Son gave some to be apostles, and some prophets, and others pastors and teachers, to announce the word of life; that we might not be carried about like children tossed to and fro 'with every wind of doctrine, but holding fast to the firm foundation of the faith, we might be built together into an habitation of God in the Spirit.",
+      "footnotes": [
+        "Eph. iv. 11, 14.",
+        "Heb. i. 1. Eph. ii. 22 4",
+        "Isa. xlix. 6. Luke x. 16.",
+        "Heb. i. 2. \"Matt. xxviii. 20."
+      ],
+      "citations": [
+        {
+          "raw": "Eph. iv. 11",
+          "label": "Ephesians 4:11",
+          "scheme": "vulgate",
+          "osis": "Eph",
+          "chapter": 4,
+          "verse": 11,
+          "target": "douay-rheims:Eph.4.11",
+          "targets": [
+            "douay-rheims:Eph.4.11"
+          ]
+        },
+        {
+          "raw": "14",
+          "label": "Ephesians 4:14",
+          "scheme": "vulgate",
+          "osis": "Eph",
+          "chapter": 4,
+          "verse": 14,
+          "target": "douay-rheims:Eph.4.14",
+          "targets": [
+            "douay-rheims:Eph.4.14"
+          ]
+        },
+        {
+          "raw": "Heb. i. 1",
+          "label": "Hebrews 1:1",
+          "scheme": "vulgate",
+          "osis": "Heb",
+          "chapter": 1,
+          "verse": 1,
+          "target": "douay-rheims:Heb.1.1",
+          "targets": [
+            "douay-rheims:Heb.1.1"
+          ]
+        },
+        {
+          "raw": "Eph. ii. 22",
+          "label": "Ephesians 2:22",
+          "scheme": "vulgate",
+          "osis": "Eph",
+          "chapter": 2,
+          "verse": 22,
+          "target": "douay-rheims:Eph.2.22",
+          "targets": [
+            "douay-rheims:Eph.2.22"
+          ]
+        },
+        {
+          "raw": "Isa. xlix. 6",
+          "label": "Isaias 49:6",
+          "scheme": "vulgate",
+          "osis": "Isa",
+          "chapter": 49,
+          "verse": 6,
+          "target": "douay-rheims:Isa.49.6",
+          "targets": [
+            "douay-rheims:Isa.49.6"
+          ]
+        },
+        {
+          "raw": "Luke x. 16",
+          "label": "Luke 10:16",
+          "scheme": "vulgate",
+          "osis": "Luke",
+          "chapter": 10,
+          "verse": 16,
+          "target": "douay-rheims:Luke.10.16",
+          "targets": [
+            "douay-rheims:Luke.10.16"
+          ]
+        },
+        {
+          "raw": "Heb. i. 2",
+          "label": "Hebrews 1:2",
+          "scheme": "vulgate",
+          "osis": "Heb",
+          "chapter": 1,
+          "verse": 2,
+          "target": "douay-rheims:Heb.1.2",
+          "targets": [
+            "douay-rheims:Heb.1.2"
+          ]
+        },
+        {
+          "raw": "Matt. xxviii. 20",
+          "label": "Matthew 28:20",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 28,
+          "verse": 20,
+          "target": "douay-rheims:Matt.28.20",
+          "targets": [
+            "douay-rheims:Matt.28.20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catechism-of-trent:0.1.5",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 5,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "The Necessity of Religious Instruction",
+      "breadcrumb": "Introductory > Introductory > The Necessity of Religious Instruction",
+      "text": "Lest any should receive the Word of God from the ministers of the Church, not as the word of Christ, which it really is, but as the word of man, the same Saviour has ordained that their ministry should be invested with so great authority that He says to them: He that heareth you, heareth me; and he that despiseth you despiseth met These words He spoke not only of those to whom His words were addressed, but likewise of all who, by legitimate succession, should discharge the ministry of the word, promising to be with them all days even to the consummation of the world.'"
+    },
+    {
+      "id": "catechism-of-trent:0.1.6",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 6,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "Need of an Authoritative Catholic Catechism",
+      "breadcrumb": "Introductory > Introductory > Need of an Authoritative Catholic Catechism",
+      "text": "But while the preaching of the divine Word should never be interrupted in the Church, surely in these, our days, it becomes necessary to labor with more than ordinary zeal and piety to nourish and strengthen the faithful with sound and wholesome doctrine, as with the food of life? For false prophets have gone forth into the world to corrupt the minds of the faithful with various and strange doctrines, of whom the Lord. has said: J did not send prophets, yet they ran; I spoke not to them, yet they prophesied.",
+      "footnotes": [
+        "JounMavin tT. % Jerem. xxiii. 21.",
+        "4 Heb. xiii. 9.",
+        "Matt. xvi. 18."
+      ],
+      "citations": [
+        {
+          "raw": "Jerem. xxiii. 21",
+          "label": "Jeremias 23:21",
+          "scheme": "vulgate",
+          "osis": "Jer",
+          "chapter": 23,
+          "verse": 21,
+          "target": "douay-rheims:Jer.23.21",
+          "targets": [
+            "douay-rheims:Jer.23.21"
+          ]
+        },
+        {
+          "raw": "Heb. xiii. 9",
+          "label": "Hebrews 13:9",
+          "scheme": "vulgate",
+          "osis": "Heb",
+          "chapter": 13,
+          "verse": 9,
+          "target": "douay-rheims:Heb.13.9",
+          "targets": [
+            "douay-rheims:Heb.13.9"
+          ]
+        },
+        {
+          "raw": "Matt. xvi. 18",
+          "label": "Matthew 16:18",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 16,
+          "verse": 18,
+          "target": "douay-rheims:Matt.16.18",
+          "targets": [
+            "douay-rheims:Matt.16.18"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catechism-of-trent:0.1.7",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 7,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "Need of an Authoritative Catholic Catechism",
+      "breadcrumb": "Introductory > Introductory > Need of an Authoritative Catholic Catechism",
+      "text": "In this work, to such extremes has their impiety, practiced in all the arts of Satan, been carried, that it would seem almost impossible to confine it within any bounds; and did we not rely on the splendid promises of the Saviour, who declared that He had built His Church on so solid a foundation that the gates of hell shall not prevail against it, we should have good reason to fear lest, beset on every side by such a host of enemies and assailed and attacked by so many machinations, it would, in these days, fall to the ground.",
+      "footnotes": [
+        "The Protestant Rebellion may be dated from 1520, and the Council of Trent was convened Dec. 13, 1545. Meanwhile the heretics were disseminating their errors far and wide, not only by the spoken word, but also by means of catechisms and pamphlets; e.g., Luther's Enchiridion of 1529, and Calvin's \"Formulary of Instruction\" of 1536. See Introduction."
+      ]
+    },
+    {
+      "id": "catechism-of-trent:0.1.8",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 8,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "Need of an Authoritative Catholic Catechism",
+      "breadcrumb": "Introductory > Introductory > Need of an Authoritative Catholic Catechism",
+      "text": "For, to say nothing of those illustrious States which heretofore professed, in piety and holiness, the true Catholic faith transmitted to them by their ancestors, but are now gone astray, wandering from the paths of truth and openly declaring that their best claims to piety are founded on a total abandonment of.the faith of their fathers, there is no region, however remote, no place, however securely guarded, no corner of Christendom, into which this pestilence has not sought secretly to insinuate itself."
+    },
+    {
+      "id": "catechism-of-trent:0.1.9",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 9,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "Need of an Authoritative Catholic Catechism",
+      "breadcrumb": "Introductory > Introductory > Need of an Authoritative Catholic Catechism",
+      "text": "For those who intended to corrupt the minds of the faithful, knowing that they could not hold immediate personal intercourse with all, and thus pour into their ears their poisoned doctrines, adopted another plan which enabled them to disseminate error and impiety more easily and extensively. Besides those voluminous works by which they sought the subversion of the Catholic faith, to guard against which (volumes) required perhaps little labor or circumspection, since their contents were clearly heretical, they also composed innumerable smaller books, which, veiling their errors under the semblance of piety, deceived with incredible facility the unsuspecting minds of simple folk."
+    },
+    {
+      "id": "catechism-of-trent:0.1.10",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 10,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "The Nature of this Work",
+      "breadcrumb": "Introductory > Introductory > The Nature of this Work",
+      "text": "The Fathers, therefore, of the General Council of Trent, anxious to apply some healing remedy to so great and pernicious an evil, were not satisfied with having decided the more important points of Catholic doctrine against the heresies of our times, but deemed it further necessary to issue, for the instruction of the faithful in the very rudiments of faith, a form and method to be followed in all churches by those to whom are lawfully entrusted the duties of pastor and teacher.'\""
+    },
+    {
+      "id": "catechism-of-trent:0.1.11",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 11,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "The Nature of this Work",
+      "breadcrumb": "Introductory > Introductory > The Nature of this Work",
+      "text": "To works of this kind many, it is true, had already given their attention, and earned the reputation of great piety and learning? But the Fathers deemed it of the first importance that a work should appear, sanctioned by the authority of the Council, from which pastors and all others on whom the duty of imparting instruction devolves, may be able to seek and find reliable matter for the edification of the faithful; that, as there is one Lord, one faith, there may also be one standard and prescribed form of propounding the dogmas of faith, and instructing Christians in all the duties of piety.",
+      "footnotes": [
+        "Sess. xxiv. c. 7; Sess. xxv, towards the end.",
+        "cet Bin) obs Mimsy",
+        "@ Such as \"The Lay Folks Catechism\" of Cardinal Thoresby (1 , the | Pupilla Oculi\" of John de Burgo (1385), and Gerson's \"The Pe of Simple Folk,\" and the same author's \"Opus Tripartitum.\" This latter is regarded as the forerunner of the Catechism of the Council of Trent (cf. Catholic Encycl. vol. v. pp. 75 ff.). See Introduction. > The proposal of an authoritative Catechism was first made in the Councii of Trent in April, 1546, but a committee to direct the work was not"
+      ]
+    },
+    {
+      "id": "catechism-of-trent:0.1.12",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 12,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "The Nature of this Work",
+      "breadcrumb": "Introductory > Introductory > The Nature of this Work",
+      "text": "As, therefore, the design of the work embraces a variety of matters, it cannot be supposed that the Council intended that in one volume all the dogmas of Christianity should be explained with that minuteness of detail to be found in the works of those who profess to treat the teaching and doctrines of religion in their entirety. Such a task would be one of almost endless labor, and manifestly ill suited to attain the proposed end. But, having undertaken to instruct pastors and such as have care of souls in those things that belong peculiarly to the pastoral office and are accommodated to the capacity of the faithful, the Council intended that such things only should be treated of as might assist the pious zeal of pastors in discharging the duty of instruction, should they not be very familiar with the more abstruse questions of theology."
+    },
+    {
+      "id": "catechism-of-trent:0.1.13",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 13,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "The Ends of Religious Instruction",
+      "breadcrumb": "Introductory > Introductory > The Ends of Religious Instruction",
+      "text": "Hence, before we proceed to develop in detail the various parts of this summary of doctrine, our purpose requires that we premise a few observations which the pastor should consider and bear in mind in order to know to what end, as it were, all his plans and labors and efforts are to be directed, and how this desired end may be more easily attained."
+    },
+    {
+      "id": "catechism-of-trent:0.1.14",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 14,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "The Ends of Religious Instruction: Knowledge of Christ",
+      "breadcrumb": "Introductory > Introductory > The Ends of Religious Instruction > Knowledge of Christ",
+      "text": "The first thing is ever to recollect that all Christian knowledge is reduced to one single head, or rather, to use the words of the Apostle, this is eternal life: That they may know thee, the only true God, and Jesus Christ, whom thou hast sent. A teacher in the Church should, therefore, use his best endeavors that the faithful earnestly desire to know Jesus Christ, and him crucified, that they be firmly convinced, and with the most heartfelt piety and devotion believe, that there is no other name under heaven given to men, whereby we must be saved,\" for he is the propitiation for our sins.",
+      "footnotes": [
+        "appointed before February, 1562. The Catechism was completed and published towards the end of the year 1566. The Presidents of the Catechism",
+        "Commission were Cardinal Seripandi, O.S.A., and St. Charles Borromeo.",
+        "The composition of the work was entrusted to more than twenty expert theologians, of whom the chief collaborators were Bishop Muzio Calini and the three Dominicans, Leonardo Marini, Egidio Foscarari, and Francesco Foreiro. The classic elegance of style for which the Catechism is also famous was due to the final polishing of the noted Latinists Manutius and Pogiani. Cardinal Sirlet and the Dominicans, Manriguez and Locatelli, were the theological revisers of the Catechism appointed by St. Pius V John xvii. 3.",
+        "e4 Cor. ii. 2. 7 Acts iv. 12."
+      ],
+      "citations": [
+        {
+          "raw": "John xvii. 3",
+          "label": "John 17:3",
+          "scheme": "vulgate",
+          "osis": "John",
+          "chapter": 17,
+          "verse": 3,
+          "target": "douay-rheims:John.17.3",
+          "targets": [
+            "douay-rheims:John.17.3"
+          ]
+        },
+        {
+          "raw": "Acts iv. 12",
+          "label": "Acts of the Apostles 4:12",
+          "scheme": "vulgate",
+          "osis": "Acts",
+          "chapter": 4,
+          "verse": 12,
+          "target": "douay-rheims:Acts.4.12",
+          "targets": [
+            "douay-rheims:Acts.4.12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catechism-of-trent:0.1.15",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 15,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "The Ends of Religious Instruction: Observance of the Commandments",
+      "breadcrumb": "Introductory > Introductory > The Ends of Religious Instruction > Observance of the Commandments",
+      "text": "But since by this we know that we have known him, if we keep his commandments,\" the next consideration, and one intimately connected with the preceding, is to press also upon the attention of the faithful that their lives are not to be wasted in ease and indolence, but that we are to walk even as he walked, and pursue with all earnestness, justice, godliness, faith, charity, patience, mildness; for He gave himself for us, that he might redeem us from all iniquity, and might cleanse to himself a people acceptable, a pursuer of good works. These things the Apostle commands pastors to speak and exhort.",
+      "footnotes": [
+        "1 John ii. 2, 3. 731 John ii. 6, Tim. vi. 11. Tit. thet, Matt. xxii. 40; Tim. i. 5; Rom. xiii. 10.",
+        "1 Tim. i. 5; Rom. xiii. 10."
+      ],
+      "citations": [
+        {
+          "raw": "1 John ii. 2",
+          "label": "1 John 2:2",
+          "scheme": "vulgate",
+          "osis": "1John",
+          "chapter": 2,
+          "verse": 2,
+          "target": "douay-rheims:1John.2.2",
+          "targets": [
+            "douay-rheims:1John.2.2"
+          ]
+        },
+        {
+          "raw": "John ii. 6",
+          "label": "John 2:6",
+          "scheme": "vulgate",
+          "osis": "John",
+          "chapter": 2,
+          "verse": 6,
+          "target": "douay-rheims:John.2.6",
+          "targets": [
+            "douay-rheims:John.2.6"
+          ]
+        },
+        {
+          "raw": "Matt. xxii. 40",
+          "label": "Matthew 22:40",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 22,
+          "verse": 40,
+          "target": "douay-rheims:Matt.22.40",
+          "targets": [
+            "douay-rheims:Matt.22.40"
+          ]
+        },
+        {
+          "raw": "Rom. xiii. 10",
+          "label": "Romans 13:10",
+          "scheme": "vulgate",
+          "osis": "Rom",
+          "chapter": 13,
+          "verse": 10,
+          "target": "douay-rheims:Rom.13.10",
+          "targets": [
+            "douay-rheims:Rom.13.10"
+          ]
+        },
+        {
+          "raw": "1 Tim. i. 5",
+          "label": "1 Timothy 1:5",
+          "scheme": "vulgate",
+          "osis": "1Tim",
+          "chapter": 1,
+          "verse": 5,
+          "target": "douay-rheims:1Tim.1.5",
+          "targets": [
+            "douay-rheims:1Tim.1.5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catechism-of-trent:0.1.16",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 16,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "The Ends of Religious Instruction: Love of God",
+      "breadcrumb": "Introductory > Introductory > The Ends of Religious Instruction > Love of God",
+      "text": "But as our Lord and Saviour has not only declared, but has also proved by His own example, that the Law and the Prophets depend on love,\" and as, according to the Apostle, charity is the end of the commandment, and the fulfilment of the law,?\" it is unquestionably a chief duty of the pastor to use the utmost diligence to excite the faithful to a love of the infinite goodness of God towards us, that, burning with a sort of divine ardor, they may be powerfully attracted to the supreme and all-perfect good, to adhere to which is true and solid happiness, as is fully experienced by him who can say with the Prophet: What have I in heaven? and besides thee what do I desire upon earth?",
+      "footnotes": [
+        "% Psalm lxxii. 25."
+      ],
+      "citations": [
+        {
+          "raw": "Psalm lxxii. 25",
+          "label": "Psalm 72:25",
+          "scheme": "vulgate",
+          "osis": "Ps",
+          "chapter": 72,
+          "verse": 25,
+          "target": "douay-rheims:Ps.72.25",
+          "targets": [
+            "douay-rheims:Ps.72.25"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catechism-of-trent:0.1.17",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 17,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "The Ends of Religious Instruction: Love of God",
+      "breadcrumb": "Introductory > Introductory > The Ends of Religious Instruction > Love of God",
+      "text": "This, assuredly, is that more excellent way pointed out by the Apostle when he sums up all his doctrines and instructions in charity, which never falleth away. For whatever is proposed by the pastor, whether it be the exercise of faith, of hope, or of some moral virtue, the love of our Lord should at the same time be so strongly insisted upon as to show clearly that all the works of perfect Christian virtue can have no other origin, no other end than divine love.",
+      "footnotes": [
+        "#1 Cor. xii. 31. \"1 Cor. ix.,22. Pit det. ii. 2, »\"1 Cor. xii. 8. #1 Cor. iv. %, 2. ME Cor. iti, 2; Heb. v. 12."
+      ],
+      "citations": [
+        {
+          "raw": "1 Cor. xii. 31",
+          "label": "1 Corinthians 12:31",
+          "scheme": "vulgate",
+          "osis": "1Cor",
+          "chapter": 12,
+          "verse": 31,
+          "target": "douay-rheims:1Cor.12.31",
+          "targets": [
+            "douay-rheims:1Cor.12.31"
+          ]
+        },
+        {
+          "raw": "1 Cor. ix.,22",
+          "label": "1 Corinthians 9:22",
+          "scheme": "vulgate",
+          "osis": "1Cor",
+          "chapter": 9,
+          "verse": 22,
+          "target": "douay-rheims:1Cor.9.22",
+          "targets": [
+            "douay-rheims:1Cor.9.22"
+          ]
+        },
+        {
+          "raw": "1 Cor. xii. 8",
+          "label": "1 Corinthians 12:8",
+          "scheme": "vulgate",
+          "osis": "1Cor",
+          "chapter": 12,
+          "verse": 8,
+          "target": "douay-rheims:1Cor.12.8",
+          "targets": [
+            "douay-rheims:1Cor.12.8"
+          ]
+        },
+        {
+          "raw": "1 Cor. iv.",
+          "label": "1 Corinthians 4",
+          "scheme": "vulgate",
+          "osis": "1Cor",
+          "chapter": 4,
+          "granularity": "chapter",
+          "target": "douay-rheims:1Cor.4",
+          "targets": [
+            "douay-rheims:1Cor.4"
+          ]
+        },
+        {
+          "raw": "Heb. v. 12",
+          "label": "Hebrews 5:12",
+          "scheme": "vulgate",
+          "osis": "Heb",
+          "chapter": 5,
+          "verse": 12,
+          "target": "douay-rheims:Heb.5.12",
+          "targets": [
+            "douay-rheims:Heb.5.12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catechism-of-trent:0.1.18",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 18,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "The Means Required for Religious Instruction",
+      "breadcrumb": "Introductory > Introductory > The Means Required for Religious Instruction",
+      "text": "But as in imparting instruction of any sort the manner of communicating it is of highest importance, so in conveying religious instruction to the people, the method should be deemed of the greatest moment."
+    },
+    {
+      "id": "catechism-of-trent:0.1.19",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 19,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "The Means Required for Religious Instruction: Instruction Should Be Accommodated to the Capacity of the Hearer",
+      "breadcrumb": "Introductory > Introductory > The Means Required for Religious Instruction > Instruction Should Be Accommodated to the Capacity of the Hearer",
+      "text": "Age, capacity, manners and condition must be borne in mind, so that he who instructs may become all things to all men, in order that he may be able to gain all to Christ, prove himself a dutiful minister and steward, and, like a good and faithful servant, be found worthy to be placed by his Lord over many things. The priest must not imagine that those committed to his care are all on the same level, so that he can follow one fixed and unvarying method of instruction to lead all in the same way to knowledge and true piety; for some are as new-born infants, others are growing up in Christ, while a few are, so to say, of full maturity. Hence the necessity of considering who they are that have occasion for milk, who for more solid food, and of affording to each such nourishment of doctrine as may give spirituai increase, until we all meet in the unity of faith, and of the knowledge of the Son of God, unto a perfect man, unto the measure of the age of the fulness of Christ.8\" This the Apostle inctilcates for all by his own example when he says that he is a debtor to the Greeks and to the Barbarians, to the wise and to the unwise, thus giving all who are called to this ministry to understand that in announcing the mysteries of faith and the precepts of life, the instruction is to be so accommodated to the capacity and intelligence of the hearers, that, while the minds of the strong are filled with spiritual food, the little ones be not suffered to perish with hunger, asking for bread, while there is none to break it unto them.",
+      "footnotes": [
+        "1 Cor. xvi. 14. \"Matt. xxv. 23.",
+        "Eph. iv. 13.",
+        "Rom. i. 14. \" Lamen. iv. 4. @2 Cor. v. 1"
+      ],
+      "citations": [
+        {
+          "raw": "1 Cor. xvi. 14",
+          "label": "1 Corinthians 16:14",
+          "scheme": "vulgate",
+          "osis": "1Cor",
+          "chapter": 16,
+          "verse": 14,
+          "target": "douay-rheims:1Cor.16.14",
+          "targets": [
+            "douay-rheims:1Cor.16.14"
+          ]
+        },
+        {
+          "raw": "Matt. xxv. 23",
+          "label": "Matthew 25:23",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 25,
+          "verse": 23,
+          "target": "douay-rheims:Matt.25.23",
+          "targets": [
+            "douay-rheims:Matt.25.23"
+          ]
+        },
+        {
+          "raw": "Eph. iv. 13",
+          "label": "Ephesians 4:13",
+          "scheme": "vulgate",
+          "osis": "Eph",
+          "chapter": 4,
+          "verse": 13,
+          "target": "douay-rheims:Eph.4.13",
+          "targets": [
+            "douay-rheims:Eph.4.13"
+          ]
+        },
+        {
+          "raw": "Rom. i. 14",
+          "label": "Romans 1:14",
+          "scheme": "vulgate",
+          "osis": "Rom",
+          "chapter": 1,
+          "verse": 14,
+          "target": "douay-rheims:Rom.1.14",
+          "targets": [
+            "douay-rheims:Rom.1.14"
+          ]
+        },
+        {
+          "raw": "2 Cor. v. 1",
+          "label": "2 Corinthians 5:1",
+          "scheme": "vulgate",
+          "osis": "2Cor",
+          "chapter": 5,
+          "verse": 1,
+          "target": "douay-rheims:2Cor.5.1",
+          "targets": [
+            "douay-rheims:2Cor.5.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catechism-of-trent:0.1.20",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 20,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "The Means Required for Religious Instruction: Zeal",
+      "breadcrumb": "Introductory > Introductory > The Means Required for Religious Instruction > Zeal",
+      "text": "Nor should our zeal in communicating Christian knowledge be relaxed because it has sometimes to be exercised in expounding matters apparently humble and unimportant, and whose exposition is usually irksome, especially to minds accustomed to the contemplation of the more sublime truths of religion. If the Wisdom of the eternal Father descended upon the earth in the meanness of our flesh to teach us the maxims of a heavenly life, who is there whom the love of Christ does not constrain to become little in the midst of his brethren, and, as a nurse fostering her children, so anxiously to wish for the salvation of his neighbors as to be ready, as the Apostle says of himself, to give them not only the gospel of God, but even his own life.",
+      "footnotes": [
+        "1 Thess. ii. 7, 8. \"1 Tim, iv. 13. ."
+      ],
+      "citations": [
+        {
+          "raw": "1 Thess. ii. 7",
+          "label": "1 Thessalonians 2:7",
+          "scheme": "vulgate",
+          "osis": "1Thess",
+          "chapter": 2,
+          "verse": 7,
+          "target": "douay-rheims:1Thess.2.7",
+          "targets": [
+            "douay-rheims:1Thess.2.7"
+          ]
+        },
+        {
+          "raw": "8",
+          "label": "1 Thessalonians 2:8",
+          "scheme": "vulgate",
+          "osis": "1Thess",
+          "chapter": 2,
+          "verse": 8,
+          "target": "douay-rheims:1Thess.2.8",
+          "targets": [
+            "douay-rheims:1Thess.2.8"
+          ]
+        },
+        {
+          "raw": "1 Tim, iv. 13",
+          "label": "1 Timothy 4:13",
+          "scheme": "vulgate",
+          "osis": "1Tim",
+          "chapter": 4,
+          "verse": 13,
+          "target": "douay-rheims:1Tim.4.13",
+          "targets": [
+            "douay-rheims:1Tim.4.13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catechism-of-trent:0.1.21",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 21,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "The Means Required for Religious Instruction: Study of the Word of God",
+      "breadcrumb": "Introductory > Introductory > The Means Required for Religious Instruction > Study of the Word of God",
+      "text": "Now all the doctrines in which the faithful are to be instructed are contained in the Word of God, which is found in Scripture and tradition. To the study of these, therefore, the pastor should devote his days and his nights, keeping in mind the admonition of St. Paul to Timothy, which all who have the care of souls should consider as addressed to themselves: Attend to reading, to exhortation, and to doctrine, for all scripture divinely inspired is profitable to teach, to reprove, to correct, to instruct in justice, that the man of God may be perfect, furnished to every good work.",
+      "footnotes": [
+        "2 Tim. iii. 16, 17. 2 Tim. iv. 2.",
+        "20On the qualities of the preacher of the Word of God see Summa"
+      ],
+      "citations": [
+        {
+          "raw": "2 Tim. iii. 16",
+          "label": "2 Timothy 3:16",
+          "scheme": "vulgate",
+          "osis": "2Tim",
+          "chapter": 3,
+          "verse": 16,
+          "target": "douay-rheims:2Tim.3.16",
+          "targets": [
+            "douay-rheims:2Tim.3.16"
+          ]
+        },
+        {
+          "raw": "2 Tim. iv. 2",
+          "label": "2 Timothy 4:2",
+          "scheme": "vulgate",
+          "osis": "2Tim",
+          "chapter": 4,
+          "verse": 2,
+          "target": "douay-rheims:2Tim.4.2",
+          "targets": [
+            "douay-rheims:2Tim.4.2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catechism-of-trent:0.1.22",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 22,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "Division of this Catechism",
+      "breadcrumb": "Introductory > Introductory > Division of this Catechism",
+      "text": "The truths revealed by Almighty God are so many and so various that it is no easy task to acquire a knowledge of them, or, having done so, to remember them so well as to be able to explain them with ease and readiness when occasion requires. Hence our predecessors in the faith have very wisely reduced all the doctrines of salvation to these four heads: The Apostles' Creed, the Sacraments, the Ten Commandments, and the Lord's Prayer."
+    },
+    {
+      "id": "catechism-of-trent:0.1.23",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 23,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "Division of this Catechism",
+      "breadcrumb": "Introductory > Introductory > Division of this Catechism",
+      "text": "The part on the Creed contains all that is to be held according to Christian faith, whether it regard the knowledge of God, the creation and government of the world, or the redemption of man, the rewards of the good and the punishments of the wicked. The part devoted to the Seven Sacraments teaches us what are the signs, and, as it were, the instruments of grace. In the part on the Decalogue is described whatever has reference to the law, whose end is charity. Finally, the Lord's Prayer contains whatever can be the object of the Christian's desires, or hopes, or prayers. The expesition, therefore, of these four parts, which are, as it were, the general heads of Sacred Scripture, includes almost everything that a Christian should learn.",
+      "footnotes": [
+        "Theol. 1a. 2%. cxi. 4; 2a. 2ae. clxxvii. 1; Encyc. \"Acerbo nimis\" of Pius X, April 15, 1905; Encyc. \"Humani generis\" of Benedict XV, June 15, 1917."
+      ]
+    },
+    {
+      "id": "catechism-of-trent:0.1.24",
+      "part": 0,
+      "chapter": 1,
+      "paragraph": 24,
+      "part_title": "Introductory",
+      "chapter_title": "Introductory",
+      "section_title": "How this Work is to be Used",
+      "breadcrumb": "Introductory > Introductory > How this Work is to be Used",
+      "text": "We therefore deem it proper to inform pastors that, whenever they have occasion, in the ordinary discharge of their duty, to expound any passage of the Gospel or any other part of Holy Scripture, they will find its subject-matter treated under some one of the four heads already enumerated, to which they will recur, as to the source from which their instruction is to be drawn. Thus is the Gospel of the first Sunday of Advent to be explained, There shall be signs in the sun, and in the moon, etc., whatever regards its explanation is contained under the Article of the Creed, He shall come to judge the living and the dead; and by embodying the substance of that Article in his exposition, the pastor will at once instruct his people in the Creed and in the Gospel. Whenever, therefore, he has to communicate instruction and expound the Scriptures, he will observe the same rule of referring all to these four principal heads under which, as we observed, the whole teaching and doctrine of Holy Scripture is contained. As for order, however, he is free to follow that which he deems best suited to the circumstances of persons and time.",
+      "footnotes": [
+        "Luke xxi. 25."
+      ],
+      "citations": [
+        {
+          "raw": "Luke xxi. 25",
+          "label": "Luke 21:25",
+          "scheme": "vulgate",
+          "osis": "Luke",
+          "chapter": 21,
+          "verse": 25,
+          "target": "douay-rheims:Luke.21.25",
+          "targets": [
+            "douay-rheims:Luke.21.25"
+          ]
+        }
+      ]
+    }
+  ]
+}
