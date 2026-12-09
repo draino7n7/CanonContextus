@@ -356,7 +356,7 @@ class CitationParserTests(unittest.TestCase):
             "on Council of Trent, Sess. XIII, cap. 4; ibid., cap. 8. "
             "St. Augustine (Tract. xxvi., n. 13; ibid., n. 15) wrote on p. 12 and pp. 14-16, "
             "q. 75, art. 3, can. 4. Mark 5 items, Luke 2 miles, Job 3 times, Acts 2 was long, "
-            "Is 10 large? Am I 2 late? Eccli. p. 12 is a page number. "
+            'Is 10 large? Am I 2 late? "Sir, I did no harm." Eccli. p. 12 is a page number. '
             "In 1 John iv. 8 we learn that God is charity.\n\n"
             "Ver. 12. Commentary on an unrelated line without Scripture context."
         )

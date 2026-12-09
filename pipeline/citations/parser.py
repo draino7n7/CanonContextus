@@ -1239,6 +1239,12 @@ class CitationParser:
             short_norm = matched_book_text.rstrip(".").lower()
             if short_norm in PROSE_RISKY_SHORT_CODES and not has_chap_kw:
                 return None
+            if (
+                raw_ch_tok == "I"
+                and not has_chap_kw
+                and not (after_ch < n and text[after_ch] in {"-", "\u2013", "\u2014"})
+            ):
+                return None
             if not has_chap_kw and ch_style == "arabic":
                 has_book_dot = matched_book_text.endswith(".")
                 if not has_book_dot:
