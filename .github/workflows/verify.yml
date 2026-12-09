@@ -1,0 +1,30 @@
+name: Verify Canon Contextus Corpus
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify Corpus Schema, Provenance & Unit Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Python pipeline unit tests
+        run: python -m unittest discover -s pipeline -p "test_*.py" -v
+
+      - name: Run corpus & provenance verifier
+        run: python pipeline/verify_corpus.py

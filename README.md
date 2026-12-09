@@ -1,0 +1,76 @@
+# Canon Contextus
+
+[![Verify Canon Contextus Corpus](https://github.com/draino7n7/CanonContextus/actions/workflows/verify.yml/badge.svg)](https://github.com/draino7n7/CanonContextus/actions/workflows/verify.yml)
+[![License: Public Domain](https://img.shields.io/badge/License-Public_Domain-brightgreen.svg)](LICENSE)
+
+An open-source Catholic digital library and cross-reference reader linking Sacred Scripture, Catechisms, Councils, and the Church Fathers for parish Bible studies and theological research at **[canoncontextus.org](https://canoncontextus.org)**.
+
+## Project Highlights
+
+- **100% Plain-Text JSON Source of Truth:** All verified public-domain Catholic texts, footnotes, versification maps, and cross-reference datasets live in human-readable UTF-8 JSON under [`corpus/`](corpus/).
+- **Clear, Self-Explanatory Identifiers:** Works use readable names (`douay-rheims`, `catechism-of-trent`, `baltimore-catechism`, `catechism-ccc`) and carry explicit `"work_title"` labels in every JSON file.
+- **Vulgate & Modern Versification Bridge:** Preserves authentic 1899 Douay-Rheims (*Imprimatur*) text and Vulgate numbering while automatically bridging modern citations (such as mapping modern `Psalm 23:1` and `John 6:53` to Douay-Rheims `Psalm 22:1` and `John 6:54`).
+- **Strict Copyright & Provenance Verification:** Every text in `corpus/` has its pre-1931 edition, translator, *Imprimatur*, and primary archival scan verified in [`documents/references.md`](documents/references.md). Modern copyrighted works (such as the 1992 *Catechism of the Catholic Church*) store only factual structural metadata, citation edges, and official `vatican.va` deep links.
+- **Horizontal Card-Deck Web Reader (`web/`):** Static TypeScript reader designed for tracing chains of 3 to 5 connected Catholic documents side by side, powered by pre-compiled static chunks, automatic reverse backlinks, and Pagefind client-side full-text search.
+
+---
+
+## Repository Structure
+
+```text
+CanonContextus/
+├── AGENTS.md                        # Operational guide for AI agents and contributors
+├── README.md                        # Project overview and usage instructions
+├── LICENSE                          # Public Domain dedication (The Unlicense)
+├── .agents/                         # Antigravity workspace rules and orchestration skills
+│   ├── rules/                       # Security and provenance/copyright guardrails
+│   └── skills/                      # Issue orchestration and release management pipelines
+├── .github/                         # Issue/PR templates and GitHub Actions workflows
+├── corpus/                          # Human-readable UTF-8 JSON texts, links, & versification
+│   ├── catalog.json                 # Master registry of works in the library
+│   ├── versification/               # 73-book canon index and Vulgate/Modern verse mapping
+│   ├── works/                       # Folder per work (manifest.json + logical JSON chunks)
+│   └── links/                       # Standalone cross-reference datasets
+├── documents/                       # Authoritative specifications and workflow guides
+│   ├── requirements.md              # Data schema, compiler, and reader UI specifications
+│   ├── references.md                # Canonical primary source and Imprimatur ledger
+│   ├── manual_testing.md            # Manual verification test suites
+│   ├── creating_issues.md           # Issue creation standards and gh CLI patterns
+│   ├── resolving_issues.md          # Git worktree workflow and testing standards
+│   └── reviewing_and_merging_prs.md # PR review, doc sync, and merge protocol
+├── pipeline/                        # Zero-dependency Python 3 encoders, parsers, & verifiers
+│   ├── verify_corpus.py             # Automated schema, copyright, and provenance verifier
+│   └── test_*.py                    # Python unittest suites
+└── web/                             # Static TypeScript horizontal card-deck reader (Phase 3)
+```
+
+---
+
+## Running Verification & Tests
+
+Requires **Python 3.11+** (uses only the Python standard library; zero third-party `pip` packages required for the data pipeline).
+
+### Run Corpus & Provenance Verification
+```powershell
+python pipeline/verify_corpus.py
+```
+
+### Run Python Unit Tests
+```powershell
+python -m unittest discover -s pipeline -p "test_*.py" -v
+```
+
+---
+
+## Documentation & Specifications
+
+- **[System & Schema Requirements (`documents/requirements.md`)](documents/requirements.md):** Detailed JSON schemas, canonical node IDs, versification rules, static index compiler behavior, and reader UI requirements.
+- **[Canonical References & Provenance Ledger (`documents/references.md`)](documents/references.md):** Primary source editions, publication dates, *Imprimatur* records, and copyright verification links for every work in the corpus.
+- **[Manual Testing Guide (`documents/manual_testing.md`)](documents/manual_testing.md):** Validation checklists for data integrity and reader UI workflows.
+- **[AI Agent Operations Guide (`AGENTS.md`)](AGENTS.md):** Environment constraints, testing gates, and multi-agent issue orchestration rules.
+
+---
+
+## License
+
+All public-domain texts, JSON datasets, metadata indices, documentation, and software scripts in this repository are dedicated to the **Public Domain** under [The Unlicense](LICENSE).

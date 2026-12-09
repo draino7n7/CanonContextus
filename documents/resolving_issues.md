@@ -1,0 +1,92 @@
+# Issue Resolution Workflow & Standards
+
+This document establishes the Git worktree workflow, coding conventions, provenance rules, and testing standards for resolving issues in **Canon Contextus**.
+
+---
+
+## 0. Operational Rules (Windows 11 & PowerShell)
+
+1. **PowerShell Syntax:** Never use `&&` or `||` command chaining (requires PowerShell 7+) or Linux-only utilities (`grep`, `ls`, `cat`, `rm -rf`). Use `;` and native PowerShell cmdlets or built-in agent file tools (`read_file`, `write_file`, `edit_file`).
+2. **Stateless Shell Sessions:** Each `run_command` call starts fresh at the repository root. Always pass explicit worktree paths (`git -C .worktrees/issue-<N> ...`, `python .worktrees/issue-<N>/pipeline/verify_corpus.py --repo-root .worktrees/issue-<N>`).
+3. **UTF-8 Without BOM & Deterministic JSON:** Always create or modify text files via `write_file` / `edit_file` or Python `Path.write_text(..., encoding="utf-8")`. Format committed JSON files with `json.dumps(obj, indent=2, ensure_ascii=False)` + trailing newline.
+4. **No Em-Dashes or Parenthetical En-Dashes:** Never use em-dashes or en-dashes in code comments, UI copy, markdown docs, or commit/PR messages.
+5. **Canonical Provenance Ledger (`documents/references.md`):** Whenever adding or modifying any work in `corpus/`, consult and update `documents/references.md` per `.agents/rules/references_and_copyright.md`.
+
+---
+
+## 1. Role Boundaries
+
+The **Issue Resolver** takes a single open, unblocked GitHub Issue and delivers a verified, unmerged Pull Request.
+
+### Explicit Boundaries
+- **Never merge into `main`** or push directly to `main`.
+- **Documentation Boundary:** Leave `documents/requirements.md`, `documents/manual_testing.md`, and `README.md` to the **PR Reviewer & Documentation Agent** (using your PR handoff notes), with two exceptions:
+  1. Whenever modifying or adding works in `corpus/`, the Issue Resolver **MUST** update `documents/references.md` so `verify_corpus.py` passes on the feature branch.
+  2. If the issue itself is a `Docs -` issue explicitly targeting those files, update them directly.
+
+---
+
+## 2. Triage & Worktree Isolation
+
+### 1. Inspect Issue & Dependencies
+```powershell
+gh issue list --state open --json number,title,labels
+gh issue view <issue_number> --json number,title,body,state,labels,assignees
+```
+*(Never run bare `gh issue view <id>` without `--json`.)* If the issue lists `Depends on #<dep>`, confirm `#<dep>` is `CLOSED` before starting.
+
+### 2. Synchronize `main` & Create Worktree
+```powershell
+git checkout main
+git pull origin main
+git worktree add .worktrees/issue-<number> -b feature/issue-<number>-<short-description>
+```
+
+### 3. Commit Conventions
+Use atomic [Conventional Commits](https://www.conventionalcommits.org/): `feat:`, `fix:`, `test:`, `refactor:`, `docs:`, `chore:`. Note that this repository uses **Git SHA-256** (`64`-character commit IDs).
+
+---
+
+## 3. Coding & Data Standards
+
+### Python Pipeline (`pipeline/`)
+- **Python 3.11+ Standard Library Only:** Zero third-party `pip` packages.
+- **Type Annotations:** Annotate function parameters and return types across scripts and `test_*.py` suites.
+- **Deterministic Ingestion & Verification:** Every ingested work must have deterministic output and unit/verification checks asserting book/section counts, zero leftover HTML tags, balanced quotation marks or documented upstream quirks, and readable `"work"` + `"work_title"` headers.
+
+### Web Reader (`web/`)
+- **Strict TypeScript:** Enable `"strict": true` in `tsconfig.json`; avoid `any`.
+- **Static Data Loading:** Fetch small on-demand static JSON chunks rather than bundling multi-megabyte corpus files into the initial JavaScript payload.
+- **Visual Verification:** For UI layout changes, start the local dev/preview server and verify rendering and card-deck interactions with the `browser` subagent before opening the PR.
+
+---
+
+## 4. Automated Testing Gate
+
+Before pushing your branch, all applicable checks must exit with code `0`:
+
+```powershell
+python .worktrees/issue-<number>/pipeline/verify_corpus.py --repo-root .worktrees/issue-<number>
+python -m unittest discover -s .worktrees/issue-<number>/pipeline -p "test_*.py" -v
+```
+
+If `web/package.json` exists and `web/` was touched:
+```powershell
+npm --prefix .worktrees/issue-<number>/web test
+npm --prefix .worktrees/issue-<number>/web run build
+```
+
+---
+
+## 5. Submitting the Pull Request
+
+1. Push the branch from the worktree:
+   ```powershell
+   git -C .worktrees/issue-<number> push -u origin feature/issue-<number>-<short-description>
+   ```
+2. Write the PR body to `pr_body.md` via `write_file` following `.github/pull_request_template.md` (including `Resolves #<number>`, test output, and `## Handoff for PR Reviewer & Documentation Agent`), then run:
+   ```powershell
+   gh pr create --title "<type>: <concise description> (Resolves #<number>)" --body-file pr_body.md --base main
+   Remove-Item -Force pr_body.md -ErrorAction SilentlyContinue
+   ```
+3. Leave `.worktrees/issue-<number>` intact for the PR Reviewer and report the PR URL.

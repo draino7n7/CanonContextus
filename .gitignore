@@ -1,0 +1,44 @@
+# Agent Git worktrees & local download caches
+.worktrees/
+.cache/
+tmp_*.ps1
+issue_body*.md
+pr_body*.md
+release_notes*.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Web app build outputs & compiled static chunks
+web/node_modules/
+web/dist/
+web/public/data/
+web/public/pagefind/
+*.tsbuildinfo
+
+# Secrets & credentials
+.env
+.env.*
+*.keystore
+*.jks
+*.pem
+*.key
+
+# IDE & OS temporary files
+.idea/
+.vscode/
+*.iml
+*~
+*.lock
+.DS_Store
+Thumbs.db
+*.swp
+*.out
