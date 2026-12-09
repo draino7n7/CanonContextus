@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0.0",
+  "work": "baltimore-catechism",
+  "work_title": "Baltimore Catechism No. 3 (1885)",
+  "text_status": "public_domain",
+  "lesson": 29,
+  "lesson_title": "On the Commandments of God",
+  "question_range": [
+    1125,
+    1139
+  ],
+  "node_count": 15,
+  "nodes": [
+    {
+      "id": "baltimore-catechism:L29.Q1125",
+      "type": "qa",
+      "lesson": 29,
+      "question_number": 1125,
+      "council_question": 310,
+      "question": "Is it enough to belong to God's Church in order to be saved?",
+      "text": "It is not enough to belong to the Church in order to be saved, but we must also keep the Commandments of God and of the Church.",
+      "notes": [
+        "We call some commandments the Commandments of God and others the commandments of the Church. We do so only to distinguish the Commandments that God gave to Moses from those that the Church made afterwards. They are all the commandments of God, for whatever laws or commandments the Church makes, it makes them under the inspiration of the Holy Ghost, and by God's authority. It would be a mortal sin to break the commandments of the Church, just as it would be to break the Commandments of God. You must remember that the Ten Commandments always existed from the time of Adam, but they were not written till God gave them to Moses. You know that it was always a sin to worship false gods, to blaspheme, to disobey parents, to kill, etc.; for you know Cain was punished by God for the murder of his brother Abel (Gen. 5), and that took place while Adam was still alive.",
+        "Before the coming of Our Lord the Israelites, or God's chosen people, had three kinds of laws. They had the civil laws for the government of their nation--just as we have our laws for the people of the United States. They had their ceremonial laws for their services in the temple--as we have our ceremonies for the Church. They had their moral laws--such as the Commandments--teaching them what they must do to save their souls. Their civil laws were done away with when they ceased to be a nation having a government of their own. Their ceremonial laws were done away with when Our Lord came and established His Church; because their ceremonies were only the figures of ours. Their moral laws remained, and Our Lord explained them and made them more perfect. Therefore we keep the Commandments and moral laws as they were always kept by man. Fifty days after the Israelites left Egypt they came to the foot of Mount Sinai. (Ex. 19). Here God commanded Moses to come up into the mountain, and in the midst of fire and smoke, thunder and lightning, God spoke to him and delivered into his hands the Ten Commandments written on two tablets of stone.",
+        "Every day while the Israelites were traveling in the desert God sent them manna--a miraculous food that fell every morning. It was white, and looked something like fine rice. It had any taste they wished it to have. For instance, if they wished it to taste like fruit, it did taste so to them; but its usual taste was like that of flour and honey. (Ex. 16).",
+        "I said there is no difference between the Ten Commandments of God and the six commandments of the Church; and there is no difference as far as the sin of violating them is concerned. But they differ in this: the Church can change the commandments it made itself, while it cannot change those that God Himself gave directly."
+      ],
+      "citations": [
+        {
+          "raw": "Gen. 5",
+          "label": "Genesis 5",
+          "scheme": "vulgate",
+          "osis": "Gen",
+          "chapter": 5,
+          "granularity": "chapter",
+          "target": "douay-rheims:Gen.5",
+          "targets": [
+            "douay-rheims:Gen.5"
+          ]
+        },
+        {
+          "raw": "Ex. 19",
+          "label": "Exodus 19",
+          "scheme": "vulgate",
+          "osis": "Exod",
+          "chapter": 19,
+          "granularity": "chapter",
+          "target": "douay-rheims:Exod.19",
+          "targets": [
+            "douay-rheims:Exod.19"
+          ]
+        },
+        {
+          "raw": "Ex. 16",
+          "label": "Exodus 16",
+          "scheme": "vulgate",
+          "osis": "Exod",
+          "chapter": 16,
+          "granularity": "chapter",
+          "target": "douay-rheims:Exod.16",
+          "targets": [
+            "douay-rheims:Exod.16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L29.Q1126",
+      "type": "qa",
+      "lesson": 29,
+      "question_number": 1126,
+      "question": "Are not the commandments of the Church also commandments of God?",
+      "text": "The commandments of the Church are also commandments of God, for they are made by His authority and under the guidance of the Holy Ghost; nevertheless, the Church can change or abolish its own commandments, while it cannot change or abolish the commandments given directly by God Himself."
+    },
+    {
+      "id": "baltimore-catechism:L29.Q1127",
+      "type": "qa",
+      "lesson": 29,
+      "question_number": 1127,
+      "council_question": 311,
+      "question": "Which are the Commandments that contain the whole law of God?",
+      "text": "The Commandments which contain the whole law of God are these two: 1st. Thou shalt love the Lord thy God with thy whole heart, with thy whole soul, with thy whole strength, and with thy whole mind; 2. Thou shalt love thy neighbor as thyself.",
+      "notes": [
+        "\"As thyself\"--that is, as explained elsewhere, with the same kind, though not necessarily with the same degree, of love. First we must love ourselves and do what is essential for our own salvation, because without our cooperation others cannot save us, though they may help us by their prayers and good works. Next to ourselves nature demands that we love those who are related to us in the order of parents, children, husbands, wives, brothers, etc., and help them in proportion to their needs, and before helping strangers who are in no greater distress."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L29.Q1128",
+      "type": "qa",
+      "lesson": 29,
+      "question_number": 1128,
+      "council_question": 312,
+      "question": "Why do these two Commandments of the love of God and of our neighbor contain the whole law of God?",
+      "text": "These two Commandments of the love of God and of our neighbor contain the whole law of God because all the other Commandments are given either to help us to keep these two, or to direct us how to shun what is opposed to them.",
+      "notes": [
+        "Of the Ten Commandments the first three refer to Almighty God and the other seven to our neighbor. Thus all the Commandments may be reduced to the two of the love of God and of the love of our neighbor. The First Commandment says you shall worship only the true God; the Second says you shall respect His holy name; and the Third says you shall worship Him on a certain day. All these are contained therefore in this: Love God all you possibly can, for if you do you will keep the first three of the Commandments. The Fourth says: Honor your father--who in the sense of the Commandment can also be called your neighbor--that is, respect him, help him in his needs. The Fifth says do not kill him; namely, your neighbor. The others say do not rob him of his goods; do not tell lies about him; do not wish unjustly to possess his goods and do not covet his wife. Thus it is clear that the last seven are all contained in this: Love your neighbor, for if you do you will keep the last seven Commandments that refer to him."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L29.Q1129",
+      "type": "qa",
+      "lesson": 29,
+      "question_number": 1129,
+      "question": "Explain further how the two commandments of the love of God and of our neighbor contain the teaching of the whole ten commandments.",
+      "text": "The two commandments of the love of God and of our neighbor contain the teaching of the whole ten commandments because the first three of the ten commandments refer to God and oblige us to worship Him alone, respect His name and serve Him as He wills, and these things we will do if we love Him; secondly, the last seven of the ten commandments refer to our neighbor and forbid us to injure him in body, soul, goods or reputation, and if we love him we will do him no injury in any of these, but, on the contrary, aid him as far as we can."
+    },
+    {
+      "id": "baltimore-catechism:L29.Q1130",
+      "type": "qa",
+      "lesson": 29,
+      "question_number": 1130,
+      "council_question": 313,
+      "question": "Which are the Commandments of God?",
+      "text": "The Commandments of God are these ten:\n\n1. I am the Lord thy God, who brought thee out of the land of Egypt, out of the house of bondage. Thou shalt not have strange gods before me. Thou shalt not make to thyself a graven thing, nor the likeness of any thing that is in heaven above, or in the earth beneath, nor of those things that are in the waters under the earth. Thou shalt not adore them, nor serve them.\n\n2. Thou shalt not take the name of the Lord thy God in vain.\n\n3. Remember thou keep holy the Sabbath day.\n\n4. Honor thy father and thy mother.\n\n5. Thou shalt not kill.\n\n6. Thou shalt not commit adultery.\n\n7. Thou shalt not steal.\n\n8. Thou shalt not bear false witness against thy neighbor.\n\n9. Thou shalt not covet thy neighbor's wife.\n\n10. Thou shalt not covet thy neighbor's goods.",
+      "notes": [
+        "1. I am the Lord thy God, Who brought thee out of the land of Egypt, out of the house of bondage. Thou shalt not have strange gods before Me. Thou shalt not make to thyself a graven thing, nor the likeness of any thing that is in Heaven above, or in the earth beneath, nor of those things that are in the waters under the earth. Thou shalt not adore them, nor serve them. 2. Thou shalt not take the name of the Lord thy God in vain. 3. Remember thou keep holy the Sabbath Day. 4. Honor thy father and thy mother. 5. Thou shalt not kill. 6. Thou shalt not commit adultery. 7. Thou shalt not steal. 8. Thou shalt not bear false witness against thy neighbor. 9. Thou shalt not covet thy neighbor's wife. 10. Thou shalt not covet thy neighbor's goods."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L29.Q1131",
+      "type": "qa",
+      "lesson": 29,
+      "question_number": 1131,
+      "question": "What does the first commandment mean by a \"graven thing\" or \"the likeness of anything\" in heaven, in the earth or in the waters?",
+      "text": "The first commandment means by a \"graven thing\" or \"the likeness of anything\" in heaven, in the earth or in the waters, the statue, picture or image of any creature in heaven or of any animal on land or in water intended for an idol and to be worshipped as a god."
+    },
+    {
+      "id": "baltimore-catechism:L29.Q1132",
+      "type": "qa",
+      "lesson": 29,
+      "question_number": 1132,
+      "council_question": 314,
+      "question": "Who gave the Ten Commandments?",
+      "text": "God Himself gave the Ten Commandments to Moses on Mount Sinai, and Christ our Lord confirmed them."
+    },
+    {
+      "id": "baltimore-catechism:L29.Q1133",
+      "type": "qa",
+      "lesson": 29,
+      "question_number": 1133,
+      "question": "How and when were the Commandments given to Moses?",
+      "text": "The Commandments, written on two tables of stone, were given to Moses in the midst of fire and smoke, thunder and lightning, from which God spoke to him on the mountain, about fifty days after the Israelites were delivered from the bondage of Egypt and while they were on their journey through the desert to the Promised Land."
+    },
+    {
+      "id": "baltimore-catechism:L29.Q1134",
+      "type": "qa",
+      "lesson": 29,
+      "question_number": 1134,
+      "question": "What do we mean when we say Christ confirmed the Commandments?",
+      "text": "When we say Christ confirmed the Commandments we mean that He strongly approved them, and gave us by His teaching a fuller and clearer knowledge of their meaning and importance."
+    },
+    {
+      "id": "baltimore-catechism:L29.Q1135",
+      "type": "qa",
+      "lesson": 29,
+      "question_number": 1135,
+      "question": "Was anyone obliged to keep the Commandments before they were given to Moses?",
+      "text": "All persons, from the beginning of the world, were obliged to keep the Commandments, for it was always sinful to blaspheme God, murder, steal or violate any of the Commandments, though they were not written till the time of Moses."
+    },
+    {
+      "id": "baltimore-catechism:L29.Q1136",
+      "type": "qa",
+      "lesson": 29,
+      "question_number": 1136,
+      "question": "How many kinds of laws had the Jews before the coming of Our Lord?",
+      "text": "Before the coming of Our Lord the Jews had three kinds of laws: (1) Civil laws, regulating the affairs of their nation; (2) ceremonial laws, governing their worship in the temple; (3) moral laws, guiding their religious belief and actions."
+    },
+    {
+      "id": "baltimore-catechism:L29.Q1137",
+      "type": "qa",
+      "lesson": 29,
+      "question_number": 1137,
+      "question": "To which of these laws did the Ten Commandments belong?",
+      "text": "The Ten Commandments belong to the moral law, because they are a compendium or short account of what we must do in order to save our souls; just as the Apostles' Creed is a compendium of what we must believe."
+    },
+    {
+      "id": "baltimore-catechism:L29.Q1138",
+      "type": "qa",
+      "lesson": 29,
+      "question_number": 1138,
+      "question": "When did the civil and ceremonial laws of the Jews cease to exist?",
+      "text": "The civil laws of the Jews ceased to exist when the Jewish people, shortly before the coming of Christ, ceased to be an independent nation. The ceremonial laws ceased to exist when the Jewish religion ceased to be the true religion; that is, when Christ established the Christian religion, of which the Jewish religion was only a figure or promise."
+    },
+    {
+      "id": "baltimore-catechism:L29.Q1139",
+      "type": "qa",
+      "lesson": 29,
+      "question_number": 1139,
+      "question": "Why were not also the moral laws of the Jews abolished when the Christian religion was established?",
+      "text": "The moral laws of the Jews could not be abolished by the establishment of the Christian religion because they regard truth and virtue and have been revealed by God, and whatever God has revealed as true must be always true, and whatever He has condemned as bad in itself must be always bad."
+    }
+  ]
+}

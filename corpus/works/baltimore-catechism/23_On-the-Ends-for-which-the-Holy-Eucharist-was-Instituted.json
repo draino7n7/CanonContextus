@@ -1,0 +1,228 @@
+{
+  "schema_version": "1.0.0",
+  "work": "baltimore-catechism",
+  "work_title": "Baltimore Catechism No. 3 (1885)",
+  "text_status": "public_domain",
+  "lesson": 23,
+  "lesson_title": "On the Ends for which the Holy Eucharist was Instituted",
+  "question_range": [
+    895,
+    915
+  ],
+  "node_count": 21,
+  "nodes": [
+    {
+      "id": "baltimore-catechism:L23.Q895",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 895,
+      "council_question": 251,
+      "question": "Why did Christ institute the Holy Eucharist?",
+      "text": "Christ instituted the Holy Eucharist--\n\n1. To unite us to Himself and to nourish our soul with His divine life.\n\n2. To increase sanctifying grace and all virtues in our soul.\n\n3. To lessen our evil inclinations.\n\n4. To be a pledge of everlasting life.\n\n5. To fit our bodies for a glorious resurrection.\n\n6. To continue the sacrifice of the Cross in His Church.",
+      "notes": [
+        "(1) To unite us to Himself and to nourish our souls with His divine life. (2) To increase sanctifying grace and all the virtues in our souls. (3) To lessen our evil inclinations. (4) To be a pledge of everlasting life. (5) To fit our bodies for a glorious resurrection. (6) To continue the sacrifice of the Cross in His Church.",
+        "\"To nourish.\" The Holy Eucharist does to our souls what natural food does to our bodies. It strengthens them and makes up for the losses we have sustained by sin, etc. \"A pledge,\" because it does not seem probable that a person who all during life had been fed and nourished with the sacred body of Our Lord should after death be buried in Hell. \"To fit our bodies,\" because Our Lord has promised that if we eat His flesh and drink His blood, that is, receive the Holy Eucharist, He will raise us up on the last day, or Day of Judgment. (John 6:55)."
+      ],
+      "citations": [
+        {
+          "raw": "John 6:55",
+          "label": "John 6:55",
+          "scheme": "vulgate",
+          "osis": "John",
+          "chapter": 6,
+          "verse": 55,
+          "target": "douay-rheims:John.6.55",
+          "targets": [
+            "douay-rheims:John.6.55"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L23.Q896",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 896,
+      "question": "Has the Holy Eucharist any other effect?",
+      "text": "The Holy Eucharist remits venial sins by disposing us to perform acts of love and contrition. It preserves us from mortal sin by exciting us to greater fervor and strengthening us against temptation."
+    },
+    {
+      "id": "baltimore-catechism:L23.Q897",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 897,
+      "council_question": 252,
+      "question": "How are we united to Jesus Christ in the Holy Eucharist?",
+      "text": "We are united to Jesus Christ in the Holy Eucharist by means of Holy Communion."
+    },
+    {
+      "id": "baltimore-catechism:L23.Q898",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 898,
+      "council_question": 253,
+      "question": "What is Holy Communion?",
+      "text": "Holy Communion is the receiving of the body and blood of Christ.",
+      "notes": [
+        "Holy Communion is therefore the receiving of the Sacrament of Holy Eucharist."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L23.Q899",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 899,
+      "question": "Is it not beneath the dignity of Our Lord to enter our bodies under the appearance of ordinary food?",
+      "text": "It is not beneath the dignity of Our Lord to enter our bodies under the appearance of ordinary food any more than it was beneath His dignity to enter the body of His Blessed Mother and remain there as an ordinary child for nine months. Christ's dignity, being infinite, can never be diminished by any act on His own or on our part."
+    },
+    {
+      "id": "baltimore-catechism:L23.Q900",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 900,
+      "question": "Why does not the Church give Holy Communion to the people as it does to the priest under the appearance of wine also?",
+      "text": "The Church does not give Holy Communion to the people as it does to the priest under the appearance of wine also, to avoid the danger of spilling the Precious Blood; to prevent the irreverence some might show if compelled to drink out of a chalice used by all, and lastly, to refute those who denied that Our Lord's blood is present under the appearance of bread also."
+    },
+    {
+      "id": "baltimore-catechism:L23.Q901",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 901,
+      "council_question": 254,
+      "question": "What is necessary to make a good Communion?",
+      "text": "To make a good Communion it is necessary to be in the state of sanctifying grace and to be fasting from midnight.",
+      "notes": [
+        "\"Midnight\"--that is, twelve o'clock at night; but you should not take anything, especially solid food, for a little while before twelve, so as to be sure of the time, and also not to have little particles of food in your mouth after twelve. If you find some little pieces of food in your mouth in the morning, when you are going to holy Communion, spit them out, and your fast will not be broken. One drop of anything taken even in necessity or by mistake after twelve will prevent you from going to holy Communion. What, then, are you to do if, without thinking, you break your fast? Do not go to Communion that morning, but fast from twelve the next night, and go the following morning. But never, never, on any account, go to holy Communion when you have broken your fast. Never let fear or shame or anything else make you do such a thing. It is no shame to break your fast by mistake; but it is a great sin to knowingly go to Communion after breaking your fast."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L23.Q902",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 902,
+      "question": "What should a person do who, through forgetfulness or any other cause, has broken the fast necessary for Holy Communion?",
+      "text": "A person who through forgetfulness or any other cause has broken the fast necessary for Holy Communion, should again fast and receive Holy Communion the following morning if possible, without returning to confession. It is not a sin to break one's fast, but it would be a mortal sin to receive Holy Communion after knowingly breaking the fast necessary for it."
+    },
+    {
+      "id": "baltimore-catechism:L23.Q903",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 903,
+      "council_question": 255,
+      "question": "Does he who receives Communion in mortal sin receive the body and blood of Christ?",
+      "text": "He who receives Communion in mortal sin receives the body and blood of Christ, but does not receive His grace, and he commits a great sacrilege.",
+      "notes": [
+        "\"The body and blood,\" because the appearance of bread and wine is there after consecration, and he receives it. He who receives the Holy Eucharist in mortal sin receives Our Lord into a filthy soul. If a great and highly-esteemed friend was coming to visit your house, would you not take care to have everything clean and neat, and pleasing to him? And the greater the dignity of the person coming, the more careful you would be. But what are all the persons of dignity in the world--kings or popes--compared with Our Lord, who leaves the beauties of Heaven to come to visit our soul? and the purest we can make it is not pure enough for Him. But He is kind to us, and is satisfied with our poor preparation if He sees we are doing our very best. But oh, what a shame to receive Him into our soul without any preparation! and more horrible still, to fill it with vile sins, that we know are most disgusting to Him! No wonder, therefore, that receiving Holy Communion unworthily is so great a crime, and so deserving of God's punishment. Why should not the heavenly Father punish us for treating His beloved Son with such shameful disrespect and contempt?"
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L23.Q904",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 904,
+      "council_question": 256,
+      "question": "Is it enough to be free from mortal sin to receive plentifully the graces of Holy Communion?",
+      "text": "To receive plentifully the graces of Holy Communion it is not enough to be free from mortal sin, but we should be free from all affection to venial sin, and should make acts of lively faith, of firm hope, and ardent love."
+    },
+    {
+      "id": "baltimore-catechism:L23.Q905",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 905,
+      "council_question": 257,
+      "question": "What is the fast necessary for Holy Communion?",
+      "text": "The fast necessary for Holy Communion is the abstaining from midnight from everything which is taken as food or drink.",
+      "notes": [
+        "\"Food or drink.\" If you swallowed a button, for example, it would not break your fast, because it is not food or drink."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L23.Q906",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 906,
+      "question": "Does medicine taken by necessity or food taken by accident break the fast for Holy Communion?",
+      "text": "Medicine taken by necessity or food taken by accident, or anything that enters our body and is there changed, breaks the fast for Holy Communion, even if only a crumb or drop be taken."
+    },
+    {
+      "id": "baltimore-catechism:L23.Q907",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 907,
+      "council_question": 258,
+      "question": "Is any one ever allowed to receive Holy Communion when not fasting?",
+      "text": "Anyone in danger of death is allowed to receive Communion when not fasting.",
+      "notes": [
+        "\"Not fasting.\" But then the Holy Communion is called by another name; it is called the Viaticum, and the priest uses a different prayer in giving it to the sick person. When a person dies, he goes, as it were, on a journey from this world to the next. Now, when persons are going on a journey they must have food to strengthen them. Our Lord wished, therefore, that all His children who had to go on this most important of all journeys--from this world to the next--should be first strengthened by this sacred food, His own body and blood. The Latin word for road or way is via, and Viaticum therefore means food for the way. Not only are persons in danger of death allowed to receive when not fasting, but they are obliged to receive; and the priest is obliged under pain of sin to bring Holy Communion to the dying at any hour of the day or night.",
+        "When I speak of a great journey from this world to the next, from earth to Heaven, you must not understand me to mean that it is a great many miles from earth to Heaven, or that it takes a long time to go to the next world. No. We cannot measure the distance, nor does it take time to get there. The instant we die, no matter where that happens, our soul is in the next world, and judged by God."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L23.Q908",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 908,
+      "question": "Is the Holy Communion called by any other name when given to one in danger of death?",
+      "text": "When the Holy Communion is given to one in danger of death, it is called Viaticum, and is given with its own form of prayer. In giving Holy Communion the priest says: \"May the body of Our Lord Jesus Christ guard your soul to eternal life.\" In giving Holy Viaticum he says: \"Receive, brother (or sister), the Viaticum of the body of Our Lord Jesus Christ, which will guard you from the wicked enemy and lead you into eternal life.\""
+    },
+    {
+      "id": "baltimore-catechism:L23.Q909",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 909,
+      "council_question": 259,
+      "question": "When are we bound to receive Holy Communion?",
+      "text": "We are bound to receive Holy Communion, under pain of mortal sin, during the Easter time and when in danger of death."
+    },
+    {
+      "id": "baltimore-catechism:L23.Q910",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 910,
+      "council_question": 260,
+      "question": "Is it well to receive Holy Communion often?",
+      "text": "It is well to receive Holy Communion often, as nothing is a greater aid to a holy life than often to receive the Author of all grace and the Source of all good."
+    },
+    {
+      "id": "baltimore-catechism:L23.Q911",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 911,
+      "question": "How shall we know how often we should receive Holy Communion?",
+      "text": "We shall know how often we shall receive Holy Communion only from the advice of our confessor, by whom we must be guided, and whom we must strictly obey in this as well as in all matters concerning the state of our soul."
+    },
+    {
+      "id": "baltimore-catechism:L23.Q912",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 912,
+      "question": "What is a spiritual Communion?",
+      "text": "A spiritual communion is an earnest desire to receive Communion in reality, by which desire we make all preparations and thanksgivings that we would make in case we really received the Holy Eucharist. Spiritual Communion is an act of devotion that must be pleasing to God and bring us blessings from Him."
+    },
+    {
+      "id": "baltimore-catechism:L23.Q913",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 913,
+      "council_question": 261,
+      "question": "What should we do after Holy Communion?",
+      "text": "After Holy Communion we should spend some time in adoring Our Lord, in thanking Him for the grace we have received, and in asking Him for the blessings we need."
+    },
+    {
+      "id": "baltimore-catechism:L23.Q914",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 914,
+      "question": "What length of time should we spend in thanksgiving after Holy Communion?",
+      "text": "We should spend sufficient time in Thanksgiving after Holy Communion to show due reverence to the Blessed Sacrament; for Our Lord is personally with us as long as the appearance of bread and wine remains."
+    },
+    {
+      "id": "baltimore-catechism:L23.Q915",
+      "type": "qa",
+      "lesson": 23,
+      "question_number": 915,
+      "question": "What should we be particular about when receiving Holy Communion?",
+      "text": "When receiving Holy Communion we should be particular: (1) About the respectful manner in which we approach and return from the altar; (2) About our personal appearance, especially neatness and cleanliness; (3) About raising our head, opening our mouth and putting forth the tongue in the proper manner; (4) About swallowing the Sacred Host; (5) About removing it carefully with the tongue, in case it should stick to the mouth, but never with the finger under any circumstances."
+    }
+  ]
+}

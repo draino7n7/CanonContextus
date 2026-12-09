@@ -1,0 +1,621 @@
+{
+  "schema_version": "1.0.0",
+  "work": "baltimore-catechism",
+  "work_title": "Baltimore Catechism No. 3 (1885)",
+  "text_status": "public_domain",
+  "lesson": 8,
+  "lesson_title": "On Our Lord's Passion, Death, Resurrection, and Ascension",
+  "question_range": [
+    369,
+    419
+  ],
+  "node_count": 52,
+  "nodes": [
+    {
+      "id": "baltimore-catechism:L8.Intro",
+      "type": "lesson_intro",
+      "lesson": 8,
+      "title": "Lesson 8 Introduction",
+      "text": "The Passion, that is, the terrible sufferings of Our Lord, began after the Last Supper, and ended at His death. On Thursday evening, Our Lord sat down for the last time with His dear Apostles. He had been talking, eating, and living with them for over three years; and now He is going to take His last meal with them before His death. He told them then how He was to suffer, and that one of them was going to betray Him. They were very much troubled, for only Judas himself knew what he was about to do."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q369",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 369,
+      "question": "What do we mean by Our Lord's Passion?",
+      "text": "By Our Lord's Passion we mean His dreadful sufferings from His agony in the garden till the moment of His death."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q370",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 370,
+      "council_question": 78,
+      "question": "What did Jesus Christ suffer?",
+      "text": "Jesus Christ suffered a bloody sweat, a cruel scourging, was crowned with thorns, and was crucified.",
+      "notes": [
+        "After the Supper, Our Lord went with His Apostles to a little country place just outside Jerusalem, and separated from it by a small stream. He told the three Apostles, Peter, James, and John, to stay near the entrance, and to watch and pray, while He Himself went further into the Garden of Olives, or Gethsemani, as this place was called, and throwing Himself upon His face, prayed long and earnestly, but the Apostles fell asleep.",
+        "We often find persons who are in great anguish or dread covered with a cold perspiration. Now, Our Lord's agony in the garden was so intense that great drops, not of sweat, but of blood, oozed from every pore, and trickled to the ground. There are three reasons given for this dreadful agony.",
+        "(1) The clear, certain knowledge of the sufferings so soon to be endured. If we were to be put to death tomorrow and knew exactly the manner of our death and the pain it would inflict, how great would be our fear! Our Lord, knowing all things, knew in every particular what He would have to undergo. Moreover, His sufferings were greater than ours could be, even if we suffered the same kind of death; because His body was most perfect, and therefore more susceptible of pain than ours. A wound in the eye, because the most sensitive and delicate part of the body, would cause us greater pain than a wound on the foot or hand. Thus, all the parts of Our Lord's body being so perfect and sensitive, we can scarcely imagine His dreadful torments, the very thought of which caused Him such agony.",
+        "(2) The sins, past, present, and future of all men. He knew all things, as we have said, and looking back upon the world He saw all the sins committed, of thought, word, and deed, from the time of Adam down to His own; and seeing all these offenses against His Father, He was very much grieved.",
+        "(3) The third reason why He grieved. He looked forward and saw how little many persons would profit by all the sufferings He was about to endure. He saw all the sins that would be committed from the time of His death down to the end of the world. He saw us also sinning with the rest. No wonder then that He suffered so much in the garden. This suffering on that night is called \"Our Lord's Agony in the Garden.\" That night Judas, who had betrayed Him to His enemies, came with a great band of soldiers and people, with swords and clubs, to make Our Lord a prisoner. He did not try to escape, but stood waiting for them, though all His Apostles, who had promised to stay with Him, ran away. Then the soldiers led Our Lord to the house of the Chief Priest. Then they gathered the priests, and gave Him a kind of trial, and said He was guilty of death. But at that time the Jews had no power to put persons to death according to the law; so they had to send Our Lord to Pontius Pilate, the Roman Governor, to be condemned, because they were under the power of the Romans. The Jews acted against their laws in the trial of Our Lord.",
+        "(1) They tried Him at night; and (2) they allowed Him no witnesses in His defense, but even employed false witnesses to testify against Him, and thus acted against all law and justice. Early in the morning they led Him to Pilate, who commanded that He should be scourged. Then they stripped Our Lord of His garments, fastened His hands to a low stone pillar, and there He was \"scourged\" by the Roman soldiers. The lashes used by the Romans were made of leather, with pieces of bone, iron, or steel fastened into it, so that every stroke would lay open the flesh. It is most likely these were the lashes used upon Our Lord till every portion of His body was bruised and bleeding, and they replaced His garments upon Him. Now, you know if you put a cloth upon a fresh wound the blood will soak into it and cause it to adhere to the mangled flesh. Our Blessed Lord's garment, thus saturated with His blood, adhered to His wounded body, and when again removed caused Him unspeakable pain. Next, the soldiers, because Our Lord had said He was a king--meaning a spiritual king--led Him into a large hall and mocked Him. They made a crown of long, sharp thorns, and forced it down upon His brow with a heavy rod or reed; every stroke driving the thorns into His head, and causing the blood to roll down His sacred face. They again took off His garments, and opened anew the painful wounds. Because kings wore purple, they put an old purple garment upon Him, and made Him a mock king, genuflecting in ridicule as they passed before Him. They struck Him in the face and spat upon Him; and yet it seems our patient Lord said not a word in complaint. Then they put His garments upon Him, and Pilate asked the people what he should do with Him, and they cried, \"Crucify Him.\" It was then Friday morning, and probably about ten or eleven o'clock. They made a cross of heavy beams, and laying it upon His shoulders, forced Him to carry it to Calvary--the place of execution, just outside the city; for it was not allowed to execute anyone in the city. Our Lord had not eaten anything from Thursday evening, and then with all He suffered and the loss of blood, He must have been very weak at eleven o'clock on Friday morning. He was weak, and fell many times under the Cross. His suffering was increased by seeing His Blessed Mother looking at Him. When He arrived at Calvary they tore off His garments and nailed Him to the Cross, driving the rough nails through His hands and feet. It was then about twelve o'clock. From twelve to three in the afternoon Our Blessed Saviour was hanging on the Cross, with a great multitude of His enemies about Him mocking and saying cruel things. Even the two thieves that were crucified with Him reviled Him, though one of them repented and was pardoned before death. Our Lord's poor Mother and His few friends stood at a little distance witnessing all that was going on. When Our Lord was thirsty His executioners gave Him gall to drink. At three o'clock He died, and there was an earthquake and darkness, and the people were sorely afraid.",
+        "But you will ask, how could these soldiers be so cruel? They were Romans; and in those days men called gladiators used to fight with swords before the Roman Emperor and all the people--just as actors play now for the amusement of their audience. People who could enjoy such scenes as men slaying one another in deadly conflict would scarcely be moved to pity by seeing a man scourged. Again, in the early ages of the Church, during the persecutions, the Emperors used to order the Christians to be thrown to wild beasts to be torn to pieces in the presence of the people--who applauded these horrible sights. They who could see so many put to death would not mind putting one to death, even in the most terrible manner."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L8.Q371",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 371,
+      "question": "When did Our Lord suffer the \"bloody sweat\"?",
+      "text": "Our Lord suffered the \"bloody sweat\" while drops of blood came forth from every pore of His body, during His agony in the Garden of Olives, near Jerusalem, where He went to pray on the night His Passion began."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q372",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 372,
+      "question": "Who accompanied Our Lord to the Garden of Olives on the night of His Agony?",
+      "text": "The Apostles Peter, James and John, the same who had witnessed His transfiguration on the mount, accompanied Our Lord to the Garden of Olives, to watch and pray with Him on the night of His agony."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q373",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 373,
+      "question": "What do we mean by the transfiguration of Our Lord?",
+      "text": "By the transfiguration of Our Lord we mean the supernatural change in His appearance when He showed Himself to His Apostles in great glory and brilliancy in which \"His face did shine as the sun and His garments became white as snow.\""
+    },
+    {
+      "id": "baltimore-catechism:L8.Q374",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 374,
+      "question": "Who were present at the transfiguration?",
+      "text": "There were present at the transfiguration--besides the Apostles Peter, James and John, who witnessed it--the two great and holy men of the Old Law, Moses and Elias, talking with Our Lord."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q375",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 375,
+      "question": "What caused Our Lord's agony in the garden?",
+      "text": "It is believed Our Lord's agony in the garden was caused: (1) By his clear knowledge of all He was soon to endure; (2) by the sight of the many offenses committed against His Father by the sins of the whole world; (3) by His knowledge of men's ingratitude for the blessings of redemption."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q376",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 376,
+      "question": "Why was Christ cruelly scourged?",
+      "text": "Christ was cruelly scourged by Pilate's orders, that the sight of His bleeding body might move His enemies to spare His life."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q377",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 377,
+      "question": "Why was Christ crowned with thorns?",
+      "text": "Christ was crowned with thorns in mockery because He had said He was a King."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q378",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 378,
+      "question": "Could Christ, if He pleased, have escaped the tortures of His Passion?",
+      "text": "Christ could, if He pleased, have escaped the tortures of His Passion, because He foresaw them and had it in His power to overcome His enemies."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q379",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 379,
+      "question": "Was it necessary for Christ to suffer so much in order to redeem us?",
+      "text": "It was not necessary for Christ to suffer so much in order to redeem us, for the least of His sufferings was more than sufficient to atone for all the sins of mankind. By suffering so much He showed His great love for us."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q380",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 380,
+      "question": "Who betrayed Our Lord?",
+      "text": "Judas, one of His Apostles, betrayed Our Lord, and from His sin we may learn that even the good may become very wicked by the abuse of their free will."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q381",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 381,
+      "question": "How was Christ condemned to death?",
+      "text": "Through the influence of those who hated Him, Christ was condemned to death, after an unjust trial, at which false witnesses were induced to testify against Him."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q382",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 382,
+      "council_question": 79,
+      "question": "On what day did Christ die?",
+      "text": "Christ died on Good Friday.",
+      "notes": [
+        "\"Good Friday,\" so called since that time."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L8.Q383",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 383,
+      "council_question": 80,
+      "question": "Why do you call that day \"good\" on which Christ died so sorrowful a death?",
+      "text": "We call that day good on which Christ died because by His death He showed His great love for man, and purchased for him every blessing."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q384",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 384,
+      "question": "How long was Our Lord hanging on the cross before He died?",
+      "text": "Our Lord was hanging on the Cross about three hours before He died. While thus suffering, His enemies stood around blaspheming and mocking Him. By His death He proved Himself a real mortal man, for He could not die in His divine nature."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q385",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 385,
+      "question": "What do we call the words Christ spoke while hanging on the Cross?",
+      "text": "We call the words Christ spoke while hanging on the Cross \"the seven last words of Jesus on the Cross.\" They teach us the dispositions we should have at the hour of death."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q386",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 386,
+      "question": "Repeat the seven last words or sayings of Jesus on the Cross.",
+      "text": "The seven last words or sayings of Jesus on the Cross are: (1) \"Father, forgive them, for they know not what they do,\" in which He forgives and prays for His enemies. (2) \"Amen, I say to thee, this day thou shalt be with Me in Paradise,\" in which He pardons the penitent sinner. (3) \"Woman, behold thy Son\"--\"Behold thy Mother,\" in which He gave up what was dearest to Him on earth, and gave us Mary for our Mother. (4) \"My God, my God, why hast Thou forsaken Me?\" from which we learn the suffering of His mind. (5) \"I thirst,\" from which we learn the suffering of His body. (6) \"All is consummated,\" by which He showed the fulfillment of all the prophecies concerning Him and the completion of the work of our redemption. (7) \"Father, into Thy hands I commend my spirit,\" by which He showed His perfect resignation to the Will of His Eternal Father."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q387",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 387,
+      "question": "What happened at the death of Our Lord?",
+      "text": "At the death of Our Lord there were darkness and earthquake; many holy dead came forth from their graves, and the veil concealing the Holy of Holies, in the Temple of Jerusalem, was torn asunder."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q388",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 388,
+      "question": "What was the Holy of Holies in the temple?",
+      "text": "The Holy of Holies was the sacred part of the Temple, in which the Ark of the Covenant was kept, and where the high priest consulted the Will of God."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q389",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 389,
+      "question": "What was the \"Ark of the Covenant\"?",
+      "text": "The Ark of the Covenant was a precious box in which were kept the tablets of stone bearing the written Commandments of God, the rod which Aaron changed into a serpent before King Pharao, and a portion of the manna with which the Israelites were miraculously fed in the desert. The Ark of the Covenant was a figure of the Tabernacle in which we keep the Holy Eucharist."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q390",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 390,
+      "question": "Why was the veil of the Temple torn asunder at the death of Christ?",
+      "text": "The veil of the Temple was torn asunder at the death of Christ because at His death the Jewish religion ceased to be the true religion, and God no longer manifested His presence in the Temple."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q391",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 391,
+      "question": "Why did the Jewish religion, which up to the death of Christ had been the true religion, cease at that time to be the true religion?",
+      "text": "The Jewish religion, which, up to the death of Christ, had been the true religion, ceased at that time to be the true religion, because it was only a promise of the redemption and figure of the Christian religion, and when the redemption was accomplished and the Christian religion established by the death of Christ, the promise and the figure were no longer necessary."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q392",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 392,
+      "question": "Were all the laws of the Jewish religion abolished by the establishment of Christianity?",
+      "text": "The moral laws of the Jewish religion were not abolished by the establishment of Christianity, for Christ came not to destroy these laws, but to make them more perfect. Its ceremonial laws were abolished when the Temple of Jerusalem ceased to be the House of God."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q393",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 393,
+      "question": "What do we mean by moral and ceremonial laws?",
+      "text": "By \"moral\" laws we mean laws regarding good and evil. By \"ceremonial\" laws we mean laws regulating the manner of worshipping God in Temple or Church."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q394",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 394,
+      "council_question": 81,
+      "question": "Where did Christ die?",
+      "text": "Christ died on Mount Calvary.",
+      "notes": [
+        "\"Mount Calvary,\" a little hill just outside the city of Jerusalem. For every city they have a special prison or place where all their criminals are executed. Now, as the great Temple of God was in Jerusalem, the city itself was called the City of God, because in the Temple God spoke to the priests in the Holy of Holies. The Temple was divided into two parts: one part, something like the body of our churches, called the Holy, and the other part, where the Ark of the Covenant was kept, called the Holy of Holies. It had about the same relation to the Temple as our altar and sanctuary have to our churches. The Ark of the Covenant was a box about four feet long, two and a half feet high, and two and a half feet wide, made of the finest wood, and ornamented with gold in the most beautiful manner. In it were the tables of stone, on which were written the Commandments of God; also the rod that Aaron--Moses' brother--changed into a serpent before King Pharaoh; also some of the manna with which the people were miraculously fed during their forty years' journey in the desert when they fled out of Egypt. All these things were figures of the true religion. The Ark itself was a figure of the tabernacle, and the manna of the Holy Eucharist. The Holy of Holies was hidden from the people by a veil. Only the Chief Priest was allowed into that sacred place, and but once a year. The veil--called the veil of the Temple--hiding that Holy of Holies, though the things mentioned above were no longer in it, was torn asunder when Our Lord died on the Cross (Matt. 27:51); because after His death there was no need any longer of figures; for after His death we have the tabernacle itself and the real manna, the real bread from Heaven, viz., the body of Our Lord. The veil was rent to show also that God would not remain any longer in the Temple, but would be for the future only in the Christian Church. On account of all these things, therefore, Jerusalem was called the Holy City, and no criminals were put to death in it, but were conducted to Calvary--which means the place of skulls--and were there put to death. I now call your attention to one thing. If the Jews showed such great respect and reverence for the Ark containing only figures of the Blessed Sacrament, how should we behave in the presence of the tabernacle on the altar containing the Blessed Sacrament itself!"
+      ],
+      "citations": [
+        {
+          "raw": "Matt. 27:51",
+          "label": "Matthew 27:51",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 27,
+          "verse": 51,
+          "target": "douay-rheims:Matt.27.51",
+          "targets": [
+            "douay-rheims:Matt.27.51"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L8.Q395",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 395,
+      "question": "Where was Mount Calvary, and what does the name signify?",
+      "text": "Mount Calvary was the place of execution, not far from Jerusalem; and the name signifies the \"place of skulls.\""
+    },
+    {
+      "id": "baltimore-catechism:L8.Q396",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 396,
+      "council_question": 82,
+      "question": "How did Christ die?",
+      "text": "Christ was nailed to the Cross, and died on it between two thieves.",
+      "notes": [
+        "\"Two thieves,\" because they thought this would make His death more disgraceful--making Him equal to common criminals. One of these thieves, called the penitent thief, repented of his sins and received Our Lord's pardon before his death. The other thief died in his sins. Holy writers tell us that one of these thieves was saved to give poor sinners hope, and to teach them that they may save their souls at the very last moment of their lives if only they are heartily sorry for their sins and implore God's pardon for them. The other thief remained and died impenitent, that sinners may fear to put off their conversion to the hour of death, thus rashly presuming on God's mercy. Persons who willfully delay their conversion and put off their repentance to the last moment, living bad lives with the hope of dying well, may not accept the grace to repent at the last moment, but may, like the unfortunate, impenitent thief, die as they lived, in a state of sin."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L8.Q397",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 397,
+      "question": "Why was Our Lord crucified between thieves?",
+      "text": "Our Lord was crucified between thieves that His enemies might thus add to His disgrace by making Him equal to the worst criminals."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q398",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 398,
+      "council_question": 83,
+      "question": "Why did Christ suffer and die?",
+      "text": "Christ suffered and died for our sins.",
+      "notes": [
+        "It was not necessary for Our Lord to suffer so much, but He did it to show how much He loved us and valued our souls, and how much He was willing to give for them. We, alas! do not value our souls as Christ did; we sometimes sell them for the merest trifle--a moment's gratification. How sinful!"
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L8.Q399",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 399,
+      "question": "How was Our Lord's body buried?",
+      "text": "Our Lord's body was wrapped in a clean linen cloth and laid in a new sepulchre or tomb cut in a rock, by Joseph of Arimathea and other pious persons who believed in Our Divine Lord."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q400",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 400,
+      "council_question": 84,
+      "question": "What lessons do we learn from the sufferings and death of Christ?",
+      "text": "From the sufferings and death of Christ we learn the great evil of sin, the hatred God bears to it, and the necessity of satisfying for it.",
+      "notes": [
+        "We learn \"the great evil of sin\" also from the misery it brought into the world; the \"hatred God bears to it,\" from the punishment He inflicted on the wicked angels and on our first parents for it; and lastly, the \"necessity of satisfying for it,\" from the fact that God allowed His dear and only Son to suffer death itself for the sins even of others."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L8.Q401",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 401,
+      "council_question": 85,
+      "question": "Whither did Christ's soul go after His death?",
+      "text": "After Christ's death His soul descended into hell."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q402",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 402,
+      "council_question": 86,
+      "question": "Did Christ's soul descend into the hell of the damned?",
+      "text": "The hell into which Christ's soul descended was not the hell of the dammed, but a place or state of rest called Limbo, where the souls of the just were waiting for Him.",
+      "notes": [
+        "Hell had many meanings in olden times. The grave was sometimes called hell. Jacob, when he heard that wild beasts had devoured his son Joseph, said: \"I will go down with sorrow into hell.\" He meant the grave. Limbo is not the same as Purgatory. It does not exist now, or, if it does, is only for little children who have never committed actual sin and who have died without Baptism. They will never get into Heaven or see God, but they will not have to suffer pains as they who are in Purgatory or Hell endure."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L8.Q403",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 403,
+      "council_question": 87,
+      "question": "Why did Christ descend into Limbo?",
+      "text": "Christ descended into Limbo to preach to the souls who were in prison--that is, to announce to them the joyful tidings of their redemption."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q404",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 404,
+      "council_question": 88,
+      "question": "Where was Christ's body while His soul was in Limbo?",
+      "text": "While Christ's soul was in Limbo His body was in the holy sepulchre.",
+      "notes": [
+        "\"Sepulchre\" is the same as tomb. It is like a little room. In it the coffin is not covered up with earth as it is in the grave, but is placed upon a stand. We call such places vaults, and you can see many of them in any cemetery or burying ground. Sometimes they are cut in the side of elevated ground with their entrance level with the road, and sometimes they are built altogether under the ground. The one in which Our Lord was placed was cut out of the side of a rock, and had for a door a great stone against the entrance. Our Lord was not placed in a coffin, but was wrapped in a linen cloth. It was the custom of the Jewish people and of many other ancient nations to embalm the bodies of the dead, wrap them in cloths, and cover them with sweet spices. (Matt. 27:59). Thus it was that Mary Magdalene and other good women came early in the morning to anoint the body of Our Lord. But you will say, why did they not do it on Friday evening or night? The reason was this: The day with the Jews began at sunset--generally about six o'clock--and ended at sunset on the next evening. We count our twenty-four hours, or day, from twelve at midnight till twelve the next night. Therefore, with the Jews six o'clock on Friday evening was the beginning of Saturday. They kept Saturday, or the Sabbath, instead of Sunday as a day of worship. On that day, which they kept very strictly, it was not allowable to do work of any kind; so they could not anoint Our Lord's body till the Sabbath ended, which was about six o'clock, or sunset on Saturday evening. So, as the Holy Scripture tells us, they came very early in the morning; for Mary Magdalene and these good women were Jews, and strictly observed the Jewish law. You must know that Our Lord Himself, the Blessed Virgin, St. Joseph, and the Apostles were Jews; and that the Jewish religion was the true religion up to the coming of Our Lord; but as it was only a figure and a promise of the Christian religion, it ceased to have any meaning or to be the true religion when the Christian religion itself was established by Our Lord."
+      ],
+      "citations": [
+        {
+          "raw": "Matt. 27:59",
+          "label": "Matthew 27:59",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 27,
+          "verse": 59,
+          "target": "douay-rheims:Matt.27.59",
+          "targets": [
+            "douay-rheims:Matt.27.59"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L8.Q405",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 405,
+      "council_question": 89,
+      "question": "On what day did Christ rise from the dead?",
+      "text": "Christ rose from the dead, glorious and immortal, on Easter Sunday, the third day after His death.",
+      "notes": [
+        "\"Rose\" by His own power. This is the greatest of all Our Lord's miracles, because all He taught is confirmed by it and depends upon it. A miracle is a work that can be performed only by God, or by someone to whom He has given the power. If anyone performs a real miracle to prove what he says, his words must be true; for God, who is infinite truth, could not sanction a lie--could not help an impostor to deceive us. Now Our Lord said He was the Son of God; that He could forgive sins, etc.; and He performed miracles to prove what He said. Therefore He must have told the truth. So all those whom God sent to do any great work were given the power to perform miracles that the people might know they were really messengers from God. They, on the other hand, who claim--as many have done from time to time in the world--that they have been sent by God to do some great work, and can give no convincing proof of their mission, are not to be believed. Thus, when Martin Luther claimed that he was sent by God to reform the Catholic Church--which had existed nearly 1,500 years before he was born--he performed no miracles, nor did he give any other proof that he had any such commission from God; and he cannot therefore be believed.",
+        "God has established all the laws of nature permanently. They will not vary or change, so that we can depend upon them. We can always be sure that the sun will rise and set; that the seasons will come; that fire will burn, etc. Now, if we see three young men in a great fiery furnace without being burned (Dan. 3), we say it is a great miracle; because naturally the fire would burn them up if God did not prevent it. Again, water will not stand up like a high wall without something keeping it back; it will always run about and fill every empty spot near it. If, therefore, we see water standing up like a high wall, as it did in the Red Sea at the command of Moses, and in the River Jordan, we say it is a miracle. So in all cases where the laws of nature do not work in the ordinary manner, we say a miracle is being performed. Now Our Lord performed many such miracles--many times He suspended the laws of nature--which God alone can do, since He alone established them. Our Lord called back the soul to the body after death, thus raising the dead. He healed the sick, gave sight to the blind, cured the lame, etc., when all medicine and natural means were useless. He did all these things instantly as a rule, and without remedies. Therefore His miracles prove His divine power. Since the resurrection was a great miracle, and Our Lord performed it to prove that He was the true and only Son of God, He must have been just what He said He was.",
+        "\"Glorious.\" Our Lord rose in the same body He had before His death; but when He rose it had new qualities--it was glorified. The qualities of a glorified body are four, viz.: brilliancy, agility, subtility, and impassability. (1) It has brilliancy; that is, it shines like a light; it gives forth light; the soul shines through the body. You have heard of the Transfiguration of Our Lord. One day He took three of His Apostles--Peter, James, and John--unto a high mountain (Matt. 17); and as He was speaking to them, suddenly His whole body began to shine like the sun. Then Moses and Elias--two great and holy men of the Old Law--came and conversed with Him. The Apostles were astonished and delighted at the sight, and wished to remain there always. Our Lord's body at that time showed one of the qualities of a glorified body. The same three Apostles that saw Him thus transfigured and heard the voice of the Heavenly Father saying, \"This is My beloved Son,\" were present in the garden during Our Lord's agony. He allowed them to see the Transfiguration, so that when they should see Him suffering as man, they would remember that they saw Him on the mountain glorified as God. (2) Agility; that is, a glorified body can move rapidly from one place to another, like the lightning itself. After His resurrection Our Lord was in Jerusalem, and almost immediately He appeared near the village of Emmaus to two disciples going there. (Luke 24). They had left Jerusalem after the Crucifixion, probably through fear, and were going along together talking about what had happened during the days of Our Lord's Passion. Suddenly Our Lord came and walked and talked with them, but they did not know Him. They asked Him to stay that night at their house, for it was growing dark. He did not stop with them, and at supper they knew Him, and then He vanished from their sight. An ordinary person would have to get up and walk away; but He vanished, showing on this occasion the second quality of His glorified body--agility. (3) Subtility; that is, such a body can go where it pleases and cannot be resisted by material things. It can pass through closed doors or gates, and even walls cannot keep it out. It passes through everything, as light does through glass without breaking it. At one time after Our Lord's resurrection the Apostles were gathered together in a room, for they were still afraid of being put to death, and the doors were tightly closed. Suddenly Our Lord stood in the midst of them and said: \"Peace be to you.\" (John 20:19). They did not open the door for Him; neither wood nor stone could keep Him out: and thus He showed that His body had the third quality. (4) His body had the fourth quality also--impassability, which means that it can no longer suffer. Before His death, and at it, Our Lord suffered dreadful torments, as you know; but after His resurrection nothing could injure or hurt Him. The spear could not hurt His side, nor the nails His hands, nor the thorns His head. Shortly after His resurrection Our Lord appeared to His Apostles while Thomas, one of them, was absent. (John 20:24). When Thomas returned, the other Apostles told him that they had seen the Lord risen from the dead; but he would not believe them, saying: \"Unless I see the holes where the nails were in His hands and feet, and put my finger into His side, I will not believe.\" Now Our Lord, knowing all things, knew this also; so He came again when Thomas was present, and said to him: \"Now, Thomas, put your hand into My side.\" Thomas cried out: \"My Lord and my God!\" He believed then, because he saw. Now if this body of Our Lord's had been an ordinary body, it would have caused Him pain to allow anyone to put his hand into the wound; but it was impassable. It seems very strange, does it not, that Thomas would not believe what the other Apostles told him? God permitted this. Why? Because, if they all believed easily, some enemies of Our Lord might say the Apostles were simple men that believed everything without any proof. Now they cannot truly say so, because here was one of the Apostles, Thomas, who would not believe without the very strongest kind of proof. Another person, one would think, would have been satisfied with seeing Our Lord's wounds; but Thomas would not trust even his eyes--he must also touch before he would believe: showing, therefore, that the Apostles were not deceived in anything Our Lord did in their presence, for they had always the most convincing proofs.",
+        "After the Resurrection, at the last day, the bodies of all those who are to be in Heaven will have the qualities I have mentioned; that is, they will be glorified bodies.",
+        "Speaking of Our Lord's wounds, I might tell you what the stigmata means, if you should ever hear or read of it. There have been some persons in the world--saints, of course--who have had upon their hands, feet, and side wounds just like those Our Lord had, and these wounds caused them great pain. For example, St. Francis of Assisi (see Butler's Lives of the Saints, Oct. 4th). Up to 1883--that is, only a few years ago--there lived in Belgium a young girl named Louise Lateau who had the stigmata. We have the most positive proof of it, as you may see in the accounts of her life now published. Her wounds caused her great pain and bled every Friday for many years. She was a delicate seamstress, and lived with her mother and sisters in almost continual poverty. She had always been remarkable for her true piety, patience in suffering, and charity to the sick. I mention this young girl because she lived in our own time, and is the latest person we know of who had the stigmata, or wounds of Our Lord. So if you ever hear of the stigmata of St. Francis or others, you will know that it means wounds like those of Our Lord impressed on their bodies in a miraculous manner.",
+        "\"Immortal\"--that is never to die again, as it will be with us also after the Resurrection.",
+        "\"The third day.\" It was not three full days, but the parts of three days. Suppose someone should ask you on Friday evening how long from now to Sunday; you would answer: Sunday will be the third day from today. You would count thus: Friday one, Saturday two, and Sunday itself three. So it was with Our Lord. He died on Friday at about three in the afternoon, and remained in the sepulchre till Sunday morning."
+      ],
+      "citations": [
+        {
+          "raw": "Dan. 3",
+          "label": "Daniel 3",
+          "scheme": "vulgate",
+          "osis": "Dan",
+          "chapter": 3,
+          "granularity": "chapter",
+          "target": "douay-rheims:Dan.3",
+          "targets": [
+            "douay-rheims:Dan.3"
+          ]
+        },
+        {
+          "raw": "Matt. 17",
+          "label": "Matthew 17",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 17,
+          "granularity": "chapter",
+          "target": "douay-rheims:Matt.17",
+          "targets": [
+            "douay-rheims:Matt.17"
+          ]
+        },
+        {
+          "raw": "Luke 24",
+          "label": "Luke 24",
+          "scheme": "vulgate",
+          "osis": "Luke",
+          "chapter": 24,
+          "granularity": "chapter",
+          "target": "douay-rheims:Luke.24",
+          "targets": [
+            "douay-rheims:Luke.24"
+          ]
+        },
+        {
+          "raw": "John 20:19",
+          "label": "John 20:19",
+          "scheme": "vulgate",
+          "osis": "John",
+          "chapter": 20,
+          "verse": 19,
+          "target": "douay-rheims:John.20.19",
+          "targets": [
+            "douay-rheims:John.20.19"
+          ]
+        },
+        {
+          "raw": "John 20:24",
+          "label": "John 20:24",
+          "scheme": "vulgate",
+          "osis": "John",
+          "chapter": 20,
+          "verse": 24,
+          "target": "douay-rheims:John.20.24",
+          "targets": [
+            "douay-rheims:John.20.24"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L8.Q406",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 406,
+      "question": "Why is the Resurrection the greatest of Christ's miracles?",
+      "text": "The Resurrection is the greatest of Christ's miracles because all He taught and did is confirmed by it and depends upon it. He promised to rise from the dead and without the fulfillment of that promise we could not believe in Him."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q407",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 407,
+      "question": "Has any one ever tried to disprove the miracle of the resurrection?",
+      "text": "Unbelievers in Christ have tried to disprove the miracle of the resurrection as they have tried to disprove all His other miracles; but the explanations they give to prove Christ's miracles false are far more unlikely and harder to believe than the miracles themselves."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q408",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 408,
+      "question": "What do we mean when we say Christ rose \"glorious\" from the dead?",
+      "text": "When we say Christ rose \"glorious\" from the dead we mean that His body was in a glorified state; that is, gifted with the qualities of a glorified body."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q409",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 409,
+      "question": "What are the qualities of a glorified body?",
+      "text": "The qualities of a glorified body are: (1) Brilliancy, by which it gives forth light; (2) Agility, by which it moves from place to place as rapidly as an angel; (3) Subtility, by which material things cannot shut it out; (4) Impassibility, by which it is made incapable of suffering."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q410",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 410,
+      "question": "Was Christ three full days in the tomb?",
+      "text": "Christ was not three full days, but only parts of three days in the tomb."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q411",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 411,
+      "council_question": 90,
+      "question": "How long did Christ stay on earth after His resurrection?",
+      "text": "Christ stayed on earth forty days after His resurrection, to show that He was truly risen from the dead, and to instruct His apostles.",
+      "notes": [
+        "After Our Lord's resurrection He remained on earth forty days: but you must not think He was visible all that time. No. He did not appear to everybody, but only to certain persons, and not all the time to them either. He appeared to His Apostles and others in all about nine times; at least, we know for certain that He appeared nine times, though He may have appeared oftener. He showed that \"He was truly risen,\" for He ate with His Apostles and conversed with them. (Luke 24:42). It was after the resurrection that He breathed on them and gave them the power to forgive sins. (John 20)."
+      ],
+      "citations": [
+        {
+          "raw": "Luke 24:42",
+          "label": "Luke 24:42",
+          "scheme": "vulgate",
+          "osis": "Luke",
+          "chapter": 24,
+          "verse": 42,
+          "target": "douay-rheims:Luke.24.42",
+          "targets": [
+            "douay-rheims:Luke.24.42"
+          ]
+        },
+        {
+          "raw": "John 20",
+          "label": "John 20",
+          "scheme": "vulgate",
+          "osis": "John",
+          "chapter": 20,
+          "granularity": "chapter",
+          "target": "douay-rheims:John.20",
+          "targets": [
+            "douay-rheims:John.20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L8.Q412",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 412,
+      "question": "Was Christ visible to all and at all times during the forty days He remained on earth after His resurrection?",
+      "text": "Christ was not visible to all nor at all times during the forty days He remained on earth after His resurrection. We know that He appeared to His apostles and others at least nine times, though He may have appeared oftener."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q413",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 413,
+      "question": "How did Christ show that He was truly risen from the dead?",
+      "text": "Christ showed that He was truly risen from the dead by eating and conversing with His Apostles and others to whom He appeared. He showed the wounds in His hands, feet and side, and it was after His resurrection that He gave to His Apostles the power to forgive sins."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q414",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 414,
+      "council_question": 91,
+      "question": "After Christ had remained forty days on earth, whither did He go?",
+      "text": "After forty days Christ ascended into heaven, and the day on which he ascended into heaven is called Ascension Day.",
+      "notes": [
+        "One day He was on a mountain with His Apostles and disciples; and as He was talking to them He began to rise up slowly and quietly, just as you have sometimes seen a balloon soar up into the air without noise. Higher and higher He ascended; and as they gazed up at Him, the clouds opened to receive Him, then closed under Him: and that was the last of Our Lord's mission as man upon earth. The Ascension took place forty days after the resurrection. (Acts 1)."
+      ],
+      "citations": [
+        {
+          "raw": "Acts 1",
+          "label": "Acts of the Apostles 1",
+          "scheme": "vulgate",
+          "osis": "Acts",
+          "chapter": 1,
+          "granularity": "chapter",
+          "target": "douay-rheims:Acts.1",
+          "targets": [
+            "douay-rheims:Acts.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L8.Q415",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 415,
+      "question": "Where did the ascension of Our Lord take place?",
+      "text": "Christ ascended into heaven from Mount Olivet, the place made sacred by His agony on the night before His death."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q416",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 416,
+      "question": "Who were present at the ascension and who ascended with Christ?",
+      "text": "From various parts of Scripture we may conclude there were about 125 persons--though traditions tell us there was a greater number--present at the Ascension. They were the Apostles, the Disciples, the pious women and others who had followed Our Blessed Lord. The souls of the just who were waiting in Limbo for the redemption ascended with Christ."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q417",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 417,
+      "question": "Why is the paschal candle which is lighted on Easter morning extinguished at the Mass on Ascension Day?",
+      "text": "The paschal candle which is lighted on Easter morning signifies Christ's visible presence on earth, and it is extinguished on Ascension Day to show that He, having fulfilled all the prophecies concerning Himself and having accomplished the work of redemption, has transferred the visible care of His Church to His Apostles and returned in His body to heaven."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q418",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 418,
+      "council_question": 92,
+      "question": "Where is Christ in heaven?",
+      "text": "In heaven Christ sits at the right hand of God the Father Almighty."
+    },
+    {
+      "id": "baltimore-catechism:L8.Q419",
+      "type": "qa",
+      "lesson": 8,
+      "question_number": 419,
+      "council_question": 93,
+      "question": "What do you mean by saying that Christ sits at the right hand of God?",
+      "text": "When I say that Christ sits at the right hand of God I mean that Christ as God is equal to His Father in all things, and that as man He is in the highest place in heaven next to God."
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.0.0",
+  "work": "baltimore-catechism",
+  "work_title": "Baltimore Catechism No. 3 (1885)",
+  "text_status": "public_domain",
+  "lesson": 3,
+  "lesson_title": "On the Unity and Trinity of God",
+  "question_range": [
+    180,
+    205
+  ],
+  "node_count": 27,
+  "nodes": [
+    {
+      "id": "baltimore-catechism:L3.Intro",
+      "type": "lesson_intro",
+      "lesson": 3,
+      "title": "Lesson 3 Introduction",
+      "text": "\"Unity\" means to be one, and \"Trinity,\" three in one."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q180",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 180,
+      "question": "What does \"unity,\" and what does \"trinity\" mean?",
+      "text": "\"Unity\" means being one, and \"trinity\" means three-fold or three in one."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q181",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 181,
+      "question": "Can we find an example to fully illustrate the mystery of the Blessed Trinity?",
+      "text": "We cannot find an example to fully illustrate the mystery of the Blessed Trinity, because the mysteries of our holy religion are beyond comparison."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q182",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 182,
+      "council_question": 21,
+      "question": "Is there but one God?",
+      "text": "Yes; there is but one God."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q183",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 183,
+      "council_question": 22,
+      "question": "Why can there be but one God?",
+      "text": "There can be but one God because God, being supreme and infinite, cannot have an equal.",
+      "notes": [
+        "\"Supreme,\" that is, the highest. \"Equal,\" when two are equal one has everything the other has. You could say one pen is the equal of another if it is just as nice and will write just as well; one mechanic is the equal of another if he can do the work equally well. Two boys are equal in class if they have exactly the same marks at the end of the month or year. You could not have two persons chief. For example, you could not have two chief generals in an army; two presidents in the nation, or two governors in a state, or two mayors in a city, or two principals in a school, unless they divide equally their power, and then they will be equals and neither of them chief. God cannot divide His power with anyone--so as to give it away entirely--because we say He is infinite, and that means to have all. Others have only the loan of their power from God. Therefore, all power and authority come from God; so that when we disobey our parents or superiors who are placed over us, we disobey God Himself."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L3.Q184",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 184,
+      "question": "What does \"supreme\" mean?",
+      "text": "\"Supreme\" means the highest in authority; also the most excellent or greatest possible in anything. Thus in all things God is supreme, and in the Church the Pope is supreme."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q185",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 185,
+      "question": "When are two persons said to be equal?",
+      "text": "Two persons are said to be equal when one is in no way greater than or inferior to the other."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q186",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 186,
+      "council_question": 23,
+      "question": "How many persons are there in God?",
+      "text": "In God there are three Divine persons, really distinct, and equal in all things--the Father, the Son, and the Holy Ghost.",
+      "notes": [
+        "\"Distinct,\" not mingled together. We call the first and second persons Father and Son, because the second is begotten by the first person, and not to indicate that there is any difference in their age. We always see in the world that a father is older than his son, so we get the idea perhaps that it is the same in the Holy Trinity. But it is not so. God the Father, and God the Son, and God the Holy Ghost existed from all eternity, and one did not exist before the other. God the Son is just as old as God the Father, and this is another great mystery. Even in nature we see that two things may begin to exist at the same time, and yet one be the cause of the other. You know that fire is the cause of heat; and yet the heat and the fire begin at the same time. Though we cannot understand this mystery of the Father and Son, we must believe it on the authority of God, who teaches it. First, second, and third person in the Blessed Trinity does not mean, therefore, that one person was before the other, or brought into existence by the other."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L3.Q187",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 187,
+      "question": "What do \"divine\" and \"distinct\" mean?",
+      "text": "\"Divine\" means pertaining to God, and \"distinct\" means separate; that is, not confounded or mixed with any other thing."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q188",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 188,
+      "council_question": 24,
+      "question": "Is the Father God?",
+      "text": "The Father is God and the first Person of the Blessed Trinity."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q189",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 189,
+      "council_question": 25,
+      "question": "Is the Son God?",
+      "text": "The Son is God and the second Person of the Blessed Trinity."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q190",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 190,
+      "council_question": 26,
+      "question": "Is the Holy Ghost God?",
+      "text": "The Holy Ghost is God and the third Person of the Blessed Trinity."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q191",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 191,
+      "question": "Do \"first,\" \"second,\" and \"third\" with regard to the persons of the Blessed Trinity mean that one person existed before the other or that one is greater than the other?",
+      "text": "\"First,\" \"second,\" and \"third\" with regard to the persons of the Blessed Trinity do not mean that one person was before the other or that one is greater than the other; for all the persons of the Trinity are eternal and equal in every respect. These numbers are used to mark the distinction between the persons, and they show the order in which the one proceeded from the other."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q192",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 192,
+      "council_question": 27,
+      "question": "What do you mean by the Blessed Trinity?",
+      "text": "By the Blessed Trinity I mean one God in three Divine Persons."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q193",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 193,
+      "council_question": 28,
+      "question": "Are the three Divine Persons equal in all things?",
+      "text": "The three Divine Persons are equal in all things."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q194",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 194,
+      "council_question": 29,
+      "question": "Are the three Divine Persons one and the same God?",
+      "text": "The three Divine Persons are one and the same God, having one and the same Divine nature and substance.",
+      "notes": [
+        "Though they are one and the same, we sometimes attribute different works to them. For example, works of creation we attribute to God the Father; works of mercy to God the Son; and works of love and sanctification to the Holy Ghost; and you will often find them thus spoken of in pious books; but all such works are done by all the Persons of the Trinity; because such works are the works of God, and there is but one God."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L3.Q195",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 195,
+      "question": "What do we mean by the \"nature\" and \"substance\" of a thing?",
+      "text": "By the \"nature\" of a thing we mean the combination of all the qualities that make the thing what it is. By the \"substance\" of a thing we mean the part that never changes, and which cannot be changed without destroying the nature of the thing."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q196",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 196,
+      "council_question": 30,
+      "question": "Can we fully understand how the three Divine Persons are one and the same God?",
+      "text": "We cannot fully understand how the three Divine Persons are one and the same God, because this is a mystery.",
+      "notes": [
+        "\"Fully\"--entirely. We can partly understand it. We know what one God is and we know what three persons are; but how these two things go together is the part we do not understand--the mystery."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L3.Q197",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 197,
+      "council_question": 31,
+      "question": "What is a mystery?",
+      "text": "A mystery is a truth which we cannot fully understand.",
+      "notes": [
+        "\"A truth,\" that is, a revealed truth--one made known to us by God or His Church. It is a truth which we must believe though we cannot understand it. Let us take an example. When a boy goes to school he is taught that the earth is round like an orange and revolving in two ways, one causing day and night and the other producing the seasons: spring, summer, autumn, winter. The boy goes out into the country where he sees miles of level land and mountains thousands of feet in height. Again he goes out on the ocean where sailors tell him it is several miles in depth.",
+        "Now he may say: how can the earth be round if deep valleys, high mountains, and level plains prove to my senses the very opposite, and the countless things at rest upon its surface tell me it is motionless. Yet he believes even against the testimony of his senses that the earth is round and moving, because his teacher could have no motive in deceiving him; knows better than he, having learned more, and besides has been taught by others who after long years of careful study and research have discovered these things and know them to be true. If therefore we have to believe things that we do not understand on the authority of men, why should we not believe other truths on the authority of God? Yes, we must believe Him. If a boy knew all his teacher knew there would be no need of his going to school; he would be the equal in knowledge of his teacher, and if we knew all that God knows we would be as great as He. As well might we try to empty the whole ocean into the tiny holes that children dig in the sand by its shore, as fully to comprehend the wisdom of God. This is the mistake unbelievers make when they wish to understand with their limited intelligence the boundless knowledge and mysterious ways of God, and when they cannot understand refuse to believe. Are they not extremely foolish? Would you not ridicule the boy who refuses to believe that the earth is round and moving because he cannot understand it? As he grows older and learns more he will comprehend it better; so we, when we leave this world and come into the presence of God, shall see clearly many things that are unintelligible now. For the present, we have only to believe them on the authority of God teaching us. Another example. We take two little black seeds that look just alike and place them in the same kind of soil; we put the same kind of water upon them; they have the same sunlight and air, and yet when they grow up one has a red flower and one a blue. Where did the red and where did the blue come from? From the black seed, or the brown soil, or the pure water, air and sunlight? We do not know. It is there, and that is all. We see it and believe it, though we do not understand it.",
+        "So if we refuse to believe everything we do not understand, we shall soon believe very little and make ourselves ridiculous."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L3.Q198",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 198,
+      "question": "Is every truth which we cannot understand a mystery?",
+      "text": "Every truth which we cannot understand is not a mystery; but every revealed truth which no one can understand is a mystery."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q199",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 199,
+      "question": "Should we believe truths which we cannot understand?",
+      "text": "We should and often do believe truths which we cannot understand when we have proof of their existence."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q200",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 200,
+      "question": "Give an example of truths which all believe, though many do not understand them.",
+      "text": "All believe that the earth is round and moving, though many do not understand it. All believe that a seed planted in the ground will produce a flower or tree often with more than a thousand other seeds equal to itself, though many cannot understand how this is done."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q201",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 201,
+      "question": "Why must a divine religion have mysteries?",
+      "text": "A divine religion must have mysteries because it must have supernatural truths and God Himself must teach them. A religion that has only natural truths, such as man can know by reason alone, fully understand and teach, is only a human religion."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q202",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 202,
+      "question": "Why does God require us to believe mysteries?",
+      "text": "God requires us to believe mysteries that we may submit our understanding to Him."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q203",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 203,
+      "question": "By what form of prayer do we praise the Holy Trinity?",
+      "text": "We praise the Holy Trinity by a form of prayer called the Doxology, which has come down to us almost from the time of the Apostles."
+    },
+    {
+      "id": "baltimore-catechism:L3.Q204",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 204,
+      "question": "Say the Doxology.",
+      "text": "The Doxology is: \"Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.\""
+    },
+    {
+      "id": "baltimore-catechism:L3.Q205",
+      "type": "qa",
+      "lesson": 3,
+      "question_number": 205,
+      "question": "Is there any other form of the Doxology?",
+      "text": "There is another form of the Doxology, which is said in the celebration of the Mass. It is called the \"Gloria in excelsis\" or \"Glory be to God on high,\" &c., the words sung by the Angels at the birth of Our Lord."
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "schema_version": "1.0.0",
+  "work": "baltimore-catechism",
+  "work_title": "Baltimore Catechism No. 3 (1885)",
+  "text_status": "public_domain",
+  "lesson": 35,
+  "lesson_title": "On the First and Second Commandments of the Church",
+  "question_range": [
+    1325,
+    1348
+  ],
+  "node_count": 24,
+  "nodes": [
+    {
+      "id": "baltimore-catechism:L35.Q1325",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1325,
+      "question": "Are not the commandments of the Church also commandments of God?",
+      "text": "The commandments of the Church are also commandments of God, because they are made by His authority, and we are bound under pain of sin to observe them."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1326",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1326,
+      "question": "What is the difference between the commandments of God and the Commandments of the Church?",
+      "text": "The commandments of God were given by God Himself to Moses on Mount Sinai; the commandments of the Church were given on different occasions by the lawful authorities of the Church. The Commandments given by God Himself cannot be changed by the Church; but the commandments made by the Church itself may be changed by its authority as necessity requires."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1327",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1327,
+      "council_question": 389,
+      "question": "Which are the chief commandments of the Church?",
+      "text": "The chief commandments of the Church are six:\n\n1. To hear Mass on Sundays and holydays of obligation.\n\n2. To fast and abstain on the days appointed.\n\n3. To confess at least once a year.\n\n4. To receive the Holy Eucharist during the Easter time.\n\n5. To contribute to the support of our pastors.\n\n6. Not to marry persons who are not Catholics, or who are related to us within the third degree of kindred, nor privately without witnesses, nor to solemnize marriage at forbidden times.",
+      "notes": [
+        "1. To hear Mass on Sundays and holy days of obligation. 2. To fast and abstain on the days appointed. 3. To confess at least once a year. 4. To receive the Holy Eucharist during the Easter time. 5. To contribute to the support of our pastors. 6. Not to marry persons who are not Catholics, or who are related to us within the third degree of kindred, nor privately without witnesses, nor to solemnize marriage at forbidden times."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1328",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1328,
+      "question": "Why has the Church made commandments?",
+      "text": "The Church has made commandments to teach the faithful how to worship God and to guard them from the neglect of their religious duties."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1329",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1329,
+      "council_question": 390,
+      "question": "Is it a mortal sin not to hear Mass on a Sunday or a holyday of obligation?",
+      "text": "It is a mortal sin not to hear Mass on a Sunday or a holyday of obligation, unless we are excused for a serious reason. They also commit a mortal sin who, having others under their charge, hinder them from hearing Mass, without a sufficient reason.",
+      "notes": [
+        "\"Serious reason\"--that is, a very good reason, such as sickness, necessity of taking care of the sick, great danger of death, etc. Some persons when they go to the country in the summer believe themselves excused from hearing Mass because the church is a little further from them or the Mass at more inconvenient times than in the city. When they are in the country they are bound by the same obligations as the Catholics who live in that parish the whole year round, and they must go to Mass as these do, even if it is more inconvenient than in the city. Persons who have it in their power to select their own summer resort, should not, without great necessity, select a place where there is no Catholic church, and where they will be deprived of Mass and the Sacraments for several months, and where there is danger of their dying without the Sacraments. Some excuse themselves from going to Mass because they are too tired to rise in the morning. They should be ashamed to give such an excuse. Was our Blessed Lord not tired when He carried His Cross? He was tired, for He fell under it several times. And where was He going? To Calvary, to offer up the bloody sacrifice of the Cross for you. Will you plead fatigue as an excuse when you come to be judged by Him? Others again have a great habit of coming late for Mass. No matter at what hour the Mass may be, they will always be late; and I am afraid these persons will also be too late to enter Heaven. By coming late they show disrespect to Our Lord and distract others; and to avoid doing so, they should, when late, take a place in the rear of the church. When you are very late for one Mass, you should wait for the next--at least, for as much of the next as you did not hear in the first. You should not, however, begrudge a little extra time to God. To hear Mass properly, you should be in your place a few minutes before the priest comes out, and make up your mind what blessing you will ask, or for what intention you desire to hear the Mass.",
+        "\"Having others under their charge.\" Some parents are very careless about their children attending Mass, especially on holy days. Now, they must remember that in such neglect the sin will be theirs as well as the children's. Again, masters and mistresses do not at times give their workmen and servants sufficient opportunity to hear Mass, above all on holy days. All masters and mistresses must remember that they are bound not only to give their servants an opportunity to hear Mass, but they are bound as far as they conveniently can to see that they embrace the opportunity, just as they should see to their children in such matters. Catholics having in their employ others, such as engineers, drivers, conductors, etc., must make some arrangement between their men by which they will be able to attend Mass on Sundays and holy days. The same holds good for companies and corporations having under their charge a large force of men who are obliged by circumstances to work on Sundays."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1330",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1330,
+      "question": "What is a \"serious reason\" excusing one from the obligation of hearing Mass?",
+      "text": "A \"serious reason\" excusing one from the obligation of hearing Mass is any reason that makes it impossible or very difficult to attend Mass, such as severe illness, great distance from the Church, or the need of certain works that cannot be neglected or postponed."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1331",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1331,
+      "question": "Are children obliged, under pain of mortal sin, the same as grown persons, to hear Mass on Sundays and holydays of obligation?",
+      "text": "Children who have reached the use of reason are obliged under pain of mortal sin, the same as grown persons, to hear Mass on Sundays and holydays of obligation; but if they are prevented from so doing by parents, or others, then the sin falls on those who prevent them."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1332",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1332,
+      "council_question": 391,
+      "question": "Why were holydays instituted by the church?",
+      "text": "Holydays were instituted by the Church to recall to our minds the great mysteries of religion and the virtues and rewards of the saints.",
+      "notes": [
+        "For just the same reason that the government has legal holidays. What would the people of this country know or think at the present time about the Declaration of Independence, and all connected with it, if they did not celebrate from childhood every year, on the Fourth of July, the great day on which their forefathers claimed to be free and independent from the nation that was persecuting them? The Fourth of July keeps alive in our memory the struggles of our ancestors of one hundred years or more ago--their great battles, their sufferings and triumph, the blessings they secured for us, and for which we praise them. In like manner, the feast of the Resurrection of Our Lord keeps us in mind of the sad condition in which we were before Our Lord redeemed us, and how He liberated us from the slavery of the devil and secured for us so many wonderful blessings. Again, what would we remember about George Washington if we did not celebrate his birthday? That holiday keeps before our minds the life and actions of that great man and all he did for our benefit. So, too, when we celebrate every year the feast of a saint in the Church, it keeps before our minds his works and all that he did for God and the Church, and makes us anxious to imitate his virtues. On every day in the year the Church honors some mystery of our holy faith or some saint by saying Mass all over the world in honor of the feast, and by obliging the priests and bishops to say the divine office for the same purpose. The feast-day of a saint is generally the day on which he died; because that is considered the day on which he entered into Heaven--the day on which he was born into the new world.",
+        "The \"divine office\" is a collection of prayers, hymns, lessons, and psalms which every priest and bishop must read every day of his life. As it is said each day in honor of some particular mystery or saint, the greater part of it differs for each day. The prayers are to God, asking some grace or blessing in honor of the saint--generally such graces as were granted to the saint. The hymns are in the saint's honor; the lessons are parts of the Holy Scripture, or an account of the saint's life; and the psalms are those beautiful poems that King David composed and sang to God. The divine office is the prayer of the universal Church for its children, and if a priest neglects to say it he commits a mortal sin. It takes about an hour to say the whole divine office, but it is not intended to be said all at once. It is so divided that it is said at three times in the day. The part called \"Matins\" and \"Lauds\" is said very early in the morning and before Mass. The part called \"Little Hours\" is said later in the day; and the part called \"Vespers\" and \"Compline\" is said in the afternoon. See, therefore, how anxious the Church is for the good of its children, when it makes its bishops, priests, and religious pray daily for all the faithful, and send up in one voice the same prayer to the throne of God."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1333",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1333,
+      "question": "How many holydays of obligation are there in this country?",
+      "text": "In this country there are six holydays of obligation, namely, (1) Feast of the Immaculate Conception (Dec. 8th); (2) Christmas (Dec. 25th); (3) Feast of the Circumcision of Our Lord (Jan. 1st); (4) Feast of the Ascension of Our Lord (forty days after Easter); (5) Feast of the Assumption of the Blessed Virgin (Aug. 15th); and (6) Feast of All Saints (Nov. 1st)."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1334",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1334,
+      "council_question": 392,
+      "question": "How should we keep the holydays of obligation?",
+      "text": "We should keep the holydays of obligation as we should keep the Sunday."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1335",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1335,
+      "question": "Why are certain holydays called holydays of obligation?",
+      "text": "Certain holydays are called holydays of obligation because on such days we are obliged under pain of mortal sin to hear Mass and keep from servile works as we do on Sundays."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1336",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1336,
+      "question": "What should one do who is obliged to work on a holyday of obligation?",
+      "text": "One who is obliged to work on a holyday of obligation should, if possible, hear Mass before going to work, and should also explain this necessity in confession, so as to obtain the confessor's advice on the subject."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1337",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1337,
+      "council_question": 393,
+      "question": "What do you mean by fast-days?",
+      "text": "By fast-days I mean days on which we are allowed but one full meal.",
+      "notes": [
+        "\"One full meal,\" with a collation, or very light meal (eight ounces), in the evening. Tea, coffee, water, or liquids taken at this collation are not included in the eight ounces. We are also allowed, in the morning, a small piece of bread (weighing not more than two ounces) and a cup of tea, coffee, or chocolate. They, therefore, who follow the above regulations obey the precept of fasting. If it is more convenient to take the full meal in the evening and the collation at noon, the order may be inverted; but flesh-meat should not be eaten by those who are obliged to fast before twelve o'clock as a general rule, even on days on which by dispensation it is allowed at the principal meal. I say \"those who are obliged to fast,\" because they who are excused can, where the dispensation is granted, use flesh-meat more than once a day and at any hour, on days when it is allowed to all at the principal meal. Fish and flesh must not be used at the same meal on fast-days, nor even on the Sundays of Lent. Those who, for sufficient reasons, are excused from the obligation of fasting, are not on that account freed from the law of abstinence, for all who have come to the use of reason are bound to abstain from flesh-meat on days when it is forbidden. In general, the following persons are excused from fasting: (1) those who are not yet twenty-one or over sixty years of age; (2) those whose infirmity, condition, or occupation renders it impossible or dangerous for them to fast. If you think you should be excused from fasting or abstaining, state your reasons to your confessor and ask his advice. Any day on which the Church forbids the use of flesh-meat becomes the same as Friday. On a fast-day, therefore, you have to look both to the quantity and the kind of food, while on a day of abstinence, as Friday, you have to look only to the kind, and may take as much as you please of anything but flesh-meat. Every fast-day is a day of abstinence, but every day of abstinence is not a fast-day."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1338",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1338,
+      "question": "Is it permitted on fast days to take any food besides the one full meal?",
+      "text": "It is permitted on fast days, besides the one full meal, to take two ounces of food in the morning and eight ounces in the evening, provided we take only the kind of food allowed at such times."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1339",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1339,
+      "question": "Who are obliged to fast?",
+      "text": "All persons who have completed their twenty-first year and have not yet begun their sixtieth, and whose age, health and occupation will permit them to fast."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1340",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1340,
+      "question": "Does the Church excuse any classes of persons from the obligation of fasting?",
+      "text": "The Church does excuse certain classes of persons from the obligation of fasting on account of their age, the condition of their health, the nature of their work, or the circumstances in which they live. These things are explained in the Regulations for Lent, read publicly in the Churches each year."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1341",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1341,
+      "question": "What should one do who doubts whether or not he is obliged to fast?",
+      "text": "One who doubts whether or not he is obliged to fast should consult his confessor in the Sacrament of Penance and follow the advice he gives."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1342",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1342,
+      "question": "When do fast days chiefly occur in the year?",
+      "text": "Fast days chiefly occur in the year during Lent and Advent, on the Ember days and on the vigils or eves of some great feasts. A vigil falling on a Sunday is not observed."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1343",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1343,
+      "question": "What do you mean by Lent, Advent, Ember days and the vigils of great feasts?",
+      "text": "Lent is the seven weeks of penance preceding Easter. Advent is the four weeks of preparation preceding Christmas. Ember days are three days set apart in each of the four seasons of the year as special days of prayer and thanksgiving. Vigils are the days immediately preceding great feasts and spent in spiritual preparation for them."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1344",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1344,
+      "council_question": 394,
+      "question": "What do you mean by days of abstinence?",
+      "text": "By days of abstinence I mean days on which we are forbidden to eat flesh-meat, but are allowed the usual number of meals. All the Fridays of the year are days of abstinence except when a Holyday of obligation falls on a Friday outside of Lent."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1345",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1345,
+      "question": "Are children and persons unable to fast bound to abstain on days of abstinence?",
+      "text": "Children, from the age of seven years, and persons who are unable to fast are bound to abstain on days of abstinence, unless they are excused for sufficient reason."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1346",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1346,
+      "council_question": 395,
+      "question": "Why does the Church command us to fast and abstain?",
+      "text": "The Church commands us to fast and abstain, in order that we may mortify our passions and satisfy for our sins.",
+      "notes": [
+        "\"Mortify our passions,\" keep our bodies under control, do bodily penance. Remember it is our bodies that generally lead us into sin; if therefore we punish the body by fasting and mortification, we atone for the sin, and thus God wipes out a part of the temporal punishment due to it."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1347",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1347,
+      "question": "What is meant by our passions and what by mortifying them?",
+      "text": "By our passions are meant our sinful desires and inclinations. Mortifying them means restraining them and overcoming them so that they have less power to lead us into sin."
+    },
+    {
+      "id": "baltimore-catechism:L35.Q1348",
+      "type": "qa",
+      "lesson": 35,
+      "question_number": 1348,
+      "council_question": 396,
+      "question": "Why does the Church command us to abstain from flesh-meat on Fridays?",
+      "text": "The Church commands us to abstain from flesh-meat on Fridays in honor of the day on which our Saviour died."
+    }
+  ]
+}

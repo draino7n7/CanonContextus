@@ -1,0 +1,407 @@
+{
+  "schema_version": "1.0.0",
+  "work": "baltimore-catechism",
+  "work_title": "Baltimore Catechism No. 3 (1885)",
+  "text_status": "public_domain",
+  "lesson": 32,
+  "lesson_title": "From the Second to the Fourth Commandment",
+  "question_range": [
+    1217,
+    1256
+  ],
+  "node_count": 40,
+  "nodes": [
+    {
+      "id": "baltimore-catechism:L32.Q1217",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1217,
+      "council_question": 345,
+      "question": "What is the second Commandment?",
+      "text": "The second Commandment is: Thou shalt not take the name of the Lord thy God in vain.",
+      "notes": [
+        "\"In vain\"--that is, without necessity."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1218",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1218,
+      "question": "What do you mean by taking God's name in vain?",
+      "text": "By taking God's name in vain I mean taking it without reverence, as in cursing or using in a light and careless manner, as in exclamation."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1219",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1219,
+      "council_question": 346,
+      "question": "What are we commanded by the second Commandment?",
+      "text": "We are commanded by the second Commandment to speak with reverence of God and of the saints, and of all holy things, and to keep our lawful oaths and vows.",
+      "notes": [
+        "A very common sin against this Commandment is to use the words and sayings of Holy Scripture in a worldly or bad sense. The Church forbids us to use the words and sayings of Holy Scripture to convey any meaning but the one God intended them to convey, or at least to use them in any but a sacred sense."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1220",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1220,
+      "question": "Is it sinful to use the words of Holy Scripture in a bad or worldly sense?",
+      "text": "It is sinful to use the words of Holy Scripture in a bad or worldly sense, to joke in them or ridicule their sacred meaning, or in general to give them any meaning but the one we believe God has intended them to convey."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1221",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1221,
+      "council_question": 347,
+      "question": "What is an oath?",
+      "text": "An oath is the calling upon God to witness the truth of what we say.",
+      "notes": [
+        "We declare a thing to be so or not, and call God to be our witness that we are speaking truly. This is one of the most solemn acts that men can perform in the presence of their fellowman. All the nations of the earth regard an oath as a most sacred thing, and one who swears falsely is the vilest of men--a perjurer. God is infinite truth and hates lies. What a frightful thing then to call Him to sanction a lie!"
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1222",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1222,
+      "question": "How is an oath usually taken?",
+      "text": "An oath is usually taken by laying the hand on the Bible or by lifting the hand towards heaven as a sign that we call God to witness that what we are saying is under oath and to the best of our knowledge really true."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1223",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1223,
+      "question": "What is perjury?",
+      "text": "Perjury is the sin one commits who knowingly takes a false oath; that is, swears to the truth of what he knows to be false. Perjury is a crime against the law of our country and a mortal sin before God."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1224",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1224,
+      "question": "Who have the right to make us take an oath?",
+      "text": "All persons to whom the law of our country has given such authority have the right to make us take an oath. They are chiefly judges, magistrates and public officials, whose duty it is to enforce the laws. In religious matters bishops and others to whom authority is given have also the right to make us take an oath."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1225",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1225,
+      "council_question": 348,
+      "question": "When may we take an oath?",
+      "text": "We may take an oath when it is ordered by lawful authority or required for God's honor or for our own or our neighbor's good.",
+      "notes": [
+        "An oath is generally taken in a court of law when the judge wishes to find out the truth of the case. We may be a witness against one who is guilty, or in defense of an innocent person, and in such cases a lie would have most evil consequences. The judge has a right, therefore, to make us take an oath that we will testify truly. Officers of the law, magistrates, judges, etc., take an oath when entering upon their duties that they will perform them faithfully."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1226",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1226,
+      "question": "When may an oath be required for God's honor or for our own or our neighbor's good?",
+      "text": "An oath may be required for God's honor or for our own or our neighbor's good when we are called upon to defend our religion against false charges; or to protect our own or our neighbor's property or good name; or when we are required to give testimony that will enable the lawful authorities to discover the guilt or innocence of a person accused."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1227",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1227,
+      "question": "Is it ever allowed to promise under oath, in secret societies or elsewhere, to obey another in whatever good or evil he commands?",
+      "text": "It is never allowed to promise under oath, in secret societies or elsewhere, to obey another in whatever good or evil he commands, for by such an oath we would declare ourselves ready and willing to commit sin, if ordered to do so, while God commands us to avoid even the danger of sinning. Hence the Church forbids us to join any society in which such oaths are taken by its members."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1228",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1228,
+      "question": "What societies in general are we forbidden to join?",
+      "text": "In general we are forbidden to join (1) All societies condemned by the Church; (2) all societies of which the object is unlawful and the means used sinful; (3) societies in which the rights and freedom of our conscience are violated by rash or dangerous oaths; (4) societies in which any false religious ceremony or form of worship is used."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1229",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1229,
+      "question": "Are trades unions and benefit societies forbidden?",
+      "text": "Trades unions and benefit societies are not in themselves forbidden because they have lawful ends, which they can secure by lawful means. The Church encourages every society that lawfully aids its members spiritually or temporally, and censures or disowns every society that uses sinful or unlawful means to secure even a good end; for the Church can never permit anyone to do evil that good may come of it."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1230",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1230,
+      "question": "Is it lawful to vow or promise strict obedience to a religious superior?",
+      "text": "It is lawful to vow or promise strict obedience to a religious superior, because such superior can exact obedience only in things that have the sanction of God or of His Church."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1231",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1231,
+      "council_question": 349,
+      "question": "What is necessary to make an oath lawful?",
+      "text": "To make an oath lawful it is necessary that what we swear to be true, and that there be a sufficient cause for taking an oath."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1232",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1232,
+      "council_question": 350,
+      "question": "What is a vow?",
+      "text": "A vow is a deliberate promise made to God to do something that is pleasing to Him.",
+      "notes": [
+        "\"Deliberate\"--that is, with full consent and freedom. If we are forced to make it, it is not valid. \"To God,\" not to another; though we may vow to God that we will do something in honor of the Blessed Virgin, or of the saints, or for another. \"Something pleasing,\" because if we promise something that is forbidden by God or displeasing to Him, it is not a vow. A solemn promise, for instance, to kill your neighbor or steal his goods could not be a vow. You would commit a sin by making such a vow, and another by keeping it, for if you promise something you cannot do without committing sin then you must not keep that promise. We have an example in the life of St. John the Baptist. King Herod was leading a sinful life, and St. John rebuked him for it. The wife of the king's brother--Herodias was her name--hated St. John for this, and she sought to have him killed. Once when the king had a great feast and all his notables were assembled, this woman's daughter danced before them, and the king was so pleased with her that he vowed to give her whatever she asked. He should have said, if it is something pleasing to God, but he did not. Her mother made her ask for the head of John the Baptist. The king was sad, but because he had made the vow or promise he thought he had to keep it, and ordered St. John to be beheaded and his head brought to her. (Matt. 14). He was not bound to keep any such vow, and sinned by doing so.",
+        "Again, they also commit sin who become members of such secret societies as the freemasons or similar organizations, promising to do whatever they are ordered without knowing what may be ordered; for they sin not only by obeying sinful commands, but by the very fact of being in a society in which they are exposed to the danger of being forced to sin. Such secret societies are forbidden by the Church because they strive to undermine its authority, and make their rules superior to its teaching. They also influence those in authority to persecute the Church and its ministers, and do not hesitate to recommend even assassination at times for the accomplishment of their ends. Therefore the Church forbids Catholics to join societies of which (1) the objects are unlawful, (2) where the means used are sinful, or (3) where the rights of our conscience and liberty are violated by rash or dangerous oaths.",
+        "The Church does not oppose associations founded on law and justice; but on the contrary, has always encouraged and still encourages every organization that tends to benefit its members spiritually and temporally, and opposes only societies that have not a legitimate end. Therefore you may understand that labor unions and benefit societies in which persons are leagued together for their own protection or the protection of their interests are not secret societies, though they may conduct their meetings in secret."
+      ],
+      "citations": [
+        {
+          "raw": "Matt. 14",
+          "label": "Matthew 14",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 14,
+          "granularity": "chapter",
+          "target": "douay-rheims:Matt.14",
+          "targets": [
+            "douay-rheims:Matt.14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1233",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1233,
+      "question": "Which are the vows most frequently made?",
+      "text": "The vows most frequently made are the three vows of poverty, chastity and obedience, taken by persons living in religious communities or consecrated to God. Persons living in the world are sometimes permitted to make such vows privately, but this should never be done without the advice and consent of their confessor."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1234",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1234,
+      "question": "What do the vows of poverty, chastity and obedience require?",
+      "text": "The vows of poverty, chastity and obedience require that those who make them shall not possess or keep any property or goods for themselves alone; that they shall not marry or be guilty of any immodest acts, and that they shall strictly obey their lawful superiors."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1235",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1235,
+      "question": "Has it always been a custom with pious Christians to make vows and promises to God?",
+      "text": "It has always been a custom with pious Christians to make vows and promises to God; to beg His help for some special end, or to thank Him for some benefit received. They have promised pilgrimages, good works or alms and they have vowed to erect churches, convents, hospitals or schools."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1236",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1236,
+      "question": "What is a pilgrimage?",
+      "text": "A pilgrimage is a journey to a holy place made in a religious manner and for a religious purpose."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1237",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1237,
+      "council_question": 351,
+      "question": "Is it a sin not to fulfill our vows?",
+      "text": "Not to fulfill our vows is a sin, mortal or venial, according to the nature of the vow and the intention we had in making it.",
+      "notes": [
+        "\"Vows\"--that is, lawful vows. When a man who is in the habit of getting intoxicated vows not to take liquor for a certain time, he generally intends to bind himself only under venial sin; that is, if he breaks that pledge or promise it will be a venial and not a mortal sin; but he can make it a mortal sin by intending, when he takes the pledge, that if he breaks it he will be guilty of mortal sin."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1238",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1238,
+      "question": "Are we bound to keep an unlawful oath or vow?",
+      "text": "We are not bound, but, on the contrary, positively forbidden to keep an unlawful oath or vow. We are guilty of sin in taking such an oath or making such a vow, and we would be guilty of still greater sin by keeping them."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1239",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1239,
+      "council_question": 352,
+      "question": "What is forbidden by the second Commandment?",
+      "text": "The second Commandment forbids all false, rash, unjust, and unnecessary oaths, blasphemy, cursing, and profane words.",
+      "notes": [
+        "\"Rash\"--swearing a thing is true or false without knowing for certain whether it is or not. \"Blasphemy\" is not the same as cursing or taking God's name in vain. It is worse. It is to say or do something very disrespectful to God. To say that He is unjust, cruel or the like, is to blaspheme. We can blaspheme also by actions. To defy God by a sign or action, to dare Him to strike us dead, etc., would be blasphemy. We have a terrible example of blasphemy related in the life of Julian the Apostate. An apostate is one who renounces and gives up his religion, not one who merely neglects it. Julian was a Roman emperor and had been a Catholic, but apostatized. Then in his great hatred for Our Lord he wished to falsify His prophecies and prove them untrue. Our Lord had said that of the temple of Jerusalem there would not be left a stone upon a stone. To make this false Julian began to rebuild the temple. In making the preparation he cleared away the ruins of the old building, not leaving a single stone upon a stone, and thus was instrumental himself in verifying the words of Our Lord; for while the ruins remained there were stones upon stones. He wished to defy God, but when he began to build, fire came forth from the earth and drove back the workmen, and a strong wind scattered the materials. Afterwards Julian was wounded in battle, an arrow having pierced his breast. He drew it out, and throwing a handful of his blood toward heaven, said: \"Thou hast conquered, O Galilean,\" meaning Our Lord. This was a horrible blasphemy--throwing his blood in defiance, and calling the Son of God a name which he thought would be insulting (see Fredet's Modern History, Life of Julian). Therefore we can blaspheme by actions or words, doing or saying things intended to insult Almighty God. \"Profane words\"--that is, bad, but especially irreverent and irreligious words."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1240",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1240,
+      "question": "When is an oath rash, unjust or unnecessary?",
+      "text": "An oath is rash when we are not sure of the truth of what we swear; it is unjust when it injures another unlawfully; and it is unnecessary when there is no good reason for taking it."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1241",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1241,
+      "question": "What is blasphemy, and what are profane words?",
+      "text": "Blasphemy is any word or action intended as an insult to God. To say He is cruel or find fault with His works is blasphemy. It is a much greater sin than cursing or taking God's name in vain. Profane words mean here bad, irreverent or irreligious words."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1242",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1242,
+      "council_question": 353,
+      "question": "What is the third Commandment?",
+      "text": "The third Commandment is: Remember thou keep holy the Sabbath day."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1243",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1243,
+      "council_question": 354,
+      "question": "What are we commanded by the third Commandment?",
+      "text": "By the third Commandment we are commanded to keep holy the Lord's day and the holydays of obligation, on which we are to give our time to the service and worship of God.",
+      "notes": [
+        "\"Holy days\" we are bound to keep holy just in the same manner we do Sundays--that is, by hearing Mass and refraining from servile works. Those who after hearing Mass must attend to business or work on those days should make this known to their confessor, that he may judge if they have a sufficient excuse for engaging in servile works, and thus they will avoid the danger of sinfully violating an important law. There must always be a good reason for working on a holy day. Those who are so situated that they can readily refrain from servile work on holy days must do so. And, where it is possible, the same opportunity must be afforded to their servants.",
+        "\"Of obligation,\" because there are some holy days not of obligation. We celebrate them, but we are not bound under pain of mortal sin to hear Mass or keep from servile works on such days. For example, St. Patrick's Day is not a holy day of obligation. The great feast of Corpus Christi is not a holy day of obligation. Not satisfied with doing only what the Church obliges us to do on Sundays and holy days, those who really love God will endeavor to do more than the bare works commanded. Sunday is a day of rest and prayer. While we may take innocent and useful amusement, we should not join in any public or noisy entertainments. We may rest and recreate ourselves, but we should avoid every place where vulgar and sometimes sinful amusements, scenes, or plays are presented. Even in taking lawful recreation we may serve God and please Him if we take it to strengthen our bodies that we may be enabled to do the work He has assigned to us in this world.",
+        "Sunday is well spent by those who, after hearing Mass, devote some part of the day to good works, such as pious reading, teaching in Sunday school, bringing relief to the poor and sick, visiting the Blessed Sacrament, attending Vespers, Rosary, etc. Not that I mean they should do nothing but pray on Sundays; but they should not give the whole day to useless enjoyment or idleness, and forget God. Some begrudge God even the half-hour they are obliged to give to Mass on Sundays: they stand near the door, ready to be the first out, and perhaps were the last in; or they come late, and do not give the full time necessary to hear the entire Mass. Others spend the whole day in reading newspapers, magazines, or useless--I will not say sinful--books. It is not a sin to read newspapers, etc., on Sunday; but to give the whole time to them, and never read anything good and instructive, is a willful waste of time--and waste of time is sinful. There should be in every family, according to its means, one or more good Catholic newspapers or magazines. Not all papers that bear the name of Catholic are worthy of it. A truly Catholic paper is one that teaches or defends Catholic truth, and warns us against its enemies, their snares, deceptions, etc.; one, too, that tells us what is being done in the interests of religion, education, etc. Besides such a paper there should be a few standard good books in every family such as the New Testament, the Imitation of Christ, a large and full catechism of Christian doctrine, etc. On the other hand, all the books in your house need not be books treating of religion or piety. Any book that is not against faith or morals may be kept and read. A book may not be bad in itself, but it may be bad for you, either because it is suggestive of evil, or you misunderstand it, and take evil out of it. In such a case you should not read it. At the present time there are so many bad books that persons should be very careful as to what they read.",
+        "Not only should we keep Sunday well ourselves, but we should endeavor to have it so kept by others. We must be careful, however, not to fall into the mistake of some who wish the Sunday to be kept as the Pharisees of old kept the Sabbath, telling us we must not walk, ride, sail, or take any exercise or enjoyment on that day. This is not true, for Our Lord rebuked the Pharisees for such excessive rigor; God made the Sunday for our benefit, and if we had to keep it as they say we must, it would be more of a punishment than a benefit."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1244",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1244,
+      "question": "What are holydays of obligation?",
+      "text": "Holydays of obligation are special feasts of the Church on which we are bound, under pain of mortal sin, to hear Mass and to keep from servile or bodily labors when it can be done without great loss or inconvenience. Whoever, on account of their circumstances, cannot give up work on holydays of obligation should make every effort to hear Mass and should also explain in confession the necessity of working on holydays."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1245",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1245,
+      "council_question": 355,
+      "question": "How are we to worship God on Sundays and holydays of obligation?",
+      "text": "We are to worship God on Sundays and holydays of obligation by hearing Mass, by prayer, and by other good works."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1246",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1246,
+      "question": "Name some of the good works recommended for Sunday.",
+      "text": "Some of the good works recommended for Sunday are: The reading of religious books or papers, teaching Catechism, bringing relief to the poor or sick, visiting the Blessed Sacrament, attending Vespers, Rosary or other devotions in the Church; also attending the meetings of religious sodalities or societies. It is not necessary to spend the whole Sunday in such good works, but we should give some time to them, that for the love of God we may do a little more than what is strictly commanded."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1247",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1247,
+      "question": "Is it forbidden, then, to seek any pleasure or enjoyment on Sunday?",
+      "text": "It is not forbidden to seek lawful pleasure or enjoyment on Sunday, especially to those who are occupied during the week, for God did not intend the keeping of the Sunday to be a punishment, but a benefit to us. Therefore, after hearing Mass we may take such recreation as is necessary or useful for us; but we should avoid any vulgar, noisy or disgraceful amusements that turn the day of rest and prayer into a day of scandal and sin."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1248",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1248,
+      "council_question": 356,
+      "question": "Are the Sabbath day and the Sunday the same?",
+      "text": "The Sabbath day and the Sunday are not the same. The Sabbath is the seventh day of the week, and is the day which was kept holy in the old law; the Sunday is the first day of the week, and is the day which is kept holy in the new law.",
+      "notes": [
+        "\"Old Law\" means the law that God gave to the Jews, the New Law, the law that Our Lord gave to Christians."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1249",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1249,
+      "question": "What is meant by the Old and New Law?",
+      "text": "The Old Law means the law or religion given to the Jews; the New Law means the law or religion given to Christians."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1250",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1250,
+      "council_question": 357,
+      "question": "Why does the Church command us to keep the Sunday holy instead of the Sabbath?",
+      "text": "The Church commands us to keep the Sunday holy instead of the Sabbath because on Sunday Christ rose from the dead, and on Sunday He sent the Holy Ghost upon the Apostles.",
+      "notes": [
+        "We keep Sunday instead of Saturday also to teach that the Old Law is not now binding upon us, but that we must keep the New Law, which takes its place."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1251",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1251,
+      "question": "Do we keep Sunday instead of Saturday holy for any other reason?",
+      "text": "We keep Sunday instead of Saturday holy also to teach that the Old Law is not now binding upon us, but that we must keep the New Law, which takes its place."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1252",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1252,
+      "council_question": 358,
+      "question": "What is forbidden by the third Commandment?",
+      "text": "The third Commandment forbids all unnecessary servile work and whatever else may hinder the due observance of the Lord's day."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1253",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1253,
+      "council_question": 359,
+      "question": "What are servile works?",
+      "text": "Servile works are those which require labor rather of body than of mind.",
+      "notes": [
+        "\"Servile\"--that is, work which was formerly done by the slaves. Therefore writing, reading, studying, etc., are not servile, because they were not the works of slaves."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1254",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1254,
+      "question": "From what do servile works derive their name?",
+      "text": "Servile works derive their name from the fact that such works were formerly done by slaves. Therefore, reading, writing, studying and, in general, all works that slaves did not perform are not considered servile works."
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1255",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1255,
+      "council_question": 360,
+      "question": "Are servile works on Sunday ever lawful?",
+      "text": "Servile works are lawful on Sundays when the honor of God, the good of our neighbor, or necessity requires them.",
+      "notes": [
+        "\"Honor of God\"; for example, erecting an altar that could not be erected at another time, so that the people may hear Mass on that day.",
+        "\"Good of our neighbor\"--such as reconstructing a broken bridge that must be used every day; or clearing away obstacles after a railroad accident, that trains may not be delayed. \"Necessity\"--firemen endeavoring to extinguish a fire, sailors working on a ship at sea, etc."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L32.Q1256",
+      "type": "qa",
+      "lesson": 32,
+      "question_number": 1256,
+      "question": "Give some examples of when the honor of God, the good of our neighbor or necessity may require servile works on Sunday.",
+      "text": "The honor of God, the good of our neighbor or necessity may require servile works on Sunday, in such cases as the preparation of a place for Holy Mass, the saving of property in storms or accidents, the cooking of meals and similar works."
+    }
+  ]
+}

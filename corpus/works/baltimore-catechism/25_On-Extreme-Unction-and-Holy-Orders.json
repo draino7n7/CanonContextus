@@ -1,0 +1,462 @@
+{
+  "schema_version": "1.0.0",
+  "work": "baltimore-catechism",
+  "work_title": "Baltimore Catechism No. 3 (1885)",
+  "text_status": "public_domain",
+  "lesson": 25,
+  "lesson_title": "On Extreme Unction and Holy Orders",
+  "question_range": [
+    956,
+    1004
+  ],
+  "node_count": 50,
+  "nodes": [
+    {
+      "id": "baltimore-catechism:L25.Intro",
+      "type": "lesson_intro",
+      "lesson": 25,
+      "title": "Lesson 25 Introduction",
+      "text": "\"Unction\" means the anointing or rubbing with oil or ointment. \"Extreme\" means last. Therefore Extreme Unction means the last anointing. It is called the \"last\" because other unctions or anointings are received before it. We are anointed at Baptism on three parts of the body--on the breast, the back, and the head. We are anointed on the forehead at Confirmation; and when priests are ordained they are anointed on the hands. The last time we are anointed is just before death, and it is therefore very properly called the last anointing, or Extreme Unction. But if the person should not die after being anointed would it still be called Extreme Unction? Yes; because at the time it was given it was thought to be the last. It sometimes happens that persons receive Extreme Unction several times in their lives, because they could receive it every time they were in danger of death by sickness. Suppose a person should die immediately after being anointed in Baptism or Confirmation, would the anointing in Baptism or Confirmation then become Extreme Unction? No. Because Extreme Unction is in itself a separate and distinct Sacrament--a special anointing with prayers for the sick. Oil is used in Extreme Unction--as in Confirmation--as a sign of strength; for as the priest applies the holy oil in the Sacrament, the grace of the Sacrament is taking effect upon the soul. This Sacrament was instituted as much for the body as for the soul, as all the prayers said by the priest while administering it indicate. It is given generally after a person has made his confession and received the Viaticum, and when his soul is already in a state of grace; showing that it is in a special way intended for the body. It must be given only in sickness; for although one might be in danger of death if the danger did not come from within, but from without, he could not be anointed. A soldier in battle, persons being shipwrecked, firemen working at a great fire, etc., could not be anointed, although they are in very great danger of death; because the danger is not from within themselves, but from without. If, however, these persons were so frightened that there was danger of their dying from the fright, they could then be anointed."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q956",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 956,
+      "council_question": 271,
+      "question": "What is the Sacrament of Extreme Unction?",
+      "text": "Extreme Unction is the Sacrament which, through the anointing and prayer of the priest, gives health and strength to the soul, and sometimes to the body, when we are in danger of death from sickness.",
+      "notes": [
+        "\"Anointing.\" In this Sacrament the priest anoints all our senses--the eyes, the ears, the nose, the mouth, the hands, and the feet--and at the same time prays God to forgive the poor sick person all the sins he has committed by any of these. The eyes, by looking at bad objects or pictures; the ears, by listening to bad conversation; the nose, by indulging too much in sensual pleasures; the mouth, by cursing, lying, bad conversation, backbiting, etc.; the hands, by stealing, fighting, or doing sinful things; the feet, by carrying us to do wrong or to bad places. I told you already most of our sins are committed for our body, and the senses are the chief instruments. \"Strength to the body,\" if it is for our spiritual welfare. If God foresees, as He foresees all things, that after our sickness we shall lead better lives and do penance for our sins, then He may be pleased to restore us to health, and give us an opportunity of making up for our past faults. But if He foresees that after our sickness we would again lead bad lives, and fall perhaps into greater sins, then He will likely take us when we are prepared, and will not restore us again to health. As He always knows and does what is best for His children, we must in sickness always be resigned to His holy will, and be satisfied with what He sees fit to do with us."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L25.Q957",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 957,
+      "question": "Why is this Sacrament called Extreme Unction?",
+      "text": "Extreme means last, and Unction means an anointing or rubbing with oil, and because Catholics are anointed with oil at Baptism, Confirmation and Holy Orders, the last Sacrament in, which oil is used is called Extreme Unction, or the last Unction or anointing."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q958",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 958,
+      "question": "Is this Sacrament called Extreme Unction if the person recovers after receiving it?",
+      "text": "This Sacrament is always called Extreme Unction, even if it must be given several times to the same person, for Extreme Unction is the proper name of the Sacrament, and it may be given as often as a person recovering from one attack of sickness is in danger of death by another. In a lingering illness it may be repeated after a month or six weeks, if the person slightly recovers and again relapses into a dangerous condition."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q959",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 959,
+      "question": "To whom may Extreme Unction be given?",
+      "text": "Extreme Unction may be given to all Christians dangerously ill, who have ever been capable of committing sin after baptism and who have the right dispositions for the Sacrament. Hence it is never given to children who have not reached the use of reason, nor to persons who have always been insane."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q960",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 960,
+      "question": "What are the right dispositions for Extreme Unction?",
+      "text": "The right dispositions for Extreme Unction are: (1) Resignation to the Will of God with regard to our recovery; (2) A state of grace or at least contrition for sins committed, and (3) A general intention or desire to receive the Sacrament. This Sacrament is never given to heretics in danger of death, because they cannot be supposed to have the intention necessary for receiving it, nor the desire to make use of the Sacrament of Penance in putting themselves in a state of grace."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q961",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 961,
+      "question": "When and by whom was Extreme Unction instituted?",
+      "text": "Extreme Unction was instituted at the time of the apostles, for James the Apostle exhorts the sick to receive it. It was instituted by Our Lord Himself--though we do not know at what particular time--for He alone can make a visible act a means of grace, and the apostles and their successors could never have believed Extreme Unction a Sacrament and used it as such unless they had Our Lord's authority for so doing."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q962",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 962,
+      "council_question": 272,
+      "question": "When should we receive Extreme Unction?",
+      "text": "We should receive Extreme Unction when we are in danger of death from sickness, or from a wound or accident."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q963",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 963,
+      "question": "What parts of the body are anointed in Extreme Unction?",
+      "text": "The parts of the body anointed in Extreme Unction are: The eyes, the ears, the nose or nostrils, the lips, the hands and the feet, because these represent our senses of sight, hearing, smell, taste and touch, which are the means through which we have committed most of our sins."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q964",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 964,
+      "question": "What things should be prepared in the sick-room when the priest is coming to give the last Sacraments?",
+      "text": "When the priest is coming to give the last Sacraments, the following things should be prepared: A table covered with a white cloth; a crucifix; two lighted candles in candlesticks; holy water in a small vessel, with a small piece of palm for a sprinkler; a glass of clean water; a tablespoon and a napkin or cloth, to be placed under the chin of the one receiving the Viaticum. Besides these, if Extreme Unction also is to be given, there should be some cotton and a small piece of bread or lemon to purify the priest's fingers."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q965",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 965,
+      "question": "What seems most proper with regard to the things necessary for the last Sacraments?",
+      "text": "It seems most proper that the things necessary for the last Sacraments should be carefully kept in every Catholic family, and should never, if possible, be used for any other purpose."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q966",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 966,
+      "question": "What else is to be observed about the preparation for the administration of the last Sacraments?",
+      "text": "The further preparation for the administration of the last Sacraments requires that out of respect for the Sacraments, and in particular for the presence of Our Lord, everything about the sick-room, the sick person and even the attendants, should be made as neat and clean as possible. Especially should the face, hands and feet of the one to be anointed be thoroughly clean."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q967",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 967,
+      "council_question": 273,
+      "question": "Should we wait until we are in extreme danger before we receive Extreme Unction?",
+      "text": "We should not wait until we are in extreme danger before we receive Extreme Unction, but if possible we should receive it whilst we have the use of our senses.",
+      "notes": [
+        "We should always be glad to receive the grace of the Sacraments. When, therefore, we are sufficiently ill to be anointed--when there is any danger of death--we should send for the priest at once. If the sick person has any chance of recovering, the Sacrament will help him and hasten the recovery; but if the priest is sent for just when the person is in the last agony of death, the person could not recover except by a miracle, and God does not perform miracles for ordinary reasons. If you are in doubt whether the person is sick enough to receive the last Sacraments, do not be the judge yourself, send for the priest and let him judge; and then all the responsibility is removed from you in case the person should die without the Sacraments. Very often persons are near death, and their relatives do not know it. The priest, like the doctor, has experience in these cases, and can judge of the danger. Again, do not foolishly believe, as some seem to do, that if the priest comes to anoint the sick person it will frighten him by making him think he is going to die. It has never been known that the priest killed anyone by coming to see him; and if these same persons who are now sick receive the Sacraments in the church from the very same priest, why should they be afraid to receive them from him in their house? And if they are so near death that a little fright would kill them, then they are surely sick enough to receive the Sacraments. The sick person who is afraid that Extreme Unction will kill him or hasten his death shows that he has not the proper faith and confidence in God's grace. They who do not wish to receive Holy Communion or the Holy Viaticum in their houses do not want Our Lord to visit them. How ungrateful they are! When Our Lord was on earth the people carried the sick out into the streets to lay them near Him that He might cure them. Now, He does not require us to do that, but comes Himself to the sick in the most humble manner, and they refuse to receive Him. See how ungrateful, therefore, and how wanting in faith and devotion such persons are! If the sick person is one who has been careless about his religion, and has for some time neglected to receive the Sacraments, do not wait for him to ask for the priest or for his consent to send for him. Few persons ever believe they are so near death as they really are: they are afraid to think of their past lives, and do not like to send for the priest, or at least they put off doing so, frequently till it is too late. The devil tempts them to put off the reception of the Sacraments, in hopes that they may die without them, and be his forever. In these cases speak to the sick man quietly and gently, and ask him if he would not like to have the priest come and say a few prayers for his recovery. Do not say anything about the Sacraments if you are afraid he will refuse. Simply bring the priest to the sick man, and he will attend to all the rest. Even if the person should refuse--if he has been baptized in the Catholic religion--send for the priest and explain to him the circumstances and dispositions of the sick man. It would be terrible to let such persons die without the Sacraments if there is any possibility of their receiving them. Even when they refuse to see the priest it generally happens that after he has once visited them, talked to them, and explained the benefits of the Sacraments, they are better pleased than anyone else to see him coming again.",
+        "Sometimes it is God's goodness that sends sickness to such persons, to bring them back to His worship and the practice of their religion. What does a good father generally do with an unruly child? He advises and warns it, and when words have no effect, punishes it with the rod, not because he wishes to see it suffer, but for its good, that it may give up its evil habits and become an obedient, loving child. In like manner God warns sinners by their conscience, by sermons they hear, by accidents or deaths around about them, etc.; and when none of these things have any effect on them, He sends them some affliction--He brings them to a bed of sickness. He punishes them, as it were, with a rod. This He does, not that He may see them suffer, but for their good; that they may understand He is their Master, the only one who can give them health; that all the doctors and all the friends and money in the world could not save them if He determined that they should die. Then they come to know that the world is not their friend; then they see things as they really are, and begin to think of the next world, of eternity, etc. Thus they again turn to God and to the practices of religion. Many persons who reform and begin to lead good lives in sickness would never have changed if God had left them always in good health. But you must not think that all who are sick are so on account of sin. Sometimes very holy persons are in a state of sickness, and then it is sent them that they may bear it patiently, and have great merit before God for their sufferings, and thus become more holy. Again, very small children who have never sinned are sick, and then it is perhaps that their parents may have merit for patiently taking care of them. I say that God sometimes sends sickness to persons living in sin for the purpose of bringing them back to a better way of living, and in that case their sickness is for them a great mercy from God, who might have allowed them to continue in sin till His judgments and condemnation came suddenly upon them."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L25.Q968",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 968,
+      "question": "What should we do in case of serious illness if the sick person will not consent or is afraid to receive the Sacraments, or, at least, wishes to put off their reception?",
+      "text": "In case of serious illness, if the sick person will not consent, or is afraid to receive the Sacraments, or, at least, wishes to put off their reception, we should send for the priest at once and let him do what he thinks best in the case, and thus we will free ourselves from the responsibility of letting a Catholic die without the last Sacraments."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q969",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 969,
+      "council_question": 274,
+      "question": "Which are the effects of the Sacrament of Extreme Unction?",
+      "text": "The effects of Extreme Unction are: 1st, To comfort us in the pains of sickness and to strengthen us against temptations; 2d, To remit venial sins and to cleanse our soul from the remains of sin; 3d, To restore us to health, when God sees fit."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q970",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 970,
+      "question": "Will Extreme Unction take away mortal sin if the dying person is no longer able to confess?",
+      "text": "Extreme Unction will take away mortal sin if the dying person is no longer able to confess, provided he has the sorrow for his sins that would be necessary for the worthy reception of the Sacrament of Penance."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q971",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 971,
+      "question": "How do we know that this Sacrament, more than any other, was instituted to benefit the body?",
+      "text": "We know that this Sacrament more than any other was instituted to benefit the body (1) From the words of St. James exhorting us to receive it; (2) It is given when the soul is already purified by the graces of Penance and Holy Viaticum; (3) One of its chief objects is to restore us to health if it be for our spiritual good, as most of the prayers said in giving this Sacrament indicate."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q972",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 972,
+      "question": "Since Extreme Unction may restore us to health, should we not be glad to receive it?",
+      "text": "Since Extreme Unction may restore us to health, we should be glad to receive it, and we should not delay its reception till we are so near death that God could restore us only by a miracle. Again, this Sacrament, like the others, gives sanctifying and sacramental grace, which we should be eager to obtain as soon as our sickness is sufficient to give us the privilege of receiving the last Sacraments."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q973",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 973,
+      "council_question": 275,
+      "question": "What do you mean by the remains of sin?",
+      "text": "By the remains of sin I mean the inclination to evil and the weakness of the will which are the result of our sins, and which remain after our sins have been forgiven.",
+      "notes": [
+        "\"Remains of sin\"--that is, chiefly the bad habits we have acquired by sin. If a person does a thing very often, he soon begins to do it very easily, and it becomes, as we say, a habit. So, too, a person who sins very much soon begins to sin easily. This Sacrament therefore takes away the ease in sinning and the desire for past sins acquired by frequently committing them."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L25.Q974",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 974,
+      "council_question": 276,
+      "question": "How should we receive the Sacrament of Extreme Unction?",
+      "text": "We should receive the Sacrament of Extreme Unction in the state of grace, and with lively faith and resignation to the will of God."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q975",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 975,
+      "council_question": 277,
+      "question": "Who is the minister of the Sacrament of Extreme Unction?",
+      "text": "The priest is the minister of the Sacrament of Extreme Unction.",
+      "notes": [
+        "The Sacraments that the priest administers in the house are the Sacraments for the sick; namely, Penance, Viaticum, or Holy Communion, and Extreme Unction. The other Sacraments may be administered there in special cases of necessity. You should know what things are to be prepared when the priest comes to administer the Sacraments in your house. They are as follows: A small table covered with a clean white cloth, and on it a crucifix and one or two lighted candles in candlesticks; some holy water in a small vessel, with a sprinkler which you can make by tying together a few leaves or small pieces of palm; a glass of clean water, a tablespoon, and a napkin for the sick person to hold under the chin while receiving; also a piece of white cotton wadding, if the priest should ask for it.",
+        "Then you may have ready in another place near at hand some water, a towel, and a piece of bread or lemon for purifying the priest's fingers; but these things are not always necessary: still, it would be better to have them ready in case the priest should require them, so as not to keep him waiting. Every good Catholic family should have all these things put away carefully in the house. It would be well, though it is not necessary, to keep a special spoon, napkin, etc., for that purpose alone. Sometimes persons are taken ill very suddenly in the night, and when the priest comes they have none of the things they should have; and if their neighbors are as careless as themselves, they will not have them either: so the priest is delayed in giving the Sacraments, or is obliged to administer them in a way that is always disrespectful to Our Lord. If we would make such preparations for the coming of a friend to our house, why should we be so careless when Our Lord comes? If a friend comes when we are not prepared to receive him, we feel very much ashamed, and make a thousand excuses for our want of thought. Therefore provide the things necessary for the administration of these Sacraments in your house, and keep them though they may be seldom if ever required in your family.",
+        "When Our Lord comes to visit your house receive Him with all possible respect and reverence. Some good Catholics have the very praiseworthy practice of meeting the priest at the door with a lighted candle when he carries the Blessed Sacrament, and of going before him to the sickroom. This can be done where there is only one family living in the house, or at least in the apartment. All who can do this should do it, because it is in keeping with the wish of the Church. In olden times, and even now in Catholic countries, the priest brings the Blessed Sacrament in procession to the sick. He goes vested as for Benediction, accompanied by altar boys with lighted candles and bells. The people kneel by the way as Our Lord passes. Our Lord is carried in procession always in the church and on the feast of Corpus Christi, on Holy Thursday, and during the Devotion of Forty Hours. The Church would like to have this solemn procession in honor of Our Lord every time the Blessed Sacrament is brought from one place to another. But this cannot always be done in the streets, because there are many persons not Catholics who would insult Our Lord while passing along; and in order to prevent this, the priest brings the Blessed Sacrament to the dying without any outward display. But we should always remember the very great respect due to Our Lord, and do all we can to show it when possible."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L25.Q976",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 976,
+      "question": "What is the final preparation we should make for the reception of the last Sacraments?",
+      "text": "The final preparation we should make for the reception of the last Sacraments consists in an earnest effort to be resigned to God's Holy Will, to excite ourselves to true sorrow for our sins, to profit by the graces given us, to keep worldly thoughts from the mind, and to dispose ourselves as best we can for the worthy reception of the Sacraments and the blessings of a good death."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q977",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 977,
+      "question": "At what time should persons dangerously ill attend to the final arrangement of their temporal or worldly affairs?",
+      "text": "Persons dangerously ill should attend to the final arrangement of their temporal or worldly affairs at the very beginning of their illness, that these things may not distract them at the hour of death, and that they may give the last hours of their life entirely to the care of their soul."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q978",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 978,
+      "council_question": 278,
+      "question": "What is the Sacrament of Holy Orders?",
+      "text": "Holy Orders is a Sacrament by which bishops, priests, and other ministers of the Church are ordained and receive the power and grace to perform their sacred duties.",
+      "notes": [
+        "\"Other ministers,\" means deacons and subdeacons, properly so-called. When a young man goes to study for the priesthood--after he has discovered that God has called him to that sacred office--he passes several years in learning what is necessary, and in fitting himself for his sacred duties. After some time he receives what is called tonsure; that is, on the day of ordination the bishop cuts a little hair from five places on his head, to show that this young man is giving himself up to God. The tonsure is a mark of the clerical state, and in Catholic countries it is made manifest by keeping a small circular spot on the crown of the head shaved perfectly clean. It reminds the cleric or priest of having dedicated himself to God, and also of the crown of thorns worn by Our Blessed Saviour. For this reason some of the holy monks shaved all the hair from their head, with the exception of a little ring, which resembles very much a wreath or crown of hair encircling the head. You often see them thus represented in holy pictures.",
+        "After the young student has received the tonsure and studied for a longer time, he receives the four Minor Orders, by which he is permitted to touch the sacred vessels of the altar, and do certain things about the church which laymen have not the right to do, especially to serve Mass. After more preparation he becomes a subdeacon, and then he may wear vestments and assist the celebrant at Solemn Mass. At a Solemn Mass there are three priests in vestments. The priest standing on the platform of the altar and celebrating Mass is called the celebrant; the one who stands just behind him, generally one step lower, is called the deacon, and the one who stands behind the deacon and on the lower step is called the subdeacon. The one who directs the whole ceremony, and gives signs to the others when to stand, sit down, or kneel, is called the Master of Ceremonies.",
+        "When speaking of the Mass, I forgot to tell you something about the different kinds of Masses--that is, different as far as the ceremonies are concerned, for they are all alike in value. First we have the Low Mass, such as the priest says every day and at the early hours on Sundays. It is called low, because there is no display in ceremony about it. Next we have the High Mass--called Missa Cantata (sung)--at which the priest and choir sing in turn. Lastly, we have the Solemn High Mass, at which we have three ministers or priests, and singing by both ministers and choir, as well as all the ceremonies prescribed by the Church. When any of these Masses are said in black vestments they are called Requiem Masses, because the priest offers them for the rest or happy repose of the soul of some dead person or persons, and the word requiem means rest. Vespers is a portion of the Divine Office of the Church. It is sung generally on Sunday afternoon or evening in the church, and is usually followed by Benediction of the Blessed Sacrament. It is not a mortal sin to stay from Vespers on Sundays, even willfully, because there is no law of the Church obliging you to attend. Nevertheless all good Catholics will attend Vespers when possible.",
+        "To continue about the ministers of the Church: When the subdeacon is ordained a deacon, he can wear still more of the priestly vestments, and also baptize solemnly, preach, and give Holy Communion. After a time the deacon is ordained a priest, and receives power to celebrate Mass and forgive sins. If afterwards the priest should be selected by the Holy Father to be a bishop, he is consecrated; and then he has power to administer Confirmation and Holy Orders, ordaining priests and consecrating bishops. Thus you see there are grades through which the ministers of the Church must pass. First the tonsure, then Minor Orders, then subdeaconship, then deaconship, then priesthood. Nuns, Sisters, Brothers, etc., are not, as some might think, ministers of the Church, because they have never received any of the Holy Orders.",
+        "The ordained ministers of the Church can perform the duties of any office for which they have ever been ordained, but not the duties of any office above that to which they have been ordained. For example, a subdeacon cannot take the place of a deacon at Mass, nor a deacon the place of a priest; but a priest may take either of their places, because he has, at one time, been ordained to both these offices.",
+        "Altar boys should never forget that they are enjoying a very great privilege in being allowed to take the place of an ordained minister of the Church, and serve Mass without being ordained acolytes.",
+        "In olden times princes and noblemen used to seek for this wonderful favor, and count themselves happy if they secured it. Think of it! To stand so near our Blessed Lord that they are able to see His sacred body resting upon the altar, and to offer the wine, which a few minutes later is changed into His very blood!"
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L25.Q979",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 979,
+      "question": "Besides bishops and priests, who are the other ministers of the Church?",
+      "text": "Besides bishops and priests, the other ministers of the Church are deacons and sub-deacons, who, while preparing for the priesthood, have received some of the Holy Orders, but who have not been ordained to the full powers of the priest."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q980",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 980,
+      "question": "Why is this Sacrament called Holy Orders?",
+      "text": "This Sacrament is called Holy Orders because it is conferred by seven different grades or steps following one another in fixed order by which the sacred powers of the priesthood are gradually given to the one admitted to that holy state."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q981",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 981,
+      "question": "What are the grades by which one ascends to the priesthood?",
+      "text": "The grades by which one ascends to the priesthood are (1) Tonsure, or the clipping of the hair by the bishop, by which the candidate for priesthood dedicates himself to the service of the altar; (2) The four minor orders, Porter, Reader, Exorcist, and Acolyte, by which he is permitted to perform certain duties that laymen should not perform; (3) Sub-deaconship, by which he takes upon himself the obligation of leading a life of perpetual chastity and of saying daily the divine office; (4) Deaconship, by which he receives power to preach, baptize, and give Holy Communion. The next step, priesthood, gives him power to offer the Holy Sacrifice of the Mass and forgive sins. These orders are not all given at once, but at times fixed by the laws of the Church."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q982",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 982,
+      "question": "Are not the different orders separate Sacraments?",
+      "text": "These different orders are not separate Sacraments. Taken all together, some are a preparation for the Sacrament and the rest are but the one Sacrament of Holy Orders; as the roots, trunk and branches form but one tree."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q983",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 983,
+      "question": "What name is given to sub-deaconship, deaconship and priesthood?",
+      "text": "Sub-deaconship, deaconship and priesthood are called major or greater orders, because those who receive them are bound for life to the service of the altar and they cannot return to the service of the world to live as ordinary laymen."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q984",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 984,
+      "question": "What double power does the Church possess and confer on her pastors?",
+      "text": "The Church possesses and confers on her pastor, the power of orders and the power of jurisdiction; that is, the power to administer the Sacraments and sanctify the faithful, and the power to teach and make laws that direct the faithful to their spiritual good. A bishop has the full power of orders and the Pope alone has the full power of jurisdiction."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q985",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 985,
+      "question": "How do the pastors of the Church rank according to authority?",
+      "text": "The pastors of the Church rank according to authority as follows: (1) Priests, who govern parishes or congregations in the name of their bishop; (2) Bishops, who rule over a number of parishes or a diocese; (3) Archbishops, who have authority over a number of dioceses or a province; (4) Primates, who have authority over the ecclesiastical or Church provinces of a nation; (5) Patriarchs, who have authority over a whole country; and last and highest, the Pope, who rules the Church throughout the world."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q986",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 986,
+      "question": "How do the prelates or higher officers of the Church rank in dignity?",
+      "text": "The prelates or higher officers of the Church rank in dignity as they rank in authority, except that in dignity Cardinals are next to the Pope, and Vicars Apostolic, Monsignori, and others having titles follow bishops. Papal delegates and those specially appointed by the Pope rank according to the powers he has given them."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q987",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 987,
+      "question": "Who are Cardinals, what are their duties and how are they divided?",
+      "text": "Cardinals are the members of the Supreme Council or Senate of the Church. Their duties are to advise and aid the Pope in the government of the Church, and to elect a new Pope when the reigning Pope dies. They are divided into committees called sacred congregations, each having, its special work to perform. All these congregations taken together are called the Sacred College of Cardinals, of which the whole number is seventy."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q988",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 988,
+      "question": "Who is a Monsignor?",
+      "text": "A Monsignor is a worthy priest upon whom the Pope confers this title as a mark of esteem. It gives certain privileges and the right to wear purple like a bishop."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q989",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 989,
+      "question": "Who is a Vicar-General?",
+      "text": "A Vicar-General is one who is appointed by the bishop to aid him in the government of his diocese. He shares the bishop's power and in the bishop's absence he acts for the bishop and with his authority."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q990",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 990,
+      "question": "Who is an Abbot?",
+      "text": "An Abbot is one who exercises over a religious community of men authority similar in many things to that exercised by a bishop over his diocese. He has also certain privileges usually granted to bishops."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q991",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 991,
+      "question": "What is the pallium?",
+      "text": "The pallium is a white woolen vestment worn by the Pope and sent by him to patriarchs, primates and archbishops. It is the symbol of the fullness of pastoral power, and reminds the wearer of the Good Shepherd, whose example he must follow."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q992",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 992,
+      "council_question": 279,
+      "question": "What is necessary to receive Holy Orders worthily?",
+      "text": "To receive Holy Orders worthily it is necessary to be in the state of grace, to have the necessary knowledge and a divine call to this sacred office.",
+      "notes": [
+        "\"Knowledge\"--that is, to be able to learn and to have learned all that a priest should know.",
+        "\"Divine call,\" explained before in the explanation of vocation, a word that means call. (See Lesson 6, Q. 51.)"
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L25.Q993",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 993,
+      "question": "What name is given to this divine call and how can we discover this call?",
+      "text": "This divine call is named a vocation to the priestly or religious life. We can discover it in our constant inclination to such a life from the pure and holy motive of serving God better in it, together with our fitness for it, or, at least, our ability to prepare for it, also in our true piety and mastery over our sinful passions and unlawful desires."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q994",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 994,
+      "question": "How should we finally determine our vocation?",
+      "text": "We should finally determine our vocation: (1) By leading a holy life that we may be more worthy of it; (2) By praying to the Holy Ghost for light on the subject; (3) By seeking the advice of holy and prudent persons and above all of our confessor."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q995",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 995,
+      "question": "What should parents and guardians bear in mind with regard to their children's vocations?",
+      "text": "Parents and guardians should bear in mind with regard to their children's vocations: (1) That it is their duty to aid their children to discover their vocation; (2) That it is sinful for them to resist the Will of God by endeavoring to turn their children from their true vocation or to prevent them from following it by placing obstacles in their way, and, worst of all, to urge them to enter a state of life to which they have not been divinely called; (3) That in giving their advice they should be guided only by the future good and happiness of their children and not by any selfish or worldly motive which may lead to the loss of souls."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q996",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 996,
+      "council_question": 280,
+      "question": "How should Christians look upon the priests of the Church?",
+      "text": "Christians should look upon the priests of the Church as the messengers of God and the dispensers of His mysteries.",
+      "notes": [
+        "\"Messengers.\" Our Lord said to His Apostles: \"As the Father sent Me, I also send you.\" That is, as the heavenly Father sent His Beloved Son, Our Lord, into the world to save men's souls, so Our Lord sends His Apostles and their successors through the world to save souls. God told the priests of the Old Law that if they did not warn the people of coming dangers they would be held responsible for the people; but if they warned the people and the people did not heed, then the people would be responsible for their own destruction. So, too, in the New Law the priests warn you against sin, and if you do not heed the warning the loss of your soul will be upon yourself. Therefore you should take every warning coming from the ministers of God as you would from Himself, for it is really God that warns you against sin, and the priests are only His agents or instruments. \"Dispensers\"--that is, those who administer the Sacraments."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L25.Q997",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 997,
+      "question": "How do we know that the priests of the Church are the messengers of God?",
+      "text": "We know that the priests of the Church are the messengers of God, because Christ said to His apostles, and through them to their successors: \"As the Father hath sent Me, I also send you\"; that is to say, to preach the true religion, to administer the Sacraments, to offer Sacrifice, and to do all manner of good for the salvation of souls."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q998",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 998,
+      "question": "When did the priests of the Church receive this threefold power to preach, to forgive sins and to consecrate bread and wine?",
+      "text": "The priests of the Church received this three-fold power to preach, to forgive sins and to consecrate bread and wine, when Christ said to them, through the apostles: \"Go teach all nations\"; \"Whose sins you shall forgive they are forgiven,\" and \"Do this for a commemoration of Me.\""
+    },
+    {
+      "id": "baltimore-catechism:L25.Q999",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 999,
+      "question": "Why should we show great respect to the priests and bishops of the Church?",
+      "text": "We should show great respect to the priests and bishops of the Church: (1) Because they are the representatives of Christ upon earth, and (2) Because they administer the Sacraments without which we cannot be saved. Therefore, we should be most careful in what we do, say or think concerning God's ministers. To show our respect in proportion to their dignity, we address the priest as Reverend, the bishop as Right Reverend, the archbishop as Most Reverend, and the Pope as Holy Father."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q1000",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 1000,
+      "question": "Should we do more than merely respect the ministers of God?",
+      "text": "We should do more than merely respect the ministers of God. We should earnestly and frequently pray for them, that they may be enabled to perform the difficult and important duties of their holy state in a manner pleasing to God."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q1001",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 1001,
+      "council_question": 281,
+      "question": "Who can confer the Sacrament of Holy Orders?",
+      "text": "Bishops can confer the Sacrament of Holy Orders.",
+      "notes": [
+        "\"Confer\"--that is, give or administer. So can a cardinal, if he be a bishop, and so can the Holy Father, who is always a bishop, and called bishop of Rome, while Pope of the whole Church. It will be well here to give some explanation about cardinals--who they are, and what they do. In the United States the President has about him ten prominent men selected by himself, and called his Cabinet. They are his advisers; he consults them on all important matters, and assigns to them various duties. The Holy Father, who is also a ruler--a spiritual ruler--not of one country, but of the whole world, has also a Cabinet, but it is not called by that name: it is called the Sacred College of Cardinals. There are seventy cardinals, to whom the Pope assigns various works in helping him to govern the Church. Some of these cardinals are in different parts of the world, as our own cardinals right here in America. There are cardinals in England, France, Germany, Canada, Spain, etc., but a certain number always remain in Rome with the Holy Father. When a bishop is made cardinal he is raised in dignity in the Church, but he does not receive any greater spiritual power than he had when only a bishop. The cardinals, owing to their high dignity, have many privileges which bishops have not. Their greatest privilege is to take part in the election of a new Pope when the reigning Pope dies.",
+        "The Pope dresses in white, the cardinals in red, the bishops in purple, and the priests and other ministers in black. A \"Monsignor\" is also a title of dignity granted by our Holy Father to some worthy priests. It gives them certain privileges, and the right to wear purple like a bishop. The \"Vicar General\" is one who is appointed by the bishop in the diocese, and shares his power. In the bishop's absence he acts as bishop in all temporal and worldly matters and also in some spiritual things, concerning the diocese. A diocese is the extent of country over which a bishop is appointed to rule, as a parish is the extent over which a pastor is appointed to administer the Sacraments and rule under the direction of the bishop. Pastors are also called rectors. Pastor means a shepherd, and rector means a ruler; and as all pastors rule their flocks, pastor and rector mean about the same.",
+        "An archbishop is higher than a bishop, though he has no more spiritual power than a bishop. The district over which an archbishop rules contains several dioceses with their bishops, and is called an ecclesiastical province. The bishops in the province are called suffragan bishops, because subject in some things to the authority of the archbishop, who is also called the metropolitan, because bishop of a metropolis or chief city of the province over which he presides.",
+        "The archbishop can wear the pallium, a garment worn by the Pope, and sent by him to patriarchs, primates, and archbishops. It is a band of white wool, worn over the shoulders and around the neck after the manner of a stole. It has two strings of the same material and four black or purple crosses worked upon it. It is the symbol of the plenitude of pastoral jurisdiction conferred by the Holy See. Morally speaking, it reminds the wearer how the good shepherd seeks the lost sheep and brings it home upon his shoulders, and how the loving pastor of souls should seek those spiritually lost and bring them back to the Church, the true fold of Christ."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L25.Q1002",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 1002,
+      "question": "How do we know that there is a true priesthood in the Church?",
+      "text": "We know that there is a true priesthood in the Church: (1) Because in the Jewish religion, which was only a figure of the Christian religion, there was a true priesthood established by God; (2) Because Christ conferred on His apostles and not on all the faithful the power to offer Sacrifice, distribute the Holy Eucharist and forgive sins."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q1003",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 1003,
+      "question": "But is there need of a special Sacrament of Holy Orders to confer these powers?",
+      "text": "There is need of a special Sacrament of Holy Orders to confer these powers: (1) Because the priesthood which is to continue the work of the apostles must be visible in the Church, and it must therefore be conferred by some visible ceremony or outward sign; (2) because this outward sign called Holy Orders gives not only power but grace and was instituted by Christ, Holy Orders must be a Sacrament."
+    },
+    {
+      "id": "baltimore-catechism:L25.Q1004",
+      "type": "qa",
+      "lesson": 25,
+      "question_number": 1004,
+      "question": "Can bishops, priests and other ministers of the Church always exercise the power they have received in Holy Orders?",
+      "text": "Bishops, priests and other ministers of the Church cannot exercise the power they have received in Holy Orders unless authorized and sent to do so by their lawful superiors. The power can never be taken from them, but the right to use it may be withdrawn for causes laid down in the laws of the Church, or for reasons that seem good to those in authority over them. Any use of sacred power without authority is sinful, and all who take part in such ceremonies are guilty of sin."
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "schema_version": "1.0.0",
+  "work": "baltimore-catechism",
+  "work_title": "Baltimore Catechism No. 3 (1885)",
+  "text_status": "public_domain",
+  "lesson": 27,
+  "lesson_title": "On the Sacramentals",
+  "question_range": [
+    1052,
+    1097
+  ],
+  "node_count": 46,
+  "nodes": [
+    {
+      "id": "baltimore-catechism:L27.Q1052",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1052,
+      "council_question": 292,
+      "question": "What is a sacramental?",
+      "text": "A sacramental is anything set apart or blessed by the Church to excite good thoughts and to increase devotion, and through these movements of the heart to remit venial sin.",
+      "notes": [
+        "It is not the sacramental itself that gives grace, but the devotion, the love of God, or sorrow for sin that it inspires. For example, a person comes into the church and goes around the Stations of the Cross. The stations are a sacramental. In looking at one station he sees Our Lord on trial before Pilate; in another he sees Him crowned with thorns; in another, scourged; in another, carrying His Cross; in another, crucified; in another, dead and laid in the tomb. Before all these pictures he reflects on the sufferings of Our Saviour, and begins to hate sin, that caused them. Then he thinks, of his own sins, and begins to be sorry for them. This sorrow, caused by going around the stations, brings him grace that remits venial sins. When we receive the Sacraments we always get the grace of the Sacraments when we are rightly disposed; but in using the sacramentals, the more devotion we have the more grace we receive.",
+        "\"Increase devotion.\" If we knelt down before a plain white wall we could not pray with the devotion we would have kneeling before a crucifix. We see the representation of the nails in the hands and feet, the blood on the side, the thorns on the head; and all these must make us think of Our Lord's terrible sufferings. The picture of a friend hanging before us will often make us think of him when we would otherwise forget him. So also will the pictures of Our Lord and of the saints keep them often in our minds."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1053",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1053,
+      "question": "How do the Sacramentals excite good thoughts and increase devotion?",
+      "text": "The Sacramentals excite good thoughts by recalling to our minds some special reason for doing good and avoiding evil; especially by reminding us of some holy person, event or thing through which blessings have come to us. They increase devotion by fixing our minds on particular virtues and by helping us to understand and desire them."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1054",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1054,
+      "question": "Do the Sacramentals of themselves remit venial sins?",
+      "text": "The Sacramentals of themselves do not remit venial sins, but they move us to truer devotion, to greater love for God and greater sorrow for our sins, and this devotion, love and sorrow bring us grace, and the grace remits venial sins."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1055",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1055,
+      "question": "Why does the Church use Sacramentals?",
+      "text": "The Church uses Sacramentals to teach the faithful of every class the truths of religion, which they may learn as well by their sight as by their hearing; for God wishes us to learn His laws by every possible means, by every power of soul and body."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1056",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1056,
+      "question": "Show by an example how Sacramentals aid the ignorant in learning the truths of faith.",
+      "text": "Sacramentals aid the ignorant in learning the truths of faith as children learn from pictures before they are able to read. Thus one who cannot read the account of Our Lord's passion may learn it from the Stations of the Cross, and one who kneels before a crucifix and looks on the bleeding head, pierced hands and wounded side, is better able to understand Christ's sufferings than one without a crucifix before him."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1057",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1057,
+      "question": "What are the Stations or Way of the Cross?",
+      "text": "The Stations or Way of the Cross is a devotion instituted by the Church to aid us in meditating on Christ's passion and death. Fourteen crosses or stations, each with a picture of some scene in the passion, are arranged at distances apart. By passing from one station to another and praying before each while we meditate upon the scene it represents, we make the Way of the Cross in memory of Christ's painful journey during His passion, and we gain the indulgence granted for this pious exercise."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1058",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1058,
+      "question": "Are prayers and ceremonies of the Church also Sacramentals?",
+      "text": "Prayers and ceremonies of the Church are also Sacramentals because they excite good thoughts and increase devotion. Whatever the Church dedicates to a pious use or devotes to the worship of God may be called a Sacramental."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1059",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1059,
+      "question": "On what ground does the Church make use of ceremonies?",
+      "text": "The Church makes use of ceremonies (1) After the example of the Old Law, in which God described and commanded ceremonies; (2) after the example of Our Lord, who rubbed clay on the eyes of the blind to whom He wished to restore sight, though He might have performed the miracle without any external act; (3) on the authority of the Church itself, to whom Christ gave power to do whatever was necessary for the instruction of all men; (4) to add solemnity to religious acts."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1060",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1060,
+      "question": "How may persons sin in using Sacramentals?",
+      "text": "Persons may sin in using Sacramentals by using them in a way or for a purpose prohibited by the Church; also by believing that the use of Sacramentals will save us in spite of our sinful lives. We must remember that Sacramentals can aid us only through the blessing the Church gives them and through the good dispositions they excite in us. They have, therefore, no power in themselves, and to put too much confidence in their use leads to superstition."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1061",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1061,
+      "council_question": 293,
+      "question": "What is the difference between the Sacraments and the sacramentals?",
+      "text": "The difference between the Sacraments and the sacramentals is: 1st. The Sacraments were instituted by Jesus Christ and the sacramentals were instituted by the Church; 2d. The Sacraments give grace of themselves when we place no obstacle in the way; the sacramentals excite in us pious dispositions, by means of which we may obtain grace.",
+      "notes": [
+        "The Church can increase or diminish the number of the sacramentals, but not the number of the Sacraments."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1062",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1062,
+      "question": "May the Church increase or diminish the number of Sacraments and Sacramentals?",
+      "text": "The Church can never increase nor diminish the number of Sacraments, for as Christ Himself instituted them, He alone has power to change their number; but the Church may increase or diminish the number of the Sacramentals as the devotion of its people or the circumstances of the time and place require, for since the Church instituted them they must depend entirely upon its laws."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1063",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1063,
+      "council_question": 294,
+      "question": "Which is the chief sacramental used in the Church?",
+      "text": "The chief sacramental used in the Church is the sign of the cross."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1064",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1064,
+      "council_question": 295,
+      "question": "How do we make the sign of the cross?",
+      "text": "We make the sign of the cross by putting the right hand to the forehead, then on the breast, and then to the left and right shoulders, saying, \"In the name of the Father, and of the Son, and of the Holy Ghost, Amen.\"",
+      "notes": [
+        "It is important to make an exact cross, and to say all the words distinctly. From carelessness and habit some persons do not make the Sign of the Cross, though they often intend to bless themselves. They put the hand only to the forehead and breast, or forehead and chin, or forehead and shoulders, etc. Some do not even touch the forehead. All these, it is true, are some signs and movements of the hand, but they are not the Sign of the Cross. Therefore, from childhood form the good habit of blessing yourself correctly, and you will continue to do it properly all your life."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1065",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1065,
+      "question": "What is a common fault with many in blessing themselves?",
+      "text": "A common fault with many in blessing themselves is to make a hurried motion with the hand which is in no way a sign of the cross. They perform this act of devotion without thought or intention, forgetting that the Church grants an indulgence to all who bless themselves properly while they have sorrow for their sins."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1066",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1066,
+      "council_question": 296,
+      "question": "Why do we make the sign of the cross?",
+      "text": "We make the sign of the cross to show that we are Christians and to profess our belief in the chief mysteries of our religion.",
+      "notes": [
+        "The cross is the banner or standard of Christianity, just as the stars and stripes--the flag of the United States--is our civil standard, and shows to what nation we belong."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1067",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1067,
+      "council_question": 297,
+      "question": "How is the sign of the cross a profession of faith in the chief mysteries of our religion?",
+      "text": "The sign of the cross is a profession of faith in the chief mysteries of our religion because it expresses the mysteries of the Unity and Trinity of God and of the Incarnation and death of our Lord."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1068",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1068,
+      "council_question": 298,
+      "question": "How does the sign of the cross express the mystery of the Unity and Trinity of God?",
+      "text": "The words, \"In the name,\" express the Unity of God; the words that follow, \"of the Father, and of the Son, and of the Holy Ghost,\" express the mystery of the Trinity."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1069",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1069,
+      "council_question": 299,
+      "question": "How does the sign of the cross express the mystery of the Incarnation and death of our Lord?",
+      "text": "The sign of the cross expresses the mystery of the Incarnation by reminding us that the Son of God, having become man, suffered death on the cross.",
+      "notes": [
+        "Besides these chief mysteries, we will find, if we think a little, that the Sign of the Cross reminds us of many other things. It reminds us of the sin of our first parents, which made the Cross necessary; it reminds us of the hatred God bears to sin, when such sufferings were endured to make satisfaction for it; it reminds us of Christ's love, etc."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1070",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1070,
+      "council_question": 300,
+      "question": "What other sacramental is in very frequent use?",
+      "text": "Another sacramental in very frequent use is holy water."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1071",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1071,
+      "council_question": 301,
+      "question": "What is holy water?",
+      "text": "Holy water is water blessed by the priest with solemn prayer to beg God's blessing on those who use it, and protection from the powers of darkness.",
+      "notes": [
+        "The priest prays that those who use this water may not fall into sin; may be free from the power of the devil and from bodily diseases, etc. Therefore when they do use the water they get the benefit of all these prayers, because the priest says: \"If they use it, God grant them all these things.\""
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1072",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1072,
+      "question": "How does the water blessed on Holy Saturday, or Easter Water, as it is called, differ from the holy water blessed at other times?",
+      "text": "The water blessed on Holy Saturday, or Easter Water, as it is called, differs from the holy water blessed at other times in this, that the Easter water is blessed with greater solemnity, the paschal candle, which represents Our Lord risen from the dead, having been dipped into it with a special prayer."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1073",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1073,
+      "question": "Is water ever blessed in honor of certain saints?",
+      "text": "Water is sometimes blessed in honor of certain saints and for special purposes. The form of prayer to be used in such blessings is found in the Roman Ritual--the book containing prayers and ceremonies for the administration of the Sacraments and of blessings authorized by the Church."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1074",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1074,
+      "council_question": 302,
+      "question": "Are there other sacramentals besides the sign of the cross and holy water?",
+      "text": "Beside the sign of the cross and holy water there are many other sacramentals, such as blessed candles, ashes, palms, crucifixes, images of the Blessed Virgin and of the saints, rosaries, and scapulars.",
+      "notes": [
+        "\"Candles,\" blessed on the Feast of the Purification of the Blessed Virgin (see Butler's Lives of the Saints, Feb. 2, Feast of the Purification). The Church blesses whatever it uses. Some say beautifully that the wax of the candle gathered by the bees from sweet flowers reminds us of Our Lord's pure, human body, and that the flame reminds us of His divinity. Again, candles about the altar remind us of the angels, those bright spirits ever about God's throne; they remind us, too, of the persecution of the Christians in the first ages of the Church, when they had to hear Mass and receive the Sacraments in dark places, where lights were necessary that priests and people might see. Again, lights are a beautiful ornament for the altar, and in keeping with holy things. Lights are a sign of joy: hence the very old custom of lighting bonfires to express joy. So we have lights to express our joy at the celebration of the Holy Mass. Again, if we wish to honor any great person in the Church or State, we illuminate the city for his reception. So, too, we illuminate our altars and churches for the reception of Our Lord, that we may honor Him when He comes in the Holy Sacrifice of the Mass, and is present at Benediction.",
+        "\"Ashes\" are placed on our heads by the priest on Ash Wednesday, while he says: \"Remember, man, thou art but dust and unto dust thou shalt return.\" They are a sign of penance, and so we use them at the beginning of Lent.",
+        "\"Palms,\" to remind us of Our Lord's coming in triumph into Jerusalem, when the people out of respect for Him threw palms, and even their garments, beneath His feet on the way, singing His praises and wishing to make Him king. Yet these same people only one week later were among those who crucified Him. Do we not also at times honor Our Lord, call Him our king, and shortly afterwards insult and, as far as we can, injure Him by sin? Do we not say in the Our Father, \"Hallowed, or praised, be His name,\" and blaspheme it ourselves?",
+        "\"Crucifix,\" if it has an image of Our Lord upon it; if not it is simply a cross, because crucifix means fixed to the cross.",
+        "\"Images\"--that is, statues, pictures, etc.",
+        "\"Rosaries,\" called also the beads. The rosary or beads is a very old and very beautiful form of prayer. In the beginning pious people, we are told, used to say a certain number of prayers, and keep count of them on a string with knots or beads. However that may be, the Rosary, as we now have it, comes down to us from St. Dominic. He instructed the people by it, and converted many heretics. In the rosary beads here are fifty-three small beads on which we say the \"Hail Mary\" and six large beads on which we say the \"Our Father.\" In saying the Rosary, before saying the \"Our Father\" on the large beads, we think or meditate for a while on some event in the life of Our Lord, and these events we call Mysteries of the Rosary. There are fifteen of these events taken in the order in which they occurred in the life of Our Lord; and hence there are fifteen Mysteries in the whole Rosary. First we have the five Joyful Mysteries. (1) The Annunciation--that is, the angel Gabriel coming to tell the Blessed Virgin that she is to be the Mother of God. (2) The Visitation, when the Blessed Virgin went to visit her cousin St. Elizabeth--the mother of St. John the Baptist, who was six months older than Our Lord. Elizabeth said to her, \"Blessed art thou amongst women, and blessed is the Fruit of thy womb\"; and the Blessed Virgin answered her in the beautiful words of the Magnificat, that we sing at Vespers while the priest incenses the altar. (3) The Nativity, or birth of Our Lord, which reminds us how He was born in a stable, in poverty and lowliness. (4) The Presentation of the child Jesus in the Temple. According to the law of Moses, the people were obliged to bring the first boy born in every family to the temple in Jerusalem and offer him to God. Then they gave some offering to buy him back, as it were, from God. The Blessed Virgin and St. Joseph, who kept all the laws, took Our Lord and offered Him in the temple--although He Himself was the Lord of the temple. Nevertheless others did not know this, and the Blessed Virgin and St. Joseph observed the laws, though not bound to do so, that their neighbors might not be scandalized in seeing them neglect these things. They did not know, as she did, that the little Infant was the Son of God, and need not keep the law of Moses or any law, because He was the maker of the laws. We should learn from this never to give scandal; and even when we have good excuse for not observing the law, we should observe it for the sake of good example to others; or at least, when we can, we should explain why we do not observe the law. (5) The fifth Joyful Mystery is the finding of the child Jesus in the temple. All the men and boys, from twelve years of age upward, were obliged, according to the Old Law, to go up to Jerusalem and offer sacrifice on the great feasts. On one of these feasts the Blessed Virgin, St. Joseph, and Our Lord went to Jerusalem. When His parents and their friends were returning home Our Lord was missing. He had not accompanied them from the city. Then the Blessed Virgin and St. Joseph went back to Jerusalem and sought Him with great sorrow for three days. At the end of that time they found Him in the temple sitting with the doctors of the law asking them questions. Our Lord obediently returned with His parents to Nazareth. At thirty years of age He was baptized by John the Baptist in the River Jordan. The baptism of John was not a Sacrament, did not give grace of itself; but, like a sacramental, it disposed those who received it to be sorry for their sins and to receive the gift of faith and Baptism of Christ. The eighteen years from the time Our Lord went down to Nazareth after being found in the temple till His baptism is called His hidden life, while all that follows His baptism is called His public life. It is very strange that not a single word should be given in the Holy Scriptures about Our Lord during His youth--the very time young men are most anxious to be seen and heard. Our Lord knew all things and could do all things when a young man, and yet for the sake of example He remained silent, living quietly with His parents and doing His daily work for them. Thus you understand what is meant by the five Joyful Mysteries of the Rosary: the Annunciation, the Visitation, the Nativity of Our Lord, the Presentation of the child Jesus in the temple, and the finding of the child Jesus in the temple. You meditate on one of these before each decade (ten) of the beads.",
+        "Next in order in the life of Our Lord come the five events called the Sorrowful Mysteries, namely: (1) The agony in the garden, when Our Lord went there to pray on Holy Thursday night, before He was taken prisoner. There the blood came out through His body as perspiration does through ours, and He was in dreadful anguish. The reason of His sorrow and anguish has already been given in the explanation of the Passion. (2) The scourging of Our Lord at the pillar. This also has been explained. What terrible cruelty existed in the world before Christianity! In our times the brute beasts have more protection from cruel treatment than the pagan slaves had then. The Church came to their assistance. It taught that all men are God's children, that slaves as well as masters were redeemed by Jesus Christ, and that masters must be kind and just to their slaves. Many converts from paganism through love for Our Lord and this teaching of the Church, granted liberty to their slaves; and thus as civilization spread with the teaching of Christianity, slavery ceased to exist. It was not in the power of the Church, however, to abolish slavery everywhere, but she did it as soon as she could. Even at present she is fighting hard to protect the poor Negroes of Africa against it, or at least to moderate its cruelty. (3) The third Sorrowful Mystery is the crowning with thorns. (4) The carriage of the Cross to Calvary. It was the common practice to make the prisoner at times carry his cross to the place of execution, and over the cross they printed what he was put to death for. That is the reason they placed over Our Lord's cross I.N.R.I., which are the first letters of four Latin words meaning, \"Jesus of Nazareth, King of the Jews.\" They pretended by this sign that Our Lord was put to death for calling Himself King of the Jews, and was thus a disturber of the public peace, and an enemy of the Roman emperor under whose power they were. Our Lord did say that He was King of the Jews, but He also said that He was not their earthly but their heavenly king. The real cause of their putting Our Lord to death was the jealousy of the Jewish priests and Pharisees. He rebuked them for their faults, and showed the good, sincere people what hypocrites these men were. (5) The last of the Sorrowful Mysteries is the Crucifixion. At the foot of the Cross our blessed Mother stood on the day of Crucifixion, and it must have been a very sad sight for Our Lord. She was without anyone to take care of her; for St. Joseph was dead, and her Son was soon to die. Our Lord asked St. John, one of His Apostles, to take care of her. St. John was dear to Christ, and on that account is called the beloved disciple. He is known to us as St. John the Evangelist. He was the last of the Apostles to die. At one time he was cast into a cauldron of boiling oil, but was miraculously saved by God (see Butler's Lives of the Saints, Dec. 27). He lived to be over a hundred years old, and while on the island of Patmos wrote the Apocalypse or Revelations--the last book of the New Testament--containing prophecies of what will happen at the end of the world. The Blessed Virgin lived on earth about eleven years after the Ascension of Our Lord. They buried her in a tomb, and tradition tells us that after her burial the angels carried her body to Heaven, where she now sits beside her Divine Son. This taking of her body to Heaven is called the Assumption. This feast was celebrated in the Church from a very early age. A very strong proof of the Assumption is that no persons ever claimed to have any part of the body of the Blessed Virgin as a relic. We have the bodies of some of the Apostles, especially St. Peter, St. Paul, and St. James transmitted to us; and certainly if it had been possible the first Christians would have endeavored to get some portion, at least, of the Blessed Virgin's body. Surely St. John, who knew her so well, would have given to the church he established some part of her body as a relic; but since her entire body was taken to Heaven, it was never possible.",
+        "After the Sorrowful Mysteries come the five Glorious Mysteries, and they are: (1) The Resurrection of Our Lord; (2) The Ascension of Our Lord; (3) The Coming of the Holy Ghost upon the Apostles; (4) The Assumption of the Blessed Virgin; and (5) The Coronation of the Blessed Virgin in Heaven. All but the last have been explained in foregoing parts of the Catechism. In this last Mystery we consider our Blessed Lady just after her entrance into Heaven, being received by her Divine Son, our Blessed Lord, and being crowned Queen of Heaven over all the angels and saints. In saying the Rosary we are, as I have told you before, to stop after mentioning the Mystery and think over the lesson it teaches, and thus excite ourselves to love and devotion before saying the \"Our Father\" and \"Hail Marys\" in honor of it. Generally what we call the beads is only one third of the Rosary; that is, we can only say five mysteries on the beads unless we go over them three times. If you say your beads every day you will say the whole Rosary twice a week and have one day to spare.",
+        "On Sundays, except the Sundays of Advent and Lent, we should say always the Glorious Mysteries. You see, the Mysteries run in the order in which they happen in Our Lord's life. So on Monday we say the Joyful Mysteries, on Tuesday the Sorrowful, and on Wednesday the Glorious. Then we begin again on Thursday the Joyful, on Friday the Sorrowful, on Saturday the Glorious. In Advent we say the Joyful, and in Lent the Sorrowful Mysteries on every day. In Eastertime we always say the Glorious mysteries.",
+        "I have told you what the letters I.N.R.I. mean; now let me tell you what I.H.S. with a cross over them mean. You often see these letters on altars and on holy things. They are simply an abbreviation for Our Lord's name, \"Jesus,\" as it was first written in Greek letters. Some also take these letters for the first letters of the Latin words that mean: Jesus, Saviour of men. And as the cross is placed over these letters it can signify that He saved them by His death on the Cross.",
+        "\"Scapulars.\" The scapular is a large broad piece of cloth worn by the monks and priests of some of the religious orders. It extends from the toes in front to the heels behind, and is wide enough to cover the shoulders. It is worn over the cassock or habit. It is called scapular because it rests on the shoulders. The scapular as we wear it is two small pieces of cloth fastened together by two pieces of braid or cord resting on the shoulders. It is made thus in imitation of the large scapular, and is to be worn under our ordinary garments. The brown scapular is called the Scapular of Mount Carmel. It was given, we are told on good authority, to blessed Simon Stock by the Blessed Virgin herself, with wonderful promises in favor of those who wear it. The Church grants many privileges and indulgences to those who wear the scapular.",
+        "We wear the scapular to indicate that we place ourselves under the special protection of the Blessed Virgin. We can tell to what army or nation a soldier belongs by the uniform he wears; so we can consider the scapular as the particular uniform of those who desire to serve the Blessed Virgin in some special manner. This wearing of the brown scapular is therefore a mark of special devotion to the Blessed Virgin Mary. As it was first introduced among people by the Carmelite Fathers, or priests of the Order of Mount Carmel, this Scapular is called the Scapular of Mount Carmel. We have also a red scapular in honor of Our Lord's Passion; a white one in honor of the Holy Trinity; a blue one in honor of the Immaculate Conception; and a black one in honor of the seven dolors of sorrows of the Blessed Virgin. When all these are joined together (not in one piece, but at the top only) and worn as one, they are called the five scapulars.",
+        "The seven dolors are seven chief occasions of sorrow in the life of our Blessed Lady. They are: (1) The circumcision of Our Lord, when she saw His blood shed for the first time. (2) Her flight into Egypt to save the life of the little Infant Jesus when Herod was seeking to kill Him. (3) The three days she lost Him in Jerusalem. (4) When she saw Christ carrying His Cross. (5) His death. (6) When He was taken down from the Cross. (7) When He was laid in the sepulchre. There are beads called seven dolor beads constructed with seven medals bearing representations of these sorrows, and seven beads between each medal and the next. At the medals we meditate on the dolor, and then in its honor say \"Hail Marys\" on the beads."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1075",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1075,
+      "question": "When are candles blessed in the Church and why are they used?",
+      "text": "Candles are blessed in the Church on the feast of the Purification of the Blessed Virgin--February 2nd. They are used chiefly to illuminate and ornament our altars, as a mark of reverence for the presence of Our Lord and of joy at His coming."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1076",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1076,
+      "question": "What praiseworthy custom is now in use in many places?",
+      "text": "A praiseworthy custom now in use in many places is the offering by the faithful on the feast of the Purification of candles for the use of the altar during the year. It is pleasing to think we have candles burning in our name on the altar of God, and if the Jewish people yearly made offerings to their temple, faithful Christians should not neglect their altars and churches where God Himself dwells."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1077",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1077,
+      "question": "When are ashes blessed in the Church and why are they used?",
+      "text": "Ashes are blessed in the Church on Ash Wednesday. They are used to keep us in mind of our humble origin, and of how the body of Adam, our forefather, was formed out of the slime or clay of the earth; also to remind us of death, when our bodies will return to dust, and of the necessity of doing penance for our sins. These ashes are obtained by burning the blessed palms of the previous year."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1078",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1078,
+      "question": "When are palms blessed and of what do they remind us?",
+      "text": "Palms are blessed on Palm Sunday. They remind us of Our Lord's triumphal entry into Jerusalem, when the people, wishing to honor Him and make Him king, strewed palm branches and even their own garments in His path, singing: Hosanna to the Son of David."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1079",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1079,
+      "question": "What is the difference between a cross and a crucifix?",
+      "text": "A cross has no figure on it and a crucifix has a figure of Our Lord. The word crucifix means fixed or nailed to the cross."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1080",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1080,
+      "question": "What is the Rosary?",
+      "text": "The Rosary is a form of prayer in which we say a certain number of Our Fathers and Hail Marys, meditating or thinking for a short time before each decade; that is, before each Our Father and ten Hail Marys, on some particular event in the life of Our Lord. These events are called mysteries of the Rosary. The string of beads on which these prayers are said is also called a Rosary. The ordinary beads are of five decades, or one-third of the whole Rosary."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1081",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1081,
+      "question": "Who taught the use of the Rosary in its present form?",
+      "text": "St. Dominic taught the use of the Rosary in its present form. By it he instructed his hearers in the chief truths of our holy religion and converted many to the true faith."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1082",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1082,
+      "question": "How do we say the Rosary, or beads?",
+      "text": "To say the Rosary or beads we bless ourselves with the cross, then say the Apostles' Creed and the Our Father on the first large bead, then the Hail Mary on each of the three small beads, and then Glory be to the Father, &c. Then we mention or think of the first mystery we wish to honor, and say an Our Father on the large bead and a Hail Mary on each small bead of the ten that follow. At the end of every decade, or ten Hail Marys, we say \"Glory be to the Father;\" &c. Then we mention the next mystery and do as before, and so on to the end."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1083",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1083,
+      "question": "How many mysteries of the Rosary are there?",
+      "text": "There are fifteen mysteries of the Rosary arranged in the order in which these events occurred in the life of Our Lord, and divided into five joyful, five sorrowful, and five glorious mysteries."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1084",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1084,
+      "question": "Say the five joyful mysteries of the Rosary.",
+      "text": "The five joyful mysteries of the Rosary are: (1) The Annunciation--the Angel Gabriel telling the Blessed Virgin that she is to be the Mother of God; (2) the Visitation--the Blessed Virgin goes to visit her cousin, St. Elizabeth, the mother of St. John the Baptist; (3) the Nativity, or birth, of Our Lord; (4) the Presentation of the Child Jesus in the temple--His parents offered Him to God; (5) the finding of the Child Jesus in the temple--His parents had lost Him in Jerusalem for three days."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1085",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1085,
+      "question": "Say the five sorrowful mysteries of the Rosary.",
+      "text": "The five sorrowful mysteries of the Rosary are: (1) The Agony in the Garden--Our Lord was in dreadful anguish and bathed in a bloody sweat; (2) the Scourging at the Pillar--Christ was stripped of His garments and lashed in a cruel manner; (3) the Crowning with Thorns--He was mocked as a king by heartless men; (4) the Carriage of the Cross--from the place He was condemned to Calvary, the place of Crucifixion; (5) the Crucifixion--He was nailed to the cross amid the jeers and blasphemies of His enemies."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1086",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1086,
+      "question": "Say the five glorious mysteries of the Rosary.",
+      "text": "The five glorious mysteries of the Rosary are: (1) The Resurrection of Our Lord; (2) the Ascension of Our Lord; (3) The Coming of the Holy Ghost upon the Apostles; (4) the Assumption of the Blessed Virgin--after death she was taken body and soul into heaven; (5) the Coronation of the Blessed Virgin--on entering heaven she was made queen of all the Angels and Saints and placed in dignity next to her Divine Son, Our Blessed Lord."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1087",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1087,
+      "question": "On what days, according to the pious custom of the faithful, are the different mysteries of the Rosary usually said?",
+      "text": "According to the pious custom of the faithful, the different mysteries of the Rosary are usually said on the following days, namely: the joyful on Mondays and Thursdays, the sorrowful on Tuesdays and Fridays, and the glorious on Sundays, Wednesdays and Saturdays."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1088",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1088,
+      "question": "What do the letters I.N.R.I. over the crucifix mean?",
+      "text": "The letters I.N.R.I. over the crucifix are the first letters of four Latin words that mean Jesus of Nazareth, King of the Jews. Our Lord did say He was king of the Jews, but He also said that He was not their temporal or earthly king, but their spiritual and heavenly king."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1089",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1089,
+      "question": "To what may we attribute the desire of the Jews to put Christ to death?",
+      "text": "We may attribute the desire of the Jews to put Christ to death to the jealously, hatred and ill-will of their priests and the Pharisees, whose faults He rebuked and whose hypocrisy He exposed. By their slanders and lies they induced the people to follow them in demanding Our Lord's crucifixion."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1090",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1090,
+      "question": "With whom did the Blessed Virgin live after the death of Our Lord?",
+      "text": "After the death of Our Lord the Blessed Virgin lived for about eleven years with the Apostle St. John the Evangelist, called also the Beloved Disciple. He wrote one of the four Gospels, three Epistles, and the Apocalypse, or Book of Revelations--the last book of the Bible. He lived to the age of a hundred years or more and died last of all the apostles."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1091",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1091,
+      "question": "What do we mean by the Assumption of the Blessed Virgin, and why do we believe in it?",
+      "text": "By the Assumption of the Blessed Virgin we mean that her body was taken up into heaven after her death. We believe in it: (1) Because the Church cannot teach error, and yet from an early age the Church has celebrated the Feast of the Assumption; (2) because no one ever claimed to have a relic of our Blessed Mother's body, and surely the apostles, who knew and loved her, would have secured some relic had her body remained upon earth."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1092",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1092,
+      "question": "What do the letters I.H.S. on an altar or sacred things mean?",
+      "text": "The letters I.H.S. on an altar or sacred things mean the name Jesus; for it is in that way the Holy Name is written in the Greek language when some of the letters are left out."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1093",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1093,
+      "question": "What is the scapular, and why is it worn?",
+      "text": "The scapular is a long, broad piece of woolen cloth forming a part of the religious dress of monks, priests and sisters of some religious orders. It is worn over the shoulders and extends from the shoulders to the feet. The small scapular made in imitation of it, and consisting of two small pieces of cloth fastened together by strings, is worn by the faithful as a promise or proof of their willingness to practice some particular devotion, indicated by the kind of scapular they wear."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1094",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1094,
+      "question": "How many kinds of scapulars are there in use among the faithful?",
+      "text": "Among the faithful there are many kinds of scapulars in use, such as the brown scapular or scapular of Mount Carmel worn in honor of Our Lord's passion; the white, in honor of the Holy Trinity; the blue, in honor of the Immaculate Conception; and the black, in honor of the seven dolors of the Blessed Virgin. When these are joined together and worn as one they are called the five scapulars. The brown scapular is best known and entitles its wearer to the greatest privileges and indulgences."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1095",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1095,
+      "question": "What are the seven dolors of the Blessed Virgin?",
+      "text": "The seven dolors of the Blessed Virgin are the chief sorrowful events in the life of Our Blessed Lady. They are (1) The Circumcision of Our Lord--when she saw His blood shed for the first time; (2) her flight into Egypt--to save the life of the Infant Jesus, when Herod sought to kill Him; (3) the three days she lost her Son in Jerusalem; (4) when she saw Him carrying the cross; (5) when she saw Him die; (6) when His dead body was taken down from the cross; (7) when it was laid in the sepulchre or tomb."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1096",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1096,
+      "question": "What are the seven dolor beads, and how do we say them?",
+      "text": "Seven dolor beads are beads constructed with seven medals, each bearing a representation of one of the seven dolors, and seven beads between each medal and the next. At each medal we meditate on the proper dolor and the say a Hail Mary on each of the bead following it."
+    },
+    {
+      "id": "baltimore-catechism:L27.Q1097",
+      "type": "qa",
+      "lesson": 27,
+      "question_number": 1097,
+      "question": "What is an Agnus Dei?",
+      "text": "An Agnus Dei is a small piece of beeswax stamped with the image of a lamb and cross. It is solemnly blessed by the Pope with special prayers for those who carry it about their person in honor of Our Blessed Redeemer, whom we call the Lamb of God, Who taketh away the sins of the world. The wax is usually covered with silk or some fine material."
+    }
+  ]
+}

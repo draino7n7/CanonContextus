@@ -1,0 +1,257 @@
+{
+  "schema_version": "1.0.0",
+  "work": "baltimore-catechism",
+  "work_title": "Baltimore Catechism No. 3 (1885)",
+  "text_status": "public_domain",
+  "lesson": 16,
+  "lesson_title": "On the Gifts and Fruits of the Holy Ghost",
+  "question_range": [
+    698,
+    720
+  ],
+  "node_count": 23,
+  "nodes": [
+    {
+      "id": "baltimore-catechism:L16.Q698",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 698,
+      "council_question": 176,
+      "question": "Which are the effects of Confirmation?",
+      "text": "The effects of Confirmation are an increase of sanctifying grace, the strengthening of our faith, and the gifts of the Holy Ghost.",
+      "notes": [
+        "\"Increase,\" because we must be in a state of grace, that is, having already sanctifying grace in our souls when we receive Confirmation. \"Strengthening,\" so that we have no doubt about the doctrines we believe."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L16.Q699",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 699,
+      "council_question": 177,
+      "question": "Which are the gifts of the Holy Ghost?",
+      "text": "The gifts of the Holy Ghost are Wisdom, Understanding, Counsel, Fortitude, Knowledge, Piety, and Fear of the Lord."
+    },
+    {
+      "id": "baltimore-catechism:L16.Q700",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 700,
+      "council_question": 178,
+      "question": "Why do we receive the gift of Fear of the Lord?",
+      "text": "We receive the gift of Fear of the Lord to fill us with a dread of sin.",
+      "notes": [
+        "On account of the goodness of God and the punishment He can inflict."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L16.Q701",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 701,
+      "council_question": 179,
+      "question": "Why do we receive the gift of Piety?",
+      "text": "We receive the gift of Piety to make us love God as a Father, and obey Him because we love Him."
+    },
+    {
+      "id": "baltimore-catechism:L16.Q702",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 702,
+      "council_question": 180,
+      "question": "Why do we receive the gift of Knowledge?",
+      "text": "We receive the gift of Knowledge to enable us to discover the will of God in all things."
+    },
+    {
+      "id": "baltimore-catechism:L16.Q703",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 703,
+      "council_question": 181,
+      "question": "Why do we receive the gift of Fortitude?",
+      "text": "We receive the gift of Fortitude to strengthen us to do the will of God in all things.",
+      "notes": [
+        "Some know the will of God--what they should do--but they have not the courage to follow the dictates of their conscience. For example, a person goes with bad company: the gift of knowledge will teach him that he should give it up; but the gift of fortitude will enable him to do what his conscience shows him to be right."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L16.Q704",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 704,
+      "council_question": 182,
+      "question": "Why do we receive the gift of Counsel?",
+      "text": "We receive the gift of Counsel to warn us of the deceits of the devil, and of the dangers to salvation.",
+      "notes": [
+        "The devil is much wiser than we are, and has much more experience, being among the people of the world ever since the time of Adam--about 6,000 years. He could therefore easily deceive and overcome us if God Himself by the gift of counsel did not enable us to discover his tricks and expose his plots. When at times we are tempted, our conscience warns us, and if we follow the warning we shall escape the sin. Counsel tells us when persons or places are dangerous for our salvation."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L16.Q705",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 705,
+      "question": "How is it clear that the devil could easily deceive us if the Holy Ghost did not aid us?",
+      "text": "It is clear that the devil could easily deceive us if the Holy Ghost did not aid us, for just as our sins do not deprive us of our knowledge, so the devil's sin did not deprive him of the great intelligence and power which he possessed as an angel. Moreover, his experience in the world extends over all ages and places, while ours is confined to a few years and to a limited number of places."
+    },
+    {
+      "id": "baltimore-catechism:L16.Q706",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 706,
+      "council_question": 183,
+      "question": "Why do we receive the gift of Understanding?",
+      "text": "We receive the gift of Understanding to enable us to know more clearly the mysteries of faith.",
+      "notes": [
+        "\"Mysteries,\" truths we could never know by reason, but only by the teaching of God; and the gift of understanding enables us to know better what His teaching means. The Apostles heard and knew what Our Lord taught, but they did not fully understand the whole meaning till the Holy Ghost had come."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L16.Q707",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 707,
+      "council_question": 184,
+      "question": "Why do we receive the gift of Wisdom?",
+      "text": "We receive the gift of Wisdom to give us a relish for the things of God, and to direct our whole life and all our actions to His honor and glory.",
+      "notes": [
+        "\"Relish,\" a liking for, a desire for."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L16.Q708",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 708,
+      "council_question": 185,
+      "question": "Which are the Beatitudes?",
+      "text": "The Beatitudes are:\n\n1. Blessed are the poor in spirit, for theirs is the kingdom of heaven.\n\n2. Blessed are the meek, for they shall possess the land.\n\n3. Blessed are they that mourn, for they shall be comforted.\n\n4. Blessed are they that hunger and thirst after justice, for they shall be filled.\n\n5. Blessed are the merciful, for they shall obtain mercy.\n\n6. Blessed are the clean of heart, for they shall see God.\n\n7. Blessed are the peacemakers, for they shall be called the children of God.\n\n8. Blessed are they that suffer persecution for justice' sake, for theirs is the kingdom of heaven.",
+      "notes": [
+        "(1) Blessed are the poor in spirit, for theirs is the kingdom of Heaven. (2) Blessed are the meek, for they shall possess the land. (3) Blessed are they that mourn, for they shall be comforted. (4) Blessed are they that hunger and thirst after justice, for they shall be filled. (5) Blessed are the merciful, for they shall obtain mercy. (6) Blessed are the clean of heart, for they shall see God. (7) Blessed are the peacemakers, for they shall be called the children of God. (8) Blessed are they that suffer persecution for justice' sake, for theirs is the kingdom of Heaven.",
+        "The beatitudes are part of a sermon Our Lord once preached to the people on the Mount. (Matt. 5). When Our Lord wished to preach, the Jews would not always allow Him to enter their synagogues or meeting houses; so He preached to the people in the open air. Sometimes He stood in a boat by the seashore; sometimes on a little hill, with the people standing or sitting near Him. Did you ever think how you would have acted if you lived at that time and were present when Our Lord preached? How anxious you would have been to get near to Him? How you would have pushed your way through the crowd and listened to every word? Why, then, do you sometimes pay so little attention in church or at instructions when the words of Our Lord are repeated to you? Our Lord instituted a Church which, as we know, is sometimes called the kingdom of Heaven. In this sermon He laid down the condition for being good subjects of His kingdom; that is, He gives the virtues we should practice to be good children of the Church. He tells us what rewards we shall have for practicing these virtues and leading a holy life: namely, God's grace and blessing in this world and everlasting glory in Heaven.",
+        "(1) \"Poor in spirit.\" One is poor in spirit if he does not set his heart upon riches and the goods of this world in such a way that he would be willing to offend God in order to possess them, or rather than part with them. Thus one who has no money but who would do anything to get it, would be poor, but not poor in spirit, and therefore not among those Our Lord calls blessed. If we are really poor and wish to be poor in spirit also, we must be contented with our lot--with what God gives us--and never complain against Him. No matter how poor, miserable, or afflicted we may be, we could still be worse, since we can find others in a worse condition than we are. We do not endure every species of misery, but only this or that particular kind; and if the rest were added, how much worse our condition would be! The very greatest misery is to be in a state of sin. If we are poor and in sin, our condition is indeed pitiable, for we have no consolation; but if we are virtuous in poverty, bearing our trials in patience and resignation for the love of God, we have the rich treasures of His grace and every assurance of future happiness. On the other hand, if one is very rich and gives freely and plentifully to the poor and works of charity, and is willing to part with riches rather than offend God, such a one is poor in spirit and can be called blessed. It is a great mistake to risk our souls for things we must leave to others at our death. Sometimes those who leave the greatest inheritance are soonest forgotten and despised, because the money or property bequeathed gives rise to numerous lawsuits, quarrels and jealousies among the relatives, and thus becomes a very curse to that family, whose members hate one another on its account. Or it may happen that the heirs thoughtlessly enjoy and foolishly squander the wealth the man, now dead, has labored so hard to accumulate, while he, perhaps, is suffering in Hell for sins committed in securing it. Again, how many children have been ruined through the wealth left them by their parents! Instead of using it for good purposes they have made it a means of sin; often lose their faith and souls on account of it; and in their ingratitude never offer a prayer or give an alms for the soul of the parent, who in his anxiety to leave all to them left nothing in charity to the Church or the poor. Surely it is the greatest folly to set our hearts upon that which can be of no value to us after death. When a person dies men ask: What wealth has he left behind? But God and the angels ask, What merits has he sent before him?",
+        "(2) \"Possess the land\"--that is, the promised or holy land, which was a figure of the Church. Therefore it means the meek shall be true members of Our Lord's Church here on earth and hereafter in Heaven, and be beloved by all.",
+        "(3) \"That mourn.\" Suffering is good for us if we bear it patiently. It makes us more like Our Blessed Lord, who was called the Man of Sorrows.",
+        "(4) \"Justice\"--that is, all kinds of virtue. \"Filled\"--that is, with goodness and grace. In other words, if we ask and really wish to become virtuous, we shall become so. St. Joseph is called in Holy Scripture \"a just man,\" to show that he practiced every virtue.",
+        "(5) If we are \"merciful\" to others, God will be merciful to us.",
+        "(6) \"Clean of heart\"--that is, pure in thoughts, words, deeds, and looks.",
+        "(7) \"Peacemakers.\" If persons who try to make peace and settle disputes are called the children of God, those who, on the contrary, try to stir up dissensions should be called the children of the devil. Never tell the evil you may hear of another, especially to the one of whom it was spoken; and never carry stories from one to another: it is contemptible, and sinful as well. If you have nothing good to say of the character of another, be silent, unless your duty compels you to speak. Never be a child of the devil by exciting jealousy, hatred, or revenge in anyone; but on the contrary, make peace wherever you can, and be one of the children of God.",
+        "(8) \"Suffer persecution.\" Therefore, when you are badly treated on account of your piety or religion, remember you are like the martyrs of your holy faith, suffering for virtue and truth, and that you will receive your reward."
+      ],
+      "citations": [
+        {
+          "raw": "Matt. 5",
+          "label": "Matthew 5",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 5,
+          "granularity": "chapter",
+          "target": "douay-rheims:Matt.5",
+          "targets": [
+            "douay-rheims:Matt.5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L16.Q709",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 709,
+      "question": "What are the Beatitudes and why are they so called?",
+      "text": "The Beatitudes are a portion of Our Lord's Sermon on the Mount, and they are so called because each of them holds out a promised reward to those who practice the virtues they recommend."
+    },
+    {
+      "id": "baltimore-catechism:L16.Q710",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 710,
+      "question": "Where did Our Lord usually preach?",
+      "text": "Our Lord usually preached wherever an opportunity of doing good by His Words presented itself. He preached at times in the synagogues or meeting-houses but more frequently in the open air--by the seashore or on the mountain, and often by the wayside."
+    },
+    {
+      "id": "baltimore-catechism:L16.Q711",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 711,
+      "question": "What is the meaning and use of the Beatitudes in general?",
+      "text": "(1) In general the Beatitudes embrace whatever pertains to the perfection of Christian life, and they invite us to the practice of the highest Christian virtues; (2) In different forms they all promise the same reward, namely, sanctifying grace in this life and eternal glory in the next; (3) They offer us encouragement and consolation for every trial and affliction."
+    },
+    {
+      "id": "baltimore-catechism:L16.Q712",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 712,
+      "question": "What does the first Beatitude mean by the \"poor in spirit\"?",
+      "text": "The first Beatitude means by the \"poor in spirit\" all persons, rich or poor, who would not offend God to possess or retain anything that this world can give; and who, when necessity or charity requires it, give willingly for the glory of God. It includes also those who humbly submit to their condition in life when it cannot be improved by lawful means."
+    },
+    {
+      "id": "baltimore-catechism:L16.Q713",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 713,
+      "question": "Who are the mourners who deserve the consolation promised in the third Beatitude?",
+      "text": "The mourners who deserve the consolation promised in the third Beatitude are they who, out of love for God, bewail their own sins and those of the world; and they who patiently endure all trials that come from God or for His sake."
+    },
+    {
+      "id": "baltimore-catechism:L16.Q714",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 714,
+      "question": "What lessons do the other Beatitudes convey?",
+      "text": "The other Beatitudes convey these lessons: The meek suppress all feelings of anger and humbly submit to whatever befalls them by the Will of God; and they never desire to do evil for evil. The justice after which we should seek is every Christian virtue included under that name, and we are told that if we earnestly desire and seek it we shall obtain it. The persecuted for justice' sake are they who will not abandon their faith or virtue for any cause."
+    },
+    {
+      "id": "baltimore-catechism:L16.Q715",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 715,
+      "question": "Who may be rightly called merciful?",
+      "text": "The merciful are they who practice the corporal and spiritual works of mercy, and who aid by word or deed those who need their help for soul or body."
+    },
+    {
+      "id": "baltimore-catechism:L16.Q716",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 716,
+      "question": "Why are the clean of heart promised so great a reward?",
+      "text": "The clean of heart, that is, the truly virtuous, whose thoughts, desires, words and works are pure and modest, are promised so great a reward because the chaste and sinless have always been the most intimate friends of God."
+    },
+    {
+      "id": "baltimore-catechism:L16.Q717",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 717,
+      "question": "What is the duty of a peacemaker?",
+      "text": "It is the duty of a peacemaker to avoid and prevent quarrels, reconcile enemies, and to put an end to all evil reports of others or evil speaking against them. As peacemakers are called the children of God, disturbers of peace should be called the children of the devil."
+    },
+    {
+      "id": "baltimore-catechism:L16.Q718",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 718,
+      "question": "Why does Our Lord speak in particular of poverty, meekness, sorrow, desire for virtue, mercy, purity, peace and suffering?",
+      "text": "Our Lord speaks in particular of poverty, meekness, sorrow, desire for virtue, mercy, purity, peace and suffering because these are the chief features in His own earthly life; poverty in His birth, life and death; meekness in His teaching; sorrow at all times. He eagerly sought to do good, showed mercy to all, recommended chastity, brought peace, and patiently endured suffering."
+    },
+    {
+      "id": "baltimore-catechism:L16.Q719",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 719,
+      "council_question": 186,
+      "question": "Which are the twelve fruits of the Holy Ghost?",
+      "text": "The twelve fruits of the Holy Ghost are Charity, Joy, Peace, Patience, Benignity, Goodness, Long-suffering, Mildness, Faith, Modesty, Continency, and Chastity.",
+      "notes": [
+        "\"Fruits,\" the things that grow from the gifts of the Holy Ghost. \"Charity,\" love of God and our neighbor, \"Peace\" with God and man and ourselves. With God, because we are His friends. With man, because we deal justly with all and are kind to all. With ourselves, because we have a good conscience, that does not accuse us of sin. \"Benignity,\" disposition to do good and show kindness. \"Long-suffering\"--same as patience. \"Modesty, continency, and chastity\" refer to purity in thoughts, words, looks, and actions."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L16.Q720",
+      "type": "qa",
+      "lesson": 16,
+      "question_number": 720,
+      "question": "Why are charity, joy, peace, &c., called fruits of the Holy Ghost?",
+      "text": "Charity, joy, peace, &c., are called fruits of the Holy Ghost because they grow in our souls out of the seven gifts of the Holy Ghost."
+    }
+  ]
+}

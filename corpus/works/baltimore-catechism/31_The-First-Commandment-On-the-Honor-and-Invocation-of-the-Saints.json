@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.0.0",
+  "work": "baltimore-catechism",
+  "work_title": "Baltimore Catechism No. 3 (1885)",
+  "text_status": "public_domain",
+  "lesson": 31,
+  "lesson_title": "The First Commandment: On the Honor and Invocation of the Saints",
+  "question_range": [
+    1189,
+    1216
+  ],
+  "node_count": 28,
+  "nodes": [
+    {
+      "id": "baltimore-catechism:L31.Q1189",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1189,
+      "council_question": 331,
+      "question": "Does the first Commandment forbid the honoring of the saints?",
+      "text": "The first Commandment does not forbid the honoring of the saints, but rather approves of it; because by honoring the saints, who are the chosen friends of God, we honor God Himself.",
+      "notes": [
+        "Think of the many helps God gives us to save our souls: an angel to be always with us upon earth; a saint always praying for us in Heaven, and besides these all the graces, the Sacraments, the Masses, the prayers, etc. If then we lose our soul, surely we cannot say, God did not give us sufficient help. \"Invocation\" means calling upon them to help us. Everyone is pleased when his friends are honored. Who is not glad to hear his parents praised or see them respected? By praying to the saints, instead of dishonoring God--as Protestants say we do--we really honor Him more than by praying directly to Himself We show that we believe in His great dignity, His awful majesty and our own nothingness. If a poor person wanted to obtain a favor from the President of the United States, would he go directly to the President himself? No. He would find someone who had influence with the President, and ask him to obtain the favor. Why, the very persons that say we should not use the influence of saints do themselves use the influence of others to obtain favors. They never go to an enemy of the one from whom they desire the favor, but to some of his friends, knowing that a person will often grant a favor for a friend's sake that he would not grant for the sake of others. Now we do exactly the same when we pray to the saints. They are the special friends of God. They fasted, prayed, preached, labored, or suffered death for His honor and glory. He showed them great favors while they were upon earth. He performed miracles at their request. Will He deny them now, when they are always present with Him in Heaven--where they could not possibly sin? He loves to grant them favors; and, as they do not need any for themselves, He grants them for others through their intercession. Again men are honored by the praises of their fellowman. A great general is honored by having all his countrymen praise him; so, too, God wants His saints honored, for their great spiritual deeds, by the praise of the children of the Church. God is not annoyed by being asked for favors. Nothing can trouble Him, for all is done by an act of His will. He loses nothing by giving, for He is infinite. By praying to the saints for help we confess that we are too unworthy to present ourselves to God and address Him--to come before His awful Majesty, and that we will wait here in the humble attitude of prayer while you, holy saints, His dearest friends, go into His presence and ask for us the favors and graces we require."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1190",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1190,
+      "question": "What does \"invocation\" mean?",
+      "text": "Invocation means calling upon another for help or protection, particularly when we are in need or danger. It is used specially with regard to calling upon God or the saints, and hence it means prayer."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1191",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1191,
+      "question": "How do we show that by honoring the Saints we honor God Himself?",
+      "text": "We honor the Saints because they honor God. Therefore, it is for His sake that we honor them, and hence by honoring them we honor Him."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1192",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1192,
+      "question": "Give another reason why we honor God by honoring the Saints.",
+      "text": "Another reason why we honor God by honoring the Saints is this: As we honor our country by honoring its heroes, so do we honor our religion by honoring its Saints. By honoring our religion we honor God, who taught it. Therefore, by honoring the Saints we honor God, for love of whom they became religious heroes in their faith."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1193",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1193,
+      "council_question": 332,
+      "question": "Does the first Commandment forbid us to pray to the saints?",
+      "text": "The first Commandment does not forbid us to pray to the saints.",
+      "notes": [
+        "We do not pray to them as to God. We never say to them, \"Give us this or that,\" but always, \"Obtain it for us.\" In all the litanies you cannot find one petition where we say, even to the Blessed Virgin: \"Have mercy on us,\" but, \"Pray for us,\" or, \"Intercede for us.\""
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1194",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1194,
+      "question": "Why does the first commandment not forbid us to pray to the Saints?",
+      "text": "The first commandment does not forbid us to pray to the Saints, because if we are allowed to ask the prayers of our fellow-creatures upon earth we should be allowed also to ask the prayers of our fellow-creatures in heaven. Moreover, the Saints must have an interest in our welfare, because whatever tends to make us good, tends also to the glory of God."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1195",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1195,
+      "council_question": 333,
+      "question": "What do we mean by praying to the saints?",
+      "text": "By praying to the saints we mean the asking of their help and prayers."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1196",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1196,
+      "question": "Do we not slight God Himself by addressing our prayers to saints?",
+      "text": "We do not slight God Himself by addressing our prayers to saints, but, on the contrary, show a greater respect for His majesty and sanctity, acknowledging, by our prayers to the saints, that we are unworthy to address Him for ourselves, and that we, therefore, ask His holy friends to obtain for us what we ourselves are not worthy to ask."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1197",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1197,
+      "council_question": 334,
+      "question": "How do we know that the saints hear us?",
+      "text": "We know that the saints hear us, because they are with God, who makes our prayers known to them."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1198",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1198,
+      "council_question": 335,
+      "question": "Why do we believe that the saints will help us?",
+      "text": "We believe that the saints will help us because both they and we are members of the same Church, and they love us as their brethren."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1199",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1199,
+      "council_question": 336,
+      "question": "How are the saints and we members of the same Church?",
+      "text": "The saints and we are members of the same Church, because the Church in heaven and the Church on earth are one and the same Church, and all its members are in communion with one another."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1200",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1200,
+      "council_question": 337,
+      "question": "What is the communion of the members of the Church called?",
+      "text": "The communion of the members of the Church is called the Communion of Saints."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1201",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1201,
+      "council_question": 338,
+      "question": "What does the communion of saints mean?",
+      "text": "The communion of saints means the union which exists between the members of the Church on earth with one another, and with the blessed in Heaven, and with the suffering souls in Purgatory."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1202",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1202,
+      "council_question": 339,
+      "question": "What benefits are derived from the communion of saints?",
+      "text": "The following benefits are derived from the communion of saints: the faithful on earth assist one another by their prayers and good works, and they are aided by the intercession of the saints in Heaven, while both the saints in Heaven and the faithful on earth help the souls in Purgatory."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1203",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1203,
+      "question": "How can we best honor the Saints, and where shall we learn their virtues?",
+      "text": "We can best honor the Saints by imitating their virtues, and we shall learn their virtues from the written accounts of their lives. Among the Saints we shall find models for every age, condition or state of life."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1204",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1204,
+      "council_question": 340,
+      "question": "Does the first Commandment forbid us to honor relics?",
+      "text": "The first Commandment does not forbid us to honor relics, because relics are the bodies of the saints or objects directly connected with them or with our Lord.",
+      "notes": [
+        "\"Relic\" means a thing left. Relics are pieces of the body--bones, etc. Pieces of saints' clothing, writing, etc., are also called relics. Pieces of the True Cross, the nails that pierced Christ's hands, etc., are relics of Our Lord's Passion. We have no relic of Our Lord's Body because He took it into Heaven with Him when He ascended. All relics of the saints must be examined at Rome, by those whom the Holy Father has appointed for that work. They must be marked and accompanied by the testimony of the Cardinals, or others who examined them, to show that they are true relics. It would be superstitious to use anything as a relic unless we were sure of its being genuine."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1205",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1205,
+      "question": "How many kinds or classes of relics are there?",
+      "text": "There are three kinds or classes of relics: (1) The body or part of the body of a saint; (2) articles, such as clothing or books, used by the saint; (3) articles that have touched a relic of the body or other relic."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1206",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1206,
+      "question": "What is there special about a relic of the true cross on which Our Lord Died, and also about the instruments of His Passion?",
+      "text": "The relics of the true Cross and relics of the thorns, nails, &c., used in the Passion are entitled to a very special veneration, and they have certain privileges with regard to their use and the manner of keeping them that other relics have not. A relic of the true Cross is never kept or carried with other relics."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1207",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1207,
+      "question": "What veneration does the Church permit us to give to relics?",
+      "text": "The Church permits us to give relics a veneration similar to that we give images. We do not venerate the relics for their own sake, but for the sake of the persons they represent. The souls of canonized saints are certainly in heaven, and we are certain that their bodies also will be there. Therefore, we may honor their bodies because they are to be glorified in heaven and were sanctified upon earth."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1208",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1208,
+      "question": "What care does the Church take in the examination and distribution of relics?",
+      "text": "The Church takes the greatest care in the examination and distribution of relics. (1) The canonization or beatification of the person whose relic we receive must be certain; (2) the relics are sent in sealed packets, that must be opened only by the bishop of the diocese to which the relics are sent, and each relic or packet must be accompanied by a document or written paper proving its genuineness; (3) the relics cannot be exposed for public veneration until the bishop examines them and pronounces them authentic; that is, that they are what they are claimed to be."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1209",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1209,
+      "question": "What should we be certain of before using any relic or giving it to another?",
+      "text": "Before using any relic or giving it to another we should be certain that all the requirements of the Church concerning it have been fulfilled, and that the relic really is, as far as it is possible for any one to know, what we believe it to be."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1210",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1210,
+      "question": "Has God Himself honored relics?",
+      "text": "God Himself has frequently honored relics by permitting miracles to be wrought through them. There is an example given in the Bible, in the IV Book of Kings, where it is related that a dead man was restored to life when his body touched the bones, that is, the relics of the holy prophet Eliseus."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1211",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1211,
+      "council_question": 341,
+      "question": "Does the first Commandment forbid the making of images?",
+      "text": "The first Commandment does forbid the making of images if they are made to be adored as gods, but it does not forbid the making of them to put us in mind of Jesus Christ, His Blessed Mother, and the saints.",
+      "notes": [
+        "Protestants and others say that Catholics break the First Commandment by having images in their churches, because the First Commandment says: \"Thou shalt not make graven images or the likeness of anything upon the earth,\" etc. Now, if that is exactly what the Commandment means, then they break it also, because they make the images of generals, statesmen, writers, etc., and place them in their parks. They also take photographs of their relatives and friends and hang them on the walls of their homes. They do this, they say, and we believe them, to show their respect and veneration for the persons represented, and not to worship their images. Now we do no more. We simply place in our churches the images of saints to show our respect and veneration for the persons they represent, and not to worship the images themselves. So if we break the First Commandment, they who make any picture or statue break it also. Can our accusers not see that they and every citizen do the very thing for which they reproach us? On Decoration Day they place flowers around the statue of Washington and other great men. Does anyone believe that they are trying to honor the piece of metal or stone, or that the metal or stone statue knows that it is being honored? Certainly not. They do so to honor Washington or whomsoever the statue represents; and for the same reason Catholics place flowers and lights around the statues and images of saints. Every child knows that the wood in the statue might as well have been a pillar in the Church, and that its selection for a statue was merely accidental, and hence he knows that the statue cannot hear or see him, and so he prays not to the statue but to the person it represents. Again if you can offer a person insult by dishonoring his image, may we not honor him by treating it with respect? What greater insult, for instance, could be offered to your deceased father and yourself than to burn him in effigy, or contemptuously trample his picture under foot in your presence? Thus they who treat the images of Christ or His saints with disrespect dishonor Christ and His saints.",
+        "Again we may learn our religion by our sight as well as by our hearing, and may be led by these visible objects to a knowledge of the invisible things they represent. Let us take an example. A poor ignorant man enters a Catholic church, and sees hanging there a picture of St. Vincent de Paul. He can learn the life of the saint from that picture almost as well as if he read it in a book. He sees the saint dressed in a cassock, and that tells him St. Vincent was a priest. He sees him surrounded by little ragged children and holding some of them in his arms; that tells him the saint took care of poor children and orphans, and founded homes and asylums for them. He sees on the saint's table a human skull, and that tells him St. Vincent frequently meditated upon death and what follows it. He sees beside the skull a little lash or whip, and that tells him the saint was a man who practiced penance and mortification. Thus you have another reason why the true Church is very properly called Catholic; because its teaching suits all classes of persons. The ignorant can know what it teaches as well as the learned; for if they cannot read they can listen to its priests, watch its ceremonies, and study its pictures, by all of which it teaches. The Protestant religion, on the contrary, is not adapted to the needs of every class, for it teaches that all must find their doctrines in the Bible, and understand them according to their lights, giving their own interpretation to the passages of the sacred text; and thus we come to have a variety of Protestant denominations, all claiming the Bible for their guide, though following different paths. If every Protestant has the right to take his own meaning out of the Holy Scripture, what right have Protestant ministers to preach the meaning they have found, and compel others to accept it? The Bible alone is not sufficient. It must be explained by the Church that teaches us also the traditions that have come down to us from the Apostles. If the Bible alone were the rule of our faith, what would become of all those who could not read the Bible? What would become of those who lived before the Apostles wrote the New Testament? for they did not write in the first years of their ministry, neither did they commit to writing all the truths they taught, because Our Lord did not command them to write, but to preach; and He Himself never wrote any of His doctrines. Again Catholics are accused of superstition for keeping the relics of saints. Yet when General Grant died and was buried in New York, many citizens of every denomination, anxious to have a relic of the great man they loved and admired, secured, even at a cost, small pieces of wood from his house, of cloth from his funeral car, a few leaves or a little sand from his tomb. Now, if it was not superstition to keep these relics, why should it be superstition to keep the relics of the saints?",
+        "Even God Himself honored the relics of saints, for He has often performed or granted miracles through their use. We read in the Bible (4 Kings 13:21)--and it is the word of God--that once some persons who were burying a dead man, seeing their enemies coming upon them, hastily cast the body into a tomb and fled. It was the tomb of the holy prophet Eliseus, and when the dead body touched the bones of this great servant of God, the dead man came to life and stood erect. Here is at least one miracle that God performed through the relics of a saint.",
+        "God does not forbid the mere making of images, but only the making of them as gods. He gave the Commandments to Moses and afterwards told him to make images; namely, angels of gold for the temple. (Ex. 25:18). Now, God does not change His mind or contradict Himself as men do. Whatever He does is done forever. Therefore if He commanded Moses by the First Commandment not to make any images, He could not tell him later to make some. It is not the mere making, therefore, that God forbids, but the adoring. What He insists upon is: \"You shall not adore or serve the images you make.\" This is very clear if we consider the history of the Israelites, to whom God first gave the law. They were the only nation in the whole world that knew and worshipped the true God, and often, as I told you, they fell into idolatry and really worshipped images. When Moses delayed on the mountain with God, and they thought he was not coming back, they made a golden calf and adored it as a god. (Ex. 32).",
+        "The Israelites fell into idolatry chiefly by associating with persons not of the true religion. Let us learn from their sins never to run the risk of weakening or losing our faith by making bosom friends and steady companions of those not of the true religion or of no religion at all. You are not, however, to treat any person with contempt or to despise anyone, but to look upon all as the children of God, and pray for those not of the true religion, that they may be converted and saved."
+      ],
+      "citations": [
+        {
+          "raw": "4 Kings 13:21",
+          "label": "4 Kings 13:21",
+          "scheme": "vulgate",
+          "osis": "2Kgs",
+          "chapter": 13,
+          "verse": 21,
+          "target": "douay-rheims:2Kgs.13.21",
+          "targets": [
+            "douay-rheims:2Kgs.13.21"
+          ]
+        },
+        {
+          "raw": "Ex. 25:18",
+          "label": "Exodus 25:18",
+          "scheme": "vulgate",
+          "osis": "Exod",
+          "chapter": 25,
+          "verse": 18,
+          "target": "douay-rheims:Exod.25.18",
+          "targets": [
+            "douay-rheims:Exod.25.18"
+          ]
+        },
+        {
+          "raw": "Ex. 32",
+          "label": "Exodus 32",
+          "scheme": "vulgate",
+          "osis": "Exod",
+          "chapter": 32,
+          "granularity": "chapter",
+          "target": "douay-rheims:Exod.32",
+          "targets": [
+            "douay-rheims:Exod.32"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1212",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1212,
+      "question": "How do we show that it is only the worship and not the making of images that is forbidden by the first commandment?",
+      "text": "We show that it is only the worship and not the making of images that is forbidden by the first commandment, (1) Because no one thinks it sinful to carve statues or make photographs or paintings of relatives or friends; (2) because God Himself commanded the making of images for the temple after He had given the first commandment, and God never contradicts Himself."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1213",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1213,
+      "council_question": 342,
+      "question": "Is it right to show respect to the pictures and images of Christ and His saints?",
+      "text": "It is right to show respect to the pictures and images of Christ and His saints, because they are the representations and memorials of them."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1214",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1214,
+      "question": "Have we in this country any civil custom similar to that of honoring the pictures and images of saints?",
+      "text": "We have, in this country, a civil custom similar to that of honoring pictures and images of saints, for, on Decoration or Memorial Day, patriotic citizens place flowers, flags, or emblems about the statues of our deceased civil heroes, to honor the persons these statues represent; for just as we can dishonor a man by abusing his image, so we can honor him by treating it with respect and reverence."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1215",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1215,
+      "council_question": 343,
+      "question": "Is it allowed to pray to the crucifix or to the images and relics of the saints?",
+      "text": "It is not allowed to pray to the crucifix or images and relics of the saints, for they have no life, nor power to help us, nor sense to hear us."
+    },
+    {
+      "id": "baltimore-catechism:L31.Q1216",
+      "type": "qa",
+      "lesson": 31,
+      "question_number": 1216,
+      "council_question": 344,
+      "question": "Why do we pray before the crucifix and the images and relics of the saints?",
+      "text": "We pray before the crucifix and the images and relics of the saints because they enliven our devotion by exciting pious affections and desires, and by reminding us of Christ and of the saints, that we may imitate their virtues."
+    }
+  ]
+}

@@ -1,0 +1,491 @@
+{
+  "schema_version": "1.0.0",
+  "work": "baltimore-catechism",
+  "work_title": "Baltimore Catechism No. 3 (1885)",
+  "text_status": "public_domain",
+  "lesson": 19,
+  "lesson_title": "On Confession",
+  "question_range": [
+    776,
+    824
+  ],
+  "node_count": 49,
+  "nodes": [
+    {
+      "id": "baltimore-catechism:L19.Q776",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 776,
+      "council_question": 208,
+      "question": "What is Confession?",
+      "text": "Confession is the telling of our sins to a duly authorized priest, for the purpose of obtaining forgiveness.",
+      "notes": [
+        "\"Duly authorized\"--one sent by the bishop of the diocese in which you are.",
+        "\"Forgiveness.\" You might tell a priest all your sins while in ordinary conversation with him, but that would not be confession, because you would not be telling them to have them pardoned. If a person has lost the use of his speech, he can make his confession by writing his sins on a paper and giving it to the priest in the confessional. If the priest returns the paper the penitent must be careful to destroy it afterwards. Also, if you have a poor memory you may write down the sins you wish to confess, and read them from the paper in the confessional; then you also must be careful to destroy the paper after confession. If a person whose language the priest does not understand is dying, or is obliged to make his yearly confession, he must tell what he can by signs, show that he is sorry for his sins, and thus receive absolution. In a word, the priest would act with him as he would with one who had lost the use of his speech and power to write."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L19.Q777",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 777,
+      "question": "Who is a duly authorized priest?",
+      "text": "A duly authorized priest is one sent to hear confessions by the lawful bishop of the diocese in which we are at the time of our confession."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q778",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 778,
+      "question": "Is it ever allowed to write our sins and read them to the priest in the confessional or give them to him to read?",
+      "text": "It is allowed, when necessary, to write our sins and read them to the priest, as persons do who have almost entirely lost their memory. It is also allowed to give the paper to the priest, as persons do who have lost the use of their speech. In such cases the paper must, after the confession, be carefully destroyed either by the priest or the penitent."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q779",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 779,
+      "question": "What is to be done when persons must make their confession and cannot find a priest who understands their language?",
+      "text": "Persons who must make their confession and who cannot find a priest who understands their language, must confess as best they can by some signs, showing what sins they wish to confess and how they are sorry for them."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q780",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 780,
+      "council_question": 209,
+      "question": "What sins are we bound to confess?",
+      "text": "We are bound to confess all our mortal sins, but it is well also to confess our venial sins.",
+      "notes": [
+        "\"Bound\"--obliged in such a way that our confession would be bad if we did not tell them.",
+        "\"Well,\" because we should tell all the sins we can remember; but if we did not tell a venial sin after we had told a mortal sin, our confession would not be bad. Or if we committed a little venial sin after confession, that should not keep us from Holy Communion; because the Holy Communion itself would blot out that and any other venial sin we might have upon our souls: so that you should never let anything keep you away, unless you are certain you have committed a mortal sin after the confession, or have broken your fast."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L19.Q781",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 781,
+      "question": "Why is it well to confess also the venial sins we remember?",
+      "text": "It is well to confess also the venial sins we remember (1) because it shows our hatred of all sin, and (2) because it is sometimes difficult to determine just when a sin is venial and when mortal."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q782",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 782,
+      "question": "What should one do who has only venial sins to confess?",
+      "text": "One who has only venial sins to confess should tell also some sin already confessed in his past life for which he knows he is truly sorry; because it is not easy to be truly sorry for slight sins and imperfections, and yet we must be sorry for the sins confessed that our confession may be valid--hence we add some past sin for which we are truly sorry to those for which we may not be sufficiently sorry."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q783",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 783,
+      "question": "Should a person stay from confession because he thinks he has no sin to confess?",
+      "text": "A person should not stay from confession because he thinks he has no sin to confess, for the Sacrament of Penance, besides forgiving sin, gives an increase of sanctifying grace, and of this we have always need, especially to resist temptation. The Saints, who were almost without imperfection, went to confession frequently."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q784",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 784,
+      "question": "Should a person go to Communion after confession even when the confessor does not bid him go?",
+      "text": "A person should go to Communion after confession even when the confessor does not bid him go, because the confessor so intends unless he positively forbids his penitent to receive Communion. However, one who has not yet received his first Communion should not go to Communion after confession, even if the confessor by mistake should bid him go."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q785",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 785,
+      "council_question": 210,
+      "question": "Which are the chief qualities of a good Confession?",
+      "text": "The chief qualities of a good Confession are three: it must be humble, sincere, and entire."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q786",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 786,
+      "council_question": 211,
+      "question": "When is our Confession humble?",
+      "text": "Our Confession is humble when we accuse ourselves of our sins, with a deep sense of shame and sorrow for having offended God."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q787",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 787,
+      "council_question": 212,
+      "question": "When is our Confession sincere?",
+      "text": "Our Confession is sincere when we tell our sins honestly and truthfully, neither exaggerating nor excusing them.",
+      "notes": [
+        "\"Exaggerating.\" You must never tell in confession a sin you did not commit, any more than conceal one you did commit. You must tell just the sins committed, and no more or less; and if you are in doubt whether you have committed the sin, or whether the thing done was a sin, then you must tell your doubts to the priest: but do not say you committed such and such sins when you do not know whether you did or not, or only because you think it likely that you did."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L19.Q788",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 788,
+      "question": "Why is it wrong to accuse ourselves of sins we have not committed?",
+      "text": "It is wrong to accuse ourselves of sins we have not committed, because, by our so doing, the priest cannot know the true state of our souls, as he must do before giving us absolution."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q789",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 789,
+      "council_question": 213,
+      "question": "When is our Confession entire?",
+      "text": "Our Confession is entire when we tell the number and kinds of our sins and the circumstances which change their nature.",
+      "notes": [
+        "\"Number\"--the exact number, if you know it; as, for example, when we miss Mass we can generally tell exactly the number of times. But when we tell lies, for instance, we may not know the exact number: then we say how often in the day, or that it is a habit with us, etc.",
+        "\"Kinds\"--whether they are cursing, or stealing, or lying, etc.",
+        "\"Circumstances which change their nature.\" In the case of stealing, for example, you need not tell whether it was from a grocery, a bakery, or dry-goods store you stole, for that circumstance does not change the nature of the sin: you have simply to tell the amount you took. But if you stole from a church you would have to tell that, because that is a circumstance that gives the sin of stealing a new character, and makes it sacrilegious stealing. Or if you stole from a poor beggar all he possessed in the world, so that you left him starving, that would be a circumstance making your sin worse, and so you would have to tell it. Therefore you have to tell any circumstance that really makes your sin much worse or less than it seems; all other circumstances you need not tell: they will only confuse you, and make you forget your sins and waste the priest's time."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L19.Q790",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 790,
+      "question": "What do you mean by the \"kinds of sin?\"",
+      "text": "By the \"kinds of sin,\" we mean the particular division or class to which the sins belong; that is, whether they be sins of blasphemy, disobedience, anger, impurity, dishonesty, &c. We can determine the kind of sin by discovering the commandment or precept of the Church we have broken or the virtue against which we have acted."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q791",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 791,
+      "question": "What do we mean by \"circumstances which change the nature of sins?\"",
+      "text": "By \"circumstances which change the nature of sins\" we mean anything that makes it another kind of sin. Thus to steal is a sin, but to steal from the Church makes our theft sacrilegious. Again, impure actions are sins, but a person must say whether they were committed alone or with others, with relatives or strangers, with persons married or single, &c., because these circumstances change them from one kind of impurity to another."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q792",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 792,
+      "council_question": 214,
+      "question": "What should we do if we cannot remember the number of our sins?",
+      "text": "If we cannot remember the number of our sins, we should tell the number as nearly as possible, and say how often we may have sinned in a day, a week, or a month, and how long the habit or practice has lasted."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q793",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 793,
+      "council_question": 215,
+      "question": "Is our Confession worthy if, without our fault, we forget to confess a mortal sin?",
+      "text": "If without our fault we forget to confess a mortal sin, our Confession is worthy, and the sin is forgiven; but it must be told in Confession if it again comes to our mind."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q794",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 794,
+      "question": "May a person who has forgotten to tell a mortal sin in confession go to Holy Communion before going again to confession?",
+      "text": "A person who has forgotten to tell a mortal sin in confession may go to communion before again going to confession, because the forgotten sin was forgiven with those confessed, and the confession was good and worthy."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q795",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 795,
+      "council_question": 216,
+      "question": "Is it a grievous offense wilfully to conceal a mortal sin in Confession?",
+      "text": "It is a grievous offense wilfully to conceal a mortal sin in Confession, because we thereby tell a lie to the Holy Ghost, and make our Confession worthless.",
+      "notes": [
+        "\"A lie to the Holy Ghost.\" God sees every sin we commit, and in His presence we present ourselves to the priest in the confessional, and declare that we are confessing all. If, then, we willfully conceal a sin that we are bound to confess, God is a witness to our sacrilegious lie. If I see you in some place to which you were forbidden to go, and you, knowing that I saw you, positively deny that you were there, your guilt would be doubly great, for, besides the sin of disobedience committed by going to the forbidden place, you also resist the known truth, and endeavor to prove that I, when I declare I saw you, am telling what is untrue. In a similar manner, concealing a sin in confession is equivalent to denying before God that we are guilty of it. Besides, it is a great folly to conceal a sin, because it must be confessed sooner or later, and the longer we conceal it the deeper will be our sense of shame for the sacrileges committed. Again, why should one be ashamed to confess to the priest what he has not been ashamed to do before God, unless he has greater respect for the priest than he has for the Almighty God--an absurdity we cannot believe. Moreover, the shame you experience in telling your sins is a kind of penance for them. Do you not suppose Our Lord knew, when He instituted the Sacrament of Penance, that people would be ashamed to confess? Certainly He did; and that act of humility is pleasing to God, and is a kind of punishment for your sins, and probably takes away some of the punishment you would have to suffer for them. Often, too, the thought of having to confess will keep you from committing the sin. There is another thought that should encourage us to gladly make a full confession of all our sins, and it is this: it is easier to tell them to the priest alone than to have them exposed, unforgiven, before the whole world on the Day of Judgment. Do not imagine that your confessor will think less of you on account of your sins. The confessor does not think of your sins after he leaves the confessional. How could he remember all the confessions he hears--often hundreds in a single month? And what is more--he does not even wish to recall the sinful things heard in the confessional, because he wishes to keep his own mind pure, and his soul free from every stain. The priest is always better pleased to hear the confession of a great sinner or of one who has been a long time from the Sacraments, than of one who goes frequently or who has little to tell. He is not glad, of course, that the sinner has committed great sins, but he is glad that since he has had the misfortune to sin so much, he has now the grace and courage to seek forgiveness. Our Lord once said (Luke 15:7) while preaching, that the angels and saints in Heaven rejoice more at seeing one sinner doing penance than they do over ninety-nine good persons who did not need to do penance. The greater the danger to which a person has been exposed, the more thankful he and his friends are for escape or recovery from it. If your brother fell into the ocean and was rescued just as he was going down for the last time, you would feel more grateful than if he was rescued from some little pond into which he had slipped, and in which there was scarcely any danger of his being drowned. So, also, the nearer we are to losing our, souls and going to Hell, the more delighted the angels and saints are when we are saved. One who has escaped great danger will more carefully avoid similar accidents in the future: in like manner, the sinner, after having escaped the danger of eternal death by the pardon of his sins, should never again risk his salvation."
+      ],
+      "citations": [
+        {
+          "raw": "Luke 15:7",
+          "label": "Luke 15:7",
+          "scheme": "vulgate",
+          "osis": "Luke",
+          "chapter": 15,
+          "verse": 7,
+          "target": "douay-rheims:Luke.15.7",
+          "targets": [
+            "douay-rheims:Luke.15.7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L19.Q796",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 796,
+      "question": "How is concealing a sin telling a lie to the Holy Ghost?",
+      "text": "Concealing a sin is telling a lie to the Holy Ghost, because he who conceals the sin declares in confession to God and the priest that he committed no sins but what he has confessed, while the Holy Ghost, the Spirit of Truth, saw him committing the sin he now conceals and still sees it in his soul while he denies it."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q797",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 797,
+      "question": "Why is it foolish to conceal sins in confession?",
+      "text": "It is foolish to conceal sins in confession: (1) Because we thereby make our spiritual condition worse; (2) We must tell the sin sometime if we ever hope to be saved; (3) It will be made known on the day of judgment, before the world, whether we conceal it now or confess it."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q798",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 798,
+      "council_question": 217,
+      "question": "What must he do who has wilfully concealed a mortal sin in Confession?",
+      "text": "He who has wilfully concealed a mortal sin in Confession must not only confess it, but must also repeat all the sins he has committed since his last worthy Confession.",
+      "notes": [
+        "\"Willfully.\" Remember, forgetting is not the same as concealing; but if you should willfully neglect to examine your conscience or make any effort to know your sins before going to confession, then forgetting would be equivalent to concealing. Without any preparation your confession could hardly be a good one. When you are in doubt whether an action is sinful or not, or whether you have confessed it before, you should not leave the confessional with the doubt upon your mind.",
+        "It is a foolish practice, however, to be always disturbing your conscience by thinking of past sins, especially of those that occurred very early in your life. Sometimes it is dangerous; because if, while thinking of your past sins, you should take pleasure in them, you would commit a new sin similar to the past sins in which you take delight.",
+        "It is best, therefore, not to dwell in thought upon any particular past sin with the time, place, and circumstances of its commission; but simply to remember in general that you have in the past sinned against this or that Commandment or virtue.",
+        "The past is no longer under our control, while the future is, and becomes for us, therefore, the all-important portion of our lives. Not unfrequently it may be an artifice of the devil to keep us so occupied with past deeds that we may not attend to the dangers of the future. Do not, then, after your confession spend your time in thinking of the sins you confessed, but of how you will avoid them in the future. When a wound is healed up, nobody thinks of opening it again to see if it has healed properly; so when the wounds made in our souls by sin are healed up by the absolution, we should not open them again.",
+        "This is the rule with regard to our ordinary confessions; but we should sometimes make a general confession. What is a general confession? It is the confession of the sins of our whole life or of a portion--say one, two or five, etc., years--of our life. A general confession may be necessary, useful, or hurtful. It is necessary, as you know, when our past confessions were bad. It is useful, though not necessary, on special occasions in our lives; for example, in the time of a retreat or mission; in the time of preparation for First Communion, Confirmation, Matrimony, etc., or in preparing for death. It is very useful also for persons about to change their state of life; for such as are about to become priests or religious, etc. It is useful because it gives us a better knowledge of the state of our souls, as we see their condition not merely for a month or two, but for our whole lifetime. We are looking at them as God will look at them in the Last Judgment, considering all the good and evil we have ever done, and comparing the amount of the one with the amount of the other. We resolve to increase the good and diminish the evil in our future lives. We promise to do penance for the past and to avoid sin for the future; and thus we are benefited in general confession by this judgment of ourselves, as we may call it.",
+        "General confession is hurtful to scrupulous persons. Scrupulous persons are those who think almost everything they do is a sin. They are always dissatisfied with their confessions, and fear to approach the Sacraments. Their conscience is never at ease, and they are forever unhappy. It is very wrong for them to think and act in this manner, and they must use every means in their power to overcome their scruples.",
+        "Our Lord in His goodness never intended to make us unhappy by instituting the Sacraments, but on the contrary to make us happy, and set our minds and consciences at ease in the reception of His grace. Scrupulous persons must do exactly whatever their confessor advises, no matter what they themselves may think. Such persons, as you can plainly see, should not make general confessions, because their consciences would be more disturbed than pacified by them.",
+        "You prepare for general confession as you would for any other, except that you take a longer time for it, and do not pay so much attention to your more trifling sins."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L19.Q799",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 799,
+      "question": "Must one who has wilfully concealed a mortal sin in confession do more than repeat the sins committed since his last worthy confession?",
+      "text": "One who has wilfully concealed a mortal sin in confession must, besides repeating all the sins he has committed since his last worthy confession, tell also how often he has unworthily received absolution and Holy Communion during the same time."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q800",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 800,
+      "council_question": 218,
+      "question": "Why does the priest give us a penance after Confession?",
+      "text": "The priest gives us a penance after Confession, that we may satisfy God for the temporal punishment due to our sins.",
+      "notes": [
+        "\"Penance.\" The little penance the priest gives may not fully satisfy God, but shows by our accepting it that we are willing to do penance. What, for example, is a penance of five \"Our Fathers\" compared with the guilt of one mortal sin, for which we would have to suffer in Hell for all eternity? Then think of the penances performed by the Christians many centuries ago, in the early ages of the Church. There were four stages of penance. The churches were divided into four parts by railings and gates. The first railing across the church was at some distance from the altar, the second was a little below the middle of the church, and the third was near the door. Those who committed great sins had to stand clad in coarse garments near the entrance of the church, and beg the prayers of those who entered. After they had done this kind of penance for a certain time, they were allowed to come into the church as far as the second railing. They were allowed to hear the sermon, but were not permitted to be present at the Mass. After doing sufficient penance, they were allowed to remain for Mass, but could not receive Holy Communion. When they had performed all the penance imposed upon them, they were allowed to receive the Sacraments and enjoy all the rights and privileges of faithful children of the Church. These penances lasted for many days and sometimes for years, according to the gravity of the sins committed. The sins for which these severe penances were performed were generally sins that had been committed publicly, and hence the penance, amendment, and reparation had also to be public.",
+        "\"Temporal Punishment.\" Every sin has two punishments attached to it, one called the eternal and the other the temporal. Let me explain by an example. If I, turning highway robber, waylay a man, beat him and steal his watch, I do him, as you see, a double injury, and deserve a double punishment for the twofold crime of beating and robbing him. He might pardon me for the injuries caused by the beating, but that would not free me from the obligation of restoring to him his watch or its value, for the fact that he forgives me for the act of stealing does not give me the right to keep what justly belongs to him. Now, when we sin against God we in the first place insult Him, and secondly rob Him of what is deservedly His due; namely, the worship, respect, obedience, love, etc., that we owe Him as our Creator, Preserver, and Redeemer.",
+        "In the Sacrament of Penance God forgives the insult offered by sinning, but requires us to make restitution for that of which the sin has deprived Him. In every sin there is an act of turning away from God and an act of turning to some creature in His stead. If a soldier pledged to defend his country deserts his army in time of war, he is guilty of a dishonorable, contemptible act; but if, besides deserting his own army, he goes over to aid the enemy, he becomes guilty of another and still greater crime--he becomes a traitor for whom the laws of nations reserve their severest penalties. By sin we, who in Baptism and Confirmation have promised to serve God and war against His enemies, desert Him and go over to them; for Our Blessed Lord has said: He that is not with Me is against Me.",
+        "We pay the temporal debt due to our sins, that is, make the restitution, by our penances upon earth, or by our suffering in Purgatory, or by both combined.",
+        "The penances performed upon earth are very acceptable and pleasing to God; and hence we should be most anxious to do penance here that we may have less to suffer in Purgatory. St. Augustine, who had been a great sinner, often prayed that God might send him many tribulations while on earth, that he might have less to endure in Purgatory. Therefore, after performing the penance the priest gives you in the confessional, it is wise to impose upon yourself other light penances in keeping with your age and condition, but never undertake severe penances or make religious vows and promises without consulting your confessor. In every case be careful first of all to perform the penance imposed upon you in the reception of the Sacrament. The penance given in confession has a special value, which none of the penances selected by yourself could have.",
+        "If you forget to say your penance, your confession is not on that account worthless; but as the penance is one of the parts of the Sacrament, namely, the satisfaction, you should say it as soon as possible, and in the manner your confessor directs. If you cannot perform the penance imposed by your confessor, you should inform him of that fact, and ask him to give you another in its stead.",
+        "Indulgences also are a means of satisfying for this temporal punishment. Sometimes God inflicts the temporal punishment in this world by sending us misfortunes or sufferings, especially such as are brought on by the sins committed."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L19.Q801",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 801,
+      "question": "Why should we have to satisfy for our sins if Christ has fully satisfied for them?",
+      "text": "Christ has fully satisfied for our sins and after our baptism we were free from all guilt and had no satisfaction to make. But when we wilfully sinned after baptism, it is but just that we should be obliged to make some satisfaction."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q802",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 802,
+      "question": "Is the slight penance the priest gives us sufficient to satisfy for all the sins confessed?",
+      "text": "The slight penance the priest gives us is not sufficient to satisfy for all the sins confessed: (1) Because there is no real equality between the slight penance given and the punishment deserved for sin; (2) Because we are all obliged to do penance for sins committed, and this would not be necessary if the penance given in confession satisfied for all. The penance is given and accepted in confession chiefly to show our willingness to do penance and make amends for our sins."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q803",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 803,
+      "council_question": 219,
+      "question": "Does not the Sacrament of Penance remit all punishment due to sin?",
+      "text": "The Sacrament of Penance remits the eternal punishment due to sin, but it does not always remit the temporal punishment which God requires as satisfaction for our sins.",
+      "notes": [
+        "Remember that Baptism differs from Penance in this respect, that although they both remit sin, Penance does not take away all the temporal punishment, while Baptism takes away all the punishment, both eternal and temporal; so that if we died immediately after Baptism we would go directly to Heaven, while if we died immediately after Penance we would generally go to Purgatory to make satisfaction for the temporal debt."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L19.Q804",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 804,
+      "council_question": 220,
+      "question": "Why does God require a temporal punishment as a satisfaction for sin?",
+      "text": "God requires a temporal punishment as a satisfaction for sin to teach us the great evil of sin and to prevent us from falling again."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q805",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 805,
+      "council_question": 221,
+      "question": "Which are the chief means by which we satisfy God for the temporal punishment due to sin?",
+      "text": "The chief means by which we satisfy God for the temporal punishment due to sin are: Prayer, Fasting, Almsgiving; all spiritual and corporal works of mercy, and the patient suffering of the ills of life.",
+      "notes": [
+        "\"Chief,\" but not the only means. \"Fasting,\" especially the fasts imposed by the Church--in Lent for instance. Lent is the forty days before Easter Sunday during which we fast and pray to prepare ourselves for the resurrection of Our Lord, and also to remind us of His own fast of forty days before His Passion. \"Almsgiving\"--that is, money or goods given to the poor. \"Spiritual\" works of mercy are those good works we do for persons' souls. \"Corporal\" works of mercy are those we do for their bodies. \"Ills of life\"--sickness or poverty or misfortune, especially when we have not brought them upon ourselves by sin."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L19.Q806",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 806,
+      "question": "What fasting has the greatest merit?",
+      "text": "The fasting imposed by the Church on certain days of the year, and particularly during Lent, has the greatest merit."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q807",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 807,
+      "question": "What is Lent?",
+      "text": "Lent is the forty days before Easter Sunday, during which we do penance, fast and pray to prepare ourselves for the resurrection of Our Lord; and also to remind us of His own fast of forty days before His Passion."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q808",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 808,
+      "question": "What do we mean by \"almsgiving\"?",
+      "text": "By almsgiving we mean money, goods, or assistance given to the poor or to charitable purposes. The law of God requires all persons to give alms in proportion to their means."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q809",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 809,
+      "question": "What \"ills of life\" help to satisfy God for sin?",
+      "text": "The ills of life that help to satisfy God for sin are sickness, poverty, misfortune, trial, affliction, &c., especially, when we have not brought them upon ourselves by sin."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q810",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 810,
+      "question": "How did the Christians in the first ages of the Church do Penance?",
+      "text": "The Christians in the first ages of the Church did public penance, especially for the sins of which they were publicly known to be guilty. Penitents were excluded for a certain time from Mass or the Sacrament, and some were obliged to stand at the door of the Church begging the prayers of those who entered."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q811",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 811,
+      "question": "What were these severe Penances of the First Ages of the Church called?",
+      "text": "These severe penances of the first ages of the Church were called canonical penances, because their kind and duration were regulated by the Canons or laws of the Church."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q812",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 812,
+      "question": "How can we know spiritual from corporal works of mercy?",
+      "text": "We can know spiritual from corporal works of mercy, for whatever we do for the soul is a spiritual work, and whatever we do for the body is a corporal work."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q813",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 813,
+      "council_question": 222,
+      "question": "Which are the chief spiritual works of mercy?",
+      "text": "The chief spiritual works of mercy are seven: To admonish the sinner, to instruct the ignorant, to counsel the doubtful, to comfort the sorrowful, to bear wrongs patiently, to forgive all injuries, and to pray for the living and the dead.",
+      "notes": [
+        "\"To admonish the sinner.\" If we love our neighbor we should help him in his distress, even when it is an inconvenience to us. We should help him also to correct his faults, we should point them out and warn him of them. We are obliged to do so in the following circumstances: First. When his fault is a mortal sin. Second. When we have some authority or influence over him. Third. When there is reason to believe that our warning will make him better instead of worse. If our advice only makes him worse, then we should not say anything to him about his fault, but keep out of his company ourselves. \"Ignorant\" especially in their religion. \"Doubtful\" about something in religion which you can explain and make clear to them. \"Comfort,\" saying kind words of encouragement to them. \"Wrongs,\" things not deserved; for example, persons talking ill about us, accusing us falsely, etc.; but if the false accusations, etc., are going to give scandal, then we must defend ourselves against them. If, for instance, lies were told about the father of a family, and it were likely all his children would believe them and lose their respect for his authority, then he must let them know the truth. But when we patiently suffer wrongs that injure only ourselves, and that are known only to God and ourselves, God sees our sufferings and rewards us. What matters it what people think we are if God knows all our doings and is pleased with them? \"Living\"--especially for the conversion of sinners, or for those who are on their deathbed. \"The dead\"--those suffering in Purgatory, especially if we have ever caused them to sin."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L19.Q814",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 814,
+      "question": "When are we bound to admonish the sinner?",
+      "text": "We are bound to admonish the sinner when the following conditions are fulfilled: (1) When his fault is a mortal sin; (2) When we have authority or influence over him, and (3) When there is reason to believe that our warning will not make him worse instead of better."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q815",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 815,
+      "question": "Who are meant by the \"ignorant\" we are to instruct, and the \"doubtful\" we are to counsel?",
+      "text": "By the ignorant we are to instruct and the doubtful we are to counsel, are meant those particularly who are ignorant of the truths of religion and those who are in doubt about matters of faith. We must aid such persons as far as we can to know and believe the truths necessary for salvation."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q816",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 816,
+      "question": "Why are we advised to bear wrong patiently and to forgive all injuries?",
+      "text": "We are advised to bear wrongs patiently and to forgive all injuries, because, being Christians, we should imitate the example of Our Divine Lord, who endured wrongs patiently and who not only pardoned but prayed for those who injured Him."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q817",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 817,
+      "question": "If, then, it be a Christian virtue to forgive all injuries, why do Christians establish courts and prisons to punish wrongdoers?",
+      "text": "Christians establish courts and prisons to punish wrongdoers, because the preservation of lawful authority, good order in society, the protection of others, and sometimes even the good of the guilty one himself, require that crimes be justly punished. As God Himself punishes crime and as lawful authority comes from Him, such authority has the right to punish, though individuals should forgive the injuries done to themselves personally."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q818",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 818,
+      "question": "Why is it a work of mercy to pray for the living and the dead?",
+      "text": "It is a work of mercy to aid those who are unable to aid themselves. The living are exposed to temptations, and while in mortal sin they are deprived of the merit of their good works and need our prayers. The dead can in no way help themselves and depend on us for assistance."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q819",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 819,
+      "council_question": 223,
+      "question": "Which are the chief corporal works of mercy?",
+      "text": "The chief corporal works of mercy are seven: To feed the hungry, to give drink to the thirsty, to clothe the naked, to ransom the captive, to harbor the harborless, to visit the sick, and to bury the dead.",
+      "notes": [
+        "\"Ransom the captive\"--that is, chiefly those who while teaching or defending the true religion in pagan lands are taken prisoners by the enemies of our faith. You have perhaps heard of the Crusades or read about them in your history. Now let me briefly tell you what they were and why they were commenced. About the year 570, that is, about thirteen hundred years ago, when the Christian religion was spread over nearly the whole world, a man named Mahomet was born in Arabia. He pretended to be a great prophet sent from God, and gathered many followers about him. He told them his religion must be spread by the sword. He plundered cities and towns, and divided the spoils with his followers. He told them that all who died fighting for him would certainly go to Heaven. In a short time his followers became very numerous; for his religion was an easy and profitable one, allowing them to commit sin without fear of punishment, and giving them share of his plunder. Many others not influenced by these motives joined his religion for fear of being put to death. His followers were afterwards called by the general name of Saracens. They took possession of the Holy Land, of the City of Jerusalem, of the tomb of Our Lord, and of every spot rendered dear to Christians by Our Saviour's life and labors there. They persecuted the Christians who went to visit the Holy Land, and put many of them to death. When the news of these dreadful crimes reached Europe, the Christian kings and princes, at the request of the Pope, raised large armies and set out for the East to war against the Saracens and recover the Holy Land. Eight of these expeditions, or Crusades, as they are called, went out during two hundred years, that is, from 1095 to 1272. Those who took part in them are called Crusaders, from the word cross, because every soldier wore a red cross upon his shoulder.",
+        "Some of these expeditions were successful, and some were not; but, on the whole, they prevented the Saracens from coming to Europe and taking possession of it. Many of the Christian soldiers and many of the pilgrims who visited the Holy Land were taken prisoners by the Saracens and held, threatened with death, till the Christians in Europe paid large sums of money as a ransom for their liberty. To free these captives was a great act of charity, and is one of the corporal works of mercy. Ransom means to pay money for another's freedom. Even now there are sometimes captives in pagan lands.",
+        "A pilgrim is one who goes on a journey to visit some holy place for the purpose of thus honoring God. He would not be a pilgrim if he went merely through curiosity. He must go with the holy intention of making his visit an act of worship. In our time pilgrimages to the Holy Land, to Rome, and other places are quite frequent. \"To harbor\"--that is, to give one who has no home a place of rest. A harbor is an inlet of the ocean where ships can rest and be out of danger; so we can also call the home or place of rest given to the homeless a harbor. \"Sick,\" especially the sick poor and those who have no friends. \"To bury\" those who are strangers and have no friends. All Christians are bound to perform these works of mercy in one way or another. We have been relieved to some extent of doing the work ourselves by the establishment of institutions where these things are attended to by communities of holy men or women called religious. They take charge of asylums for the orphans, homes for the aged and poor, hospitals for the sick, etc., while many devote themselves to teaching in colleges, academies, and schools. But if these good religious do the work for us, we are obliged on our part to give them the means to carry it on. Therefore we should contribute according to our means to charitable institutions, and indeed to all institutions that promote the glory of God and the good of our religion. To explain more fully, religious are self-sacrificing men and women who, wishing to follow the evangelical counsels, dedicate their lives to the service of God. They live together in communities approved by the Church, under the rule and guidance of their superiors. Their day is divided between prayer, labor, and good works, more time being given to one or other of these according to the special end or aim of the community. The houses in which they live are called convents or monasteries, and the societies of which they are members are called religious orders, communities, or congregations. In some of these religious communities of men all the members are priests, in others some are priests and some are brothers, and in others still all are brothers. Priests belonging to the religious orders are called the regular clergy, to distinguish them from the secular clergy or priests who live and labor in the parishes to which they are assigned by their bishops. Sisters and nuns mean almost the same thing, but we generally call those nuns who live under a more severe rule and never leave the boundaries of their convent. In like manner friars, monks, and brothers lead almost the same kind of life, except that the monks practice greater penances and live under stricter rules. A hermit is a holy man who lives alone in some desert or lonely place, and spends his life in prayer and mortification. In the early ages of the Church there were many of these hermits, or Fathers of the desert, but now religious live together in communities.",
+        "The members of religious orders of men or women take three vows, namely, of poverty, chastity, and obedience. These orders were founded by holy persons for some special work approved of by the Church. Thus the Dominicans were founded by St. Dominic, and their special work was to preach the Gospel and convert heretics or persons who had fallen away from the Faith. The Jesuit Fathers were organized by St. Ignatius Loyola, and their work is chiefly teaching in colleges, and giving retreats and missions. So also have the Redemptorists, Franciscans, Passionists, etc., their special works, chiefly the giving of missions. In a word, every community, of either men or women, must perform the particular work for which it was instituted.",
+        "But why, you will ask, are there different religious orders? In the first place, all persons are not fitted for the same kind of work: some can teach, others cannot; some can bear the fatigue of nursing the sick, and others cannot. Secondly, when Our Lord was on earth He performed every good work and practiced every virtue perfectly. He fasted, prayed, helped the needy, comforted the sorrowful, healed the sick, taught the ignorant, defended the oppressed, admonished sinners, etc. It would be impossible for any one community to imitate Our Lord in all His works, so each community takes one or more particular works of Our Lord, and tries to imitate Him as perfectly as possible in these at least. Some communities devote their time to prayer; others attend the sick; others teach, etc.; and thus when all unite their different works the combined result is a more perfect imitation of Our Lord's life upon earth."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L19.Q820",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 820,
+      "question": "How may we briefly state the corporal works of mercy?",
+      "text": "We may briefly state the corporal works of mercy by saying that we are obliged to help the poor in all their forms of want."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q821",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 821,
+      "question": "How are Christians aided in the performance of works of mercy?",
+      "text": "Christians are aided in the performance of works of mercy through the establishment of charitable institutions where religious communities of holy men or women perform these duties for us, provided we supply the necessary means by our almsgiving and good works."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q822",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 822,
+      "question": "Who are religious?",
+      "text": "Religious are self-sacrificing men and women who, wishing to follow more closely the teachings of Our Lord, dedicate their lives to the service of God and religion. They live together in societies approved by the Church, under a rule and guidance of a superior. They keep the vows of chastity, poverty and obedience, and divide their time between prayer and good works. The houses in which they dwell are called convents or monasteries, and the societies in which they live are called religious orders, communities or congregations."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q823",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 823,
+      "question": "Are there any religious communities of priests?",
+      "text": "There are many religious communities of priests, who, besides living according to the general laws of the Church, as all priests do, follow certain rules laid down for their community. Such priests are called the regular clergy, because living by rules to distinguish them from the secular clergy who live in their parishes under no special rule. The chief work of the regular clergy is to teach in colleges and give missions and retreats."
+    },
+    {
+      "id": "baltimore-catechism:L19.Q824",
+      "type": "qa",
+      "lesson": 19,
+      "question_number": 824,
+      "question": "Why are there so many different religious communities?",
+      "text": "There are many different religious communities (1) because all religious are not fitted for the same work, and (2) because they desire to imitate Our Lord's life on earth as perfectly as possible; and when each community takes one of Christ's works and seeks to become perfect in it, the union of all their works continues as perfectly as we can the works He began upon earth."
+    }
+  ]
+}

@@ -12,6 +12,16 @@
       "versification_scheme": "vulgate",
       "book_count": 73,
       "manifest": "works/douay-rheims/manifest.json"
+    },
+    {
+      "work": "baltimore-catechism",
+      "work_title": "Baltimore Catechism No. 3 (1885)",
+      "text_status": "public_domain",
+      "language": "en",
+      "citation_scheme": "vulgate",
+      "lesson_count": 37,
+      "question_count": 1400,
+      "manifest": "works/baltimore-catechism/manifest.json"
     }
   ]
 }
