@@ -24,7 +24,18 @@ This document serves as the authoritative provenance and copyright verification 
   - Canonical 1899 verse prose (73 books, Vulgate versification): [eBible.org Douay-Rheims American 1899 (`engDRA`)](https://ebible.org/find/details.php?id=engDRA) and [USFM Archive](https://ebible.org/Scriptures/engDRA_usfm.zip) (Public Domain).
   - Bishop Richard Challoner's annotations and the Prologues to Ecclesiasticus and Lamentations: [Project Gutenberg eBook #1581](https://www.gutenberg.org/ebooks/1581) and [Plain-Text Edition](https://www.gutenberg.org/cache/epub/1581/pg1581.txt) (Public Domain).
 
-### B. Standalone Cross-Reference Datasets (`corpus/links/`)
+### B. Baltimore Catechism No. 3 (1885 Edition)
+- **Work Slug:** `baltimore-catechism`
+- **Work Title:** `Baltimore Catechism No. 3 (1885)`
+- **Text Status:** `public_domain`
+- **Print Edition:** *A Catechism of Christian Doctrine, Prepared and Enjoined by Order of the Third Plenary Council of Baltimore* (1885), No. 3 supplemented by Rev. Thomas L. Kinkead (Benziger Brothers, 1891/1921), paired with Kinkead's *An Explanation of the Baltimore Catechism of Christian Doctrine* (Benziger Brothers, 1891).
+- **Ecclesiastical Approval (*Imprimatur*):** James Cardinal Gibbons, Archbishop of Baltimore (April 6, 1885); John Cardinal McCloskey, Archbishop of New York (April 6, 1885); Michael Augustine Corrigan, Archbishop of New York (September 5, 1891 and February 21, 1901); Patrick J. Hayes, Archbishop of New York (June 29, 1921).
+- **Primary Digital Sources:**
+  - Baltimore Catechism No. 3 Q&A text (11 preliminary prayers and 1,400 questions across 37 lessons, including all 421 Third Plenary Council questions): [Project Gutenberg eBook #14553](https://www.gutenberg.org/ebooks/14553) and [Plain-Text Edition](https://www.gutenberg.org/cache/epub/14553/pg14553.txt) (Public Domain).
+  - Fr. Thomas L. Kinkead's 1891 study explanations and Scripture references: [Project Gutenberg eBook #14554](https://www.gutenberg.org/ebooks/14554) and [Plain-Text Edition](https://www.gutenberg.org/cache/epub/14554/pg14554.txt) (Public Domain).
+  - Pre-1931 Benziger Brothers print verification scans used to strip post-1930 reprint notes and restore authentic pre-1931 Eucharistic fast (`Q. 901`, `Q. 905`, `Q. 906`, `Q. 907`, Council `Q. 254`) and Lenten discipline (`Q. 1338`, `Q. 1339`, `Q. 1341`, `Q. 1344`, Council `Q. 393`) wording: [Internet Archive: Baltimore Catechism No. 3 (Kinkead, 1921)](https://archive.org/details/baltimore-catechism-no.-3-kinkead-1921) and [Internet Archive: An Explanation of the Baltimore Catechism (Kinkead, 1891)](https://archive.org/details/explanationofbal00kinkiala).
+
+### C. Standalone Cross-Reference Datasets (`corpus/links/`)
 - **Link Sets:** `corpus/links/scripture_cross_references_01_pentateuch.json` through `corpus/links/scripture_cross_references_06_epistles_apocalypse.json`
 - **Text Status:** `public_domain` (zero prose stored; canonical `douay-rheims:<OSIS>.<Chapter>.<Verse>` edges and range labels only).
 - **Source Compilation:** *The Treasury of Scripture Knowledge* (compiled by John Canne, John Brown, Benjamin Blayney, Thomas Scott, et al., c. 1880; 376,242 cross-reference edges across 66 protocanonical books mapped to 1899 Douay-Rheims Vulgate coordinates via `pipeline/versification.py`).
@@ -36,7 +47,7 @@ This document serves as the authoritative provenance and copyright verification 
 
 ## 3. Planned Wave 1 Works (Target Source Dossiers)
 
-*(All remaining Wave 1 works queued for ingestion below. `douay-rheims` has been promoted to Section 2 above.)*
+*(Remaining Wave 1 works queued for ingestion below. `douay-rheims` and `baltimore-catechism` have been promoted to Section 2 above.)*
 
 ### A. Catechism of the Council of Trent (1923 Translation)
 - **Target Work Slug:** `catechism-of-trent`
@@ -46,15 +57,7 @@ This document serves as the authoritative provenance and copyright verification 
 - **Ecclesiastical Approval (*Imprimatur*):** Patrick Cardinal Hayes, Archbishop of New York, 1923 (*Nihil Obstat*: Arthur J. Scanlan, S.T.D.).
 - **Primary Archival Verification:** Pre-1931 print scans verified via [Internet Archive](https://archive.org/details/catechismofcounc00cath) and [Wikisource](https://en.wikisource.org/wiki/Main_Page).
 
-### B. Baltimore Catechism No. 3 (1885 Edition)
-- **Target Work Slug:** `baltimore-catechism`
-- **Target Work Title:** `Baltimore Catechism No. 3 (1885)`
-- **Text Status:** `public_domain`
-- **Print Edition:** *A Catechism of Christian Doctrine, Prepared and Enjoined by Order of the Third Plenary Council of Baltimore* (1885; supplemented No. 3 study edition by Fr. Thomas L. Kinkead, Benziger Brothers, 1891).
-- **Ecclesiastical Approval (*Imprimatur*):** James Cardinal Gibbons, Archbishop of Baltimore (April 6, 1885), and Archbishop Michael Augustine Corrigan, New York.
-- **Primary Archival Verification:** Pre-1931 editions verified via [Project Gutenberg](https://www.gutenberg.org/) and [Internet Archive](https://archive.org/).
-
-### C. Catechism of the Catholic Church (1992 Factual Citation Index)
+### B. Catechism of the Catholic Church (1992 Factual Citation Index)
 - **Target Work Slug:** `catechism-ccc`
 - **Target Work Title:** `Catechism of the Catholic Church (1992 Citation Index)`
 - **Text Status:** `external_copyrighted` (zero prose stored in repository; factual paragraph numbers `1` to `2865`, structural headings, citation graph, and official deep links only).

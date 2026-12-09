@@ -1,0 +1,481 @@
+{
+  "schema_version": "1.0.0",
+  "work": "baltimore-catechism",
+  "work_title": "Baltimore Catechism No. 3 (1885)",
+  "text_status": "public_domain",
+  "lesson": 14,
+  "lesson_title": "On Baptism",
+  "question_range": [
+    620,
+    669
+  ],
+  "node_count": 50,
+  "nodes": [
+    {
+      "id": "baltimore-catechism:L14.Q620",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 620,
+      "question": "When was baptism instituted?",
+      "text": "Baptism was instituted, very probably, about the time Our Lord was baptized by St. John, and its reception was commanded when after His resurrection Our Lord said to His Apostles: \"All power is given to Me in heaven and in earth. Going, therefore, teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost.\""
+    },
+    {
+      "id": "baltimore-catechism:L14.Q621",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 621,
+      "council_question": 152,
+      "question": "What is Baptism?",
+      "text": "Baptism is a Sacrament which cleanses us from original sin, makes us Christians, children of God, and heirs of heaven.",
+      "notes": [
+        "\"Christians,\" that is, members of the Church of Christ. \"Children of God,\" that is, adopted children. All men are children of God by their creation, but Christians are children of God, not merely by creation, but also by grace and union with Our Lord. \"Heirs of Heaven.\" An heir is one who inherits property, money, or goods at the death of another. These things are left by a will or given by the laws of the State, when the person dies without making a will. A will is a written statement in which a person declares what he wishes to have done, at his death, with whatever he possesses--the charitable objects or the persons to whom he wishes to leave his goods. This will is called also the last testament. It is signed by witnesses, and after the death of the testator is committed to the care of a person--called the executor--whose business it is to see that all stated in the will or testament is carried out. There is an officer in the State to take these things in hand and settle them according to law, when the amount left is large, and there is a dispute about it. You can understand better now why we call the Bible the Old and the New Testament. When Our Lord died we were left an inheritance and spiritual property. The inheritance was Heaven, which we had lost through the sin of Adam and regained by the death of Our Lord. The spiritual property was God's grace, which He merited for us. The Old Testament contains the promise of what Our Lord would leave us at His death, and the New Testament shows that He kept His promise and did leave what He said. The Old Testament was written before He died, and the New Testament after His death. The witnesses of these testaments were the patriarchs, prophets, Apostles, and evangelists, who heard God making the promises through the inspiration of the Holy Ghost. The Church is the executor of Christ's will, and it is its business to see that all men receive what Christ left them, namely, God's grace and Heaven. It must also see that they are not cheated out of it by their enemies--the devil, the world, and the flesh."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L14.Q622",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 622,
+      "question": "What were persons called in the first ages of the Church who were being instructed and prepared for baptism?",
+      "text": "Persons who were being instructed and prepared for baptism, in the first ages of the Church, were called catechumens, and they are frequently mentioned in Church history."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q623",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 623,
+      "question": "What persons are called heirs?",
+      "text": "All persons who inherit or come lawfully into the possession of property or goods at the death of another, are called heirs."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q624",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 624,
+      "question": "Why, then, are we the heirs of Christ?",
+      "text": "We are the heirs of Christ because at His death we came into the possession of God's friendship, of grace, and of the right to enter heaven, provided we comply with the conditions Our Lord has laid down for the gaining of this inheritance."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q625",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 625,
+      "question": "What conditions has Our Lord laid down for the gaining of this inheritance?",
+      "text": "The conditions Our Lord has laid down for the gaining of this inheritance are: (1) That we receive, when possible, the Sacraments He has instituted; and (2) That we believe and practice all He has taught."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q626",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 626,
+      "question": "Did not St. John the Baptist institute the Sacrament of Baptism?",
+      "text": "St. John the Baptist did not institute the Sacrament of Baptism, for Christ alone could institute a Sacrament. The baptism given by St. John had the effect of a Sacramental; that is, it did not of itself give grace, but prepared the way for it."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q627",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 627,
+      "council_question": 153,
+      "question": "Are actual sins ever remitted by Baptism?",
+      "text": "Actual sins and all the punishment due to them are remitted by Baptism, if the person baptized be guilty of any.",
+      "notes": [
+        "We know that Baptism remits Original Sin. But suppose a person is not baptized till he is twenty-five or thirty years old; he has surely committed some sins since he was seven years of age--the time at which he received the use of reason. Now the question asks, Are all his sins, those he committed himself as well as the Original Sin, forgiven by Baptism? The answer is, Yes. All his sins are forgiven, so that he has not to confess them. But he must be heartily sorry for them and have the firm determination of never committing them again, just as in confession. Moreover, that he may not have to confess these sins, we must be absolutely certain that he was never baptized before. Besides remitting the sins themselves, Baptism remits all the temporal punishment due to them.",
+        "In the Sacrament of Penance the sinner is saved from the eternal punishment--that is, Hell--and from part of the temporal punishment. But although the sins have been forgiven, the sinner must make satisfaction to God for the insult offered by his sins.",
+        "Therefore, he must suffer punishment in this world or in Purgatory. We call this punishment temporal, because it will not last forever. You can make this satisfaction to God while on earth, and thus avoid much of the temporal punishment by prayers, fasting, gaining indulgences, alms, and good works; and even by bearing your sufferings, trials, and afflictions patiently, and offering them up to God in satisfaction for your sins.",
+        "In Baptism both the eternal and temporal debt are washed away; so that if a person just baptized died immediately, he would go directly to Heaven, not to Purgatory: because persons go to Purgatory to pay off the temporal debt. Neither could that person gain an indulgence, because indulgences are only to help us to pay the temporal debt. Neither could that person receive the Sacrament of Penance, because Penance remits only sin committed after Baptism, and that person had no sins to remit, because he died just after receiving Baptism. See, then, the goodness of Our Lord in instituting Baptism, to forgive everything and leave us as free from guilt as our first parents were when God created them."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L14.Q628",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 628,
+      "question": "That actual sins may be remitted by baptism, is it necessary to be sorry for them?",
+      "text": "That actual sins may be remitted by baptism it is necessary to be sorry for them, just as we must be when they are remitted by the Sacrament of Penance."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q629",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 629,
+      "question": "What punishments are due to actual sins?",
+      "text": "Two punishments are due to actual sins: one, called the eternal, is inflicted in hell; and the other, called the temporal, is inflicted in this world or in purgatory. The Sacrament of Penance remits or frees us from the eternal punishment and generally only from part of the temporal. Prayer, good works and indulgences in this world and the sufferings of purgatory in the next remit the remainder of the temporal punishment."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q630",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 630,
+      "question": "Why is there a double punishment attached to actual sins?",
+      "text": "There is a double punishment attached to actual sins, because in their commission there is a double guilt: (1) Of insulting God and of turning away from Him; (2) Of depriving Him of the honor we owe Him, and of turning to His enemies."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q631",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 631,
+      "council_question": 154,
+      "question": "Is Baptism necessary to salvation?",
+      "text": "Baptism is necessary to salvation, because without it we cannot enter into the kingdom of heaven.",
+      "notes": [
+        "Those who through no fault of theirs die without Baptism, though they have never committed sin, cannot enter Heaven--neither will they go to Hell. After the Last Judgment there will be no Purgatory. Where, then, will they go? God in His goodness will provide a place of rest for them, where they will not suffer and will be in a state of natural peace; but they will never see God or Heaven. God might have created us for a purely natural and material end, so that we would live forever upon the earth and be naturally happy with the good things God would give us. But then we would never have known of Heaven or God as we do now. Such happiness on earth would be nothing compared to the delights of Heaven and the presence of God; so that, now, since God has given us, through His holy revelations, a knowledge of Himself and Heaven, we would be miserable if left always upon the earth. Those, then, who die without Baptism do not know what they have lost, and are naturally happy; but we who know all they have lost for want of Baptism know how very unfortunate they are.",
+        "Think, then, what a terrible crime it is to willfully allow anyone to die without Baptism, or to deprive a little child of life before it can be baptized! Suppose all the members of a family but one little infant have been baptized; when the Day of Judgment comes, while all the other members of a family--father, mother, and children--may go into Heaven, that little one will have to remain out; that little brother or sister will be separated from its family forever, and never, never see God or Heaven. How heartless and cruel, then, must a person be who would deprive that little infant of happiness for all eternity--just that its mother or someone else might have a little less trouble or suffering here upon earth."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L14.Q632",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 632,
+      "question": "Where will persons go who--such as infants--have not committed actual sin and who, through no fault of theirs, die without baptism?",
+      "text": "Persons, such as infants, who have not committed actual sin and who, through no fault of theirs, die without baptism, cannot enter heaven; but it is the common belief they will go to some place similar to Limbo, where they will be free from suffering, though deprived of the happiness of heaven."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q633",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 633,
+      "council_question": 155,
+      "question": "Who can administer Baptism?",
+      "text": "A priest is the ordinary minister of baptism; but in case of necessity anyone who has the use of reason may baptize.",
+      "notes": [
+        "\"Ordinary\"--that is, the one who has a right to baptize and generally does; others can baptize only in case of necessity.",
+        "\"Priest\" and all above him--bishops, and the Pope; for they have all the power the priest has, and more besides. \"Minister\" is the name given here to one who performs any of the sacred rites or ceremonies of the Church. \"Necessity.\" When the ordinary minister cannot be had and when Baptism must be given; for if it is not absolutely necessary to give the Baptism, then you must wait for the ordinary minister.",
+        "\"Anyone.\" Even persons not Catholics or not Christians may, in case of necessity, baptize a person wishing to receive Baptism, if they know how to baptize and seriously wish to do what the Church of Christ does when it baptizes. You cannot baptize a person against his will. Neither can you baptize an infant whose parents are unwilling to have the child baptized, or when the child will not be brought up in the Catholic religion. But if the child is dying, it can and should be baptized, even without the consent of the parents.",
+        "\"Use of reason.\" Because the person must intend to do what Our Lord ordered to be done in giving Baptism; and a little child could not understand, and could not therefore baptize."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L14.Q634",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 634,
+      "question": "What do we mean by the \"ordinary minister\" of a Sacrament?",
+      "text": "By the \"ordinary minister\" of a Sacrament we mean the one who usually does administer the Sacrament, and who has always the right to do so."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q635",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 635,
+      "question": "Can a person who has not himself been baptized, and who does not even believe in the Sacrament of baptism, give it validly to another in case of necessity?",
+      "text": "A person who has not himself been baptized, and who does not even believe in the Sacrament of baptism, can give it validly to another in case of necessity, provided: (1) He has the use of reason; (2) Knows how to give baptism, and (3) Intends to do what the Church intends in the giving of the Sacrament. Baptism is so necessary that God affords every opportunity for its reception."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q636",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 636,
+      "question": "Why do the consequences of original sin, such as suffering, temptation, sickness, and death, remain after the sin has been forgiven in baptism?",
+      "text": "The consequences of original sin, such as suffering, temptation, sickness and death, remain after the sin has been forgiven in baptism: (1) To remind us of the misery that always follows sin; and (2) To afford us an opportunity of increasing our merit by bearing these hardships patiently."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q637",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 637,
+      "question": "Can a person ever receive any of the other Sacraments without first receiving baptism?",
+      "text": "A person can never receive any of the other Sacraments without first receiving baptism, because baptism makes us members of Christ's Church, and unless we are members of His Church we cannot receive His Sacraments."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q638",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 638,
+      "council_question": 156,
+      "question": "How is Baptism given?",
+      "text": "Whoever baptizes should pour water on the head of the person to be baptized, and say, while pouring the water: \"I baptize thee in the name of the Father, and of the Son, and of the Holy Ghost.\"",
+      "notes": [
+        "When the priest baptizes in the church, he uses consecrated water--that is, water blessed for that purpose on Holy Saturday, and mixed with holy oil. When he or any other, in case of necessity, baptizes in a private house, he may use plain, clean water, and he baptizes without the other ceremonies used in the church. Remember, in Baptism you can use ordinary clean water, warm or cold. When the priest or anyone baptizes by simply pouring the water and pronouncing the words of Baptism, we call it private Baptism. The Baptism given in church with all the ceremonies is called solemn Baptism. Any person baptized privately should be brought to the church afterwards to have the rest of the ceremonies performed.",
+        "It will increase your respect for the Sacrament to know what ceremonies are used in solemn Baptism, and what they signify. The following things must be prepared: the holy oils, a little salt, a little pitcher or something similar to pour the water from, a vessel to receive the water when poured, some cotton, two stoles, one white and one purple, towels, a white cloth, candle, and candlestick.",
+        "All being ready, the person holding the infant takes it on the right arm, face up, and the priest, having learned the name it is to be given, begins by asking the one to be baptized, \"What do you ask of the Church of God?\" And the godparents answer for the child, \"Faith.\" If the person receiving Baptism is capable of answering for himself, he must do so. Then the priest exhorts the child to keep the Commandments and love God; then he breathes three times upon it and bids the evil spirit depart. He next prays for the child and puts a little salt into its mouth, as a sign of the wisdom that Faith gives, and again prays for the child. Then he places the end of his stole over it as a sign that it is led into the Church; for Baptism is given in a place called the baptistery, railed off from the church and near the door, because formerly the ceremony up to this point was performed outside the church, and at this part of the ceremony the person was led in to be baptized. Then before Baptism the person says the Creed and the Our Father; for when a grown person is to be baptized he must first be instructed in all the truths of religion, and he must say the Creed to show that he believes them. Again the priest prays and places a little spittle on the ears and nose of the child, using at the same time the words used by Our Lord when He spit upon the ground, and rubbing the spittle and clay upon the eyes of the blind man, healed him. (John 9:6). The priest next asks the child if it renounces the devil and all his works and pomps--that is, vanities and empty shows; and having received the answer anoints it with holy oil on the breast and back. Then he again asks for a profession of faith, and finally baptizes it. After Baptism he anoints its head with holy chrism, places a white cloth upon it to signify the purity it received in Baptism, and as a sign that it must keep its soul free from sin. Then he places in its hand a lighted candle, to signify the light of faith it has received in Baptism. We are baptized at the door of the church to show that without Baptism we are out of the Church. We are often signed with the Sign of the Cross to remind us that our salvation is due to the Cross and Passion of Our Lord. The priest's stole is placed over us to show that the Church takes us under its protection and shields us from the power of the devil. We are anointed as a sign that we are freed from our sins and strengthened to fight for Christ. The white cloth or garment is placed upon us to remind us of the glory of the Resurrection; the light is placed in our hand to show that we should burn with Christian charity."
+      ],
+      "citations": [
+        {
+          "raw": "John 9:6",
+          "label": "John 9:6",
+          "scheme": "vulgate",
+          "osis": "John",
+          "chapter": 9,
+          "verse": 6,
+          "target": "douay-rheims:John.9.6",
+          "targets": [
+            "douay-rheims:John.9.6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L14.Q639",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 639,
+      "question": "If water cannot be had, in case of necessity, may any other liquid be used for baptism?",
+      "text": "If water cannot be had, in case of necessity or in any case, no other liquid can be used, and the baptism cannot be given."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q640",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 640,
+      "question": "If it is impossible, in case of necessity, to reach the head, may the water be poured on any other part of the body?",
+      "text": "If it is impossible, in case of necessity, to reach the head, the water should be poured on whatever part of the body can be reached; but then the baptism must be given conditionally; that is, before pronouncing the words of baptism, you must say: \"If I can baptize thee in this way, I baptize thee in the name of the Father,\" &c. If the head can afterward be reached, the water must be poured on the head and the baptism repeated conditionally by saying: \"If you are not already baptized, I baptize thee in the name,\" &c."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q641",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 641,
+      "question": "Is the baptism valid if we say: \"I baptize thee in the name of the Holy Trinity,\" without naming the Persons of the Trinity?",
+      "text": "The baptism is not valid if we say: \"I baptize thee in the name of the Holy Trinity,\" without naming the Persons of the Trinity; for we must use the exact words instituted by Christ."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q642",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 642,
+      "question": "Is it wrong to defer the baptism of an infant?",
+      "text": "It is wrong to defer the baptism of an infant, because we thereby expose the child to the danger of dying without the Sacrament."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q643",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 643,
+      "question": "Can we baptize a child against the wishes of its parents?",
+      "text": "We cannot baptize a child against the wishes of its parents; and if the parents are not Catholics, they must not only consent to the baptism, but also agree to bring the child up in the Catholic religion. But if a child is surely dying, we may baptize it without either the consent or permission of its parents."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q644",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 644,
+      "council_question": 157,
+      "question": "How many kinds of Baptism are there?",
+      "text": "There are three kinds of Baptism: Baptism of water, of desire, and of blood."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q645",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 645,
+      "council_question": 158,
+      "question": "What is Baptism of water?",
+      "text": "Baptism of water is that which is given by pouring water on the head of the person to be baptized, and saying at the same time, \"I baptize thee in the name of the Father, and of the Son, and of the Holy Ghost.\""
+    },
+    {
+      "id": "baltimore-catechism:L14.Q646",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 646,
+      "question": "In how many ways was the baptism of water given in the first ages of the Church?",
+      "text": "In the first ages of the Church, baptism of water was given in three ways, namely, by immersion or dipping, by aspersion or sprinkling, and by infusion or pouring. Although any of these methods would be valid, only the method of infusion or pouring is now allowed in the Church."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q647",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 647,
+      "question": "What are the chief ceremonies used in solemn baptism, and what do they signify?",
+      "text": "The chief ceremonies used in solemn baptism are: (1) A profession of faith and renouncement of the devil to signify our worthiness; (2) The placing of salt in the mouth to signify the wisdom imparted by faith; (3) The holding of the priest's stole to signify our reception into the Church; (4) The anointing to signify the strength given by the Sacrament; (5) The giving of the white garment or cloth to signify our sinless state after baptism; and (6) The giving of the lighted candle to signify the light of faith and fire of love that should dwell in our souls."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q648",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 648,
+      "question": "Should one who, in case of necessity, has been baptized with private baptism, be afterwards brought to the Church to have the ceremonies of solemn baptism completed?",
+      "text": "One who, in case of necessity, has been baptized with private baptism should afterwards be brought to the Church to have the ceremonies of solemn baptism completed, because these ceremonies are commanded by the Church and bring down blessings upon us."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q649",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 649,
+      "question": "Is solemn baptism given with any special kind of water?",
+      "text": "Solemn baptism is given with consecrated water; that is, water mixed with holy oil and blessed for baptism on Holy Saturday and on the Saturday before Pentecost. It is always kept in the baptismal font in the baptistry--a place near the door of the Church set apart for baptism."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q650",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 650,
+      "council_question": 159,
+      "question": "What is Baptism of desire?",
+      "text": "Baptism of desire is an ardent wish to receive Baptism, and to do all that God has ordained for our salvation.",
+      "notes": [
+        "\"Ardent wish\" by one who has no opportunity of being baptized--for no one can baptize himself. He must be sorry for his sins and have the desire of receiving the Baptism of water as soon as he can; just as a person in mortal sin and without a priest to absolve him may, when in danger of death, save his soul from Hell by an act of perfect contrition and the firm resolution of going to confession as soon as possible. Baptism of desire would be useful and necessary if there was no water at hand or no person to baptize; or if the one wishing to be baptized and those about him did not know exactly how Baptism was to be given--which might easily happen in pagan lands. One thing you must especially remember in giving Baptism in case of necessity: namely, that it would not do for one person to pour the water and another to say the words. The same person must do both, or the Baptism will not be valid. If you are called to baptize in case of necessity, be very careful to observe the following points, otherwise the Baptism will not be valid: use clean water and nothing but water--no other liquid would do. Say every one of the exact words: \"I baptize thee in the name of the Father, and of the Son, and of the Holy Ghost.\" It would not do to say, \"I baptize thee in the name of God\"; or, \"I baptize thee in the name of the Blessed Trinity\"; nor would it do to say simply, \"In the name of the Father, and of the Son, and of the Holy Ghost,\" without saying, \"I baptize thee.\" Say the words at the same time you pour the water, and be sure the water touches the skin. It would not do to pour the water simply on the hair. You must not sprinkle the water, but pour it upon the head.",
+        "When you have followed the above instructions carefully and are sure you have baptized properly, never under any circumstance repeat the Baptism on the same person. It is a sin to try to baptize more than once when you know Baptism can be given only once. The sight of the person dying and the fact that you are called for the first time may cause you to be somewhat excited; but be calm, remember the importance of the Sacrament, and you will administer it as directed. Parents should not baptize their own children in case of necessity, if there is any other person present who can validly do it. Remember those who administer Baptism contract a spiritual relationship with the person they baptize (not with his parents). If they wished, years afterwards, to marry the person they baptized, they must make this relationship known to the priest.",
+        "Sponsors are not necessary in private Baptism. A person may be sponsor for a child in Baptism without being present at the Baptism, provided someone else holds the child in his name and answers the questions he himself would answer if he were present. Such a sponsor is said to stand for the child by proxy, and he, and not the one who holds the child, is then the real godparent when, at the request of the parents or priest he has consented to be sponsor."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L14.Q651",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 651,
+      "council_question": 160,
+      "question": "What is Baptism of blood?",
+      "text": "Baptism of blood is the shedding of one's blood for the faith of Christ.",
+      "notes": [
+        "Baptism of blood, called martyrdom, is received by those who were not baptized with water, but were put to death for their Catholic faith. This takes place even nowadays in pagan countries where the missionaries are trying to convert the poor natives. These pagans have to be instructed before they are baptized. They do everything required of them, let us suppose, and are waiting for the day of Baptism. Those who are being thus instructed are called Catechumens. Someday, while they are attending their instructions, the enemies of religion rush down upon them and put them to death. They do not resist, but willingly suffer death for the sake of the true religion. They are martyrs then and are baptized in their own blood; although, as we said above, blood would not do for an ordinary Baptism even when we could not get water; so that if a person drew blood from his own body and asked to be baptized with it, the Baptism would not be valid. Neither would they be martyrs if put to death not for religion or virtue but for some other reason--say political."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L14.Q652",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 652,
+      "question": "What is the baptism of blood most commonly called?",
+      "text": "The baptism of blood is most commonly called martyrdom, and those who receive it are called martyrs. It is the death one patiently suffers from the enemies of our religion, rather than give up Catholic faith or virtue. We must not seek martyrdom, though we must endure it when it comes."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q653",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 653,
+      "council_question": 161,
+      "question": "Is Baptism of desire or of blood sufficient to produce the effects of Baptism of water?",
+      "text": "Baptism of desire or of blood is sufficient to produce the effects of the Baptism of water, if it is impossible to receive the Baptism of water."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q654",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 654,
+      "question": "How do we know that the baptism of desire or of blood will save us when it is impossible to receive the baptism of water?",
+      "text": "We know that baptism of desire or of blood will save us when it is impossible to receive the baptism of water, from Holy Scripture, which teaches that love of God and perfect contrition can secure the remission of sins; and also that Our Lord promises salvation to those who lay down their life for His sake or for His teaching."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q655",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 655,
+      "council_question": 162,
+      "question": "What do we promise in Baptism?",
+      "text": "In Baptism we promise to renounce the devil, with all his works and pomps."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q656",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 656,
+      "question": "What do we mean by the \"pomps\" of the devil?",
+      "text": "By the pomps of the devil we mean all worldly pride, vanities and vain shows by which people are enticed into sin, and all foolish or sinful display of ourselves or of what we possess."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q657",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 657,
+      "council_question": 163,
+      "question": "Why is the name of a saint given in Baptism?",
+      "text": "The name of a saint is given in Baptism in order that the person baptized may imitate his virtues and have him for a protector.",
+      "notes": [
+        "The saint whose name we bear is called our patron saint. This saint has a special love for us and a special care over us. People take the names of great men because they admire their good qualities or their great deeds. So we take saints' names because we admire their Christian virtues and great Christian deeds. We should, therefore, read the life of our patron saint and try to imitate his virtues, and the day on which the Church celebrates the feast of our patron saint should be a great day for us also. The Church generally celebrates the saint's feast on the day on which he died, that is, as we believe, the day on which he entered into Heaven."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L14.Q658",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 658,
+      "question": "What is the Saint whose name we bear called?",
+      "text": "The saint whose name we bear is called our patron saint--to whom we should have great devotion."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q659",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 659,
+      "question": "What names should never be given in baptism?",
+      "text": "These and similar names should never be given in baptism: (1) The names of noted unbelievers, heretics or enemies of religion and virtue; (2) the names of heathen gods, and (3) nick-names."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q660",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 660,
+      "council_question": 164,
+      "question": "Why are godfathers and godmothers given in Baptism?",
+      "text": "Godfathers and godmothers are given in Baptism in order that they may promise, in the name of the child, what the child itself would promise if it had the use of reason."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q661",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 661,
+      "question": "By what other name are godfathers and godmothers called?",
+      "text": "Godfathers and godmothers are usually called sponsors. Sponsors are not necessary at private baptism."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q662",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 662,
+      "question": "Can a person ever be sponsor when absent from the baptism?",
+      "text": "A person can be sponsor even when absent from the baptism, provided he has been asked and has consented to be sponsor, and provided also some one answers the questions and touches the person to be baptized in his name. The absent godfather or godmother is then said to be sponsor by proxy and becomes the real godparent of the one baptized."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q663",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 663,
+      "question": "With whom do godparents, as well as the one baptizing, contract a relationship?",
+      "text": "Godparents, as well as the one baptizing, contract a spiritual relationship with the person baptized (not with his parents), and this relationship is an impediment to marriage that must be made known to the priest in case of their future marriage with one another. The godfather and godmother contract no relationship with each other."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q664",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 664,
+      "question": "What questions should persons who bring a child for baptism be able to answer?",
+      "text": "Persons who bring a child for baptism should be able to tell: (1) The exact place where the child lives; (2) The full name of its parents, and, in particular, the maiden name, or name before her marriage, of its mother; (3) The exact day of the month on which it was born; (4) Whether or not it has received private baptism, and (5) Whether its parents be Catholics. Sponsors must know also the chief truths of our religion."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q665",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 665,
+      "council_question": 165,
+      "question": "What is the obligation of a godfather and a godmother?",
+      "text": "The obligation of a godfather and a godmother is to instruct the child in its religious duties, if the parents neglect to do so or die.",
+      "notes": [
+        "This is a very important obligation, and we should be faithful in the fulfillment of it before God. Godfathers and godmothers are also called sponsors. The following persons cannot be sponsors: (1) All persons not Catholics, because they cannot teach the child the Catholic religion if they do not know it themselves. (2) All persons who are publicly leading bad lives; for how can they give good examples and teach their godchild to be good when they themselves are public sinners? (3) All persons who are ignorant of their religion should not take upon themselves the duties of godparents. Therefore parents should select as sponsors for their children only good, practical Catholics--not Catholics merely in name, but those who live up to their faith, and who will be an example for their children. To repeat what has already been said, godparents contract a spiritual relationship with their godchild, and in the event of marriage, they must make known this relationship to the priest. The godfather and the godmother do not contract a relationship between themselves, or with the child's parents, but only with the child so that neither the godfather nor the godmother could later marry their godchild without first obtaining proper dispensation; that is, permission from the Church granted by the bishop or Pope. With regard to names, parents should never be induced by any motive to give their child some foolish or fancy name taken from books, places, or things. Above all, they should never select the name of any enemy of the Church or unbeliever, but the name of one of God's saints who will be a model for the child. Whatever name is taken, if it be not a saint's name, the name of some saint should be given as a middle name. If this has been omitted in Baptism, it should be supplied in Confirmation, at which time a new name can be added. Again, if a saint's name has been taken in Baptism it should not be shortened or changed so as to mean nothing; as, for example, Mazie, Miz, etc., for Mary. When your correct name is mentioned your saint is honored, and I might say invoked, because it should remind you of him. For that reason you should not have meaningless or foolish pet names, known only to your family or your friends."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L14.Q666",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 666,
+      "question": "Can persons who are not Catholics be sponsors for Catholic children?",
+      "text": "Persons who are not Catholics cannot be sponsors for Catholic children, because they cannot perform the duties of sponsors; for if they do not know and profess the Catholic religion themselves, how can they teach it to their godchildren? Moreover, they must answer the questions asked at baptism and declare that they believe in the Holy Catholic Church and in all it teaches; which would be a falsehood on their part."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q667",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 667,
+      "question": "What should parents chiefly consider in the selection of sponsors for their children?",
+      "text": "In the selection of sponsors for their children parents should chiefly consider the good character and virtue of the sponsors, selecting model Catholics to whom they would be willing at the hour of death to entrust the care and training of their children."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q668",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 668,
+      "question": "What dispositions must adults or grown persons, have that they may worthily receive baptism?",
+      "text": "That adults may worthily receive baptism: (1) They must be willing to receive it; (2) they must have faith in Christ; (3) they must have true sorrow for their sins, and (4) they must solemnly renounce the devil and all his works; that is, all sin."
+    },
+    {
+      "id": "baltimore-catechism:L14.Q669",
+      "type": "qa",
+      "lesson": 14,
+      "question_number": 669,
+      "question": "What is the ceremony of churching?",
+      "text": "The ceremony of churching is a particular blessing which a mother receives at the Altar, as soon as she is able to present herself in the Church after the birth of her child. In this ceremony the priest invokes God's blessing on the mother and child, while she on her part returns thanks to God."
+    }
+  ]
+}

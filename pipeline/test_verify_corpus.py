@@ -400,6 +400,122 @@ class VerifyCorpusTests(unittest.TestCase):
         self.assertTrue(any("'provenance_url' must start with https://" in err for err in errors))
         self.assertTrue(any("douay-rheims:John.99.99" in err and "does not exist" in err for err in errors))
 
+    def test_valid_and_invalid_public_domain_node_works(self) -> None:
+        root = self._create_temp_repo()
+        dr_dir = root / "corpus" / "works" / "douay-rheims"
+        bc_dir = root / "corpus" / "works" / "baltimore-catechism"
+        dr_dir.mkdir(parents=True)
+        bc_dir.mkdir(parents=True)
+
+        catalog_path = root / "corpus" / "catalog.json"
+        catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+        catalog["works"] = [
+            {
+                "work": "douay-rheims",
+                "work_title": "Douay-Rheims Catholic Bible (1899)",
+                "text_status": "public_domain",
+            },
+            {
+                "work": "baltimore-catechism",
+                "work_title": "Baltimore Catechism No. 3 (1885)",
+                "text_status": "public_domain",
+            },
+        ]
+        catalog_path.write_text(json.dumps(catalog, indent=2), encoding="utf-8")
+
+        (dr_dir / "manifest.json").write_text(
+            json.dumps(
+                {
+                    "work": "douay-rheims",
+                    "work_title": "Douay-Rheims Catholic Bible (1899)",
+                    "text_status": "public_domain",
+                    "files": ["NT-04_John.json"],
+                },
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+        (dr_dir / "NT-04_John.json").write_text(
+            json.dumps(
+                {
+                    "work": "douay-rheims",
+                    "work_title": "Douay-Rheims Catholic Bible (1899)",
+                    "osis": "John",
+                    "chapters": {"2": {"1": {"text": "And the third day, there was a marriage in Cana."}}},
+                },
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+        (bc_dir / "manifest.json").write_text(
+            json.dumps(
+                {
+                    "work": "baltimore-catechism",
+                    "work_title": "Baltimore Catechism No. 3 (1885)",
+                    "text_status": "public_domain",
+                    "files": ["22_Holy-Eucharist.json"],
+                },
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+        (bc_dir / "22_Holy-Eucharist.json").write_text(
+            json.dumps(
+                {
+                    "work": "baltimore-catechism",
+                    "work_title": "Baltimore Catechism No. 3 (1885)",
+                    "text_status": "public_domain",
+                    "nodes": [
+                        {
+                            "id": "baltimore-catechism:L22.Q876",
+                            "question": "What happened when our Lord said, \"This is my body\"?",
+                            "text": "The substance of the bread was changed into the substance of His body.",
+                            "notes": ["Once at Cana (John 2) Our Lord changed water into wine."],
+                            "citations": [
+                                {"target": "douay-rheims:John.2", "targets": ["douay-rheims:John.2"]}
+                            ],
+                        }
+                    ],
+                },
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+        (root / "documents" / "references.md").write_text(
+            "# Ledger\n"
+            "- `douay-rheims`: [eBible](https://ebible.org/find/details.php?id=engDRA)\n"
+            "- `baltimore-catechism`: [PG 14553](https://www.gutenberg.org/ebooks/14553)\n",
+            encoding="utf-8",
+        )
+        self.assertEqual(verify_corpus(root), [])
+
+        # Inject duplicate node ID, HTML in question, empty notes, and broken citation target
+        bad_lesson = {
+            "work": "baltimore-catechism",
+            "work_title": "Baltimore Catechism No. 3 (1885)",
+            "text_status": "public_domain",
+            "nodes": [
+                {
+                    "id": "baltimore-catechism:L22.Q876",
+                    "question": "<b>Bad</b> question?",
+                    "text": "Valid answer.",
+                    "notes": [],
+                    "citations": [{"target": "douay-rheims:John.99.99"}],
+                },
+                {
+                    "id": "baltimore-catechism:L22.Q876",
+                    "question": "Duplicate?",
+                    "text": "Duplicate text.",
+                },
+            ],
+        }
+        (bc_dir / "22_Holy-Eucharist.json").write_text(json.dumps(bad_lesson, indent=2), encoding="utf-8")
+        errors = verify_corpus(root)
+        self.assertTrue(any("'question' must not contain HTML tags" in err for err in errors))
+        self.assertTrue(any("'notes' must be omitted if empty" in err for err in errors))
+        self.assertTrue(any("duplicate canonical node ID" in err for err in errors))
+        self.assertTrue(any("douay-rheims:John.99.99" in err and "does not exist" in err for err in errors))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,241 @@
+{
+  "schema_version": "1.0.0",
+  "work": "baltimore-catechism",
+  "work_title": "Baltimore Catechism No. 3 (1885)",
+  "text_status": "public_domain",
+  "lesson": 18,
+  "lesson_title": "On Contrition",
+  "question_range": [
+    753,
+    775
+  ],
+  "node_count": 23,
+  "nodes": [
+    {
+      "id": "baltimore-catechism:L18.Q753",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 753,
+      "council_question": 195,
+      "question": "What is contrition, or sorrow for sin?",
+      "text": "Contrition, or sorrow for sin, is a hatred of sin and a true grief of the soul for having offended God, with a firm purpose of sinning no more.",
+      "notes": [
+        "\"Offended\"--that is, done something to displease Him."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L18.Q754",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 754,
+      "question": "Give an example of how we should hate and avoid sin.",
+      "text": "We should hate and avoid sin as one hates and avoids a poison that almost caused his death. We may not grieve over the death of our soul as we do over the death of a friend, and yet our sorrow may be true; because the sorrow for sin comes more from our reason than from our feelings."
+    },
+    {
+      "id": "baltimore-catechism:L18.Q755",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 755,
+      "council_question": 196,
+      "question": "What kind of sorrow should we have for our sins?",
+      "text": "The sorrow we should have for our sins should be interior, supernatural, universal, and sovereign."
+    },
+    {
+      "id": "baltimore-catechism:L18.Q756",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 756,
+      "council_question": 197,
+      "question": "What do you mean by saying that our sorrow should be interior?",
+      "text": "When I say that our sorrow should be interior, I mean that it should come from the heart, and not merely from the lips.",
+      "notes": [
+        "\"Interior\"--that is, we must really have the sorrow in our hearts. A boy, for example, might cry in the confessional and pretend to the priest to be very sorry, and the priest might be deceived and absolve him; but God, who sees into our hearts, would know that he was not really sorry, but only pretending, that his sorrow was not interior, but exterior; and God therefore would withhold His forgiveness and would not blot out the sins, and the boy would have a new sin of sacrilege upon his soul; because it is a sacrilege to allow the priest to give you absolution if you know you have not the right disposition, and you are not trying to do all that is required for a good confession. So you understand you might deceive the priest and receive absolution, but God would not allow the absolution to take effect, and the sins would remain; for if the priest knew your dispositions as God did, or as you know them, he would not give you absolution till your dispositions changed."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L18.Q757",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 757,
+      "council_question": 198,
+      "question": "What do you mean by saying that our sorrow should be supernatural?",
+      "text": "When I say that our sorrow should be supernatural, I mean that it should be prompted by the grace of God, and excited by motives which spring from faith, and not by merely natural motives.",
+      "notes": [
+        "\"Supernatural\"--that is, we must be sorry for the sin on account of some reason that God has made known to us. For example, either because our sin is displeasing to God, or because we have lost Heaven by it, or because we fear to be punished for it in Hell or Purgatory. But if we are sorry for our sin only on account of some natural motive, then our sorrow is not of the right kind. If a man was sorry for stealing only because he was caught and had to go to prison for it, his sorrow would only be natural. Or if a boy was sorry for telling lies only because he got a whipping for it, his sorrow would only be natural. Or if a man was sorry for being intoxicated because he lost his situation and injured his health, he would not have the necessary kind of sorrow. These persons must be sorry for stealing, lying, or being intoxicated because all these are sins against God--things forbidden by Him and worthy of His punishment. If we are sorry for having offended God on account of His own goodness, our contrition is said to be perfect. If we are sorry for the sins because by them we are in great danger of being punished by God, or because we have lost Heaven by them, and without any regard for God's own goodness, then our contrition is said to be imperfect. Imperfect contrition is called attrition."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L18.Q758",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 758,
+      "question": "What do we mean by \"motives that spring from faith\" and by \"merely natural motives\" with regard to sorrow for sin?",
+      "text": "By sorrow for sin from \"motives that spring from faith,\" we mean sorrow for reasons that God has made known to us, such as the loss of heaven, the fear of hell or purgatory, or the dread of afflictions that come from God in punishment for sin. By \"merely natural motives\" we mean sorrow for reasons made known to us by our own experience or by the experience of others, such as loss of character, goods or health. A motive is whatever moves our will to do or avoid anything."
+    },
+    {
+      "id": "baltimore-catechism:L18.Q759",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 759,
+      "council_question": 199,
+      "question": "What do you mean by saying that our sorrow should be universal?",
+      "text": "When I say that our sorrow should be universal, I mean that we should be sorry for all our mortal sins without exception.",
+      "notes": [
+        "\"Universal.\" If a person committed ten mortal sins, and was sorry for nine, but not for the tenth, then none of the sins would be forgiven. If you committed a thousand mortal sins, and were sorry for all but one, none would be forgiven. Why? Because you can never have God's grace and mortal sin in the soul at the same time. Now this mortal sin will be on your soul till you are sorry for it, and while it is on your soul God's grace will not come to you. Again, you cannot be half sorry for having offended God; either you must be entirely sorry, or not sorry at all. Therefore you cannot be sorry for only part of your mortal sins."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L18.Q760",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 760,
+      "question": "Why cannot some of our mortal sins be forgiven while the rest remain on our souls?",
+      "text": "It is impossible for any of our mortal sins to be forgiven unless they are all forgiven, because as light and darkness cannot be together in the same place, so sanctifying grace and mortal sin cannot dwell together. If there be grace in the soul, there can be no mortal sin, and if there be mortal sin, there can be no grace, for one mortal sin expels all grace."
+    },
+    {
+      "id": "baltimore-catechism:L18.Q761",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 761,
+      "council_question": 200,
+      "question": "What do you mean when you say that our sorrow should be sovereign?",
+      "text": "When I say that our sorrow should be sovereign, I mean that we should grieve more for having offended God than for any other evil that can befall us."
+    },
+    {
+      "id": "baltimore-catechism:L18.Q762",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 762,
+      "council_question": 201,
+      "question": "Why should we be sorry for our sins?",
+      "text": "We should be sorry for our sins because sin is the greatest of evils and an offense against God our Creator, Preserver, and Redeemer, and because it shuts us out of heaven and condemns us to the eternal pains of hell.",
+      "notes": [
+        "We consider an evil great in proportion to the length of time we have to bear it. To be blind is certainly a misfortune; but it is a greater misfortune to be blind for our whole life than for one day. Sin, therefore, is the greatest of all evils; because the misfortune it brings upon us lasts not merely for a great many years, but for all eternity. Even slight sufferings would be terrible if they lasted forever, but the sufferings for mortal sin are worse than we can describe or imagine, and they are forever. The greatest evils in this world will not last forever, and are small when compared with sin. Sin makes us ungrateful to God, who gives us our existence.",
+        "\"Our Preserver,\" because if God ceased to watch over us and provide for us, even for a short time, we would cease to exist.",
+        "\"Our Redeemer,\" who suffered so much for us."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L18.Q763",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 763,
+      "question": "How do we show that sin is the greatest of all evils?",
+      "text": "We show that sin is the greatest of evils because its effects last the longest and have the most terrible consequences. All the misfortunes of this world can last only for a time, and we escape them at death, whereas the evils caused by sin keep with us for all eternity and are only increased at death."
+    },
+    {
+      "id": "baltimore-catechism:L18.Q764",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 764,
+      "council_question": 202,
+      "question": "How many kinds of contrition are there?",
+      "text": "There are two kinds of contrition; perfect contrition and imperfect contrition."
+    },
+    {
+      "id": "baltimore-catechism:L18.Q765",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 765,
+      "council_question": 203,
+      "question": "What is perfect contrition?",
+      "text": "Perfect contrition is that which fills us with sorrow and hatred for sin, because it offends God, who is infinitely good in Himself and worthy of all love.",
+      "notes": [
+        "It can be a very hard thing to have perfect contrition, but we should always try to have it, so that our contrition may be as perfect as possible. This perfect contrition is the kind of contrition we must have if our mortal sins are to be forgiven if we are in danger of death and cannot go to confession. Imperfect contrition with the priest's absolution will blot out our mortal sins."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L18.Q766",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 766,
+      "question": "When will perfect contrition obtain pardon for mortal sin without the Sacrament of Penance?",
+      "text": "Perfect contrition will obtain pardon for mortal sin without the Sacrament of Penance when we cannot go to confession, but with the perfect contrition we must have the intention of going to confession as soon as possible, if we again have the opportunity."
+    },
+    {
+      "id": "baltimore-catechism:L18.Q767",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 767,
+      "council_question": 204,
+      "question": "What is imperfect contrition?",
+      "text": "Imperfect contrition is that by which we hate what offends God because by it we lose heaven and deserve hell; or because sin is so hateful in itself."
+    },
+    {
+      "id": "baltimore-catechism:L18.Q768",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 768,
+      "question": "What other name is given to imperfect contrition and why is it called imperfect?",
+      "text": "Imperfect contrition is called attrition. It is called imperfect only because it is less perfect than the highest grade of contrition by which we are sorry for sin out of pure love of God's own goodness and without any consideration of what befalls ourselves."
+    },
+    {
+      "id": "baltimore-catechism:L18.Q769",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 769,
+      "council_question": 205,
+      "question": "Is imperfect contrition sufficient for a worthy confession?",
+      "text": "Imperfect contrition is sufficient for a worthy confession, but we should endeavor to have perfect contrition."
+    },
+    {
+      "id": "baltimore-catechism:L18.Q770",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 770,
+      "council_question": 206,
+      "question": "What do you mean by a firm purpose of sinning no more?",
+      "text": "By a firm purpose of sinning no more I mean a fixed resolve not only to avoid all mortal sin, but also its near occasions.",
+      "notes": [
+        "\"Fixed.\" Not for a certain time, but for all the future."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L18.Q771",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 771,
+      "council_question": 207,
+      "question": "What do you mean by the near occasions of sin?",
+      "text": "By the near occasions of sin I mean all the persons, places and things that may easily lead us into sin.",
+      "notes": [
+        "\"Occasions.\" There are many kinds of occasions of sin. First, we have voluntary and necessary occasions, or those we can avoid and those we cannot avoid. For example: if a companion uses immodest conversation we can avoid that occasion, because we can keep away from him; but if the one who sins is a member of our own family, always living with us, we cannot so easily avoid that occasion. Second, near and remote occasions. An occasion is said to be \"near\" when we usually fall into sin by it. For instance, if a man gets intoxicated almost every time he visits a certain place, then that place is a \"near occasion\" of sin for him; but if he gets intoxicated only once out of every fifty times or so that he goes there, then it is said to be a \"remote occasion.\" Now, it is not enough to avoid the sins: we must also avoid the occasions. If we have a firm purpose of amendment, if we desire to do better, we must be resolved to avoid everything that will lead us to sin. It is not enough to say, I will go to that place or with that person, but I will never again commit the same sins. No matter what you think now, if you go into the occasion, you will fall again; because Our Lord, who cannot speak falsely, says: \"He who loves the danger will perish in it.\" Now the occasion of sin is always \"the danger\"; and if you go into it, Our Lord's words will come true, and you will fall miserably. Take away the cause, take away the occasion, and then the sin will cease of itself. Let us suppose the plaster in your house fell down, and you found that it fell because there was a leak in the water-pipe above, and the water coming through wet the plaster and made it fall. What is the first thing your father would do in that case? Why, get a plumber and stop up the leak in the pipe before putting up the plaster again. Would it not be foolish to engage a plasterer to repair the ceiling while the pipe was still leaking? Everyone would say that man must be out of his mind: the plaster will fall down as often as he puts it up, and it matters not either how well he puts it up. If he wants it to stay up, he must first mend the pipe--take away the cause of its falling. Now the occasion of sin is like the leak in the pipe--in the case of sin, it will very likely cause you to fall every time. Stop up the leak, take away the occasion, and then you will not fall into sin--at least not so frequently.",
+        "\"The persons\" are generally bad companions, and though they may not be bad when alone, they are bad when with us, and thus we become also bad companions for them, and occasions of sin.",
+        "\"The places.\" Liquor saloons, low theaters, dance halls, and all places where we may see or hear anything against faith or morals.",
+        "\"Things.\" Bad books, pictures, and the like."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:L18.Q772",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 772,
+      "question": "Why are we bound to avoid occasions of sin?",
+      "text": "We are bound to avoid occasions of sin because Our Lord has said: \"He who loves the danger will perish in it\"; and as we are bound to avoid the loss of our souls, so we are bound to avoid the danger of their loss. The occasion is the cause of sin, and you cannot take away the evil without removing its cause."
+    },
+    {
+      "id": "baltimore-catechism:L18.Q773",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 773,
+      "question": "Is a person who is determined to avoid the sin, but who is unwilling to give up its near occasion when it is possible to do so, rightly disposed for confession?",
+      "text": "A person who is determined to avoid the sin, but who is unwilling to give up its near occasion when it is possible to do so, is not rightly disposed for confession, and he will not be absolved if he makes known to the priest the true state of his conscience."
+    },
+    {
+      "id": "baltimore-catechism:L18.Q774",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 774,
+      "question": "How many kinds of occasions of sin are there?",
+      "text": "There are four kinds of occasions of sin: (1) Near occasions, through which we always fall; (2) remote occasions, through which we sometimes fall; (3) voluntary occasions or those we can avoid; and (4) involuntary occasions or those we cannot avoid. A person who lives in a near and voluntary occasion of sin need not expect forgiveness while he continues in that state."
+    },
+    {
+      "id": "baltimore-catechism:L18.Q775",
+      "type": "qa",
+      "lesson": 18,
+      "question_number": 775,
+      "question": "What persons, places and things are usually occasions of sin?",
+      "text": "(1) The persons who are occasions of sin are all those in whose company we sin, whether they be bad of themselves or bad only while in our company, in which case we also become occasions of sin for them; (2) the places are usually liquor saloons, low theaters, indecent dances, entertainments, amusements, exhibitions, and all immoral resorts of any kind, whether we sin in them or not; (3) the things are all bad books, indecent pictures, songs, jokes and the like, even when they are tolerated by public opinion and found in public places."
+    }
+  ]
+}

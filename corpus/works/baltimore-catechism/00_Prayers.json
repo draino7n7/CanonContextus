@@ -1,0 +1,1446 @@
+{
+  "schema_version": "1.0.0",
+  "work": "baltimore-catechism",
+  "work_title": "Baltimore Catechism No. 3 (1885)",
+  "text_status": "public_domain",
+  "lesson": 0,
+  "lesson_title": "Prayers and Introductory Catechism",
+  "question_range": [
+    1,
+    125
+  ],
+  "node_count": 137,
+  "nodes": [
+    {
+      "id": "baltimore-catechism:P.1",
+      "type": "prayer",
+      "lesson": 0,
+      "prayer_number": 1,
+      "title": "The Lord's Prayer",
+      "text": "Our Father, who art in heaven, hallowed be Thy name. Thy kingdom come; Thy will be done on earth as it is in heaven. Give us this day our daily bread; and forgive us our trespasses as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+      "notes": [
+        "This is the most beautiful and best of all prayers, because Our Lord Himself made it. (Matt. 6:9; Luke 11:2). One day when He was praying and explaining to His Apostles the great advantages of prayer, one of them said to Him: \"Lord, teach us to pray.\" Then Jesus taught them this prayer. It contains everything we need or could ask for. We cannot see its full meaning at once. The more we think over it, the more clearly we understand it. We could write whole pages on almost every word, and still not say all that could be said about this prayer. It is called \"the Lord's,\" because He made it, and sometimes the \"Our Father,\" from the first words.",
+        "We say \"Our,\" to show that we are all brethren, and that God is the Father of us all, and therefore we pray not for ourselves alone but for all God's children.",
+        "We say \"Father,\" because God really is our Father. We do not mean here by Father the First Person of the Blessed Trinity, but the Blessed Trinity itself--one God. What does a father do for his children? He gives them their natural existence, provides them with food and clothing, teaches, protects, and loves them, shares with them all that he has, and when he dies leaves them his possessions. Now, in all these ways, and in a much truer sense, God is our Father. He created us and gives us all that is necessary to sustain life. He gives light, heat, and air, without any one of which we could not live. He provides for us also food and clothing, and long before we need or even think of these things God is thinking of them. Did you ever reflect upon just how much time and trouble it costs to produce for you even one potato, of which you think so little? About two years before you need that potato, God puts it into the mind of the farmer to save the seed that he may plant it the following year. In the proper season he prepares the ground with great care and plants the seed. Then God sends His sunlight and rain to make it grow, but the farmer's work is not yet ended: he must continue to keep the soil in good condition and clear away the weeds. In due time the potato is taken from the ground, brought to the market, carried to your house, cooked and placed before you. You take it without even thinking, perhaps, of all this trouble, or thanking God for His goodness. This is only one article of food, and the same may be said of all the rest. Your clothing is provided for you long before you need it. The little lamb upon whose back the wool is growing, from which your coat is someday to be made, is even now far away on some mountain, growing stronger with the food God gives it till you need its wool. The little pieces of coal, too, that you so carelessly throw upon the fire were formed deep down in the earth hundreds of years ago. God produces all you use, because He foresees and knows you will use it. Moreover He protects us from danger; He teaches us by the voice of our conscience and the ministers of His Church, our priests and bishops. He loves us too, as we may learn from all that He does for us, and from the many times He forgives us our sins. He shares what He possesses with us. He has given us understanding and a free will resembling His own. He has given us immortality, i.e., when once He has created us, we shall exist as long as Himself--that is, forever. When Our Lord died on the Cross, He left us His many possessions--His graces and merits, the holy Sacraments, and Heaven itself.",
+        "It is surely, then, just and right to call God Father. Our natural fathers give us only what they, themselves, get from God. So even what they give us also comes from Him.",
+        "Before the time of Our Lord, the people in prayer did not call God Father. They feared Him more than they loved Him. When He spoke to them--as He did when He gave the Commandments to Moses--it was in thunder, lightning, and smoke. (Ex. 19). They looked upon God as a great and terrible king who would destroy them for their sins. He sent the deluge on account of sin, and He destroyed the wicked city of Sodom with fire from Heaven. (Gen. 7:19). They called Him Jehovah, and were afraid sometimes even to pronounce His name. But Our Lord taught that God, besides being a great and powerful king--the Ruler of the universe and Lord of all things--is also a kind and good Father, who wishes His children not to offend Him because they love Him rather than because they fear Him, and therefore He taught His disciples and all Christians to call God by the sweet name of Father.",
+        "\"Who art in Heaven.\" The Catechism says God is everywhere. Why then do we say, \"Who art in Heaven,\" as if He were no place else? We say so to remind us, first, that Heaven is our true home, and that this world is only a strange land in which we are staying for a while to do the work that God wishes us to do here, and then return to our own home; second, that in Heaven we shall see God face to face and as He is; third, that Heaven is the place where God will be for all eternity with the blessed.",
+        "\"Hallowed\" means made holy or sacred. Halloween is the name given to the evening before the feast of All Hallows or All Saints.",
+        "\"Thy kingdom come.\" This petition contains a great deal more than we at first see in it. In it we ask that God may reign in our hearts and in the hearts of all men by His grace in this life, and that we and all men may attain our eternal salvation, and thus be brought to reign forever with God in Heaven--the kingdom of His glory. As the Church on earth is frequently called the kingdom of Christ, and as all the labors of the Church are directed to the salvation of souls, we pray also in this petition that the Church may be extended upon earth, that the true religion may be spread over the whole world, that all men may know and serve the true God and cheerfully obey His holy laws; that the devil may have no dominion over them. While saying this petition we may have it in our minds to pray even for particular ways in which the true religion can be spread; for example, by praying that the missionaries may meet with success and all the missions prosper; that priests and bishops may be ordained to preach the Gospel; that the Church may overcome all her enemies everywhere, and the true religion triumph.",
+        "\"Thy will be done on earth as it is in Heaven.\" In Heaven all the angels and saints obey God perfectly; they never offend Him; so we pray that it may be on earth as it is in Heaven, all men doing God's will, observing His laws and the laws of His Church, and living without sin.",
+        "\"Give us this day our daily bread.\" In this petition \"bread\" means not merely bread, but everything we need for our daily lives; such as food, clothing, light, heat, air, and the like; also food for the soul, i.e., grace. If a beggar told you that he had not tasted bread for the whole day, you would never think of asking him if he had eaten any cake, because you would understand by his word bread all kinds of food. We say \"daily,\" to teach us not to be greedy or too careful about ourselves, and not to ask for unnecessary things, but to pray for what we need for our present wants.",
+        "\"And forgive us our trespasses as we forgive those who trespass against us.\" \"Trespasses\" means here our sins, our offenses against God. When we trespass we enter places we should not, or where we are forbidden to go. So when we sin we go where we should not go, viz., out of the path of virtue that leads to God, and into the way of vice that leads to the devil.",
+        "\"As we forgive them.\" We take this to mean: we forgive others who have offended us, and for that reason, God, You should forgive us who have offended You. Our Lord told a beautiful parable, i.e., a story by way of illustration, to explain this. (Matt. 18:23). A very rich man had a servant who owed him a large sum of money. One day the master asked the servant for the money, and the poor servant had none to give. Now the law of the country was, that when anyone could not pay his debts, all that he had could be sold and the money given to the one to whom it was due, and if that was not sufficient, he and his wife and his children could be sold as slaves. The servant, knowing this, fell on his knees and begged his master to be patient with him, and to give him time and he would pay all. Then his master was moved to pity, granted not only what he asked, but freed him from the debt altogether. Afterwards when this servant, who had just been forgiven the large sum, was going out, he found one of his fellow servants who owed him a very small sum of money, and taking hold of him by the throat, demanded payment. Now, this poor servant, having nothing to give just then, implored his assailant to be patient with him and he would pay all. But the hard-hearted servant--though he himself had a little while before asked and obtained the very same favor from his own master--would not listen to the request or wait longer, but went and had his fellow servant cast into prison till he should pay the debt. The other servants, seeing how unforgiving this man was who had himself been forgiven, went and told all to their master, and he, being angry at such conduct, had the unforgiving servant brought back and cast into prison.",
+        "\"And lead us not into temptation.\" \"Temptation\" means a trial to see whether we will do a thing or not. Here it means a trial made by some person or thing--the devil, the world, or our own flesh--to see whether we will sin or not. God does not exactly lead us into temptation; but He allows us to fall into it. He allows others to tempt us. We can overcome any temptation to sin by the help or grace that God gives us. Therefore we ask in this petition that God will always give us the grace to overcome the temptation, and that we may not consent to it. A temptation is not a sin. It becomes sin only when we are overcome by it. When we are tempted we are like soldiers fighting a battle: if the soldiers are conquered by their enemy, they are disgraced; but if they conquer their enemy, they have great glory and great rewards. So, when we overcome temptations, God gives us a new glory and reward for every victory.",
+        "\"Deliver us from evil.\" From every kind of evil, and especially the evil of being conquered by our spiritual enemies, and thus falling into sin, and offending God by becoming His enemy ourselves. It would be a sin to seek temptation, though we have a reward for resisting it when it comes.",
+        "\"Amen\" means, be it so. May all we have asked be granted just as we have asked it."
+      ],
+      "citations": [
+        {
+          "raw": "Matt. 6:9",
+          "label": "Matthew 6:9",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 6,
+          "verse": 9,
+          "target": "douay-rheims:Matt.6.9",
+          "targets": [
+            "douay-rheims:Matt.6.9"
+          ]
+        },
+        {
+          "raw": "Luke 11:2",
+          "label": "Luke 11:2",
+          "scheme": "vulgate",
+          "osis": "Luke",
+          "chapter": 11,
+          "verse": 2,
+          "target": "douay-rheims:Luke.11.2",
+          "targets": [
+            "douay-rheims:Luke.11.2"
+          ]
+        },
+        {
+          "raw": "Ex. 19",
+          "label": "Exodus 19",
+          "scheme": "vulgate",
+          "osis": "Exod",
+          "chapter": 19,
+          "granularity": "chapter",
+          "target": "douay-rheims:Exod.19",
+          "targets": [
+            "douay-rheims:Exod.19"
+          ]
+        },
+        {
+          "raw": "Gen. 7:19",
+          "label": "Genesis 7:19",
+          "scheme": "vulgate",
+          "osis": "Gen",
+          "chapter": 7,
+          "verse": 19,
+          "target": "douay-rheims:Gen.7.19",
+          "targets": [
+            "douay-rheims:Gen.7.19"
+          ]
+        },
+        {
+          "raw": "Matt. 18:23",
+          "label": "Matthew 18:23",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 18,
+          "verse": 23,
+          "target": "douay-rheims:Matt.18.23",
+          "targets": [
+            "douay-rheims:Matt.18.23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baltimore-catechism:P.2",
+      "type": "prayer",
+      "lesson": 0,
+      "prayer_number": 2,
+      "title": "The Angelical Salutation",
+      "text": "Hail Mary, full of grace! the Lord is with thee: blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+      "notes": [
+        "Next in beauty to the Lord's Prayer comes this prayer. It is made up of three parts:",
+        "\"Hail, full of grace! the Lord is with thee: blessed art thou amongst women\" was composed by the angel Gabriel, for these are the words he used when he came to tell the Blessed Virgin that she was selected to be the Mother of God (Luke 1:28). All her people knew that the Redeemer promised from the time of Eve down to the time of the Blessed Virgin was now to be born, and many good women were anxious to be His mother, and they believed the one who would be selected the most blessed and happy of all women.",
+        "\"The Lord is with thee\" by His grace and favor, since you are the one He loves best. He is with all His creatures, but He is with you in a very special manner.",
+        "After the visit of the angel, the Blessed Virgin went a good distance to visit her cousin, St. Elizabeth, who was the mother of St. John the Baptist (Luke 1:39). When St. Elizabeth saw her, she, without being told by the Blessed Virgin what the angel had done, knew by the inspiration of the Holy Ghost what had taken place, and said to the Blessed Virgin: \"Blessed art thou amongst women and blessed is the fruit of thy womb.\" That is \"blessed\" because, of all the women that have ever lived or ever shall live, you are the one selected by God to be the mother of His Son and Our Redeemer, and blessed is that Son Himself. This is the second part of the prayer. The third part, from \"Holy Mary\" to the end, was composed by the Church.",
+        "\"Hail.\" This was the word used by the people of that country in saluting one another when they met. We say when meeting anyone we know, \"Good day,\" or \"How do you do?\" or some such familiar expression used by all in salutation. So these people, instead of saying, \"Good day,\" etc., said \"Hail\" i.e., I wish you health, I greet you, etc. The angel did not say \"Mary,\" because she was the only one present to address.",
+        "\"Full of grace.\" When anything is full it has no room for more. God's grace and sin cannot exist in the same place. Therefore when the Blessed Virgin was full of grace, there was no room for sin. So she was without any sin and gifted with every virtue.",
+        "\"Holy Mary,\" because one full of grace must be holy.",
+        "\"Mother of God,\" because her Son was true God and true man in the one person of Christ, Our Lord.",
+        "\"Pray for us,\" because she has more power with her Son than all the other saints.",
+        "\"Sinners,\" and therefore we need forgiveness.",
+        "\"At the hour of our death\" especially, because that is the most important time for us. No matter how bad we have been during our lives, if God gives us the grace to die in His friendship, we shall be His friends forever. On the other hand, no matter how good we may have been for a part of our lives, if we become bad before death, and die in that state, we shall be separated from God forever, and be condemned to eternal punishment. It would be wrong, therefore, to live in sin, with a promise that we shall die well, for God may not give us the grace or opportunity to repent, and we may die in sin if we have lived in sin. Besides this, the devil knows how much depends upon the state in which we die, and so he perhaps will tempt us more at death than at any other time; for if we yield to him and die in sin, we shall be with him forever--it is his last chance to secure our souls.",
+        "Besides the Hail Mary there is another beautiful prayer on the same subject, called the Angelus. It is a little history of the Incarnation, and is said morning, noon, and evening in honor of Our Lord's Incarnation, death, and resurrection. It is made up of three parts. The first part tells what the angel did, viz.: \"The angel of the Lord declared unto Mary. And she conceived of the Holy Ghost.\" After saying these words, we say one Hail Mary in honor of the angel's message. The second part tells what Mary answered, viz.: \"Behold the handmaid of the Lord. Be it done unto me according to thy word.\" We say another Hail Mary in honor of Mary's consent. The third part tells how Our Lord became Man, viz.: \"And the Word was made flesh. And dwelt among us.\" The \"Word\" means here the Second Person of the Blessed Trinity; and \"made flesh\" means, became man. Then another Hail Mary is said in honor of Our Lord's goodness in humbling Himself so much for our sake. After these three parts we say: \"Pray for us, O Holy Mother of God! that we may be made worthy of the promises of Christ\"; and, finally, we say a prayer in honor of Our Lord's Incarnation, Passion, and Resurrection. This beautiful prayer is said three times a day in all seminaries, convents, and religious houses. The time for saying it is made known by the ringing of a bell called the \"Angelus bell.\" In many parishes the church bell rings out the Angelus. In Catholic countries the people stop wherever they are and whatever they are doing, and bowing their heads, say the Angelus when they hear its bell. It is a beautiful practice and one most pleasing to our Blessed Lord and His holy Mother. Good Catholics should not neglect it.",
+        "I might mention here another kind of prayer often said in honor of our blessed Mother. It is the Litany. In this form of prayer we call Our Lady many beautiful names which we know are most dear to her, asking her after each one to pray for us. We address her first by names reminding her that she is the Mother of God and has therefore great influence with her divine Son. We say: Mother of Christ, Mother of Our Creator, Mother of Our Redeemer, etc., pray for us. Next we remind her that she is a virgin and should take pity on us who are exposed to so many temptations against holy purity. We call her virgin most pure, virgin most chaste, etc., and again ask her to pray for us. Lastly we call her all those names that could induce her to hear us. We say: health of the weak, refuge of sinners, help of Christians, pray for us.",
+        "In addition to the Litany of the Blessed Virgin, we have the Litany of the Holy Name of Jesus, the Litany of the Blessed Sacrament, the Litany of the Sacred Heart, the Litany of St. Joseph, and many others--all made up in the same form. We have also the Litany of all the Saints, in which we beg the help and prayers of the different classes of saints--the Apostles, martyrs, virgins, etc."
+      ],
+      "citations": [
+        {
+          "raw": "Luke 1:28",
+          "label": "Luke 1:28",
+          "scheme": "vulgate",
+          "osis": "Luke",
+          "chapter": 1,
+          "verse": 28,
+          "target": "douay-rheims:Luke.1.28",
+          "targets": [
+            "douay-rheims:Luke.1.28"
+          ]
+        },
+        {
+          "raw": "Luke 1:39",
+          "label": "Luke 1:39",
+          "scheme": "vulgate",
+          "osis": "Luke",
+          "chapter": 1,
+          "verse": 39,
+          "target": "douay-rheims:Luke.1.39",
+          "targets": [
+            "douay-rheims:Luke.1.39"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baltimore-catechism:P.3",
+      "type": "prayer",
+      "lesson": 0,
+      "prayer_number": 3,
+      "title": "The Apostles' Creed",
+      "text": "I believe in God, the Father Almighty, Creator of heaven and earth; and in Jesus Christ, His only Son, our Lord; who was conceived by the Holy Ghost, born of the Virgin Mary, suffered under Pontius Pilate, was crucified; died, and was buried. He descended into hell; the third day He arose again from the dead; He ascended into heaven, sitteth at the right hand of God, the Father Almighty; from thence He shall come to judge the living and the dead. I believe in the Holy Ghost, the Holy Catholic Church, the communion of Saints, the forgiveness of sins, the resurrection of the body, and the life everlasting. Amen.",
+      "notes": [
+        "A creed is a definite list or summary of all the things one believes. The \"Apostles' Creed\" is therefore a list or collection of all the truths the Apostles believed. The \"Apostles\" were the twelve men that Our Lord selected to be His first bishops. We know they were bishops because they could ordain priests and consecrate other bishops. They lived with Our Lord like a little family during the three and a half years of His public life; they went with Him and learned from Him wherever He preached. Besides these He had also His disciples, i.e., followers who went with Him frequently but did not live with Him. Our Lord wished His doctrine to be taught to all the people of the world, and so He told His Apostles that they must go over the whole world and preach in every country. During the life of Our Lord and for a short time after His death they preached in only one country, viz., Palestine--now called the Holy Land--in which country the Jews, up to that time God's chosen people, lived. Since the Apostles were to preach to all nations, the time came when they must separate, one going to one country, and another to another. In those days there were no steamboats or railroads, no post offices, telegraph offices, telephones, or newspapers. If the Apostles wished to communicate with anyone they had either to go to the place themselves or send a messenger. By walking or riding it might have taken them months or years in those days to make a journey that we can make now in a few days; and for an answer to a message which we can get now by telegraph in a few hours they might have had to wait months. The Apostles knew of all these inconveniences, and before leaving the places they were in pointed out the chief truths that all should know and believe before receiving Baptism, that Christian teachers who should come after them might neglect nothing--just as we use catechisms containing the truths of religion, for fear the teachers might forget to speak of some of them. There are \"twelve articles\" or parts in the Apostles' Creed, and each part is meant to refute some false doctrine taught before the time of the Apostles or while they lived. Thus there were those--as the Romans--who said there were many gods; others said not God, but the devil created the earth; others taught that Our Lord was not the Son of God: and so on for the rest. All these false doctrines are denied and the truth professed when we say the Apostles' Creed.",
+        "Just as in the Lord's Prayer we do not see all its meaning at first, so in the Apostles' Creed we find many beautiful things only after thinking carefully over every word it contains.",
+        "\"I believe,\" without the slightest doubt or suspicion that I might be wrong.",
+        "\"In God\" by the grace that He gives me to believe and have full confidence in Him.",
+        "\"God,\" to show that there is only one.",
+        "\"The Father,\" because He brought everything into existence and keeps it so (see Explanation of the Lord's Prayer).",
+        "\"Almighty,\" i.e., having all might or power; because He can do whatever He wishes. He can make or destroy by merely wishing.",
+        "\"Creator.\" To create means to make out of nothing. God alone can create. When a carpenter makes a table, he must have wood; when a tailor makes a coat, he must have cloth. They are only makers and not creators. God needs no material or tools. When we make anything, we make it part by part; but God makes the whole at once. He simply wills and it is made. Thus He said in the beginning of the world: \"Let there be light; and light was made.\" For example, suppose I wanted a piano. If I could say, \"Let there be a piano\" and it immediately sprang up without any other effort on my part, although neither the wood, the iron, the wire, the ivory, nor anything else in it ever existed till I said, \"Let there be a piano,\" then it could be said I created a piano. No one could do this, for God alone has such power.",
+        "\"Heaven and earth\" and everything we can see or know of.",
+        "\"Jesus Christ.\" Our Lord is called by many names, but you must not be confused by them, for they all mean the same person, and are given only to remind us of some particular thing connected with Our Lord. He is called \"Jesus,\" which signifies Saviour, and \"Christ,\" which means anointed. He is called the \"Second Person of the Blessed Trinity,\" and when we call Him \"Our Lord,\" we mean the Second Person of the Blessed Trinity after He became man. He is called the \"Messias\" and the \"Son of David\" to show that He is the Redeemer promised to the Jews. Also at the end of all our litanies He is called the \"Lamb of God,\" because He was so meek and humble and suffered death so patiently. In the Litany of the Holy Name of Jesus we will find many other beautiful names of Our Lord, all having their special signification.",
+        "\"His only Son,\" to show that God, the First Person of the Blessed Trinity, was His real Father. We are called God's children, but we are only His created and adopted children.",
+        "\"Who was conceived,\" i.e., He began to exist by the power of the Holy Ghost in the womb of His Mother, the Blessed Virgin.",
+        "\"Suffered.\" We shall see in the explanation of the Passion what He suffered.",
+        "\"Under\" means here, at the time a man named Pontius Pilate was governor. If anyone were put to death today in this country, we should say he was executed under Governor or President so-and-so. \"Crucified,\" i.e., nailed to a cross. We say \"died,\" because Our Lord is the Giver of Life, and no one could take His life away unless He allowed it. Therefore we say He died, and not that He was killed, to show that He died by His own free will and not against His will.",
+        "\"Was buried.\" This we say to show that He was really dead; because if you bury a man who is not really dead he must die.",
+        "\"Hell\" here does not mean the place where the damned are, but a place called \"Limbo.\" You know that when our first parents sinned, Heaven was closed against them and us, and no human being could be admitted into it till after the death of Our Lord; for He by His death would redeem us--make amends for our fall and once more open for us Heaven. Now from the time Adam sinned till the time Christ died is about four thousand years. During that time there were at least some good men, like Abraham, Isaac, Jacob, Moses, David, and others, in the world, who tried to serve God as best they could--keeping all the divine laws known to them, and believing that the Messias would some day come to redeem them. When, therefore, they died they could not go to Heaven, because it was closed against them. They could not go to Hell, because they were good men. Neither could they go to Purgatory, because they would have to suffer there. Where could they go? God in His goodness provided a place for them--Limbo--where they could stay without suffering till Our Lord reopened Heaven. Therefore, while Our Lord's body lay in the sepulchre, His soul went down into Limbo, to tell these good men that Heaven was now opened for them, and that at His Ascension He would take them there with Him.",
+        "\"The third day.\" Not three full days, but the parts of three days, viz., Friday afternoon, Saturday, and Sunday morning.",
+        "\"He arose\" by His own power: and this was the greatest of all Our Lord's miracles. Some others, like the prophets and Apostles, have, by the power God gave them, raised the dead to life; but no dead person ever raised himself. Our Lord is the first and only one to do this, and by so doing, showed they could not take away His life unless He wished to give it up; for since He could always take back His life, how could they destroy it?",
+        "\"He ascended\" forty days after His Resurrection.",
+        "\"Right hand of God.\" We know God is a pure spirit having no body; and if He has no body He can have no hands. Why then do we say right hand? When the President of the United States invites anyone to dine at his house, he makes the invited guest sit at his right hand, and thus shows his respect by giving him the place of highest honor.",
+        "When Our Lord ascended into Heaven, He went up in the human body He had upon earth, and His Father placed Him as man, in His glorified body, in the place, after His (the Father's) own, the highest in Heaven; but remember, only as man, because as God He is equal to His Father in all things.",
+        "\"From thence\"--that is, from the right hand of God.",
+        "\"To judge.\" To examine them, to pronounce sentence upon them; to reward them in Heaven or punish them in Hell.",
+        "\"The living and the dead.\" We may take this in a double sense. As the general judgment will come suddenly and when not expected, all will be going on in the world as usual--some attending to business, others taking their ease as they do now, or as they were doing when the deluge came upon them. Just when the judgment is about to take place, God will destroy the earth; and then all those living in the world will perish with its destruction and then be judged. The \"dead\" means, therefore, all those who died before the destruction of the world, and the \"living\" all those who were on earth when the time of its destruction came. Or the \"living\" may mean also those in a state of grace, and the \"dead\" those in mortal sin; for God will judge both classes.",
+        "\"Holy Ghost,\" i.e., the Third Person of the Blessed Trinity. Ghost is an old word meaning spirit. When persons say that a ghost appeared, they mean that the spirit of some dead person appeared. These stories about ghosts are told generally to frighten children or timid persons. If those who thought they saw a ghost always examined what they saw, they would find that the supposed ghost was something very natural; probably a bush swayed by the wind, or a stray animal, or perhaps some person trying to frighten them. Ghost here does not mean the spirit of a dead person, but the Holy Spirit, which is the proper name for the Third Person of the Blessed Trinity.",
+        "\"The communion of saints.\" There are three parts in the Church. We have, first, the Church Militant, i.e., the fighting Church, made up of all the faithful upon earth, who are still fighting for their salvation. The Holy Scripture tells us our life upon earth is a warfare. We have three enemies to fight. First, the devil, who by every means wishes to keep us out of Heaven--the place he once enjoyed himself. The devil knows well the happiness of Heaven, and does not wish us to have what he cannot have himself; just as you sometimes see persons who, through their own fault, have lost their situation trying to keep others out of it.",
+        "Our second enemy is the world. This does not mean the earth with all its beauty and riches, but the bad people in the world with their false doctrines; some telling us there is no God, Heaven, or Hell, others that we should pay no attention to the teaching of the Church or the laws of God, and advising us by word and example to resist our lawful superiors in Church or State and give free indulgence to our sinful passions.",
+        "The third enemy is our own flesh. By this we mean our concupiscence, that is, our passions, evil inclinations, and propensity to do wrong. When God first created man, the soul was always master over the body, and the body obedient to the soul. After Adam sinned, the body rebelled against the soul and tried to lead it into sin. The body is the part of our nature that makes us like the brute animals, while the soul makes us like to God and the angels.",
+        "When we sin, it is generally to satisfy the body craving for what it has not, or for that which is forbidden. Why did God leave this concupiscence in us? He left it, first, to keep us humble, by reminding us of our former sins, and, secondly, that we might overcome it and have a reward for the victory.",
+        "The second branch of the Church is called the Church Suffering. It is made up of all those who have gone through this world and are now in Purgatory.",
+        "Some of them while on earth fought well, but not as well as they could have done; they yielded to some temptations, fell into some small sins, received some slight wounds from their spiritual enemies, or they have not satisfied God entirely for the temporal guilt due to their great sins; therefore they are in Purgatory till they can be completely purified from all their sins and admitted into Heaven.",
+        "The last or third branch of the Church is called the Church Triumphant, and is made up of the angels and all those who have lived at one time upon earth and who are now in Heaven with God, enjoying their rewards for overcoming their spiritual enemies and serving God while upon earth. They are triumphant or rejoicing because they have reached their heavenly home.",
+        "You must not think that those only are saints who have been canonized by the Church and whose names are known to us; for all in Heaven are saints, as we also shall be if admitted into that happy eternity. God wishes all to be saints, for He wishes all to be saved. You know we can pray to the saints and ask their help and prayers; but how could we know that certain men or women are really in Heaven? We can know it when the Church canonizes them, and thus gives proof that they were great spiritual heroes in the service of God and can be more confidently appealed to on account of their eminent sanctity and powerful intercession.",
+        "Therefore the Church by canonization tells us for certain that such and such persons are truly in Heaven. But might not the Church be deceived like ourselves?",
+        "No! for Christ has promised to be always with His Church, and the Holy Ghost is ever directing her, so that she cannot err in faith or morals. If the Church made us pray to persons who are not saints, she would fall into the worst of errors, and Our Lord would have failed to keep His promise--a saying that would be blasphemous, for Christ, being God, is infinitely true and could not deceive or be deceived. To canonize, therefore, does not mean to make a saint, but to declare to the whole world that such a one was a saint while upon earth. After death we cannot merit, so our reward in Heaven will be just what we have secured up till the moment of our death; hence holiness is acquired in the Church Militant.",
+        "How does the Church canonize a saint? Let us suppose some good man dies, and all his neighbors talk about his holy fife, how much he did for the poor, how he prayed, fasted, and mortified himself. All these accounts of his life are collected and sent to Rome, to the Holy Father or to the cardinals appointed by him to examine such statements. These accounts must show that the good man practiced virtue in a more than ordinary manner, that he either performed some miracles while he lived, or that God granted miracles after his death through his intercession.",
+        "These accounts are not examined immediately after his death, but sometimes after a lapse of fifty years or more, so that people might not exaggerate his good works because they knew him personally.",
+        "When these accounts are examined, one is appointed to prevent, if he can, the canonization. He is sometimes called the devil's advocate, because it is his business to find fault with all the accounts and miracles, and prove them false if possible. This is done to make certain that all the accounts are true and the miracles real. If everything is found as represented, then the good man is declared venerable, later beatified, i.e., called blessed, and still later canonized, i.e., declared a saint. If he is only beatified, he can be honored publicly only in certain places or by certain persons; but if he is canonized, he can be honored throughout the whole Church by all the faithful.",
+        "Thus we understand the three branches of the one true Church--the Church Militant, i.e., all those who are on earth trying to save their souls; the Church Suffering, those in Purgatory, having their souls purified for Heaven; and the Church Triumphant, those already in Heaven.",
+        "The \"communion of saints\" means that these three branches of the Church can help one another. We help the souls in Purgatory by our prayers and good works, and the saints in Heaven pray for us. But \"communion of saints\" means still more. Let us take an example. Suppose there are in a family, living together, a mother and three sons. The eldest son earns a large salary, the second son enough to support himself, and the youngest very little. They give their earnings to their mother, who from the combined amounts provides for the wants of all and draws from the large salary of the eldest to supply the needs of the youngest. Thus he who has too little for his support is--through his mother--aided by the one who has more than he needs. Now, the Church is our mother, and some of her children--the great saints--were rich in good works and did more than was necessary to gain Heaven, while others did not do enough. Then our mother, the Church, draws from the abundant satisfaction of her rich children to help those who are poor in merit and good works. The greatest treasure she has to draw from for that purpose is the more than abundant merits of Our Lord and the superabundant satisfaction of the Blessed Virgin and the greatest saints. Our Lord could have redeemed us all by the least suffering, and yet He suffered dreadful torments, and even shed His blood and died for us. The Blessed Virgin never sinned, yet she performed many good works and offered many prayers. Therefore \"communion of saints\" means, also, that we all share in the merits of Christ and in the superabundant satisfaction of the Blessed Virgin and of the saints; also in the prayers and good works of the Church and of her faithful and pious children.",
+        "\"The forgiveness of sins,\" i.e., by the Sacrament of Penance, through the power that God gave His priests; also by Baptism.",
+        "\"The resurrection of the body,\" i.e., on the last day (Matt. 24:29; Luke 21:25). When on the last day, at the general judgment, God's angel sounds the great trumpet, all the dead will arise again and come to judgment, in the same bodies they had while living. But you will say: If their bodies are reduced to ashes and mixed with the earth, or if parts of them are in one place and parts in another, how is this possible? Very easily, with God. If He in the beginning could make all the parts out of nothing, with how much ease can He collect them scattered here and there! When God made man He gave him a body and a soul, and wished them never to be separated. Man was to live here upon earth for a time, and then be taken up into Heaven, body and soul, as Our Lord is there now. But when man sinned, in punishment God commanded that he should die; i.e., that these two dear friends, the body and the soul, should be separated for a time. Death is caused by the separation of the soul from the body. The body and soul together make a man, and neither one alone can be called a man. A dead body is only part of a man. At the resurrection every soul will come from Heaven, Purgatory, or Hell, to seek its own body; they will then be united again as they were in life, never to be separated--to be happy together in Heaven if they have been good upon earth, or miserable together in Hell if they have been bad upon earth.",
+        "\"Life everlasting\"--either, as we have said, in Heaven or Hell. There was a time when we did not exist but it can never be said of us again we do not exist. When once we have been created, we shall live as long as God Himself, i.e., forever. When we have lived a thousand years for every drop of water in the ocean; a thousand years for every grain of sand on the seashore; a thousand years for every blade of grass and every leaf on the earth, we shall still be existing. How short a time, therefore, is a hundred years even if we live so long--and few do--compared with all these millions of years! And yet it depends upon the time we live here whether all these millions of years in the next world will be for us years of happiness or of misery. The whole life of a man extends through the two worlds, viz., from the moment of his creation through all eternity; and surely the little while he stays upon earth must seem very short when, after spending a million of years in the next world, he looks back to his earthly life. There is a good example to illustrate this. If you stand on a railroad, and look away down the track for about a mile, it will seem to you that the rails come nearer and nearer, till at last they touch. It seems so on account of the distance, for where they seem to touch they are just as far apart as where you are standing. So, also, when you look back from eternity, the day of your birth and the day of your death will seem to coincide, and your life on earth appear nothing. Then, if you are among the lost souls you will think, What a fool I was to make myself suffer all this long eternity for that silly bit of earthly pleasure, which is of no benefit to me now! And this thought will serve only to make you more miserable. But, on the other hand, if you look back from a happy eternity, you will wonder at God's goodness in giving you so much happiness for so short a service upon earth."
+      ],
+      "citations": [
+        {
+          "raw": "Matt. 24:29",
+          "label": "Matthew 24:29",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 24,
+          "verse": 29,
+          "target": "douay-rheims:Matt.24.29",
+          "targets": [
+            "douay-rheims:Matt.24.29"
+          ]
+        },
+        {
+          "raw": "Luke 21:25",
+          "label": "Luke 21:25",
+          "scheme": "vulgate",
+          "osis": "Luke",
+          "chapter": 21,
+          "verse": 25,
+          "target": "douay-rheims:Luke.21.25",
+          "targets": [
+            "douay-rheims:Luke.21.25"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baltimore-catechism:P.4",
+      "type": "prayer",
+      "lesson": 0,
+      "prayer_number": 4,
+      "title": "The Confiteor",
+      "text": "I confess to Almighty God, to blessed Mary, ever Virgin, to blessed Michael the Archangel, to blessed John the Baptist, to the holy Apostles Peter and Paul, and to all the Saints, that I have sinned exceedingly in thought, word and deed, through my fault, through my fault, through my most grievous fault. Therefore, I beseech blessed Mary, ever Virgin, blessed Michael the Archangel, blessed John the Baptist, the holy Apostles Peter and Paul, and all the Saints, to pray to the Lord our God for me.\n\nMay the Almighty God have mercy on me, and forgive me my sins, and bring me to everlasting life. Amen.\n\nMay the Almighty and merciful Lord grant me pardon, absolution, and remission of all my sins. Amen.",
+      "notes": [
+        "This is another beautiful prayer. In it we can imagine that we are permitted to enter Heaven. What do we see there? God, the Blessed Virgin, the thousands of angels, the Apostles, all the saints, martyrs, confessors, doctors and virgins. They cease singing God's praises, as we enter, and fix their eyes upon us. Our guardian angel conducts us before the great throne of God, and we kneel down in the presence of the whole court of Heaven, to acknowledge our sins and faults, while all listen attentively. Touched by so sublime a sight and the thought of having offended a God of so much glory, we begin our accusation of ourselves. We fix our eyes first upon God, and say: \"I confess,\" i.e., accuse myself, \"to Almighty God.\" Then we look upon the rest of the blessed, and say: \"to the Blessed Mary ever Virgin,\" etc. Thus we call the whole court of Heaven to be a witness of the fact that we \"have sinned,\" not lightly, but \"exceedingly,\" i.e., very greatly, and in three ways: \"in thought,\" by thinking of things sinful and forbidden; \"in word,\" by lies, curses, slanders, etc.; \"in deed,\" by every bad action that we have committed; and each of us can say: I have done all this \"through my fault,\" i.e., willingly and deliberately; and it was not a small fault, but an exceeding great fault, because God was helping me by His grace to overcome temptations and avoid bad thoughts, words, and actions, and I would not accept His help, but willingly did what was wrong. What am I to do, therefore? Will God pardon all these offenses if I alone ask Him, seeing that all the angels and saints know that I have thus offended Him? What shall I do? I will ask them to help me by their prayers, and to beg God's pardon for me. He may grant their prayers, especially those of the Blessed Mother and of the saints, when He would not grant mine. \"Therefore I beseech the Blessed Mary ever Virgin,\" etc., \"to pray to the Lord our God for me.\"",
+        "When we kneel down to say the Confiteor, if we could imagine what I have just described to take place, how well we should say it! With what attention, respect, and sorrow we should ask the prayers of the saints! When we say the Confiteor, and indeed any prayer, we say it in the presence of God, and of the whole court of Heaven, though we are not in Heaven and cannot see God. The angels and saints do hear us and will pray for us. When, therefore, you are saying the Confiteor, imagine that you see all I have described, and you will never say it badly."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:P.5",
+      "type": "prayer",
+      "lesson": 0,
+      "prayer_number": 5,
+      "title": "An Act of Faith",
+      "text": "O my God! I firmly believe that Thou art one God in three Divine persons, Father, Son, and Holy Ghost; I believe that Thy Divine Son became man, and died for our sins, and that he will come to judge the living and the dead. I believe these and all the truths which the Holy Catholic Church teaches, because Thou hast revealed them, who canst neither deceive nor be deceived.",
+      "notes": [
+        "An \"act,\" i.e., a profession, of faith. The whole substance of the act of faith is contained in this: I believe all that God has revealed and the Catholic Church teaches. We might mention one by one all the truths God has revealed, i.e., made known to us, and all the truths the Catholic Church teaches as revealed by God. For example, we might say, I believe in the Holy Trinity, in the Incarnation of Our Lord in the Holy Eucharist, in the Immaculate Conception of the Blessed Virgin, in the infallibility of the Pope, and so on, till we write an act of faith twenty pages long, and yet it would all be contained in the words: I believe all God has revealed and the Catholic Church teaches. Hence we find in prayerbooks and catechisms acts of faith differing in length and words, but they are all the same in substance and have the same meaning. The act of faith in our Catechism gives a few of the chief truths revealed, that it may be neither too short nor too long, and that all may learn the same words."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:P.6",
+      "type": "prayer",
+      "lesson": 0,
+      "prayer_number": 6,
+      "title": "An Act of Hope",
+      "text": "O my God! relying on Thy infinite goodness and promises, I hope to obtain pardon of my sins, the help of Thy grace, and life everlasting, through the merits of Jesus Christ, my Lord and Redeemer.",
+      "notes": [
+        "The substance of this act is: I hope for Heaven and the means to obtain it. The means by which I will obtain it are the pardon of my sins by God, and the grace which He will give me in the reception of the Sacraments and in prayer, by which grace I will be able to know Him, love Him, and serve Him, and thus come to be with Him forever. Here again we could make a long act by mentioning all the things we hope for; viz., a good death, a favorable judgment, a place in Heaven, etc."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:P.7",
+      "type": "prayer",
+      "lesson": 0,
+      "prayer_number": 7,
+      "title": "An Act of Love",
+      "text": "O my God! I love Thee above all things, with my whole heart and soul, because Thou art all-good and worthy of all love. I love my neighbor as myself for the love of Thee. I forgive all who have injured me, and ask pardon of all whom I have injured.",
+      "notes": [
+        "The substance of this act is: I love God above all things for His own goodness, and my neighbor as myself for the sake of God. An act of love and an act of charity are the same thing with different names. We are accustomed to call such things as the giving of alms or help to the poor, the doing of some good work that we are not bound to do for another, charity. Surely there are many motives that may induce persons to help others in their distress; but what is the chief Christian motive, if it be not the love we bear our brother-man because he is, like ourselves, a child of God, and the desire we have to obey God, who wishes us to help the needy? The sufferings of others excite our pity, and the more we love them the more sorry are we to see them suffer. Thanks to God for all His mercies to us; He might have made us, instead of this man, poor and in suffering, but He has spared us and afflicted him; we know not why God has done so, and therefore we help him, moved by these considerations even when we feel he is not deserving of the help, because we know his unworthiness will not prevent God from rewarding our good intention. We may be charitable to our neighbor by saying nothing hurtful about him, by never telling his faults without necessity, etc. Therefore real charity, in its widest sense, and love are just the same."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:P.8",
+      "type": "prayer",
+      "lesson": 0,
+      "prayer_number": 8,
+      "title": "An Act of Contrition",
+      "text": "O my God! I am heartily sorry for having offended Thee, and I detest all my sins, because I dread the loss of heaven and the pains of hell; but most of all because they offend Thee, my God, who art all-good and deserving of all my love. I firmly resolve, with the help of Thy grace, to confess my sins, to do penance, and to amend my life.",
+      "notes": [
+        "The substance of this act is: O my God! I am very sorry for all my sins, because by them I have offended Thee, and with Thy help, I will never sin again. It is well to know what the acts contain in substance, for we can use these short forms as aspirations during the day, when we probably would not think of saying the long forms. A fuller explanation of the qualities of our contrition will be given in Lesson Eighteen."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:P.9",
+      "type": "prayer",
+      "lesson": 0,
+      "prayer_number": 9,
+      "title": "The Blessing before Meals",
+      "text": "+ Bless us, O Lord! and these Thy gifts, which we are about to receive from Thy bounty, through Christ our Lord. Amen."
+    },
+    {
+      "id": "baltimore-catechism:P.10",
+      "type": "prayer",
+      "lesson": 0,
+      "prayer_number": 10,
+      "title": "Grace after Meals",
+      "text": "+ We give Thee thanks for all Thy benefits, O Almighty God, who livest and reignest for ever; and may the souls of the faithful departed, through the mercy of God, rest in peace. Amen.",
+      "notes": [
+        "\"Grace\" means thanks. We saw in the explanation of the Our Father how God provides us with all we need, and most frequently with food. It is the least we can do, therefore, to thank Him for it, when it is just placed before us. We should thank Him also after we have eaten it and found it good, pleasing, and refreshing. When God provides us with food He thereby makes a kind of promise that He will allow us to live awhile longer and give us strength to serve Him. How shameful it is, then, to turn God's gifts into a means of offending Him, as some do by the sin of gluttony! Again, it is very wrong to murmur and be dissatisfied with what God gives us. He does not owe us anything, and need not give unless He wishes. What would you think of a beggar of this kind? He comes to your door hungry, and you, instead of simply giving him some bread to appease his hunger, take him into your house and give him a good dinner, new clothing, and some money. Now, instead of being thankful, suppose he should complain because you did not give him a better dinner, finer clothing, and more money, and should look cross and dissatisfied; what would you think of him? Would you not be tempted to turn the ungrateful fellow out of your house, with an order never to come again, telling him he deserved to starve for his ingratitude? We are not quite as ungrateful as the beggar when we neglect grace at meals, because in saying our daily prayers we thank God for all His gifts, our food included, and hence it is not a sin to neglect grace at meals. But do we not show some ingratitude when we murmur, complain, and are dissatisfied with our food, clothing, or homes? God, even when we are ungrateful, still gives; hence His wonderful goodness and mercy to us."
+      ]
+    },
+    {
+      "id": "baltimore-catechism:P.11",
+      "type": "prayer",
+      "lesson": 0,
+      "prayer_number": 11,
+      "title": "The Manner in Which a Lay Person Is to Baptize in Case of Necessity",
+      "text": "Pour common water on the head or face of the person to be baptized and say while pouring it:\n\n\"I baptize thee in the name of the Father, and of the Son, and of the Holy Ghost.\"\n\nN.B. Any person of either sex who has reached the use of reason can baptize in case of necessity."
+    },
+    {
+      "id": "baltimore-catechism:L0.Intro",
+      "type": "lesson_intro",
+      "lesson": 0,
+      "title": "Introduction to the Catechism",
+      "text": "A catechism is any book made up in question and answer form, no matter what it treats of. We have catechisms of history, of geography, etc. Our Catechism is a book in the same form treating of religion. It is a little compendium of the truths of our religion, of all we must believe and do. It contains, in the simplest form, all that a priest learns during his many years of study. The theology he learns is only a deeper and fuller explanation of the Catechism. A whole book might be written on almost every question. For example, might we not write a book on each of the first three questions--the World, God, and Man? There is consequently much meaning in the Catechism, which must be made known to us by explanation. You should therefore learn the Catechism by heart now, even when you do not fully understand it; because afterwards, when you read books on religion or hear sermons, all these questions and answers will come back to your mind. Sermons will help you to understand the questions, or the questions will help you to understand the sermons."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q1",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 1,
+      "section_title": "The Lord's Prayer",
+      "question": "Say the Lord's Prayer.",
+      "text": "Our Father, who art in heaven, hallowed be Thy name; Thy kingdom come; Thy will be done on earth as it is in heaven. Give us this day our daily bread; and forgive us our trespasses as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q2",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 2,
+      "section_title": "The Lord's Prayer",
+      "question": "Who made the Lord's Prayer?",
+      "text": "Our Lord Himself made the Lord's Prayer for the use of His disciples and of all the faithful."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q3",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 3,
+      "section_title": "The Lord's Prayer",
+      "question": "Why is the \"Our Father\" the most excellent of all Prayers?",
+      "text": "The \"Our Father\" is the most excellent of all prayers because Our Lord Himself made it and because its petitions ask for all we can need for soul or body."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q4",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 4,
+      "section_title": "The Lord's Prayer",
+      "question": "How is the Lord's Prayer divided?",
+      "text": "The Lord's Prayer is divided into seven requests or petitions. Three of these petitions refer to God's honor and glory, and the remaining four to our corporeal or spiritual wants."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q5",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 5,
+      "section_title": "The Lord's Prayer",
+      "question": "Whom do we address as \"Our Father\" when we say the Lord's Prayer?",
+      "text": "When we say \"Our Father\" in the Lord's Prayer we address Almighty God, Father, Son and Holy Ghost united in the adorable Trinity."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q6",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 6,
+      "section_title": "The Lord's Prayer",
+      "question": "Why do we say \"our\" and not \"my\" Father?",
+      "text": "We say \"our\" and not \"my\" Father to remind us that through our creation and redemption, we are all members of the great human family of which God is the Father; and that we should pray for and help one another."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q7",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 7,
+      "section_title": "The Lord's Prayer",
+      "question": "Why do we call God Father?",
+      "text": "We call God Father because He does for us what a good father should do for his children. He gives us our existence; He protects us; He provides for us and teaches us; and because the name of \"Father\" fills us with love and reverence for him, and with confidence in Him."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q8",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 8,
+      "section_title": "The Lord's Prayer",
+      "question": "Why do we say \"Who art in heaven\" if God be everywhere?",
+      "text": "We say \"who art in heaven\" to put us in mind (1) that heaven is our true home for which we were created; (2) that in heaven we shall see God face to face as He is; (3) that heaven is the place where God will be for all eternity, with the blessed."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q9",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 9,
+      "section_title": "The Lord's Prayer",
+      "question": "What does \"Hallowed be Thy Name\" mean?",
+      "text": "Hallowed means set apart for a holy or sacred use, and thus comes to mean treated or praised as holy or sacred. \"Thy name\" means God Himself and all relating to Him, and by this petition we ask that God may be known, loved and served by all."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q10",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 10,
+      "section_title": "The Lord's Prayer",
+      "question": "What do we ask for in the petition: \"Thy kingdom come\"?",
+      "text": "In the petition \"Thy kingdom come\" we ask (1) that God may reign in the souls of all men by His grace, so that they may attain eternal salvation; (2) that the true Church--Christ's kingdom--may spread upon earth till all men embrace the true religion."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q11",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 11,
+      "section_title": "The Lord's Prayer",
+      "question": "Who do God's Will in heaven?",
+      "text": "In heaven the Angels and Saints do God's Will perfectly. They never disobey, or even wish to disobey Him. In the petition, \"Thy Will be done on earth as it is in heaven,\" we pray that all God's creatures may imitate the Angels and Saints in heaven by never offending Him."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q12",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 12,
+      "section_title": "The Lord's Prayer",
+      "question": "What do we ask for by \"our daily bread\"?",
+      "text": "In the petition for \"our daily bread\" we ask not merely for bread, but for all that we need for the good of our body or soul."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q13",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 13,
+      "section_title": "The Lord's Prayer",
+      "question": "Why do we say \"daily\"?",
+      "text": "We say \"daily\" to teach us that we are not to be avaricious but only prudent in providing for our wants; and that we are to have great confidence in the providence of God."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q14",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 14,
+      "section_title": "The Lord's Prayer",
+      "question": "What do \"trespasses\" mean?",
+      "text": "\"Trespasses\" mean here injuries done or offenses given to another, and when God is the person offended, \"trespasses\" mean sins."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q15",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 15,
+      "section_title": "The Lord's Prayer",
+      "question": "What do you mean by \"forgive us our trespasses as we forgive those who trespass against us\"?",
+      "text": "In this petition we declare to God that we have forgiven all who have injured or offended us, and ask Him to reward us by pardoning our sins."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q16",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 16,
+      "section_title": "The Lord's Prayer",
+      "question": "When may we be said to forgive those who trespass against us?",
+      "text": "We may be said to forgive our enemies when we act, and, as far as possible, feel toward them as if they had never injured us."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q17",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 17,
+      "section_title": "The Lord's Prayer",
+      "question": "What is temptation?",
+      "text": "A temptation is anything that incites, provokes, or urges us to offend God."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q18",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 18,
+      "section_title": "The Lord's Prayer",
+      "question": "What is the best means of overcoming temptation?",
+      "text": "The best means of overcoming temptation is to resist its very beginning, by turning our attention from it; by praying for help to resist it; and by doing the opposite of what we are tempted to do."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q19",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 19,
+      "section_title": "The Lord's Prayer",
+      "question": "Does God tempt us to sin?",
+      "text": "God does not tempt us to sin; but He permits us to be tempted to try our fidelity or punish our pride; and to give us an opportunity of meriting rewards for ourselves by overcoming the temptations."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q20",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 20,
+      "section_title": "The Lord's Prayer",
+      "question": "Can we always resist temptation?",
+      "text": "We can always resist temptation if we wish, for God always gives us sufficient grace and never permits us to be tempted above our strength."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q21",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 21,
+      "section_title": "The Lord's Prayer",
+      "question": "Is it a sin to be tempted?",
+      "text": "It is not a sin to be tempted, because we cannot prevent it. It is sinful only to consent or yield to the temptation or needlessly expose ourselves to it."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q22",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 22,
+      "section_title": "The Lord's Prayer",
+      "question": "From what do our temptations come?",
+      "text": "Our temptations come either from the devil, our spiritual enemy, or from the world; that is, the wicked persons, places, or things in the world; or from the flesh; that is, our body with its strong passions and evil inclinations."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q23",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 23,
+      "section_title": "The Lord's Prayer",
+      "question": "Should we seek temptation for the sake of overcoming it?",
+      "text": "We must not expose ourselves to temptation, but, on the contrary, carefully avoid it, yet resist it bravely when it assails us."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q24",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 24,
+      "section_title": "The Lord's Prayer",
+      "question": "From what evil do we ask to be delivered?",
+      "text": "We ask to be delivered from every evil of body and mind, but particularly to be delivered from sin, which is the greatest of all evils."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q25",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 25,
+      "section_title": "The Lord's Prayer",
+      "question": "What does \"Amen\" mean?",
+      "text": "\"Amen\" means so be it; and expresses a desire that the petition may be granted."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q26",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 26,
+      "section_title": "The Lord's Prayer",
+      "question": "What does Christian mean?",
+      "text": "A Christian is a baptized person who professes to believe all that Christ has taught, and to do all that He has commanded as necessary for our salvation."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q27",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 27,
+      "section_title": "The Angelical Salutation",
+      "question": "Say the Angelical Salutation.",
+      "text": "Hail Mary, full of grace! the Lord is with thee: blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q28",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 28,
+      "section_title": "The Angelical Salutation",
+      "question": "What is a salutation?",
+      "text": "A salutation is the customary words or actions by which the people of a country greet one another."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q29",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 29,
+      "section_title": "The Angelical Salutation",
+      "question": "Why is this salutation called Angelical?",
+      "text": "This salutation is called Angelical because it was given by an angel."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q30",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 30,
+      "section_title": "The Angelical Salutation",
+      "question": "What does \"hail\" mean?",
+      "text": "\"Hail\" means, I wish you health. It is an exclamation of respectful greeting."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q31",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 31,
+      "section_title": "The Angelical Salutation",
+      "question": "How is the \"Hail Mary\" divided?",
+      "text": "The \"Hail Mary\" is divided into two parts. The first part, made by the Angel Gabriel and St. Elizabeth, contains the praises of the Mother of God; and the second part, added by the Church, begs her intercession for sinners."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q32",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 32,
+      "section_title": "The Angelical Salutation",
+      "question": "Why is the \"Hail Mary\" usually placed after the Lord's Prayer?",
+      "text": "The \"Hail Mary\" is usually placed after the Our Father because it is an inspired prayer, the most excellent after the Lord's Prayer, and also that the Blessed Mother may, by her powerful intercession, aid us in obtaining what we ask."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q33",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 33,
+      "section_title": "The Angelical Salutation",
+      "question": "Who was St. Elizabeth?",
+      "text": "St. Elizabeth was the mother of St. John the Baptist and the cousin of the Blessed Virgin."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q34",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 34,
+      "section_title": "The Angelical Salutation",
+      "question": "What answer did the Blessed Virgin make to the words of St. Elizabeth?",
+      "text": "The Blessed Virgin answered St. Elizabeth in the words of the beautiful Magnificat."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q35",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 35,
+      "section_title": "The Angelical Salutation",
+      "question": "What is the Magnificat?",
+      "text": "The Magnificat is the splendid canticle or hymn in which the Blessed Virgin praises God and returns Him thanks for the great things He has done for her. It is usually sung at Vespers in the Church."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q36",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 36,
+      "section_title": "The Angelical Salutation",
+      "question": "Why do we address Mary as \"full of grace\"?",
+      "text": "We address Mary as \"full of grace\" because she was never guilty of the slightest sin; was endowed with every virtue, and blessed with a constant increase of grace in her soul."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q37",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 37,
+      "section_title": "The Angelical Salutation",
+      "question": "Why do we say \"the Lord is with thee\"?",
+      "text": "We say \"the Lord is with thee,\" for besides being with her as He is with all His creatures on account of His presence everywhere; and as He is with the good on account of their virtue, He is with Mary in a very special manner on account of her dignity as Mother of His Son."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q38",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 38,
+      "section_title": "The Angelical Salutation",
+      "question": "Why is Mary called \"blessed amongst women\"?",
+      "text": "Mary is called \"blessed amongst women\" on account of her personal holiness, her great dignity as Mother of God, and her freedom from original sin."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q39",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 39,
+      "section_title": "The Angelical Salutation",
+      "question": "Why is Mary called \"holy\"?",
+      "text": "Mary is called \"holy\" because one full of grace and endowed with every virtue must be holy."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q40",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 40,
+      "section_title": "The Angelical Salutation",
+      "question": "Why do we need Mary's prayers at the hour of death?",
+      "text": "We need Mary's prayers at the hour of death because at that time our salvation is in greatest danger, and our spiritual enemies most anxious to overcome us."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q41",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 41,
+      "section_title": "The Angelical Salutation",
+      "question": "Why do we say the \"Hail Mary\"?",
+      "text": "We say the \"Hail Mary\" to put us in mind of the Incarnation, and to show our devotion to the Mother of God, and our confidence in her assistance."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q42",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 42,
+      "section_title": "The Angelical Salutation",
+      "question": "In what form of prayer is the \"Hail Mary\" most frequently repeated?",
+      "text": "The \"Hail Mary\" is most frequently repeated in the recitation of the rosary or beads."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q43",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 43,
+      "section_title": "The Angelical Salutation",
+      "question": "What is the Angelus?",
+      "text": "The Angelus is a prayer giving a brief history of the Incarnation."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q44",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 44,
+      "section_title": "The Angelical Salutation",
+      "question": "Say the Angelus.",
+      "text": "The Angel of the Lord declared unto Mary. And she conceived of the Holy Ghost. Hail Mary, &c. Behold the handmaid of the Lord. Be it done unto me according to Thy Word. Hail Mary, &c. And the Word was made flesh. And dwelt among us. Hail Mary, &c. Pray for us, O Holy Mother of God! That we may be made worthy of the promises of Christ.\n\nLet us pray:\n\nPour forth, we beseech Thee, O Lord, Thy grace into our hearts that we to whom the Incarnation of Christ Thy Son was made known by the message of an angel, may, by His Passion and cross, be brought to the glory of His resurrection, through the same Christ Our Lord. Amen."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q45",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 45,
+      "section_title": "The Angelical Salutation",
+      "question": "At what time is the Angelus usually said?",
+      "text": "The Angelus is said in the evening, it memory of the Incarnation; in the morning, in memory of the Resurrection, and at noon in memory of the Passion of Our Lord."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q46",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 46,
+      "section_title": "The Angelical Salutation",
+      "question": "What does \"the Word was made flesh\" mean in the Angelus?",
+      "text": "\"The Word\" means the second person of the Blessed Trinity, and \"made flesh\" means became man."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q47",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 47,
+      "section_title": "The Angelical Salutation",
+      "question": "What is the Litany of the Blessed Virgin?",
+      "text": "The Litany is a form of prayer in which we address our Blessed Lady by many beautiful titles, such as Mother of God, Virgin Most Pure, Refuge of Sinners, &c., asking her after each to pray for us."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q48",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 48,
+      "section_title": "The Angelical Salutation",
+      "question": "Are there any other Litanies in use besides the Litany of the Blessed Virgin?",
+      "text": "Besides the Litany of the Blessed Virgin there are other Litanies in use, especially the Litany of the Saints, the Litany of the Holy Name of Jesus, the Litany of the Sacred Heart, &c."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q49",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 49,
+      "section_title": "The Apostles' Creed",
+      "question": "Say the Apostles' Creed.",
+      "text": "I believe in God, the Father Almighty, Creator of heaven and earth; and in Jesus Christ, His only Son, our Lord; who was conceived by the Holy Ghost, born of the Virgin Mary, suffered under Pontius Pilate, was crucified; died, and was buried. He descended into hell: the third day He arose again from the dead: He ascended into heaven, sitteth at the right hand of God, the Father Almighty; from thence He shall come to judge the living and the dead. I believe in the Holy Ghost, the Holy Catholic Church, the communion of Saints, the forgiveness of sins, the resurrection of the body, and the life everlasting. Amen."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q50",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 50,
+      "section_title": "The Apostles' Creed",
+      "question": "What is a creed?",
+      "text": "A creed is a summary or list of the chief truths we believe or profess to believe. It is a compendium of doctrine."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q51",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 51,
+      "section_title": "The Apostles' Creed",
+      "question": "Why is this creed called the Apostles'?",
+      "text": "This creed is called the Apostles' because it came down to us from the Apostles, and also to distinguish it from longer creeds in use in the Church, such as the Nicene Creed, which is said in the Mass; the Athanasian Creed, which is said in the priests' divine Office, and the Creed of Pope Pius IV, which is used on solemn occasions."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q52",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 52,
+      "section_title": "The Apostles' Creed",
+      "question": "Do all these creeds teach the same doctrines?",
+      "text": "All these creeds teach the same doctrines, for the longer creeds are only a fuller explanation of the truths contained in the Apostles' Creed."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q53",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 53,
+      "section_title": "The Apostles' Creed",
+      "question": "Who were the Apostles?",
+      "text": "The Apostles were the twelve men selected by Our Lord to be the first bishops of His Church."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q54",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 54,
+      "section_title": "The Apostles' Creed",
+      "question": "How do you know the Apostles were bishops?",
+      "text": "I know the Apostles were bishops because they could administer the Sacraments of Confirmation and Holy Orders and make laws for the Church, as we learn from Holy Scripture, and these powers belong to bishops alone."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q55",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 55,
+      "section_title": "The Apostles' Creed",
+      "question": "Who were the disciples of Our Lord?",
+      "text": "The disciples were the seventy-two chosen followers of Our Lord, whom He sent to preach and perform good works in every city and place whither He Himself was to come. The Apostles also are frequently called \"the disciples.\""
+    },
+    {
+      "id": "baltimore-catechism:L0.Q56",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 56,
+      "section_title": "The Apostles' Creed",
+      "question": "Why did the Apostles leave us a creed?",
+      "text": "The Apostles left us a creed that all who wished to become Christians might have a standard of the truths they must know and believe before receiving Baptism."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q57",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 57,
+      "section_title": "The Apostles' Creed",
+      "question": "How many articles or parts in the Apostles' Creed?",
+      "text": "There are twelve articles or parts in the Apostles' Creed. They refer to God the Father in the works of creation; to God the Son in the works of redemption; to God the Holy Ghost in the works of sanctification; and each article contradicts one or more false doctrines on these subjects."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q58",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 58,
+      "section_title": "The Apostles' Creed",
+      "question": "What does Creation mean?",
+      "text": "To create means to produce out of nothing. God alone has this power, and He alone can be called \"Creator.\""
+    },
+    {
+      "id": "baltimore-catechism:L0.Q59",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 59,
+      "section_title": "The Apostles' Creed",
+      "question": "Had Jesus Christ more than one Father?",
+      "text": "God the Father, the First Person of the Blessed Trinity, is the only real and true Father of Jesus Christ, as the Blessed Virgin is His true Mother. St. Joseph, whom we also call His father, was only His foster-father or guardian upon earth."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q60",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 60,
+      "section_title": "The Apostles' Creed",
+      "question": "By what names is Our Lord called?",
+      "text": "Our Lord is called by many names, such as Our Saviour, Our Redeemer, Jesus Christ, Son of God; Second Person of the Blessed Trinity, the Messias, Son of David, Lamb of God and others to be found in the litanies. Each name recalls to our mind some benefit received or prophesy fulfilled."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q61",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 61,
+      "section_title": "The Apostles' Creed",
+      "question": "Of what religion was Pontius Pilate?",
+      "text": "Pontius Pilate was a pagan; that is, a worshiper of false gods."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q62",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 62,
+      "section_title": "The Apostles' Creed",
+      "question": "Why do we say \"died\" instead of \"was put to death\"?",
+      "text": "We say \"died\" to show that Our Lord gave up His life willingly; for how could He be put to death against His will, who could always restore His life as He did at His resurrection?"
+    },
+    {
+      "id": "baltimore-catechism:L0.Q63",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 63,
+      "section_title": "The Apostles' Creed",
+      "question": "What is death?",
+      "text": "Death in man is caused by the separation of the soul from the body, for Adam was made a living being by the union of his soul and body."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q64",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 64,
+      "section_title": "The Apostles' Creed",
+      "question": "Why do we say of Christ \"He was buried\"?",
+      "text": "We say that \"He was buried\" to show that He was really dead."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q65",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 65,
+      "section_title": "The Apostles' Creed",
+      "question": "Did \"hell\" always mean only that state in which the damned are punished?",
+      "text": "The word \"hell\" was sometimes used to signify the grave or a low place. In the Apostles' Creed it means Limbo."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q66",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 66,
+      "section_title": "The Apostles' Creed",
+      "question": "Is Limbo the same place as Purgatory?",
+      "text": "Limbo is not the same place as Purgatory, because the souls in Purgatory suffer, while those in Limbo do not."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q67",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 67,
+      "section_title": "The Apostles' Creed",
+      "question": "Who were in Limbo when Our Lord descended into it?",
+      "text": "There were in Limbo when Our Lord descended into it the souls of all those who died the friends of God, but could not enter heaven till the Ascension of Our Lord."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q68",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 68,
+      "section_title": "The Apostles' Creed",
+      "question": "Name some holy persons who died before Christ ascended into heaven.",
+      "text": "Among the holy persons who died before Christ ascended into heaven, we may mention: Abraham, Isaac, Jacob, Moses, David, the Prophets, St. Ann, St. John the Baptist, and St. Joseph."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q69",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 69,
+      "section_title": "The Apostles' Creed",
+      "question": "What do we mean by \"Judge the living and the dead\"?",
+      "text": "By the \"living\" we mean all those who shall be alive upon the earth at the last day, and by the \"dead\" those who have died before that time. Or the \"living\" may also mean those who are in a state of grace; and the \"dead\" those who are in mortal sin."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q70",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 70,
+      "section_title": "The Apostles' Creed",
+      "question": "How many branches or parts of the Church are there?",
+      "text": "There are three branches or parts of the Church, called the Church Militant, the Church Suffering, and the Church Triumphant."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q71",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 71,
+      "section_title": "The Apostles' Creed",
+      "question": "What do we mean by the \"Church Militant\"?",
+      "text": "By the \"Church Militant\" or \"fighting Church\" we mean all the faithful who are still upon earth struggling for their salvation by warring against their spiritual enemies."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q72",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 72,
+      "section_title": "The Apostles' Creed",
+      "question": "What do we mean by the \"Church Suffering\"?",
+      "text": "By the \"Church Suffering\" we mean the faithful in Purgatory, who are being purified from the last stains and consequences of their sins."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q73",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 73,
+      "section_title": "The Apostles' Creed",
+      "question": "What do we mean by the \"Church Triumphant\"?",
+      "text": "By the \"Church Triumphant\" we mean all the faithful now in heaven, rejoicing with God that they have defeated their spiritual enemies and attained their salvation."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q74",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 74,
+      "section_title": "The Apostles' Creed",
+      "question": "Explain the \"Communion of Saints.\"",
+      "text": "The \"Communion of Saints\" means that the members of the three branches of the Church can help one another. We can assist the souls in Purgatory by our prayers and good works, while the Saints in heaven intercede for us."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q75",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 75,
+      "section_title": "The Apostles' Creed",
+      "question": "Does the \"Communion of Saints\" mean anything else?",
+      "text": "The \"Communion of Saints\" means also that we all share in the merits of Our Lord and in the superabundant satisfaction of the Blessed Virgin and of the Saints, as well as in the prayers and good works of the Church and of the faithful."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q76",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 76,
+      "section_title": "The Apostles' Creed",
+      "question": "Have the Saints their bodies in heaven?",
+      "text": "The Saints have not yet their bodies in heaven, as they will have them after the resurrection on the last day. Our Divine Lord and His blessed Mother are the only persons whose bodies are now in heaven."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q77",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 77,
+      "section_title": "The Apostles' Creed",
+      "question": "Are there Saints in heaven whose names we do not know?",
+      "text": "There are many Saints in heaven whose names we do not know, because all who are admitted into heaven are truly Saints."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q78",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 78,
+      "section_title": "The Apostles' Creed",
+      "question": "To whom do we usually give the name of \"Saints\"?",
+      "text": "We usually apply the name of \"Saints\" to those only whom the Church has Canonized."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q79",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 79,
+      "section_title": "The Apostles' Creed",
+      "question": "What is the Canonization of a Saint?",
+      "text": "Canonization is a solemn ceremony by which the Church declares that a certain person, now dead, was remarkable for extraordinary holiness while on earth, and is now in heaven worthy of our veneration."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q80",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 80,
+      "section_title": "The Apostles' Creed",
+      "question": "How does the Canonization of a Saint take place?",
+      "text": "In the Canonization of a Saint (1) the accounts of the person's holy life, heroic virtue, and miracles are collected and sent to the Holy See; (2) those accounts are examined by the Holy Father or his cardinals, and, if found to be true and sufficient, (3) the Saint is Canonized or perhaps only beatified."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q81",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 81,
+      "section_title": "The Apostles' Creed",
+      "question": "What is the difference between the honors conferred on a person by beatification and Canonization?",
+      "text": "Beatification limits the honor to be given to the beatified by restricting it to certain places or persons; whereas Canonization is the highest honor and permits all to venerate the Saint everywhere."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q82",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 82,
+      "section_title": "The Apostles' Creed",
+      "question": "Why does the Church Canonize Saints?",
+      "text": "The Church Canonizes Saints (1) to honor them, and (2) to make us certain that they are in heaven, and may, therefore, be invoked in our prayers."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q83",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 83,
+      "section_title": "The Apostles' Creed",
+      "question": "Can the Church err in the Canonization of a Saint?",
+      "text": "The Church cannot err in matters of faith or morals, and the Canonization of a Saint is a matter of faith and morals."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q84",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 84,
+      "section_title": "The Apostles' Creed",
+      "question": "What is the difference between a Saint and an Angel?",
+      "text": "The Saints lived upon the earth in bodies like our own. The Angels never inhabited the earth, though they visit it and remain for a time with us. They have not now and never will have bodies."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q85",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 85,
+      "section_title": "The Apostles' Creed",
+      "question": "Through what means may we obtain the \"forgiveness of sins\"?",
+      "text": "We may obtain the \"forgiveness of sins\" especially through the Sacraments of Baptism and Penance."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q86",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 86,
+      "section_title": "The Apostles' Creed",
+      "question": "What do we mean by the \"resurrection of the body\"?",
+      "text": "By the \"resurrection of the body\" we mean that the bodies of the dead shall be restored to life, rise again on the last day, and be united to the souls from which they were separated by death."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q87",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 87,
+      "section_title": "The Apostles' Creed",
+      "question": "How is the resurrection possible when the bodies are reduced to ashes and mingled with the soil?",
+      "text": "The resurrection is possible to God, who can do all things, and who, having created the bodies out of nothing in the beginning, can easily collect and put together their scattered parts by an act of His all-powerful will."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q88",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 88,
+      "section_title": "The Apostles' Creed",
+      "question": "What does \"life everlasting\" mean?",
+      "text": "\"Life everlasting\" means endless happiness in heaven; as endless misery in hell may be called \"everlasting death.\""
+    },
+    {
+      "id": "baltimore-catechism:L0.Q89",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 89,
+      "section_title": "The Apostles' Creed",
+      "question": "Is the Apostles' Creed an act of faith?",
+      "text": "The Apostles' Creed is an act of faith, because by it we profess our belief in the truths it contains."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q90",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 90,
+      "section_title": "The Confiteor",
+      "question": "Say the Confiteor and verses after it.",
+      "text": "I confess to Almighty God, to blessed Mary, ever Virgin, to blessed Michael the Archangel, to blessed John the Baptist, to the holy Apostles Peter and Paul, and to all the Saints, that I have sinned exceedingly in thought, word and deed, through my fault, through my fault, through my most grievous fault. Therefore, I beseech blessed Mary, ever Virgin, blessed Michael the Archangel, blessed John the Baptist, the holy Apostles Peter and Paul, and all the Saints, to pray to the Lord our God for me.\n\nMay the Almighty God have mercy on me, and forgive me my sins, and bring me to ever-lasting life. Amen.\n\nMay the Almighty and merciful Lord grant me pardon, absolution, and remission of all my sins. Amen."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q91",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 91,
+      "section_title": "The Confiteor",
+      "question": "What does \"Confiteor\" mean?",
+      "text": "\"Confiteor\" is the first word of this prayer in Latin, and means \"I Confess.\""
+    },
+    {
+      "id": "baltimore-catechism:L0.Q92",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 92,
+      "section_title": "The Confiteor",
+      "question": "How is the Confiteor divided?",
+      "text": "The Confiteor is divided into two parts. In the first part we acknowledge our sins in the presence of God and of His Saints and Angels. In the second part we beg the Saints and Angels to aid us in obtaining forgiveness."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q93",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 93,
+      "section_title": "The Confiteor",
+      "question": "What should we bear in mind in saying any prayer, and especially the Confiteor?",
+      "text": "While saying any prayer, and especially the Confiteor, we should bear in mind that we are in the presence of God, and of His Saints and Angels, who see us and hear us, though we can not see or hear them."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q94",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 94,
+      "section_title": "An Act of Faith",
+      "question": "Say the Act of Faith.",
+      "text": "O my God! I firmly believe that Thou art one God in three Divine persons, Father, Son, and Holy Ghost; I believe that Thy Divine Son became man, and died for our sins, and that He will come to judge the living and the dead. I believe these and all the truths which the Holy Catholic Church teaches, because Thou hast revealed them, who canst neither deceive nor be deceived."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q95",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 95,
+      "section_title": "An Act of Faith",
+      "question": "Give the substance of an Act of Faith.",
+      "text": "The substance of an Act of Faith is: I believe all that God has revealed and the Catholic Church teaches."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q96",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 96,
+      "section_title": "An Act of Faith",
+      "question": "Why do we find Acts of Faith of different lengths?",
+      "text": "We find Acts of Faith of different lengths, because some state more fully than others what God has revealed and the Church teaches."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q97",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 97,
+      "section_title": "An Act of Hope",
+      "question": "Say the Act of Hope.",
+      "text": "O my God! relying on Thy infinite goodness and promises, I hope to obtain pardon of my sins, the help of Thy grace, and life ever-lasting, through the merits of Jesus Christ, my Lord and Redeemer."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q98",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 98,
+      "section_title": "An Act of Hope",
+      "question": "Give the substance of an Act of Hope.",
+      "text": "The substance of an Act of Hope is: I hope for heaven and the means to obtain it."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q99",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 99,
+      "section_title": "An Act of Love",
+      "question": "Say the Act of Love.",
+      "text": "O my God! I love Thee above all things, with my whole heart and soul, because Thou art all-good and worthy of all love. I love my neighbor as myself for the love of Thee. I forgive all who have injured me, and ask pardon of all whom I have injured."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q100",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 100,
+      "section_title": "An Act of Love",
+      "question": "Give the substance of an Act of Love.",
+      "text": "The substance of an Act of Love is: I love God above all things for His own sake, and my neighbor as myself for the love of God."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q101",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 101,
+      "section_title": "An Act of Love",
+      "question": "How do we show that we love God above all things?",
+      "text": "We show that we love God above all things by keeping His commandments and by never offending Him for any person or thing."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q102",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 102,
+      "section_title": "An Act of Love",
+      "question": "What does loving your neighbor as yourself mean?",
+      "text": "Loving my neighbor as myself does not mean that I must love him as much as myself; but that I must love him with the same kind of love, that is, I must never do to my neighbor what I would not wish my neighbor to do to me; but, on the contrary, do unto others as I would have others do unto me."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q103",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 103,
+      "section_title": "An Act of Love",
+      "question": "Do an \"Act of Love\" and an \"Act of Charity\" mean the same thing?",
+      "text": "An \"Act of Love\" and \"Act of Charity\" do mean the same thing, because Charity means love, or it means an act of kindness that comes from love."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q104",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 104,
+      "section_title": "An Act of Love",
+      "question": "How may all persons show Charity to their neighbor?",
+      "text": "All persons may show Charity to their neighbor by never injuring his character and by always speaking well of him."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q105",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 105,
+      "section_title": "An Act of Love",
+      "question": "Are we bound to make Acts of Faith, Hope and Love?",
+      "text": "We are bound from time to time during our lives to make Acts of Faith, Hope and Love; otherwise we risk our salvation."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q106",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 106,
+      "section_title": "An Act of Contrition",
+      "question": "What does \"Contrition\" mean?",
+      "text": "\"Contrition\" means a state of grief or deep sorrow for our sins."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q107",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 107,
+      "section_title": "An Act of Contrition",
+      "question": "Say the Act of Contrition.",
+      "text": "O my God! I am heartily sorry for having offended Thee, and I detest all my sins, because I dread the loss of heaven and the pains of hell, but most of all because they offend Thee, my God, who art all-good and deserving of all my love. I firmly resolve, with the help of Thy grace, to confess my sins, to do penance, and to amend my life."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q108",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 108,
+      "section_title": "An Act of Contrition",
+      "question": "Give the substance of an Act of Contrition.",
+      "text": "The substance of an Act of Contrition is: I am sorry for my sins, because they have offended God, and I will never sin again."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q109",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 109,
+      "section_title": "An Act of Contrition",
+      "question": "Why do we find Acts of Hope, Love, and Contrition of different lengths?",
+      "text": "We find Acts of Hope, Love, and Contrition of different lengths, because some explain more fully than others what we hope for, why we love God and why we are sorry for our sins."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q110",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 110,
+      "section_title": "The Blessing before Meals",
+      "question": "Say the Blessing before Meals.",
+      "text": "Bless us, O Lord! and these Thy gifts, which we are about to receive from Thy bounty, through Christ Our Lord. Amen."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q111",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 111,
+      "section_title": "Grace after Meals",
+      "question": "Say the Grace after Meals.",
+      "text": "We give Thee thanks for all Thy benefits, O Almighty God, who livest and reignest for ever; and may the souls of the faithful departed, through the mercy of God, rest in peace. Amen."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q112",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 112,
+      "section_title": "Grace after Meals",
+      "question": "What does \"Grace\" at meals mean?",
+      "text": "\"Grace\" at meals means the thanks we offer God for the food we are about to receive or have just taken."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q113",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 113,
+      "section_title": "Grace after Meals",
+      "question": "Why should we say \"Grace\" at meals.",
+      "text": "We should say \"Grace\" at meals to show our gratitude to God, who has given us all we possess and daily supplies our wants."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q114",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 114,
+      "section_title": "Grace after Meals",
+      "question": "Is it wrong to despise or waste our food?",
+      "text": "It is wrong to despise or waste our food, because we thereby slight the goodness of God, who owes us nothing."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q115",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 115,
+      "section_title": "Grace after Meals",
+      "question": "Is it a sin to neglect \"Grace\" at meals?",
+      "text": "It is not a sin to neglect \"Grace\" at meals, but only a mark of our ingratitude; for if we are to thank God for all His gifts we should do so especially at the time they are given."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q116",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 116,
+      "section_title": "The Manner in Which a Lay Person Is to Baptize in Case of Necessity",
+      "question": "What do you mean here by a \"lay person\"?",
+      "text": "By a \"lay person\" I mean here any one who is not a priest.\n\nAll such persons and those not dedicated to the service of the Altar, taken together, are called the \"laity,\" as all those who have received sacred orders or who are dedicated to the service of the Altar, taken together, are called the \"clergy.\""
+    },
+    {
+      "id": "baltimore-catechism:L0.Q117",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 117,
+      "section_title": "The Manner in Which a Lay Person Is to Baptize in Case of Necessity",
+      "question": "What is meant by \"in case of necessity?\"",
+      "text": "In \"case of necessity\" means here that a person not baptized is in danger of death and there is no priest present to administer the Sacrament."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q118",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 118,
+      "section_title": "The Manner in Which a Lay Person Is to Baptize in Case of Necessity",
+      "question": "How is Baptism given by a \"lay person\"?",
+      "text": "Whoever baptizes must:--\n\nPour common water on the head or face of the person to be baptized, and say while pouring it:\n\n\"I baptize thee, in the name of the Father and of the Son, and of the Holy Ghost.\"\n\nN.B.--Any person of either sex who has, reached the use of reason can baptize in case of necessity."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q119",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 119,
+      "section_title": "The Manner in Which a Lay Person Is to Baptize in Case of Necessity",
+      "question": "What else is to be observed?",
+      "text": "In baptizing: (1) The water must touch the skin and flow; (2) the same person who pours the water must say the words; (3) parents should not baptize their own children, if there be any other person present who knows how to baptize; (4) a man, if he be present and knows how to administer the Sacrament, should baptize in preference to a woman; (5) the person baptizing must have the intention of doing what the Church does; (6) he must not repeat the baptism after giving it once correctly."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q120",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 120,
+      "section_title": "The Manner in Which a Lay Person Is to Baptize in Case of Necessity",
+      "question": "What is this baptism called?",
+      "text": "The baptism given in case of necessity is called private baptism to distinguish it from solemn baptism, which is given in the church with all the ceremonies proper to it."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q121",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 121,
+      "section_title": "The Manner in Which a Lay Person Is to Baptize in Case of Necessity",
+      "question": "What do you mean by either sex?",
+      "text": "\"Either sex\" means man or woman; boy or girl; any person competent to baptize."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q122",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 122,
+      "section_title": "The Manner in Which a Lay Person Is to Baptize in Case of Necessity",
+      "question": "When may we say one \"has reached the use of reason\"?",
+      "text": "We may say one \"has reached the use of reason\" when he knows the difference between good and bad or right and wrong. Persons acquire this knowledge at about the age of seven years."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q123",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 123,
+      "section_title": "Catechism",
+      "question": "What is a Catechism?",
+      "text": "A Catechism is a book in the form of questions and answers treating of any subject, especially of religion."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q124",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 124,
+      "section_title": "Catechism",
+      "question": "Of what subject does our Catechism treat?",
+      "text": "Our Catechism treats of religion; that is, of the truths we must believe and of the things we must do to serve God."
+    },
+    {
+      "id": "baltimore-catechism:L0.Q125",
+      "type": "qa",
+      "lesson": 0,
+      "question_number": 125,
+      "section_title": "Catechism",
+      "question": "Why is it important for us to learn the Catechism?",
+      "text": "It is important for us to learn the Catechism because it teaches us how to serve God: and unless we serve God in this world we can not be saved in the next; therefore, our knowledge of the Catechism affects our whole existence."
+    }
+  ]
+}
