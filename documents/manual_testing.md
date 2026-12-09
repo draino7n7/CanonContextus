@@ -12,14 +12,14 @@ This document lists manual verification checklists for **Canon Contextus** acros
    ```powershell
    python pipeline/verify_corpus.py
    ```
-3. **Expected Result:** Script exits with code `0` and prints `ALL CORPUS VERIFICATION CHECKS PASSED (2 registered work(s)).`, validating `corpus/catalog.json`, `corpus/works/douay-rheims/` (73 books, clean UTF-8 prose, Challoner footnotes, and citation targets), `corpus/works/baltimore-catechism/` (38 section files, 1,423 canonical nodes, clean UTF-8 prose/notes, and resolved `douay-rheims` citations), `corpus/versification/books.json` (73 books: 46 OT + 27 NT), `corpus/versification/vulgate_modern_map.json` (150 Psalms + `book_rules`), the 6 standalone `corpus/links/scripture_cross_references_*.json` files (376,242 verified edges under 50 MB each), and `documents/references.md`.
+3. **Expected Result:** Script exits with code `0` and prints `ALL CORPUS VERIFICATION CHECKS PASSED (3 registered work(s)).`, validating `corpus/catalog.json`, `corpus/works/douay-rheims/` (73 books, clean UTF-8 prose, Challoner footnotes, and citation targets), `corpus/works/baltimore-catechism/` (38 section files, 1,423 canonical nodes, clean UTF-8 prose/notes, and resolved `douay-rheims` citations), `corpus/works/catechism-of-trent/` (5 division files, 42 chapters, 2,143 canonical nodes, 1,751 footnotes, and 1,584 resolved `douay-rheims` citations), `corpus/versification/books.json` (73 books: 46 OT + 27 NT), `corpus/versification/vulgate_modern_map.json` (150 Psalms + `book_rules`), the 6 standalone `corpus/links/scripture_cross_references_*.json` files (376,242 verified edges under 50 MB each), and `documents/references.md`.
 
 ### MT-PIPE-02: Python Unit Test Discovery
 1. From the repository root, run:
    ```powershell
    python -m unittest discover -s pipeline -p "test_*.py" -v
    ```
-2. **Expected Result:** All 44 test cases across `test_verify_corpus.py`, `test_versification.py`, `test_citations.py`, `test_douay_rheims.py`, and `test_baltimore_catechism.py` report `ok` with `0` failures and exit code `0`, confirming that cryptic short work codes are rejected, `external_copyrighted` nodes cannot store `"text"`, public-domain node works validate canonical IDs and citations, `documents/references.md` enforces `https://` URL hygiene, malformed versification/link schemas and broken targets/raw markup are rejected, all 73-book lookups and Vulgate/Modern conversions round-trip accurately, the citation parser handles Roman numerals, carry-overs, sub-verses, English chapter-boundary fallbacks, prose false-positive avoidance (including `"Sir, I..."` dialogue), and CLI entry points, and both `douay-rheims` (plus TSK cross-references) and `baltimore-catechism` pass integrity checks.
+2. **Expected Result:** All 51 test cases across `test_verify_corpus.py`, `test_versification.py`, `test_citations.py`, `test_douay_rheims.py`, `test_baltimore_catechism.py`, and `test_catechism_of_trent.py` report `ok` with `0` failures and exit code `0`, confirming that cryptic short work codes are rejected, `external_copyrighted` nodes cannot store `"text"`, public-domain node works validate canonical IDs and citations, `documents/references.md` enforces `https://` URL hygiene, malformed versification/link schemas and broken targets/raw markup are rejected, all 73-book lookups and Vulgate/Modern conversions round-trip accurately, the citation parser handles Roman numerals, carry-overs, sub-verses, English chapter-boundary fallbacks, prose false-positive avoidance (including `"Sir, I..."` dialogue), and CLI entry points, and `douay-rheims` (plus TSK cross-references), `baltimore-catechism`, and `catechism-of-trent` pass full integrity checks.
 
 ### MT-PIPE-03: Versification CLI Resolution & Dual-Label Checks
 1. From the repository root, run the following CLI commands:
@@ -76,6 +76,22 @@ This document lists manual verification checklists for **Canon Contextus** acros
    - `L23.Q905` reflects pre-1931 midnight Eucharistic fast discipline (`"abstaining from midnight from everything which is taken as food or drink"`) and `L35.Q1338` reflects pre-1931 two-ounce/eight-ounce Lenten fast wording, with zero `{T.N.: ...}` or post-1930 `[In 1966 ...]` artifacts.
    - `L37.Q1397` includes parsed `"citations"` pointing to `"target": "douay-rheims:1Cor.2.9"`.
    - Re-running `ingest_baltimore_catechism.py` with cached sources writes identical deterministic UTF-8 JSON with no unintended diffs.
+
+### MT-PIPE-07: Catechism of the Council of Trent (1923) Corpus, Provenance & Citations
+1. Inspect `corpus/works/catechism-of-trent/manifest.json` and spot-check:
+   - `00_Introductory.json` (`catechism-of-trent:0.1.1`) for clean introductory prose and `chapter_index` structure.
+   - `02_Part-2_The-Sacraments.json` (`catechism-of-trent:2.4.25`) for Sacrament of the Eucharist heading/breadcrumb preservation.
+   - `03_Part-3_The-Commandments.json` (`catechism-of-trent:3.2.1`) for First Commandment footnotes and resolved `douay-rheims` citations (`douay-rheims:Exod.20.2` through `douay-rheims:Exod.20.6` and `douay-rheims:Ps.94.7`).
+   - `04_Part-4_Prayer.json` (`catechism-of-trent:4.10.1`) for the closing Amen chapter coverage.
+2. *(Optional, if local `.cache/` archive `catechismofcounc0000jose_chocr.html.gz` is present or network download is intended)* Run:
+   ```powershell
+   python pipeline/ingest_catechism_of_trent.py --skip-download
+   ```
+   Then run `git status --short` to confirm deterministic serialization produces zero diff on `corpus/`.
+3. **Expected Result:**
+   - `manifest.json` lists `division_count: 5`, `chapter_count: 42`, `node_count: 2143`, `footnote_count: 1751`, `citation_count: 1584`, and `primary_sources` pointing to the 1923 First Edition `catechismofcounc0000jose` scan.
+   - All spot-checked nodes carry `"id"`, `"breadcrumb"`, clean UTF-8 `"text"` without HTML/USFM artifacts, and valid `"citations"` resolved to `douay-rheims:<OSIS>.<Chapter>.<Verse>`.
+   - Re-running `ingest_catechism_of_trent.py` with cached sources writes identical deterministic UTF-8 JSON with no unintended diffs.
 
 ---
 
