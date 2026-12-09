@@ -7,7 +7,7 @@ An open-source Catholic digital library and cross-reference reader linking Sacre
 
 ## Project Highlights
 
-- **100% Plain-Text JSON Source of Truth:** All verified public-domain Catholic texts, footnotes, versification maps, and cross-reference datasets live in human-readable UTF-8 JSON under [`corpus/`](corpus/).
+- **100% Plain-Text JSON Source of Truth:** All verified public-domain Catholic texts, footnotes, versification maps, and cross-reference datasets live in human-readable UTF-8 JSON under [`corpus/`](corpus/). Wave 1 currently includes the complete **1899 Douay-Rheims Catholic Bible** (`douay-rheims`: 73 books, 35,813 verses and prologues, 1,943 Bishop Challoner footnotes, and 508 extracted footnote citations) plus 376,242 public-domain *Treasury of Scripture Knowledge* (`TSK`) cross-reference edges across 6 canonical division files under `corpus/links/`.
 - **Clear, Self-Explanatory Identifiers:** Works use readable names (`douay-rheims`, `catechism-of-trent`, `baltimore-catechism`, `catechism-ccc`) and carry explicit `"work_title"` labels in every JSON file.
 - **Vulgate & Modern Versification Bridge:** Preserves authentic 1899 Douay-Rheims (*Imprimatur*) text and Vulgate numbering while automatically bridging modern citations (such as mapping modern `Psalm 23:1` and `John 6:53` to Douay-Rheims `Psalm 22:1` and `John 6:54`).
 - **Strict Copyright & Provenance Verification:** Every text in `corpus/` has its pre-1931 edition, translator, *Imprimatur*, and primary archival scan verified in [`documents/references.md`](documents/references.md). Modern copyrighted works (such as the 1992 *Catechism of the Catholic Church*) store only factual structural metadata, citation edges, and official `vatican.va` deep links.
@@ -30,7 +30,8 @@ CanonContextus/
 │   ├── catalog.json                 # Master registry of works in the library
 │   ├── versification/               # 73-book canon index and Vulgate/Modern verse mapping
 │   ├── works/                       # Folder per work (manifest.json + logical JSON chunks)
-│   └── links/                       # Standalone cross-reference datasets
+│   │   └── douay-rheims/            # 1899 Douay-Rheims (73 book JSONs + Challoner notes)
+│   └── links/                       # Standalone cross-reference datasets (6 TSK divisions)
 ├── documents/                       # Authoritative specifications and workflow guides
 │   ├── requirements.md              # Data schema, compiler, and reader UI specifications
 │   ├── references.md                # Canonical primary source and Imprimatur ledger
@@ -40,6 +41,7 @@ CanonContextus/
 │   └── reviewing_and_merging_prs.md # PR review, doc sync, and merge protocol
 ├── pipeline/                        # Zero-dependency Python 3 encoders, parsers, & verifiers
 │   ├── citations/                   # Vulgate & Modern Catholic Scripture citation parser package
+│   ├── ingest_douay_rheims.py       # Deterministic 1899 Douay-Rheims & TSK encoder
 │   ├── versification.py             # 73-book catalog & Vulgate-to-Modern citation resolver
 │   ├── verify_corpus.py             # Automated schema, copyright, and provenance verifier
 │   └── test_*.py                    # Python unittest suites
@@ -67,6 +69,11 @@ python -m unittest discover -s pipeline -p "test_*.py" -v
 python pipeline/versification.py "Ps 23:1" --from-scheme modern --to-scheme vulgate
 python -m pipeline.citations "John vi. 54; 1 Cor. xi. 23-29" --scheme vulgate
 python pipeline/citations/parser.py "Cf. Ps 23:1-6; Mal 4:5." --scheme modern --mode extract --dual-label
+```
+
+### Re-Ingest Douay-Rheims & TSK Cross-References (Optional)
+```powershell
+python pipeline/ingest_douay_rheims.py --source-dir .cache --skip-download
 ```
 
 ---
