@@ -213,6 +213,112 @@ class VerifyCorpusTests(unittest.TestCase):
         errors = verify_corpus(root)
         self.assertEqual(len(errors), 2)
 
+    def _copy_real_versification(self, root: Path) -> Path:
+        real_vers = Path(__file__).resolve().parent.parent / "corpus" / "versification"
+        target_vers = root / "corpus" / "versification"
+        target_vers.mkdir(parents=True, exist_ok=True)
+        for name in ("books.json", "vulgate_modern_map.json"):
+            (target_vers / name).write_text(
+                (real_vers / name).read_text(encoding="utf-8"),
+                encoding="utf-8",
+            )
+        return target_vers
+
+    def test_require_versification_rejects_missing_versification_dir(self) -> None:
+        root = self._create_temp_repo()
+        errors = verify_corpus(root, require_versification=True)
+        self.assertTrue(any("Missing versification directory" in err for err in errors))
+
+    def test_rejects_incomplete_books_catalog_and_duplicate_codes(self) -> None:
+        root = self._create_temp_repo()
+        vers_dir = self._copy_real_versification(root)
+        books_path = vers_dir / "books.json"
+        data = json.loads(books_path.read_text(encoding="utf-8"))
+        data["books"].pop()
+        books_path.write_text(json.dumps(data, indent=2), encoding="utf-8")
+
+        errors = verify_corpus(root)
+        self.assertTrue(any("expected exactly 73 books" in err for err in errors))
+
+        # Duplicate OSIS and USFM
+        data = json.loads((Path(__file__).resolve().parent.parent / "corpus" / "versification" / "books.json").read_text(encoding="utf-8"))
+        data["books"][1]["osis"] = "Gen"
+        data["books"][1]["usfm"] = "GEN"
+        books_path.write_text(json.dumps(data, indent=2), encoding="utf-8")
+        errors = verify_corpus(root)
+        self.assertTrue(any("duplicate OSIS ID 'Gen'" in err for err in errors))
+        self.assertTrue(any("duplicate USFM ID 'GEN'" in err for err in errors))
+
+    def test_rejects_malformed_or_overlapping_versification_map(self) -> None:
+        root = self._create_temp_repo()
+        vers_dir = self._copy_real_versification(root)
+        map_path = vers_dir / "vulgate_modern_map.json"
+        data = json.loads(map_path.read_text(encoding="utf-8"))
+        # Introduce overlapping segment in John
+        for rule in data["book_rules"]:
+            if rule["osis"] == "John":
+                rule["segments"].append(
+                    {"v_chapter": 6, "v_start": 53, "v_end": 54, "m_chapter": 6, "m_start": 52, "m_end": 53}
+                )
+        data["psalms"]["entries"].pop()
+        map_path.write_text(json.dumps(data, indent=2), encoding="utf-8")
+
+        errors = verify_corpus(root)
+        self.assertTrue(any("expected 150 Psalm entries" in err for err in errors))
+        self.assertTrue(any("overlapping Vulgate coordinate" in err for err in errors))
+
+    def test_valid_and_malformed_standalone_links(self) -> None:
+        root = self._create_temp_repo()
+        links_dir = root / "corpus" / "links"
+        links_dir.mkdir(parents=True)
+
+        valid_link = {
+            "schema_version": "1.0.0",
+            "title": "Sample Eucharist Citations",
+            "links": [
+                {
+                    "source": "catechism-ccc:1384",
+                    "target": "douay-rheims:John.6.54",
+                    "relationship": "cites",
+                    "external_url": "https://www.vatican.va/archive/ENG0015/__P42.HTM",
+                    "note": "Modern John 6:53 resolves to Douay-Rheims John 6:54",
+                }
+            ],
+        }
+        (links_dir / "sample.json").write_text(json.dumps(valid_link, indent=2), encoding="utf-8")
+        self.assertEqual(verify_corpus(root), [])
+
+        bad_link = {
+            "schema_version": "1.0.0",
+            "title": "Malformed Link Set",
+            "links": [
+                {
+                    "source": "ccc:1384",
+                    "target": "douay-rheims:John.6.54",
+                    "text": "Forbidden prose",
+                    "external_url": "http://insecure.example.com",
+                    "note": "<b>No HTML allowed</b>",
+                }
+            ],
+        }
+        (links_dir / "bad.json").write_text(json.dumps(bad_link, indent=2), encoding="utf-8")
+        errors = verify_corpus(root)
+        self.assertTrue(any("invalid canonical node ID 'ccc:1384'" in err for err in errors))
+        self.assertTrue(any("must not contain prose field 'text'" in err for err in errors))
+        self.assertTrue(any("must start with https://" in err for err in errors))
+        self.assertTrue(any("must not contain raw HTML tags" in err for err in errors))
+
+    def test_rejects_cpdv_prose_markers(self) -> None:
+        root = self._create_temp_repo()
+        vers_dir = self._copy_real_versification(root)
+        books_path = vers_dir / "books.json"
+        data = json.loads(books_path.read_text(encoding="utf-8"))
+        data["title"] = "Catholic Public Domain Version import"
+        books_path.write_text(json.dumps(data, indent=2), encoding="utf-8")
+
+        errors = verify_corpus(root)
+        self.assertTrue(any("Prohibited source marker" in err for err in errors))
+
 
 if __name__ == "__main__":
     unittest.main()
