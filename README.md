@@ -39,6 +39,7 @@ CanonContextus/
 │   ├── resolving_issues.md          # Git worktree workflow and testing standards
 │   └── reviewing_and_merging_prs.md # PR review, doc sync, and merge protocol
 ├── pipeline/                        # Zero-dependency Python 3 encoders, parsers, & verifiers
+│   ├── citations/                   # Vulgate & Modern Catholic Scripture citation parser package
 │   ├── versification.py             # 73-book catalog & Vulgate-to-Modern citation resolver
 │   ├── verify_corpus.py             # Automated schema, copyright, and provenance verifier
 │   └── test_*.py                    # Python unittest suites
@@ -61,9 +62,11 @@ python pipeline/verify_corpus.py
 python -m unittest discover -s pipeline -p "test_*.py" -v
 ```
 
-### Resolve & Convert Scripture Citations (CLI Helper)
+### Resolve & Parse Scripture Citations (CLI Helpers)
 ```powershell
 python pipeline/versification.py "Ps 23:1" --from-scheme modern --to-scheme vulgate
+python -m pipeline.citations "John vi. 54; 1 Cor. xi. 23-29" --scheme vulgate
+python pipeline/citations/parser.py "Cf. Ps 23:1-6; Mal 4:5." --scheme modern --mode extract --dual-label
 ```
 
 ---
