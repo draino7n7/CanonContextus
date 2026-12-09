@@ -3,5 +3,15 @@
   "project": "Canon Contextus",
   "website": "https://canoncontextus.org",
   "license": "The Unlicense (Public Domain)",
-  "works": []
+  "works": [
+    {
+      "work": "douay-rheims",
+      "work_title": "Douay-Rheims Catholic Bible (1899)",
+      "text_status": "public_domain",
+      "language": "en",
+      "versification_scheme": "vulgate",
+      "book_count": 73,
+      "manifest": "works/douay-rheims/manifest.json"
+    }
+  ]
 }

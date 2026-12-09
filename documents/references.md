@@ -14,21 +14,31 @@ This document serves as the authoritative provenance and copyright verification 
 
 ## 2. Registered Corpus Works
 
-*(Currently `0` ingested works at Phase 0 bootstrap. As each work is added to `corpus/catalog.json`, the Issue Resolver MUST move its verified dossier into this section with its exact `work` slug in backticks.)*
+### A. Douay-Rheims Catholic Bible (1899 American Edition)
+- **Work Slug:** `douay-rheims`
+- **Work Title:** `Douay-Rheims Catholic Bible (1899)`
+- **Text Status:** `public_domain`
+- **Print Edition & Translator:** *The Holy Bible, Translated from the Latin Vulgate* (Rheims NT 1582; Douay OT 1609), revised by Bishop Richard Challoner (1749 to 1752), published by John Murphy Company, Baltimore, 1899.
+- **Ecclesiastical Approval (*Imprimatur*):** James Cardinal Gibbons, Archbishop of Baltimore, September 1, 1899.
+- **Primary Digital Sources:**
+  - Canonical 1899 verse prose (73 books, Vulgate versification): [eBible.org Douay-Rheims American 1899 (`engDRA`)](https://ebible.org/find/details.php?id=engDRA) and [USFM Archive](https://ebible.org/Scriptures/engDRA_usfm.zip) (Public Domain).
+  - Bishop Richard Challoner's annotations and the Prologues to Ecclesiasticus and Lamentations: [Project Gutenberg eBook #1581](https://www.gutenberg.org/ebooks/1581) and [Plain-Text Edition](https://www.gutenberg.org/cache/epub/1581/pg1581.txt) (Public Domain).
+
+### B. Standalone Cross-Reference Datasets (`corpus/links/`)
+- **Link Sets:** `corpus/links/scripture_cross_references_01_pentateuch.json` through `corpus/links/scripture_cross_references_06_epistles_apocalypse.json`
+- **Text Status:** `public_domain` (zero prose stored; canonical `douay-rheims:<OSIS>.<Chapter>.<Verse>` edges and range labels only).
+- **Source Compilation:** *The Treasury of Scripture Knowledge* (compiled by John Canne, John Brown, Benjamin Blayney, Thomas Scott, et al., c. 1880; 376,242 cross-reference edges across 66 protocanonical books mapped to 1899 Douay-Rheims Vulgate coordinates via `pipeline/versification.py`).
+- **Primary Digital Sources:**
+  - [CrossWire SWORD Module: Treasury of Scripture Knowledge (`TSK`)](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=TSK) and [Raw Module Archive](https://www.crosswire.org/ftpmirror/pub/sword/packages/rawzip/TSK.zip) (`DistributionLicense=Public Domain`).
+  - [eBible.org King James Version (`eng-kjv2006`)](https://ebible.org/find/details.php?id=eng-kjv2006) and [KJV USFM Archive](https://ebible.org/Scriptures/eng-kjv2006_usfm.zip) (Public Domain slot alignment reference for mapping TSK coordinates into Vulgate numbering).
 
 ---
 
 ## 3. Planned Wave 1 Works (Target Source Dossiers)
 
-### A. Douay-Rheims Catholic Bible (1899 American Edition)
-- **Target Work Slug:** `douay-rheims`
-- **Target Work Title:** `Douay-Rheims Catholic Bible (1899)`
-- **Text Status:** `public_domain`
-- **Print Edition & Translator:** *The Holy Bible, Translated from the Latin Vulgate* (Rheims NT 1582; Douay OT 1609), revised by Bishop Richard Challoner (1749 to 1752), published by John Murphy Company, Baltimore, 1899.
-- **Ecclesiastical Approval (*Imprimatur*):** James Cardinal Gibbons, Archbishop of Baltimore, September 1, 1899.
-- **Primary Digital Source:** [eBible.org Douay-Rheims American 1899](https://ebible.org/find/details.php?id=engDRA) (Public Domain USFM source).
+*(All remaining Wave 1 works queued for ingestion below. `douay-rheims` has been promoted to Section 2 above.)*
 
-### B. Catechism of the Council of Trent (1923 Translation)
+### A. Catechism of the Council of Trent (1923 Translation)
 - **Target Work Slug:** `catechism-of-trent`
 - **Target Work Title:** `Catechism of the Council of Trent (1923)`
 - **Text Status:** `public_domain`
@@ -36,7 +46,7 @@ This document serves as the authoritative provenance and copyright verification 
 - **Ecclesiastical Approval (*Imprimatur*):** Patrick Cardinal Hayes, Archbishop of New York, 1923 (*Nihil Obstat*: Arthur J. Scanlan, S.T.D.).
 - **Primary Archival Verification:** Pre-1931 print scans verified via [Internet Archive](https://archive.org/details/catechismofcounc00cath) and [Wikisource](https://en.wikisource.org/wiki/Main_Page).
 
-### C. Baltimore Catechism No. 3 (1885 Edition)
+### B. Baltimore Catechism No. 3 (1885 Edition)
 - **Target Work Slug:** `baltimore-catechism`
 - **Target Work Title:** `Baltimore Catechism No. 3 (1885)`
 - **Text Status:** `public_domain`
@@ -44,7 +54,7 @@ This document serves as the authoritative provenance and copyright verification 
 - **Ecclesiastical Approval (*Imprimatur*):** James Cardinal Gibbons, Archbishop of Baltimore (April 6, 1885), and Archbishop Michael Augustine Corrigan, New York.
 - **Primary Archival Verification:** Pre-1931 editions verified via [Project Gutenberg](https://www.gutenberg.org/) and [Internet Archive](https://archive.org/).
 
-### D. Catechism of the Catholic Church (1992 Factual Citation Index)
+### C. Catechism of the Catholic Church (1992 Factual Citation Index)
 - **Target Work Slug:** `catechism-ccc`
 - **Target Work Title:** `Catechism of the Catholic Church (1992 Citation Index)`
 - **Text Status:** `external_copyrighted` (zero prose stored in repository; factual paragraph numbers `1` to `2865`, structural headings, citation graph, and official deep links only).
