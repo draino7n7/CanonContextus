@@ -33,6 +33,17 @@
       "chapter_count": 42,
       "node_count": 2143,
       "manifest": "works/catechism-of-trent/manifest.json"
+    },
+    {
+      "work": "catechism-ccc",
+      "work_title": "Catechism of the Catholic Church (1992 Citation Index)",
+      "text_status": "external_copyrighted",
+      "language": "en",
+      "citation_scheme": "modern",
+      "division_count": 5,
+      "paragraph_count": 2865,
+      "node_count": 2865,
+      "manifest": "works/catechism-ccc/manifest.json"
     }
   ]
 }

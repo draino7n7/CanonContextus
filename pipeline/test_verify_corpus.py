@@ -98,7 +98,14 @@ class VerifyCorpusTests(unittest.TestCase):
                             "id": "catechism-ccc:1384",
                             "external_url": "https://www.vatican.va/archive/ENG0015/__P42.HTM",
                             "text": "Forbidden copyrighted text",
-                        }
+                            "notes": ["Forbidden note"],
+                            "citations": [{"target": "catechism-ccc:9999"}],
+                        },
+                        {
+                            "id": "catechism-ccc:1384",
+                            "external_url": "https://www.vatican.va/archive/ENG0015/__P42.HTM",
+                            "quote": "",
+                        },
                     ],
                 },
                 indent=2,
@@ -111,7 +118,11 @@ class VerifyCorpusTests(unittest.TestCase):
         )
 
         errors = verify_corpus(root)
-        self.assertTrue(any("Copyright guardrail violation" in err for err in errors))
+        self.assertTrue(any("Copyright guardrail violation" in err and "'text'" in err for err in errors))
+        self.assertTrue(any("Copyright guardrail violation" in err and "'notes'" in err for err in errors))
+        self.assertTrue(any("Copyright guardrail violation" in err and "'quote'" in err for err in errors))
+        self.assertTrue(any("duplicate canonical node ID" in err for err in errors))
+        self.assertTrue(any("catechism-ccc:9999" in err and "does not exist" in err for err in errors))
 
     def test_valid_public_domain_and_external_works_pass(self) -> None:
         root = self._create_temp_repo()

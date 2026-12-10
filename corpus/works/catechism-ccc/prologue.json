@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "work": "catechism-ccc",
+  "work_title": "Catechism of the Catholic Church (1992 Citation Index)",
+  "text_status": "external_copyrighted",
+  "part": 0,
+  "part_title": "Prologue",
+  "paragraph_range": [
+    1,
+    25
+  ],
+  "node_count": 25,
+  "nodes": [
+    {
+      "id": "catechism-ccc:1",
+      "paragraph": 1,
+      "label": "CCC 1",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "I. The life of man - to know and love God",
+      "breadcrumb": "Prologue > I. The life of man - to know and love God",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P2.HTM",
+      "citations": [
+        {
+          "raw": "Jn 17:3",
+          "label": "John 17:3",
+          "scheme": "modern",
+          "osis": "John",
+          "chapter": 17,
+          "verse": 3,
+          "target": "douay-rheims:John.17.3",
+          "targets": [
+            "douay-rheims:John.17.3"
+          ]
+        },
+        {
+          "raw": "1 Tim 2:3-4",
+          "label": "1 Timothy 2:3-4",
+          "scheme": "modern",
+          "osis": "1Tim",
+          "chapter": 2,
+          "verse": 3,
+          "verse_end": 4,
+          "target": "douay-rheims:1Tim.2.3",
+          "targets": [
+            "douay-rheims:1Tim.2.3",
+            "douay-rheims:1Tim.2.4"
+          ]
+        },
+        {
+          "raw": "Acts 4:12",
+          "label": "Acts of the Apostles 4:12",
+          "scheme": "modern",
+          "osis": "Acts",
+          "chapter": 4,
+          "verse": 12,
+          "target": "douay-rheims:Acts.4.12",
+          "targets": [
+            "douay-rheims:Acts.4.12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catechism-ccc:2",
+      "paragraph": 2,
+      "label": "CCC 2",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "I. The life of man - to know and love God",
+      "breadcrumb": "Prologue > I. The life of man - to know and love God",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P2.HTM",
+      "citations": [
+        {
+          "raw": "Mt 28:19-20",
+          "label": "Matthew 28:19-20",
+          "scheme": "modern",
+          "osis": "Matt",
+          "chapter": 28,
+          "verse": 19,
+          "verse_end": 20,
+          "target": "douay-rheims:Matt.28.19",
+          "targets": [
+            "douay-rheims:Matt.28.19",
+            "douay-rheims:Matt.28.20"
+          ]
+        },
+        {
+          "raw": "Mk 16:20",
+          "label": "Mark 16:20",
+          "scheme": "modern",
+          "osis": "Mark",
+          "chapter": 16,
+          "verse": 20,
+          "target": "douay-rheims:Mark.16.20",
+          "targets": [
+            "douay-rheims:Mark.16.20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catechism-ccc:3",
+      "paragraph": 3,
+      "label": "CCC 3",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "I. The life of man - to know and love God",
+      "breadcrumb": "Prologue > I. The life of man - to know and love God",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P2.HTM",
+      "citations": [
+        {
+          "raw": "Acts 2:42",
+          "label": "Acts of the Apostles 2:42",
+          "scheme": "modern",
+          "osis": "Acts",
+          "chapter": 2,
+          "verse": 42,
+          "target": "douay-rheims:Acts.2.42",
+          "targets": [
+            "douay-rheims:Acts.2.42"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catechism-ccc:4",
+      "paragraph": 4,
+      "label": "CCC 4",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "II. Handing on the Faith: Catechesis",
+      "breadcrumb": "Prologue > II. Handing on the Faith: Catechesis",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P3.HTM"
+    },
+    {
+      "id": "catechism-ccc:5",
+      "paragraph": 5,
+      "label": "CCC 5",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "II. Handing on the Faith: Catechesis",
+      "breadcrumb": "Prologue > II. Handing on the Faith: Catechesis",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P3.HTM"
+    },
+    {
+      "id": "catechism-ccc:6",
+      "paragraph": 6,
+      "label": "CCC 6",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "II. Handing on the Faith: Catechesis",
+      "breadcrumb": "Prologue > II. Handing on the Faith: Catechesis",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P3.HTM"
+    },
+    {
+      "id": "catechism-ccc:7",
+      "paragraph": 7,
+      "label": "CCC 7",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "II. Handing on the Faith: Catechesis",
+      "breadcrumb": "Prologue > II. Handing on the Faith: Catechesis",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P3.HTM"
+    },
+    {
+      "id": "catechism-ccc:8",
+      "paragraph": 8,
+      "label": "CCC 8",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "II. Handing on the Faith: Catechesis",
+      "breadcrumb": "Prologue > II. Handing on the Faith: Catechesis",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P3.HTM"
+    },
+    {
+      "id": "catechism-ccc:9",
+      "paragraph": 9,
+      "label": "CCC 9",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "II. Handing on the Faith: Catechesis",
+      "breadcrumb": "Prologue > II. Handing on the Faith: Catechesis",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P3.HTM"
+    },
+    {
+      "id": "catechism-ccc:10",
+      "paragraph": 10,
+      "label": "CCC 10",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "II. Handing on the Faith: Catechesis",
+      "breadcrumb": "Prologue > II. Handing on the Faith: Catechesis",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P3.HTM"
+    },
+    {
+      "id": "catechism-ccc:11",
+      "paragraph": 11,
+      "label": "CCC 11",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "III. The Aim and Intended Readership of the Catechism",
+      "breadcrumb": "Prologue > III. The Aim and Intended Readership of the Catechism",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P4.HTM"
+    },
+    {
+      "id": "catechism-ccc:12",
+      "paragraph": 12,
+      "label": "CCC 12",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "III. The Aim and Intended Readership of the Catechism",
+      "breadcrumb": "Prologue > III. The Aim and Intended Readership of the Catechism",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P4.HTM"
+    },
+    {
+      "id": "catechism-ccc:13",
+      "paragraph": 13,
+      "label": "CCC 13",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "IV. Structure of this Catechism",
+      "breadcrumb": "Prologue > IV. Structure of this Catechism",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P5.HTM"
+    },
+    {
+      "id": "catechism-ccc:14",
+      "paragraph": 14,
+      "label": "CCC 14",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "IV. Structure of this Catechism",
+      "breadcrumb": "Prologue > IV. Structure of this Catechism",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P5.HTM",
+      "citations": [
+        {
+          "raw": "Mt 10:32",
+          "label": "Matthew 10:32",
+          "scheme": "modern",
+          "osis": "Matt",
+          "chapter": 10,
+          "verse": 32,
+          "target": "douay-rheims:Matt.10.32",
+          "targets": [
+            "douay-rheims:Matt.10.32"
+          ]
+        },
+        {
+          "raw": "Rom 10:9",
+          "label": "Romans 10:9",
+          "scheme": "modern",
+          "osis": "Rom",
+          "chapter": 10,
+          "verse": 9,
+          "target": "douay-rheims:Rom.10.9",
+          "targets": [
+            "douay-rheims:Rom.10.9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catechism-ccc:15",
+      "paragraph": 15,
+      "label": "CCC 15",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "IV. Structure of this Catechism",
+      "breadcrumb": "Prologue > IV. Structure of this Catechism",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P5.HTM"
+    },
+    {
+      "id": "catechism-ccc:16",
+      "paragraph": 16,
+      "label": "CCC 16",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "IV. Structure of this Catechism",
+      "breadcrumb": "Prologue > IV. Structure of this Catechism",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P5.HTM"
+    },
+    {
+      "id": "catechism-ccc:17",
+      "paragraph": 17,
+      "label": "CCC 17",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "IV. Structure of this Catechism",
+      "breadcrumb": "Prologue > IV. Structure of this Catechism",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P5.HTM"
+    },
+    {
+      "id": "catechism-ccc:18",
+      "paragraph": 18,
+      "label": "CCC 18",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "V. Practical Directions for Using this Catechism",
+      "breadcrumb": "Prologue > V. Practical Directions for Using this Catechism",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P6.HTM"
+    },
+    {
+      "id": "catechism-ccc:19",
+      "paragraph": 19,
+      "label": "CCC 19",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "V. Practical Directions for Using this Catechism",
+      "breadcrumb": "Prologue > V. Practical Directions for Using this Catechism",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P6.HTM"
+    },
+    {
+      "id": "catechism-ccc:20",
+      "paragraph": 20,
+      "label": "CCC 20",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "V. Practical Directions for Using this Catechism",
+      "breadcrumb": "Prologue > V. Practical Directions for Using this Catechism",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P6.HTM"
+    },
+    {
+      "id": "catechism-ccc:21",
+      "paragraph": 21,
+      "label": "CCC 21",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "V. Practical Directions for Using this Catechism",
+      "breadcrumb": "Prologue > V. Practical Directions for Using this Catechism",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P6.HTM"
+    },
+    {
+      "id": "catechism-ccc:22",
+      "paragraph": 22,
+      "label": "CCC 22",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "V. Practical Directions for Using this Catechism",
+      "breadcrumb": "Prologue > V. Practical Directions for Using this Catechism",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P6.HTM"
+    },
+    {
+      "id": "catechism-ccc:23",
+      "paragraph": 23,
+      "label": "CCC 23",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "VI. Necessary Adaptations",
+      "breadcrumb": "Prologue > VI. Necessary Adaptations",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P7.HTM"
+    },
+    {
+      "id": "catechism-ccc:24",
+      "paragraph": 24,
+      "label": "CCC 24",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "VI. Necessary Adaptations",
+      "breadcrumb": "Prologue > VI. Necessary Adaptations",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P7.HTM",
+      "citations": [
+        {
+          "raw": "I Cor 9:22",
+          "label": "1 Corinthians 9:22",
+          "scheme": "modern",
+          "osis": "1Cor",
+          "chapter": 9,
+          "verse": 22,
+          "target": "douay-rheims:1Cor.9.22",
+          "targets": [
+            "douay-rheims:1Cor.9.22"
+          ]
+        },
+        {
+          "raw": "I Pt 2:2",
+          "label": "1 Peter 2:2",
+          "scheme": "modern",
+          "osis": "1Pet",
+          "chapter": 2,
+          "verse": 2,
+          "target": "douay-rheims:1Pet.2.2",
+          "targets": [
+            "douay-rheims:1Pet.2.2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catechism-ccc:25",
+      "paragraph": 25,
+      "label": "CCC 25",
+      "part": 0,
+      "part_title": "Prologue",
+      "subsection_title": "VI. Necessary Adaptations",
+      "breadcrumb": "Prologue > VI. Necessary Adaptations",
+      "external_url": "https://www.vatican.va/archive/ENG0015/__P7.HTM",
+      "citations": [
+        {
+          "raw": "1 Cor 13:8",
+          "label": "1 Corinthians 13:8",
+          "scheme": "modern",
+          "osis": "1Cor",
+          "chapter": 13,
+          "verse": 8,
+          "target": "douay-rheims:1Cor.13.8",
+          "targets": [
+            "douay-rheims:1Cor.13.8"
+          ]
+        }
+      ]
+    }
+  ]
+}
