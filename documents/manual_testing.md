@@ -19,7 +19,7 @@ This document lists manual verification checklists for **Canon Contextus** acros
    ```powershell
    python -m unittest discover -s pipeline -p "test_*.py" -v
    ```
-2. **Expected Result:** All 58 test cases across `test_verify_corpus.py`, `test_versification.py`, `test_citations.py`, `test_douay_rheims.py`, `test_baltimore_catechism.py`, `test_catechism_of_trent.py`, and `test_catechism_ccc.py` report `ok` with `0` failures and exit code `0`, confirming that cryptic short work codes are rejected, `external_copyrighted` nodes cannot store prose keys (`text`, `body`, `footnotes`, `notes`, `question`, `answer`, `prose`, `quote`, `content`) or duplicate IDs, public-domain node works validate canonical IDs and citations, `documents/references.md` enforces `https://` URL hygiene, malformed versification/link schemas and broken targets/raw markup are rejected, all 73-book lookups and Vulgate/Modern conversions round-trip accurately (including `Exod 40` and `Zech 1-2`), the citation parser handles Roman numerals, carry-overs, sub-verses, Arabic comma lists, `ff.`/`f.` markers, English chapter-boundary fallbacks, prose false-positive avoidance (including `"Sir, I..."` dialogue), and CLI entry points, and all 4 works (`douay-rheims` plus TSK cross-references, `baltimore-catechism`, `catechism-of-trent`, and `catechism-ccc`) pass full integrity checks.
+2. **Expected Result:** All 66 test cases across `test_verify_corpus.py`, `test_versification.py`, `test_citations.py`, `test_douay_rheims.py`, `test_baltimore_catechism.py`, `test_catechism_of_trent.py`, `test_catechism_ccc.py`, and `test_build_index.py` report `ok` with `0` failures and exit code `0`, confirming that cryptic short work codes are rejected, `external_copyrighted` nodes cannot store prose keys (`text`, `body`, `footnotes`, `notes`, `question`, `answer`, `prose`, `quote`, `content`) or duplicate IDs, public-domain node works validate canonical IDs and citations, `documents/references.md` enforces `https://` URL hygiene, malformed versification/link schemas and broken targets/raw markup are rejected, all 73-book lookups and Vulgate/Modern conversions round-trip accurately (including `Exod 40` and `Zech 1-2`), the citation parser handles Roman numerals, carry-overs, sub-verses, Arabic comma lists, `ff.`/`f.` markers, English chapter-boundary fallbacks, prose false-positive avoidance (including `"Sir, I..."` dialogue), CLI entry points work as specified, all 4 works (`douay-rheims` plus TSK cross-references, `baltimore-catechism`, `catechism-of-trent`, and `catechism-ccc`) pass full integrity checks, and the static index compiler (`pipeline/build_index.py`) produces deterministic, copyright-compliant chunks, routes, versification bundles, search records, Pagefind HTML, and bidirectional backlinks across all 4 works.
 
 ### MT-PIPE-03: Versification CLI Resolution & Dual-Label Checks
 1. From the repository root, run the following CLI commands:
@@ -112,6 +112,29 @@ This document lists manual verification checklists for **Canon Contextus** acros
    - `catechism-ccc:1384` resolves `Jn 6:53` to `douay-rheims:John.6.54` and cross-references `catechism-ccc:2835` while linking out to `https://www.vatican.va/archive/ENG0015/__P42.HTM`.
    - Zero nodes or division headers contain prose keys (`text`, `body`, `footnotes`, `notes`, `question`, `answer`, `prose`, `quote`, `content`), and `git ls-files` returns zero tracked HTML files.
    - Re-running `ingest_catechism_ccc.py` with cached sources writes identical deterministic UTF-8 JSON with no unintended diffs.
+
+### MT-PIPE-09: Static Reader Chunk & Bidirectional Backlink Compiler (`pipeline/build_index.py`)
+1. From the repository root, run:
+   ```powershell
+   python pipeline/build_index.py --search-records
+   ```
+   *(Optionally pass `--output-dir <temp_dir>` to inspect output outside the workspace, or `--pagefind-dir <temp_pagefind_dir>` to inspect public-domain HTML exports.)*
+2. Verify Git ignore and source immutability:
+   ```powershell
+   git status --short
+   git check-ignore -v web/public/data/catalog.json
+   ```
+3. Spot-check the compiled files under `web/public/data/`:
+   - `catalog.json` (`stats` and `works`).
+   - `chunks/douay-rheims/Ps.22.json` and `chunks/douay-rheims/1Sam.16.json`.
+   - `links/douay-rheims/John.6.json` (`backlinks["douay-rheims:John.6.54"]`).
+   - `chunks/catechism-ccc/1382-1401.json` (containing `catechism-ccc:1384`) and `search_records.json`.
+4. **Expected Result:**
+   - Compiler exits with code `0` and reports `4 work(s), 1785 chunk(s), 43580 node(s), 390612 outgoing edge(s), 390612 reverse backlink(s)`.
+   - `git status --short` shows zero modifications to `corpus/` and zero untracked files under `web/public/data/`, while `git check-ignore` confirms `web/public/data/` is ignored by `.gitignore`.
+   - `chunks/douay-rheims/Ps.22.json` carries `"dual_label": "Psalm 22 (Modern Ps 23)"`, and `chunks/douay-rheims/1Sam.16.json` carries `"dual_label": "1 Kings 16 (Modern 1 Samuel 16)"`.
+   - `links/douay-rheims/John.6.json` backlinks on `douay-rheims:John.6.54` include `catechism-of-trent:2.4.97` (with a `snippet`), `catechism-ccc:1384` (with `https://www.vatican.va/archive/ENG0015/__P42.HTM` and zero prose fields), and `douay-rheims:Matt.5.18` (from TSK).
+   - All `368` compiled chunks under `chunks/catechism-ccc/` contain zero prose keys (`text`, `body`, `footnotes`, `notes`, `question`, `answer`, `prose`, `quote`, `content`, `snippet`, `preview`), and `search_records.json` contains `39,379` `public_domain` records with zero `catechism-ccc` entries.
 
 ---
 

@@ -42,15 +42,16 @@ CanonContextus/
 │   ├── creating_issues.md           # Issue creation standards and gh CLI patterns
 │   ├── resolving_issues.md          # Git worktree workflow and testing standards
 │   └── reviewing_and_merging_prs.md # PR review, doc sync, and merge protocol
-├── pipeline/                        # Zero-dependency Python 3 encoders, parsers, & verifiers
+├── pipeline/                        # Zero-dependency Python 3 encoders, parsers, & compilers
 │   ├── citations/                   # Vulgate & Modern Catholic Scripture citation parser package
+│   ├── build_index.py               # Deterministic static chunk, route, & backlink compiler
 │   ├── ingest_baltimore_catechism.py # Deterministic 1885 Baltimore Catechism No. 3 encoder
 │   ├── ingest_catechism_ccc.py      # Deterministic 1992 CCC zero-prose citation index builder
 │   ├── ingest_catechism_of_trent.py # Deterministic 1923 Catechism of the Council of Trent encoder
 │   ├── ingest_douay_rheims.py       # Deterministic 1899 Douay-Rheims & TSK encoder
 │   ├── versification.py             # 73-book catalog & Vulgate-to-Modern citation resolver
 │   ├── verify_corpus.py             # Automated schema, copyright, and provenance verifier
-│   └── test_*.py                    # Python unittest suites
+│   └── test_*.py                    # Python unittest suites (66 unit & Wave 1 integration tests)
 └── web/                             # Static TypeScript horizontal card-deck reader (Phase 3)
 ```
 
@@ -69,6 +70,16 @@ python pipeline/verify_corpus.py
 ```powershell
 python -m unittest discover -s pipeline -p "test_*.py" -v
 ```
+
+### Build Static Reader Index & Search Exports
+Compiles all 4 Wave 1 works, 73-book dual-versification metadata, O(1) routing maps, `1,785` granular reader chunks, `43,580` addressable nodes, and `390,612` deduplicated outgoing citations and reverse backlinks into gitignored `web/public/data/` without modifying `corpus/`:
+```powershell
+python pipeline/build_index.py
+```
+Optional flags:
+- `--output-dir <path>`: Write compiled bundles to a custom directory instead of `web/public/data/`.
+- `--search-records`: Emit `search_records.json` strictly for `public_domain` works (`39,379` records).
+- `--pagefind-dir <path>`: Emit semantic Pagefind-ready HTML pages strictly for `public_domain` works.
 
 ### Resolve & Parse Scripture Citations (CLI Helpers)
 ```powershell
