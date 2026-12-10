@@ -138,6 +138,56 @@ This document lists manual verification checklists for **Canon Contextus** acros
 
 ---
 
-## Suite 2: Web Reader UI (Populated in Phase 3)
+## Suite 2: Web Reader UI
 
-*(Manual test cases for horizontal card-deck opening/collapsing, URL hash sharing, dual Vulgate/Modern citation jumping, and Pagefind search will be added here as `web/` issues are resolved and merged.)*
+### MT-WEB-01: Static Data Compilation, Typecheck, Unit Tests & Production Build
+1. From the repository root (`C:\Projects\CanonContextus`), install web dependencies (if not already installed) and compile the static reader index:
+   ```powershell
+   npm --prefix web install
+   npm --prefix web run build:data
+   ```
+2. Run the Vitest suite and TypeScript + Vite production build:
+   ```powershell
+   npm --prefix web test
+   npm --prefix web run build
+   ```
+3. **Expected Result:**
+   - `build:data` writes compiled JSON bundles under gitignored `web/public/data/` (`4 work(s), 1785 chunk(s), 43580 node(s), 390612 outgoing edge(s), 390612 reverse backlink(s)`).
+   - `npm --prefix web test` passes all 3 test files (`hashRouter.test.ts`, `dataClient.test.ts`, `App.test.tsx`, 20 tests) with 0 failures.
+   - `npm --prefix web run build` (`tsc -b && vite build`) completes with 0 errors and emits static assets under gitignored `web/dist/`.
+   - `git status --short` shows zero tracked changes under `web/node_modules/`, `web/public/data/`, or `web/dist/`.
+
+### MT-WEB-02: Empty-Hash Welcome Shelf, Corpus Statistics & Starter Study Chains
+1. Start the local reader against compiled `web/public/data/` (`npm --prefix web run dev` or `npm --prefix web run preview`) and open the served root URL (e.g., `http://localhost:4173/` or `http://localhost:5173/`) with an empty URL hash.
+2. Inspect the Welcome Shelf statistics, Curated Starter Study Chains, and Wave 1 Library Works cards.
+3. **Expected Result:**
+   - Header displays `Canon Contextus`, `Browse Library`, `Copy Study Link`, and `Dark Theme` toggle.
+   - Live corpus statistics display `4` Catalog Works, `1,785` Reader Chunks, `43,580` Addressable Nodes, and `390,612` Verified Cross-References.
+   - All 4 Wave 1 works (`Douay-Rheims Catholic Bible (1899)`, `Baltimore Catechism No. 3 (1885)`, `Catechism of the Council of Trent (1923)`, and `Catechism of the Catholic Church (1992 Citation Index)`) appear with `Public Domain` or `External Citation Index` badges, `Start Reading` / `Browse TOC` buttons, and an external `Vatican.va Index` link (`https://www.vatican.va/archive/ENG0015/_INDEX.HTM`) on `catechism-ccc`.
+   - Zero console errors and zero failed network requests appear in browser DevTools.
+
+### MT-WEB-03: Library Header TOC Navigation Drawer & Filtering Across Wave 1 Works
+1. Click `Browse Library` in the header to open the `Table of Contents` drawer.
+2. In the `Douay-Rheims Catholic Bible (1899)` tab, type `Sirach` in the filter input, expand `Ecclesiasticus (Modern: Sirach)`, and click `Prologue`.
+3. Re-open `Browse Library`, switch through `Baltimore Catechism No. 3 (1885)`, `Catechism of the Council of Trent (1923)`, and `Catechism of the Catholic Church (1992 Citation Index)`, filter for a section (e.g., `Eucharist`), and click `+ Add` on `The Sacrament of the Eucharist` in Trent.
+4. **Expected Result:**
+   - Clicking `Prologue` under Ecclesiasticus closes the drawer, navigates to `#douay-rheims:Sir.P.1`, and displays the prologue verse text cleanly.
+   - Switching tabs loads `data/toc/<work>.json` on demand without errors, displays the `External Citation Index` notice in the CCC tab, and clicking `+ Add` appends `catechism-of-trent:2.4.25` to the active study chain (`#douay-rheims:Sir.P.1|catechism-of-trent:2.4.25`).
+   - Pressing `Escape` or clicking the backdrop closes the drawer cleanly.
+
+### MT-WEB-04: URL Hash Study-Chain Deep Linking, Chunk Stepping & `REQ-ARCH-03` External Notice
+1. Navigate directly to `#douay-rheims:John.6.54|catechism-of-trent:2.4.25|catechism-ccc:1384`.
+2. Inspect all 3 rendered cards, then click `Prev` on the `douay-rheims` card, click an inline Scripture citation chip on a card, and use the browser Back button.
+3. **Expected Result:**
+   - Three cards render side by side on desktop (and stack cleanly without horizontal page overflow on mobile `390x844`):
+     - `Douay-Rheims Catholic Bible (1899)` focused on `douay-rheims:John.6.54` with dual label `John 6:54 (Modern Jn 6:53)`.
+     - `Catechism of the Council of Trent (1923)` focused on `catechism-of-trent:2.4.25`.
+     - `Catechism of the Catholic Church (1992 Citation Index)` focused on `catechism-ccc:1384` displaying the `External Citation Index (REQ-ARCH-03)` notice, breadcrumb, citation chips, and `Read CCC 1384 on Vatican.va` (`https://www.vatican.va/archive/ENG0015/__P42.HTM`), with zero copyrighted prose.
+   - Clicking `Prev` steps to `John.5` and updates the URL hash; clicking an inline citation chip opens the cited target in the next card slot; browser Back restores the prior study-chain hash via `hashchange` / `popstate`.
+
+### MT-WEB-05: Warm Parchment Light / Dark Theme Persistence & Copy Study Link
+1. Click `Dark Theme` in the header, reload the page, and then click `Parchment Theme`.
+2. With a study chain open, click `Copy Study Link` and paste the clipboard value into a text field or new browser tab.
+3. **Expected Result:**
+   - Switching themes updates `document.documentElement.dataset.theme` (`dark` / `light`) with high-contrast legible typography and persists across page reloads via `localStorage` (`canon-contextus-theme`).
+   - `Copy Study Link` displays `Copied Link` confirmation feedback and copies the full canonical URL including the active `#<work>:<local_id>|...` hash.
