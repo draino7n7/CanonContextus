@@ -1,6 +1,7 @@
 # Canon Contextus
 
-[![Verify Canon Contextus Corpus](https://github.com/draino7n7/CanonContextus/actions/workflows/verify.yml/badge.svg)](https://github.com/draino7n7/CanonContextus/actions/workflows/verify.yml)
+[![Verify Canon Contextus Corpus & Web Reader](https://github.com/draino7n7/CanonContextus/actions/workflows/verify.yml/badge.svg)](https://github.com/draino7n7/CanonContextus/actions/workflows/verify.yml)
+[![Deploy Canon Contextus to GitHub Pages](https://github.com/draino7n7/CanonContextus/actions/workflows/deploy.yml/badge.svg)](https://github.com/draino7n7/CanonContextus/actions/workflows/deploy.yml)
 [![License: Public Domain](https://img.shields.io/badge/License-Public_Domain-brightgreen.svg)](LICENSE)
 
 An open-source Catholic digital library and cross-reference reader linking Sacred Scripture, Catechisms, Councils, and the Church Fathers for parish Bible studies and theological research at **[canoncontextus.org](https://canoncontextus.org)**.
@@ -51,7 +52,8 @@ CanonContextus/
 │   ├── ingest_douay_rheims.py       # Deterministic 1899 Douay-Rheims & TSK encoder
 │   ├── versification.py             # 73-book catalog & Vulgate-to-Modern citation resolver
 │   ├── verify_corpus.py             # Automated schema, copyright, and provenance verifier
-│   └── test_*.py                    # Python unittest suites (66 unit & Wave 1 integration tests)
+│   ├── verify_dist.py               # Production web/dist artifact and REQ-ARCH-03 hygiene verifier
+│   └── test_*.py                    # Python unittest suites (72 unit & Wave 1 integration tests)
 └── web/                             # React + Vite + TypeScript horizontal card-deck reader & renderers
 ```
 
@@ -88,12 +90,20 @@ npm --prefix web install
 npm --prefix web run build:search
 npm --prefix web test
 npm --prefix web run build
+python pipeline/verify_dist.py --dist-dir web/dist --pagefind-dir web/.pagefind-src
 npm --prefix web run dev
 ```
 - `npm --prefix web run build:data`: Compiles static chunks, routes, TOCs, and versification JSON from `corpus/` into `web/public/data/`.
-- `npm --prefix web run build:search`: Compiles `web/public/data/` and public-domain Pagefind HTML into `.pagefind-src/` and builds the static Pagefind search index into `web/public/pagefind/` (`1,417` public-domain pages, zero `catechism-ccc` prose).
+- `npm --prefix web run build:search`: Compiles `web/public/data/` and public-domain Pagefind HTML into `web/.pagefind-src/` and builds the static Pagefind search index into `web/public/pagefind/` (`1,417` public-domain pages, zero `catechism-ccc` prose).
 - `npm --prefix web test`: Runs the `49` Vitest unit and component tests across `9` test files (`hashRouter`, `dataClient`, `citationJump`, `pagefindClient`, `App` shell, `CardDeck` + collapsible spines, `JumpSearchBar`, Wave 1 work renderers, and lazy `LinkDrawer`).
 - `npm --prefix web run build`: Runs strict TypeScript typechecking (`tsc -b`) and builds the production static bundle into `web/dist/` (`npm --prefix web run preview` serves the built bundle locally).
+- `python pipeline/verify_dist.py --dist-dir web/dist --pagefind-dir web/.pagefind-src`: Verifies `CNAME`, `.nojekyll`, `favicon.svg`, canonical/OG tags in `index.html`, compiled `data/` & `pagefind/` bundles, zero `.pagefind-src` leakage, and strict `REQ-ARCH-03` copyright separation across `web/dist/`.
+
+### GitHub Pages Deployment & CI Overview
+- **Live Site:** [`https://canoncontextus.org`](https://canoncontextus.org) (configured via `web/public/CNAME`, `web/public/.nojekyll`, canonical/Open Graph tags in `web/index.html`, and root Vite `base: "/"`).
+- **Repository GitHub Pages Setup:** Under repository **Settings -> Pages**, configure Build and deployment Source to **GitHub Actions**, Custom domain to `canoncontextus.org`, and **Enforce HTTPS** enabled.
+- **CI Verification (`.github/workflows/verify.yml`):** Runs on every pull request and push to `main`, executing all `72` Python unit tests, `pipeline/verify_corpus.py`, `npm --prefix web ci`, `npm --prefix web run build:search`, `npm --prefix web test` (`49` Vitest tests), `npm --prefix web run build`, and `pipeline/verify_dist.py`.
+- **Automated Deployment (`.github/workflows/deploy.yml`):** Runs on pushes to `main` and `workflow_dispatch`, executing the full corpus verification, static index/Pagefind build, Vitest suite, Vite production build, and `pipeline/verify_dist.py` hygiene gate before publishing `web/dist` via `actions/configure-pages@v5`, `actions/upload-pages-artifact@v3`, and `actions/deploy-pages@v4`.
 
 ### Resolve & Parse Scripture Citations (CLI Helpers)
 ```powershell

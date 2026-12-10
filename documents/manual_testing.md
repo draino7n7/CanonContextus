@@ -19,7 +19,7 @@ This document lists manual verification checklists for **Canon Contextus** acros
    ```powershell
    python -m unittest discover -s pipeline -p "test_*.py" -v
    ```
-2. **Expected Result:** All 66 test cases across `test_verify_corpus.py`, `test_versification.py`, `test_citations.py`, `test_douay_rheims.py`, `test_baltimore_catechism.py`, `test_catechism_of_trent.py`, `test_catechism_ccc.py`, and `test_build_index.py` report `ok` with `0` failures and exit code `0`, confirming that cryptic short work codes are rejected, `external_copyrighted` nodes cannot store prose keys (`text`, `body`, `footnotes`, `notes`, `question`, `answer`, `prose`, `quote`, `content`) or duplicate IDs, public-domain node works validate canonical IDs and citations, `documents/references.md` enforces `https://` URL hygiene, malformed versification/link schemas and broken targets/raw markup are rejected, all 73-book lookups and Vulgate/Modern conversions round-trip accurately (including `Exod 40` and `Zech 1-2`), the citation parser handles Roman numerals, carry-overs, sub-verses, Arabic comma lists, `ff.`/`f.` markers, English chapter-boundary fallbacks, prose false-positive avoidance (including `"Sir, I..."` dialogue), CLI entry points work as specified, all 4 works (`douay-rheims` plus TSK cross-references, `baltimore-catechism`, `catechism-of-trent`, and `catechism-ccc`) pass full integrity checks, and the static index compiler (`pipeline/build_index.py`) produces deterministic, copyright-compliant chunks, routes, versification bundles, search records, Pagefind HTML, and bidirectional backlinks across all 4 works.
+2. **Expected Result:** All 72 test cases across `test_verify_corpus.py`, `test_versification.py`, `test_citations.py`, `test_douay_rheims.py`, `test_baltimore_catechism.py`, `test_catechism_of_trent.py`, `test_catechism_ccc.py`, `test_build_index.py`, and `test_verify_dist.py` report `ok` with `0` failures and exit code `0`, confirming that cryptic short work codes are rejected, `external_copyrighted` nodes cannot store prose keys (`text`, `body`, `footnotes`, `notes`, `question`, `answer`, `prose`, `quote`, `content`) or duplicate IDs, public-domain node works validate canonical IDs and citations, `documents/references.md` enforces `https://` URL hygiene, malformed versification/link schemas and broken targets/raw markup are rejected, all 73-book lookups and Vulgate/Modern conversions round-trip accurately (including `Exod 40` and `Zech 1-2`), the citation parser handles Roman numerals, carry-overs, sub-verses, Arabic comma lists, `ff.`/`f.` markers, English chapter-boundary fallbacks, prose false-positive avoidance (including `"Sir, I..."` dialogue), CLI entry points work as specified, all 4 works (`douay-rheims` plus TSK cross-references, `baltimore-catechism`, `catechism-of-trent`, and `catechism-ccc`) pass full integrity checks, the static index compiler (`pipeline/build_index.py`) produces deterministic, copyright-compliant chunks, routes, versification bundles, search records, Pagefind HTML, and bidirectional backlinks across all 4 works, and `pipeline/verify_dist.py` plus `.github/workflows/deploy.yml` and `.github/workflows/verify.yml` enforce `REQ-ARCH-03` hygiene, custom-domain assets, and Git SHA-256 compatibility.
 
 ### MT-PIPE-03: Versification CLI Resolution & Dual-Label Checks
 1. From the repository root, run the following CLI commands:
@@ -136,6 +136,17 @@ This document lists manual verification checklists for **Canon Contextus** acros
    - `links/douay-rheims/John.6.json` backlinks on `douay-rheims:John.6.54` include `catechism-of-trent:2.4.97` (with a `snippet`), `catechism-ccc:1384` (with `https://www.vatican.va/archive/ENG0015/__P42.HTM` and zero prose fields), and `douay-rheims:Matt.5.18` (from TSK).
    - All `368` compiled chunks under `chunks/catechism-ccc/` contain zero prose keys (`text`, `body`, `footnotes`, `notes`, `question`, `answer`, `prose`, `quote`, `content`, `snippet`, `preview`), and `search_records.json` contains `39,379` `public_domain` records with zero `catechism-ccc` entries.
 
+### MT-PIPE-10: Production Dist Artifact & Copyright Hygiene Verifier (`pipeline/verify_dist.py`)
+1. Ensure `npm --prefix web run build:search` and `npm --prefix web run build` have been run from the repository root (`C:\Projects\CanonContextus`).
+2. Run:
+   ```powershell
+   python pipeline/verify_dist.py --dist-dir web/dist --pagefind-dir web/.pagefind-src
+   ```
+3. **Expected Result:**
+   - Script exits with code `0` and prints `ALL DIST & COPYRIGHT HYGIENE CHECKS PASSED`.
+   - `web/dist/CNAME` (`canoncontextus.org`, UTF-8 without BOM), `web/dist/.nojekyll`, `web/dist/favicon.svg`, `web/dist/index.html` (`<link rel="canonical" href="https://canoncontextus.org/" />` and `og:url`), compiled `web/dist/data/` manifests (`catalog.json`, `toc.json`, `routes.json`, `versification.json`), and `web/dist/pagefind/pagefind.js` plus `pagefind-entry.json` are all verified present and non-corrupted.
+   - Zero `.pagefind-src` files appear under `web/dist/`, and zero `catechism-ccc` prose keys or HTML files appear anywhere in `web/dist/` or `web/.pagefind-src/`.
+
 ---
 
 ## Suite 2: Web Reader UI
@@ -234,3 +245,17 @@ This document lists manual verification checklists for **Canon Contextus** acros
    - Searching `bread of life` loads `/pagefind/pagefind.js` dynamically at runtime (visible in browser DevTools Network tab; zero Pagefind index shards bundled into `dist/assets/*.js`), returning results across `douay-rheims`, `baltimore-catechism`, and `catechism-of-trent` with `<mark>` highlighted excerpts, work badges, and zero `catechism-ccc` prose hits (`REQ-ARCH-03`).
    - Switching work filter pills narrows full-text results immediately to the selected public-domain work; clicking a hit or `+ Card` navigates directly to its `<work>:<local_id>` node in the card deck with zero console or network errors.
    - When `web/public/pagefind/pagefind.js` is missing in local `vite dev`, the dropdown shows a clear non-crashing notice recommending `npm run build:search` while Scripture and Catechism citation jumping (`John vi. 54`, `CCC 1384`) remains 100% operational.
+
+### MT-WEB-10: Production Bundle Preview & Post-Deploy GitHub Pages Verification (`https://canoncontextus.org/`)
+1. **Local Production Bundle Check:** After running `npm --prefix web run build:search`, `npm --prefix web run build`, and `python pipeline/verify_dist.py --dist-dir web/dist --pagefind-dir web/.pagefind-src`, start the local preview server:
+   ```powershell
+   npm --prefix web run preview
+   ```
+   Test across both desktop (`1440x900`) and mobile (`390x844`) viewports:
+   - Open `http://localhost:4173/#douay-rheims:John.6.54|catechism-of-trent:2.4.25|catechism-ccc:1384`.
+   - Run citation jump queries (`Ps 23:1`, `John vi. 54`, `CCC 1384`) and a live Pagefind full-text query (`bread of life`).
+2. **Post-Deploy GitHub Pages Smoke Check:** After merging to `main`, verify `.github/workflows/deploy.yml` succeeds on GitHub Actions (`gh run list --workflow deploy.yml --limit 3`) and inspect `https://canoncontextus.org/` in a browser:
+   - Confirm HTTPS serves cleanly without certificate errors, `https://canoncontextus.org/CNAME` resolves to `canoncontextus.org`, and view-source confirms `<link rel="canonical" href="https://canoncontextus.org/" />` and Open Graph tags.
+   - Open `https://canoncontextus.org/#douay-rheims:John.6.54|catechism-of-trent:2.4.25|catechism-ccc:1384`, verify all 3 cards render (`CatechismCccRenderer` with zero copyrighted prose and `https://` Vatican.va deep links), test dual jump bar queries (`Ps 23:1`, `CCC 1384`), and run a live Pagefind query (`bread of life`).
+3. **Expected Result:**
+   - Both local `vite preview` and live `https://canoncontextus.org/` load all chunks, `LinkDrawer` backlink bundles, and Pagefind search shards with zero console errors and zero failed network requests.
