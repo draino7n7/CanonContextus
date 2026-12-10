@@ -82,16 +82,43 @@ def _check_external_copyright_nodes(
     file_label: str,
     errors: List[str],
     pending_citation_checks: Optional[List[Tuple[str, str]]] = None,
+    slug: Optional[str] = None,
+    work_nodes: Optional[Set[str]] = None,
 ) -> None:
     """Verify that external_copyrighted nodes never bundle prose text or footnotes."""
-    forbidden_fields = ("text", "body", "footnotes", "notes", "question")
+    forbidden_fields = (
+        "text",
+        "body",
+        "footnotes",
+        "notes",
+        "question",
+        "answer",
+        "prose",
+        "quote",
+        "content",
+    )
     for idx, node in enumerate(nodes):
         if not isinstance(node, dict):
             errors.append(f"{file_label}[{idx}]: node entry must be an object")
             continue
-        node_id = node.get("id", f"index-{idx}")
+        raw_id = node.get("id")
+        node_id = raw_id if isinstance(raw_id, str) else f"index-{idx}"
+        if slug is not None:
+            if not isinstance(raw_id, str):
+                errors.append(f"{file_label} ({node_id}): missing string 'id'")
+            else:
+                id_match = CANONICAL_NODE_ID_RE.match(raw_id)
+                if not id_match or id_match.group(1) != slug:
+                    errors.append(
+                        f"{file_label} ({node_id}): invalid canonical node ID {raw_id!r} for work '{slug}'"
+                    )
+                elif work_nodes is not None:
+                    if raw_id in work_nodes:
+                        errors.append(f"{file_label} ({node_id}): duplicate canonical node ID {raw_id!r}")
+                    else:
+                        work_nodes.add(raw_id)
         for field in forbidden_fields:
-            if field in node and node[field]:
+            if field in node:
                 errors.append(
                     f"Copyright guardrail violation in {file_label} ({node_id}): "
                     f"external_copyrighted node must not contain '{field}'"
@@ -351,21 +378,25 @@ def validate_work(
         if text_status == "external_copyrighted":
             if payload.get("text_status") != "external_copyrighted":
                 errors.append(f"{file_label}: must declare 'text_status': 'external_copyrighted'")
-            if "chapters" in payload:
-                errors.append(f"{file_label}: external_copyrighted work cannot contain full-text 'chapters'")
+            for forbidden_top in ("chapters", "text", "body", "footnotes", "notes"):
+                if forbidden_top in payload:
+                    errors.append(
+                        f"{file_label}: external_copyrighted work cannot contain '{forbidden_top}'"
+                    )
             nodes = payload.get("nodes", [])
-            if not isinstance(nodes, list):
-                errors.append(f"{file_label}: 'nodes' must be a list")
+            if not isinstance(nodes, list) or not nodes:
+                errors.append(f"{file_label}: 'nodes' must be a non-empty list")
             else:
                 checks = pending_citation_checks if pending_citation_checks is not None else []
+                bucket = known_nodes.setdefault(slug, set()) if known_nodes is not None else set()
                 _check_external_copyright_nodes(
-                    nodes, file_label, errors, pending_citation_checks=checks
+                    nodes,
+                    file_label,
+                    errors,
+                    pending_citation_checks=checks,
+                    slug=slug,
+                    work_nodes=bucket,
                 )
-                if known_nodes is not None:
-                    bucket = known_nodes.setdefault(slug, set())
-                    for node in nodes:
-                        if isinstance(node, dict) and isinstance(node.get("id"), str):
-                            bucket.add(node["id"])
         elif text_status == "public_domain":
             bucket = known_nodes.setdefault(slug, set()) if known_nodes is not None else set()
             checks = pending_citation_checks if pending_citation_checks is not None else []

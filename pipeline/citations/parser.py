@@ -83,7 +83,10 @@ _CANONICAL_ID_RE = re.compile(
 )
 _DASH_CLASS = r"[-\u2013\u2014]"
 _RANGE_CONN_RE = re.compile(r"\s*(?:[-\u2013\u2014]|\bto\b)\s*", re.IGNORECASE)
-_FOLLOWING_RE = re.compile(r"\s*(?:ff\.?|sqq\.?|sq\.?)(?![A-Za-z])", re.IGNORECASE)
+_FOLLOWING_RE = re.compile(
+    r"(?:\s*(?:ff\.?|sqq?\.?)|\s+f\.?)(?![A-Za-z])",
+    re.IGNORECASE,
+)
 _QUALIFIER_RE = re.compile(
     r"(?:cf\.?|cfr\.?|confer|see\s+also|see|vide|comp\.?|compare|also|viz\.?|e\.g\.)(?![A-Za-z])",
     re.IGNORECASE,
@@ -94,7 +97,10 @@ _VERSE_KW_RE = re.compile(r"(?:vers\.?|ver\.?|vv\.?|v\.)(?![A-Za-z])", re.IGNORE
 _PROL_RE = re.compile(
     r"(?:[Pp][Rr][Oo][Ll][Oo][Gg][Uu][Ee]|[Pp][Rr][Oo][Ll]\.?|P(?=\s*[:.,]|\s+\d|$)|p(?=\s*:))"
 )
-_VERSE_TOKEN_RE = re.compile(r"(\d+)([a-f])?(?![A-Za-z0-9])", re.IGNORECASE)
+_VERSE_TOKEN_RE = re.compile(
+    r"(\d+)(?:([a-f])(?![A-Za-z0-9]))?(?![0-9]|(?!(?:ff\.?|sqq?\.?)(?![A-Za-z]))[A-Za-z])",
+    re.IGNORECASE,
+)
 _SUBVERSE_END_RE = re.compile(r"([a-f])(?![A-Za-z0-9])", re.IGNORECASE)
 _ESTH_ADD_CH_RE = re.compile(r"([A-Fa-f])(?=\s*[:.,]|\s+\d)")
 
@@ -954,8 +960,10 @@ class CitationParser:
         if cur >= len(text):
             return None
 
-        # Must have explicit chapter-verse separator or verse keyword before verse_end
-        sep_match = re.match(r"\s*(?::|\.|,)\s*", text[cur:])
+        # Must have explicit chapter-verse separator or verse keyword before verse_end.
+        # For Arabic numerals, commas delimit verse lists (e.g., "11:17-18, 24"), not ch:v.
+        sep_pat = r"\s*(?::|\.)\s*" if ch_style == "arabic" else r"\s*(?::|\.|,)\s*"
+        sep_match = re.match(sep_pat, text[cur:])
         kw_match = re.match(r"\s+(?:vers\.?|ver\.?|vv\.?|v\.)\s*", text[cur:], re.IGNORECASE)
         if kw_match:
             cur += kw_match.end()

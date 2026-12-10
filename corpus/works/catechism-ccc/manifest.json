@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "work": "catechism-ccc",
+  "work_title": "Catechism of the Catholic Church (1992 Citation Index)",
+  "text_status": "external_copyrighted",
+  "language": "en",
+  "citation_scheme": "modern",
+  "official_external_url": "https://www.vatican.va/archive/ENG0015/_INDEX.HTM",
+  "primary_sources": [
+    "https://www.vatican.va/archive/ENG0015/_INDEX.HTM",
+    "https://www.scborromeo.org/ccc/ccc_toc2.htm"
+  ],
+  "division_count": 5,
+  "paragraph_count": 2865,
+  "node_count": 2865,
+  "citation_count": 7435,
+  "scripture_citation_count": 4277,
+  "internal_cross_reference_count": 3158,
+  "files": [
+    "prologue.json",
+    "part-1.json",
+    "part-2.json",
+    "part-3.json",
+    "part-4.json"
+  ]
+}

@@ -7,7 +7,7 @@ An open-source Catholic digital library and cross-reference reader linking Sacre
 
 ## Project Highlights
 
-- **100% Plain-Text JSON Source of Truth:** All verified public-domain Catholic texts, footnotes, versification maps, and cross-reference datasets live in human-readable UTF-8 JSON under [`corpus/`](corpus/). Wave 1 currently includes the complete **1899 Douay-Rheims Catholic Bible** (`douay-rheims`: 73 books, 35,813 verses and prologues, 1,943 Bishop Challoner footnotes, and 508 extracted footnote citations), the **1885 Baltimore Catechism No. 3** (`baltimore-catechism`: 38 section files covering 11 preliminary prayers, 37 lessons, 1,400 Q&As including 421 Third Plenary Council questions, 642 Kinkead 1891 explanation paragraphs, and 90 resolved `douay-rheims` Scripture citations), the **1923 Catechism of the Council of Trent** (`catechism-of-trent`: 5 division files covering Introductory and Parts I to IV across 42 chapters, 2,143 paragraph nodes, 1,751 translator/patristic footnotes, and 1,584 resolved `douay-rheims` Scripture citations), plus 376,242 public-domain *Treasury of Scripture Knowledge* (`TSK`) cross-reference edges across 6 canonical division files under `corpus/links/`.
+- **100% Plain-Text JSON Source of Truth:** All verified public-domain Catholic texts, footnotes, versification maps, and cross-reference datasets live in human-readable UTF-8 JSON under [`corpus/`](corpus/). Wave 1 includes all 4 planned foundational works: the complete **1899 Douay-Rheims Catholic Bible** (`douay-rheims`: 73 books, 35,813 verses and prologues, 1,943 Bishop Challoner footnotes, and 508 extracted footnote citations), the **1885 Baltimore Catechism No. 3** (`baltimore-catechism`: 38 section files covering 11 preliminary prayers, 37 lessons, 1,400 Q&As including 421 Third Plenary Council questions, 642 Kinkead 1891 explanation paragraphs, and 90 resolved `douay-rheims` Scripture citations), the **1923 Catechism of the Council of Trent** (`catechism-of-trent`: 5 division files covering Introductory and Parts I to IV across 42 chapters, 2,143 paragraph nodes, 1,751 translator/patristic footnotes, and 1,584 resolved `douay-rheims` Scripture citations), and the **1992 Catechism of the Catholic Church Citation Index** (`catechism-ccc`: zero-prose `external_copyrighted` factual index covering all 2,865 paragraphs across 5 division files, official `vatican.va` deep links, 4,277 resolved `douay-rheims` Scripture citations, and 3,158 internal `catechism-ccc` cross-references), plus 376,242 public-domain *Treasury of Scripture Knowledge* (`TSK`) cross-reference edges across 6 canonical division files under `corpus/links/`.
 - **Clear, Self-Explanatory Identifiers:** Works use readable names (`douay-rheims`, `catechism-of-trent`, `baltimore-catechism`, `catechism-ccc`) and carry explicit `"work_title"` labels in every JSON file.
 - **Vulgate & Modern Versification Bridge:** Preserves authentic 1899 Douay-Rheims (*Imprimatur*) text and Vulgate numbering while automatically bridging modern citations (such as mapping modern `Psalm 23:1` and `John 6:53` to Douay-Rheims `Psalm 22:1` and `John 6:54`).
 - **Strict Copyright & Provenance Verification:** Every text in `corpus/` has its pre-1931 edition, translator, *Imprimatur*, and primary archival scan verified in [`documents/references.md`](documents/references.md). Modern copyrighted works (such as the 1992 *Catechism of the Catholic Church*) store only factual structural metadata, citation edges, and official `vatican.va` deep links.
@@ -31,6 +31,7 @@ CanonContextus/
 │   ├── versification/               # 73-book canon index and Vulgate/Modern verse mapping
 │   ├── works/                       # Folder per work (manifest.json + logical JSON chunks)
 │   │   ├── baltimore-catechism/     # 1885 Baltimore Catechism No. 3 (38 section JSONs + Kinkead notes)
+│   │   ├── catechism-ccc/           # 1992 Catechism (CCC) zero-prose factual index (5 division JSONs)
 │   │   ├── catechism-of-trent/      # 1923 Catechism of the Council of Trent (5 division JSONs)
 │   │   └── douay-rheims/            # 1899 Douay-Rheims (73 book JSONs + Challoner notes)
 │   └── links/                       # Standalone cross-reference datasets (6 TSK divisions)
@@ -44,6 +45,7 @@ CanonContextus/
 ├── pipeline/                        # Zero-dependency Python 3 encoders, parsers, & verifiers
 │   ├── citations/                   # Vulgate & Modern Catholic Scripture citation parser package
 │   ├── ingest_baltimore_catechism.py # Deterministic 1885 Baltimore Catechism No. 3 encoder
+│   ├── ingest_catechism_ccc.py      # Deterministic 1992 CCC zero-prose citation index builder
 │   ├── ingest_catechism_of_trent.py # Deterministic 1923 Catechism of the Council of Trent encoder
 │   ├── ingest_douay_rheims.py       # Deterministic 1899 Douay-Rheims & TSK encoder
 │   ├── versification.py             # 73-book catalog & Vulgate-to-Modern citation resolver
@@ -80,6 +82,7 @@ python pipeline/citations/parser.py "Cf. Ps 23:1-6; Mal 4:5." --scheme modern --
 python pipeline/ingest_douay_rheims.py --source-dir .cache --skip-download
 python pipeline/ingest_baltimore_catechism.py --source-dir .cache --skip-download
 python pipeline/ingest_catechism_of_trent.py --source-dir .cache --skip-download
+python pipeline/ingest_catechism_ccc.py --source-dir .cache/catechism-ccc --skip-download
 ```
 
 ---

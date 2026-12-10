@@ -350,6 +350,28 @@ class CitationParserTests(unittest.TestCase):
             ],
         )
 
+        # Comma-separated Arabic ranges and trailing ff./f. tokens must not be misparsed
+        ccc_ranges = self.parser.parse_citations(
+            "Cf. Rom 11:17-18, 24; Mt 5:23-24, 44-45; Lk 15:11-32, 18:13; Mk 7:33ff.; Gen 15:2 f.",
+            scheme="modern",
+        )
+        self.assertEqual(
+            [c.target for c in ccc_ranges],
+            [
+                "douay-rheims:Rom.11.17",
+                "douay-rheims:Rom.11.24",
+                "douay-rheims:Matt.5.23",
+                "douay-rheims:Matt.5.44",
+                "douay-rheims:Luke.15.11",
+                "douay-rheims:Luke.18.13",
+                "douay-rheims:Mark.7.33",
+                "douay-rheims:Gen.15.2",
+            ],
+        )
+        self.assertEqual(ccc_ranges[2].targets, ("douay-rheims:Matt.5.23", "douay-rheims:Matt.5.24"))
+        self.assertTrue(ccc_ranges[-2].following)
+        self.assertTrue(ccc_ranges[-1].following)
+
         # False-positive traps in English and theological prose
         traps = (
             "Pope John XXIII, King James I, and St. John Chrysostom (Hom. 46) commented "

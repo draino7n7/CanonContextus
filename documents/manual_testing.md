@@ -12,14 +12,14 @@ This document lists manual verification checklists for **Canon Contextus** acros
    ```powershell
    python pipeline/verify_corpus.py
    ```
-3. **Expected Result:** Script exits with code `0` and prints `ALL CORPUS VERIFICATION CHECKS PASSED (3 registered work(s)).`, validating `corpus/catalog.json`, `corpus/works/douay-rheims/` (73 books, clean UTF-8 prose, Challoner footnotes, and citation targets), `corpus/works/baltimore-catechism/` (38 section files, 1,423 canonical nodes, clean UTF-8 prose/notes, and resolved `douay-rheims` citations), `corpus/works/catechism-of-trent/` (5 division files, 42 chapters, 2,143 canonical nodes, 1,751 footnotes, and 1,584 resolved `douay-rheims` citations), `corpus/versification/books.json` (73 books: 46 OT + 27 NT), `corpus/versification/vulgate_modern_map.json` (150 Psalms + `book_rules`), the 6 standalone `corpus/links/scripture_cross_references_*.json` files (376,242 verified edges under 50 MB each), and `documents/references.md`.
+3. **Expected Result:** Script exits with code `0` and prints `ALL CORPUS VERIFICATION CHECKS PASSED (4 registered work(s)).`, validating `corpus/catalog.json`, `corpus/works/douay-rheims/` (73 books, clean UTF-8 prose, Challoner footnotes, and citation targets), `corpus/works/baltimore-catechism/` (38 section files, 1,423 canonical nodes, clean UTF-8 prose/notes, and resolved `douay-rheims` citations), `corpus/works/catechism-of-trent/` (5 division files, 42 chapters, 2,143 canonical nodes, 1,751 footnotes, and 1,584 resolved `douay-rheims` citations), `corpus/works/catechism-ccc/` (5 division files, 2,865 factual nodes with zero prose fields, official `vatican.va` deep links, and 7,435 resolved Scripture/CCC citations), `corpus/versification/books.json` (73 books: 46 OT + 27 NT), `corpus/versification/vulgate_modern_map.json` (150 Psalms + `book_rules`), the 6 standalone `corpus/links/scripture_cross_references_*.json` files (376,242 verified edges under 50 MB each), and `documents/references.md`.
 
 ### MT-PIPE-02: Python Unit Test Discovery
 1. From the repository root, run:
    ```powershell
    python -m unittest discover -s pipeline -p "test_*.py" -v
    ```
-2. **Expected Result:** All 51 test cases across `test_verify_corpus.py`, `test_versification.py`, `test_citations.py`, `test_douay_rheims.py`, `test_baltimore_catechism.py`, and `test_catechism_of_trent.py` report `ok` with `0` failures and exit code `0`, confirming that cryptic short work codes are rejected, `external_copyrighted` nodes cannot store `"text"`, public-domain node works validate canonical IDs and citations, `documents/references.md` enforces `https://` URL hygiene, malformed versification/link schemas and broken targets/raw markup are rejected, all 73-book lookups and Vulgate/Modern conversions round-trip accurately, the citation parser handles Roman numerals, carry-overs, sub-verses, English chapter-boundary fallbacks, prose false-positive avoidance (including `"Sir, I..."` dialogue), and CLI entry points, and `douay-rheims` (plus TSK cross-references), `baltimore-catechism`, and `catechism-of-trent` pass full integrity checks.
+2. **Expected Result:** All 58 test cases across `test_verify_corpus.py`, `test_versification.py`, `test_citations.py`, `test_douay_rheims.py`, `test_baltimore_catechism.py`, `test_catechism_of_trent.py`, and `test_catechism_ccc.py` report `ok` with `0` failures and exit code `0`, confirming that cryptic short work codes are rejected, `external_copyrighted` nodes cannot store prose keys (`text`, `body`, `footnotes`, `notes`, `question`, `answer`, `prose`, `quote`, `content`) or duplicate IDs, public-domain node works validate canonical IDs and citations, `documents/references.md` enforces `https://` URL hygiene, malformed versification/link schemas and broken targets/raw markup are rejected, all 73-book lookups and Vulgate/Modern conversions round-trip accurately (including `Exod 40` and `Zech 1-2`), the citation parser handles Roman numerals, carry-overs, sub-verses, Arabic comma lists, `ff.`/`f.` markers, English chapter-boundary fallbacks, prose false-positive avoidance (including `"Sir, I..."` dialogue), and CLI entry points, and all 4 works (`douay-rheims` plus TSK cross-references, `baltimore-catechism`, `catechism-of-trent`, and `catechism-ccc`) pass full integrity checks.
 
 ### MT-PIPE-03: Versification CLI Resolution & Dual-Label Checks
 1. From the repository root, run the following CLI commands:
@@ -92,6 +92,26 @@ This document lists manual verification checklists for **Canon Contextus** acros
    - `manifest.json` lists `division_count: 5`, `chapter_count: 42`, `node_count: 2143`, `footnote_count: 1751`, `citation_count: 1584`, and `primary_sources` pointing to the 1923 First Edition `catechismofcounc0000jose` scan.
    - All spot-checked nodes carry `"id"`, `"breadcrumb"`, clean UTF-8 `"text"` without HTML/USFM artifacts, and valid `"citations"` resolved to `douay-rheims:<OSIS>.<Chapter>.<Verse>`.
    - Re-running `ingest_catechism_of_trent.py` with cached sources writes identical deterministic UTF-8 JSON with no unintended diffs.
+
+### MT-PIPE-08: 1992 Catechism (CCC) Factual Structure, Copyright Guardrail & Citation Index
+1. Inspect `corpus/works/catechism-ccc/manifest.json` and spot-check:
+   - `prologue.json` (`catechism-ccc:1`) for factual TOC breadcrumb, `"external_url"`, and resolved Scripture citations (`douay-rheims:John.17.3`, `douay-rheims:1Tim.2.3`, `douay-rheims:Acts.4.12`).
+   - `part-2.json` (`catechism-ccc:1384`) for `douay-rheims:John.6.54`, `catechism-ccc:2835`, and `"external_url": "https://www.vatican.va/archive/ENG0015/__P42.HTM"`.
+   - `part-4.json` (`catechism-ccc:2865`) for complete sequential paragraph coverage through paragraph `2865` (`https://www.vatican.va/archive/ENG0015/__PAE.HTM`).
+2. Confirm zero copyrighted prose or cached HTML files exist in Git:
+   ```powershell
+   git ls-files "*.htm" "*.html" "*.htm.gz" "*.html.gz"
+   ```
+3. *(Optional, if local `.cache/catechism-ccc/` HTML cache is present or network download is intended)* Run:
+   ```powershell
+   python pipeline/ingest_catechism_ccc.py --source-dir .cache/catechism-ccc --skip-download
+   ```
+   Then run `git status --short` to confirm deterministic serialization produces zero diff on `corpus/`.
+4. **Expected Result:**
+   - `manifest.json` lists `"text_status": "external_copyrighted"`, `division_count: 5`, `paragraph_count: 2865`, `node_count: 2865`, `citation_count: 7435`, `scripture_citation_count: 4277`, and `internal_cross_reference_count: 3158`.
+   - `catechism-ccc:1384` resolves `Jn 6:53` to `douay-rheims:John.6.54` and cross-references `catechism-ccc:2835` while linking out to `https://www.vatican.va/archive/ENG0015/__P42.HTM`.
+   - Zero nodes or division headers contain prose keys (`text`, `body`, `footnotes`, `notes`, `question`, `answer`, `prose`, `quote`, `content`), and `git ls-files` returns zero tracked HTML files.
+   - Re-running `ingest_catechism_ccc.py` with cached sources writes identical deterministic UTF-8 JSON with no unintended diffs.
 
 ---
 

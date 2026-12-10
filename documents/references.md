@@ -54,14 +54,17 @@ This document serves as the authoritative provenance and copyright verification 
   - [CrossWire SWORD Module: Treasury of Scripture Knowledge (`TSK`)](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=TSK) and [Raw Module Archive](https://www.crosswire.org/ftpmirror/pub/sword/packages/rawzip/TSK.zip) (`DistributionLicense=Public Domain`).
   - [eBible.org King James Version (`eng-kjv2006`)](https://ebible.org/find/details.php?id=eng-kjv2006) and [KJV USFM Archive](https://ebible.org/Scriptures/eng-kjv2006_usfm.zip) (Public Domain slot alignment reference for mapping TSK coordinates into Vulgate numbering).
 
+### E. Catechism of the Catholic Church (1992 Factual Citation Index)
+- **Work Slug:** `catechism-ccc`
+- **Work Title:** `Catechism of the Catholic Church (1992 Citation Index)`
+- **Files:** `corpus/works/catechism-ccc/manifest.json`, `prologue.json`, `part-1.json` through `part-4.json`
+- **Text Status:** `external_copyrighted` (zero copyrighted prose, quotes, or footnote prose stored in Git; stores only uncopyrightable factual metadata: paragraph IDs `catechism-ccc:1` through `catechism-ccc:2865`, TOC structural hierarchy breadcrumbs, resolved Scripture and internal CCC citation links, and official `https://` deep links).
+- **Primary Digital Sources & External Destination:**
+  - [Holy See Archive: Catechism of the Catholic Church](https://www.vatican.va/archive/ENG0015/_INDEX.HTM) (`__P1.HTM` through `__PAE.HTM`, official external `vatican.va` reading target for every node and factual structural/citation index extraction).
+  - [St. Charles Borromeo Catholic Church: CCC Second Edition Table of Contents & Marginal Cross-Reference Index](https://www.scborromeo.org/ccc/ccc_toc2.htm) (posted with permission of *Amministrazione del Patrimonio della Sede Apostolica*, case no. 130389; consulted strictly in external cache to extract uncopyrightable numeric `catechism-ccc:<N>` marginal cross-reference edges from `cr/<N>.htm` with zero HTML or prose committed to Git).
+
 ---
 
 ## 3. Planned Wave 1 Works (Target Source Dossiers)
 
-*(Remaining Wave 1 work queued for ingestion below. `douay-rheims`, `baltimore-catechism`, and `catechism-of-trent` have been promoted to Section 2 above.)*
-
-### A. Catechism of the Catholic Church (1992 Factual Citation Index)
-- **Target Work Slug:** `catechism-ccc`
-- **Target Work Title:** `Catechism of the Catholic Church (1992 Citation Index)`
-- **Text Status:** `external_copyrighted` (zero prose stored in repository; factual paragraph numbers `1` to `2865`, structural headings, citation graph, and official deep links only).
-- **Official External Destination:** [Holy See Archive: Catechism of the Catholic Church](https://www.vatican.va/archive/ENG0015/_INDEX.HTM).
+*(All Wave 1 works, `douay-rheims`, `baltimore-catechism`, `catechism-of-trent`, and `catechism-ccc`, have been verified and promoted to Section 2 above.)*
