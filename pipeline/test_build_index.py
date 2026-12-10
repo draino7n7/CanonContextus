@@ -615,7 +615,13 @@ class TestBuildIndexUnit(unittest.TestCase):
             {"douay-rheims", "baltimore-catechism", "catechism-of-trent"},
         )
         self.assertFalse((pagefind_out / "catechism-ccc").exists())
-        self.assertTrue((pagefind_out / "douay-rheims" / "John.6.html").exists())
+        j6_html_path = pagefind_out / "douay-rheims" / "John.6.html"
+        self.assertTrue(j6_html_path.exists())
+        j6_html = j6_html_path.read_text(encoding="utf-8")
+        self.assertIn('data-pagefind-filter="work:douay-rheims"', j6_html)
+        self.assertIn('data-pagefind-meta="work:douay-rheims"', j6_html)
+        self.assertIn('data-pagefind-meta="chunk:John.6"', j6_html)
+        self.assertIn('<h2 id="douay-rheims:John.6.54">', j6_html)
 
     def test_deterministic_byte_identical_rebuilds_and_stale_cleanup(self) -> None:
         root = self._make_temp_repo()

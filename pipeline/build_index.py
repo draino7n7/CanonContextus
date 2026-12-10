@@ -1153,8 +1153,8 @@ def _export_pagefind_html(
                 nid_esc = html.escape(nid)
                 text_esc = html.escape(rec.search_text)
                 articles.append(
-                    f'<article id="{nid_esc}" data-node-id="{nid_esc}">'
-                    f'<h2><a href="/#{nid_esc}">{label_esc}</a></h2>'
+                    f'<article data-node-id="{nid_esc}">'
+                    f'<h2 id="{nid_esc}"><a href="/#{nid_esc}">{label_esc}</a></h2>'
                     f"<p>{text_esc}</p>"
                     "</article>"
                 )
@@ -1171,7 +1171,8 @@ def _export_pagefind_html(
                 "</head>\n"
                 "<body>\n"
                 f'<main data-pagefind-body data-pagefind-filter="work:{work_esc}" '
-                f'data-pagefind-meta="work:{work_esc},chunk:{chunk_esc}">\n'
+                f'data-pagefind-meta="work:{work_esc}">\n'
+                f'<span data-pagefind-meta="chunk:{chunk_esc}" hidden></span>\n'
                 f"<h1>{html.escape(spec.search_title)}</h1>\n"
                 f"<p>{breadcrumb_esc}</p>\n"
                 + "\n".join(articles)

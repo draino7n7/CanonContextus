@@ -4,6 +4,7 @@ import { CardDeck } from "./components/CardDeck";
 import { TocDrawer } from "./components/TocDrawer";
 import { WelcomeShelf } from "./components/WelcomeShelf";
 import { dataClient, type StaticDataClient } from "./data/client";
+import type { PagefindClient } from "./lib/pagefindClient";
 import {
   applyThemeToDocument,
   getInitialTheme,
@@ -15,9 +16,10 @@ import type { CatalogData } from "./types/corpus";
 
 export interface AppProps {
   client?: StaticDataClient;
+  searchClient?: PagefindClient;
 }
 
-export function App({ client = dataClient }: AppProps) {
+export function App({ client = dataClient, searchClient }: AppProps) {
   const studyChain = useStudyChain();
   const [theme, setTheme] = useState<ThemeMode>(() => getInitialTheme());
   const [catalog, setCatalog] = useState<CatalogData | null>(null);
@@ -69,7 +71,7 @@ export function App({ client = dataClient }: AppProps) {
     setTocOpen(true);
   };
 
-  const handleSelectTocNode = (nodeId: string, mode: "open" | "append") => {
+  const handleSelectNode = (nodeId: string, mode: "open" | "append") => {
     if (mode === "append" && studyChain.chain.length > 0) {
       studyChain.appendNode(nodeId);
       return;
@@ -84,6 +86,9 @@ export function App({ client = dataClient }: AppProps) {
         shareUrl={studyChain.shareUrl}
         theme={theme}
         tocOpen={tocOpen}
+        client={client}
+        searchClient={searchClient}
+        onSelectJumpNode={handleSelectNode}
         onToggleToc={() => setTocOpen((prev) => !prev)}
         onToggleTheme={handleToggleTheme}
         onClearChain={studyChain.clearChain}
@@ -120,7 +125,7 @@ export function App({ client = dataClient }: AppProps) {
         selectedWork={tocSelectedWork}
         hasActiveChain={studyChain.chain.length > 0}
         onSelectWork={setTocSelectedWork}
-        onSelectNode={handleSelectTocNode}
+        onSelectNode={handleSelectNode}
         onClose={() => setTocOpen(false)}
       />
     </div>
