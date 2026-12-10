@@ -1,0 +1,93 @@
+:root,
+[data-theme="light"] {
+  --bg-canvas: #f5efe4;
+  --bg-surface: #fcf9f2;
+  --bg-elevated: #ede4d3;
+  --bg-inset: #f2eadc;
+  --bg-highlight: #f8ecd0;
+  --bg-backdrop: rgba(26, 20, 14, 0.48);
+
+  --text-primary: #1f1a14;
+  --text-secondary: #574d41;
+  --text-muted: #6c6052;
+  --text-on-accent: #fcf9f2;
+
+  --border-subtle: #d9ceba;
+  --border-strong: #bba88a;
+
+  --accent-primary: #7b1e26;
+  --accent-primary-hover: #5e151c;
+  --accent-primary-soft: rgba(123, 30, 38, 0.09);
+
+  --accent-gold: #8a5f12;
+  --accent-gold-soft: rgba(138, 95, 18, 0.12);
+
+  --work-douay: #7b1e26;
+  --work-baltimore: #274c63;
+  --work-trent: #6e491c;
+  --work-ccc: #355446;
+
+  --status-pd-bg: rgba(53, 84, 70, 0.12);
+  --status-pd-text: #274739;
+  --status-ext-bg: rgba(138, 95, 18, 0.13);
+  --status-ext-text: #6d4909;
+  --status-err-bg: rgba(158, 34, 34, 0.11);
+  --status-err-text: #8b1b1b;
+
+  --focus-ring: #7b1e26;
+  --shadow-card: 0 2px 10px rgba(31, 26, 20, 0.06), 0 1px 3px rgba(31, 26, 20, 0.08);
+  --shadow-modal: 0 18px 48px rgba(24, 18, 12, 0.24);
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #161310;
+  --bg-surface: #211d18;
+  --bg-elevated: #2a241d;
+  --bg-inset: #1b1713;
+  --bg-highlight: rgba(217, 167, 74, 0.14);
+  --bg-backdrop: rgba(8, 7, 5, 0.72);
+
+  --text-primary: #efe7d8;
+  --text-secondary: #c7bba7;
+  --text-muted: #9e917e;
+  --text-on-accent: #18130e;
+
+  --border-subtle: #3d352b;
+  --border-strong: #5c5040;
+
+  --accent-primary: #e2828a;
+  --accent-primary-hover: #f19ea5;
+  --accent-primary-soft: rgba(226, 130, 138, 0.15);
+
+  --accent-gold: #d9a74a;
+  --accent-gold-soft: rgba(217, 167, 74, 0.17);
+
+  --work-douay: #e2828a;
+  --work-baltimore: #7db1cf;
+  --work-trent: #d6a460;
+  --work-ccc: #7fb89d;
+
+  --status-pd-bg: rgba(127, 184, 157, 0.15);
+  --status-pd-text: #9bd1b7;
+  --status-ext-bg: rgba(217, 167, 74, 0.16);
+  --status-ext-text: #ecc272;
+  --status-err-bg: rgba(226, 130, 138, 0.16);
+  --status-err-text: #f3a4aa;
+
+  --focus-ring: #d9a74a;
+  --shadow-card: 0 4px 18px rgba(0, 0, 0, 0.36);
+  --shadow-modal: 0 20px 56px rgba(0, 0, 0, 0.68);
+}
+
+:root {
+  --font-serif: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Cascadia Code", Consolas, ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --header-height: 64px;
+  --card-width: clamp(320px, 30.5vw, 460px);
+}

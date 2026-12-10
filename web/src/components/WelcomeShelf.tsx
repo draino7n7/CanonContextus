@@ -1,0 +1,262 @@
+import type { CatalogData } from "../types/corpus";
+
+export interface WelcomeShelfProps {
+  catalog: CatalogData | null;
+  catalogError: string | null;
+  loadingCatalog: boolean;
+  onOpenChain: (nodeIds: readonly string[]) => void;
+  onOpenSingle: (nodeId: string) => void;
+  onBrowseWork: (work: string) => void;
+}
+
+interface StarterChainSpec {
+  id: string;
+  title: string;
+  description: string;
+  nodes: string[];
+}
+
+const STARTER_STUDY_CHAINS: readonly StarterChainSpec[] = [
+  {
+    id: "eucharist-3",
+    title: "The Bread of Life & The Holy Eucharist",
+    description:
+      "Compare John 6:54 in the 1899 Douay-Rheims Bible with the Catechism of the Council of Trent and the 1992 CCC citation index.",
+    nodes: [
+      "douay-rheims:John.6.54",
+      "catechism-of-trent:2.4.25",
+      "catechism-ccc:1384",
+    ],
+  },
+  {
+    id: "eucharist-4",
+    title: "Full Wave 1 Eucharistic Study Chain",
+    description:
+      "Read across all four Wave 1 works side by side: Douay-Rheims, Trent (1923), Baltimore Catechism No. 3 (1885), and CCC index.",
+    nodes: [
+      "douay-rheims:John.6.54",
+      "catechism-of-trent:2.4.25",
+      "baltimore-catechism:L23.Q905",
+      "catechism-ccc:1384",
+    ],
+  },
+  {
+    id: "good-shepherd",
+    title: "The Good Shepherd (Vulgate Psalm 22 & John 10)",
+    description:
+      "Inspect dual Vulgate and Modern psalm numbering alongside John 10:11 and CCC 754.",
+    nodes: [
+      "douay-rheims:Ps.22.1",
+      "douay-rheims:John.10.11",
+      "catechism-ccc:754",
+    ],
+  },
+  {
+    id: "lords-prayer",
+    title: "The Lord's Prayer Across Scripture & Catechisms",
+    description:
+      "Follow Matthew 6:9 into Trent's exposition of the Our Father, Kinkead's Baltimore notes, and CCC 2777.",
+    nodes: [
+      "douay-rheims:Matt.6.9",
+      "catechism-of-trent:4.2.1",
+      "baltimore-catechism:P.1",
+      "catechism-ccc:2777",
+    ],
+  },
+];
+
+export function WelcomeShelf({
+  catalog,
+  catalogError,
+  loadingCatalog,
+  onOpenChain,
+  onOpenSingle,
+  onBrowseWork,
+}: WelcomeShelfProps) {
+  return (
+    <div className="welcome-shelf">
+      <section className="welcome-hero" aria-labelledby="welcome-heading">
+        <p className="welcome-eyebrow">
+          Open-Source Public-Domain Catholic Digital Library
+        </p>
+        <h1 id="welcome-heading" className="welcome-title">
+          Canon Contextus
+        </h1>
+        <p className="welcome-lead">
+          Explore pre-1931 public-domain Catholic Scripture and catechetical
+          sources alongside a structural citation index to the Catechism of the
+          Catholic Church. Open any passage or curated study chain to read
+          connected works side by side with shareable URL hash routing.
+        </p>
+
+        <div className="welcome-cta-row">
+          <button
+            type="button"
+            className="btn btn--primary"
+            onClick={() => onOpenChain(STARTER_STUDY_CHAINS[0].nodes)}
+          >
+            Open Featured Study Chain
+          </button>
+          <button
+            type="button"
+            className="btn"
+            onClick={() => onBrowseWork("douay-rheims")}
+          >
+            Browse Table of Contents
+          </button>
+        </div>
+
+        {catalog && (
+          <div className="stats-strip" aria-label="Corpus Statistics">
+            <div className="stat-item">
+              <span className="stat-value">
+                {catalog.stats.work_count.toLocaleString()}
+              </span>
+              <span className="stat-label">Catalog Works</span>
+            </div>
+            <div className="stat-item">
+              <span className="stat-value">
+                {catalog.stats.chunk_count.toLocaleString()}
+              </span>
+              <span className="stat-label">Reader Chunks</span>
+            </div>
+            <div className="stat-item">
+              <span className="stat-value">
+                {catalog.stats.node_count.toLocaleString()}
+              </span>
+              <span className="stat-label">Addressable Nodes</span>
+            </div>
+            <div className="stat-item">
+              <span className="stat-value">
+                {catalog.stats.outgoing_edge_count.toLocaleString()}
+              </span>
+              <span className="stat-label">Verified Cross-References</span>
+            </div>
+          </div>
+        )}
+      </section>
+
+      {loadingCatalog && (
+        <p role="status">Loading library catalog metadata...</p>
+      )}
+      {catalogError && (
+        <div className="status-banner" role="alert">
+          Unable to load catalog metadata: {catalogError}
+        </div>
+      )}
+
+      <section aria-labelledby="starter-chains-heading">
+        <h2 id="starter-chains-heading" className="section-heading">
+          Curated Starter Study Chains
+        </h2>
+        <p className="section-caption">
+          Each study chain synchronizes directly with the URL hash for sharing
+          and browser Back/Forward navigation.
+        </p>
+        <div className="starter-grid">
+          {STARTER_STUDY_CHAINS.map((starter) => (
+            <article key={starter.id} className="starter-card">
+              <div>
+                <h3 className="starter-card__title">{starter.title}</h3>
+                <p className="starter-card__desc">{starter.description}</p>
+              </div>
+              <div className="starter-card__hash">
+                #{starter.nodes.join("|")}
+              </div>
+              <div>
+                <button
+                  type="button"
+                  className="btn btn--primary btn--sm"
+                  onClick={() => onOpenChain(starter.nodes)}
+                >
+                  Open Study Chain ({starter.nodes.length} cards)
+                </button>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section aria-labelledby="library-works-heading">
+        <h2 id="library-works-heading" className="section-heading">
+          Wave 1 Library Works
+        </h2>
+        <p className="section-caption">
+          Public-domain texts store full pre-1931 prose; copyrighted works
+          expose only factual structural metadata, citation edges, and official
+          external links.
+        </p>
+
+        <div className="works-grid">
+          {(catalog?.works ?? []).map((work) => {
+            const isExternal = work.text_status === "external_copyrighted";
+            return (
+              <article
+                key={work.work}
+                className={`work-card work-card--${work.work}`}
+              >
+                <div className="work-card__header">
+                  <span
+                    className={`status-badge ${
+                      isExternal
+                        ? "status-badge--external"
+                        : "status-badge--public-domain"
+                    }`}
+                  >
+                    {isExternal ? "External Citation Index" : "Public Domain"}
+                  </span>
+                  <h3 className="work-card__title">{work.work_title}</h3>
+                  {work.edition && (
+                    <p className="work-card__meta">{work.edition}</p>
+                  )}
+                  {isExternal && (
+                    <p className="work-card__meta">
+                      Stores structural TOC metadata, citation targets, and
+                      official Vatican.va deep links (zero copyrighted prose).
+                    </p>
+                  )}
+                </div>
+
+                <div className="work-card__stats">
+                  <span>{work.chunk_count.toLocaleString()} chunks</span>
+                  <span>{work.node_count.toLocaleString()} nodes</span>
+                  <span>
+                    {work.outgoing_edge_count.toLocaleString()} citations
+                  </span>
+                </div>
+
+                <div className="work-card__actions">
+                  <button
+                    type="button"
+                    className="btn btn--primary btn--sm"
+                    onClick={() => onOpenSingle(work.default_node_id)}
+                  >
+                    Start Reading
+                  </button>
+                  <button
+                    type="button"
+                    className="btn btn--sm"
+                    onClick={() => onBrowseWork(work.work)}
+                  >
+                    Browse TOC
+                  </button>
+                  {work.official_external_url &&
+                    work.official_external_url.startsWith("https://") && (
+                      <a
+                        className="btn btn--quiet btn--sm"
+                        href={work.official_external_url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Vatican.va Index
+                      </a>
+                    )}
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+    </div>
+  );
+}

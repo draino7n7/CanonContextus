@@ -52,7 +52,7 @@ CanonContextus/
 │   ├── versification.py             # 73-book catalog & Vulgate-to-Modern citation resolver
 │   ├── verify_corpus.py             # Automated schema, copyright, and provenance verifier
 │   └── test_*.py                    # Python unittest suites (66 unit & Wave 1 integration tests)
-└── web/                             # Static TypeScript horizontal card-deck reader (Phase 3)
+└── web/                             # React + Vite + TypeScript static web reader (shell, client, hash router)
 ```
 
 ---
@@ -80,6 +80,19 @@ Optional flags:
 - `--output-dir <path>`: Write compiled bundles to a custom directory instead of `web/public/data/`.
 - `--search-records`: Emit `search_records.json` strictly for `public_domain` works (`39,379` records).
 - `--pagefind-dir <path>`: Emit semantic Pagefind-ready HTML pages strictly for `public_domain` works.
+
+### Web Reader Setup, Tests & Local Preview (`web/`)
+The static reader shell under [`web/`](web/) uses React 19, Vite 8, Vitest 5, and strict TypeScript, reading pre-compiled JSON bundles from gitignored `web/public/data/` (`web/node_modules/` and `web/dist/` are also gitignored):
+```powershell
+npm --prefix web install
+npm --prefix web run build:data
+npm --prefix web test
+npm --prefix web run build
+npm --prefix web run dev
+```
+- `npm --prefix web run build:data`: Compiles static chunks, routes, TOCs, and versification JSON from `corpus/` into `web/public/data/`.
+- `npm --prefix web test`: Runs the Vitest unit and component suite (`hashRouter`, `StaticDataClient`, `App` shell, TOC, and theme toggle).
+- `npm --prefix web run build`: Runs strict TypeScript typechecking (`tsc -b`) and builds the production static bundle into `web/dist/` (`npm --prefix web run preview` serves the built bundle locally).
 
 ### Resolve & Parse Scripture Citations (CLI Helpers)
 ```powershell
