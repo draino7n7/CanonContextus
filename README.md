@@ -82,16 +82,17 @@ Optional flags:
 - `--pagefind-dir <path>`: Emit semantic Pagefind-ready HTML pages strictly for `public_domain` works.
 
 ### Web Reader Setup, Tests & Local Preview (`web/`)
-The horizontal card-deck reader under [`web/`](web/) uses React 19, Vite 8, Vitest 5, and strict TypeScript, reading pre-compiled JSON bundles from gitignored `web/public/data/` (`web/node_modules/` and `web/dist/` are also gitignored). It supports 3 to 5 side-by-side desktop cards with scroll-driven collapsible left vertical spines, a mobile stacked layout with a sticky top chain switcher, specialized Wave 1 renderers (`DouayRheimsRenderer`, `BaltimoreCatechismRenderer`, `CatechismOfTrentRenderer`, and zero-prose `CatechismCccRenderer`), and a lazy-loaded interactive citation/backlink explorer (`LinkDrawer`):
+The horizontal card-deck reader under [`web/`](web/) uses React 19, Vite 8, Vitest 5, Pagefind 1.6, and strict TypeScript, reading pre-compiled JSON bundles and static Pagefind search shards from gitignored `web/public/data/` and `web/public/pagefind/` (`web/.pagefind-src/`, `.pagefind-src/`, `web/node_modules/`, and `web/dist/` are also gitignored). It supports 3 to 5 side-by-side desktop cards with scroll-driven collapsible left vertical spines, a mobile stacked layout with a sticky top chain switcher, a universal header dual-versification Citation Jump & Pagefind Full-Text Search Bar (`/` or `Ctrl+K` / `Cmd+K` for Scripture and Catechism jumps like `Ps 23:1`, `1 Kings 16:1`, `John vi. 54`, `CCC 1384`, `Trent 2.4.25`, `Baltimore Q. 845`, plus full-text search across public-domain works with work filters), specialized Wave 1 renderers (`DouayRheimsRenderer`, `BaltimoreCatechismRenderer`, `CatechismOfTrentRenderer`, and zero-prose `CatechismCccRenderer`), and a lazy-loaded interactive citation/backlink explorer (`LinkDrawer`):
 ```powershell
 npm --prefix web install
-npm --prefix web run build:data
+npm --prefix web run build:search
 npm --prefix web test
 npm --prefix web run build
 npm --prefix web run dev
 ```
 - `npm --prefix web run build:data`: Compiles static chunks, routes, TOCs, and versification JSON from `corpus/` into `web/public/data/`.
-- `npm --prefix web test`: Runs the `31` Vitest unit and component tests across `6` test files (`hashRouter`, `dataClient`, `App` shell, `CardDeck` + collapsible spines, Wave 1 work renderers, and lazy `LinkDrawer`).
+- `npm --prefix web run build:search`: Compiles `web/public/data/` and public-domain Pagefind HTML into `.pagefind-src/` and builds the static Pagefind search index into `web/public/pagefind/` (`1,417` public-domain pages, zero `catechism-ccc` prose).
+- `npm --prefix web test`: Runs the `49` Vitest unit and component tests across `9` test files (`hashRouter`, `dataClient`, `citationJump`, `pagefindClient`, `App` shell, `CardDeck` + collapsible spines, `JumpSearchBar`, Wave 1 work renderers, and lazy `LinkDrawer`).
 - `npm --prefix web run build`: Runs strict TypeScript typechecking (`tsc -b`) and builds the production static bundle into `web/dist/` (`npm --prefix web run preview` serves the built bundle locally).
 
 ### Resolve & Parse Scripture Citations (CLI Helpers)

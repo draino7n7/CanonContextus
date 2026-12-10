@@ -140,22 +140,24 @@ This document lists manual verification checklists for **Canon Contextus** acros
 
 ## Suite 2: Web Reader UI
 
-### MT-WEB-01: Static Data Compilation, Typecheck, Unit Tests & Production Build
-1. From the repository root (`C:\Projects\CanonContextus`), install web dependencies (if not already installed) and compile the static reader index:
+### MT-WEB-01: Static Data Compilation, Search Indexing, Unit Tests & Production Build
+1. From the repository root (`C:\Projects\CanonContextus`), install web dependencies (if not already installed) and compile the static reader index and Pagefind search bundle:
    ```powershell
    npm --prefix web install
-   npm --prefix web run build:data
+   npm --prefix web run build:search
    ```
-2. Run the Vitest suite and TypeScript + Vite production build:
+2. Run typecheck, the Vitest suite, and TypeScript + Vite production build:
    ```powershell
+   npm --prefix web run typecheck
    npm --prefix web test
    npm --prefix web run build
    ```
 3. **Expected Result:**
-   - `build:data` writes compiled JSON bundles under gitignored `web/public/data/` (`4 work(s), 1785 chunk(s), 43580 node(s), 390612 outgoing edge(s), 390612 reverse backlink(s)`).
-   - `npm --prefix web test` passes all 6 test files (`hashRouter.test.ts`, `dataClient.test.ts`, `App.test.tsx`, `CardDeck.test.tsx`, `WorkRenderers.test.tsx`, `LinkDrawer.test.tsx`, 31 tests) with 0 failures.
+   - `build:search` compiles static JSON bundles under gitignored `web/public/data/` (`4 work(s), 1785 chunk(s), 43580 node(s), 390612 outgoing edge(s), 390612 reverse backlink(s)`) and Pagefind shards under gitignored `web/public/pagefind/` (`1,417` public-domain pages indexed, `0` `catechism-ccc` pages).
+   - `npm --prefix web run typecheck` exits with `0` errors.
+   - `npm --prefix web test` passes all 9 test files (`hashRouter.test.ts`, `dataClient.test.ts`, `citationJump.test.ts`, `pagefindClient.test.ts`, `App.test.tsx`, `CardDeck.test.tsx`, `WorkRenderers.test.tsx`, `LinkDrawer.test.tsx`, `JumpSearchBar.test.tsx`, 49 tests) with 0 failures.
    - `npm --prefix web run build` (`tsc -b && vite build`) completes with 0 errors and emits static assets under gitignored `web/dist/`.
-   - `git status --short` shows zero tracked changes under `web/node_modules/`, `web/public/data/`, or `web/dist/`.
+   - `git status --short` shows zero tracked changes under `web/node_modules/`, `web/public/data/`, `web/public/pagefind/`, `web/.pagefind-src/`, `.pagefind-src/`, or `web/dist/`.
 
 ### MT-WEB-02: Empty-Hash Welcome Shelf, Corpus Statistics & Starter Study Chains
 1. Start the local reader against compiled `web/public/data/` (`npm --prefix web run dev` or `npm --prefix web run preview`) and open the served root URL (e.g., `http://localhost:4173/` or `http://localhost:5173/`) with an empty URL hash.
@@ -211,3 +213,24 @@ This document lists manual verification checklists for **Canon Contextus** acros
    - Clicking a link badge or `Links (N)` lazily fetches `data/links/<work>/<chunk_id>.json`, separates **Cited By (Backlinks)** from **Outgoing Citations**, and lists Catechisms and Magisterial works (`Trent (1923)`, `Baltimore Cat.`, `CCC Index`) ahead of TSK Scripture cross-references.
    - `public_domain` peers display `<= 100` character snippets and dual labels, while `catechism-ccc` peers display strictly factual breadcrumbs and a `Vatican.va` external link (`https://`, zero prose).
    - Clicking a peer opens that node in card `k + 1` immediately to the right and updates the URL hash.
+
+### MT-WEB-08: Dual-Versification Scripture & Catechism Citation Jump Bar (`REQ-UI-03`)
+1. Open the reader (`npm --prefix web run preview` or `npm --prefix web run dev`) on the Welcome Shelf, then press `/` (and later `Ctrl+K` / `Cmd+K`) to focus the universal `JumpSearchBar` in `LibraryHeader`. Also open `Browse Library`, focus its filter input, and press `/` to verify `/` does not hijack typing inside other inputs.
+2. Type `Ps 23:1` in `Auto / Both` scheme mode, then toggle between `Modern` and `Vulgate / Douay-Rheims` pills and switch back to `Auto / Both`. Press `Enter` to open the first candidate.
+3. Repeat jump queries for `1 Kings 16:1`, `Jn 6:53`, `John vi. 54`, `Sir P:1`, `Mal 4:5` (under `Modern` mode), `Genesis`, `Psalm 22`, `CCC 1384`, `Trent 2.4.25`, `Baltimore Q. 845` (plus `BC 845` and `L22.Q845`), and `Baltimore P.1`.
+4. With an active study chain open, navigate results using `ArrowUp` / `ArrowDown` and press `Shift+Enter` or click `+ Card` on a candidate.
+5. **Expected Result:**
+   - `/` and `Ctrl+K` / `Cmd+K` focus the header search input cleanly, while `/` inside another input (such as the TOC filter box) types normally; `Escape` closes the dropdown.
+   - `Ps 23:1` under `Auto / Both` surfaces both `Psalm 22:1 (Douay-Rheims) [from Modern Ps 23:1]` (`douay-rheims:Ps.22.1`) and `Psalm 23:1 (Douay-Rheims Vulgate)` (`douay-rheims:Ps.23.1`), while `Modern` and `Vulgate / Douay-Rheims` filter to their respective coordinate; `1 Kings 16:1` disambiguates `douay-rheims:1Sam.16.1` and `douay-rheims:1Kgs.16.1`.
+   - `Jn 6:53` resolves to `douay-rheims:John.6.54`, `John vi. 54` resolves via Vulgate Roman numerals to `douay-rheims:John.6.54`, `Sir P:1` resolves to `douay-rheims:Sir.P.1`, `Mal 4:5` resolves via the `english_modern_boundary_books` fallback with an explanatory note, and `CCC 1384`, `Trent 2.4.25`, `Baltimore Q. 845`, and `Baltimore P.1` open their exact Catechism nodes.
+   - Pressing `Enter` opens the target as a fresh study chain, while `Shift+Enter` or `+ Card` appends the target to the right of the active chain and updates the URL hash immediately.
+
+### MT-WEB-09: Pagefind Full-Text Search, Work Filters, `REQ-ARCH-03` Exclusion & Dev Fallback (`REQ-ARCH-04`, `REQ-ARCH-03`)
+1. Ensure `npm --prefix web run build:search` and `npm --prefix web run build` have completed, then serve the production build via `npm --prefix web run preview`.
+2. Focus the header `JumpSearchBar` and enter `bread of life` with `All Public-Domain Works` active, then click `Douay-Rheims Bible`, `Baltimore Catechism`, and `Catechism of Trent` filter pills in turn.
+3. Click a search result (such as `John 6:35` or `Lesson 22, Q. 845`) to open it, and use `+ Card` to append another hit to the active study chain.
+4. *(Dev Fallback Check)* Temporarily test a local `vite dev` session without `web/public/pagefind/` present (or rename `web/public/pagefind/` temporarily before restoring it) and enter `John vi. 54` and `bread of life`.
+5. **Expected Result:**
+   - Searching `bread of life` loads `/pagefind/pagefind.js` dynamically at runtime (visible in browser DevTools Network tab; zero Pagefind index shards bundled into `dist/assets/*.js`), returning results across `douay-rheims`, `baltimore-catechism`, and `catechism-of-trent` with `<mark>` highlighted excerpts, work badges, and zero `catechism-ccc` prose hits (`REQ-ARCH-03`).
+   - Switching work filter pills narrows full-text results immediately to the selected public-domain work; clicking a hit or `+ Card` navigates directly to its `<work>:<local_id>` node in the card deck with zero console or network errors.
+   - When `web/public/pagefind/pagefind.js` is missing in local `vite dev`, the dropdown shows a clear non-crashing notice recommending `npm run build:search` while Scripture and Catechism citation jumping (`John vi. 54`, `CCC 1384`) remains 100% operational.
