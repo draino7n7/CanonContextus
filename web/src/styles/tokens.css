@@ -27,6 +27,9 @@
   --work-trent: #6e491c;
   --work-ccc: #355446;
 
+  --work-magisterial-soft: rgba(138, 95, 18, 0.08);
+  --work-ccc-soft: rgba(53, 84, 70, 0.11);
+
   --status-pd-bg: rgba(53, 84, 70, 0.12);
   --status-pd-text: #274739;
   --status-ext-bg: rgba(138, 95, 18, 0.13);
@@ -67,6 +70,9 @@
   --work-trent: #d6a460;
   --work-ccc: #7fb89d;
 
+  --work-magisterial-soft: rgba(217, 167, 74, 0.11);
+  --work-ccc-soft: rgba(127, 184, 157, 0.14);
+
   --status-pd-bg: rgba(127, 184, 157, 0.15);
   --status-pd-text: #9bd1b7;
   --status-ext-bg: rgba(217, 167, 74, 0.16);
@@ -89,5 +95,11 @@
   --radius-lg: 14px;
 
   --header-height: 64px;
-  --card-width: clamp(320px, 30.5vw, 460px);
+  --card-width: clamp(320px, 29vw, 420px);
+}
+
+@media (min-width: 1680px) {
+  :root {
+    --card-width: clamp(320px, 23vw, 410px);
+  }
 }

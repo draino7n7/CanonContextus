@@ -734,6 +734,458 @@ export function createFixtureMap(): Record<string, unknown> {
   };
 }
 
+export function createExtendedFixtureMap(): Record<string, unknown> {
+  const base = createFixtureMap();
+
+  const drRouteIndex: BookShardRouteIndex = {
+    ...DR_ROUTE_INDEX,
+    books: {
+      ...DR_ROUTE_INDEX.books,
+      "1Sam": "routes/douay-rheims/1Sam.json",
+    },
+    chapters: {
+      ...DR_ROUTE_INDEX.chapters,
+      "douay-rheims:1Sam.16": "1Sam.16",
+    },
+  };
+
+  const samShard: BookShardNodesData = {
+    schema_version: "1.0.0",
+    work: "douay-rheims",
+    osis: "1Sam",
+    node_count: 2,
+    nodes: {
+      "douay-rheims:1Sam.16": "1Sam.16",
+      "douay-rheims:1Sam.16.1": "1Sam.16",
+    },
+  };
+
+  const psShard: BookShardNodesData = {
+    ...PS_SHARD,
+    node_count: 3,
+    nodes: {
+      ...PS_SHARD.nodes,
+      "douay-rheims:Ps.22.4": "Ps.22",
+    },
+  };
+
+  const bcRoutes: WorkMapRouteIndex = {
+    ...BC_ROUTES,
+    nodes: {
+      ...BC_ROUTES.nodes,
+      "baltimore-catechism:L1.Intro": "L1",
+      "baltimore-catechism:L1.Q130": "L1",
+      "baltimore-catechism:L1.Q131": "L1",
+    },
+  };
+
+  const trentRoutes: WorkMapRouteIndex = {
+    ...TRENT_ROUTES,
+    nodes: {
+      ...TRENT_ROUTES.nodes,
+      "catechism-of-trent:1.2.1": "1.2",
+      "catechism-of-trent:1.2.2": "1.2",
+    },
+  };
+
+  const chunkPs22: ReaderChunkData = {
+    schema_version: "1.0.0",
+    work: "douay-rheims",
+    work_title: "Douay-Rheims Catholic Bible (1899)",
+    text_status: "public_domain",
+    chunk_id: "Ps.22",
+    node_id: "douay-rheims:Ps.22",
+    title: "Psalm 22",
+    dual_label: "Psalm 22 (Modern Ps 23)",
+    breadcrumb: "Douay-Rheims Catholic Bible (1899) > Psalms > Psalm 22",
+    book: {
+      order: 21,
+      testament: "OT",
+      testament_order: 21,
+      code: "OT-21_Psalms",
+      osis: "Ps",
+      usfm: "PSA",
+      vulgate_title: "Psalms",
+      modern_title: "Psalms",
+      deuterocanonical: false,
+      has_prologue: false,
+    },
+    chapter: "22",
+    versification: {
+      scheme: "vulgate",
+      title_differs: false,
+      chapter_differs: true,
+      vulgate_title: "Psalms",
+      modern_title: "Psalms",
+      modern_abbrev: "Ps",
+      modern_chapters: [23],
+      dual_label: "Psalm 22 (Modern Ps 23)",
+      has_verse_differences: true,
+    },
+    chapter_backlink_count: 1,
+    prev_chunk_id: null,
+    next_chunk_id: null,
+    links_path: "links/douay-rheims/Ps.22.json",
+    outgoing_count: 2,
+    backlink_count: 3,
+    node_count: 2,
+    nodes: [
+      {
+        id: "douay-rheims:Ps.22.1",
+        verse: "1",
+        verse_number: 1,
+        label: "Psalm 22:1",
+        dual_label: "Psalm 22:1 (Modern Ps 23:1)",
+        modern_ref: {
+          chapter: 23,
+          verse: 1,
+          label: "Ps 23:1",
+        },
+        text: "A psalm for David. The Lord *ruleth* me: and I shall want nothing.",
+        footnotes: [
+          "Ruleth me.... In Hebrew, Is my shepherd, viz., to feed, guide, and govern me. See John 10:11.",
+        ],
+        citations: [
+          {
+            raw: "John 10:11",
+            label: "John 10:11",
+            scheme: "vulgate",
+            osis: "John",
+            chapter: 10,
+            verse: 11,
+            target: "douay-rheims:John.6.54",
+            targets: ["douay-rheims:John.6.54"],
+          },
+        ],
+        outgoing_count: 2,
+        backlink_count: 2,
+      },
+      {
+        id: "douay-rheims:Ps.22.4",
+        verse: "4",
+        verse_number: 4,
+        label: "Psalm 22:4",
+        dual_label: "Psalm 22:4 (Modern Ps 23 Title)",
+        modern_ref: {
+          chapter: 23,
+          verse: 0,
+          label: "Ps 23 Title",
+          is_superscription: true,
+          note: "Psalm superscription",
+        },
+        text: "For though I should walk in the midst of the shadow of death, I will fear no evils.",
+        footnotes: [
+          "Shadow of death.... A dark and dangerous valley, see Ps. 22:1.",
+        ],
+        outgoing_count: 0,
+        backlink_count: 0,
+      },
+    ],
+  };
+
+  const chunk1Sam16: ReaderChunkData = {
+    schema_version: "1.0.0",
+    work: "douay-rheims",
+    work_title: "Douay-Rheims Catholic Bible (1899)",
+    text_status: "public_domain",
+    chunk_id: "1Sam.16",
+    node_id: "douay-rheims:1Sam.16",
+    title: "1 Kings 16",
+    dual_label: "1 Kings 16 (Modern 1 Samuel 16)",
+    breadcrumb: "Douay-Rheims Catholic Bible (1899) > 1 Kings > 1 Kings 16",
+    book: {
+      order: 9,
+      testament: "OT",
+      testament_order: 9,
+      code: "OT-09_1-Samuel",
+      osis: "1Sam",
+      usfm: "1SA",
+      vulgate_title: "1 Kings",
+      modern_title: "1 Samuel",
+      deuterocanonical: false,
+      has_prologue: false,
+    },
+    chapter: "16",
+    versification: {
+      scheme: "vulgate",
+      title_differs: true,
+      chapter_differs: false,
+      vulgate_title: "1 Kings",
+      modern_title: "1 Samuel",
+      modern_abbrev: "1 Sm",
+      modern_chapters: [16],
+      dual_label: "1 Kings 16 (Modern 1 Samuel 16)",
+      has_verse_differences: true,
+    },
+    chapter_backlink_count: 0,
+    prev_chunk_id: null,
+    next_chunk_id: null,
+    links_path: "links/douay-rheims/1Sam.16.json",
+    outgoing_count: 0,
+    backlink_count: 0,
+    node_count: 1,
+    nodes: [
+      {
+        id: "douay-rheims:1Sam.16.1",
+        verse: "1",
+        verse_number: 1,
+        label: "1 Kings 16:1",
+        dual_label: "1 Kings 16:1 (Modern 1 Sm 16:1)",
+        modern_ref: {
+          chapter: 16,
+          verse: 1,
+          label: "1 Sm 16:1",
+        },
+        text: "And the Lord said to Samuel: How long wilt thou mourn for Saul?",
+        outgoing_count: 0,
+        backlink_count: 0,
+      },
+    ],
+  };
+
+  const chunkBcL1: ReaderChunkData = {
+    schema_version: "1.0.0",
+    work: "baltimore-catechism",
+    work_title: "Baltimore Catechism No. 3 (1885)",
+    text_status: "public_domain",
+    chunk_id: "L1",
+    title: "Lesson 1: On the End of Man",
+    breadcrumb: "Lesson 1: On the End of Man",
+    lesson: 1,
+    question_range: [126, 161],
+    prev_chunk_id: "P",
+    next_chunk_id: "L23",
+    links_path: "links/baltimore-catechism/L1.json",
+    outgoing_count: 1,
+    backlink_count: 0,
+    node_count: 3,
+    nodes: [
+      {
+        id: "baltimore-catechism:L1.Intro",
+        type: "lesson_intro",
+        lesson: 1,
+        title: "Lesson 1 Introduction",
+        text: "The end of a thing is the purpose for which it was made.",
+        label: "Lesson 1 Introduction",
+        outgoing_count: 0,
+        backlink_count: 0,
+      },
+      {
+        id: "baltimore-catechism:L1.Q130",
+        type: "qa",
+        lesson: 1,
+        question_number: 130,
+        council_question: 1,
+        section_title: "Creation and God",
+        question: "Who made the world?",
+        text: "God made the world.",
+        notes: [
+          "The world here means everything we can see and the whole universe.",
+        ],
+        citations: [
+          {
+            raw: "Ps. 22:1",
+            label: "Psalm 22:1",
+            scheme: "vulgate",
+            osis: "Ps",
+            chapter: 22,
+            verse: 1,
+            target: "douay-rheims:Ps.22.1",
+            targets: ["douay-rheims:Ps.22.1"],
+          },
+        ],
+        label: "Lesson 1, Q. 130",
+        outgoing_count: 1,
+        backlink_count: 0,
+      },
+      {
+        id: "baltimore-catechism:L1.Q131",
+        type: "qa",
+        lesson: 1,
+        question_number: 131,
+        section_title: "Creation and God",
+        question: "What does world mean in this question?",
+        text: "In this question world means the universe.",
+        notes: ["Second note paragraph on world."],
+        label: "Lesson 1, Q. 131",
+        outgoing_count: 0,
+        backlink_count: 0,
+      },
+    ],
+  };
+
+  const chunkTrent12: ReaderChunkData = {
+    schema_version: "1.0.0",
+    work: "catechism-of-trent",
+    work_title: "Catechism of the Council of Trent (1923)",
+    text_status: "public_domain",
+    chunk_id: "1.2",
+    title: "Article I: The Father Almighty",
+    breadcrumb: "Part I: The Creed > Article I: The Father Almighty",
+    part: 1,
+    part_title: "Part I: The Creed",
+    chapter: 2,
+    chapter_title: "Article I: The Father Almighty",
+    chapter_quote: "\"I believe in God, the Father Almighty, Creator of heaven and earth.\"",
+    prev_chunk_id: null,
+    next_chunk_id: "2.4",
+    links_path: "links/catechism-of-trent/1.2.json",
+    outgoing_count: 1,
+    backlink_count: 0,
+    node_count: 2,
+    nodes: [
+      {
+        id: "catechism-of-trent:1.2.1",
+        part: 1,
+        chapter: 2,
+        paragraph: 1,
+        part_title: "Part I: The Creed",
+        chapter_title: "Article I: The Father Almighty",
+        section_title: "Meaning of This Article",
+        breadcrumb: "Part I: The Creed > Article I > Meaning of This Article",
+        text: "I believe with certainty in God the Father Almighty.",
+        footnotes: ["See St. Thomas, Summa Theol. i. q. 25."],
+        citations: [
+          {
+            raw: "Ps. 22:1",
+            label: "Psalm 22:1",
+            scheme: "vulgate",
+            osis: "Ps",
+            chapter: 22,
+            verse: 1,
+            target: "douay-rheims:Ps.22.1",
+            targets: ["douay-rheims:Ps.22.1"],
+          },
+        ],
+        label: "Trent 1.2.1",
+        outgoing_count: 1,
+        backlink_count: 0,
+      },
+      {
+        id: "catechism-of-trent:1.2.2",
+        part: 1,
+        chapter: 2,
+        paragraph: 2,
+        part_title: "Part I: The Creed",
+        chapter_title: "Article I: The Father Almighty",
+        section_title: "Meaning of This Article",
+        breadcrumb: "Part I: The Creed > Article I > Meaning of This Article",
+        text: "Let this serve as a brief summary of this first Article.",
+        footnotes: ["Second footnote on paragraph 2."],
+        label: "Trent 1.2.2",
+        outgoing_count: 0,
+        backlink_count: 0,
+      },
+    ],
+  };
+
+  const linksPs22: ChunkLinksData = {
+    schema_version: "1.0.0",
+    work: "douay-rheims",
+    work_title: "Douay-Rheims Catholic Bible (1899)",
+    text_status: "public_domain",
+    chunk_id: "Ps.22",
+    outgoing_count: 2,
+    backlink_count: 3,
+    outgoing: {
+      "douay-rheims:Ps.22.1": [
+        {
+          target: "douay-rheims:John.6.54",
+          target_work: "douay-rheims",
+          target_work_title: "Douay-Rheims Catholic Bible (1899)",
+          target_text_status: "public_domain",
+          target_chunk_id: "John.6",
+          target_label: "John 6:54",
+          target_dual_label: "John 6:54 (Modern Jn 6:53)",
+          target_breadcrumb: "John 6",
+          relationship: "cross_reference",
+          origin: "standalone_link_set",
+          link_set: "scripture_cross_references_03_wisdom",
+          snippet:
+            "Then Jesus said to them: Amen, amen I say unto you: Except you eat the flesh...",
+        },
+        {
+          target: "catechism-ccc:1384",
+          target_work: "catechism-ccc",
+          target_work_title:
+            "Catechism of the Catholic Church (1992 Citation Index)",
+          target_text_status: "external_copyrighted",
+          target_chunk_id: "1382-1401",
+          target_label: "CCC 1384",
+          target_breadcrumb: "Part II > VI. The Paschal Banquet",
+          relationship: "citation",
+          origin: "inline_citation",
+          external_url: "https://www.vatican.va/archive/ENG0015/__P42.HTM",
+        },
+      ],
+    },
+    backlinks: {
+      "douay-rheims:Ps.22": [
+        {
+          source: "catechism-ccc:1384",
+          source_work: "catechism-ccc",
+          source_work_title:
+            "Catechism of the Catholic Church (1992 Citation Index)",
+          source_text_status: "external_copyrighted",
+          source_chunk_id: "1382-1401",
+          source_label: "CCC 1384",
+          source_breadcrumb: "Part II > VI. The Paschal Banquet",
+          relationship: "citation",
+          origin: "inline_citation",
+          citation_label: "Psalm 23",
+          external_url: "https://www.vatican.va/archive/ENG0015/__P42.HTM",
+        },
+      ],
+      "douay-rheims:Ps.22.1": [
+        {
+          source: "douay-rheims:1Sam.16.1",
+          source_work: "douay-rheims",
+          source_work_title: "Douay-Rheims Catholic Bible (1899)",
+          source_text_status: "public_domain",
+          source_chunk_id: "1Sam.16",
+          source_label: "1 Kings 16:1",
+          source_dual_label: "1 Kings 16:1 (Modern 1 Sm 16:1)",
+          source_breadcrumb: "1 Kings 16",
+          relationship: "cross_reference",
+          origin: "standalone_link_set",
+          link_set: "scripture_cross_references_02_historical",
+          snippet:
+            "And the Lord said to Samuel: How long wilt thou mourn for Saul?",
+        },
+        {
+          source: "catechism-of-trent:2.4.25",
+          source_work: "catechism-of-trent",
+          source_work_title: "Catechism of the Council of Trent (1923)",
+          source_text_status: "public_domain",
+          source_chunk_id: "2.4",
+          source_label: "Trent 2.4.25",
+          source_breadcrumb:
+            "Part II: The Sacraments > The Sacrament of the Eucharist",
+          relationship: "citation",
+          origin: "inline_citation",
+          citation_label: "Psalm 22:1",
+          snippet:
+            "Christ Our Lord instituted this *most holy* Sacrament at the Last Supper.",
+        },
+      ],
+    },
+  };
+
+  return {
+    ...base,
+    "/data/routes/douay-rheims.json": drRouteIndex,
+    "/data/routes/douay-rheims/1Sam.json": samShard,
+    "/data/routes/douay-rheims/Ps.json": psShard,
+    "/data/routes/baltimore-catechism.json": bcRoutes,
+    "/data/routes/catechism-of-trent.json": trentRoutes,
+    "/data/chunks/douay-rheims/Ps.22.json": chunkPs22,
+    "/data/chunks/douay-rheims/1Sam.16.json": chunk1Sam16,
+    "/data/chunks/baltimore-catechism/L1.json": chunkBcL1,
+    "/data/chunks/catechism-of-trent/1.2.json": chunkTrent12,
+    "/data/links/douay-rheims/Ps.22.json": linksPs22,
+  };
+}
+
 export function createMockFetch(
   fixtures: Record<string, unknown>,
   calls?: string[],

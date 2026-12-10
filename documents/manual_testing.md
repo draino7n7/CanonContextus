@@ -153,7 +153,7 @@ This document lists manual verification checklists for **Canon Contextus** acros
    ```
 3. **Expected Result:**
    - `build:data` writes compiled JSON bundles under gitignored `web/public/data/` (`4 work(s), 1785 chunk(s), 43580 node(s), 390612 outgoing edge(s), 390612 reverse backlink(s)`).
-   - `npm --prefix web test` passes all 3 test files (`hashRouter.test.ts`, `dataClient.test.ts`, `App.test.tsx`, 20 tests) with 0 failures.
+   - `npm --prefix web test` passes all 6 test files (`hashRouter.test.ts`, `dataClient.test.ts`, `App.test.tsx`, `CardDeck.test.tsx`, `WorkRenderers.test.tsx`, `LinkDrawer.test.tsx`, 31 tests) with 0 failures.
    - `npm --prefix web run build` (`tsc -b && vite build`) completes with 0 errors and emits static assets under gitignored `web/dist/`.
    - `git status --short` shows zero tracked changes under `web/node_modules/`, `web/public/data/`, or `web/dist/`.
 
@@ -175,15 +175,16 @@ This document lists manual verification checklists for **Canon Contextus** acros
    - Switching tabs loads `data/toc/<work>.json` on demand without errors, displays the `External Citation Index` notice in the CCC tab, and clicking `+ Add` appends `catechism-of-trent:2.4.25` to the active study chain (`#douay-rheims:Sir.P.1|catechism-of-trent:2.4.25`).
    - Pressing `Escape` or clicking the backdrop closes the drawer cleanly.
 
-### MT-WEB-04: URL Hash Study-Chain Deep Linking, Chunk Stepping & `REQ-ARCH-03` External Notice
-1. Navigate directly to `#douay-rheims:John.6.54|catechism-of-trent:2.4.25|catechism-ccc:1384`.
-2. Inspect all 3 rendered cards, then click `Prev` on the `douay-rheims` card, click an inline Scripture citation chip on a card, and use the browser Back button.
-3. **Expected Result:**
-   - Three cards render side by side on desktop (and stack cleanly without horizontal page overflow on mobile `390x844`):
-     - `Douay-Rheims Catholic Bible (1899)` focused on `douay-rheims:John.6.54` with dual label `John 6:54 (Modern Jn 6:53)`.
-     - `Catechism of the Council of Trent (1923)` focused on `catechism-of-trent:2.4.25`.
-     - `Catechism of the Catholic Church (1992 Citation Index)` focused on `catechism-ccc:1384` displaying the `External Citation Index (REQ-ARCH-03)` notice, breadcrumb, citation chips, and `Read CCC 1384 on Vatican.va` (`https://www.vatican.va/archive/ENG0015/__P42.HTM`), with zero copyrighted prose.
-   - Clicking `Prev` steps to `John.5` and updates the URL hash; clicking an inline citation chip opens the cited target in the next card slot; browser Back restores the prior study-chain hash via `hashchange` / `popstate`.
+### MT-WEB-04: Horizontal Card-Deck Study Chains, Collapsible Spines & Mobile Switcher (`REQ-UI-01`, `REQ-UI-02`)
+1. On desktop (`1440x900`), navigate directly to `#douay-rheims:John.6.54|catechism-of-trent:2.4.25|baltimore-catechism:L23.Q905|catechism-ccc:1384`.
+2. Scroll the horizontal deck horizontally to the right so the leftmost card (`douay-rheims:John.6.54`) moves more than 40% off the left edge of the track, then click its collapsed vertical spine in the left rail (`.deck-spines`).
+3. Click an inline citation chip on an earlier card (for example, `card 0` or `card 1`), step through adjacent chapters/sections with `Prev` / `Next`, close a downstream card with `X`, and use the browser Back button.
+4. Switch the browser viewport to mobile (`390x844`) and tap cards in the sticky top chain breadcrumb switcher.
+5. **Expected Result:**
+   - Desktop renders 3 to 5 connected cards side by side in a smooth horizontal scroll container (`CardDeck`) without squeezing prose columns.
+   - Scrolling past the left cards collapses them into clickable vertical title spines (`1. Douay-Rheims | John 6`, etc.) along `.deck-spines`; clicking a spine smoothly scrolls and aligns that card back into view.
+   - Clicking an inline citation on card `k` opens the target in card `k + 1` (replacing stale downstream cards `> k`) and appends when invoked from the rightmost card; `Prev`/`Next` updates the card and URL hash; closing a card shrinks the chain; browser Back restores the prior hash via `hashchange` / `popstate`.
+   - Mobile (`390x844`) stacks cards cleanly with `0px` horizontal page overflow (`documentElement.scrollWidth <= window.innerWidth`) and provides a sticky top chain breadcrumb switcher bar for jumping between open cards.
 
 ### MT-WEB-05: Warm Parchment Light / Dark Theme Persistence & Copy Study Link
 1. Click `Dark Theme` in the header, reload the page, and then click `Parchment Theme`.
@@ -191,3 +192,22 @@ This document lists manual verification checklists for **Canon Contextus** acros
 3. **Expected Result:**
    - Switching themes updates `document.documentElement.dataset.theme` (`dark` / `light`) with high-contrast legible typography and persists across page reloads via `localStorage` (`canon-contextus-theme`).
    - `Copy Study Link` displays `Copied Link` confirmation feedback and copies the full canonical URL including the active `#<work>:<local_id>|...` hash.
+
+### MT-WEB-06: Specialized Wave 1 Work Renderers (`REQ-ARCH-03`, `REQ-DATA-06..09`)
+1. Open `#douay-rheims:Ps.22.1|douay-rheims:1Sam.16.1|catechism-of-trent:2.4.25|baltimore-catechism:L23.Q905|catechism-ccc:1384`.
+2. Inspect each card's specialized renderer output, expandable footnotes/notes, and dual-versification labels; also open `baltimore-catechism:P.1` and `baltimore-catechism:L1.Intro`.
+3. **Expected Result:**
+   - **`DouayRheimsRenderer`:** Displays dual Vulgate/Modern chapter headers (`Psalm 22 (Modern Ps 23)`, `1 Kings 16 (Modern 1 Samuel 16)`), per-verse `dual_label` / `modern_ref` indicators, `Title / Superscription` tags on Psalm superscriptions, `*italics*` rendered as `<em>` (via `RichText`), expandable Bishop Challoner footnotes (expanded by default on the focused verse), clickable extracted footnote citation chips, `Chapter Cited By (N)` trigger when present, and per-verse `N out | M back` link badges.
+   - **`BaltimoreCatechismRenderer`:** Renders Preliminary Prayers (`Prayer 1`), Kinkead lesson introductions (`Lesson Introduction`), numbered Q&As with distinct `Q.` / `A.` typography, non-repeating `section_title` dividers, `Council Q. <n>` badges, expandable `1891 Kinkead Explanation` notes, clickable `citations`, and per-node link badges.
+   - **`CatechismOfTrentRenderer`:** Renders part and chapter headings, optional `chapter_quote` blockquotes, non-repeating `section_title` dividers, numbered paragraph prose (`Paragraph <n>`), expandable `McHugh & Callan Footnote (1923)` drawers, clickable `citations`, and per-node link badges.
+   - **`CatechismCccRenderer` (`external_copyrighted`):** Strictly enforces `REQ-ARCH-03` with zero copyrighted prose or footnotes, showing the `External Citation Index (REQ-ARCH-03)` notice, structural hierarchy list, `CCC 1384` badge, separated `Scripture Citations:` and `CCC Cross-References:` chips, and `Read CCC 1384 on Vatican.va` (`https://www.vatican.va/archive/ENG0015/__P42.HTM`, `target="_blank"`, `rel="noopener noreferrer"`).
+
+### MT-WEB-07: Lazy-Loaded Interactive Citation & Backlink Explorer (`LinkDrawer`)
+1. Open browser DevTools Network tab (filtering for `/data/links/`), then navigate to `#douay-rheims:John.6.54` (or `#douay-rheims:Ps.118.1`).
+2. Confirm zero `/data/links/` requests occurred on initial chunk load, then click the `N out | M back` badge on `John 6:54` (or the `Links (N)` card header button, or `Chapter Cited By (N)` on a chapter with chapter-level backlinks such as `Ps.22`).
+3. Toggle the work filter pills (`All Works`, `Catechisms & Magisterium`, `Trent (1923)`, `CCC Index`, `Douay-Rheims`) and direction tabs (`Both`, `Cited By`, `Outgoing`), then click a peer item such as `Trent 2.4.97` or `CCC 1384`.
+4. **Expected Result:**
+   - Initial card rendering fetches only `chunks/` and `routes/` (zero pre-click `/data/links/` fetches).
+   - Clicking a link badge or `Links (N)` lazily fetches `data/links/<work>/<chunk_id>.json`, separates **Cited By (Backlinks)** from **Outgoing Citations**, and lists Catechisms and Magisterial works (`Trent (1923)`, `Baltimore Cat.`, `CCC Index`) ahead of TSK Scripture cross-references.
+   - `public_domain` peers display `<= 100` character snippets and dual labels, while `catechism-ccc` peers display strictly factual breadcrumbs and a `Vatican.va` external link (`https://`, zero prose).
+   - Clicking a peer opens that node in card `k + 1` immediately to the right and updates the URL hash.
