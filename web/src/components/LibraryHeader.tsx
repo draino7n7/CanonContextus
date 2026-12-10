@@ -1,11 +1,17 @@
 import { useEffect, useState } from "react";
+import type { StaticDataClient } from "../data/client";
+import type { PagefindClient } from "../lib/pagefindClient";
 import type { ThemeMode } from "../lib/theme";
+import { JumpSearchBar } from "./JumpSearchBar";
 
 export interface LibraryHeaderProps {
   chainLength: number;
   shareUrl: string;
   theme: ThemeMode;
   tocOpen: boolean;
+  client: StaticDataClient;
+  searchClient?: PagefindClient;
+  onSelectJumpNode: (nodeId: string, mode: "open" | "append") => void;
   onToggleToc: () => void;
   onToggleTheme: () => void;
   onClearChain: () => void;
@@ -32,6 +38,9 @@ export function LibraryHeader({
   shareUrl,
   theme,
   tocOpen,
+  client,
+  searchClient,
+  onSelectJumpNode,
   onToggleToc,
   onToggleTheme,
   onClearChain,
@@ -76,6 +85,13 @@ export function LibraryHeader({
             </span>
           </span>
         </button>
+
+        <JumpSearchBar
+          client={client}
+          searchClient={searchClient}
+          hasActiveChain={chainLength > 0}
+          onSelectNode={onSelectJumpNode}
+        />
 
         <nav className="header-actions" aria-label="Library Controls">
           {chainLength > 0 && (

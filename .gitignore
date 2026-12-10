@@ -22,6 +22,8 @@ web/node_modules/
 web/dist/
 web/public/data/
 web/public/pagefind/
+web/.pagefind-src/
+.pagefind-src/
 *.tsbuildinfo
 
 # Secrets & credentials

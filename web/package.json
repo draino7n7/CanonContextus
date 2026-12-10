@@ -12,7 +12,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc -b --noEmit",
-    "build:data": "python ../pipeline/build_index.py"
+    "build:data": "python ../pipeline/build_index.py",
+    "build:search": "python ../pipeline/build_index.py --output-dir public/data --pagefind-dir .pagefind-src && npx pagefind --site .pagefind-src --output-path public/pagefind"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -28,6 +29,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "jsdom": "^31.0.1",
+    "pagefind": "^1.6.0",
     "typescript": "^7.0.2",
     "vite": "^8.4.2",
     "vitest": "^5.1.2"
