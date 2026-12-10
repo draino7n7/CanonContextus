@@ -1,4 +1,4 @@
-name: Verify Canon Contextus Corpus
+name: Verify Canon Contextus Corpus & Web Reader
 
 on:
   push:
@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   verify:
-    name: Verify Corpus Schema, Provenance & Unit Tests
+    name: Verify Corpus, Pipeline & Web Build
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -23,8 +23,30 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: web/package-lock.json
+
       - name: Run Python pipeline unit tests
         run: python -m unittest discover -s pipeline -p "test_*.py" -v
 
       - name: Run corpus & provenance verifier
         run: python pipeline/verify_corpus.py
+
+      - name: Install web dependencies
+        run: npm --prefix web ci
+
+      - name: Build static corpus index and Pagefind search shards
+        run: npm --prefix web run build:search
+
+      - name: Run web unit tests
+        run: npm --prefix web test
+
+      - name: Build production web bundle
+        run: npm --prefix web run build
+
+      - name: Verify web/dist artifacts & REQ-ARCH-03 copyright hygiene
+        run: python pipeline/verify_dist.py --dist-dir web/dist --pagefind-dir web/.pagefind-src
