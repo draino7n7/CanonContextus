@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { LibraryHeader } from "./components/LibraryHeader";
-import { StudyDeckShell } from "./components/StudyDeckShell";
+import { CardDeck } from "./components/CardDeck";
 import { TocDrawer } from "./components/TocDrawer";
 import { WelcomeShelf } from "./components/WelcomeShelf";
 import { dataClient, type StaticDataClient } from "./data/client";
@@ -100,7 +100,7 @@ export function App({ client = dataClient }: AppProps) {
             onBrowseWork={handleBrowseWork}
           />
         ) : (
-          <StudyDeckShell
+          <CardDeck
             chain={studyChain.chain}
             activeIndex={studyChain.activeIndex}
             client={client}
