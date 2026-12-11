@@ -57,7 +57,18 @@ Use atomic [Conventional Commits](https://www.conventionalcommits.org/): `feat:`
 ### Web Reader (`web/`)
 - **Strict TypeScript:** Enable `"strict": true` in `tsconfig.json`; avoid `any`.
 - **Static Data Loading:** Fetch small on-demand static JSON chunks rather than bundling multi-megabyte corpus files into the initial JavaScript payload.
-- **Visual Verification:** For UI layout changes, start the local dev/preview server and verify rendering and card-deck interactions with the `browser` subagent before opening the PR.
+- **Visual Browser QA Protocol (Mandatory when `web/` UI, CSS, themes, or components are touched):**
+  1. **Capability Check & Graceful Fallback:** If the `browser` subagent (or equivalent live browser inspection capability) is available in the agent's runtime environment, live visual inspection is mandatory before opening the PR. If running in a headless/CLI environment that lacks any live visual browser tool, never silently skip this check; explicitly disclose in the PR body under **Visual Browser Verification** that live browser inspection could not be performed due to runtime capability constraints.
+  2. **Local Preview Server Lifecycle:** Ensure dependencies and static reader data exist inside the worktree (`npm --prefix .worktrees/issue-<number>/web ci` if `node_modules` is absent, plus `npm --prefix .worktrees/issue-<number>/web run build:data` or `npm --prefix .worktrees/issue-<number>/web run build:search` if `web/public/data/` is absent), followed by `npm --prefix .worktrees/issue-<number>/web run build`. Start an isolated local preview server on a dedicated localhost port as a background daemon task (`IsDaemon: true`):
+     ```powershell
+     npx --prefix .worktrees/issue-<number>/web vite preview --port <PORT> --strictPort
+     ```
+     Delegate opening and inspecting `http://localhost:<PORT>/` to the `browser` subagent, and terminate the background server task cleanly (`manage_task` with `Action: 'kill'`) as soon as visual checks finish.
+  3. **Mandatory Views, Themes & Viewports:** Inspect both **Warm Parchment Light (`[data-theme="light"]`)** and **Dark (`[data-theme="dark"]`)** themes across **Desktop (`1440x900`)** and **Mobile (`390x844`)** viewports, covering:
+     - The Welcome Shelf (`/`).
+     - A representative multi-work Card Deck study chain (`/#douay-rheims:John.6.54|catechism-of-trent:2.4.25|baltimore-catechism:L23.Q905|catechism-ccc:1384`).
+     - Every specific UI element, interactive state, route, or component added or modified by the issue.
+  4. **Aesthetic, Contrast & Layout Evaluation:** Confirm pleasing color harmony across surfaces and accents in both themes, legible foreground/background contrast on prose, badges, buttons, focus rings, and links, clean typography and alignment, zero horizontal page overflow on mobile (`documentElement.scrollWidth <= window.innerWidth`), and zero browser console errors or failed network requests.
 
 ---
 
@@ -75,6 +86,7 @@ If `web/package.json` exists and `web/` was touched:
 npm --prefix .worktrees/issue-<number>/web test
 npm --prefix .worktrees/issue-<number>/web run build
 ```
+When `web/` UI, CSS, themes, or components were modified, also complete the capability-aware **Visual Browser QA Protocol** in Section 3 above and record the inspected themes, viewports, and routes (or explicit headless runtime fallback disclosure) in the PR body.
 
 ---
 

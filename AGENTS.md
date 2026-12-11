@@ -91,11 +91,12 @@ python -m unittest discover -s pipeline -p "test_*.py" -v
 ```
 *(Inside a worktree: `python -m unittest discover -s .worktrees/issue-<N>/pipeline -p "test_*.py" -v`)*
 
-### Web Reader Build & Tests (Once `web/` Is Initialized)
+### Web Reader Build, Tests & Visual Verification
 ```powershell
 npm --prefix web test
 npm --prefix web run build
 ```
+*(When `web/` UI, CSS/theme tokens, components, or renderers are modified and a live `browser` subagent/tool is available, compile reader data via `build:data` or `build:search`, start `npx --prefix <worktree>/web vite preview --port <PORT> --strictPort`, and visually verify Light `[data-theme="light"]` and Dark `[data-theme="dark"]` themes across Desktop `1440x900` and Mobile `390x844` viewports per [`documents/resolving_issues.md`](documents/resolving_issues.md) and [`documents/reviewing_and_merging_prs.md`](documents/reviewing_and_merging_prs.md), or explicitly disclose headless capability constraints in the PR body.)*
 
 ---
 
@@ -121,6 +122,7 @@ This repository uses structured multi-agent workflows defined under [`.agents/sk
   - **Gate 0 (Before Issue Creation):** Never invoke `issue_creator` immediately on a raw user prompt. First present a robust, expanded version of the proposed issue (plus any clarifying questions) and obtain explicit user agreement before starting `issue_creator`.
   - **Gate 1 (After Issue Creation):** Never automatically resolve a newly created issue. Stop and ask the user whether to log another issue or begin resolving open issues.
   - **Gate 2 (Before Issue Resolution):** Never invoke `issue_resolver` without explicit user authorization in the current turn.
-  - **Role Separation:** `issue_resolver` works in an isolated worktree (`.worktrees/issue-<number>`), updates `documents/references.md` when corpus sources change, runs all verification and unit tests, opens the PR with handoff notes, and stops without modifying `documents/requirements.md`, `documents/manual_testing.md`, or `README.md`, and without merging. `pr_reviewer` verifies tests and provenance compliance, updates `documents/requirements.md`, `documents/manual_testing.md`, and `README.md`, removes the worktree, and merges via `gh pr merge <id> --merge --delete-branch`.
+  - **Role Separation:** `issue_resolver` works in an isolated worktree (`.worktrees/issue-<number>`), updates `documents/references.md` when corpus sources change, runs all verification and unit tests (plus live visual browser inspection for `web/` UI/styling changes when browser tooling is available), opens the PR with handoff notes, and stops without modifying `documents/requirements.md`, `documents/manual_testing.md`, or `README.md`, and without merging. `pr_reviewer` verifies tests, provenance compliance, and independent live visual browser inspection (requesting changes via `gh pr review --request-changes` on visual defects), updates `documents/requirements.md`, `documents/manual_testing.md`, and `README.md`, removes the worktree, and merges via `gh pr merge <id> --merge --delete-branch`.
+  - **Capability-Aware Visual Browser Verification (`web/` UI & Styling):** Whenever `web/` UI, CSS/theme tokens, components, or renderers change, both `issue_resolver` and `pr_reviewer` must invoke the `browser` subagent (when live browser inspection capability is present in the runtime) to verify Light (`[data-theme="light"]`) and Dark (`[data-theme="dark"]`) themes across Desktop (`1440x900`) and Mobile (`390x844`) viewports on `/`, `#douay-rheims:John.6.54|catechism-of-trent:2.4.25|baltimore-catechism:L23.Q905|catechism-ccc:1384`, and changed components (or explicitly disclose headless runtime capability limits in the PR body / review summary).
 - **[`release-management`](.agents/skills/release-management/SKILL.md):** Orchestrates `release_manager` to verify the corpus and web build, draft release notes, tag `v<VERSION>`, monitor CI workflows, and publish the GitHub Release.
   - **Gate 3 (Before Release):** Never run the release pipeline without explicit user instruction.
