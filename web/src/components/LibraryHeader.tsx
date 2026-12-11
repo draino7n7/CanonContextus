@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import type { StaticDataClient } from "../data/client";
 import type { PagefindClient } from "../lib/pagefindClient";
+import type { ReaderMode } from "../lib/readerMode";
 import type { ThemeMode } from "../lib/theme";
 import { JumpSearchBar } from "./JumpSearchBar";
 
@@ -8,10 +9,12 @@ export interface LibraryHeaderProps {
   chainLength: number;
   shareUrl: string;
   theme: ThemeMode;
+  readerMode: ReaderMode;
   tocOpen: boolean;
   client: StaticDataClient;
   searchClient?: PagefindClient;
   onSelectJumpNode: (nodeId: string, mode: "open" | "append") => void;
+  onChangeReaderMode: (mode: ReaderMode) => void;
   onToggleToc: () => void;
   onToggleTheme: () => void;
   onClearChain: () => void;
@@ -37,10 +40,12 @@ export function LibraryHeader({
   chainLength,
   shareUrl,
   theme,
+  readerMode,
   tocOpen,
   client,
   searchClient,
   onSelectJumpNode,
+  onChangeReaderMode,
   onToggleToc,
   onToggleTheme,
   onClearChain,
@@ -65,6 +70,7 @@ export function LibraryHeader({
   };
 
   const nextThemeLabel = theme === "light" ? "Dark Theme" : "Parchment Theme";
+  const isStudyMode = readerMode === "study";
 
   return (
     <header className="library-header">
@@ -89,12 +95,35 @@ export function LibraryHeader({
         <JumpSearchBar
           client={client}
           searchClient={searchClient}
-          hasActiveChain={chainLength > 0}
+          hasActiveChain={isStudyMode && chainLength > 0}
           onSelectNode={onSelectJumpNode}
         />
 
         <nav className="header-actions" aria-label="Library Controls">
-          {chainLength > 0 && (
+          <div className="mode-switcher" role="group" aria-label="Reader Mode">
+            <button
+              type="button"
+              className={`mode-switcher__btn ${
+                readerMode === "read" ? "mode-switcher__btn--active" : ""
+              }`}
+              aria-pressed={readerMode === "read"}
+              onClick={() => onChangeReaderMode("read")}
+            >
+              Read
+            </button>
+            <button
+              type="button"
+              className={`mode-switcher__btn ${
+                readerMode === "study" ? "mode-switcher__btn--active" : ""
+              }`}
+              aria-pressed={readerMode === "study"}
+              onClick={() => onChangeReaderMode("study")}
+            >
+              Study
+            </button>
+          </div>
+
+          {isStudyMode && chainLength > 0 && (
             <>
               <span className="chain-count-pill">
                 {chainLength} {chainLength === 1 ? "card" : "cards"}
@@ -119,20 +148,22 @@ export function LibraryHeader({
             Browse Library
           </button>
 
-          <button
-            type="button"
-            className="btn"
-            onClick={() => {
-              void handleCopyStudyLink();
-            }}
-            aria-live="polite"
-          >
-            {copyStatus === "copied"
-              ? "Copied Link"
-              : copyStatus === "fallback"
-                ? "Link Ready"
-                : "Copy Study Link"}
-          </button>
+          {isStudyMode && (
+            <button
+              type="button"
+              className="btn"
+              onClick={() => {
+                void handleCopyStudyLink();
+              }}
+              aria-live="polite"
+            >
+              {copyStatus === "copied"
+                ? "Copied Link"
+                : copyStatus === "fallback"
+                  ? "Link Ready"
+                  : "Copy Study Link"}
+            </button>
+          )}
 
           <button
             type="button"

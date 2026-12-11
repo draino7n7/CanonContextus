@@ -11,6 +11,7 @@ describe("Reader Shell App", () => {
     window.history.replaceState(null, "", "/");
     window.localStorage.clear();
     document.documentElement.dataset.theme = "";
+    document.documentElement.dataset.readerMode = "";
   });
 
   it("renders welcome shelf on empty hash with all 4 Wave 1 works and starter chains", async () => {
@@ -283,5 +284,42 @@ describe("Reader Shell App", () => {
         "#douay-rheims:Sir.P.1|douay-rheims:John.6.54",
       );
     });
+  });
+
+  it("toggles between Study and Read modes from LibraryHeader and syncs document dataset", async () => {
+    const user = userEvent.setup();
+    const client = createDataClient({
+      baseUrl: "/data/",
+      fetchFn: createMockFetch(createFixtureMap()),
+    });
+
+    render(<App client={client} />);
+    await screen.findByText("Douay-Rheims Catholic Bible (1899)");
+
+    expect(document.documentElement.dataset.readerMode).toBe("study");
+    expect(
+      screen.getByRole("heading", { name: "Curated Starter Study Chains" }),
+    ).toBeInTheDocument();
+
+    await user.click(screen.getByRole("button", { name: "Read" }));
+    expect(document.documentElement.dataset.readerMode).toBe("read");
+    expect(window.localStorage.getItem("canon-contextus-reader-mode")).toBe(
+      "read",
+    );
+    expect(
+      screen.getByRole("heading", { name: "Library Bookshelf" }),
+    ).toBeInTheDocument();
+    expect(
+      screen.queryByRole("heading", { name: "Curated Starter Study Chains" }),
+    ).not.toBeInTheDocument();
+
+    await user.click(screen.getByRole("button", { name: "Study" }));
+    expect(document.documentElement.dataset.readerMode).toBe("study");
+    expect(window.localStorage.getItem("canon-contextus-reader-mode")).toBe(
+      "study",
+    );
+    expect(
+      screen.getByRole("heading", { name: "Curated Starter Study Chains" }),
+    ).toBeInTheDocument();
   });
 });
