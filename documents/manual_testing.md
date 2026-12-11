@@ -170,7 +170,7 @@ This document lists manual verification checklists for **Canon Contextus** acros
 3. **Expected Result:**
    - `build:search` compiles static JSON bundles under gitignored `web/public/data/` (`4 work(s), 1785 chunk(s), 43580 node(s), 390612 outgoing edge(s), 390612 reverse backlink(s)`) and Pagefind shards under gitignored `web/public/pagefind/` (`1,417` public-domain pages indexed, `0` `catechism-ccc` pages).
    - `npm --prefix web run typecheck` exits with `0` errors.
-   - `npm --prefix web test` passes all 9 test files (`hashRouter.test.ts`, `dataClient.test.ts`, `citationJump.test.ts`, `pagefindClient.test.ts`, `App.test.tsx`, `CardDeck.test.tsx`, `WorkRenderers.test.tsx`, `LinkDrawer.test.tsx`, `JumpSearchBar.test.tsx`, 49 tests) with 0 failures.
+   - `npm --prefix web test` passes all 10 test files (`hashRouter.test.ts`, `themeTokens.test.ts`, `dataClient.test.ts`, `citationJump.test.ts`, `pagefindClient.test.ts`, `App.test.tsx`, `CardDeck.test.tsx`, `WorkRenderers.test.tsx`, `LinkDrawer.test.tsx`, `JumpSearchBar.test.tsx`, 53 tests) with 0 failures.
    - `npm --prefix web run build` (`tsc -b && vite build`) completes with 0 errors and emits static assets under gitignored `web/dist/`.
    - `git status --short` shows zero tracked changes under `web/node_modules/`, `web/public/data/`, `web/public/pagefind/`, `web/.pagefind-src/`, `.pagefind-src/`, or `web/dist/`.
 
@@ -203,11 +203,12 @@ This document lists manual verification checklists for **Canon Contextus** acros
    - Clicking an inline citation on card `k` opens the target in card `k + 1` (replacing stale downstream cards `> k`) and appends when invoked from the rightmost card; `Prev`/`Next` updates the card and URL hash; closing a card shrinks the chain; browser Back restores the prior hash via `hashchange` / `popstate`.
    - Mobile (`390x844`) stacks cards cleanly with `0px` horizontal page overflow (`documentElement.scrollWidth <= window.innerWidth`) and provides a sticky top chain breadcrumb switcher bar for jumping between open cards.
 
-### MT-WEB-05: Warm Parchment Light / Dark Theme Persistence & Copy Study Link
-1. On both Desktop (`1440x900`) and Mobile (`390x844`) viewports, open the Welcome Shelf (`/`) and `#douay-rheims:John.6.54|catechism-of-trent:2.4.25|baltimore-catechism:L23.Q905|catechism-ccc:1384`, click `Dark Theme` in the header, reload the page, and then click `Parchment Theme`.
+### MT-WEB-05: Warm Parchment Light / Warm Ink & Burnished Gold Dark Theme Persistence & Copy Study Link
+1. On both Desktop (`1440x900`) and Mobile (`390x844`) viewports, open the Welcome Shelf (`/`), `#douay-rheims:John.6.54|catechism-of-trent:2.4.25|baltimore-catechism:L23.Q905|catechism-ccc:1384`, the `Browse Library` TOC Drawer, the Jump/Search dropdown with a query such as `living bread` (`<mark>` highlights), and `LinkDrawer`, then click `Dark Theme` in the header, reload the page, and then click `Parchment Theme`.
 2. With a study chain open, click `Copy Study Link` and paste the clipboard value into a text field or new browser tab.
 3. **Expected Result:**
-   - Switching themes updates `document.documentElement.dataset.theme` (`dark` / `light`), persists across page reloads via `localStorage` (`canon-contextus-theme`), and maintains pleasing color harmony and high-contrast legible foreground/background contrast across prose, badges, buttons, focus rings, and links.
+   - Switching themes updates `document.documentElement.dataset.theme` (`dark` / `light`), `document.documentElement.style.colorScheme` (`dark` / `light`), and `<meta name="theme-color">` (`#26231f` / `#7B1E26`), and persists across page reloads via `localStorage` (`canon-contextus-theme`).
+   - Dark theme uses the Warm Ink & Burnished Gold scholarly palette (`#121110` canvas, `#1d1b18` surface, `#dfd7c5` aged-vellum text, `#d8a657` burnished gold primary accent, `#85b5aa` muted sage-teal secondary accent, `#c97a53` Douay-Rheims russet terracotta, `#7daea3` Baltimore slate-teal, `#d8a657` Trent gold, `#89b482` CCC sage green) with zero pale-pink accents, native dark scrollbars/controls (`color-scheme: dark`), clear visual separation between `#d8a657` verse numbers and `#85b5aa` dual-versification labels, cohesive `.study-node--focused` and `.jump-search__mark` highlights, and `>= 7.0:1` prose / `>= 4.5:1` UI and badge contrast across Desktop and Mobile.
    - `Copy Study Link` displays `Copied Link` confirmation feedback and copies the full canonical URL including the active `#<work>:<local_id>|...` hash.
 
 ### MT-WEB-06: Specialized Wave 1 Work Renderers (`REQ-ARCH-03`, `REQ-DATA-06..09`)

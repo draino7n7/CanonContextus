@@ -90,6 +90,10 @@ input {
   flex-shrink: 0;
 }
 
+[data-theme="dark"] .brand-mark {
+  border-color: var(--accent-primary-hover);
+}
+
 .brand-text {
   display: flex;
   flex-direction: column;
@@ -445,12 +449,14 @@ input {
 }
 
 .jump-option__badge--magisterial {
-  background-color: var(--accent-gold-soft);
+  background-color: var(--bg-surface);
+  background-image: linear-gradient(var(--accent-gold-soft), var(--accent-gold-soft));
   color: var(--accent-gold);
 }
 
 .jump-option__badge--external {
-  background-color: var(--work-ccc-soft);
+  background-color: var(--bg-surface);
+  background-image: linear-gradient(var(--work-ccc-soft), var(--work-ccc-soft));
   color: var(--work-ccc);
 }
 
@@ -479,6 +485,10 @@ input {
   padding: 0.02rem 0.16rem;
   border-radius: 3px;
   border-bottom: 1.5px solid var(--accent-gold);
+}
+
+[data-theme="dark"] .jump-search__mark {
+  border-bottom-color: var(--accent-primary);
 }
 
 .jump-option__append {
@@ -1015,7 +1025,7 @@ input {
 
 .study-card--active {
   border-color: var(--border-strong);
-  box-shadow: 0 6px 22px rgba(31, 26, 20, 0.1);
+  box-shadow: var(--shadow-card-active);
 }
 
 .study-card--douay-rheims {
@@ -1161,6 +1171,16 @@ input {
   background-color: var(--bg-highlight);
   border-color: var(--accent-gold);
   box-shadow: inset 3px 0 0 var(--accent-gold);
+}
+
+[data-theme="dark"] .study-node--focused {
+  border-color: var(--accent-primary);
+  box-shadow: inset 3px 0 0 var(--accent-primary);
+}
+
+[data-theme="dark"] .study-node--focused .citations-heading,
+[data-theme="dark"] .study-node--focused .node-links-empty {
+  color: var(--text-secondary);
 }
 
 .study-node__header {
@@ -1316,7 +1336,8 @@ input {
 .node-links-badge:hover,
 .node-links-badge--active {
   border-color: var(--accent-primary);
-  background-color: var(--accent-primary-soft);
+  background-color: var(--bg-surface);
+  background-image: linear-gradient(var(--accent-primary-soft), var(--accent-primary-soft));
   color: var(--accent-primary);
 }
 
@@ -1634,7 +1655,7 @@ input {
   flex-direction: column;
   background-color: var(--bg-elevated);
   border-top: 2px solid var(--accent-gold);
-  box-shadow: 0 -6px 16px rgba(31, 26, 20, 0.08);
+  box-shadow: var(--shadow-drawer);
 }
 
 .link-drawer__header {
@@ -1745,7 +1766,8 @@ input {
 
 .link-peer-card--magisterial {
   border-left: 4px solid var(--accent-gold);
-  background-color: var(--work-magisterial-soft);
+  background-color: var(--bg-surface);
+  background-image: linear-gradient(var(--work-magisterial-soft), var(--work-magisterial-soft));
 }
 
 .link-peer-card--catechism-of-trent {
@@ -1836,7 +1858,8 @@ input {
   align-items: center;
   padding: 0 0.65rem;
   border-left: 1px solid var(--border-subtle);
-  background-color: var(--work-ccc-soft);
+  background-color: var(--bg-surface);
+  background-image: linear-gradient(var(--work-ccc-soft), var(--work-ccc-soft));
   color: var(--work-ccc);
   font-size: 0.73rem;
   font-weight: 700;
