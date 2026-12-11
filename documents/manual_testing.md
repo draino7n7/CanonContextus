@@ -170,7 +170,7 @@ This document lists manual verification checklists for **Canon Contextus** acros
 3. **Expected Result:**
    - `build:search` compiles static JSON bundles under gitignored `web/public/data/` (`4 work(s), 1785 chunk(s), 43580 node(s), 390612 outgoing edge(s), 390612 reverse backlink(s)`) and Pagefind shards under gitignored `web/public/pagefind/` (`1,417` public-domain pages indexed, `0` `catechism-ccc` pages).
    - `npm --prefix web run typecheck` exits with `0` errors.
-   - `npm --prefix web test` passes all 14 test files (`hashRouter.test.ts`, `themeTokens.test.ts`, `dataClient.test.ts`, `citationJump.test.ts`, `pagefindClient.test.ts`, `readerMode.test.ts`, `LibraryFooter.test.tsx`, `vite.config.test.ts`, `App.test.tsx`, `CardDeck.test.tsx`, `ReadModeShell.test.tsx`, `WorkRenderers.test.tsx`, `LinkDrawer.test.tsx`, `JumpSearchBar.test.tsx`, 76 tests) with 0 failures.
+   - `npm --prefix web test` passes all 17 test files (`hashRouter.test.ts`, `themeTokens.test.ts`, `dataClient.test.ts`, `citationJump.test.ts`, `pagefindClient.test.ts`, `readerMode.test.ts`, `readerSettings.test.ts`, `versificationNote.test.ts`, `LibraryFooter.test.tsx`, `vite.config.test.ts`, `App.test.tsx`, `CardDeck.test.tsx`, `ReadModeShell.test.tsx`, `ReadModeReader.test.tsx`, `WorkRenderers.test.tsx`, `LinkDrawer.test.tsx`, `JumpSearchBar.test.tsx`, 90 tests) with 0 failures.
    - `npm --prefix web run build` (`tsc -b && vite build`) completes with 0 errors and emits static assets under gitignored `web/dist/`.
    - `git status --short` shows zero tracked changes under `web/node_modules/`, `web/public/data/`, `web/public/pagefind/`, `web/.pagefind-src/`, `.pagefind-src/`, or `web/dist/`.
 
@@ -267,3 +267,23 @@ This document lists manual verification checklists for **Canon Contextus** acros
    - Open `https://canoncontextus.org/#douay-rheims:John.6.54|catechism-of-trent:2.4.25|catechism-ccc:1384`, verify all 3 cards render (`CatechismCccRenderer` with zero copyrighted prose and `https://` Vatican.va deep links), test dual jump bar queries (`Ps 23:1`, `CCC 1384`), and run a live Pagefind query (`bread of life`).
 3. **Expected Result:**
    - Both local `vite preview` and live `https://canoncontextus.org/` load all chunks, `LinkDrawer` backlink bundles, and Pagefind search shards with zero console errors and zero failed network requests.
+
+### MT-WEB-11: Distraction-Free Read Mode E-Reader Flow, Psalter Poetry, `Aa` Display Options & Versification Footnotes (`REQ-UI-01`, `REQ-UI-05`, `REQ-UI-06`)
+1. Clear `localStorage` (`canon-contextus-reader-settings`) and switch to **Read Mode** across both **Warm Parchment Light (`[data-theme="light"]`)** and **Dark (`[data-theme="dark"]`)** themes on **Desktop (`1440x900`)** and **Mobile (`390x844`)** viewports.
+2. Open the following passages in Read Mode:
+   - Prose Scripture: `#douay-rheims:John.6.54`, `#douay-rheims:Gen.1.1`, and `#douay-rheims:1Sam.16.1`.
+   - Psalter & Poetic Scripture (plus mixed poetry/prose): `#douay-rheims:Song.1.1`, `#douay-rheims:Ps.22.1`, `#douay-rheims:Ps.3.1`, `#douay-rheims:Ps.118.1`, and `#douay-rheims:Job.42.1`.
+   - Catechisms & External Index: `#catechism-of-trent:2.4.25`, `#baltimore-catechism:L23.Q905`, `#baltimore-catechism:P.1`, and `#catechism-ccc:1384`.
+3. On `#douay-rheims:Ps.22.1`, click the **`Aa`** (`Aa Display Options`) button in the book header:
+   - Switch text size across `Sm`, `Md`, `Lg`, `XL`.
+   - Toggle `Verse & paragraph numbers` ON and back OFF.
+   - Toggle `End-of-chapter footnotes` OFF and back ON.
+   - Reload the page to confirm persistence under `canon-contextus-reader-settings`, and verify dismissing the popover with `Escape` or an outside click.
+4. On `#douay-rheims:Song.1.1`, scroll to the bottom footer and click `Next` (`Ps.22`) and `Chapters`.
+5. **Expected Result:**
+   - Read Mode omits all `.study-node` boxes, `NodeLinkBadge` (`N out | M back`) pills, inline `CitationChipList` rows, `.dr-chapter-banner` tags, `Council Q.` pills, and mid-chapter footnote drawers across all 4 Wave 1 works.
+   - Prose chapters (`John.6.54`, `Gen.1.1`) join consecutive verses into continuous indented `<p>` book paragraphs (`paragraph_start: true`) with `*italics*` preserved, gentle `.read-verse--focused` highlighting and smooth scroll when jumping past verse 1 (`John.6.54`), and zero verse numbers by default.
+   - Poetic chapters (`Song.1`, `Ps.22`, `Ps.118`) render hanging-indent poetic lines, stanza spacing on `stanza_start: true`, quiet italicized Psalm superscriptions (`Ps.3.1`), and mixed poetry-to-prose transitions (`Job.42:1-6` poetic lines transitioning to `Job.42:7` prose).
+   - Automatic end-of-chapter **Versification Notes** appear on divergent chapters (`Song.1`, `Ps.22`, `John.6`, `1Sam.16`), remain visible even when `End-of-chapter footnotes` is toggled OFF, and are omitted on identical chapters (`Gen.1`). When `End-of-chapter footnotes` is ON, Bishop Challoner, 1923 McHugh and Callan, and 1891 Kinkead notes render cleanly under the endnotes divider.
+   - `Aa` Display Options update `.read-book__paper[data-font-size]` and `document.documentElement.dataset.readerFontSize`, show quiet `line-height: 0` superscript numbers (and `Q. <number>` markers in Baltimore Catechism) when enabled, persist in `localStorage` across reloads, and render inside `390x844` mobile without clipping or horizontal overflow (`documentElement.scrollWidth <= window.innerWidth`).
+   - `catechism-of-trent` displays clean book chapters and epigraphs, `baltimore-catechism` displays clean prayers, intros, and `Q.` / `A.` pairs, `catechism-ccc` strictly enforces `REQ-ARCH-03` (zero prose, official `https://` `Read on Vatican.va` links, and one-tap `Switch to Study Mode`), and bottom `Previous` / `Next` stepping scrolls back to the top of the reading frame while `Chapters` opens `TocDrawer`.
