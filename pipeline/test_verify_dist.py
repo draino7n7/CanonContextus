@@ -241,6 +241,7 @@ class DeploymentAssetsAndWorkflowTests(unittest.TestCase):
         sha1_assumption_re = re.compile(r"\{40\}|1-40|0:40|\[:40\]")
         for label, text in (("deploy.yml", deploy_text), ("verify.yml", verify_text)):
             self.assertIn("actions/checkout@v6", text, f"{label} must use actions/checkout@v6 for SHA-256")
+            self.assertIn("fetch-tags: true", text, f"{label} must fetch tags so release tags at HEAD are detected")
             self.assertIn("actions/setup-python@v5", text)
             self.assertIn('python-version: "3.12"', text)
             self.assertIn("actions/setup-node@v4", text)
