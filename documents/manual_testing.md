@@ -151,6 +151,9 @@ This document lists manual verification checklists for **Canon Contextus** acros
 
 ## Suite 2: Web Reader UI
 
+> [!NOTE]
+> For PRs and manual UI passes touching `web/` UI, CSS/theme tokens, components, or renderers, run the standardized visual inspection matrix from [`documents/resolving_issues.md`](resolving_issues.md) and [`documents/reviewing_and_merging_prs.md`](reviewing_and_merging_prs.md): inspect both **Warm Parchment Light (`[data-theme="light"]`)** and **Dark (`[data-theme="dark"]`)** themes across **Desktop (`1440x900`)** and **Mobile (`390x844`)** viewports on the Welcome Shelf (`/`), a representative multi-work Card Deck (`/#douay-rheims:John.6.54|catechism-of-trent:2.4.25|baltimore-catechism:L23.Q905|catechism-ccc:1384`), and any changed UI elements, confirming pleasing color harmony, high contrast, zero mobile horizontal overflow (`documentElement.scrollWidth <= window.innerWidth`), and zero console or network errors.
+
 ### MT-WEB-01: Static Data Compilation, Search Indexing, Unit Tests & Production Build
 1. From the repository root (`C:\Projects\CanonContextus`), install web dependencies (if not already installed) and compile the static reader index and Pagefind search bundle:
    ```powershell
@@ -200,10 +203,10 @@ This document lists manual verification checklists for **Canon Contextus** acros
    - Mobile (`390x844`) stacks cards cleanly with `0px` horizontal page overflow (`documentElement.scrollWidth <= window.innerWidth`) and provides a sticky top chain breadcrumb switcher bar for jumping between open cards.
 
 ### MT-WEB-05: Warm Parchment Light / Dark Theme Persistence & Copy Study Link
-1. Click `Dark Theme` in the header, reload the page, and then click `Parchment Theme`.
+1. On both Desktop (`1440x900`) and Mobile (`390x844`) viewports, open the Welcome Shelf (`/`) and `#douay-rheims:John.6.54|catechism-of-trent:2.4.25|baltimore-catechism:L23.Q905|catechism-ccc:1384`, click `Dark Theme` in the header, reload the page, and then click `Parchment Theme`.
 2. With a study chain open, click `Copy Study Link` and paste the clipboard value into a text field or new browser tab.
 3. **Expected Result:**
-   - Switching themes updates `document.documentElement.dataset.theme` (`dark` / `light`) with high-contrast legible typography and persists across page reloads via `localStorage` (`canon-contextus-theme`).
+   - Switching themes updates `document.documentElement.dataset.theme` (`dark` / `light`), persists across page reloads via `localStorage` (`canon-contextus-theme`), and maintains pleasing color harmony and high-contrast legible foreground/background contrast across prose, badges, buttons, focus rings, and links.
    - `Copy Study Link` displays `Copied Link` confirmation feedback and copies the full canonical URL including the active `#<work>:<local_id>|...` hash.
 
 ### MT-WEB-06: Specialized Wave 1 Work Renderers (`REQ-ARCH-03`, `REQ-DATA-06..09`)
@@ -251,8 +254,9 @@ This document lists manual verification checklists for **Canon Contextus** acros
    ```powershell
    npm --prefix web run preview
    ```
-   Test across both desktop (`1440x900`) and mobile (`390x844`) viewports:
-   - Open `http://localhost:4173/#douay-rheims:John.6.54|catechism-of-trent:2.4.25|catechism-ccc:1384`.
+   Test both **Warm Parchment Light (`[data-theme="light"]`)** and **Dark (`[data-theme="dark"]`)** themes across **Desktop (`1440x900`)** and **Mobile (`390x844`)** viewports:
+   - Open the Welcome Shelf (`http://localhost:4173/`) and the representative multi-work Card Deck (`http://localhost:4173/#douay-rheims:John.6.54|catechism-of-trent:2.4.25|baltimore-catechism:L23.Q905|catechism-ccc:1384`).
+   - Confirm clean typography, pleasing color harmony, high contrast, and zero mobile horizontal overflow (`documentElement.scrollWidth <= window.innerWidth`).
    - Run citation jump queries (`Ps 23:1`, `John vi. 54`, `CCC 1384`) and a live Pagefind full-text query (`bread of life`).
 2. **Post-Deploy GitHub Pages Smoke Check:** After merging to `main`, verify `.github/workflows/deploy.yml` succeeds on GitHub Actions (`gh run list --workflow deploy.yml --limit 3`) and inspect `https://canoncontextus.org/` in a browser:
    - Confirm HTTPS serves cleanly without certificate errors, `https://canoncontextus.org/CNAME` resolves to `canoncontextus.org`, and view-source confirms `<link rel="canonical" href="https://canoncontextus.org/" />` and Open Graph tags.
