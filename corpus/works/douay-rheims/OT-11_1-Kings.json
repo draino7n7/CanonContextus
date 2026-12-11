@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "Now king David was old, and advanced in years: and when he was covered with clothes, he was not warm."
+        "text": "Now king David was old, and advanced in years: and when he was covered with clothes, he was not warm.",
+        "paragraph_start": true
       },
       "2": {
         "text": "His servants therefore said to him: Let us seek for our lord the king, a young virgin, and let her stand before the king, and cherish him, and sleep in his bosom, and warm our lord the king."
@@ -29,7 +30,8 @@
         "text": "And the damsel was exceeding beautiful, and she slept with the king: and served him, but the king did not know her."
       },
       "5": {
-        "text": "And Adonias the son of Haggith exalted himself, saying: I will be king. And he made himself chariots and horsemen, and fifty men to run before him."
+        "text": "And Adonias the son of Haggith exalted himself, saying: I will be king. And he made himself chariots and horsemen, and fifty men to run before him.",
+        "paragraph_start": true
       },
       "6": {
         "text": "Neither did his father rebuke him at any time, saying: Why hast thou done this? And he also was very beautiful, the next in birth after Absalom."
@@ -47,7 +49,8 @@
         "text": "But Nathan the prophet, and Banaias, and all the valiant men, and Solomon his brother, he invited not."
       },
       "11": {
-        "text": "And Nathan said to Bethsabee the mother of Solomon: Hast thou not heard that Adonias the son of Haggith reigneth, and our lord David knoweth it not?"
+        "text": "And Nathan said to Bethsabee the mother of Solomon: Hast thou not heard that Adonias the son of Haggith reigneth, and our lord David knoweth it not?",
+        "paragraph_start": true
       },
       "12": {
         "text": "Now then come, take my counsel and save thy life, and the life of thy son Solomon."
@@ -59,7 +62,8 @@
         "text": "And while thou art yet speaking there with the king, I will come in after thee, and will fill up thy words."
       },
       "15": {
-        "text": "So Bethsabee went in to the king into the chamber: now the king was very old, and Abisag the Sunamitess ministered to him."
+        "text": "So Bethsabee went in to the king into the chamber: now the king was very old, and Abisag the Sunamitess ministered to him.",
+        "paragraph_start": true
       },
       "16": {
         "text": "Bethsabee bowed herself, and worshipped the king. And the king said to her: What is thy will?"
@@ -80,7 +84,8 @@
         "text": "Otherwise it shall come to pass, when my lord the king sleepeth with his fathers, that I and my son Solomon shall be counted offenders."
       },
       "22": {
-        "text": "As she was yet speaking with the king, Nathan the prophet came."
+        "text": "As she was yet speaking with the king, Nathan the prophet came.",
+        "paragraph_start": true
       },
       "23": {
         "text": "And they told the king, saying: Nathan the prophet is here. And when he was come in before the king, and had worshipped, bowing down to the ground,"
@@ -98,7 +103,8 @@
         "text": "Is this word come out from my lord the king, and hast thou not told me thy servant who should sit on the throne of my lord the king after him?"
       },
       "28": {
-        "text": "And king David answered and said: Call to me Bethsabee. And when she was come in to the king, and stood before him,"
+        "text": "And king David answered and said: Call to me Bethsabee. And when she was come in to the king, and stood before him,",
+        "paragraph_start": true
       },
       "29": {
         "text": "The king swore and said: As the Lord liveth, who hath delivered my soul out of all distress,"
@@ -110,7 +116,8 @@
         "text": "And Bethsabee bowing with her face to the earth worshipped the king, saying: May my lord David live for ever."
       },
       "32": {
-        "text": "King David also said: Call me Sadoc the priest, and Nathan the prophet, and Banaias the son of Joiada. And when they were come in before the king,"
+        "text": "King David also said: Call me Sadoc the priest, and Nathan the prophet, and Banaias the son of Joiada. And when they were come in before the king,",
+        "paragraph_start": true
       },
       "33": {
         "text": "He said to them: Take with you the servants of your lord, and set my son Solomon upon my mule: and bring him to Gihon."
@@ -137,7 +144,8 @@
         "text": "And all the multitude went up after him, and the people played with pipes, and rejoiced with a great joy, and the earth rang with the noise of their cry."
       },
       "41": {
-        "text": "And Adonias, and all that were invited by him, heard it, and now the feast was at an end: Joab also hearing the sound of the trumpet, said: What meaneth this noise of the city in an uproar?"
+        "text": "And Adonias, and all that were invited by him, heard it, and now the feast was at an end: Joab also hearing the sound of the trumpet, said: What meaneth this noise of the city in an uproar?",
+        "paragraph_start": true
       },
       "42": {
         "text": "While he yet spoke, Jonathan the son of Abiathar the priest came: and Adonias said to him: Come in, because thou art a valiant man, and bringest good news."
@@ -164,7 +172,8 @@
         "text": "Then all the guests of Adonias were afraid, and they all arose and every man went his way."
       },
       "50": {
-        "text": "And Adonias fearing Solomon, arose, and went, and took hold on the horn of the altar."
+        "text": "And Adonias fearing Solomon, arose, and went, and took hold on the horn of the altar.",
+        "paragraph_start": true
       },
       "51": {
         "text": "And they told Solomon, saying: Behold Adonias, fearing king Solomon, hath taken hold of the horn of the altar, saying: Let king Solomon swear to me this day, that he will not kill his servant with the sword."
@@ -178,7 +187,8 @@
     },
     "2": {
       "1": {
-        "text": "And the days of David drew nigh that he should die, and he charged his son Solomon, saying:"
+        "text": "And the days of David drew nigh that he should die, and he charged his son Solomon, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "I am going the way of all flesh: take thou courage, and shew thyself a man."
@@ -217,10 +227,12 @@
         "text": "And the days that David reigned in Israel, were forty years: in Hebron he reigned seven years, in Jerusalem thirty-three."
       },
       "12": {
-        "text": "And Solomon sat upon the throne of his father David, and his kingdom was strengthened exceedingly."
+        "text": "And Solomon sat upon the throne of his father David, and his kingdom was strengthened exceedingly.",
+        "paragraph_start": true
       },
       "13": {
-        "text": "And Adonias the son of Haggith came to Bethsabee the mother of Solomon. And she said to him: Is thy coming peaceable? he answered: Peaceable."
+        "text": "And Adonias the son of Haggith came to Bethsabee the mother of Solomon. And she said to him: Is thy coming peaceable? he answered: Peaceable.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And he added: I have a word to speak with thee. She said to him: Speak. And he said:"
@@ -238,7 +250,8 @@
         "text": "And Bethsabee said: Well, I will speak for thee to the king."
       },
       "19": {
-        "text": "Then Bethsabee came to king Solomon, to speak to him for Adonias: and the king arose to meet her, and bowed to her, and sat down upon his throne: and a throne was set for the king’s mother, and she sat on his right hand."
+        "text": "Then Bethsabee came to king Solomon, to speak to him for Adonias: and the king arose to meet her, and bowed to her, and sat down upon his throne: and a throne was set for the king’s mother, and she sat on his right hand.",
+        "paragraph_start": true
       },
       "20": {
         "text": "And she said to him: I desire one small petition of thee, do not put me to confusion. And the king said to her: My mother, ask: for I must not turn away thy face."
@@ -259,13 +272,15 @@
         "text": "And king Solomon sent by the hand of Banaias the son of Joiada, who slew him, and he died."
       },
       "26": {
-        "text": "And the king said also to Abiathar the priest: Go to Anathoth to thy lands, for indeed thou art worthy of death: but I will not at this time put thee to death, because thou didst carry the ark of the Lord God before David my father, and hast endured trouble in all the troubles my father endured."
+        "text": "And the king said also to Abiathar the priest: Go to Anathoth to thy lands, for indeed thou art worthy of death: but I will not at this time put thee to death, because thou didst carry the ark of the Lord God before David my father, and hast endured trouble in all the troubles my father endured.",
+        "paragraph_start": true
       },
       "27": {
         "text": "So Solomon cast out Abiathar, from being the priest of the Lord, that the word of the Lord might be fulfilled, which he spoke concerning the house of Deli in Silo."
       },
       "28": {
-        "text": "And the news came to Joab, because Joab had turned after Adonias, and had not turned after Solomon: and Joab fled into the tabernacle of the Lord and laid hold on the horn of the altar."
+        "text": "And the news came to Joab, because Joab had turned after Adonias, and had not turned after Solomon: and Joab fled into the tabernacle of the Lord and laid hold on the horn of the altar.",
+        "paragraph_start": true
       },
       "29": {
         "text": "And it was told king Solomon, that Joab was fled into the tabernacle of the Lord, and was by the altar: and Solomon sent Banaias the son of Joiada, saying: Go, kill him."
@@ -286,10 +301,12 @@
         "text": "So Banaias the son of Joiada went up, and setting upon him slew him, and he was buried in his house in the desert."
       },
       "35": {
-        "text": "And the king appointed Banaias the son of Joiada in his room over the army, and Sadoc the priest he put in the place of Abiathar."
+        "text": "And the king appointed Banaias the son of Joiada in his room over the army, and Sadoc the priest he put in the place of Abiathar.",
+        "paragraph_start": true
       },
       "36": {
-        "text": "The king also sent, and called for Semei, and said to him: Build thee a house in Jerusalem, and dwell there: and go not out from thence any whither."
+        "text": "The king also sent, and called for Semei, and said to him: Build thee a house in Jerusalem, and dwell there: and go not out from thence any whither.",
+        "paragraph_start": true
       },
       "37": {
         "text": "For on what day soever thou shalt go out, and shalt pass over the brook Cedron, know that thou shalt be put to death: thy blood shall be upon thy own head:"
@@ -324,7 +341,8 @@
     },
     "3": {
       "1": {
-        "text": "And the kingdom was established in the hand of Solomon, and he made affinity with Pharao the king of Egypt: for he took his daughter, and brought her into the city of David, until he had made an end of building his own house, and the house of the Lord, and the wall of Jerusalem round about."
+        "text": "And the kingdom was established in the hand of Solomon, and he made affinity with Pharao the king of Egypt: for he took his daughter, and brought her into the city of David, until he had made an end of building his own house, and the house of the Lord, and the wall of Jerusalem round about.",
+        "paragraph_start": true
       },
       "2": {
         "text": "But yet the people sacrificed in the high places: far there was no temple built to the name of the Lord until that day.",
@@ -339,7 +357,8 @@
         "text": "He went therefore to Gabaon, to sacrifice there: for that was the great high place: a thousand victims for holocausts did Solomon offer upon that altar in Gabaon."
       },
       "5": {
-        "text": "And the Lord appeared to Solomon in a dream by night, saying: Ask what thou wilt that I should give thee."
+        "text": "And the Lord appeared to Solomon in a dream by night, saying: Ask what thou wilt that I should give thee.",
+        "paragraph_start": true
       },
       "6": {
         "text": "And Solomon said: Thou hast shewn great mercy to thy servant David my father, even at, he walked before thee in truth, and justice, and an upright heart with thee: and thou hast kept thy great mercy for him, and hast given him a son to sit on his throne, as it is this day."
@@ -372,7 +391,8 @@
         "text": "And Solomon awaked, and perceived that it was a dream: and when he was come to Jerusalem, he stood before the ark of the covenant of the Lord, and offered holocausts, and sacrificed victims of peace offerings, and made a great feast for all his servants."
       },
       "16": {
-        "text": "Then there came two women that were harlots, to the king, and stood before him:"
+        "text": "Then there came two women that were harlots, to the king, and stood before him:",
+        "paragraph_start": true
       },
       "17": {
         "text": "And one of them said: I beseech thee, my lord, I and this woman dwelt in one house, and I was delivered of a child with her in the chamber."
@@ -393,7 +413,8 @@
         "text": "And the other woman answered: It is not so as thou sayest, but thy child is dead, and mine is alive. On the contrary she said: Thou liest: for my child liveth, and thy child is dead. And in this manner they strove before the king."
       },
       "23": {
-        "text": "Then said the king: The one saith, My child is alive, and thy child is dead. And the other answereth: Nay, but thy child is dead, and mine liveth."
+        "text": "Then said the king: The one saith, My child is alive, and thy child is dead. And the other answereth: Nay, but thy child is dead, and mine liveth.",
+        "paragraph_start": true
       },
       "24": {
         "text": "The king therefore said: Bring me a sword. And when they had brought a sword before the king,"
@@ -413,7 +434,8 @@
     },
     "4": {
       "1": {
-        "text": "And king Solomon reigned over all Israel:"
+        "text": "And king Solomon reigned over all Israel:",
+        "paragraph_start": true
       },
       "2": {
         "text": "And these were the princes which he had: Azarias the son of Sadoc the priest:"
@@ -434,7 +456,8 @@
         "text": "And Ahisar governor of the house: and Adoniram the son of Abda over the tribute."
       },
       "7": {
-        "text": "And Solomon had twelve governors over all Israel, who provided victuals for the king and for his household: for every one provided necessaries, each man his month in the year."
+        "text": "And Solomon had twelve governors over all Israel, who provided victuals for the king and for his household: for every one provided necessaries, each man his month in the year.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And these are their names: Benhur, in mount Ephraim,"
@@ -455,7 +478,8 @@
         "text": "Bengaber in Ramoth Galaad: he had the towns of Jair the son of Manasses in Galaad, he was chief in all the country of Argob, which is in Basan, threescore great cities with walls, and brazen bolts."
       },
       "14": {
-        "text": "Abinadab the son of Addo was chief in Manaim."
+        "text": "Abinadab the son of Addo was chief in Manaim.",
+        "paragraph_start": true
       },
       "15": {
         "text": "Achimaas in Nephtali: he also had Basemath the daughter of Solomon to wife."
@@ -473,7 +497,8 @@
         "text": "Gaber the son of Uri, in the land of Galaad, in the land of Sehon the king of the Amorrhites and of Og the king of Basan, over all that were in that land."
       },
       "20": {
-        "text": "Juda and Israel were innumerable, as the sand of the sea in multitude: eating and drinking, and rejoicing."
+        "text": "Juda and Israel were innumerable, as the sand of the sea in multitude: eating and drinking, and rejoicing.",
+        "paragraph_start": true
       },
       "21": {
         "text": "And Solomon had under him all the kingdoms from the river to the land of the Philistines, even to the border of Egypt: and they brought him presents, and served him, all the days of his life.",
@@ -482,7 +507,8 @@
         ]
       },
       "22": {
-        "text": "And the provision of Solomon for each day was thirty measures of fine flour, and threescore measures of meal,"
+        "text": "And the provision of Solomon for each day was thirty measures of fine flour, and threescore measures of meal,",
+        "paragraph_start": true
       },
       "23": {
         "text": "Ten fat oxen and twenty out of the pastures, and a hundred rams, besides venison of harts, roes, and buffles, and fatted fowls."
@@ -494,7 +520,8 @@
         "text": "And Juda and Israel dwelt without any fear, every one under his vine, and under his fig tree, from Dan to Bersabee, all the days of Solomon."
       },
       "26": {
-        "text": "And Solomon had forty thousand stalls of chariot horses, and twelve thousand for the saddle."
+        "text": "And Solomon had forty thousand stalls of chariot horses, and twelve thousand for the saddle.",
+        "paragraph_start": true
       },
       "27": {
         "text": "And the foresaid governors of the king fed them: and they furnished the necessaries also for king Solomon’s table, with great care in their time."
@@ -503,7 +530,8 @@
         "text": "They brought barley also and straw for the horses, and beasts, to the place where the king was, according as it was appointed them."
       },
       "29": {
-        "text": "And God gave to Solomon wisdom and understanding exceeding much, and largeness of heart as the sand that is on the sea shore."
+        "text": "And God gave to Solomon wisdom and understanding exceeding much, and largeness of heart as the sand that is on the sea shore.",
+        "paragraph_start": true
       },
       "30": {
         "text": "And the wisdom of Solomon surpassed the wisdom of all the Orientals, and of the Egyptians,"
@@ -526,7 +554,8 @@
     },
     "5": {
       "1": {
-        "text": "And Hiram king of Tyre sent his servants to Solomon: for he heard that they had anointed him king in the room of his father: for Hiram had always been David’s friend."
+        "text": "And Hiram king of Tyre sent his servants to Solomon: for he heard that they had anointed him king in the room of his father: for Hiram had always been David’s friend.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And Solomon sent to Hiram, saying:"
@@ -544,7 +573,8 @@
         "text": "Give orders therefore that thy servants cut me down cedar trees out of Libanus, and let my servants be with thy servants: and I will give thee the hire of thy servants whatsoever thou wilt ask, for thou knowest how there is not among my people a man that has skill to hew wood like to the Sidonians."
       },
       "7": {
-        "text": "Now when Hiram had heard the words of Solomon, he rejoiced exceedingly, and said: Blessed be the Lord God this day, who hath given to David a very wise son over this numerous people."
+        "text": "Now when Hiram had heard the words of Solomon, he rejoiced exceedingly, and said: Blessed be the Lord God this day, who hath given to David a very wise son over this numerous people.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And Hiram sent to Solomon, saying: I have heard all thou hast desired of me: and I will do all thy desire concerning cedar trees, and fir trees."
@@ -553,7 +583,8 @@
         "text": "My servants shall bring them down from Libanus to the sea: and I will put them together in floats in the sea, and convey them to the place, which thou shalt signify to me; and will land them there, and thou shalt receive them: and thou shalt allow me necessaries, to furnish food for my household."
       },
       "10": {
-        "text": "So Hiram gave Solomon cedar trees, and fir trees, according to all his desire."
+        "text": "So Hiram gave Solomon cedar trees, and fir trees, according to all his desire.",
+        "paragraph_start": true
       },
       "11": {
         "text": "And Solomon allowed Hiram twenty thousand measures of wheat, for provision for his house, and twenty measures of the purest oil: thus gave Solomon to Hiram every year."
@@ -562,7 +593,8 @@
         "text": "And the Lord gave wisdom to Solomon, as he promised him: and there was peace between Hiram and Solomon, and they two made a league together."
       },
       "13": {
-        "text": "And king Solomon chose workmen cut of all Israel, and the levy was of thirty thousand men."
+        "text": "And king Solomon chose workmen cut of all Israel, and the levy was of thirty thousand men.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And he sent them to Libanus, ten thousand every month by turns, so that two months they were at home: and Adoniram was over this levy."
@@ -582,7 +614,8 @@
     },
     "6": {
       "1": {
-        "text": "And it came to pass in the four hundred and eightieth year after the children of Israel came out of the land of Egypt, in the fourth year of the reign of Solomon over Israel, in the month Zio (the same is the second month), he began to build a house to the Lord."
+        "text": "And it came to pass in the four hundred and eightieth year after the children of Israel came out of the land of Egypt, in the fourth year of the reign of Solomon over Israel, in the month Zio (the same is the second month), he began to build a house to the Lord.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the house, which king Solomon built to the Lord, was threescore cubits in length, and twenty cubits in breadth, and thirty cubits in height."
@@ -595,6 +628,7 @@
       },
       "5": {
         "text": "And upon the wall of the temple he built floors round about, in the walls of the house round about the temple and the oracle, and he made sides round about.",
+        "paragraph_start": true,
         "footnotes": [
           "Upon the wall, i. e., joining to the wall.—Ibid. He built floors round about.... Chambers or cells adjoining to the temple, for the use of the temple and of the priests, so contrived as to be between the inward and outward wall of the temple, in three stories, one above another.—Ibid. The oracle.... The inner temple or holy of holies, where God gave his oracles."
         ]
@@ -618,7 +652,8 @@
         "text": "And he built a floor over all the house five cubits in height, and he covered the house with timber of cedar."
       },
       "11": {
-        "text": "And the word of the Lord came to Solomon, saying:"
+        "text": "And the word of the Lord came to Solomon, saying:",
+        "paragraph_start": true
       },
       "12": {
         "text": "This house, which thou buildest, if thou wilt walk in my statutes, and execute my judgments, and keep all my commandments, walking in them, I will fulfill my word to thee which I spoke to David thy father."
@@ -630,7 +665,8 @@
         "text": "So Solomon built the house and finished it."
       },
       "15": {
-        "text": "And he built the walls of the house on the inside, with boards of cedar, from the floor of the house to the top of the walls, and to the roots, he covered it with boards of cedar on the inside: and he covered the floor of the house with planks of fir."
+        "text": "And he built the walls of the house on the inside, with boards of cedar, from the floor of the house to the top of the walls, and to the roots, he covered it with boards of cedar on the inside: and he covered the floor of the house with planks of fir.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And he built up twenty cubits with boards of cedar at the hinder part of the temple, from the floor to the top: and made the inner house of the oracle to be the holy of holies."
@@ -654,7 +690,8 @@
         "text": "And there was nothing in the temple that was not covered with gold: the whole altar of the oracle he covered also with gold."
       },
       "23": {
-        "text": "And he made in the oracle two cherubims of olive tree, of ten cubits in height."
+        "text": "And he made in the oracle two cherubims of olive tree, of ten cubits in height.",
+        "paragraph_start": true
       },
       "24": {
         "text": "One wing of the cherub was five cubits, and the other wing of the cherub was five cubits: that is, in all ten cubits, from the extremity of one wing to the extremity of the other wing."
@@ -678,7 +715,8 @@
         "text": "And the floor of the house he also overlaid with gold within and without."
       },
       "31": {
-        "text": "And in the entrance of the oracle he made little doors of olive tree, and posts of five corners,"
+        "text": "And in the entrance of the oracle he made little doors of olive tree, and posts of five corners,",
+        "paragraph_start": true
       },
       "32": {
         "text": "And two doors of olive tree: and he carved upon them figures of cherubims, and figures of palm trees, and carvings very much projecting: and he overlaid them with gold: and he covered both the cherubims and the palm trees, and the other things with gold."
@@ -693,10 +731,12 @@
         "text": "And he carved cherubims, and palm trees, and carved work standing very much out: and he overlaid all with golden plates in square work by rule."
       },
       "36": {
-        "text": "And he built the inner court with three rows of polished stones, and one row of beams of cedar."
+        "text": "And he built the inner court with three rows of polished stones, and one row of beams of cedar.",
+        "paragraph_start": true
       },
       "37": {
-        "text": "In the fourth year was the house of the Lord founded in the month Zio:"
+        "text": "In the fourth year was the house of the Lord founded in the month Zio:",
+        "paragraph_start": true
       },
       "38": {
         "text": "And in the eleventh year in the month Bul (which is the eighth month) the house was finished in all the works thereof, and in all the appurtenances thereof: and he was seven years in building it."
@@ -704,10 +744,12 @@
     },
     "7": {
       "1": {
-        "text": "And Solomon built his own house in thirteen years, and brought it to perfection."
+        "text": "And Solomon built his own house in thirteen years, and brought it to perfection.",
+        "paragraph_start": true
       },
       "2": {
-        "text": "He built also the house of the forest of Libanus, the length of it was a hundred cubits, and the breadth fifty cubits, and the height thirty cubits: and four galleries between pillars of cedar: for he had cut cedar trees into pillars."
+        "text": "He built also the house of the forest of Libanus, the length of it was a hundred cubits, and the breadth fifty cubits, and the height thirty cubits: and four galleries between pillars of cedar: for he had cut cedar trees into pillars.",
+        "paragraph_start": true
       },
       "3": {
         "text": "And he covered the whole vault with boards of cedar, and it was held up with five and forty pillars. And one row had fifteen pillars,"
@@ -719,13 +761,16 @@
         "text": "And looking one upon another, with equal space between the pillars, and over the pillars were square beams in all things equal."
       },
       "6": {
-        "text": "And he made a porch of pillars of fifty cubits in length, and thirty cubits in breadth: and another porch before the greater porch: and pillars, and chapiters upon the pillars."
+        "text": "And he made a porch of pillars of fifty cubits in length, and thirty cubits in breadth: and another porch before the greater porch: and pillars, and chapiters upon the pillars.",
+        "paragraph_start": true
       },
       "7": {
-        "text": "He made also the porch of the throne, wherein is the seat of judgment: and covered it with cedar wood from the floor to the top."
+        "text": "He made also the porch of the throne, wherein is the seat of judgment: and covered it with cedar wood from the floor to the top.",
+        "paragraph_start": true
       },
       "8": {
-        "text": "And in the midst of the porch, was a small house where he sat in judgment, of the like work. He made also a house for the daughter of Pharao (whom Solomon had taken to wife) of the same work, as this porch,"
+        "text": "And in the midst of the porch, was a small house where he sat in judgment, of the like work. He made also a house for the daughter of Pharao (whom Solomon had taken to wife) of the same work, as this porch,",
+        "paragraph_start": true
       },
       "9": {
         "text": "All of costly stones, which were sawed by a certain rule and measure both within and without: from the foundation to the top of the walls, and without unto the great court."
@@ -740,7 +785,8 @@
         "text": "And the greater court was made round with three rows of hewed stones, and one row of planks of cedar, moreover also in the inner court of the house of the Lord, and in the porch of the house."
       },
       "13": {
-        "text": "And king Solomon sent, and brought Hiram from Tyre,"
+        "text": "And king Solomon sent, and brought Hiram from Tyre,",
+        "paragraph_start": true
       },
       "14": {
         "text": "The son of a widow woman of the tribe of Nephtali, whose father was a Tyrian, an artificer in brass, and full of wisdom, and understanding, and skill to work all work in brass. And when he was come to king Solomon, he wrought all his work."
@@ -773,7 +819,8 @@
         "text": "And upon the tops of the pillars he made lily work: so the work of the pillars was finished."
       },
       "23": {
-        "text": "He made also a molten sea of ten cubits from brim to brim, round all about; the height of it was five cubits, and a line of thirty cubits compassed it round about."
+        "text": "He made also a molten sea of ten cubits from brim to brim, round all about; the height of it was five cubits, and a line of thirty cubits compassed it round about.",
+        "paragraph_start": true
       },
       "24": {
         "text": "And a graven work under the brim of it compassed it, for ten cubits going about the sea: there were two rows cast of chamfered sculptures."
@@ -802,7 +849,8 @@
         ]
       },
       "27": {
-        "text": "And he made ten bases of brass, every base was four cubits in length, and four cubits in breadth, and three cubits high."
+        "text": "And he made ten bases of brass, every base was four cubits in length, and four cubits in breadth, and three cubits high.",
+        "paragraph_start": true
       },
       "28": {
         "text": "And the work itself of the bases, was intergraven: and there were gravings between the joinings."
@@ -835,13 +883,15 @@
         "text": "After this manner he made ten bases, of one casting and measure, and the like graving."
       },
       "38": {
-        "text": "He made also ten lavers of brass: one laver contained four bases, and was of four cubits: and upon every base, in all ten, he put as many lavers."
+        "text": "He made also ten lavers of brass: one laver contained four bases, and was of four cubits: and upon every base, in all ten, he put as many lavers.",
+        "paragraph_start": true
       },
       "39": {
         "text": "And he set the ten bases, five on the right side of the temple, and five on the left: and the sea he put on the right side of the temple over against the east southward."
       },
       "40": {
-        "text": "And Hiram made caldrons, and shovels, and basins, and finished all the work of king Solomon in the temple of the Lord."
+        "text": "And Hiram made caldrons, and shovels, and basins, and finished all the work of king Solomon in the temple of the Lord.",
+        "paragraph_start": true
       },
       "41": {
         "text": "The two pillars and the two cords of the chapiters, upon the chapiters of the pillars: and the two networks, to cover the two cords, that were upon the top of the pillars."
@@ -865,7 +915,8 @@
         "text": "And Solomon placed all the vessels: but for exceeding great multitude the brass could not be weighed."
       },
       "48": {
-        "text": "And Solomon made all the vessels for the house of the Lord: the altar of gold, and the table of gold, upon which the leaves of proposition should be set:"
+        "text": "And Solomon made all the vessels for the house of the Lord: the altar of gold, and the table of gold, upon which the leaves of proposition should be set:",
+        "paragraph_start": true
       },
       "49": {
         "text": "And the golden candlesticks, five on the right hand, and five on the left, over against the oracle, of pure gold: and the flowers like lilies, and the lamps over them of gold: and golden snuffers,"
@@ -879,7 +930,8 @@
     },
     "8": {
       "1": {
-        "text": "Then all the ancients of Israel with the princes of the tribes, and the heads of the families of the children of Israel were assembled to king Solomon in Jerusalem: that they might carry the ark of the covenant of the Lord out of the city of David, that is, out of Sion."
+        "text": "Then all the ancients of Israel with the princes of the tribes, and the heads of the families of the children of Israel were assembled to king Solomon in Jerusalem: that they might carry the ark of the covenant of the Lord out of the city of David, that is, out of Sion.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And all Israel assembled themselves to king Solomon on the festival day in the month of Ethanim, the same is the seventh month."
@@ -929,7 +981,8 @@
         "text": "And the priests could not stand to minister because of the cloud: for the glory of the Lord had filled the house of the Lord."
       },
       "12": {
-        "text": "Then Solomon said: The Lord said that he would dwell in a cloud."
+        "text": "Then Solomon said: The Lord said that he would dwell in a cloud.",
+        "paragraph_start": true
       },
       "13": {
         "text": "Building I have built a house for thy dwelling, to be thy most firm throne for ever."
@@ -959,7 +1012,8 @@
         "text": "And I have set there a place for the ark, wherein is the covenant of the Lord, which he made with our fathers, when they came out of the land of Egypt."
       },
       "22": {
-        "text": "And Solomon stood before the altar of the Lord in the sight of the assembly of Israel, and spread forth his hands towards heaven;"
+        "text": "And Solomon stood before the altar of the Lord in the sight of the assembly of Israel, and spread forth his hands towards heaven;",
+        "paragraph_start": true
       },
       "23": {
         "text": "And said: Lord God of Israel, there is no God like thee in heaven above, or on earth beneath: who keepest covenant and mercy with thy servants that have walked before thee with all their heart."
@@ -986,25 +1040,29 @@
         "text": "That thou mayest hearken to the supplication of thy servant and of thy people Israel, whatsoever they shall pray for in this place, and hear them in the place of thy dwelling in heaven; and when thou hearest, shew them mercy."
       },
       "31": {
-        "text": "If any man trespass against his neighbour, and have an oath upon him, wherewith he is bound: and come because of the oath before thy altar to thy house,"
+        "text": "If any man trespass against his neighbour, and have an oath upon him, wherewith he is bound: and come because of the oath before thy altar to thy house,",
+        "paragraph_start": true
       },
       "32": {
         "text": "Then hear thou in heaven: and do, and judge thy servants, condemning the wicked, and bringing his way upon his own head, and justifying the just, and rewarding him according to his justice."
       },
       "33": {
-        "text": "If thy people Israel shall fly before their enemies, (because they will sin against thee,) and doing penance, and confessing to thy name, shall come, and pray, and make supplications to thee in this house:"
+        "text": "If thy people Israel shall fly before their enemies, (because they will sin against thee,) and doing penance, and confessing to thy name, shall come, and pray, and make supplications to thee in this house:",
+        "paragraph_start": true
       },
       "34": {
         "text": "Then hear thou in heaven, and forgive the sin of thy people Israel, and bring them back to the land which thou gavest to their fathers."
       },
       "35": {
-        "text": "If heaven shall be shut up, and there shall be no rain, because of their sins, and they praying in this place, shall do penance to thy name, and shall be converted from their sins, by occasion of their afflictions:"
+        "text": "If heaven shall be shut up, and there shall be no rain, because of their sins, and they praying in this place, shall do penance to thy name, and shall be converted from their sins, by occasion of their afflictions:",
+        "paragraph_start": true
       },
       "36": {
         "text": "Then hear thou them in heaven, and forgive the sins of thy servants, and of thy people Israel: and shew them the good way wherein they should walk, and give rain upon thy land, which thou hast given to thy people in possession."
       },
       "37": {
-        "text": "If a famine arise in the land, or a pestilence, or corrupt air, or blasting, or locust, or mildew, if their enemy afflict them besieging the gates, whatsoever plague, whatsoever infirmity,"
+        "text": "If a famine arise in the land, or a pestilence, or corrupt air, or blasting, or locust, or mildew, if their enemy afflict them besieging the gates, whatsoever plague, whatsoever infirmity,",
+        "paragraph_start": true
       },
       "38": {
         "text": "Whatsoever curse or imprecation shall happen to any man of thy people Israel: when a man shall know the wound of his own heart, and shall spread forth his hands in this house,"
@@ -1025,7 +1083,8 @@
         "text": "Then hear thou in heaven, in the firmament of thy dwelling place, and do all those things, for which that stranger shall call upon thee: that all the people of the earth may learn to fear thy name, as do thy people Israel, and may prove that thy name is called upon on this house, which I have built."
       },
       "44": {
-        "text": "If thy people go out to war against their enemies, by what way soever thou shalt send them, they shall pray to thee towards the way of the city, which thou hast chosen, and towards the house, which I have built to thy name:"
+        "text": "If thy people go out to war against their enemies, by what way soever thou shalt send them, they shall pray to thee towards the way of the city, which thou hast chosen, and towards the house, which I have built to thy name:",
+        "paragraph_start": true
       },
       "45": {
         "text": "And then hear thou in heaven their prayers, and their supplications, and do judgment for them."
@@ -1055,7 +1114,8 @@
         "text": "For thou hast separated them to thyself for an inheritance from among all the people of the earth, as thou hast spoken by Moses thy servant, when thou broughtest our fathers out of Egypt, O Lord God."
       },
       "54": {
-        "text": "And it came to pass, when Solomon had made an end of praying all this prayer and supplication to the Lord, that he rose from before the altar of the Lord: for he had fixed both knees on the ground, and had spread his hands towards heaven."
+        "text": "And it came to pass, when Solomon had made an end of praying all this prayer and supplication to the Lord, that he rose from before the altar of the Lord: for he had fixed both knees on the ground, and had spread his hands towards heaven.",
+        "paragraph_start": true
       },
       "55": {
         "text": "And he stood and blessed all the assembly of Israel with a, loud voice, saying:"
@@ -1079,7 +1139,8 @@
         "text": "Let our hearts also be perfect with the Lord our God, that we may walk in his statutes, and keep his commandments, as at this day."
       },
       "62": {
-        "text": "And the king, and all Israel him, offered victims before the Lord."
+        "text": "And the king, and all Israel him, offered victims before the Lord.",
+        "paragraph_start": true
       },
       "63": {
         "text": "And Solomon slew victims of peace offerings, which he sacrificed to the Lord, two and twenty thousand oxen, and hundred and twenty thousand sheep: so the king, and the children of Israel dedicated the temple of the Lord."
@@ -1096,7 +1157,8 @@
     },
     "9": {
       "1": {
-        "text": "And it came to pass when Solomon had finished the building of the house of the Lord, and the king’s house, and all that he desired, and was pleased to do,"
+        "text": "And it came to pass when Solomon had finished the building of the house of the Lord, and the king’s house, and all that he desired, and was pleased to do,",
+        "paragraph_start": true
       },
       "2": {
         "text": "That the Lord appeared to him the second time, as he had appeared to him in Gabaon."
@@ -1126,7 +1188,8 @@
         "text": "And they shall answer: Because they forsook the Lord their God, who brought their fathers out of the land of Egypt, and followed strange gods, and adored them, and worshipped them: therefore hath the Lord brought upon them all this evil."
       },
       "10": {
-        "text": "And when twenty years were ended after Solomon had built the two houses, that is, the house of the Lord, and the house of the king,"
+        "text": "And when twenty years were ended after Solomon had built the two houses, that is, the house of the Lord, and the house of the king,",
+        "paragraph_start": true
       },
       "11": {
         "text": "(Hiram the king of Tyre furnishing Solomon with cedar trees and fir trees, and gold according to all he had need of.) then Solomon gave Hiram twenty cities in the land of Galilee."
@@ -1144,7 +1207,8 @@
         "text": "And Hiram sent to king Solomon a hundred and twenty talents of gold."
       },
       "15": {
-        "text": "This is the sum of the expenses, which king Solomon offered to build the house of the Lord, and his own house, and Mello, and the wall of Jerusalem, and Heser, and Mageddo, and Gazer."
+        "text": "This is the sum of the expenses, which king Solomon offered to build the house of the Lord, and his own house, and Mello, and the wall of Jerusalem, and Heser, and Mageddo, and Gazer.",
+        "paragraph_start": true
       },
       "16": {
         "text": "Pharao the king of Egypt came up and took Gazer, and burnt it with fire: and slew the Chanaanite that dwelt in the city, and gave it for a dowry to his daughter, Solomon’s wife."
@@ -1171,13 +1235,16 @@
         "text": "And there were five hundred and fifty chief officers set over all the works of Solomon, and they had people under them, and had charge over the appointed works."
       },
       "24": {
-        "text": "And the daughter of Pharao came up out of the city of David to her house, which Solomon had built for her: then did he build Mello."
+        "text": "And the daughter of Pharao came up out of the city of David to her house, which Solomon had built for her: then did he build Mello.",
+        "paragraph_start": true
       },
       "25": {
-        "text": "Solomon also offered three times every year holocausts, and victims of peace offerings upon the altar which he had built to the Lord, and he burnt incense before the Lord: and the temple was finished."
+        "text": "Solomon also offered three times every year holocausts, and victims of peace offerings upon the altar which he had built to the Lord, and he burnt incense before the Lord: and the temple was finished.",
+        "paragraph_start": true
       },
       "26": {
-        "text": "And king Solomon made a fleet in Asiongaber, which is by Ailath on the shore of the Red Sea in the land of Edom."
+        "text": "And king Solomon made a fleet in Asiongaber, which is by Ailath on the shore of the Red Sea in the land of Edom.",
+        "paragraph_start": true
       },
       "27": {
         "text": "And Hiram sent his servants in the fleet, sailors that had knowledge of the sea, with the servants of Solomon."
@@ -1188,7 +1255,8 @@
     },
     "10": {
       "1": {
-        "text": "And the queen of Saba, having; heard of the fame of Solomon in the name of the Lord, came to try him with hard questions."
+        "text": "And the queen of Saba, having; heard of the fame of Solomon in the name of the Lord, came to try him with hard questions.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And entering into Jerusalem with a great train, and riches, and camels that carried spices, and an immense quantity of gold, and precious stones, she came to king Solomon, and spoke to him all that she had in her heart."
@@ -1209,7 +1277,8 @@
         "text": "Concerning thy words, and concerning thy wisdom. And I did not believe them that told me, till I came myself, and saw with my own eyes, and have found that the half hath not been told me: thy wisdom and thy works, exceed the fame which I heard."
       },
       "8": {
-        "text": "Blessed are thy men, and blessed are thy servants, who stand before thee always, and hear thy wisdom."
+        "text": "Blessed are thy men, and blessed are thy servants, who stand before thee always, and hear thy wisdom.",
+        "paragraph_start": true
       },
       "9": {
         "text": "Blessed be the Lord thy God, whom thou hast pleased, and who hath set thee upon the throne of Israel, because the Lord hath loved Israel for ever, and hath appointed thee king, to do judgment and justice."
@@ -1227,19 +1296,22 @@
         "text": "And king Solomon gave the queen of Saba all that she desired, and asked of him: besides what he offered he himself of his royal bounty. And she returned, and went to her own country with her servants."
       },
       "14": {
-        "text": "And the weight of the gold that was brought to Solomon every year, was six hundred and sixty-six talents of gold:"
+        "text": "And the weight of the gold that was brought to Solomon every year, was six hundred and sixty-six talents of gold:",
+        "paragraph_start": true
       },
       "15": {
         "text": "Besides that which the men brought him that were over the tributes, and the merchants, and they that sold by retail, and all the kings of Arabia, and the governors of the country."
       },
       "16": {
-        "text": "And Solomon made two hundred shields of the purest gold: he allowed six hundred sides of gold for the plates of one shield."
+        "text": "And Solomon made two hundred shields of the purest gold: he allowed six hundred sides of gold for the plates of one shield.",
+        "paragraph_start": true
       },
       "17": {
         "text": "And three hundred targets of fine gold: three hundred pounds of gold covered one target: and the king put them in the house of the forest of Libanus."
       },
       "18": {
-        "text": "King Solomon also made a great throne of ivory: and overlaid it with the finest gold."
+        "text": "King Solomon also made a great throne of ivory: and overlaid it with the finest gold.",
+        "paragraph_start": true
       },
       "19": {
         "text": "It had six steps: and the top of the throne was round behind: and there were two hands on either side holding the seat: and two lions stood, one at each hand."
@@ -1248,7 +1320,8 @@
         "text": "And twelve little lions stood upon the six steps on the one side and on the other: there was no such work made in any kingdom."
       },
       "21": {
-        "text": "Moreover all the vessels, out of which king Solomon drank, were of gold: and all the furniture of the house of the forest of Libanus was of most pure gold: there was no silver, nor was any account made of it in the days of Solomon:"
+        "text": "Moreover all the vessels, out of which king Solomon drank, were of gold: and all the furniture of the house of the forest of Libanus was of most pure gold: there was no silver, nor was any account made of it in the days of Solomon:",
+        "paragraph_start": true
       },
       "22": {
         "text": "For the king’s navy, once in three years, went with the navy of Hiram by sea to Tharsis, and brought from thence gold, and silver, and elephants’ teeth, and apes, and peacocks."
@@ -1257,19 +1330,22 @@
         "text": "And king Solomon exceeded all the kings of the earth in riches, and wisdom."
       },
       "24": {
-        "text": "And all the earth desired to see Solomon’s face, to hear his wisdom, which God had given in his heart."
+        "text": "And all the earth desired to see Solomon’s face, to hear his wisdom, which God had given in his heart.",
+        "paragraph_start": true
       },
       "25": {
         "text": "And every one brought him presents, vessels of silver and of gold, garments and armour, and spices, and horses and mules every year."
       },
       "26": {
-        "text": "And Solomon gathered together chariots and horsemen, and he had a thousand four hundred chariots, and twelve thousand horseman: and he bestowed them in fenced cities, and with the king in Jerusalem."
+        "text": "And Solomon gathered together chariots and horsemen, and he had a thousand four hundred chariots, and twelve thousand horseman: and he bestowed them in fenced cities, and with the king in Jerusalem.",
+        "paragraph_start": true
       },
       "27": {
         "text": "And he made silver to be as plentiful in Jerusalem as stones: and cedars to be as common as sycamores which grow in the plains."
       },
       "28": {
-        "text": "And horses were brought for Solomon out of Egypt, and Coa: for the king’s merchants brought them out of Coa, and bought them at a set price."
+        "text": "And horses were brought for Solomon out of Egypt, and Coa: for the king’s merchants brought them out of Coa, and bought them at a set price.",
+        "paragraph_start": true
       },
       "29": {
         "text": "And a chariot of four horses came out of Egypt, for six hundred sides of silver, and a horse for a hundred and fifty. And after this manner did all the kings of the Hethites, and of Syria, sell horses."
@@ -1277,7 +1353,8 @@
     },
     "11": {
       "1": {
-        "text": "And king Solomon loved many strange women besides the daughter of Pharao, and women of Moab, and of Ammon, and of Edom, and of Sidon, and of the Hethites:"
+        "text": "And king Solomon loved many strange women besides the daughter of Pharao, and women of Moab, and of Ammon, and of Edom, and of Sidon, and of the Hethites:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Of the nations concerning which the Lord said to the children of Israel: You shall not go in unto them, neither shall any of them come in to yours: for they will most certainly turn away your heart to follow their gods. And to these was Solomon joined with a most ardent love."
@@ -1301,7 +1378,8 @@
         "text": "And he did in this manner for all his wives that were strangers, who burnt incense, and offered sacrifice to their gods."
       },
       "9": {
-        "text": "And the Lord was angry with Solomon, because his mind was turned away from the Lord the God of Israel, who had appeared to him twice,"
+        "text": "And the Lord was angry with Solomon, because his mind was turned away from the Lord the God of Israel, who had appeared to him twice,",
+        "paragraph_start": true
       },
       "10": {
         "text": "And had commanded him concerning this thing, that he should not follow strange gods: but he kept not the things which the Lord commanded him."
@@ -1319,7 +1397,8 @@
         ]
       },
       "14": {
-        "text": "And the Lord raised up an adversary to Solomon, Adad the Edomite of the king’s seed, in Edom."
+        "text": "And the Lord raised up an adversary to Solomon, Adad the Edomite of the king’s seed, in Edom.",
+        "paragraph_start": true
       },
       "15": {
         "text": "For when David was in Edom, and Joab the general of the army was gone up to bury them that were slain, and had killed every male in Edom,"
@@ -1346,7 +1425,8 @@
         "text": "And Pharao said to him: Why, what is wanting to thee with me, that thou seekest to go to thy own country? But he answered: Nothing: yet I beseech thee to let me go."
       },
       "23": {
-        "text": "God also raised up against him an adversary, Razon the son of Eliada, who had fled from his master Adarezer the king of Soba:"
+        "text": "God also raised up against him an adversary, Razon the son of Eliada, who had fled from his master Adarezer the king of Soba:",
+        "paragraph_start": true
       },
       "24": {
         "text": "And he gathered men against him, and he became a captain of robbers, when David slew them of Soba: and they went to Damascus, and dwelt there, and they made him king in Damascus."
@@ -1355,7 +1435,8 @@
         "text": "And he was an adversary to Israel, all the days of Solomon: and this is the evil of Adad, and his hatred against Israel, and he reigned in Syria."
       },
       "26": {
-        "text": "Jeroboam also the son of Nabat an Ephrathite of Sareda, a servant of Solomon, whose mother was named Sarua, a widow woman, lifted up his hand against the king."
+        "text": "Jeroboam also the son of Nabat an Ephrathite of Sareda, a servant of Solomon, whose mother was named Sarua, a widow woman, lifted up his hand against the king.",
+        "paragraph_start": true
       },
       "27": {
         "text": "And this is the cause of his rebellion against him, for Solomon built Mello, and filled up the breach of the city of David his father."
@@ -1373,7 +1454,8 @@
         "text": "And he said to Jeroboam: Take to thee ten pieces: for thus saith the Lord the God of Israel: Behold I will rend the kingdom out of the hand of Solomon, and will give thee ten tribes."
       },
       "32": {
-        "text": "But one tribe shall remain to him for the sake of my servant David, and Jerusalem the city, which I have chosen out of all the tribes of Israel:"
+        "text": "But one tribe shall remain to him for the sake of my servant David, and Jerusalem the city, which I have chosen out of all the tribes of Israel:",
+        "paragraph_start": true
       },
       "33": {
         "text": "Because he hath forsaken me, and hath adored Astarthe the goddess of the Sidonians, and Chamos the god of Moab, and Moloch the god of the children of Ammon: and hath not walked in my ways, to do justice before me, and to keep my precepts, and judgments as did David his father."
@@ -1401,6 +1483,7 @@
       },
       "41": {
         "text": "And the rest of the words of Solomon, and all that he did, and his wisdom: behold they are all written in the book of the words of the days of Solomon.",
+        "paragraph_start": true,
         "footnotes": [
           "The book of the words, etc.... This book is lost, with divers others mentioned in holy writ."
         ]
@@ -1417,7 +1500,8 @@
     },
     "12": {
       "1": {
-        "text": "And Roboam went to Sichem: for thither were all Israel come together to make him king."
+        "text": "And Roboam went to Sichem: for thither were all Israel come together to make him king.",
+        "paragraph_start": true
       },
       "2": {
         "text": "But Jeroboam the son of Nabat, who was yet in Egypt, a fugitive from the face of king Solomon, hearing of his death, returned out of Egypt."
@@ -1435,7 +1519,8 @@
         "text": "King Roboam took counsel with the old men, that stood before Solomon his father while he yet lived, and he said: What counsel do you give me, that I may answer this people?"
       },
       "7": {
-        "text": "They said to him: If thou wilt yield to this people today, and condescend to them, and grant their petition, and wilt speak gentle words to them, they will be thy servants always."
+        "text": "They said to him: If thou wilt yield to this people today, and condescend to them, and grant their petition, and wilt speak gentle words to them, they will be thy servants always.",
+        "paragraph_start": true
       },
       "8": {
         "text": "But he left the counsel of the old men, which they had given him, and consulted with the young men, that had been brought up with him, and stood before him."
@@ -1450,7 +1535,8 @@
         "text": "And now my father put a, heavy yoke upon you, but I will add to your yoke: my father beat you with whips, but I will beat you with scorpions."
       },
       "12": {
-        "text": "So Jeroboam and all the people came to Roboam the third day, as the king had appointed, saying: Come to me again the third day."
+        "text": "So Jeroboam and all the people came to Roboam the third day, as the king had appointed, saying: Come to me again the third day.",
+        "paragraph_start": true
       },
       "13": {
         "text": "And the king answered the people roughly, leaving the counsel of the old men, which they had given him,"
@@ -1462,7 +1548,8 @@
         "text": "And the king condescended not to the people: for the Lord was turned away from him, to make good his word, which he had spoken in the hand of Ahias the Silonite, to Jeroboam the son of Nabat."
       },
       "16": {
-        "text": "Then the people seeing that the king would not hearken to them, answered him, saying: What portion have we in David? or what inheritance in the son of Isai? Go home to thy dwellings, O Israel, now David look to thy own house. So Israel departed to their dwellings."
+        "text": "Then the people seeing that the king would not hearken to them, answered him, saying: What portion have we in David? or what inheritance in the son of Isai? Go home to thy dwellings, O Israel, now David look to thy own house. So Israel departed to their dwellings.",
+        "paragraph_start": true
       },
       "17": {
         "text": "But as for all the children of Israel that dwelt in the cities of Juda, Roboam reigned over them."
@@ -1480,7 +1567,8 @@
         ]
       },
       "21": {
-        "text": "And Roboam came to Jerusalem, and gathered together all the house of Juda, and the tribe of Benjamin, a hundred four-score thousand chosen men for war, to fight against the house of Israel and to bring the kingdom again under Roboam the son of Solomon."
+        "text": "And Roboam came to Jerusalem, and gathered together all the house of Juda, and the tribe of Benjamin, a hundred four-score thousand chosen men for war, to fight against the house of Israel and to bring the kingdom again under Roboam the son of Solomon.",
+        "paragraph_start": true
       },
       "22": {
         "text": "But the word of the Lord came to Semeias the man of God, saying:"
@@ -1492,7 +1580,8 @@
         "text": "Thus saith the Lord: You shall not go up nor fight against your brethren the children of Israel: let every man return to his house, for this thing is from me. They hearkened to the word of the Lord, and returned from their journey, as the Lord had commanded them."
       },
       "25": {
-        "text": "And Jeroboam built Sichem in mount Ephraim, and dwelt there, and going out from thence he built Phanuel."
+        "text": "And Jeroboam built Sichem in mount Ephraim, and dwelt there, and going out from thence he built Phanuel.",
+        "paragraph_start": true
       },
       "26": {
         "text": "And Jeroboam said in his heart: Now shall the kingdom return to the house of David,"
@@ -1527,7 +1616,8 @@
     },
     "13": {
       "1": {
-        "text": "And behold there came a man of God out of Juda, by the word of the Lord to Bethel, when Jeroboam was standing upon the altar, and burning incense."
+        "text": "And behold there came a man of God out of Juda, by the word of the Lord to Bethel, when Jeroboam was standing upon the altar, and burning incense.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he cried out against the altar in the word of the Lord, and said: O altar, altar, thus saith the Lord: Behold a child shall be born to the house of David, Josias by name, and he shall immolate upon thee the priests of the high places, who now burn incense upon thee, and he shall burn men’s bones upon thee."
@@ -1557,7 +1647,8 @@
         "text": "So he departed by another way, and returned not by the way that he came into Bethel."
       },
       "11": {
-        "text": "Now a certain old prophet dwelt in Bethel, and his sons came to him and told him all the works that the man of God had done that day in Bethel: and they told their father the words which he had spoken to the king."
+        "text": "Now a certain old prophet dwelt in Bethel, and his sons came to him and told him all the works that the man of God had done that day in Bethel: and they told their father the words which he had spoken to the king.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And their father said to them: What way went he? His sons shewed him the way by which the man of God went, who came out of Juda."
@@ -1587,7 +1678,8 @@
         "text": "And brought him back with him: so he ate bread and drank water in his house."
       },
       "20": {
-        "text": "And as they sat at table, the word of the Lord came to the prophet that brought him back:"
+        "text": "And as they sat at table, the word of the Lord came to the prophet that brought him back:",
+        "paragraph_start": true
       },
       "21": {
         "text": "And he cried out to the man of God who came out of Juda, saying: Thus saith the Lord: Because thou hast not been obedient to the Lord, and hast not kept the commandment which the Lord thy God commanded thee,"
@@ -1596,7 +1688,8 @@
         "text": "And hast returned and eaten bread, and drunk water in the place wherein he commanded thee that thou shouldst not eat bread, nor drink water, thy dead body shall not be brought into the sepulchre of thy fathers."
       },
       "23": {
-        "text": "And when he had eaten and drunk, he saddled his ass for the prophet, whom he had brought back."
+        "text": "And when he had eaten and drunk, he saddled his ass for the prophet, whom he had brought back.",
+        "paragraph_start": true
       },
       "24": {
         "text": "And when he was gone, a lion found him in the way, and killed him, and his body was cast in the way: and the ass stood by him, and the lion stood by the dead body.",
@@ -1629,7 +1722,8 @@
         "text": "For assuredly the word shall come to pass which he hath foretold in the word of the Lord against the altar that is in Bethel: and against all the temples of the high places, that are in the cities of Samaria."
       },
       "33": {
-        "text": "After these words Jeroboam came not back from his wicked way: but on the contrary he made of the meanest of the people priests of the high places: whosoever would, he filled his hand, and he was made a priest of the high places."
+        "text": "After these words Jeroboam came not back from his wicked way: but on the contrary he made of the meanest of the people priests of the high places: whosoever would, he filled his hand, and he was made a priest of the high places.",
+        "paragraph_start": true
       },
       "34": {
         "text": "And for this cause did the house of Jeroboam sin, and was cut off and destroyed from the face of the earth."
@@ -1637,7 +1731,8 @@
     },
     "14": {
       "1": {
-        "text": "At that time Abia the son of Jeroboam fell sick."
+        "text": "At that time Abia the son of Jeroboam fell sick.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And Jeroboam said to his wife: Arise, and change thy dress, that thou be not known to be the wife of Jeroboam, and go to Silo, where Ahias the prophet is, who told me, that I should reign over this people."
@@ -1649,13 +1744,15 @@
         "text": "Jeroboam’s wife did as he told her: and rising up went to Silo, and came to the house of Ahias: but he could not see, for his eyes were dim by reason of his age."
       },
       "5": {
-        "text": "And the Lord said to Ahias: Behold the wife of Jeroboam cometh in, to consult thee concerning her son that is sick: thus and thus shalt thou speak to her. So when she was coming in, and made as if she were another woman,"
+        "text": "And the Lord said to Ahias: Behold the wife of Jeroboam cometh in, to consult thee concerning her son that is sick: thus and thus shalt thou speak to her. So when she was coming in, and made as if she were another woman,",
+        "paragraph_start": true
       },
       "6": {
         "text": "Ahias heard the sound of her feet coming in at the door, and said: Come in, thou wife of Jeroboam: why dost thou feign thyself to be another? But I am sent to thee with heavy tidings."
       },
       "7": {
-        "text": "Go, and tell Jeroboam: Thus saith the Lord the God of Israel: Forasmuch as I exalted thee from among the people, and made thee prince over my people Israel:"
+        "text": "Go, and tell Jeroboam: Thus saith the Lord the God of Israel: Forasmuch as I exalted thee from among the people, and made thee prince over my people Israel:",
+        "paragraph_start": true
       },
       "8": {
         "text": "And rent the kingdom away from the house of David, and gave it to thee, and thou hast not been as my servant David, who kept my commandments, and followed me with all his heart, doing that which was well pleasing in my sight:"
@@ -1685,7 +1782,8 @@
         "text": "And the Lord shall give up Israel for the sins of Jeroboam, who hath sinned, and made Israel to sin."
       },
       "17": {
-        "text": "And the wife of Jeroboam arose, and departed, and came to Thersa: and when she was coming in to the threshold of the house, the child died;"
+        "text": "And the wife of Jeroboam arose, and departed, and came to Thersa: and when she was coming in to the threshold of the house, the child died;",
+        "paragraph_start": true
       },
       "18": {
         "text": "And they buried him. And all Israel mourned for him according to the word of the Lord, which he spoke by the hand of his servant Ahias the prophet."
@@ -1700,7 +1798,8 @@
         "text": "And the days that Jeroboam reigned, were two and twenty years: and he slept with his fathers: and Nadab his son reigned in his stead."
       },
       "21": {
-        "text": "And Roboam the son of Solomon reigned in Juda: Roboam was one and forty years old when he began to reign: and he reigned seventeen years in Jerusalem the city, which the Lord chose out of all the tribes of Israel to put his name there. And his mother’s name wee Naama an Ammonitess."
+        "text": "And Roboam the son of Solomon reigned in Juda: Roboam was one and forty years old when he began to reign: and he reigned seventeen years in Jerusalem the city, which the Lord chose out of all the tribes of Israel to put his name there. And his mother’s name wee Naama an Ammonitess.",
+        "paragraph_start": true
       },
       "22": {
         "text": "And Juda did evil in the sight of the Lord, and provoked him above all that their fathers had done, in their sins which they committed."
@@ -1715,7 +1814,8 @@
         ]
       },
       "25": {
-        "text": "And in the fifth year of the reign of Roboam, Sesac king of Egypt came up against Jerusalem."
+        "text": "And in the fifth year of the reign of Roboam, Sesac king of Egypt came up against Jerusalem.",
+        "paragraph_start": true
       },
       "26": {
         "text": "And he took away the treasures of the house of the Lord, and the king’s treasures, and carried all off: as also the shields of gold which Solomon had made."
@@ -1727,7 +1827,8 @@
         "text": "And when the king went into the house of the Lord, they whose office it was to go before him, carried them: and afterwards they brought them back to the armoury of the shieldbearers."
       },
       "29": {
-        "text": "Now the rest of the sets of Roboam, and all that he did, behold they are written in the book of the words of the days of the kings of Juda."
+        "text": "Now the rest of the sets of Roboam, and all that he did, behold they are written in the book of the words of the days of the kings of Juda.",
+        "paragraph_start": true
       },
       "30": {
         "text": "And there was war between Roboam and Jeroboam always."
@@ -1738,7 +1839,8 @@
     },
     "15": {
       "1": {
-        "text": "Now in the eighteenth year of the reign of Jeroboam the son of Nabat, Abiam reigned over Juda."
+        "text": "Now in the eighteenth year of the reign of Jeroboam the son of Nabat, Abiam reigned over Juda.",
+        "paragraph_start": true
       },
       "2": {
         "text": "He reigned three years in Jerusalem: the name of his mother was Maacha the daughter of Abessalom.",
@@ -1765,7 +1867,8 @@
         "text": "And Abiam slept with his fathers, and they buried him in the city of David, and Asa his son reigned in his stead."
       },
       "9": {
-        "text": "So in the twentieth year of Jeroboam king of Israel, reigned Asa king of Juda,"
+        "text": "So in the twentieth year of Jeroboam king of Israel, reigned Asa king of Juda,",
+        "paragraph_start": true
       },
       "10": {
         "text": "And he reigned one and forty years in Jerusalem. His mother’s name was Maacha, the daughter of Abessalom.",
@@ -1832,7 +1935,8 @@
         "text": "And he brought in the things which his father had dedicated, and he had vowed, into the house of the Lord, silver and gold, and vessels."
       },
       "16": {
-        "text": "And there was war between Asa, and Baasa king of Israel all their days."
+        "text": "And there was war between Asa, and Baasa king of Israel all their days.",
+        "paragraph_start": true
       },
       "17": {
         "text": "And Baasa king of Israel went up against Juda, and built Rama, that no man might go out or come in, of the side of Asa king of Juda."
@@ -1859,13 +1963,15 @@
         "text": "And he slept with his fathers, and was buried with them in the city of David his father. And Josaphat his son reigned in his place."
       },
       "25": {
-        "text": "But Nadab the son of Jeroboam reigned over Israel the second year of Asa king of Juda: and he reigned over Israel two years."
+        "text": "But Nadab the son of Jeroboam reigned over Israel the second year of Asa king of Juda: and he reigned over Israel two years.",
+        "paragraph_start": true
       },
       "26": {
         "text": "And he did evil in the sight of the Lord, and walked in the ways of his father, and in his sins, wherewith he made Israel to sin."
       },
       "27": {
-        "text": "And Baasa the son of Ahias of the house of Issachar, conspired against him, and slew him in Gebbethon, which is a city of the Philistines: for Nadab and all Israel besieged Gebbethon."
+        "text": "And Baasa the son of Ahias of the house of Issachar, conspired against him, and slew him in Gebbethon, which is a city of the Philistines: for Nadab and all Israel besieged Gebbethon.",
+        "paragraph_start": true
       },
       "28": {
         "text": "So Baasa slew him in the third year of Asa king of Juda, and reigned in his place."
@@ -1877,7 +1983,8 @@
         "text": "Because of the sin of Jeroboam, which he had sinned, and wherewith he had made Israel to sin, and for the offence, wherewith he provoked the Lord the God of Israel."
       },
       "31": {
-        "text": "But the rest of the acts of Nadab, and all that he did, are they not written in the book of the words of the days of the kings of Israel?"
+        "text": "But the rest of the acts of Nadab, and all that he did, are they not written in the book of the words of the days of the kings of Israel?",
+        "paragraph_start": true
       },
       "32": {
         "text": "And there was war between Asa and Baasa the king of Israel all their days."
@@ -1891,7 +1998,8 @@
     },
     "16": {
       "1": {
-        "text": "Then the word of the Lord came to Jehu the son of Hanani against Baasa, saying:"
+        "text": "Then the word of the Lord came to Jehu the son of Hanani against Baasa, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Forasmuch as I have exalted thee out of the dust, and made thee prince over my people Israel, and thou hast walked in the way of Jeroboam, and hast made my people Israel to sin, to provoke me to anger with their sins:"
@@ -1912,7 +2020,8 @@
         "text": "And when the word of the Lord came in the hand of Jehu the son of Hanani the prophet, against Baasa, and against his house, and against all the evil that he had done before the Lord, to provoke him to anger by the works of his hands, to become as the house of Jeroboam: for this cause he slew him, that is to say, Jehu the son of Hanani, the prophet."
       },
       "8": {
-        "text": "In the six and twentieth year of Asa king of Juda, Ela the son of Baasa reigned over Israel in Thersa two years."
+        "text": "In the six and twentieth year of Asa king of Juda, Ela the son of Baasa reigned over Israel in Thersa two years.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And his servant Zambri, who was captain of half the horsemen, rebelled against him: now Ela was drinking in Thersa, and drunk in the house of Arsa the governor of Thersa."
@@ -1921,7 +2030,8 @@
         "text": "And Zambri rushing in, struck him and slew him in the seven and twentieth year of Asa king of Juda, and he reigned in his stead."
       },
       "11": {
-        "text": "And when he was king and sat upon his throne, he slew all the house of Baasa, and he left not one thereof to piss against a wall, and all his kinsfolks and friends."
+        "text": "And when he was king and sat upon his throne, he slew all the house of Baasa, and he left not one thereof to piss against a wall, and all his kinsfolks and friends.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And Zambri destroyed all the house of Baasa, according to the word of the Lord, that he had spoken to Baasa in the hand of Jehu the prophet,"
@@ -1933,7 +2043,8 @@
         "text": "But the rest of the acts of Ela, and all that he did, are they not written in the book of the words of the days of the kings of Israel?"
       },
       "15": {
-        "text": "In the seven and twentieth year of Asa king of Juda, Zambri reigned seven days in Thersa: now the army was besieging Gebbethon a city of the Philistines."
+        "text": "In the seven and twentieth year of Asa king of Juda, Zambri reigned seven days in Thersa: now the army was besieging Gebbethon a city of the Philistines.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And when they heard that Zambri had rebelled, and slain the king, all Israel made Amri their king, who was general over Israel in the camp that day."
@@ -1951,13 +2062,15 @@
         "text": "But the rest of the acts of Zambri, and of his conspiracy and tyranny, are they not written in the book of the words of the days of the kings of Israel?"
       },
       "21": {
-        "text": "Then were the people of Israel divided into two parts: one half of the people followed Thebni the son of Gineth, to make him king: and one half followed Amri."
+        "text": "Then were the people of Israel divided into two parts: one half of the people followed Thebni the son of Gineth, to make him king: and one half followed Amri.",
+        "paragraph_start": true
       },
       "22": {
         "text": "But the people that were with Amri, prevailed over the people that followed Thebni the son of Gineth: and Thebni died, and Amri reigned."
       },
       "23": {
         "text": "In the one and thirtieth year of Asa king of Juda, Amri reigned over Israel twelve years: in Thersa he reigned six years.",
+        "paragraph_start": true,
         "footnotes": [
           "In the one and thirtieth year, etc.... Amri began to reign in the seven and twentieth year of Asa; but had not quiet possession of the kingdom till the death of his competitor Thebni, which was in the one and thirtieth year of Asa’s reign."
         ]
@@ -1966,7 +2079,8 @@
         "text": "And he bought the hill of Samaria of Semer for two talents of silver: and he built upon it, and he called the city which he built Samaria, after the name of Semer the owner of the hill."
       },
       "25": {
-        "text": "And Amri did evil in the sight of the Lord, and acted wickedly above all that were before him."
+        "text": "And Amri did evil in the sight of the Lord, and acted wickedly above all that were before him.",
+        "paragraph_start": true
       },
       "26": {
         "text": "And he walked in all the way of Jeroboam the son of Nabat, and in his sins wherewith he made Israel to sin: to provoke the Lord the God of Israel to anger with their vanities.",
@@ -1981,7 +2095,8 @@
         "text": "And Amri slept with his fathers, and was buried in Samaria, and Achab his son reigned in his stead."
       },
       "29": {
-        "text": "Now Achab the son of Amri reigned over Israel in the eight and thirtieth year of Asa king of Juda. And Achab the son of Amri reigned over Israel in Samaria two and twenty years."
+        "text": "Now Achab the son of Amri reigned over Israel in the eight and thirtieth year of Asa king of Juda. And Achab the son of Amri reigned over Israel in Samaria two and twenty years.",
+        "paragraph_start": true
       },
       "30": {
         "text": "And Achab the son of Amri did evil in the sight of the Lord above all that were before him."
@@ -1996,12 +2111,14 @@
         "text": "And he planted a grove: and Achab did more to provoke the Lord the God of Israel, than all the kings of Israel that were before him."
       },
       "34": {
-        "text": "In his days Hiel of Bethel built Jericho: in Abiram his firstborn he laid its foundations: and in his youngest son Segub he set up the gates thereof: according to the word of the Lord, which he spoke in the hand of Josue the son of Nun."
+        "text": "In his days Hiel of Bethel built Jericho: in Abiram his firstborn he laid its foundations: and in his youngest son Segub he set up the gates thereof: according to the word of the Lord, which he spoke in the hand of Josue the son of Nun.",
+        "paragraph_start": true
       }
     },
     "17": {
       "1": {
-        "text": "And Elias the Thesbite of the inhabitants of Galaad said to Achab: As the Lord liveth the God of Israel, in whose sight I stand, there shall not be dew nor rain these years, but according to the words of my mouth."
+        "text": "And Elias the Thesbite of the inhabitants of Galaad said to Achab: As the Lord liveth the God of Israel, in whose sight I stand, there shall not be dew nor rain these years, but according to the words of my mouth.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the word of the Lord came to him, saying:"
@@ -2022,7 +2139,8 @@
         "text": "But after some time the torrent was dried up, for it had not rained upon the earth."
       },
       "8": {
-        "text": "Then the word of the Lord came to him, saying:"
+        "text": "Then the word of the Lord came to him, saying:",
+        "paragraph_start": true
       },
       "9": {
         "text": "Arise, and go to Sarephta of the Sidonians, and dwell there: for I have commanded a widow woman there to feed thee.",
@@ -2052,7 +2170,8 @@
         "text": "The pot of meal wasted not, and the cruse of oil was not diminished, according to the word of the Lord, which he spoke in the hand of Elias."
       },
       "17": {
-        "text": "And it came to pass after this that the son of the woman, the mistress of the house, fell sick, and the sickness was very grievous, so that there was no breath left in him."
+        "text": "And it came to pass after this that the son of the woman, the mistress of the house, fell sick, and the sickness was very grievous, so that there was no breath left in him.",
+        "paragraph_start": true
       },
       "18": {
         "text": "And she said to Elias: What have I to do with thee, thou man of God? art thou come to me that my iniquities should be remembered, and that thou shouldst kill my son?"
@@ -2073,12 +2192,14 @@
         "text": "And Elias took the child, and brought him down from the upper chamber to the house below, and delivered him to his mother, and said to her: Behold thy son liveth."
       },
       "24": {
-        "text": "And the woman said to Elias: Now, by this I know that thou art a man of God, and the word of the Lord in thy mouth is true."
+        "text": "And the woman said to Elias: Now, by this I know that thou art a man of God, and the word of the Lord in thy mouth is true.",
+        "paragraph_start": true
       }
     },
     "18": {
       "1": {
-        "text": "After many days the word of the Lord came to Elias, in the third year, saying: Go and shew thyself to Achab, that I may give rain upon the face of the earth."
+        "text": "After many days the word of the Lord came to Elias, in the third year, saying: Go and shew thyself to Achab, that I may give rain upon the face of the earth.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And Elias went to shew himself to Achab, and there was a grievous famine in Samaria."
@@ -2096,7 +2217,8 @@
         "text": "And they divided the countries between them, that they might go round about them: Achab went one way, and Abdias another way by himself."
       },
       "7": {
-        "text": "And as Abdias was in the way, Elias met him: and he knew him, and fell on his face, and said: Art thou my lord Elias?"
+        "text": "And as Abdias was in the way, Elias met him: and he knew him, and fell on his face, and said: Art thou my lord Elias?",
+        "paragraph_start": true
       },
       "8": {
         "text": "And he answered: I am. Go, and tell thy master: Elias is here."
@@ -2126,7 +2248,8 @@
         "text": "Abdias therefore went to meet Achab, and told him: and Achab came to meet Elias."
       },
       "17": {
-        "text": "And when he had seen him, he said: Art thou he that troublest Israel?"
+        "text": "And when he had seen him, he said: Art thou he that troublest Israel?",
+        "paragraph_start": true
       },
       "18": {
         "text": "And he said: I have not troubled Israel, but thou and thy father’s house, who have forsaken the commandments of the Lord, and have followed Baalim."
@@ -2138,7 +2261,8 @@
         "text": "Achab sent to all the children of Israel, and gathered together the prophets unto mount Carmel."
       },
       "21": {
-        "text": "And Elias coming to all the people, said: How long do you halt between two sides? if the Lord be God, follow him: but if Baal, then follow him. And the people did not answer him a word."
+        "text": "And Elias coming to all the people, said: How long do you halt between two sides? if the Lord be God, follow him: but if Baal, then follow him. And the people did not answer him a word.",
+        "paragraph_start": true
       },
       "22": {
         "text": "And Elias said again to the people: I only remain a prophet of the Lord: but the prophets of Baal are four hundred and fifty men."
@@ -2156,7 +2280,8 @@
         "text": "And they took the bullock which he gave them, and dressed it: and they called on the name of Baal from morning even till noon, saying: O Baal, hear us. But there was no voice, nor any that answered: and they leaped over the altar that they had made."
       },
       "27": {
-        "text": "And when it was now noon, Elias jested at them, saying: Cry with a louder voice: for he is a God, and perhaps he is talking, or is in an inn, or on a journey, or perhaps he is asleep, and must be awaked."
+        "text": "And when it was now noon, Elias jested at them, saying: Cry with a louder voice: for he is a God, and perhaps he is talking, or is in an inn, or on a journey, or perhaps he is asleep, and must be awaked.",
+        "paragraph_start": true
       },
       "28": {
         "text": "So they cried with a loud voice, and cut themselves after their manner with knives and lancets, till they were all covered with blood."
@@ -2177,7 +2302,8 @@
         "text": "And he laid the wood in order, and cut the bullock in pieces, and laid it upon the wood."
       },
       "34": {
-        "text": "And he said: Fill four buckets with water, and pour it upon the burnt offering, and upon the wood. And again he said: Do the same the second time. And when they had done it the second time, he said: Do the same also the third time. And they did so the third time."
+        "text": "And he said: Fill four buckets with water, and pour it upon the burnt offering, and upon the wood. And again he said: Do the same the second time. And when they had done it the second time, he said: Do the same also the third time. And they did so the third time.",
+        "paragraph_start": true
       },
       "35": {
         "text": "And the water run round about the altar, and the trench was filled with water."
@@ -2198,7 +2324,8 @@
         "text": "And Elias said to them: Take the prophets of Baal, and let not one of them escape. And when they had taken them, Elias brought them down to the torrent Cison, and killed them there."
       },
       "41": {
-        "text": "And Elias said to Achab: Go up, eat, and drink: for there is a sound of abundance of rain."
+        "text": "And Elias said to Achab: Go up, eat, and drink: for there is a sound of abundance of rain.",
+        "paragraph_start": true
       },
       "42": {
         "text": "Achab went up to eat and drink: and Elias went up to the top of Carmel, and casting himself down upon the earth put his face between his knees,"
@@ -2218,7 +2345,8 @@
     },
     "19": {
       "1": {
-        "text": "And Achab told Jezabel all that Elias had done, and how he had slain all the prophets with the sword."
+        "text": "And Achab told Jezabel all that Elias had done, and how he had slain all the prophets with the sword.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And Jezabel sent a messenger to Elias, saying: Such and such things may the gods do to me, and add still more, if by this hour tomorrow I make not thy life as the life of one of them."
@@ -2247,7 +2375,8 @@
         ]
       },
       "5": {
-        "text": "And he cast himself down, and slept in the shadow of the juniper tree: and behold an angel of the Lord touched him, and said to him: Arise and eat."
+        "text": "And he cast himself down, and slept in the shadow of the juniper tree: and behold an angel of the Lord touched him, and said to him: Arise and eat.",
+        "paragraph_start": true
       },
       "6": {
         "text": "He looked, and behold there was at his head a hearth cake, and a vessel of water: and he ate and drank, and he fell asleep again."
@@ -2262,7 +2391,8 @@
         ]
       },
       "9": {
-        "text": "And when he was come thither, he abode in a cave: and behold the word of the Lord came unto him, and he said to him: What dost thou here, Elias?"
+        "text": "And when he was come thither, he abode in a cave: and behold the word of the Lord came unto him, and he said to him: What dost thou here, Elias?",
+        "paragraph_start": true
       },
       "10": {
         "text": "And he answered: With zeal have I been zealous for the Lord God of hosts: for the children of Israel have forsaken thy covenant: they have thrown down thy altars, they have slain thy prophets with the sword, and I alone am left, and they seek my life to take it away.",
@@ -2336,7 +2466,8 @@
         "text": "And I will leave me seven thousand men in Israel, whose knees have not been bowed before Baal, and every mouth that hath not worshipped him kissing the hands."
       },
       "19": {
-        "text": "And Elias departing from thence, found Eliseus the son of Saphat, ploughing with twelve yoke of oxen: and he was one of them that were ploughing with twelve yoke of oxen: and when Elias came up to him, he cast his mantle upon him."
+        "text": "And Elias departing from thence, found Eliseus the son of Saphat, ploughing with twelve yoke of oxen: and he was one of them that were ploughing with twelve yoke of oxen: and when Elias came up to him, he cast his mantle upon him.",
+        "paragraph_start": true
       },
       "20": {
         "text": "And he forthwith left the oxen and ran after Elias, and said: Let me, I pray thee, kiss my father and my mother, and then I will follow thee. And he said to him: Go, and return back: for that which was my part, I have done to thee."
@@ -2347,7 +2478,8 @@
     },
     "20": {
       "1": {
-        "text": "And Benadad, king of Syria, gathered together all his host, and there were two and thirty kings with him, and horses, and chariots: and going up, he fought against Samaria, and besieged it."
+        "text": "And Benadad, king of Syria, gathered together all his host, and there were two and thirty kings with him, and horses, and chariots: and going up, he fought against Samaria, and besieged it.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And, sending messengers to Achab king of Israel into the city,"
@@ -2383,10 +2515,12 @@
         ]
       },
       "12": {
-        "text": "And it came to pass, when Benadad heard this word, that he and the kings were drinking in pavilions, and he said to his servants: Beset the city. And they beset it."
+        "text": "And it came to pass, when Benadad heard this word, that he and the kings were drinking in pavilions, and he said to his servants: Beset the city. And they beset it.",
+        "paragraph_start": true
       },
       "13": {
-        "text": "And behold a prophet coming to Achab king of Israel, said to him: Thus saith the Lord: Hast thou seen all this exceeding great multitude, behold I will deliver them into thy hand this day: that thou mayest know that I am the Lord."
+        "text": "And behold a prophet coming to Achab king of Israel, said to him: Thus saith the Lord: Hast thou seen all this exceeding great multitude, behold I will deliver them into thy hand this day: that thou mayest know that I am the Lord.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And Achab said: By whom? And he said to him: Thus saith the Lord: By the servants of the princes of the provinces. And he said: Who shall begin to fight? And he said: Thou."
@@ -2413,7 +2547,8 @@
         "text": "But the king of Israel going out overthrew the horses and chariots, and slew the Syrians with a great slaughter."
       },
       "22": {
-        "text": "(And a prophet coming to the king of Israel, said to him: Go, and strengthen thyself, and know, and see what thou dost: for the next year the king of Syria will come up against thee.)"
+        "text": "(And a prophet coming to the king of Israel, said to him: Go, and strengthen thyself, and know, and see what thou dost: for the next year the king of Syria will come up against thee.)",
+        "paragraph_start": true
       },
       "23": {
         "text": "But the servants of the king of Syria said to him: Their gods are gods of the hills, therefore they have overcome us: but it is better that we should fight against them in the plains, and we shall overcome them."
@@ -2431,7 +2566,8 @@
         "text": "And the children of Israel were mustered, and taking victuals went out on the other side, and camped over against them, like two little hocks of goats: but the Syrians filled the land."
       },
       "28": {
-        "text": "(And a man of God coming, said to the king of Israel: Thus saith the Lord: Because the Syrians have said: The Lord is God of the hills, but is not God of the valleys: I will deliver all this great multitude into thy hand, and you shall know that I am the Lord.)"
+        "text": "(And a man of God coming, said to the king of Israel: Thus saith the Lord: Because the Syrians have said: The Lord is God of the hills, but is not God of the valleys: I will deliver all this great multitude into thy hand, and you shall know that I am the Lord.)",
+        "paragraph_start": true
       },
       "29": {
         "text": "And both sides set their armies in array one against the other seven days, and on the seventh day the battle was fought: and the children of Israel slew of the Syrians a hundred thousand footmen in one day."
@@ -2440,7 +2576,8 @@
         "text": "And they that remained fled to Aphec, into the city: and the wall fell upon seven and twenty thousand men, that were left. And Benadad fleeing went into the city, into a chamber that was within a chamber."
       },
       "31": {
-        "text": "And his servants said to him: Behold, we have heard that the kings of the house of Israel are merciful: so let us put sackcloth on our loins, and ropes on our heads, and go out to the king of Israel: perhaps he will save our lives."
+        "text": "And his servants said to him: Behold, we have heard that the kings of the house of Israel are merciful: so let us put sackcloth on our loins, and ropes on our heads, and go out to the king of Israel: perhaps he will save our lives.",
+        "paragraph_start": true
       },
       "32": {
         "text": "So they girded sackcloth on their loins, and put ropes on their heads, and came to the king of Israel, and said to him: Thy servant Benadad saith: I beseech thee let me have my life. And he said: If he be yet alive he is my brother."
@@ -2452,7 +2589,8 @@
         "text": "And he said to him: The cities which my father took from thy father, I will restore: and do thou make thee streets in Damascus, as my father made in Samaria, and having made a league I will depart from thee. So he made a league with him, and let him go."
       },
       "35": {
-        "text": "Then a certain man of the sons of the prophets said to his companion in the word of the Lord: Strike me. But he would not strike."
+        "text": "Then a certain man of the sons of the prophets said to his companion in the word of the Lord: Strike me. But he would not strike.",
+        "paragraph_start": true
       },
       "36": {
         "text": "Then he said to him: Because thou wouldst not hearken to the word of the Lord, behold then shalt depart from me, and a lion shall slay thee. And when he was gone a little from him, a lion found him, and slew him."
@@ -2481,7 +2619,8 @@
     },
     "21": {
       "1": {
-        "text": "And after these things, Naboth the Jezrahelite, who was in Jezrahel, had at that time a vineyard near the palace of Achab king of Samaria."
+        "text": "And after these things, Naboth the Jezrahelite, who was in Jezrahel, had at that time a vineyard near the palace of Achab king of Samaria.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And Achab spoke to Naboth, saying: Give me thy vineyard, that I may make me a garden of herbs, because it is nigh, and adjoining to my house, and I will give thee for it a better vineyard: or if thou think it more convenient for thee, I will give thee the worth of it in money."
@@ -2493,7 +2632,8 @@
         "text": "And Achab came into his house angry and fretting, because of the word that Naboth the Jezrahelite had spoken to him, saying: I will not give thee the inheritance of my fathers. And casting himself upon his bed, he turned away his face to the wall, and would eat no bread."
       },
       "5": {
-        "text": "And Jezabel his wife went in to him, and said to him: What is the matter that thy soul is so grieved? and why eatest thou no bread?"
+        "text": "And Jezabel his wife went in to him, and said to him: What is the matter that thy soul is so grieved? and why eatest thou no bread?",
+        "paragraph_start": true
       },
       "6": {
         "text": "And he answered her: I spoke to Naboth the Jezrahelite, and said to him: Give me thy vineyard, and take money for it: or if it please thee, I will give thee a better vineyard for it. And he said: I will not give thee my vineyard."
@@ -2523,13 +2663,15 @@
         "text": "And they sent to Jezabel, saying: Naboth is stoned, and is dead."
       },
       "15": {
-        "text": "And it came to pass when Jezabel heard that Naboth was stoned, and dead, that she said to Achab: Arise and take possession of the vineyard of Naboth the Jezrahelite, who would not agree with thee, and give it thee for money: for Naboth is not alive, but dead."
+        "text": "And it came to pass when Jezabel heard that Naboth was stoned, and dead, that she said to Achab: Arise and take possession of the vineyard of Naboth the Jezrahelite, who would not agree with thee, and give it thee for money: for Naboth is not alive, but dead.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And when Achab heard this, to wit, that Naboth was dead, he arose, and went down to the vineyard of Naboth the Jezrahelite, to take possession of it."
       },
       "17": {
-        "text": "And the word of the Lord came to Elias the Thesbite, saying:"
+        "text": "And the word of the Lord came to Elias the Thesbite, saying:",
+        "paragraph_start": true
       },
       "18": {
         "text": "Arise, and go down to meet Achab king of Israel, who is in Samaria: behold he is going down to the vineyard of Naboth, to take possession of it:"
@@ -2556,7 +2698,8 @@
         "text": "If Achab die in the city, the dogs shall eat him: but if he die in the field, the birds of the air shall eat him."
       },
       "25": {
-        "text": "Now there was not such another as Achab, who was sold to do evil in the sight of the Lord: for his wife Jezabel set him on,"
+        "text": "Now there was not such another as Achab, who was sold to do evil in the sight of the Lord: for his wife Jezabel set him on,",
+        "paragraph_start": true
       },
       "26": {
         "text": "And he became abominable, insomuch that he followed the idols which the Amorrhites had made, whom the Lord destroyed before the face of the children of Israel."
@@ -2573,7 +2716,8 @@
     },
     "22": {
       "1": {
-        "text": "And there passed three years without war between Syria and Israel."
+        "text": "And there passed three years without war between Syria and Israel.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And in the third year, Josaphat king of Juda came down to the king of Israel."
@@ -2597,7 +2741,8 @@
         "text": "And the king of Israel said to Josaphat: There is one man left, by whom we may inquire of the Lord: Micheas the son of Jemla; but I hate him, for he doth not prophesy good to me, but evil. And Josaphat said: Speak not so, O king."
       },
       "9": {
-        "text": "Then the king of Israel called an eunuch, and said to him: Make haste, and bring hither Micheas the son of Jemla."
+        "text": "Then the king of Israel called an eunuch, and said to him: Make haste, and bring hither Micheas the son of Jemla.",
+        "paragraph_start": true
       },
       "10": {
         "text": "Then the king of Israel, and Josaphat king of Juda, sat each on his throne clothed with royal robes, in a court by the entrance of the gate of Samaria, and all the prophets prophesied before them."
@@ -2616,6 +2761,7 @@
       },
       "15": {
         "text": "So he came to the king, and the king said to him: Micheas, shall we go to Ramoth Galaad to battle, or shall we forbear? He answered him: Go up, and prosper, and the Lord shall deliver it into the king’s hands.",
+        "paragraph_start": true,
         "footnotes": [
           "Go up, etc.... This was spoken ironically, and by way of jesting at the flattering speeches of the false prophets: and so the king understood it, as appears by his adjuring Micheas, in the following verse, to tell him the truth in the name of the Lord."
         ]
@@ -2643,6 +2789,7 @@
       },
       "22": {
         "text": "And he said: I will go forth, and be a lying spirit in the mouth of all his prophets. And the Lord said: Thou shalt deceive him, and shalt prevail: a go forth, and do so.",
+        "paragraph_start": true,
         "footnotes": [
           "Go forth, and do so.... This was not a command, but a permission: for God never ordaineth lies; though he often permitteth the lying spirit to deceive those who love not the truth. 2 Thess. 2.10. And in this sense it is said in the following verse, The Lord hath given a lying spirit in the mouth of all thy prophets."
         ],
@@ -2683,7 +2830,8 @@
         "text": "And Micheas said: If thou return in peace, the Lord hath not spoken by me. And he said: Hear, all ye people."
       },
       "29": {
-        "text": "So the king of Israel, and Josaphat king of Juda went up to Ramoth Galaad."
+        "text": "So the king of Israel, and Josaphat king of Juda went up to Ramoth Galaad.",
+        "paragraph_start": true
       },
       "30": {
         "text": "And the king of Israel said to Josaphat: Take armour, and go into the battle, and put on thy own garments. But the king of Israel changed his dress, and went into the battle."
@@ -2707,7 +2855,8 @@
         "text": "And the herald proclaimed through all the army before the sun set, saying: Let every man return to his own city, and to his own country."
       },
       "37": {
-        "text": "And the king died, and was carried into Samaria: and they buried the king in Samaria."
+        "text": "And the king died, and was carried into Samaria: and they buried the king in Samaria.",
+        "paragraph_start": true
       },
       "38": {
         "text": "And they washed his chariot in the pool of Samaria, and the dogs licked up his blood, and they washed the reins, according to the word of the Lord which he had spoken."
@@ -2719,7 +2868,8 @@
         "text": "So Achab slept with his fathers, and Ochozias his son reigned in his stead."
       },
       "41": {
-        "text": "But Josaphat the son of Asa began to reign over Juda in the fourth year of Achab king of Israel."
+        "text": "But Josaphat the son of Asa began to reign over Juda in the fourth year of Achab king of Israel.",
+        "paragraph_start": true
       },
       "42": {
         "text": "He was five and thirty years old when he began to reign, and he reigned five and twenty years in Jerusalem: the name of his mother was Azuba the daughter of Salai."
@@ -2788,12 +2938,14 @@
       },
       "50": {
         "text": "Then Ochozias the ton of Achab said to Josaphat: Let my servants go with thy servants in the ships. And Josaphat would not.",
+        "paragraph_start": true,
         "footnotes": [
           "Would not.... He had been reprehended before for admitting such a partner: and therefore would have no more to do with him."
         ]
       },
       "51": {
-        "text": "And Josaphat slept with his fathers. and was buried with them in the city of David his father: and Joram his son reigned in his stead."
+        "text": "And Josaphat slept with his fathers. and was buried with them in the city of David his father: and Joram his son reigned in his stead.",
+        "paragraph_start": true
       },
       "52": {
         "text": "And Ochozias the son of Achab began to reign over Israel in Samaria, in the seventeenth gear of Josaphat king of Juda, and he reigned over Israel two years,"

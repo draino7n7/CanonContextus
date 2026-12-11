@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "The words of Ecclesiastes, the son of David, king of Jerusalem."
+        "text": "The words of Ecclesiastes, the son of David, king of Jerusalem.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Vanity of vanities, said Ecclesiastes vanity of vanities, and all is vanity."
@@ -26,7 +27,8 @@
         "text": "What hath a man more of all his labour, that he taketh under the sun?"
       },
       "4": {
-        "text": "One generation passeth away, and another generation cometh: but the earth standeth for ever."
+        "text": "One generation passeth away, and another generation cometh: but the earth standeth for ever.",
+        "paragraph_start": true
       },
       "5": {
         "text": "The sun riseth, and goeth down, and returneth to his place: and there rising again,"
@@ -41,7 +43,8 @@
         "text": "All things are hard: man cannot explain them by word. The eye is not filled with seeing, neither is the ear filled with hearing."
       },
       "9": {
-        "text": "What is it that hath been? the same thing that shall be. What is it that hath been done? the same that shall be done."
+        "text": "What is it that hath been? the same thing that shall be. What is it that hath been done? the same that shall be done.",
+        "paragraph_start": true
       },
       "10": {
         "text": "Nothing under the sun is new, neither is any man able to say: Behold this is new: for it hath already gone before in the ages that were before us."
@@ -50,7 +53,8 @@
         "text": "There is no remembrance of former things: nor indeed of those things which hereafter are to come, shall there be any remembrance with them that shall be in the latter end."
       },
       "12": {
-        "text": "I Ecclesiastes was king over Israel in Jerusalem,"
+        "text": "I Ecclesiastes was king over Israel in Jerusalem,",
+        "paragraph_start": true
       },
       "13": {
         "text": "And I proposed in my mind to seek and search out wisely concerning all things that are done under the sun. This painful occupation hath God given to the children of men, to be exercised therein."
@@ -73,7 +77,8 @@
     },
     "2": {
       "1": {
-        "text": "I said in my heart: I will go, and abound with delights, and enjoy good things. And I saw that this also was vanity."
+        "text": "I said in my heart: I will go, and abound with delights, and enjoy good things. And I saw that this also was vanity.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Laughter I counted error: and to mirth I said: Why art thou vainly deceived?"
@@ -106,7 +111,8 @@
         "text": "And when I turned myself to all the works which my hands had wrought, and to the labours wherein I had laboured in vain, I saw in all things vanity, and vexation of mind, and that nothing was lasting under the sun."
       },
       "12": {
-        "text": "I passed further to behold wisdom, and errors and folly, (What is man, said I, that he can follow the King his maker?)"
+        "text": "I passed further to behold wisdom, and errors and folly, (What is man, said I, that he can follow the King his maker?)",
+        "paragraph_start": true
       },
       "13": {
         "text": "And I saw that wisdom excelled folly, as much as light differeth from darkness."
@@ -121,10 +127,12 @@
         "text": "For there shall be no remembrance of the wise no more than of the fool for ever, and the times to come shall cover all things together with oblivion: the learned dieth in like manner as the unlearned."
       },
       "17": {
-        "text": "And therefore I was weary of my life, when I saw that all things under the sun are evil, and all vanity and vexation of spirit."
+        "text": "And therefore I was weary of my life, when I saw that all things under the sun are evil, and all vanity and vexation of spirit.",
+        "paragraph_start": true
       },
       "18": {
-        "text": "Again I hated all my application wherewith I had earnestly laboured under the sun, being like to have an heir after me,"
+        "text": "Again I hated all my application wherewith I had earnestly laboured under the sun, being like to have an heir after me,",
+        "paragraph_start": true
       },
       "19": {
         "text": "Whom I know not whether he will be a wise man or a fool, and he shall have rule over all my labours with which I have laboured and been solicitous: and is there any thing so vain?"
@@ -142,7 +150,8 @@
         "text": "All his days axe full of sorrows and miseries, even in the night he doth not rest in mind: and is not this vanity?"
       },
       "24": {
-        "text": "Is it not better to eat and drink, and to shew his soul good things of his labours? and this is from the hand of God."
+        "text": "Is it not better to eat and drink, and to shew his soul good things of his labours? and this is from the hand of God.",
+        "paragraph_start": true
       },
       "25": {
         "text": "Who shall so feast and abound with delights as I?"
@@ -153,7 +162,8 @@
     },
     "3": {
       "1": {
-        "text": "All things have their season, and in their times all things pass under heaven."
+        "text": "All things have their season, and in their times all things pass under heaven.",
+        "paragraph_start": true
       },
       "2": {
         "text": "A time to be born and a time to die. A time to plant, and a time to pluck up that which is planted."
@@ -183,7 +193,8 @@
         "text": "I have seen the trouble, which God hath given the sons of men to be exercised in it."
       },
       "11": {
-        "text": "He hath made all things good in their time, and hath delivered the world to their consideration, so that man cannot find out the work which God hath made from the beginning to the end."
+        "text": "He hath made all things good in their time, and hath delivered the world to their consideration, so that man cannot find out the work which God hath made from the beginning to the end.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And I have known that there was no better thing than to rejoice, and to do well in this life."
@@ -198,7 +209,8 @@
         "text": "That which hath been made, the same continueth: the things that shall be, have already been: and God restoreth that which is past."
       },
       "16": {
-        "text": "I saw under the sun in the place of judgment wickedness, and in the place of justice iniquity."
+        "text": "I saw under the sun in the place of judgment wickedness, and in the place of justice iniquity.",
+        "paragraph_start": true
       },
       "17": {
         "text": "And I said in my heart: God shall judge both the just and the wicked, and then shall be the time of every thing."
@@ -227,7 +239,8 @@
     },
     "4": {
       "1": {
-        "text": "I turned myself to other things, and I saw the oppressions that are done under the sun, and the tears of the innocent, and they had no comforter; and they were not able to resist their violence, being destitute of help from any."
+        "text": "I turned myself to other things, and I saw the oppressions that are done under the sun, and the tears of the innocent, and they had no comforter; and they were not able to resist their violence, being destitute of help from any.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And I praised the dead rather than the living:"
@@ -236,7 +249,8 @@
         "text": "And I judged him happier than them both, that is not yet born, nor hath seen the evils that are done under the sun."
       },
       "4": {
-        "text": "Again I considered all the labours of men, and I remarked that their industries are exposed to the envy of their neighhour: so in this also there is vanity, and fruitless care."
+        "text": "Again I considered all the labours of men, and I remarked that their industries are exposed to the envy of their neighhour: so in this also there is vanity, and fruitless care.",
+        "paragraph_start": true
       },
       "5": {
         "text": "The fool foldeth his hands together, and eateth his own flesh, saying:"
@@ -245,13 +259,15 @@
         "text": "Better is a handful with rest, than both hands full with labour, and vexation of mind."
       },
       "7": {
-        "text": "Considering I found also another vanity under the sun:"
+        "text": "Considering I found also another vanity under the sun:",
+        "paragraph_start": true
       },
       "8": {
         "text": "There is but one, and he hath not a second, no child, no brother, and yet he ceaseth not to labour, neither are his eyes satisfied with riches, neither doth he reflect, saying: For whom do I labour, and defraud my soul of good things? in this also is vanity, and a grievous vexation."
       },
       "9": {
-        "text": "It is better therefore that two should be together, than one: for they have the advantage of their society:"
+        "text": "It is better therefore that two should be together, than one: for they have the advantage of their society:",
+        "paragraph_start": true
       },
       "10": {
         "text": "If one fall he shall be supported by the other: woe to him that is alone, for when he falleth, he hath none to lift him up."
@@ -263,7 +279,8 @@
         "text": "And if a man prevail against one, two shall withstand him: a threefold cord is not easily broken."
       },
       "13": {
-        "text": "Better is a child that is poor and wise, than a king that is old and foolish, who knoweth not to foresee for hereafter."
+        "text": "Better is a child that is poor and wise, than a king that is old and foolish, who knoweth not to foresee for hereafter.",
+        "paragraph_start": true
       },
       "14": {
         "text": "Because out of prison and chains sometimes a man cometh forth to a kingdom: and another born king is consumed with poverty."
@@ -275,18 +292,21 @@
         "text": "The number of the people, of all that were before him is infinite: and they that shall come afterwards, shall not rejoice in him: but this also is vanity, and vexation of spirit."
       },
       "17": {
-        "text": "Keep thy foot, when thou goest into the house of God, and draw nigh to hear. For much better is obedience, than the victims of fools, who know not what evil they do."
+        "text": "Keep thy foot, when thou goest into the house of God, and draw nigh to hear. For much better is obedience, than the victims of fools, who know not what evil they do.",
+        "paragraph_start": true
       }
     },
     "5": {
       "1": {
-        "text": "Speak not any thing rashly, and let not thy heart be hasty to utter a word before God. For God is in heaven, and thou upon earth: therefore let thy words be few."
+        "text": "Speak not any thing rashly, and let not thy heart be hasty to utter a word before God. For God is in heaven, and thou upon earth: therefore let thy words be few.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Dreams follow many cares: and in many words shall be found folly."
       },
       "3": {
-        "text": "If thou hast vowed any thing to God, defer not to pay it: for an unfaithful and foolish promise displeaseth him: but whatsoever thou hast vowed, pay it."
+        "text": "If thou hast vowed any thing to God, defer not to pay it: for an unfaithful and foolish promise displeaseth him: but whatsoever thou hast vowed, pay it.",
+        "paragraph_start": true
       },
       "4": {
         "text": "And it is much better not to vow, than after a vow not to perform the things promised."
@@ -298,10 +318,12 @@
         "text": "Where there are many dreams, there are many vanities, and words without number: but do thou fear God."
       },
       "7": {
-        "text": "If thou shalt see the oppressions of the poor, and violent judgments, and justice perverted in the province, wonder not at this matter: for he that is high hath another higher, and there are others still higher than these:"
+        "text": "If thou shalt see the oppressions of the poor, and violent judgments, and justice perverted in the province, wonder not at this matter: for he that is high hath another higher, and there are others still higher than these:",
+        "paragraph_start": true
       },
       "8": {
-        "text": "Moreover there is the king that reigneth over all the land subject to him."
+        "text": "Moreover there is the king that reigneth over all the land subject to him.",
+        "paragraph_start": true
       },
       "9": {
         "text": "A covetous man shall not be satisfied with money: and he that loveth riches shall reap no fruit from them: so this also is vanity."
@@ -328,7 +350,8 @@
         "text": "All the days of his life he eateth in darkness, and in many cares, and in misery, and sorrow."
       },
       "17": {
-        "text": "This therefore hath seemed good to me, that a man should eat and drink, and enjoy the fruit of his labour, wherewith he hath laboured under the sun, all the days of his life, which God hath given him: and this is his portion."
+        "text": "This therefore hath seemed good to me, that a man should eat and drink, and enjoy the fruit of his labour, wherewith he hath laboured under the sun, all the days of his life, which God hath given him: and this is his portion.",
+        "paragraph_start": true
       },
       "18": {
         "text": "And every man to whom God hath given riches, and substance, and hath given him power to eat thereof, and to enjoy his portion, and to rejoice of his labour: this is the gift of God."
@@ -339,13 +362,15 @@
     },
     "6": {
       "1": {
-        "text": "There is also another evil, which I have seen under the sun, and that frequent among men:"
+        "text": "There is also another evil, which I have seen under the sun, and that frequent among men:",
+        "paragraph_start": true
       },
       "2": {
         "text": "A man to whom God hath given riches, and substance, and honour, and his soul wanteth nothing of all that he desireth: yet God doth not give him power to eat thereof, but a stranger shall eat it up. This is vanity and a great misery."
       },
       "3": {
-        "text": "If a man beget a hundred children, and live many years, and attain to a great age, and his soul make no use of the goods of his substance, and he be without burial: of this man I pronounce, that the untimely born is better than he."
+        "text": "If a man beget a hundred children, and live many years, and attain to a great age, and his soul make no use of the goods of his substance, and he be without burial: of this man I pronounce, that the untimely born is better than he.",
+        "paragraph_start": true
       },
       "4": {
         "text": "For he came in vain, and goeth to darkness, and his name shall be wholly forgotten."
@@ -357,30 +382,36 @@
         "text": "Although he lived two thousand years, and hath not enjoyed good things: do not all make haste to one place?"
       },
       "7": {
-        "text": "All the labour of man is for his mouth, but his soul shall not be filled."
+        "text": "All the labour of man is for his mouth, but his soul shall not be filled.",
+        "paragraph_start": true
       },
       "8": {
         "text": "What hath the wise man more than the fool? and what the poor man, but to go thither, where there is life?"
       },
       "9": {
-        "text": "Better it is to see what thou mayst desire, than to desire that which thou canst not know. But this also is vanity, and presumption of spirit."
+        "text": "Better it is to see what thou mayst desire, than to desire that which thou canst not know. But this also is vanity, and presumption of spirit.",
+        "paragraph_start": true
       },
       "10": {
         "text": "He that shall be, his name is already called: and it is known, that he is man, and cannot contend in judgment with him that is stronger than himself."
       },
       "11": {
-        "text": "There are many words that have much vanity in disputing."
+        "text": "There are many words that have much vanity in disputing.",
+        "paragraph_start": true
       }
     },
     "7": {
       "1": {
-        "text": "What needeth a man to seek things that are above him, whereas he knoweth not what is profitable for him in his life, in all the days of his pilgrimage, and the time that passeth like a shadow? Or who can tell him what shall be after him under the sun?"
+        "text": "What needeth a man to seek things that are above him, whereas he knoweth not what is profitable for him in his life, in all the days of his pilgrimage, and the time that passeth like a shadow? Or who can tell him what shall be after him under the sun?",
+        "paragraph_start": true
       },
       "2": {
-        "text": "A good name is better than precious ointments: and the day of death than the day of one’s birth."
+        "text": "A good name is better than precious ointments: and the day of death than the day of one’s birth.",
+        "paragraph_start": true
       },
       "3": {
-        "text": "It is better to go to the house of mourning, than to the house of feasting: for in that we are put in mind of the end of all, and the living thinketh what is to come."
+        "text": "It is better to go to the house of mourning, than to the house of feasting: for in that we are put in mind of the end of all, and the living thinketh what is to come.",
+        "paragraph_start": true
       },
       "4": {
         "text": "Anger is better than laughter: because by the sadness of the countenance the mind of the offender is corrected.",
@@ -398,7 +429,8 @@
         "text": "For as the crackling of thorns burning under a pot, so is the laughter of a fool: now this also is vanity."
       },
       "8": {
-        "text": "Oppression troubleth the wise, and shall destroy the strength of his heart."
+        "text": "Oppression troubleth the wise, and shall destroy the strength of his heart.",
+        "paragraph_start": true
       },
       "9": {
         "text": "Better is the end of a speech than the beginning. Better is the patient man than the presumptuous."
@@ -410,7 +442,8 @@
         "text": "Say not: What thinkest thou is the cause that former times were better than they are now? for this manner of question is foolish."
       },
       "12": {
-        "text": "Wisdom with riches is more profitable, and bringeth more advantage to them that see the sun."
+        "text": "Wisdom with riches is more profitable, and bringeth more advantage to them that see the sun.",
+        "paragraph_start": true
       },
       "13": {
         "text": "For as wisdom is a defence, so money is a defence: but learning and wisdom excel in this, that they give life to him that possesseth them."
@@ -452,7 +485,8 @@
         "text": "For thy conscience knoweth that thou also hast often spoken evil of others."
       },
       "24": {
-        "text": "I have tried all things in wisdom. I have said: I will be wise: and it departed farther from me,"
+        "text": "I have tried all things in wisdom. I have said: I will be wise: and it departed farther from me,",
+        "paragraph_start": true
       },
       "25": {
         "text": "Much more than it was: it is a great depth, who shall find it out?"
@@ -478,7 +512,8 @@
     },
     "8": {
       "1": {
-        "text": "The wisdom of a man shineth in his countenance, and the most mighty will change his face."
+        "text": "The wisdom of a man shineth in his countenance, and the most mighty will change his face.",
+        "paragraph_start": true
       },
       "2": {
         "text": "I observe the mouth of the king, and the commandments of the oath of God."
@@ -493,7 +528,8 @@
         "text": "He that keepeth the commandments shall find no evil. The heart of a wise man understandeth time and answer."
       },
       "6": {
-        "text": "There is a time and opportunity for every business, and great affliction for man:"
+        "text": "There is a time and opportunity for every business, and great affliction for man:",
+        "paragraph_start": true
       },
       "7": {
         "text": "Because he is ignorant of things past, and things to come he cannot know by any messenger."
@@ -502,7 +538,8 @@
         "text": "It is not in man’s power to stop the spirit, neither hath he power in the day of death, neither is he suffered to rest when war is at hand, neither shall wickedness save the wicked."
       },
       "9": {
-        "text": "All these things I have considered, and applied my heart to all the works that are done under the sun. Sometimes one man ruleth over another to his own hurt."
+        "text": "All these things I have considered, and applied my heart to all the works that are done under the sun. Sometimes one man ruleth over another to his own hurt.",
+        "paragraph_start": true
       },
       "10": {
         "text": "I saw the wicked buried: who also when they were yet living were in the holy place, and were praised in the city as men of just works: but this also is vanity."
@@ -511,13 +548,15 @@
         "text": "For because sentence is not speedily pronounced against the evil, the children of men commit evils without any fear."
       },
       "12": {
-        "text": "But though a sinner do evil a hundred times, and by patience be borne withal, I know from thence that it shall be well with them that fear God, who dread his face."
+        "text": "But though a sinner do evil a hundred times, and by patience be borne withal, I know from thence that it shall be well with them that fear God, who dread his face.",
+        "paragraph_start": true
       },
       "13": {
         "text": "But let it not be well with the wicked, neither let his days be prolonged, but as a shadow let them pass away that fear not the face of the Lord."
       },
       "14": {
-        "text": "There is also another vanity, which is done upon the earth. There are just men to whom evils happen, as though they had done the works of the wicked: and there are wicked men, who are as secure, as though they had the deeds of the just: but this also I judge most vain."
+        "text": "There is also another vanity, which is done upon the earth. There are just men to whom evils happen, as though they had done the works of the wicked: and there are wicked men, who are as secure, as though they had the deeds of the just: but this also I judge most vain.",
+        "paragraph_start": true
       },
       "15": {
         "text": "Therefore I commended mirth, because there was no good for a man under the sun, but to eat, and drink, and be merry, and that he should take nothing else with him of his labour in the days of his life, which God hath given him under the sun.",
@@ -526,7 +565,8 @@
         ]
       },
       "16": {
-        "text": "And I applied my heart to know wisdom, and to understand the distraction that is upon earth: for there are some that day and night take no sleep with their eyes."
+        "text": "And I applied my heart to know wisdom, and to understand the distraction that is upon earth: for there are some that day and night take no sleep with their eyes.",
+        "paragraph_start": true
       },
       "17": {
         "text": "And I understood that man can find no reason of all those works of God that are done under the sun: and the more he shall labour to seek, so much the less shall he find: yea, though the wise man shall say, that he knoweth it, he shall not be able to find it."
@@ -534,7 +574,8 @@
     },
     "9": {
       "1": {
-        "text": "All these things have I considered in my heart, that I might carefully understand them: there are just men and wise men, and their works are in the hand of God: and yet man knoweth not whether he be worthy of love, or hatred:"
+        "text": "All these things have I considered in my heart, that I might carefully understand them: there are just men and wise men, and their works are in the hand of God: and yet man knoweth not whether he be worthy of love, or hatred:",
+        "paragraph_start": true
       },
       "2": {
         "text": "But all things are kept uncertain for the time to come, because all things equally happen to the just and to the wicked, to the good and to the evil, to the clean and to the unclean, to him that offereth victims, and to him that despiseth sacrifices. As the good is, so also is the sinner: as the perjured, so he also that sweareth truth."
@@ -543,7 +584,8 @@
         "text": "This is a very great evil among all things that are done under the sun, that the same things happen to all men: whereby also the hearts of the children of men are filled with evil, and with contempt while they live, and afterwards they shall be brought down to hell."
       },
       "4": {
-        "text": "There is no man that liveth always, or that hopeth for this: a living dog is better than a dead lion."
+        "text": "There is no man that liveth always, or that hopeth for this: a living dog is better than a dead lion.",
+        "paragraph_start": true
       },
       "5": {
         "text": "For the living know that they shall die, but the dead know nothing more, neither have they a reward any more: for the memory of them is forgotten.",
@@ -555,7 +597,8 @@
         "text": "Their love also, and their hatred, and their envy are all perished, neither have they any part in this world, and in the work that is done under the sun."
       },
       "7": {
-        "text": "Go then, and eat thy bread with joy, and drink thy wine with gladness: because thy works please God."
+        "text": "Go then, and eat thy bread with joy, and drink thy wine with gladness: because thy works please God.",
+        "paragraph_start": true
       },
       "8": {
         "text": "At all times let thy garments be white, and let not oil depart from thy head."
@@ -567,13 +610,15 @@
         "text": "Whatsoever thy hand is able to do, do it earnestly: for neither work, nor reason, nor wisdom, nor knowledge shall be in hell, whither thou art hastening."
       },
       "11": {
-        "text": "I turned me to another thing, and I saw that under the sun, the race is not to the swift, nor the battle to the strong, nor bread to the wise, nor riches to the learned, nor favour to the skillful: but time and chance in all."
+        "text": "I turned me to another thing, and I saw that under the sun, the race is not to the swift, nor the battle to the strong, nor bread to the wise, nor riches to the learned, nor favour to the skillful: but time and chance in all.",
+        "paragraph_start": true
       },
       "12": {
         "text": "Man knoweth not his own end: but as fishes are taken with the hook, and as birds are caught with the snare, so men are taken in the evil time, when it shall suddenly come upon them."
       },
       "13": {
-        "text": "This wisdom also I have seen under the sun, and it seemed to me to be very great:"
+        "text": "This wisdom also I have seen under the sun, and it seemed to me to be very great:",
+        "paragraph_start": true
       },
       "14": {
         "text": "A little city, and few men in it: there came against it a great king, and invested it, and built bulwarks round about it, and the siege was perfect."
@@ -593,7 +638,8 @@
     },
     "10": {
       "1": {
-        "text": "Dying flies spoil the sweetness of the ointment. Wisdom and glory is more precious than a small and shortlived folly."
+        "text": "Dying flies spoil the sweetness of the ointment. Wisdom and glory is more precious than a small and shortlived folly.",
+        "paragraph_start": true
       },
       "2": {
         "text": "The heart of a wise man is in his right hand, and the heart of a fool is in his left hand."
@@ -602,7 +648,8 @@
         "text": "Yea, and the fool when he walketh in the way, whereas be himself is a fool, esteemeth all men fools."
       },
       "4": {
-        "text": "If the spirit of him that hath power, ascend upon thee, leave not thy place: because care will make the greatest sins to cease."
+        "text": "If the spirit of him that hath power, ascend upon thee, leave not thy place: because care will make the greatest sins to cease.",
+        "paragraph_start": true
       },
       "5": {
         "text": "There is an evil that I have seen under the sun, as it were by an error proceeding from the face of the prince:"
@@ -626,7 +673,8 @@
         "text": "If a serpent bite in silence, he is nothing better that backbiteth secretly."
       },
       "12": {
-        "text": "The words of the mouth of a wise man are grace: but the lips of a fool shall throw him down headlong."
+        "text": "The words of the mouth of a wise man are grace: but the lips of a fool shall throw him down headlong.",
+        "paragraph_start": true
       },
       "13": {
         "text": "The beginning of his words is folly, and the end of his talk is a mischievous error."
@@ -638,24 +686,29 @@
         "text": "The labour of fools shall afflict them that know not bow to go to the city."
       },
       "16": {
-        "text": "Woe to thee, O land, when thy king is a child, and when the princes eat in the morning."
+        "text": "Woe to thee, O land, when thy king is a child, and when the princes eat in the morning.",
+        "paragraph_start": true
       },
       "17": {
         "text": "Blessed is the land, whose king is noble, and whose princes eat in due season for refreshment, and not for riotousness."
       },
       "18": {
-        "text": "By slothfulness a building shall be brought down, and through the weakness of hands, the house shall drop through."
+        "text": "By slothfulness a building shall be brought down, and through the weakness of hands, the house shall drop through.",
+        "paragraph_start": true
       },
       "19": {
-        "text": "For laughter they make bread, and wine that the living may feast: and all things obey money."
+        "text": "For laughter they make bread, and wine that the living may feast: and all things obey money.",
+        "paragraph_start": true
       },
       "20": {
-        "text": "Detract not the king, no not in thy thought; and speak not evil of the rich man in thy private chamber: because even the birds of the air will carry thy voice, and he that hath wings will tell what thou hast said."
+        "text": "Detract not the king, no not in thy thought; and speak not evil of the rich man in thy private chamber: because even the birds of the air will carry thy voice, and he that hath wings will tell what thou hast said.",
+        "paragraph_start": true
       }
     },
     "11": {
       "1": {
-        "text": "Cast thy bread upon the running waters: for after a long time thou shalt find it again."
+        "text": "Cast thy bread upon the running waters: for after a long time thou shalt find it again.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Give a portion to seven, and also to eight: for thou knowest not what evil shall be upon the earth."
@@ -714,13 +767,15 @@
         "text": "In the morning sow thy seed, and In the evening let not thy hand cease: for thou knowest not which may rather spring up, this or that: and if both together, it shall be the better."
       },
       "7": {
-        "text": "The light is sweet, and it is delightful for the eyes to see the sun."
+        "text": "The light is sweet, and it is delightful for the eyes to see the sun.",
+        "paragraph_start": true
       },
       "8": {
         "text": "If a man live many years, and have rejoiced in them all, he must remember the darksome time, and the many days: which when they shall come, the things past shall be accused of vanity."
       },
       "9": {
-        "text": "Rejoice therefore, O young man, in thy youth, and let thy heart be in that which is good in the days of thy youth, and walk in the ways of thy heart, and in the sight of thy eyes: and know that for all these God will bring thee into judgment."
+        "text": "Rejoice therefore, O young man, in thy youth, and let thy heart be in that which is good in the days of thy youth, and walk in the ways of thy heart, and in the sight of thy eyes: and know that for all these God will bring thee into judgment.",
+        "paragraph_start": true
       },
       "10": {
         "text": "Remove anger from thy heart, and put away evil from thy flesh. For youth and pleasure are vain."
@@ -728,7 +783,8 @@
     },
     "12": {
       "1": {
-        "text": "Remember thy Creator in the days of thy youth, before the time of affliction come, and the years draw nigh of which thou shalt say: They please me not:"
+        "text": "Remember thy Creator in the days of thy youth, before the time of affliction come, and the years draw nigh of which thou shalt say: They please me not:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Before the sun, and the light, and the moon, and the stars be darkened, and the clouds return after the rain:",
@@ -752,7 +808,8 @@
         "text": "And the dust return into its earth, from whence it was, and the spirit return to God, who gave it."
       },
       "8": {
-        "text": "Vanity of vanities, said Ecclesiastes, and all things are vanity."
+        "text": "Vanity of vanities, said Ecclesiastes, and all things are vanity.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And whereas Ecclesiastes was very wise, he taught the people, and declared the things that he had done: and seeking out, he set forth many parables."
@@ -768,6 +825,7 @@
       },
       "13": {
         "text": "Let us all hear together the conclusion of the discourse. Fear God, and keep his commandments: for this is all man:",
+        "paragraph_start": true,
         "footnotes": [
           "All man.... The whole business and duty of man."
         ]

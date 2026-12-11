@@ -17,13 +17,15 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "Jude, the servant of Jesus Christ, and brother of James: to them that are beloved in God the Father, and preserved in Jesus Christ, and called."
+        "text": "Jude, the servant of Jesus Christ, and brother of James: to them that are beloved in God the Father, and preserved in Jesus Christ, and called.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Mercy unto you, and peace, and charity be fulfilled."
       },
       "3": {
-        "text": "Dearly beloved, taking all care to write unto you concerning your common salvation, I was under a necessity to write unto you: to beseech you to contend earnestly for the faith once delivered to the saints."
+        "text": "Dearly beloved, taking all care to write unto you concerning your common salvation, I was under a necessity to write unto you: to beseech you to contend earnestly for the faith once delivered to the saints.",
+        "paragraph_start": true
       },
       "4": {
         "text": "For certain men are secretly entered in, (who were written of long ago unto this judgment,) ungodly men, turning the grace of our Lord God into riotousness, and denying the only sovereign Ruler, and our Lord Jesus Christ."
@@ -53,7 +55,8 @@
         ]
       },
       "10": {
-        "text": "But these men blaspheme whatever things they know not: and what things soever they naturally know, like dumb beasts, in these they are corrupted."
+        "text": "But these men blaspheme whatever things they know not: and what things soever they naturally know, like dumb beasts, in these they are corrupted.",
+        "paragraph_start": true
       },
       "11": {
         "text": "Woe unto them, for they have gone in the way of Cain: and after the error of Balaam they have for reward poured out themselves, and have perished in the contradiction of Core.",
@@ -81,6 +84,7 @@
       },
       "17": {
         "text": "But you, my dearly beloved, be mindful of the words which have been spoken before by the apostles of our Lord Jesus Christ,",
+        "paragraph_start": true,
         "footnotes": [
           "But you, my dearly beloved, be mindful, etc.... He now exhorts the faithful to remain steadfast in the belief and practice of what they had heard from the apostles, who had also foretold that in aftertimes (lit. in the last time) there should be false teachers, scoffing and ridiculing all revealed truths, abandoning themselves to their passions and lusts; who separate themselves from the Catholic communion by heresies and schisms. Sensual men.... carried away and enslaved by the pleasures of the senses."
         ]
@@ -110,7 +114,8 @@
         ]
       },
       "24": {
-        "text": "Now to him who is able to preserve you without sin, and to present you spotless before the presence of his glory with exceeding joy, in the coming of our Lord Jesus Christ,"
+        "text": "Now to him who is able to preserve you without sin, and to present you spotless before the presence of his glory with exceeding joy, in the coming of our Lord Jesus Christ,",
+        "paragraph_start": true
       },
       "25": {
         "text": "To the only God our Saviour through Jesus Christ our Lord, be glory and magnificence, empire and power, before all ages, and now, and for all ages of ages. Amen.",

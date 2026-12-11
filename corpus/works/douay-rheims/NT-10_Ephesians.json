@@ -17,13 +17,15 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "Paul, an apostle of Jesus Christ, by the will of God, to all the saints who are at Ephesus, and to the faithful in Christ Jesus."
+        "text": "Paul, an apostle of Jesus Christ, by the will of God, to all the saints who are at Ephesus, and to the faithful in Christ Jesus.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Grace be to you, and peace from God the Father, and from the Lord Jesus Christ."
       },
       "3": {
         "text": "Blessed be the God and Father of our Lord Jesus Christ, who hath blessed us with spiritual blessings in heavenly places, in Christ:",
+        "paragraph_start": true,
         "footnotes": [
           "In heavenly places.... or, in heavenly things. In coelestibus."
         ]
@@ -65,7 +67,8 @@
         ]
       },
       "15": {
-        "text": "Wherefore I also, hearing of your faith that is in the Lord Jesus, and of your love towards all the saints,"
+        "text": "Wherefore I also, hearing of your faith that is in the Lord Jesus, and of your love towards all the saints,",
+        "paragraph_start": true
       },
       "16": {
         "text": "Cease not to give thanks for you, making commemoration of you in my prayers,"
@@ -94,7 +97,8 @@
     },
     "2": {
       "1": {
-        "text": "And you, when you were dead in your offences, and sins,"
+        "text": "And you, when you were dead in your offences, and sins,",
+        "paragraph_start": true
       },
       "2": {
         "text": "Wherein in time past you walked according to the course of this world, according to the prince of the power of this air, of the spirit that now worketh on the children of unbelief:"
@@ -127,7 +131,8 @@
         "text": "For we are his workmanship, created in Christ Jesus in good works, which God hath prepared that we should walk in them."
       },
       "11": {
-        "text": "For which cause be mindful that you, being heretofore Gentiles in the flesh, who are called uncircumcision by that which is called circumcision in the flesh, made by hands;"
+        "text": "For which cause be mindful that you, being heretofore Gentiles in the flesh, who are called uncircumcision by that which is called circumcision in the flesh, made by hands;",
+        "paragraph_start": true
       },
       "12": {
         "text": "That you were at that time without Christ, being aliens from the conversation of Israel, and strangers to the testament, having no hope of the promise, and without God in this world."
@@ -165,7 +170,8 @@
     },
     "3": {
       "1": {
-        "text": "For this cause, I Paul, the prisoner of Jesus Christ, for you Gentiles;"
+        "text": "For this cause, I Paul, the prisoner of Jesus Christ, for you Gentiles;",
+        "paragraph_start": true
       },
       "2": {
         "text": "If yet you have heard of the dispensation of the grace of God which is given me towards you:"
@@ -201,7 +207,8 @@
         "text": "In whom we have boldness and access with confidence by the faith of him."
       },
       "13": {
-        "text": "Wherefore I pray you not to faint at my tribulations for you, which is your glory."
+        "text": "Wherefore I pray you not to faint at my tribulations for you, which is your glory.",
+        "paragraph_start": true
       },
       "14": {
         "text": "For this cause I bow my knees to the Father of our Lord Jesus Christ,"
@@ -225,7 +232,8 @@
         "text": "To know also the charity of Christ, which surpasseth all knowledge, that you may be filled unto all the fulness of God."
       },
       "20": {
-        "text": "Now to him who is able to do all things more abundantly than we desire or understand, according to the power that worketh in us;"
+        "text": "Now to him who is able to do all things more abundantly than we desire or understand, according to the power that worketh in us;",
+        "paragraph_start": true
       },
       "21": {
         "text": "To him be glory in the church, and in Christ Jesus unto all generations, world without end. Amen."
@@ -233,7 +241,8 @@
     },
     "4": {
       "1": {
-        "text": "I therefore, a prisoner in the Lord, beseech you that you walk worthy of the vocation in which you are called,"
+        "text": "I therefore, a prisoner in the Lord, beseech you that you walk worthy of the vocation in which you are called,",
+        "paragraph_start": true
       },
       "2": {
         "text": "With all humility and mildness, with patience, supporting one another in charity."
@@ -254,7 +263,8 @@
         "text": "But to every one of us is given grace, according to the measure of the giving of Christ."
       },
       "8": {
-        "text": "Wherefore he saith: Ascending on high, he led captivity captive; he gave gifts to men."
+        "text": "Wherefore he saith: Ascending on high, he led captivity captive; he gave gifts to men.",
+        "paragraph_start": true
       },
       "9": {
         "text": "Now that he ascended, what is it, but because he also descended first into the lower parts of the earth?"
@@ -284,7 +294,8 @@
         "text": "From whom the whole body, being compacted and fitly joined together, by what every joint supplieth, according to the operation in the measure of every part, maketh increase of the body, unto the edifying of itself in charity."
       },
       "17": {
-        "text": "This then I say and testify in the Lord: That henceforward you walk not as also the Gentiles walk in the vanity of their mind,"
+        "text": "This then I say and testify in the Lord: That henceforward you walk not as also the Gentiles walk in the vanity of their mind,",
+        "paragraph_start": true
       },
       "18": {
         "text": "Having their understanding darkened, being alienated from the life of God through the ignorance that is in them, because of the blindness of their hearts."
@@ -308,7 +319,8 @@
         "text": "And put on the new man, who according to God is created in justice and holiness of truth."
       },
       "25": {
-        "text": "Wherefore putting away lying, speak; ye the truth every man with his neighbour; for we are members one of another."
+        "text": "Wherefore putting away lying, speak; ye the truth every man with his neighbour; for we are members one of another.",
+        "paragraph_start": true
       },
       "26": {
         "text": "Be angry, and sin not. Let not the sun go down upon your anger."
@@ -334,7 +346,8 @@
     },
     "5": {
       "1": {
-        "text": "Be ye therefore followers of God, as most dear children;"
+        "text": "Be ye therefore followers of God, as most dear children;",
+        "paragraph_start": true
       },
       "2": {
         "text": "And walk in love, as Christ also hath loved us, and hath delivered himself for us, an oblation and a sacrifice to God for an odour of sweetness."
@@ -352,7 +365,8 @@
         "text": "Let no man deceive you with vain words. For because of these things cometh the anger of God upon the children of unbelief."
       },
       "7": {
-        "text": "Be ye not therefore partakers with them."
+        "text": "Be ye not therefore partakers with them.",
+        "paragraph_start": true
       },
       "8": {
         "text": "For you were heretofore darkness, but now light in the Lord. Walk then as children of the light."
@@ -373,7 +387,8 @@
         "text": "But all things that are reproved, are made manifest by the light; for all that is made manifest is light."
       },
       "14": {
-        "text": "Wherefore he saith: Rise thou that sleepest, and arise from the dead: and Christ shall enlighten thee."
+        "text": "Wherefore he saith: Rise thou that sleepest, and arise from the dead: and Christ shall enlighten thee.",
+        "paragraph_start": true
       },
       "15": {
         "text": "See therefore, brethren, how you walk circumspectly: not as unwise,"
@@ -404,6 +419,7 @@
       },
       "24": {
         "text": "Therefore as the church is subject to Christ, so also let the wives be to their husbands in all things.",
+        "paragraph_start": true,
         "footnotes": [
           "As the church is subject to Christ.... The church then, according to St. Paul, is ever obedient to Christ, and can never fall from him, but remain faithful to him, unspotted and unchanged to the end of the world."
         ]
@@ -438,7 +454,8 @@
     },
     "6": {
       "1": {
-        "text": "Children, obey your parents in the Lord, for this is just."
+        "text": "Children, obey your parents in the Lord, for this is just.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Honour thy father and thy mother, which is the first commandment with a promise:"
@@ -465,7 +482,8 @@
         "text": "And you, masters, do the same things to them, forbearing threatenings, knowing that the Lord both of them and you is in heaven; and there is no respect of persons with him."
       },
       "10": {
-        "text": "Finally, brethren, be strengthened in the Lord, and in the might of his power."
+        "text": "Finally, brethren, be strengthened in the Lord, and in the might of his power.",
+        "paragraph_start": true
       },
       "11": {
         "text": "Put you on the armour of God, that you may be able to stand against the deceits of the devil."
@@ -501,13 +519,15 @@
         "text": "For which I am an ambassador in a chain, so that therein I may be bold to speak according as I ought."
       },
       "21": {
-        "text": "But that you also may know the things that concern me, and what I am doing, Tychicus, my dearest brother and faithful minister in the Lord, will make known to you all things:"
+        "text": "But that you also may know the things that concern me, and what I am doing, Tychicus, my dearest brother and faithful minister in the Lord, will make known to you all things:",
+        "paragraph_start": true
       },
       "22": {
         "text": "Whom I have sent to you for this same purpose, that you may know the things concerning us, and that he may comfort your hearts."
       },
       "23": {
-        "text": "Peace be to the brethren and charity with faith, from God the Father, and the Lord Jesus Christ."
+        "text": "Peace be to the brethren and charity with faith, from God the Father, and the Lord Jesus Christ.",
+        "paragraph_start": true
       },
       "24": {
         "text": "Grace be with all them that love our Lord Jesus Christ in incorruption. Amen.",

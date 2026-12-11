@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "In the eighth month, in the second year of king Darius, the word of the Lord came to Zacharias the son of Barachias, the son of Addo, the prophet, saying:"
+        "text": "In the eighth month, in the second year of king Darius, the word of the Lord came to Zacharias the son of Barachias, the son of Addo, the prophet, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "The Lord hath been exceeding angry with your fathers."
@@ -35,7 +36,8 @@
         "text": "But yet my words, and my ordinances, which I gave in charge to my servants the prophets, did they not take hold of your fathers, and they returned, and said: As the Lord of hosts thought to do to us according to our ways, and according to our devices, so he hath done to us."
       },
       "7": {
-        "text": "In the four and twentieth day of the eleventh month which is called Sabath, in the second year of Darius, the word of the Lord came to Zacharias the son of Barachias, the son of Addo, the prophet, saying:"
+        "text": "In the four and twentieth day of the eleventh month which is called Sabath, in the second year of Darius, the word of the Lord came to Zacharias the son of Barachias, the son of Addo, the prophet, saying:",
+        "paragraph_start": true
       },
       "8": {
         "text": "I saw by night, and behold a man riding upon a red horse, and he stood among the myrtle trees, that were in the bottom: and behind him were horses, red, speckled, and white.",
@@ -57,6 +59,7 @@
       },
       "12": {
         "text": "And the angel of the Lord answered, and said: O Lord of hosts, how long wilt thou not have mercy on Jerusalem, and on the cities of Juda, with which thou hast been angry? this is now the seventieth year.",
+        "paragraph_start": true,
         "footnotes": [
           "The seventieth year.... Viz., from the beginning of the seige of Jerusalem, in the ninth year of king Sedecias, to the second year of king Darius. These seventy years of the desolation of Jerusalem and the cities of Juda, are different from the seventy years of captivity foretold by Jeremias; which began in the fourth year of Joakim, and ended in the first year of king Cyrus."
         ]
@@ -78,6 +81,7 @@
       },
       "18": {
         "text": "And I lifted up my eyes, and saw: and behold four horns.",
+        "paragraph_start": true,
         "footnotes": [
           "Four horns.... The four horns represent the empires, or kingdoms, that persecute and oppress the kingdom of God."
         ]
@@ -97,10 +101,12 @@
     },
     "2": {
       "1": {
-        "text": "And I lifted up my eyes, and saw, and behold a man, with a measuring line in his hand."
+        "text": "And I lifted up my eyes, and saw, and behold a man, with a measuring line in his hand.",
+        "paragraph_start": true
       },
       "2": {
-        "text": "And I said: Whither goest thou? and he said to me: To measure Jerusalem, and to see how great is the breadth thereof, and how great the length thereof."
+        "text": "And I said: Whither goest thou? and he said to me: To measure Jerusalem, and to see how great is the breadth thereof, and how great the length thereof.",
+        "paragraph_start": true
       },
       "3": {
         "text": "And behold the angel that spoke in me went forth, and another angel went out to meet him."
@@ -115,7 +121,8 @@
         "text": "And I will be to it, saith the Lord, a wall of fire round about: and I will be in glory in the midst thereof."
       },
       "6": {
-        "text": "O, O flee ye out of the land of the north, saith the Lord, for I have scattered you into the four winds of heaven, saith the Lord."
+        "text": "O, O flee ye out of the land of the north, saith the Lord, for I have scattered you into the four winds of heaven, saith the Lord.",
+        "paragraph_start": true
       },
       "7": {
         "text": "O Sion, flee, thou that dwellest with the daughter of Babylon:"
@@ -142,6 +149,7 @@
     "3": {
       "1": {
         "text": "And the Lord shewed me Jesus the high priest standing before the angel of the Lord: and Satan stood on his right hand to be his adversary.",
+        "paragraph_start": true,
         "footnotes": [
           "Jesus.... Alias, Josue, the son of Josedec, the high priest of that time."
         ]
@@ -172,6 +180,7 @@
       },
       "8": {
         "text": "Hear, O Jesus thou high priest, then and thy friends that dwell before thee, for they are portending men: for behold I WILL BRING MY SERVANT THE ORIENT.",
+        "paragraph_start": true,
         "footnotes": [
           "Portending men.... That is, men, who by words and actions are to foreshew wonders that are to come.—Ibid. My servant the Orient.... Christ, who according to his humanity is the servant of God, is called the Orient from his rising like the sun in the east to enlighten the world."
         ]
@@ -188,7 +197,8 @@
     },
     "4": {
       "1": {
-        "text": "And the angel that spoke in me came again: and he waked me, as a man that is wakened out of his sleep."
+        "text": "And the angel that spoke in me came again: and he waked me, as a man that is wakened out of his sleep.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he said to me: What seest thou? And I said: I have looked, and behold a candlestick all of gold, and its lamp upon the top of it: and the seven lights thereof upon it: and seven funnels for the lights that were upon the top thereof.",
@@ -230,7 +240,8 @@
         ]
       },
       "11": {
-        "text": "And I answered, and said to him: What are these two olive trees upon the right side of the candlestick, and upon the left side thereof?"
+        "text": "And I answered, and said to him: What are these two olive trees upon the right side of the candlestick, and upon the left side thereof?",
+        "paragraph_start": true
       },
       "12": {
         "text": "And I answered again, and said to him: What are the two olive branches, that are by the two golden beaks, in which are the funnels of gold?"
@@ -248,6 +259,7 @@
     "5": {
       "1": {
         "text": "And I turned and lifted up my eyes: and I saw, and behold a volume flying.",
+        "paragraph_start": true,
         "footnotes": [
           "A volume.... That is, a parchment, according to the form of the ancient books, which, from being rolled up, were called volumes."
         ]
@@ -262,7 +274,8 @@
         "text": "I will bring it forth, saith the Lord of hosts: and it shall come to the house of the thief, and to the house of him that sweareth falsely by my name: and it shall remain in the midst of his house, and shall consume it, with the timber thereof, and the stones thereof."
       },
       "5": {
-        "text": "And the angel went forth that spoke in me, and he said to me: Lift up thy eyes, and see what this is, that goeth forth."
+        "text": "And the angel went forth that spoke in me, and he said to me: Lift up thy eyes, and see what this is, that goeth forth.",
+        "paragraph_start": true
       },
       "6": {
         "text": "And I said: What is it? And he said: This is a vessel going forth. And he said: This is their eye in all the earth.",
@@ -306,6 +319,7 @@
     "6": {
       "1": {
         "text": "And I turned, and lifted up my eyes, and saw: and behold four chariots came out from the midst of two mountains: and the mountains were mountains of brass.",
+        "paragraph_start": true,
         "footnotes": [
           "Four chariots.... The four great empires of the Chaldeans, Persians, Grecians, and Romans. Or perhaps by the fourth chariot are represented the kings of Egypt and of Asia, the descendants of Ptolemeus and Seleucus."
         ]
@@ -361,7 +375,8 @@
         "text": "And he called me, and spoke to me, saying: Behold they that go forth into the land of the north, have quieted my spirit in the land of the north."
       },
       "9": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "10": {
         "text": "Take of them of the captivity, of Holdai, and of Tobias, and of Idaias; thou shalt come in that day, and shalt go into the house of Josias, the son of Sophonias, who came out of Babylon."
@@ -387,7 +402,8 @@
     },
     "7": {
       "1": {
-        "text": "And it came to pass in the fourth year of king Darius, that the word of the Lord came to Zacharias, in the fourth day of the ninth month, which is Casleu."
+        "text": "And it came to pass in the fourth year of king Darius, that the word of the Lord came to Zacharias, in the fourth day of the ninth month, which is Casleu.",
+        "paragraph_start": true
       },
       "2": {
         "text": "When Sarasar, and Rogommelech, and the men that were with him, sent to the house of God, to entreat the face of the Lord:"
@@ -399,7 +415,8 @@
         ]
       },
       "4": {
-        "text": "And the word of the Lord of hosts came to me, saying:"
+        "text": "And the word of the Lord of hosts came to me, saying:",
+        "paragraph_start": true
       },
       "5": {
         "text": "Speak to all the people of the land, and to the priests, saying: When you fasted, and mourned in the fifth and the seventh month for these seventy years: did you keep a fast unto me?"
@@ -411,7 +428,8 @@
         "text": "Are not these the words which the Lord spoke by the hand of the former prophets, when Jerusalem as yet was inhabited, and was wealthy, both itself and the cities round about it, and there were inhabitants towards the south, and in the plain?"
       },
       "8": {
-        "text": "And the word of the Lord came to Zacharias, saying:"
+        "text": "And the word of the Lord came to Zacharias, saying:",
+        "paragraph_start": true
       },
       "9": {
         "text": "Thus saith the Lord of hosts, saying: Judge ye true judgment, and shew ye mercy and compassion every man to his brother."
@@ -434,7 +452,8 @@
     },
     "8": {
       "1": {
-        "text": "And the word of the Lord of hosts came to me, saying:"
+        "text": "And the word of the Lord of hosts came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Thus saith the Lord of hosts: I have been jealous for Sion with a great jealousy, and with a great indignation have I been jealous for her."
@@ -458,7 +477,8 @@
         "text": "And I will bring them, and they shall dwell in the midst of Jerusalem: and they shall be my people, and I will be their God in truth and in justice."
       },
       "9": {
-        "text": "Thus saith the Lord of hosts: Let your hands be strengthened, you that hear in these days these words by the mouth of the prophets, in the day that the house of the Lord of hosts was founded, that the temple might be built."
+        "text": "Thus saith the Lord of hosts: Let your hands be strengthened, you that hear in these days these words by the mouth of the prophets, in the day that the house of the Lord of hosts was founded, that the temple might be built.",
+        "paragraph_start": true
       },
       "10": {
         "text": "For before those days there was no hire for men, neither was there hire for beasts, neither was there peace to him that came in, nor to him that went out, because of the tribulation: and I let all men go every one against his neighbour."
@@ -479,13 +499,15 @@
         "text": "And I had no mercy: so turning again I have thought in these days to do good to the house of Juda, and Jerusalem: fear not."
       },
       "16": {
-        "text": "These then are the things, which you shall do: Speak ye truth every one to his neighbour: judge ye truth and judgment of peace in your gates."
+        "text": "These then are the things, which you shall do: Speak ye truth every one to his neighbour: judge ye truth and judgment of peace in your gates.",
+        "paragraph_start": true
       },
       "17": {
         "text": "And let none of you imagine evil in your hearts against his friend: and love not a false oath: for all these are the things that I hate, saith the Lord."
       },
       "18": {
-        "text": "And the word of the Lord of hosts came to me, saying:"
+        "text": "And the word of the Lord of hosts came to me, saying:",
+        "paragraph_start": true
       },
       "19": {
         "text": "Thus saith the Lord of hosts: The fast of the fourth month, and the fast of the fifth, and the fast of the seventh, and the fast of the tenth shall be to the house of Juda, joy, and gladness, and great solemnities: only love ye truth and peace.",
@@ -562,6 +584,7 @@
     "9": {
       "1": {
         "text": "The burden of the word of the Lord in the land of Hadrach, and of Damascus the rest thereof: for the eye of man, and of all the tribes of Israel is the Lord’s.",
+        "paragraph_start": true,
         "footnotes": [
           "Hadrach.... Syria."
         ]
@@ -594,7 +617,8 @@
         ]
       },
       "9": {
-        "text": "Rejoice greatly, O daughter of Sion, shout for joy, O daughter of Jerusalem: BEHOLD THY KING will come to thee, the just and saviour: he is poor, and riding upon an ass, and upon a colt the foal of an ass."
+        "text": "Rejoice greatly, O daughter of Sion, shout for joy, O daughter of Jerusalem: BEHOLD THY KING will come to thee, the just and saviour: he is poor, and riding upon an ass, and upon a colt the foal of an ass.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And I will destroy the chariot out of Ephraim, and the horse out of Jerusalem, and the bow for war shall be broken: and he shall speak peace to the Gentiles, and his power shall be from sea to sea, and from the rivers even to the end of the earth."
@@ -603,7 +627,8 @@
         "text": "Thou also by the blood of thy testament hast sent forth thy prisoners out of the pit, wherein is no water."
       },
       "12": {
-        "text": "Return to the strong hold, ye prisoners of hope, I will render thee double at, I declare today."
+        "text": "Return to the strong hold, ye prisoners of hope, I will render thee double at, I declare today.",
+        "paragraph_start": true
       },
       "13": {
         "text": "Because I have bent Juda for me as a bow, I have filled Ephraim: and I will raise up thy sons, O Sion, above thy sons, O Greece, and I will make thee as the sword of the mighty.",
@@ -632,7 +657,8 @@
     },
     "10": {
       "1": {
-        "text": "Ask ye of the Lord rain in the latter season, and the Lord will make snows, and will give them showers of rain, to every one grass in the field."
+        "text": "Ask ye of the Lord rain in the latter season, and the Lord will make snows, and will give them showers of rain, to every one grass in the field.",
+        "paragraph_start": true
       },
       "2": {
         "text": "For the idols have spoken what was unprofitable, and the diviners have seen a lie, and the dreamers have spoken vanity: they comforted in vain: therefore they were led away as a dock: they shall be afflicted, because they have no shepherd."
@@ -644,7 +670,8 @@
         "text": "Out of him shall come forth the corner, out of him the pin, out of him the bow of battle, out of him every exacter together."
       },
       "5": {
-        "text": "And they shall be as mighty men, treading under foot the mire of the ways in battle: and they shall fight, because the Lord is with them, and the riders of horses shall be confounded."
+        "text": "And they shall be as mighty men, treading under foot the mire of the ways in battle: and they shall fight, because the Lord is with them, and the riders of horses shall be confounded.",
+        "paragraph_start": true
       },
       "6": {
         "text": "And I will strengthen the house of Juda, and save the house of Joseph: and I will bring them back again, because I will have mercy on them: and they shall be as they were when I had cast them off, for I am the Lord their God, and will hear them."
@@ -671,6 +698,7 @@
     "11": {
       "1": {
         "text": "Open thy gates, O Libanus, and let fire devour thy cedars.",
+        "paragraph_start": true,
         "footnotes": [
           "O Libanus.... So Jerusalem, and more particularly the temple, is called by the prophets, from its height, and from its being built of the cedars of Libanus.—Ibid. Thy cedars.... Thy princes and chief men."
         ]
@@ -679,10 +707,12 @@
         "text": "Howl, thou fir tree, for the cedar is fallen, for the mighty are laid waste: howl, ye oaks of Basan, because the fenced forest is cut down."
       },
       "3": {
-        "text": "The voice of the howling of the shepherds, because their glory is laid waste: the voice of the roaring of the lions, because the pride of the Jordan is spoiled."
+        "text": "The voice of the howling of the shepherds, because their glory is laid waste: the voice of the roaring of the lions, because the pride of the Jordan is spoiled.",
+        "paragraph_start": true
       },
       "4": {
-        "text": "Thus saith the Lord my God: Feed the flock of the slaughter,"
+        "text": "Thus saith the Lord my God: Feed the flock of the slaughter,",
+        "paragraph_start": true
       },
       "5": {
         "text": "Which they that possessed, slew, and repented not, and they sold them, saying: Blessed be the Lord, we are become rich: and their shepherds spared them not."
@@ -723,7 +753,8 @@
         "text": "And I said: I will not feed you: that which dieth, let it die: and that which is cut off, let it be cut off: and let the rest devour every one the flesh of his neighbour."
       },
       "10": {
-        "text": "And I took my rod that was called Beauty, and I cut it asunder to make void my covenant, which I had made with all people."
+        "text": "And I took my rod that was called Beauty, and I cut it asunder to make void my covenant, which I had made with all people.",
+        "paragraph_start": true
       },
       "11": {
         "text": "And it was made void in that day: and so the poor of the flock that keep for me, understood that it is the word of the Lord."
@@ -742,6 +773,7 @@
       },
       "15": {
         "text": "And the Lord said to me: Take to thee yet the instruments of a foolish shepherd.",
+        "paragraph_start": true,
         "footnotes": [
           "A foolish shepherd.... This was to represent the foolish, that is, the wicked princes and priests that should rule the people, before their utter desolation."
         ]
@@ -755,7 +787,8 @@
     },
     "12": {
       "1": {
-        "text": "The burden of the word of the Lord upon Israel. Thus saith the Lord, who stretcheth forth the heavens, and layeth the foundations of the earth, and formeth the spirit of man in him:"
+        "text": "The burden of the word of the Lord upon Israel. Thus saith the Lord, who stretcheth forth the heavens, and layeth the foundations of the earth, and formeth the spirit of man in him:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Behold I will make Jerusalem a lintel of surfeiting to all the people round about: and Juda also shall be in the siege against Jerusalem.",
@@ -764,7 +797,8 @@
         ]
       },
       "3": {
-        "text": "And it shall come to pass in that day, that I will make Jerusalem a burdensome stone to all people: all that shall lift it up shall be rent and torn, and all the kingdoms of the earth shall be gathered together against her."
+        "text": "And it shall come to pass in that day, that I will make Jerusalem a burdensome stone to all people: all that shall lift it up shall be rent and torn, and all the kingdoms of the earth shall be gathered together against her.",
+        "paragraph_start": true
       },
       "4": {
         "text": "In that day, saith the Lord, I will strike every horse with astonishment, and his rider with madness: and I will open my eyes upon the house of Juda, and will strike every horse of the nations with blindness."
@@ -773,7 +807,8 @@
         "text": "And the governors of Juda shall say in their heart: Let the inhabitants of Jerusalem be strengthened for me in the Lord of hosts, their God."
       },
       "6": {
-        "text": "In that day I will make the governors of Juda like a furnace of fire amongst wood, and as a firebrand amongst hay: and they shall devour all the people round about, to the right hand, and to the left: and Jerusalem shall be inhabited again in her own place in Jerusalem."
+        "text": "In that day I will make the governors of Juda like a furnace of fire amongst wood, and as a firebrand amongst hay: and they shall devour all the people round about, to the right hand, and to the left: and Jerusalem shall be inhabited again in her own place in Jerusalem.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And the Lord shall save the tabernacles of Juda, as in the beginning: that the house of David, and the glory of the inhabitants of Jerusalem, may not boast and magnify themselves against Juda."
@@ -782,7 +817,8 @@
         "text": "In that day shall the Lord protect the inhabitants of Jerusalem, and he that hath offended among them in that day shall be as David: and the house of David, as that of God, as an angel of the Lord in their sight."
       },
       "9": {
-        "text": "And it shall come to pass in that day, that I will seek to destroy all the nations that come against Jerusalem."
+        "text": "And it shall come to pass in that day, that I will seek to destroy all the nations that come against Jerusalem.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And I will pour out upon the house of David, and upon the inhabitants of Jerusalem, the spirit of grace, and of prayers: and they shall look upon me, whom they have pierced: and they shall mourn for him as one mourneth for an only son, and they shall grieve over him, as the manner is to grieve for the death of the firstborn."
@@ -805,10 +841,12 @@
     },
     "13": {
       "1": {
-        "text": "In that day there shall be a fountain open to the house of David, and to the inhabitants of Jerusalem: for the washing of the sinner, and of the unclean woman."
+        "text": "In that day there shall be a fountain open to the house of David, and to the inhabitants of Jerusalem: for the washing of the sinner, and of the unclean woman.",
+        "paragraph_start": true
       },
       "2": {
-        "text": "And it shall come to pass in that day, saith the Lord of hosts, that I will destroy the names of idols out of the earth, and they shall be remembered no more: and I will take away the false prophets, and the unclean spirit out of the earth."
+        "text": "And it shall come to pass in that day, saith the Lord of hosts, that I will destroy the names of idols out of the earth, and they shall be remembered no more: and I will take away the false prophets, and the unclean spirit out of the earth.",
+        "paragraph_start": true
       },
       "3": {
         "text": "And it shall come to pass, that when any man shall prophesy any more, his father and his mother that brought him into the world, shall say to him: Thou shalt not live: because thou best spoken a lie in the name of the Lord. And his father, and his mother, his parents, shall thrust him through, when he shall prophesy."
@@ -823,7 +861,8 @@
         "text": "And they shall say to him: What are these wounds in the midst of thy hands? And he shall say: With these I was wounded in the house of them that loved me."
       },
       "7": {
-        "text": "Awake, O sword, against my shepherd, and against the man that cleaveth to me, saith the Lord of hosts: strike the shepherd, and the sheep shall be scattered: and I will turn my hand to the little ones."
+        "text": "Awake, O sword, against my shepherd, and against the man that cleaveth to me, saith the Lord of hosts: strike the shepherd, and the sheep shall be scattered: and I will turn my hand to the little ones.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And there shall be in all the earth, saith the Lord, two parts in it shall be scattered, and shall perish: but the third part shall be left therein."
@@ -834,7 +873,8 @@
     },
     "14": {
       "1": {
-        "text": "Behold the days of the Lord shall come, and thy spoils shall be divided in the midst of thee."
+        "text": "Behold the days of the Lord shall come, and thy spoils shall be divided in the midst of thee.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And I will gather all nations to Jerusalem to battle, and the city shall be taken, and the houses shall be rifled, and the women shall be defiled: and half of the city shall go forth into captivity, and the rest of the people shall not be taken away out of the city.",
@@ -846,7 +886,8 @@
         "text": "Then the Lord shall go forth, and shall fight against those nations, as when he fought in the day of battle."
       },
       "4": {
-        "text": "And his feet shall stand in that day upon the mount of Olives, which is over against Jerusalem toward the east: and the mount of Olives shall be divided in the midst thereof to the east, and to the west with a very great opening, and half of the mountain shall be separated to the north, and half thereof to the south."
+        "text": "And his feet shall stand in that day upon the mount of Olives, which is over against Jerusalem toward the east: and the mount of Olives shall be divided in the midst thereof to the east, and to the west with a very great opening, and half of the mountain shall be separated to the north, and half thereof to the south.",
+        "paragraph_start": true
       },
       "5": {
         "text": "And you shall flee to the valley of those mountains, for the valley of the mountains shall be joined even to the next, and you shall flee as you fled from the face of the earthquake in the days of Ozias king of Juda: and the Lord my God shall come, and all the saints with him."
@@ -879,6 +920,7 @@
       },
       "8": {
         "text": "And it shall come to pass in that day, that living waters shall go out from Jerusalem: half of them to the east sea, and half of them to the last sea: they shall be in summer and in winter.",
+        "paragraph_start": true,
         "footnotes": [
           "Living waters.... Viz., the gospel of Christ."
         ]
@@ -897,6 +939,7 @@
       },
       "12": {
         "text": "And this shall be the plague where with the Lord shall strike all nations that have fought against Jerusalem: the flesh of every one shall consume away while they stand upon their feet, and their eyes shall consume away in their holes, and their tongue shall consume away in their mouth.",
+        "paragraph_start": true,
         "footnotes": [
           "The flesh of every one shall consume, etc.... Such judgments as these have often fallen upon the persecutors of God’s church, as appears by many instances in history."
         ]
@@ -918,6 +961,7 @@
       },
       "16": {
         "text": "And all they that shall be left of all nations that came against Jerusalem, shall go up from year to year, to adore the King, the Lord of hosts, and to keep the feast of tabernacles.",
+        "paragraph_start": true,
         "footnotes": [
           "They that shall be left, etc.... That is, many of them that persecuted the church shall be converted to its faith and communion.—Ibid. To keep the feast of tabernacles.... This feast was kept by the Jews in memory of their sojourning forty years in the desert, in their way to the land of promise. And in the spiritual sense is duly kept by all such Christians as in their earthly pilgrimage are continually advancing toward their true home, the heavenly Jerusalem; by the help of the sacraments and sacrifice of the church. And they that neglect this must not look for the kind showers of divine grace, to give fruitfulness to their souls."
         ]
@@ -933,6 +977,7 @@
       },
       "20": {
         "text": "In that day that which is upon the bridle of the horse shall be holy to the Lord: and the caldrons in the house of the Lord shall be as the phials before the altar.",
+        "paragraph_start": true,
         "footnotes": [
           "That which is upon the bridle, etc.... The golden ornaments of the bridles, etc., shall be turned into offerings in the house of God. And there shall be an abundance of caldrons and phials for the sacrifices of the temple; by which is meant, under a figure, the great resort there shall be to the temple, that is, to the church of Christ, and her sacrifice."
         ]

@@ -236,6 +236,22 @@ def _validate_public_domain_chapters(
             loc_label = f"{file_label} {ch_key}:{v_key}"
             _validate_clean_prose(v_obj.get("text"), "text", loc_label, errors)
 
+            for flow_flag in ("paragraph_start", "poetry", "stanza_start"):
+                if flow_flag in v_obj and v_obj[flow_flag] is not True:
+                    errors.append(
+                        f"{loc_label}: '{flow_flag}' must be strictly boolean true when present (omit when false)"
+                    )
+
+            if v_obj.get("paragraph_start") is True and v_obj.get("poetry") is True:
+                errors.append(
+                    f"{loc_label}: verse cannot simultaneously set 'paragraph_start' and 'poetry'"
+                )
+
+            if v_obj.get("stanza_start") is True and v_obj.get("poetry") is not True:
+                errors.append(
+                    f"{loc_label}: 'stanza_start' requires 'poetry': true"
+                )
+
             if "footnotes" in v_obj:
                 _validate_string_list_field(v_obj["footnotes"], "footnotes", loc_label, errors)
 

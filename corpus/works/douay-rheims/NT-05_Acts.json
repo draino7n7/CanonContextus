@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "The former treatise I made, O Theophilus, of all things which Jesus began to do and to teach,"
+        "text": "The former treatise I made, O Theophilus, of all things which Jesus began to do and to teach,",
+        "paragraph_start": true
       },
       "2": {
         "text": "Until the day on which, giving commandments by the Holy Ghost to the apostles whom he had chosen, he was taken up."
@@ -41,7 +42,8 @@
         "text": "But you shall receive the power of the Holy Ghost coming upon you, and you shall be witnesses unto me in Jerusalem, and in all Judea, and Samaria, and even to the uttermost part of the earth."
       },
       "9": {
-        "text": "And when he had said these things, while they looked on, he was raised up: and a cloud received him out of their sight."
+        "text": "And when he had said these things, while they looked on, he was raised up: and a cloud received him out of their sight.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And while they were beholding him going up to heaven, behold two men stood by them in white garments."
@@ -59,7 +61,8 @@
         "text": "All these were persevering with one mind in prayer with the women, and Mary the mother of Jesus, and with his brethren."
       },
       "15": {
-        "text": "In those days Peter rising up in the midst of the brethren, said: (now the number of persons together was about an hundred and twenty:)"
+        "text": "In those days Peter rising up in the midst of the brethren, said: (now the number of persons together was about an hundred and twenty:)",
+        "paragraph_start": true
       },
       "16": {
         "text": "Men, brethren, the scripture must needs be fulfilled, which the Holy Ghost spoke before by the mouth of David concerning Judas, who was the leader of them that apprehended Jesus:"
@@ -97,7 +100,8 @@
     },
     "2": {
       "1": {
-        "text": "And when the days of the Pentecost were accomplished, they were all together in one place:"
+        "text": "And when the days of the Pentecost were accomplished, they were all together in one place:",
+        "paragraph_start": true
       },
       "2": {
         "text": "And suddenly there came a sound from heaven, as of a mighty wind coming, and it filled the whole house where they were sitting."
@@ -112,7 +116,8 @@
         "text": "Now there were dwelling at Jerusalem, Jews, devout men, out of every nation under heaven."
       },
       "6": {
-        "text": "And when this was noised abroad, the multitude came together, and were confounded in mind, because that every man heard them speak in his own tongue."
+        "text": "And when this was noised abroad, the multitude came together, and were confounded in mind, because that every man heard them speak in his own tongue.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And they were all amazed, and wondered, saying: Behold, are not all these, that speak, Galileans?"
@@ -136,7 +141,8 @@
         "text": "But others mocking, said: These men are full of new wine."
       },
       "14": {
-        "text": "But Peter standing up with the eleven, lifted up his voice, and spoke to them: Ye men of Judea, and all you that dwell in Jerusalem, be this known to you, and with your ears receive my words."
+        "text": "But Peter standing up with the eleven, lifted up his voice, and spoke to them: Ye men of Judea, and all you that dwell in Jerusalem, be this known to you, and with your ears receive my words.",
+        "paragraph_start": true
       },
       "15": {
         "text": "For these are not drunk, as you suppose, seeing it is but the third hour of the day:"
@@ -157,7 +163,8 @@
         "text": "The sun shall be turned into darkness, and the moon into blood, before the great and manifest day of the Lord come."
       },
       "21": {
-        "text": "And it shall come to pass, that whosoever shall call upon the name of the Lord, shall be saved."
+        "text": "And it shall come to pass, that whosoever shall call upon the name of the Lord, shall be saved.",
+        "paragraph_start": true
       },
       "22": {
         "text": "Ye men of Israel, hear these words: Jesus of Nazareth, a man approved of God among you, by miracles, and wonders, and signs, which God did by him, in the midst of you, as you also know:"
@@ -184,7 +191,8 @@
         "text": "Because thou wilt not leave my soul in hell, nor suffer thy Holy One to see corruption."
       },
       "28": {
-        "text": "Thou hast made known to me the ways of life: thou shalt make me full of joy with thy countenance."
+        "text": "Thou hast made known to me the ways of life: thou shalt make me full of joy with thy countenance.",
+        "paragraph_start": true
       },
       "29": {
         "text": "Ye men, brethren, let me freely speak to you of the patriarch David; that he died, and was buried; and his sepulchre is with us to this present day."
@@ -211,7 +219,8 @@
         "text": "Therefore let all the house of Israel know most certainly, that God hath made both Lord and Christ, this same Jesus, whom you have crucified."
       },
       "37": {
-        "text": "Now when they had heard these things, they had compunction in their heart, and said to Peter, and to the rest of the apostles: What shall we do, men and brethren?"
+        "text": "Now when they had heard these things, they had compunction in their heart, and said to Peter, and to the rest of the apostles: What shall we do, men and brethren?",
+        "paragraph_start": true
       },
       "38": {
         "text": "But Peter said to them: Do penance, and be baptized every one of you in the name of Jesus Christ, for the remission of your sins: and you shall receive the gift of the Holy Ghost."
@@ -223,7 +232,8 @@
         "text": "And with very many other words did he testify and exhort them, saying: Save yourselves from this perverse generation."
       },
       "41": {
-        "text": "They therefore that received his word, were baptized; and there were added in that day about three thousand souls."
+        "text": "They therefore that received his word, were baptized; and there were added in that day about three thousand souls.",
+        "paragraph_start": true
       },
       "42": {
         "text": "And they were persevering in the doctrine of the apostles, and in the communication of the breaking of bread, and in prayers."
@@ -246,7 +256,8 @@
     },
     "3": {
       "1": {
-        "text": "Now Peter and John went up into the temple at the ninth hour of prayer."
+        "text": "Now Peter and John went up into the temple at the ninth hour of prayer.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And a certain man who was lame from his mother’s womb, was carried: whom they laid every day at the gate of the temple, which is called Beautiful, that he might ask alms of them that went into the temple."
@@ -279,7 +290,8 @@
         "text": "And as he held Peter and John, all the people ran to them to the porch which is called Solomon’s, greatly wondering."
       },
       "12": {
-        "text": "But Peter seeing, made answer to the people: Ye men of Israel, why wonder you at this? or why look you upon us, as if by our strength or power we had made this man to walk?"
+        "text": "But Peter seeing, made answer to the people: Ye men of Israel, why wonder you at this? or why look you upon us, as if by our strength or power we had made this man to walk?",
+        "paragraph_start": true
       },
       "13": {
         "text": "The God of Abraham, and the God of Isaac, and the God of Jacob, the God of our fathers, hath glorified his Son Jesus, whom you indeed delivered up and denied before the face of Pilate, when he judged he should be released."
@@ -300,7 +312,8 @@
         "text": "But those things which God before had shewed by the mouth of all the prophets, that his Christ should suffer, he hath so fulfilled."
       },
       "19": {
-        "text": "Be penitent, therefore, and be converted, that your sins may be blotted out."
+        "text": "Be penitent, therefore, and be converted, that your sins may be blotted out.",
+        "paragraph_start": true
       },
       "20": {
         "text": "That when the times of refreshment shall come from the presence of the Lord, and he shall send him who hath been preached unto you, Jesus Christ,"
@@ -326,7 +339,8 @@
     },
     "4": {
       "1": {
-        "text": "And as they were speaking to the people, the priests, and the officer of the temple, and the Sadducees, came upon them,"
+        "text": "And as they were speaking to the people, the priests, and the officer of the temple, and the Sadducees, came upon them,",
+        "paragraph_start": true
       },
       "2": {
         "text": "Being grieved that they taught the people, and preached in Jesus the resurrection from the dead:"
@@ -338,7 +352,8 @@
         "text": "But many of them who had heard the word, believed; and the number of the men was made five thousand."
       },
       "5": {
-        "text": "And it came to pass on the morrow, that their princes, and ancients, and scribes, were gathered together in Jerusalem;"
+        "text": "And it came to pass on the morrow, that their princes, and ancients, and scribes, were gathered together in Jerusalem;",
+        "paragraph_start": true
       },
       "6": {
         "text": "And Annas the high priest, and Caiphas, and John, and Alexander, and as many as were of the kindred of the high priest."
@@ -362,7 +377,8 @@
         "text": "Neither is there salvation in any other. For there is no other name under heaven given to men, whereby we must be saved."
       },
       "13": {
-        "text": "Now seeing the constancy of Peter and of John, understanding that they were illiterate and ignorant men, they wondered; and they knew them that they had been with Jesus."
+        "text": "Now seeing the constancy of Peter and of John, understanding that they were illiterate and ignorant men, they wondered; and they knew them that they had been with Jesus.",
+        "paragraph_start": true
       },
       "14": {
         "text": "Seeing the man also who had been healed standing with them, they could say nothing against it."
@@ -392,7 +408,8 @@
         "text": "For the man was above forty years old, in whom that miraculous cure had been wrought."
       },
       "23": {
-        "text": "And being let go, they came to their own company, and related all that the chief priests and ancients had said to them."
+        "text": "And being let go, they came to their own company, and related all that the chief priests and ancients had said to them.",
+        "paragraph_start": true
       },
       "24": {
         "text": "Who having heard it, with one accord lifted up their voice to God, and said: Lord, thou art he that didst make heaven and earth, the sea, and all things that are in them."
@@ -416,7 +433,8 @@
         "text": "By stretching forth thy hand to cures, and signs, and wonders to be done by the name of thy holy Son Jesus."
       },
       "31": {
-        "text": "And when they had prayed, the place was moved wherein they were assembled; and they were all filled with the Holy Ghost, and they spoke the word of God with confidence."
+        "text": "And when they had prayed, the place was moved wherein they were assembled; and they were all filled with the Holy Ghost, and they spoke the word of God with confidence.",
+        "paragraph_start": true
       },
       "32": {
         "text": "And the multitude of believers had but one heart and one soul: neither did any one say that aught of the things which he possessed, was his own; but all things were common unto them."
@@ -439,7 +457,8 @@
     },
     "5": {
       "1": {
-        "text": "But a certain man named Ananias, with Saphira his wife, sold a piece of land,"
+        "text": "But a certain man named Ananias, with Saphira his wife, sold a piece of land,",
+        "paragraph_start": true
       },
       "2": {
         "text": "And by fraud kept back part of the price of the land, his wife being privy thereunto: and bringing a certain part of it, laid it at the feet of the apostles."
@@ -472,7 +491,8 @@
         "text": "And there came great fear upon the whole church, and upon all that heard these things."
       },
       "12": {
-        "text": "And by the hands of the apostles were many signs and wonders wrought among the people. And they were all with one accord in Solomon’s porch."
+        "text": "And by the hands of the apostles were many signs and wonders wrought among the people. And they were all with one accord in Solomon’s porch.",
+        "paragraph_start": true
       },
       "13": {
         "text": "But of the rest no man durst join himself unto them; but the people magnified them."
@@ -487,7 +507,8 @@
         "text": "And there came also together to Jerusalem a multitude out of the neighboring cities, bringing sick persons, and such as were troubled with unclean spirits; who were all healed."
       },
       "17": {
-        "text": "Then the high priest rising up, and all they that were with him, (which is the heresy of the Sadducees,) were filled with envy."
+        "text": "Then the high priest rising up, and all they that were with him, (which is the heresy of the Sadducees,) were filled with envy.",
+        "paragraph_start": true
       },
       "18": {
         "text": "And they laid hands on the apostles, and put them in the common prison."
@@ -523,7 +544,8 @@
         "text": "Saying: Commanding we commanded you, that you should not teach in this name; and behold, you have filled Jerusalem with your doctrine, and you have a mind to bring the blood of this man upon us."
       },
       "29": {
-        "text": "But Peter and the apostles answering, said: We ought to obey God, rather than men."
+        "text": "But Peter and the apostles answering, said: We ought to obey God, rather than men.",
+        "paragraph_start": true
       },
       "30": {
         "text": "The God of our fathers hath raised up Jesus, whom you put to death, hanging him upon a tree."
@@ -535,7 +557,8 @@
         "text": "And we are witnesses of these things and the Holy Ghost, whom God hath given to all that obey him."
       },
       "33": {
-        "text": "When they had heard these things, they were cut to the heart, and they thought to put them to death."
+        "text": "When they had heard these things, they were cut to the heart, and they thought to put them to death.",
+        "paragraph_start": true
       },
       "34": {
         "text": "But one in the council rising up, a Pharisee, named Gamaliel, a doctor of the law, respected by all the people, commanded the men to be put forth a little while."
@@ -559,7 +582,8 @@
         "text": "And calling in the apostles, after they had scourged them, they charged them that they should not speak at all in the name of Jesus; and they dismissed them."
       },
       "41": {
-        "text": "And they indeed went from the presence of the council, rejoicing that they were accounted worthy to suffer reproach for the name of Jesus."
+        "text": "And they indeed went from the presence of the council, rejoicing that they were accounted worthy to suffer reproach for the name of Jesus.",
+        "paragraph_start": true
       },
       "42": {
         "text": "And every day they ceased not in the temple, and from house to house, to teach and preach Christ Jesus."
@@ -568,6 +592,7 @@
     "6": {
       "1": {
         "text": "And in those days, the number of the disciples increasing, there arose a murmuring of the Greeks against the Hebrews, for that their widows were neglected in the daily ministration.",
+        "paragraph_start": true,
         "footnotes": [
           "Greeks.... So they called the Jews that were born and brought up in Greece."
         ]
@@ -582,7 +607,8 @@
         "text": "But we will give ourselves continually to prayer, and to the ministry of the word."
       },
       "5": {
-        "text": "And the saying was liked by all the multitude. And they chose Stephen, a man full of faith, and of the Holy Ghost, and Philip, and Prochorus, and Nicanor, and Timon, and Parmenas, and Nicolas, a proselyte of Antioch."
+        "text": "And the saying was liked by all the multitude. And they chose Stephen, a man full of faith, and of the Holy Ghost, and Philip, and Prochorus, and Nicanor, and Timon, and Parmenas, and Nicolas, a proselyte of Antioch.",
+        "paragraph_start": true
       },
       "6": {
         "text": "These they set before the apostles; and they praying, imposed hands upon them."
@@ -594,7 +620,8 @@
         "text": "And Stephen, full of grace and fortitude, did great wonders and signs among the people."
       },
       "9": {
-        "text": "Now there arose some of that which is called the synagogue of the Libertines, and of the Cyrenians, and of the Alexandrians, and of them that were of Cilicia and Asia, disputing with Stephen."
+        "text": "Now there arose some of that which is called the synagogue of the Libertines, and of the Cyrenians, and of the Alexandrians, and of them that were of Cilicia and Asia, disputing with Stephen.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And they were not able to resist the wisdom and the spirit that spoke."
@@ -617,7 +644,8 @@
     },
     "7": {
       "1": {
-        "text": "Then the high priest said: Are these things so?"
+        "text": "Then the high priest said: Are these things so?",
+        "paragraph_start": true
       },
       "2": {
         "text": "Who said: Ye men, brethren, and fathers, hear. The God of glory appeared to our father Abraham, when he was in Mesopotamia, before he dwelt in Charan."
@@ -647,7 +675,8 @@
         "text": "And delivered him out of all his tribulations: and he gave him favour and wisdom in the sight of Pharao, the king of Egypt; and he appointed him governor over Egypt, and over all his house."
       },
       "11": {
-        "text": "Now there came a famine upon all Egypt and Chanaan, and great tribulation; and our fathers found no food."
+        "text": "Now there came a famine upon all Egypt and Chanaan, and great tribulation; and our fathers found no food.",
+        "paragraph_start": true
       },
       "12": {
         "text": "But when Jacob had heard that there was corn in Egypt, he sent our fathers first:"
@@ -665,7 +694,8 @@
         "text": "And they were translated into Sichem, and were laid in the sepulchre, that Abraham bought for a sum of money of the sons of Hemor, the son of Sichem."
       },
       "17": {
-        "text": "And when the time of the promise drew near, which God had promised to Abraham, the people increased, and were multiplied in Egypt,"
+        "text": "And when the time of the promise drew near, which God had promised to Abraham, the people increased, and were multiplied in Egypt,",
+        "paragraph_start": true
       },
       "18": {
         "text": "Till another king arose in Egypt, who knew not Joseph."
@@ -686,7 +716,8 @@
         "text": "And when he was full forty years old, it came into his heart to visit his brethren, the children of Israel."
       },
       "24": {
-        "text": "And when he had seen one of them suffer wrong, he defended him; and striking the Egyptian, he avenged him who suffered the injury."
+        "text": "And when he had seen one of them suffer wrong, he defended him; and striking the Egyptian, he avenged him who suffered the injury.",
+        "paragraph_start": true
       },
       "25": {
         "text": "And he thought that his brethren understood that God by his hand would save them; but they understood it not."
@@ -704,7 +735,8 @@
         "text": "And Moses fled upon this word, and was a stranger in the land of Madian, where he begot two sons."
       },
       "30": {
-        "text": "And when forty years were expired, there appeared to him in the desert of mount Sina, an angel in a flame of fire in a bush."
+        "text": "And when forty years were expired, there appeared to him in the desert of mount Sina, an angel in a flame of fire in a bush.",
+        "paragraph_start": true
       },
       "31": {
         "text": "And Moses seeing it, wondered at the sight. And as he drew near to view it, the voice of the Lord came unto him, saying:"
@@ -725,7 +757,8 @@
         "text": "He brought them out, doing wonders and signs in the land of Egypt, and in the Red Sea, and in the desert forty years."
       },
       "37": {
-        "text": "This is that Moses who said to the children of Israel: A prophet shall God raise up to you of your own brethren, as myself: him shall you hear."
+        "text": "This is that Moses who said to the children of Israel: A prophet shall God raise up to you of your own brethren, as myself: him shall you hear.",
+        "paragraph_start": true
       },
       "38": {
         "text": "This is he that was in the church in the wilderness, with the angel who spoke to him on mount Sina, and with our fathers; who received the words of life to give unto us."
@@ -746,7 +779,8 @@
         "text": "And you took unto you the tabernacle of Moloch, and the star of your god Rempham, figures which you made to adore them. And I will carry you away beyond Babylon."
       },
       "44": {
-        "text": "The tabernacle of the testimony was with our fathers in the desert, as God ordained for them, speaking to Moses, that he should make it according to the form which he had seen."
+        "text": "The tabernacle of the testimony was with our fathers in the desert, as God ordained for them, speaking to Moses, that he should make it according to the form which he had seen.",
+        "paragraph_start": true
       },
       "45": {
         "text": "Which also our fathers receiving, brought in with Jesus, into the possession of the Gentiles, whom God drove out before the face of our fathers, unto the days of David.",
@@ -773,7 +807,8 @@
         "text": "Hath not my hand made all these things?"
       },
       "51": {
-        "text": "You stiffnecked and uncircumcised in heart and ears, you always resist the Holy Ghost: as your fathers did, so do you also."
+        "text": "You stiffnecked and uncircumcised in heart and ears, you always resist the Holy Ghost: as your fathers did, so do you also.",
+        "paragraph_start": true
       },
       "52": {
         "text": "Which of the prophets have not your fathers persecuted? And they have slain them who foretold of the coming of the Just One; of whom you have been now the betrayers and murderers:"
@@ -782,7 +817,8 @@
         "text": "Who have received the law by the disposition of angels, and have not kept it."
       },
       "54": {
-        "text": "Now hearing these things, they were cut to the heart, and they gnashed with their teeth at him."
+        "text": "Now hearing these things, they were cut to the heart, and they gnashed with their teeth at him.",
+        "paragraph_start": true
       },
       "55": {
         "text": "But he, being full of the Holy Ghost, looking up steadfastly to heaven, saw the glory of God, and Jesus standing on the right hand of God. And he said: Behold, I see the heavens opened, and the Son of man standing on the right hand of God."
@@ -802,7 +838,8 @@
     },
     "8": {
       "1": {
-        "text": "And at that time there was raised a great persecution against the church which was at Jerusalem; and they were all dispersed through the countries of Judea, and Samaria, except the apostles."
+        "text": "And at that time there was raised a great persecution against the church which was at Jerusalem; and they were all dispersed through the countries of Judea, and Samaria, except the apostles.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And devout men took order for Stephen’s funeral, and made great mourning over him."
@@ -835,7 +872,8 @@
         "text": "And they were attentive to him, because, for a long time, he had bewitched them with his magical practices."
       },
       "12": {
-        "text": "But when they had believed Philip preaching of the kingdom of God, in the name of Jesus Christ, they were baptized, both men and women."
+        "text": "But when they had believed Philip preaching of the kingdom of God, in the name of Jesus Christ, they were baptized, both men and women.",
+        "paragraph_start": true
       },
       "13": {
         "text": "Then Simon himself believed also; and being baptized, he adhered to Philip. And being astonished, wondered to see the signs and exceeding great miracles which were done."
@@ -856,7 +894,8 @@
         ]
       },
       "18": {
-        "text": "And when Simon saw, that by the imposition of the hands of the apostles, the Holy Ghost was given, he offered them money,"
+        "text": "And when Simon saw, that by the imposition of the hands of the apostles, the Holy Ghost was given, he offered them money,",
+        "paragraph_start": true
       },
       "19": {
         "text": "Saying: Give me also this power, that on whomsoever I shall lay my hands, he may receive the Holy Ghost. But Peter said to him:"
@@ -874,7 +913,8 @@
         "text": "For I see thou art in the gall of bitterness, and in the bonds of iniquity."
       },
       "24": {
-        "text": "Then Simon answering, said: Pray you for me to the Lord, that none of these things which you have spoken may come upon me."
+        "text": "Then Simon answering, said: Pray you for me to the Lord, that none of these things which you have spoken may come upon me.",
+        "paragraph_start": true
       },
       "25": {
         "text": "And they indeed having testified and preached the word of the Lord, returned to Jerusalem, and preached the gospel to many countries of the Samaritans."
@@ -907,7 +947,8 @@
         "text": "And the eunuch answering Philip, said: I beseech thee, of whom doth the prophet speak this? of himself, or of some other man?"
       },
       "35": {
-        "text": "Then Philip, opening his mouth, and beginning at this scripture, preached unto him Jesus."
+        "text": "Then Philip, opening his mouth, and beginning at this scripture, preached unto him Jesus.",
+        "paragraph_start": true
       },
       "36": {
         "text": "And as they went on their way, they came to a certain water; and the eunuch said: See, here is water: what doth hinder me from being baptized?"
@@ -930,7 +971,8 @@
     },
     "9": {
       "1": {
-        "text": "And Saul, as yet breathing out threatenings and slaughter against the disciples of the Lord, went to the high priest,"
+        "text": "And Saul, as yet breathing out threatenings and slaughter against the disciples of the Lord, went to the high priest,",
+        "paragraph_start": true
       },
       "2": {
         "text": "And asked of him letters to Damascus, to the synagogues: that if he found any men and women of this way, he might bring them bound to Jerusalem."
@@ -957,7 +999,8 @@
         "text": "And he was there three days, without sight, and he did neither eat nor drink."
       },
       "10": {
-        "text": "Now there was a certain disciple at Damascus, named Ananias. And the Lord said to him in a vision: Ananias. And he said: Behold I am here, Lord."
+        "text": "Now there was a certain disciple at Damascus, named Ananias. And the Lord said to him in a vision: Ananias. And he said: Behold I am here, Lord.",
+        "paragraph_start": true
       },
       "11": {
         "text": "And the Lord said to him: Arise, and go into the street that is called Stait, and seek in the house of Judas, one named Saul of Tarsus. For behold he prayeth."
@@ -972,7 +1015,8 @@
         "text": "And here he hath authority from the chief priests to bind all that invoke thy name."
       },
       "15": {
-        "text": "And the Lord said to him: Go thy way; for this man is to me a vessel of election, to carry my name before the Gentiles, and kings, and the children of Israel."
+        "text": "And the Lord said to him: Go thy way; for this man is to me a vessel of election, to carry my name before the Gentiles, and kings, and the children of Israel.",
+        "paragraph_start": true
       },
       "16": {
         "text": "For I will shew him how great things he must suffer for my name’s sake."
@@ -996,7 +1040,8 @@
         "text": "But Saul increased much more in strength, and confounded the Jews who dwelt at Damascus, affirming that this is the Christ."
       },
       "23": {
-        "text": "And when many days were passed, the Jews consulted together to kill him."
+        "text": "And when many days were passed, the Jews consulted together to kill him.",
+        "paragraph_start": true
       },
       "24": {
         "text": "But their laying in wait was made known to Saul. And they watched the gates also day and night, that they might kill him."
@@ -1023,7 +1068,8 @@
         "text": "Now the church had peace throughout all Judea, and Galilee, and Samaria; and was edified, walking in the fear of the Lord, and was filled with the consolation of the Holy Ghost."
       },
       "32": {
-        "text": "And it came to pass that Peter, as he passed through, visiting all, came to the saints who dwelt at Lydda."
+        "text": "And it came to pass that Peter, as he passed through, visiting all, came to the saints who dwelt at Lydda.",
+        "paragraph_start": true
       },
       "33": {
         "text": "And he found there a certain man named Eneas, who had kept his bed for eight years, who was ill of the palsy."
@@ -1035,7 +1081,8 @@
         "text": "And all that dwelt at Lydda and Saron, saw him: who were converted to the Lord."
       },
       "36": {
-        "text": "And in Joppe there was a certain disciple named Tabitha, which by interpretation is called Dorcas. This woman was full of good works and almsdeeds which she did."
+        "text": "And in Joppe there was a certain disciple named Tabitha, which by interpretation is called Dorcas. This woman was full of good works and almsdeeds which she did.",
+        "paragraph_start": true
       },
       "37": {
         "text": "And it came to pass in those days that she was sick, and died. Whom when they had washed, they laid her in an upper chamber."
@@ -1061,7 +1108,8 @@
     },
     "10": {
       "1": {
-        "text": "And there was a certain man in Caesarea, named Cornelius, a centurion of that which is called the Italian band;"
+        "text": "And there was a certain man in Caesarea, named Cornelius, a centurion of that which is called the Italian band;",
+        "paragraph_start": true
       },
       "2": {
         "text": "A religious man, and fearing God with all his house, giving much alms to the people, and always praying to God."
@@ -1085,7 +1133,8 @@
         "text": "To whom when he had related all, he sent them to Joppe."
       },
       "9": {
-        "text": "And on the next day, whilst they were going on their journey, and drawing nigh to the city, Peter went up to the higher parts of the house to pray, about the sixth hour."
+        "text": "And on the next day, whilst they were going on their journey, and drawing nigh to the city, Peter went up to the higher parts of the house to pray, about the sixth hour.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And being hungry, he was desirous to taste somewhat. And as they were preparing, there came upon him an ecstasy of mind."
@@ -1115,7 +1164,8 @@
         "text": "And when they had called, they asked, if Simon, who is surnamed Peter, were lodged there."
       },
       "19": {
-        "text": "And as Peter was thinking of the vision, the Spirit said to him: Behold three men seek thee."
+        "text": "And as Peter was thinking of the vision, the Spirit said to him: Behold three men seek thee.",
+        "paragraph_start": true
       },
       "20": {
         "text": "Arise, therefore, get thee down and go with them, doubting nothing: for I have sent them."
@@ -1133,7 +1183,8 @@
         "text": "And the morrow after, he entered into Caesarea. And Cornelius waited for them, having called together his kinsmen and special friends."
       },
       "25": {
-        "text": "And it came to pass, that when Peter was come in, Cornelius came to meet him, Cornelius came to meet him, and falling at his feet adored."
+        "text": "And it came to pass, that when Peter was come in, Cornelius came to meet him, Cornelius came to meet him, and falling at his feet adored.",
+        "paragraph_start": true
       },
       "26": {
         "text": "But Peter lifted him up, saying: Arise, I myself also am a man."
@@ -1160,7 +1211,8 @@
         "text": "Immediately therefore I sent to thee: and thou hast done well in coming. Now therefore all we are present in thy sight, to hear all things whatsoever are commanded thee by the Lord."
       },
       "34": {
-        "text": "And Peter opening his mouth, said: In very deed I perceive, that God is not a respecter of persons."
+        "text": "And Peter opening his mouth, said: In very deed I perceive, that God is not a respecter of persons.",
+        "paragraph_start": true
       },
       "35": {
         "text": "But in every nation, he that feareth him, and worketh justice, is acceptable to him.",
@@ -1207,7 +1259,8 @@
         "text": "To him all the prophets give testimony, that by his name all receive remission of sins, who believe in him."
       },
       "44": {
-        "text": "While Peter was yet speaking these words, the Holy Ghost fell on all them that heard the word."
+        "text": "While Peter was yet speaking these words, the Holy Ghost fell on all them that heard the word.",
+        "paragraph_start": true
       },
       "45": {
         "text": "And the faithful of the circumcision, who came with Peter, were astonished, for that the grace of the Holy Ghost was poured out upon the Gentiles also."
@@ -1224,7 +1277,8 @@
     },
     "11": {
       "1": {
-        "text": "And the apostles and brethren, who were in Judea, heard that the Gentiles also had received the word of God."
+        "text": "And the apostles and brethren, who were in Judea, heard that the Gentiles also had received the word of God.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And when Peter was come up to Jerusalem, they that were of the circumcision contended with him,"
@@ -1245,7 +1299,8 @@
         "text": "And I heard also a voice saying to me: Arise, Peter; kill and eat."
       },
       "8": {
-        "text": "And I said: Not so, Lord; for nothing common or unclean hath ever entered into my mouth."
+        "text": "And I said: Not so, Lord; for nothing common or unclean hath ever entered into my mouth.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And the voice answered again from heaven: What God hath made clean, do not thou call common."
@@ -1278,7 +1333,8 @@
         "text": "Having heard these things, they held their peace, and glorified God, saying: God then hath also to the Gentiles given repentance unto life."
       },
       "19": {
-        "text": "Now they who had been dispersed by the persecution that arose on occasion of Stephen, went about as far as Phenice and Cyprus and Antioch, speaking the word to none, but to the Jews only."
+        "text": "Now they who had been dispersed by the persecution that arose on occasion of Stephen, went about as far as Phenice and Cyprus and Antioch, speaking the word to none, but to the Jews only.",
+        "paragraph_start": true
       },
       "20": {
         "text": "But some of them were men of Cyprus and Cyrene, who, when they were entered into Antioch, spoke also to the Greeks, preaching the Lord Jesus."
@@ -1287,7 +1343,8 @@
         "text": "And the hand of the Lord was with them: and a great number believing, were converted to the Lord."
       },
       "22": {
-        "text": "And the tidings came to the ears of the church that was at Jerusalem, touching these things: and they sent Barnabas as far as Antioch."
+        "text": "And the tidings came to the ears of the church that was at Jerusalem, touching these things: and they sent Barnabas as far as Antioch.",
+        "paragraph_start": true
       },
       "23": {
         "text": "Who, when he was come, and had seen the grace of God, rejoiced: and he exhorted them all with purpose of heart to continue in the Lord."
@@ -1302,7 +1359,8 @@
         "text": "And they conversed there in the church a whole year; and they taught a great multitude, so that at Antioch the disciples were first named Christians."
       },
       "27": {
-        "text": "And in these days there came prophets from Jerusalem to Antioch:"
+        "text": "And in these days there came prophets from Jerusalem to Antioch:",
+        "paragraph_start": true
       },
       "28": {
         "text": "And one of them named Agabus, rising up, signified by the Spirit, that there should be a great famine over the whole world, which came to pass under Claudius."
@@ -1316,7 +1374,8 @@
     },
     "12": {
       "1": {
-        "text": "And at the same time, Herod the king stretched forth his hands, to afflict some of the church."
+        "text": "And at the same time, Herod the king stretched forth his hands, to afflict some of the church.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he killed James, the brother of John, with the sword."
@@ -1334,7 +1393,8 @@
         "text": "Peter therefore was kept in prison. But prayer was made without ceasing by the church unto God for him."
       },
       "6": {
-        "text": "And when Herod would have brought him forth, the same night Peter was sleeping between two soldiers, bound with two chains: and the keepers before the door kept the prison."
+        "text": "And when Herod would have brought him forth, the same night Peter was sleeping between two soldiers, bound with two chains: and the keepers before the door kept the prison.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And behold an angel of the Lord stood by him: and a light shined in the room: and he striking Peter on the side, raised him up, saying: Arise quickly. And the chains fell off from his hands."
@@ -1355,7 +1415,8 @@
         "text": "And considering, he came to the house of Mary the mother of John, who was surnamed Mark, where many were gathered together and praying."
       },
       "13": {
-        "text": "And when he knocked at the door of the gate, a damsel came to hearken, whose name was Rhode."
+        "text": "And when he knocked at the door of the gate, a damsel came to hearken, whose name was Rhode.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And as soon as she knew Peter’s voice, she opened not the gate for joy, but running in she told that Peter stood before the gate."
@@ -1376,7 +1437,8 @@
         "text": "And when Herod had sought for him, and found him not; having examined the keepers, he commanded they should be put to death; and going down from Judea to Caesarea, he abode there."
       },
       "20": {
-        "text": "And he was angry with the Tyrians and the Sidonians. But they with one accord came to him, and having gained Blastus, who was the king’s chamberlain, they desired peace, because their countries were nourished by him."
+        "text": "And he was angry with the Tyrians and the Sidonians. But they with one accord came to him, and having gained Blastus, who was the king’s chamberlain, they desired peace, because their countries were nourished by him.",
+        "paragraph_start": true
       },
       "21": {
         "text": "And upon a day appointed, Herod being arrayed in kingly apparel, sat in the judgment seat, and made an oration to them."
@@ -1388,7 +1450,8 @@
         "text": "And forthwith an angel of the Lord struck him, because he had not given the honour to God: and being eaten up by worms, he gave up the ghost."
       },
       "24": {
-        "text": "But the word of the Lord increased and multiplied."
+        "text": "But the word of the Lord increased and multiplied.",
+        "paragraph_start": true
       },
       "25": {
         "text": "And Barnabas and Saul returned from Jerusalem, having fulfilled their ministry, taking with them John, who was surnamed Mark."
@@ -1396,7 +1459,8 @@
     },
     "13": {
       "1": {
-        "text": "Now there were in the church which was at Antioch, prophets and doctors, among whom was Barnabas, and Simon who was called Niger, and Lucius of Cyrene, and Manahen, who was the foster brother of Herod the tetrarch, and Saul."
+        "text": "Now there were in the church which was at Antioch, prophets and doctors, among whom was Barnabas, and Simon who was called Niger, and Lucius of Cyrene, and Manahen, who was the foster brother of Herod the tetrarch, and Saul.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And as they were ministering to the Lord, and fasting, the Holy Ghost said to them: Separate me Saul and Barnabas, for the work whereunto I have taken them."
@@ -1405,7 +1469,8 @@
         "text": "Then they, fasting and praying, and imposing their hands upon them, sent them away."
       },
       "4": {
-        "text": "So they being sent by the Holy Ghost, went to Seleucia: and from thence they sailed to Cyprus."
+        "text": "So they being sent by the Holy Ghost, went to Seleucia: and from thence they sailed to Cyprus.",
+        "paragraph_start": true
       },
       "5": {
         "text": "And when they were come to Salamina, they preached the word of God in the synagogues of the Jews. And they had John also in the ministry."
@@ -1435,7 +1500,8 @@
         "text": "Now when Paul and they that were with him had sailed from Paphos, they came to Perge in Pamphylia. And John departing from them, returned to Jerusalem."
       },
       "14": {
-        "text": "But they passing through Perge, came to Antioch in Pisidia: and entering into the synagogue on the sabbath day, they sat down."
+        "text": "But they passing through Perge, came to Antioch in Pisidia: and entering into the synagogue on the sabbath day, they sat down.",
+        "paragraph_start": true
       },
       "15": {
         "text": "And after the reading of the law and the prophets, the rulers of the synagogue sent to them, saying: Ye men, brethren, if you have any word of exhortation to make to the people, speak."
@@ -1459,7 +1525,8 @@
         "text": "And after that they desired a king: and God gave them Saul the son of Cis, a man of the tribe of Benjamin, forty years."
       },
       "22": {
-        "text": "And when he had removed him, he raised them up David to be king: to whom giving testimony, he said: I have found David, the son of Jesse, a man according to my own heart, who shall do all my wills."
+        "text": "And when he had removed him, he raised them up David to be king: to whom giving testimony, he said: I have found David, the son of Jesse, a man according to my own heart, who shall do all my wills.",
+        "paragraph_start": true
       },
       "23": {
         "text": "Of this man’s seed God according to his promise, hath raised up to Israel a Saviour, Jesus:"
@@ -1480,7 +1547,8 @@
         "text": "And finding no cause of death in him, they desired of Pilate, that they might kill him."
       },
       "29": {
-        "text": "And when they had fulfilled all things that were written of him, taking him down from the tree, they laid him in a sepulchre."
+        "text": "And when they had fulfilled all things that were written of him, taking him down from the tree, they laid him in a sepulchre.",
+        "paragraph_start": true
       },
       "30": {
         "text": "But God raised him up from the dead the third day:"
@@ -1524,7 +1592,8 @@
         "text": "But he whom God hath raised from the dead, saw no corruption."
       },
       "38": {
-        "text": "Be it known therefore to you, men, brethren, that through him forgiveness of sins is preached to you: and from all the things, from which you could not be justified by the law of Moses."
+        "text": "Be it known therefore to you, men, brethren, that through him forgiveness of sins is preached to you: and from all the things, from which you could not be justified by the law of Moses.",
+        "paragraph_start": true
       },
       "39": {
         "text": "In him every one that believeth, is justified."
@@ -1542,7 +1611,8 @@
         "text": "And when the synagogue was broken up, many of the Jews, and of the strangers who served God, followed Paul and Barnabas: who speaking to them, persuaded them to continue in the grace of God."
       },
       "44": {
-        "text": "But the next sabbath day, the whole city almost came together, to hear the word of God."
+        "text": "But the next sabbath day, the whole city almost came together, to hear the word of God.",
+        "paragraph_start": true
       },
       "45": {
         "text": "And the Jews seeing the multitudes, were filled with envy, and contradicted those things which were said by Paul, blaspheming."
@@ -1571,7 +1641,8 @@
     },
     "14": {
       "1": {
-        "text": "And it came to pass in Iconium, that they entered together into the synagogue of the Jews, and so spoke that a very great multitude both of the Jews and of the Greeks did believe."
+        "text": "And it came to pass in Iconium, that they entered together into the synagogue of the Jews, and so spoke that a very great multitude both of the Jews and of the Greeks did believe.",
+        "paragraph_start": true
       },
       "2": {
         "text": "But the unbelieving Jews stirred up and incensed the minds of the Gentiles against the brethren."
@@ -1589,7 +1660,8 @@
         "text": "They understanding it, fled to Lystra, and Derbe, cities of Lycaonia, and to the whole country round about, and were there preaching the gospel."
       },
       "7": {
-        "text": "And there sat a certain man at Lystra, impotent in his feet, a cripple from his mother’s womb, who never had walked."
+        "text": "And there sat a certain man at Lystra, impotent in his feet, a cripple from his mother’s womb, who never had walked.",
+        "paragraph_start": true
       },
       "8": {
         "text": "This same heard Paul speaking. Who looking upon him, and seeing that he had faith to be healed,"
@@ -1622,7 +1694,8 @@
         "text": "And speaking these things, they scarce restrained the people from sacrificing to them."
       },
       "18": {
-        "text": "Now there came thither certain Jews from Antioch, and Iconium: and persuading the multitude, and stoning Paul, drew him out of the city, thinking him to be dead."
+        "text": "Now there came thither certain Jews from Antioch, and Iconium: and persuading the multitude, and stoning Paul, drew him out of the city, thinking him to be dead.",
+        "paragraph_start": true
       },
       "19": {
         "text": "But as the disciples stood round about him, he rose up and entered into the city, and the next day he departed with Barnabas to Derbe."
@@ -1654,7 +1727,8 @@
     },
     "15": {
       "1": {
-        "text": "And some coming down from Judea, taught the brethren: That except you be circumcised after the manner of Moses, you cannot be saved."
+        "text": "And some coming down from Judea, taught the brethren: That except you be circumcised after the manner of Moses, you cannot be saved.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And when Paul and Barnabas had no small contest with them, they determined that Paul and Barnabas, and certain others of the other side, should go up to the apostles and priests to Jerusalem about this question."
@@ -1669,7 +1743,8 @@
         "text": "But there arose some of the sect of the Pharisees that believed, saying: They must be circumcised, and be commanded to observe the law of Moses."
       },
       "6": {
-        "text": "And the apostles and ancients assembled to consider of this matter."
+        "text": "And the apostles and ancients assembled to consider of this matter.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And when there had been much disputing, Peter, rising up, said to them: Men, brethren, you know, that in former days God made choice among us, that by my mouth the Gentiles should hear the word of the gospel, and believe."
@@ -1687,10 +1762,12 @@
         "text": "But by the grace of the Lord Jesus Christ, we believe to be saved, in like manner as they also."
       },
       "12": {
-        "text": "And all the multitude held their peace; and they heard Barnabas and Paul telling what great signs and wonders God had wrought among the Gentiles by them."
+        "text": "And all the multitude held their peace; and they heard Barnabas and Paul telling what great signs and wonders God had wrought among the Gentiles by them.",
+        "paragraph_start": true
       },
       "13": {
-        "text": "And after they had held their peace, James answered, saying: Men, brethren, hear me."
+        "text": "And after they had held their peace, James answered, saying: Men, brethren, hear me.",
+        "paragraph_start": true
       },
       "14": {
         "text": "Simon hath related how God first visited to take of the Gentiles a people to his name."
@@ -1717,7 +1794,8 @@
         "text": "For Moses of old time hath in every city them that preach him in the synagogues, where he is read every sabbath."
       },
       "22": {
-        "text": "Then it pleased the apostles and ancients, with the whole church, to choose men of their own company, and to send to Antioch, with Paul and Barnabas, namely, Judas, who was surnamed Barsabas, and Silas, chief men among the brethren."
+        "text": "Then it pleased the apostles and ancients, with the whole church, to choose men of their own company, and to send to Antioch, with Paul and Barnabas, namely, Judas, who was surnamed Barsabas, and Silas, chief men among the brethren.",
+        "paragraph_start": true
       },
       "23": {
         "text": "Writing by their hands: The apostles and ancients, brethren, to the brethren of the Gentiles that are at Antioch, and in Syria and Cilicia, greeting."
@@ -1744,7 +1822,8 @@
         ]
       },
       "30": {
-        "text": "They therefore being dismissed, went down to Antioch; and gathering together the multitude, delivered the epistle."
+        "text": "They therefore being dismissed, went down to Antioch; and gathering together the multitude, delivered the epistle.",
+        "paragraph_start": true
       },
       "31": {
         "text": "Which when they had read, they rejoiced for the consolation."
@@ -1762,7 +1841,8 @@
         "text": "And Paul and Barnabas continued at Antioch, teaching and preaching, with many others, the word of the Lord."
       },
       "36": {
-        "text": "And after some days, Paul said to Barnabas: Let us return and visit our brethren in all the cities wherein we have preached the word of the Lord, to see how they do."
+        "text": "And after some days, Paul said to Barnabas: Let us return and visit our brethren in all the cities wherein we have preached the word of the Lord, to see how they do.",
+        "paragraph_start": true
       },
       "37": {
         "text": "And Barnabas would have taken with them John also, that was surnamed Mark;"
@@ -1782,7 +1862,8 @@
     },
     "16": {
       "1": {
-        "text": "And he came to Derbe and Lystra. And behold, there was a certain disciple there named Timothy, the son of a Jewish woman that believed; but his father was a Gentile."
+        "text": "And he came to Derbe and Lystra. And behold, there was a certain disciple there named Timothy, the son of a Jewish woman that believed; but his father was a Gentile.",
+        "paragraph_start": true
       },
       "2": {
         "text": "To this man the brethren that were in Lystra and Iconium, gave a good testimony."
@@ -1803,7 +1884,8 @@
         "text": "And when they were come into Mysia, they attempted to go into Bythynia, and the Spirit of Jesus suffered them not."
       },
       "8": {
-        "text": "And when they had passed through Mysia, they went down to Troas."
+        "text": "And when they had passed through Mysia, they went down to Troas.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And a vision was shewed to Paul in the night, which was a man of Macedonia standing and beseeching him, and saying: Pass over into Macedonia, and help us."
@@ -1821,13 +1903,15 @@
         "text": "And upon the sabbath day, we went forth without the gate by a river side, where it seemed that there was prayer; and sitting down, we spoke to the women that were assembled."
       },
       "14": {
-        "text": "And a certain woman named Lydia, a seller of purple, of the city of Thyatira, one that worshipped God, did hear: whose heart the Lord opened to attend to those things which were said by Paul."
+        "text": "And a certain woman named Lydia, a seller of purple, of the city of Thyatira, one that worshipped God, did hear: whose heart the Lord opened to attend to those things which were said by Paul.",
+        "paragraph_start": true
       },
       "15": {
         "text": "And when she was baptized, and her household, she besought us, saying: If you have judged me to be faithful to the Lord, come into my house, and abide there. And she constrained us."
       },
       "16": {
         "text": "And it came to pass, as we went to prayer, a certain girl, having a pythonical spirit, met us, who brought to her masters much gain by divining.",
+        "paragraph_start": true,
         "footnotes": [
           "A pythonical spirit.... That is, a spirit pretending to divine, and tell fortunes."
         ]
@@ -1839,7 +1923,8 @@
         "text": "And this she did many days. But Paul being grieved, turned, and said to the spirit: I command thee, in the name of Jesus Christ, to go out from her. And he went out the same hour."
       },
       "19": {
-        "text": "But her masters, seeing that the hope of their gain was gone, apprehending Paul and Silas, brought them into the marketplace to the rulers."
+        "text": "But her masters, seeing that the hope of their gain was gone, apprehending Paul and Silas, brought them into the marketplace to the rulers.",
+        "paragraph_start": true
       },
       "20": {
         "text": "And presenting them to the magistrates, they said: These men disturb our city, being Jews;"
@@ -1857,7 +1942,8 @@
         "text": "Who having received such a charge, thrust them into the inner prison, and made their feet fast in the stocks."
       },
       "25": {
-        "text": "And at midnight, Paul and Silas praying, praised God. And they that were in prison, heard them."
+        "text": "And at midnight, Paul and Silas praying, praised God. And they that were in prison, heard them.",
+        "paragraph_start": true
       },
       "26": {
         "text": "And suddenly there was a great earthquake, so that the foundations of the prison were shaken. And immediately all the doors were opened, and the bands of all were loosed."
@@ -1884,7 +1970,8 @@
         "text": "And he, taking them the same hour of the night, washed their stripes, and himself was baptized, and all his house immediately."
       },
       "34": {
-        "text": "And when he had brought them into his own house, he laid the table for them, and rejoiced with all his house, believing God."
+        "text": "And when he had brought them into his own house, he laid the table for them, and rejoiced with all his house, believing God.",
+        "paragraph_start": true
       },
       "35": {
         "text": "And when the day was come, the magistrates sent the serjeants, saying, Let those men go."
@@ -1907,7 +1994,8 @@
     },
     "17": {
       "1": {
-        "text": "And when they had passed through Amphipolis and Apollonia, they came to Thessalonica, where there was a synagogue of the Jews."
+        "text": "And when they had passed through Amphipolis and Apollonia, they came to Thessalonica, where there was a synagogue of the Jews.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And Paul, according to his custom, went in unto them; and for three sabbath days he reasoned with them out of the scriptures:"
@@ -1919,7 +2007,8 @@
         "text": "And some of them believed, and were associated to Paul and Silas; and of those that served God, and of the Gentiles a great multitude, and of noble women not a few."
       },
       "5": {
-        "text": "But the Jews, moved with envy, and taking unto them some wicked men of the vulgar sort, and making a tumult, set the city in an uproar; and besetting Jason’s house, sought to bring them out unto the people."
+        "text": "But the Jews, moved with envy, and taking unto them some wicked men of the vulgar sort, and making a tumult, set the city in an uproar; and besetting Jason’s house, sought to bring them out unto the people.",
+        "paragraph_start": true
       },
       "6": {
         "text": "And not finding them, they drew Jason and certain brethren to the rulers of the city, crying: They that set the city in an uproar, are come hither also;",
@@ -1937,7 +2026,8 @@
         "text": "And having taken satisfaction of Jason and of the rest, they let them go."
       },
       "10": {
-        "text": "But the brethren immediately sent away Paul and Silas by night unto Berea. Who, when they were come thither, went into the synagogue of the Jews."
+        "text": "But the brethren immediately sent away Paul and Silas by night unto Berea. Who, when they were come thither, went into the synagogue of the Jews.",
+        "paragraph_start": true
       },
       "11": {
         "text": "Now these were more noble than those in Thessalonica, who received the word with all eagerness, daily searching the scriptures, whether these things were so.",
@@ -1958,7 +2048,8 @@
         "text": "And they that conducted Paul, brought him as far as Athens; and receiving a commandment from him to Silas and Timothy, that they should come to him with all speed, they departed."
       },
       "16": {
-        "text": "Now whilst Paul waited for them at Athens, his spirit was stirred within him, seeing the city wholly given to idolatry."
+        "text": "Now whilst Paul waited for them at Athens, his spirit was stirred within him, seeing the city wholly given to idolatry.",
+        "paragraph_start": true
       },
       "17": {
         "text": "He disputed, therefore, in the synagogue with the Jews, and with them that served God, and in the marketplace, every day with them that were there."
@@ -1976,7 +2067,8 @@
         "text": "(Now all the Athenians, and strangers that were there, employed themselves in nothing else, but either in telling or in hearing some new thing.)"
       },
       "22": {
-        "text": "But Paul standing in the midst of the Areopagus, said: Ye men of Athens, I perceive that in all things you are too superstitious."
+        "text": "But Paul standing in the midst of the Areopagus, said: Ye men of Athens, I perceive that in all things you are too superstitious.",
+        "paragraph_start": true
       },
       "23": {
         "text": "For passing by, and seeing your idols, I found an altar also, on which was written: To the unknown God. What therefore you worship, without knowing it, that I preach to you:"
@@ -2009,7 +2101,8 @@
         "text": "Because he hath appointed a day wherein he will judge the world in equity, by the man whom he hath appointed; giving faith to all, by raising him up from the dead."
       },
       "32": {
-        "text": "And when they had heard of the resurrection of the dead, some indeed mocked, but others said: We will hear thee again concerning this matter."
+        "text": "And when they had heard of the resurrection of the dead, some indeed mocked, but others said: We will hear thee again concerning this matter.",
+        "paragraph_start": true
       },
       "33": {
         "text": "So Paul went out from among them."
@@ -2020,7 +2113,8 @@
     },
     "18": {
       "1": {
-        "text": "After these things, departing from Athens, he came to Corinth."
+        "text": "After these things, departing from Athens, he came to Corinth.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And finding a certain Jew, named Aquila, born in Pontus, lately come from Italy, with Priscilla his wife, (because that Claudius had commanded all Jews to depart from Rome,) he came to them."
@@ -2038,7 +2132,8 @@
         "text": "But they gainsaying and blaspheming, he shook his garments, and said to them: Your blood be upon your own heads; I am clean: from henceforth I will go unto the Gentiles."
       },
       "7": {
-        "text": "And departing thence, he entered into the house of a certain man, named Titus Justus, one that worshipped God, whose house was adjoining to the synagogue."
+        "text": "And departing thence, he entered into the house of a certain man, named Titus Justus, one that worshipped God, whose house was adjoining to the synagogue.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And Crispus, the ruler of the synagogue, believed in the Lord, with all his house; and many of the Corinthians hearing, believed, and were baptized."
@@ -2053,7 +2148,8 @@
         "text": "And he stayed there a year and six months, teaching among them the word of God."
       },
       "12": {
-        "text": "But when Gallio was proconsul of Achaia, the Jews with one accord rose up against Paul, and brought him to the judgment seat,"
+        "text": "But when Gallio was proconsul of Achaia, the Jews with one accord rose up against Paul, and brought him to the judgment seat,",
+        "paragraph_start": true
       },
       "13": {
         "text": "Saying: This man persuadeth men to worship God contrary to the law."
@@ -2071,7 +2167,8 @@
         "text": "And all laying hold on Sosthenes, the ruler of the synagogue, beat him before the judgment seat; and Gallio cared for none of those things."
       },
       "18": {
-        "text": "But Paul, when he had stayed yet many days, taking his leave of the brethren, sailed thence into Syria (and with him Priscilla and Aquila), having shorn his head in Cenchrae: for he had a vow."
+        "text": "But Paul, when he had stayed yet many days, taking his leave of the brethren, sailed thence into Syria (and with him Priscilla and Aquila), having shorn his head in Cenchrae: for he had a vow.",
+        "paragraph_start": true
       },
       "19": {
         "text": "And he came to Ephesus, and left them there. But he himself entering into the synagogue, disputed with the Jews."
@@ -2089,7 +2186,8 @@
         "text": "And after he had spent some time there, he departed, and went through the country of Galatia and Phrygia, in order, confirming all the disciples."
       },
       "24": {
-        "text": "Now a certain Jew, named Apollo, born at Alexandria, an eloquent man, came to Ephesus, one mighty in the scriptures."
+        "text": "Now a certain Jew, named Apollo, born at Alexandria, an eloquent man, came to Ephesus, one mighty in the scriptures.",
+        "paragraph_start": true
       },
       "25": {
         "text": "This man was instructed in the way of the Lord; and being fervent in spirit, spoke, and taught diligently the things that are of Jesus, knowing only the baptism of John."
@@ -2106,7 +2204,8 @@
     },
     "19": {
       "1": {
-        "text": "And it came to pass, while Apollo was at Corinth, that Paul having passed through the upper coasts, came to Ephesus, and found certain disciples."
+        "text": "And it came to pass, while Apollo was at Corinth, that Paul having passed through the upper coasts, came to Ephesus, and found certain disciples.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he said to them: Have you received the Holy Ghost since ye believed? But they said to him: We have not so much as heard whether there be a Holy Ghost."
@@ -2142,7 +2241,8 @@
         "text": "So that even there were brought from his body to the sick, handkerchiefs and aprons, and the diseases departed from them, and the wicked spirits went out of them."
       },
       "13": {
-        "text": "Now some also of the Jewish exorcists who went about, attempted to invoke over them that had evil spirits, the name of the Lord Jesus, saying: I conjure you by Jesus, whom Paul preacheth."
+        "text": "Now some also of the Jewish exorcists who went about, attempted to invoke over them that had evil spirits, the name of the Lord Jesus, saying: I conjure you by Jesus, whom Paul preacheth.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And there were certain men, seven sons of Sceva, a Jew, a chief priest, that did this."
@@ -2166,7 +2266,8 @@
         "text": "So mightily grew the word of God, and was confirmed."
       },
       "21": {
-        "text": "And when these things were ended, Paul purposed in the spirit, when he had passed through Macedonia and Achaia, to go to Jerusalem, saying: After I have been there, I must see Rome also."
+        "text": "And when these things were ended, Paul purposed in the spirit, when he had passed through Macedonia and Achaia, to go to Jerusalem, saying: After I have been there, I must see Rome also.",
+        "paragraph_start": true
       },
       "22": {
         "text": "And sending into Macedonia two of them that ministered to him, Timothy and Erastus, he himself remained for a time in Asia."
@@ -2193,7 +2294,8 @@
         "text": "And the whole city was filled with confusion; and having caught Gaius and Aristarchus, men of Macedonia, Paul’s companions, they rushed with one accord into the theatre."
       },
       "30": {
-        "text": "And when Paul would have entered in unto the people, the disciples suffered him not."
+        "text": "And when Paul would have entered in unto the people, the disciples suffered him not.",
+        "paragraph_start": true
       },
       "31": {
         "text": "And some also of the rulers of Asia, who were his friends, sent unto him, desiring that he would not venture himself into the theatre."
@@ -2228,7 +2330,8 @@
     },
     "20": {
       "1": {
-        "text": "And after the tumult was ceased, Paul calling to him the disciples, and exhorting them, took his leave, and set forward to go into Macedonia."
+        "text": "And after the tumult was ceased, Paul calling to him the disciples, and exhorting them, took his leave, and set forward to go into Macedonia.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And when he had gone over those parts, and had exhorted them with many words, he came into Greece;"
@@ -2267,7 +2370,8 @@
         "text": "And they brought the youth alive, and were not a little comforted."
       },
       "13": {
-        "text": "But we, going aboard the ship, sailed to Assos, being there to take in Paul; for so he had appointed, himself purposing to travel by land."
+        "text": "But we, going aboard the ship, sailed to Assos, being there to take in Paul; for so he had appointed, himself purposing to travel by land.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And when he had met with us at Assos, we took him in, and came to Mitylene."
@@ -2279,7 +2383,8 @@
         "text": "For Paul had determined to sail by Ephesus, lest he should be stayed any time in Asia. For he hasted, if it were possible for him, to keep the day of Pentecost at Jerusalem."
       },
       "17": {
-        "text": "And sending from Miletus to Ephesus, he called the ancients of the church."
+        "text": "And sending from Miletus to Ephesus, he called the ancients of the church.",
+        "paragraph_start": true
       },
       "18": {
         "text": "And when they were come to him, and were together, he said to them: You know from the first day that I came into Asia, in what manner I have been with you, for all the time,"
@@ -2312,7 +2417,8 @@
         "text": "For I have not spared to declare unto you all the counsel of God."
       },
       "28": {
-        "text": "Take heed to yourselves, and to the whole flock, wherein the Holy Ghost hath placed you bishops, to rule the church of God, which he hath purchased with his own blood."
+        "text": "Take heed to yourselves, and to the whole flock, wherein the Holy Ghost hath placed you bishops, to rule the church of God, which he hath purchased with his own blood.",
+        "paragraph_start": true
       },
       "29": {
         "text": "I know that, after my departure, ravening wolves will enter in among you, not sparing the flock."
@@ -2336,7 +2442,8 @@
         "text": "I have shewed you all things, how that so labouring you ought to support the weak, and to remember the word of the Lord Jesus, how he said: It is a more blessed thing to give, rather than to receive."
       },
       "36": {
-        "text": "And when he had said these things, kneeling down, he prayed with them all."
+        "text": "And when he had said these things, kneeling down, he prayed with them all.",
+        "paragraph_start": true
       },
       "37": {
         "text": "And there was much weeping among them all; and falling on the neck of Paul, they kissed him,"
@@ -2347,7 +2454,8 @@
     },
     "21": {
       "1": {
-        "text": "And when it came to pass that, being parted from them, we set sail, we came with a straight course to Coos, and the day following to Rhodes, and from thence to Patara."
+        "text": "And when it came to pass that, being parted from them, we set sail, we came with a straight course to Coos, and the day following to Rhodes, and from thence to Patara.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And when we had found a ship sailing over to Phenice, we went aboard, and set forth."
@@ -2362,7 +2470,8 @@
         "text": "And the days being expired, departing we went forward, they all bringing us on our way, with their wives and children, till we were out of the city: and we kneeled down on the shore, and we prayed."
       },
       "6": {
-        "text": "And when we had bid one another farewell, we took ship; and they returned home."
+        "text": "And when we had bid one another farewell, we took ship; and they returned home.",
+        "paragraph_start": true
       },
       "7": {
         "text": "But we having finished the voyage by sea, from Tyre came down to Ptolemais: and saluting the brethren, we abode one day with them."
@@ -2406,7 +2515,8 @@
         "text": "And when we could not persuade him, we ceased, saying: The will of the Lord be done."
       },
       "15": {
-        "text": "And after those days, being prepared, we went up to Jerusalem."
+        "text": "And after those days, being prepared, we went up to Jerusalem.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And there went also with us some of the disciples from Caesarea, bringing with them one Mnason a Cyprian, an old disciple, with whom we should lodge."
@@ -2445,7 +2555,8 @@
         "text": "Then Paul took the men, and the next day being purified with them, entered into the temple, giving notice of the accomplishment of the days of purification, until an oblation should be offered for every one of them."
       },
       "27": {
-        "text": "But when the seven days were drawing to an end, those Jews that were of Asia, when they saw him in the temple, stirred up all the people, and laid hands upon him, crying out:"
+        "text": "But when the seven days were drawing to an end, those Jews that were of Asia, when they saw him in the temple, stirred up all the people, and laid hands upon him, crying out:",
+        "paragraph_start": true
       },
       "28": {
         "text": "Men of Israel, help: This is the man that teacheth all men every where against the people, and the law, and this place; and moreover hath brought in Gentiles into the temple, and hath violated this holy place."
@@ -2463,7 +2574,8 @@
         "text": "Who, forthwith taking with him soldiers and centurions, ran down to them. And when they saw the tribune and the soldiers they left off beating Paul."
       },
       "33": {
-        "text": "Then the tribune coming near, took him, and commanded him to be bound with two chains: and demanded who he was, and what he had done."
+        "text": "Then the tribune coming near, took him, and commanded him to be bound with two chains: and demanded who he was, and what he had done.",
+        "paragraph_start": true
       },
       "34": {
         "text": "And some cried one thing, some another, among the multitude. And when he could not know the certainty for the tumult, he commanded him to be carried into the castle."
@@ -2489,7 +2601,8 @@
     },
     "22": {
       "1": {
-        "text": "Men, brethren, and fathers, hear ye the account which I now give unto you."
+        "text": "Men, brethren, and fathers, hear ye the account which I now give unto you.",
+        "paragraph_start": true
       },
       "2": {
         "text": "(And when they heard that he spoke to them in the Hebrew tongue, they kept the more silence.)"
@@ -2504,7 +2617,8 @@
         "text": "As the high priest doth bear me witness, and all the ancients: from whom also receiving letters to the brethren, I went to Damascus, that I might bring them bound from thence to Jerusalem to be punished."
       },
       "6": {
-        "text": "And it came to pass, as I was going, and drawing nigh to Damascus at midday, that suddenly from heaven there shone round about me a great light:"
+        "text": "And it came to pass, as I was going, and drawing nigh to Damascus at midday, that suddenly from heaven there shone round about me a great light:",
+        "paragraph_start": true
       },
       "7": {
         "text": "And falling on the ground, I heard a voice saying to me: Saul, Saul, why persecutest thou me?"
@@ -2571,7 +2685,8 @@
         "text": "And now why tarriest thou? Rise up, and be baptized, and wash away thy sins, invoking his name."
       },
       "17": {
-        "text": "And it came to pass, when I was come again to Jerusalem, and was praying in the temple, that I was in a trance,"
+        "text": "And it came to pass, when I was come again to Jerusalem, and was praying in the temple, that I was in a trance,",
+        "paragraph_start": true
       },
       "18": {
         "text": "And saw him saying unto me: Make haste, and get thee quickly out of Jerusalem; because they will not receive thy testimony concerning me."
@@ -2595,7 +2710,8 @@
         "text": "The tribune commanded him to be brought into the castle, and that he should be scourged and tortured: to know for what cause they did so cry out against him."
       },
       "25": {
-        "text": "And when they had bound him with thongs, Paul saith to the centurion that stood by him: Is it lawful for you to scourge a man that is a Roman, and uncondemned?"
+        "text": "And when they had bound him with thongs, Paul saith to the centurion that stood by him: Is it lawful for you to scourge a man that is a Roman, and uncondemned?",
+        "paragraph_start": true
       },
       "26": {
         "text": "Which the centurion hearing, went to the tribune, and told him, saying: What art thou about to do? For this man is a Roman citizen."
@@ -2615,7 +2731,8 @@
     },
     "23": {
       "1": {
-        "text": "And Paul looking upon the council, said: Men, brethren, I have conversed with all good conscience before God until this present day."
+        "text": "And Paul looking upon the council, said: Men, brethren, I have conversed with all good conscience before God until this present day.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the high priest Ananias commanded them that stood by him to strike him on the mouth."
@@ -2633,7 +2750,8 @@
         "text": "And Paul knowing that the one part were Sadducees, and the other Pharisees, cried out in the council: Men, brethren, I am a Pharisee, the son of Pharisees: concerning the hope and resurrection of the dead I am called in question."
       },
       "7": {
-        "text": "And when he had so said, there arose a dissension between the Pharisees and the Sadducees; and the multitude was divided."
+        "text": "And when he had so said, there arose a dissension between the Pharisees and the Sadducees; and the multitude was divided.",
+        "paragraph_start": true
       },
       "8": {
         "text": "For the Sadducees say that there is no resurrection, neither angel, nor spirit: but the Pharisees confess both."
@@ -2657,7 +2775,8 @@
         "text": "Who came to the chief priests and the ancients, and said: We have bound ourselves under a great curse that we will eat nothing till we have slain Paul."
       },
       "15": {
-        "text": "Now therefore do you with the council signify to the tribune, that he bring him forth to you, as if you meant to know something more certain touching him. And we, before he come near, are ready to kill him."
+        "text": "Now therefore do you with the council signify to the tribune, that he bring him forth to you, as if you meant to know something more certain touching him. And we, before he come near, are ready to kill him.",
+        "paragraph_start": true
       },
       "16": {
         "text": "Which when Paul’s sister’s son had heard, of their lying in wait, he came and entered into the castle and told Paul."
@@ -2681,7 +2800,8 @@
         "text": "The tribune therefore dismissed the young man, charging him that he should tell no man, that he had made known these things unto him."
       },
       "23": {
-        "text": "Then having called two centurions, he said to them: Make ready two hundred soldiers to go as far as Caesarea, and seventy horsemen, and two hundred spearmen for the third hour of the night:"
+        "text": "Then having called two centurions, he said to them: Make ready two hundred soldiers to go as far as Caesarea, and seventy horsemen, and two hundred spearmen for the third hour of the night:",
+        "paragraph_start": true
       },
       "24": {
         "text": "And provide beasts, that they may set Paul on, and bring him safe to Felix the governor."
@@ -2702,7 +2822,8 @@
         "text": "Whom I found to be accused concerning questions of their law; but having nothing laid to his charge worthy of death or of bands."
       },
       "30": {
-        "text": "And when I was told of ambushes that they had prepared for him, I sent him to thee, signifying also to his accusers to plead before thee. Farewell."
+        "text": "And when I was told of ambushes that they had prepared for him, I sent him to thee, signifying also to his accusers to plead before thee. Farewell.",
+        "paragraph_start": true
       },
       "31": {
         "text": "Then the soldiers, according as it was commanded them, taking Paul, brought him by night to Antipatris."
@@ -2722,7 +2843,8 @@
     },
     "24": {
       "1": {
-        "text": "And after five days the high priest Ananias came down, with some of the ancients, and one Tertullus an orator, who went to the governor against Paul."
+        "text": "And after five days the high priest Ananias came down, with some of the ancients, and one Tertullus an orator, who went to the governor against Paul.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And Paul being called for, Tertullus began to accuse him, saying: Whereas through thee we live in much peace, and many things are rectified by thy providence,"
@@ -2749,7 +2871,8 @@
         "text": "And the Jews also added, and said that these things were so."
       },
       "10": {
-        "text": "Then Paul answered, (the governor making a sign to him to speak:) Knowing that for many years thou hast been judge over this nation, I will with good courage answer for myself."
+        "text": "Then Paul answered, (the governor making a sign to him to speak:) Knowing that for many years thou hast been judge over this nation, I will with good courage answer for myself.",
+        "paragraph_start": true
       },
       "11": {
         "text": "For thou mayest understand, that there are yet but twelve days, since I went up to adore in Jerusalem:"
@@ -2785,13 +2908,15 @@
         "text": "Except it be for this one voice only that I cried, standing among them, Concerning the resurrection of the dead am I judged this day by you."
       },
       "22": {
-        "text": "And Felix put them off, having most certain knowledge of this way, saying: When Lysias the tribune shall come down, I will hear you."
+        "text": "And Felix put them off, having most certain knowledge of this way, saying: When Lysias the tribune shall come down, I will hear you.",
+        "paragraph_start": true
       },
       "23": {
         "text": "And he commanded a centurion to keep him, and that he should be easy, and that he should not prohibit any of his friends to minister unto him."
       },
       "24": {
-        "text": "And after some days, Felix, coming with Drusilla his wife, who was a Jew, sent for Paul, and heard of him the faith, that is in Christ Jesus."
+        "text": "And after some days, Felix, coming with Drusilla his wife, who was a Jew, sent for Paul, and heard of him the faith, that is in Christ Jesus.",
+        "paragraph_start": true
       },
       "25": {
         "text": "And as he treated of justice, and chastity, and of the judgment to come, Felix being terrified, answered: For this time, go thy way: but when I have a convenient time, I will send for thee."
@@ -2805,7 +2930,8 @@
     },
     "25": {
       "1": {
-        "text": "Now when Festus was come into the province, after three days, he went up to Jerusalem from Caesarea."
+        "text": "Now when Festus was come into the province, after three days, he went up to Jerusalem from Caesarea.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the chief priests, and principal men of the Jews, went unto him against Paul: and they besought him,"
@@ -2841,7 +2967,8 @@
         "text": "Then Festus having conferred with the council, answered: Hast thou appealed to Caesar? To Caesar shalt thou go."
       },
       "13": {
-        "text": "And after some days, king Agrippa and Bernice came down to Caesarea to salute Festus."
+        "text": "And after some days, king Agrippa and Bernice came down to Caesarea to salute Festus.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And as they tarried there many days, Festus told the king of Paul, saying: A certain man was left prisoner by Felix."
@@ -2871,7 +2998,8 @@
         "text": "And Agrippa said to Festus: I would also hear the man, myself. Tomorrow, said he, thou shalt hear him."
       },
       "23": {
-        "text": "And on the next day, when Agrippa and Bernice were come with great pomp, and had entered into the hall of audience, with the tribunes, and principal men of the city, at Festus’ commandment, Paul was brought forth."
+        "text": "And on the next day, when Agrippa and Bernice were come with great pomp, and had entered into the hall of audience, with the tribunes, and principal men of the city, at Festus’ commandment, Paul was brought forth.",
+        "paragraph_start": true
       },
       "24": {
         "text": "And Festus saith: King Agrippa, and all ye men who are here present with us, you see this man, about whom all the multitude of the Jews dealt with me at Jerusalem, requesting and crying out that he ought not to live any longer."
@@ -2888,7 +3016,8 @@
     },
     "26": {
       "1": {
-        "text": "Then Agrippa said to Paul: Thou art permitted to speak for thyself. Then Paul stretching forth his hand, began to make his answer."
+        "text": "Then Agrippa said to Paul: Thou art permitted to speak for thyself. Then Paul stretching forth his hand, began to make his answer.",
+        "paragraph_start": true
       },
       "2": {
         "text": "I think myself happy, O king Agrippa, that I am to answer for myself this day before thee, touching all the things whereof I am accused by the Jews."
@@ -2909,7 +3038,8 @@
         "text": "Unto which, our twelve tribes, serving night and day, hope to come. For which hope, O king, I am accused by the Jews."
       },
       "8": {
-        "text": "Why should it be thought a thing incredible, that God should raise the dead?"
+        "text": "Why should it be thought a thing incredible, that God should raise the dead?",
+        "paragraph_start": true
       },
       "9": {
         "text": "And I indeed did formerly think, that I ought to do many things contrary to the name of Jesus of Nazareth."
@@ -2927,7 +3057,8 @@
         "text": "At midday, O king, I saw in the way a light from heaven above the brightness of the sun, shining round about me, and them that were in company with me."
       },
       "14": {
-        "text": "And when we were all fallen down on the ground, I heard a voice speaking to me in the Hebrew tongue: Saul, Saul, why persecutest thou me? It is hard for thee to kick against the goad."
+        "text": "And when we were all fallen down on the ground, I heard a voice speaking to me in the Hebrew tongue: Saul, Saul, why persecutest thou me? It is hard for thee to kick against the goad.",
+        "paragraph_start": true
       },
       "15": {
         "text": "And I said: Who art thou, Lord? And the Lord answered: I am Jesus whom thou persecutest."
@@ -2957,7 +3088,8 @@
         "text": "That Christ should suffer, and that he should be the first that should rise from the dead, and should shew light to the people, and to the Gentiles."
       },
       "24": {
-        "text": "As he spoke these things, and made his answer, Festus said with a loud voice: Paul, thou art beside thyself: much learning doth make thee mad."
+        "text": "As he spoke these things, and made his answer, Festus said with a loud voice: Paul, thou art beside thyself: much learning doth make thee mad.",
+        "paragraph_start": true
       },
       "25": {
         "text": "And Paul said: I am not mad, most excellent Festus, but I speak words of truth and soberness."
@@ -2986,7 +3118,8 @@
     },
     "27": {
       "1": {
-        "text": "And when it was determined that he should sail into Italy, and that Paul, with the other prisoners, should be delivered to a centurion, named Julius, of the band Augusta,"
+        "text": "And when it was determined that he should sail into Italy, and that Paul, with the other prisoners, should be delivered to a centurion, named Julius, of the band Augusta,",
+        "paragraph_start": true
       },
       "2": {
         "text": "Going on board a ship of Adrumetum, we launched, meaning to sail by the coasts of Asia, Aristarchus, the Macedonian of Thessalonica, continuing with us."
@@ -3010,7 +3143,8 @@
         "text": "And with much ado sailing by it, we came into a certain place, which is called Good-havens, nigh to which was the city of Thalassa."
       },
       "9": {
-        "text": "And when much time was spent, and when sailing now was dangerous, because the fast was now past, Paul comforted them,"
+        "text": "And when much time was spent, and when sailing now was dangerous, because the fast was now past, Paul comforted them,",
+        "paragraph_start": true
       },
       "10": {
         "text": "Saying to them: Ye men, I see that the voyage beginneth to be with injury and much damage, not only of the lading and ship, but also of our lives."
@@ -3028,7 +3162,8 @@
         "text": "But not long after, there arose against it a tempestuous wind, called Euroaquilo."
       },
       "15": {
-        "text": "And when the ship was caught, and could not bear up against the wind, giving up the ship to the winds, we were driven."
+        "text": "And when the ship was caught, and could not bear up against the wind, giving up the ship to the winds, we were driven.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And running under a certain island, that is called Cauda, we had much work to come by the boat."
@@ -3043,7 +3178,8 @@
         "text": "And the third day they cast out with their own hands the tackling of the ship."
       },
       "20": {
-        "text": "And when neither sun nor stars appeared for many days, and no small storm lay on us, all hope of our being saved was now taken away."
+        "text": "And when neither sun nor stars appeared for many days, and no small storm lay on us, all hope of our being saved was now taken away.",
+        "paragraph_start": true
       },
       "21": {
         "text": "And after they had fasted a long time, Paul standing forth in the midst of them, said: You should indeed, O ye men, have hearkened unto me, and not have loosed from Crete, and have gained this harm and loss."
@@ -3070,7 +3206,8 @@
         "text": "Who also sounding, found twenty fathoms; and going on a little further, they found fifteen fathoms."
       },
       "29": {
-        "text": "Then fearing lest we should fall upon rough places, they cast four anchors out of the stern, and wished for the day."
+        "text": "Then fearing lest we should fall upon rough places, they cast four anchors out of the stern, and wished for the day.",
+        "paragraph_start": true
       },
       "30": {
         "text": "But as the shipmen sought to fly out of the ship, having let down the boat into the sea, under colour, as though they would have cast anchors out of the forepart of the ship,"
@@ -3091,7 +3228,8 @@
         "text": "And when he had said these things, taking bread, he gave thanks to God in the sight of them all; and when he had broken it, he began to eat."
       },
       "36": {
-        "text": "Then were they all of better cheer, and they also took some meat."
+        "text": "Then were they all of better cheer, and they also took some meat.",
+        "paragraph_start": true
       },
       "37": {
         "text": "And we were in all in the ship, two hundred threescore and sixteen souls."
@@ -3120,7 +3258,8 @@
     },
     "28": {
       "1": {
-        "text": "And when we had escaped, then we knew that the island was called Melita. But the barbarians shewed us no small courtesy."
+        "text": "And when we had escaped, then we knew that the island was called Melita. But the barbarians shewed us no small courtesy.",
+        "paragraph_start": true
       },
       "2": {
         "text": "For kindling a fire, they refreshed us all, because of the present rain, and of the cold."
@@ -3138,7 +3277,8 @@
         "text": "But they supposed that he would begin to swell up, and that he would suddenly fall down and die. But expecting long, and seeing that there came no harm to him, changing their minds, they said, that he was a god."
       },
       "7": {
-        "text": "Now in these places were possessions of the chief man of the island, named Publius, who receiving us, for three days entertained us courteously."
+        "text": "Now in these places were possessions of the chief man of the island, named Publius, who receiving us, for three days entertained us courteously.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And it happened that the father of Publius lay sick of a fever, and of a bloody flux. To whom Paul entered in; and when he had prayed, and laid his hands on him, he healed him."
@@ -3150,7 +3290,8 @@
         "text": "Who also honoured us with many honours, and when we were to set sail, they laded us with such things as were necessary."
       },
       "11": {
-        "text": "And after three months, we sailed in a ship of Alexandria, that had wintered in the island, whose sign was the Castors."
+        "text": "And after three months, we sailed in a ship of Alexandria, that had wintered in the island, whose sign was the Castors.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And when we were come to Syracusa, we tarried there three days."
@@ -3168,7 +3309,8 @@
         "text": "And when we were come to Rome, Paul was suffered to dwell by himself, with a soldier that kept him."
       },
       "17": {
-        "text": "And after the third day, he called together the chief of the Jews. And when they were assembled, he said to them: Men, brethren, I, having done nothing against the people, or the custom of our fathers, was delivered prisoner from Jerusalem into the hands of the Romans;"
+        "text": "And after the third day, he called together the chief of the Jews. And when they were assembled, he said to them: Men, brethren, I, having done nothing against the people, or the custom of our fathers, was delivered prisoner from Jerusalem into the hands of the Romans;",
+        "paragraph_start": true
       },
       "18": {
         "text": "Who, when they had examined me, would have released me, for that there was no cause of death in me;"
@@ -3186,7 +3328,8 @@
         "text": "But we desire to hear of thee what thou thinkest; for as concerning this sect, we know that it is every where contradicted."
       },
       "23": {
-        "text": "And when they had appointed him a day, there came very many to him unto his lodgings; to whom he expounded, testifying the kingdom of God, and persuading them concerning Jesus, out of the law of Moses and the prophets, from morning until evening."
+        "text": "And when they had appointed him a day, there came very many to him unto his lodgings; to whom he expounded, testifying the kingdom of God, and persuading them concerning Jesus, out of the law of Moses and the prophets, from morning until evening.",
+        "paragraph_start": true
       },
       "24": {
         "text": "And some believed the things that were said; but some believed not."
@@ -3207,7 +3350,8 @@
         "text": "And when he had said these things, the Jews went out from him, having much reasoning among themselves."
       },
       "30": {
-        "text": "And he remained two whole years in his own hired lodging; and he received all that came in to him,"
+        "text": "And he remained two whole years in his own hired lodging; and he received all that came in to him,",
+        "paragraph_start": true
       },
       "31": {
         "text": "Preaching the kingdom of God, and teaching the things which concern the Lord Jesus Christ, with all confidence, without prohibition."

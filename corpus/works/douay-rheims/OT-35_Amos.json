@@ -18,6 +18,7 @@
     "1": {
       "1": {
         "text": "The words of Amos, who was among herdsmen of Thecua: which he saw concerning Israel in the days of Ozias king of Juda, and in the days of Jeroboam the son of Joas king of Israel two years before the earthquake.",
+        "paragraph_start": true,
         "footnotes": [
           "The earthquake.... Many understand this of a great earthquake, which they say was felt at the time that king Ozias attempted to offer incense in the temple. But the best chronologists prove that the earthquake here spoken of must have been before that time: because Jeroboam the second, under whom Amos prophesied, was dead long before that attempt of Ozias."
         ]
@@ -27,6 +28,7 @@
       },
       "3": {
         "text": "Thus saith the Lord: For three crimes of Damascus, and for four I will not convert it: because they have thrashed Galaad with iron wains.",
+        "paragraph_start": true,
         "footnotes": [
           "For three crimes—and for four.... That is, for their many unrepented of crimes.—Ibid. I will not convert it.... That is, I will not spare them, nor turn away the punishments I design to inflict upon them."
         ],
@@ -52,7 +54,8 @@
         "text": "And I will break the bar of Damascus: and I will cut off the inhabitants from the plain of the idol, and him that holdeth the sceptre from the house of pleasure: and the people of Syria shall be carried away to Cyrene, saith the Lord."
       },
       "6": {
-        "text": "Thus saith the Lord: For three crimes of Gaza, and for four I will not convert it: because they have carried away a perfect captivity to shut them up in Edom."
+        "text": "Thus saith the Lord: For three crimes of Gaza, and for four I will not convert it: because they have carried away a perfect captivity to shut them up in Edom.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And I will send a fire on the wall of Gaza, and it shall devour the houses thereof."
@@ -61,19 +64,22 @@
         "text": "And I will cut off the inhabitant from Azotus, and him that holdeth the sceptre from Ascalon: and I will turn my hand against Accaron, and the rest of the Philistines shall perish, saith the Lord God."
       },
       "9": {
-        "text": "Thus saith the Lord: For three crimes of Tyre, and for four I will not convert it: because they have shut up an entire captivity in Edom, and have not remembered the covenant of brethren."
+        "text": "Thus saith the Lord: For three crimes of Tyre, and for four I will not convert it: because they have shut up an entire captivity in Edom, and have not remembered the covenant of brethren.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And I will send a fire upon the wall of Tyre, and it shall devour the houses thereof."
       },
       "11": {
-        "text": "Thus saith the Lord: For three crimes of Edom, and for four I will not convert him: because he hath pursued his brother with the sword, and hath cast off all pity, and hath carried on his fury, and hath kept his wrath to the end."
+        "text": "Thus saith the Lord: For three crimes of Edom, and for four I will not convert him: because he hath pursued his brother with the sword, and hath cast off all pity, and hath carried on his fury, and hath kept his wrath to the end.",
+        "paragraph_start": true
       },
       "12": {
         "text": "I will send a fire into Theman: and it shall devour the houses of Bosra."
       },
       "13": {
-        "text": "Thus saith the Lord: For three crimes of the children of Ammon, and for four I will not convert him: because he hath ripped up the women with child of Galaad to enlarge his border."
+        "text": "Thus saith the Lord: For three crimes of the children of Ammon, and for four I will not convert him: because he hath ripped up the women with child of Galaad to enlarge his border.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And I will kindle a fire in the wall of Rabba: and it shall devour the houses thereof with shouting in the day of battle, and with a whirlwind in the day of trouble."
@@ -87,7 +93,8 @@
     },
     "2": {
       "1": {
-        "text": "Thus saith the Lord: For three crimes of Moab, and for four I will not convert him: because he hath burnt the bones of the king of Edom even to ashes."
+        "text": "Thus saith the Lord: For three crimes of Moab, and for four I will not convert him: because he hath burnt the bones of the king of Edom even to ashes.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And I will seed a fire into Moab, and it shall devour the houses of Carioth: and Moab shall die with a noise, with the sound of the trumpet:"
@@ -96,13 +103,15 @@
         "text": "And I will cut off the judge from the midst thereof, and will slay all his princes with him, saith the Lord."
       },
       "4": {
-        "text": "Thus saith the Lord: For three crimes of Juda, and for four I will not convert him: because he hath cast away the law of the Lord, and hath not kept his commandments: for their idols have caused them to err, after which their fathers have walked."
+        "text": "Thus saith the Lord: For three crimes of Juda, and for four I will not convert him: because he hath cast away the law of the Lord, and hath not kept his commandments: for their idols have caused them to err, after which their fathers have walked.",
+        "paragraph_start": true
       },
       "5": {
         "text": "And I will send a fire into Juda, and it shall devour the houses of Jerusalem."
       },
       "6": {
-        "text": "Thus saith the Lord: For three crimes of Israel, and for four I will not convert him: because he hath sold the just man for silver, and the poor man for a pair of shoes."
+        "text": "Thus saith the Lord: For three crimes of Israel, and for four I will not convert him: because he hath sold the just man for silver, and the poor man for a pair of shoes.",
+        "paragraph_start": true
       },
       "7": {
         "text": "They bruise the heads of the poor upon the dust of the earth, and turn aside the way of the humble: and the son and his father have gone to the same young woman, to profane my holy name."
@@ -111,7 +120,8 @@
         "text": "And they sat down upon garments laid to pledge by every altar: and drank the wine of the condemned in the house of their God."
       },
       "9": {
-        "text": "Yet I cast out the Amorrhite before their face: whose height was like the height of cedars, and who was strong as an oak: and I destroyed his fruit from above, and his roots beneath."
+        "text": "Yet I cast out the Amorrhite before their face: whose height was like the height of cedars, and who was strong as an oak: and I destroyed his fruit from above, and his roots beneath.",
+        "paragraph_start": true
       },
       "10": {
         "text": "It is I that brought you up out of the land of Egypt, and I led you forty years through the wilderness, that you might possess the land of the Amorrhite."
@@ -140,7 +150,8 @@
     },
     "3": {
       "1": {
-        "text": "Hear the word that the Lord hath spoken concerning you, O ye children of Israel: concerning the whole family that I brought up out of the land of Egypt, saying:"
+        "text": "Hear the word that the Lord hath spoken concerning you, O ye children of Israel: concerning the whole family that I brought up out of the land of Egypt, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "You only have I known of all the families of the earth: therefore will I visit upon you all your iniquities.",
@@ -170,7 +181,8 @@
         "text": "The lion shall roar, who will not fear? The Lord God hath spoken, who shall not prophesy?"
       },
       "9": {
-        "text": "Publish it in the houses of Azotus, and in the houses of the land of Egypt, and say: Assemble yourselves upon the mountains of Samaria, and behold the many follies in the midst thereof, and them that suffer oppression in the inner rooms thereof."
+        "text": "Publish it in the houses of Azotus, and in the houses of the land of Egypt, and say: Assemble yourselves upon the mountains of Samaria, and behold the many follies in the midst thereof, and them that suffer oppression in the inner rooms thereof.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And they have not known to do the right thing, saith the Lord, storing up iniquity, and robberies in their houses."
@@ -194,6 +206,7 @@
     "4": {
       "1": {
         "text": "Hear this word, ye fat kine that are in the mountains of Samaria: you that oppress the needy, and crush the poor: that say to your masters: Bring, and we will drink.",
+        "paragraph_start": true,
         "footnotes": [
           "Fat kine.... He means the great ones that lived in plenty and wealth."
         ]
@@ -208,13 +221,15 @@
         ]
       },
       "4": {
-        "text": "Come ye to Bethel, and do wickedly: to Galgal, and multiply transgressions: and bring in the morning your victims, your tithes in three days."
+        "text": "Come ye to Bethel, and do wickedly: to Galgal, and multiply transgressions: and bring in the morning your victims, your tithes in three days.",
+        "paragraph_start": true
       },
       "5": {
         "text": "And offer a sacrifice of praise with leaven: and call free offerings, and proclaim it: for so you would do, O children of Israel, saith the Lord God."
       },
       "6": {
-        "text": "Whereupon I also have given you dulness of teeth in all your cities, and want of bread in all your places: yet you have not returned to me, saith the Lord."
+        "text": "Whereupon I also have given you dulness of teeth in all your cities, and want of bread in all your places: yet you have not returned to me, saith the Lord.",
+        "paragraph_start": true
       },
       "7": {
         "text": "I also have withholden the rain from you, when there were yet three months to the harvest: and I caused it to rain upon one city, and caused it not to rain upon another city: one piece was rained upon: and the piece whereupon I rained not, withered."
@@ -240,7 +255,8 @@
     },
     "5": {
       "1": {
-        "text": "Hear ye this word, which I take up concerning you for a lamentation. The house of Israel is fallen, and it shall rise no more."
+        "text": "Hear ye this word, which I take up concerning you for a lamentation. The house of Israel is fallen, and it shall rise no more.",
+        "paragraph_start": true
       },
       "2": {
         "text": "The virgin of Israel is cast down upon her land, there is none to raise her up."
@@ -249,7 +265,8 @@
         "text": "For thus saith the Lord God: The city, out of which came forth a thousand, there shall be left in it a hundred: and out of which there came a hundred, there shall be left in it ten, in the house of Israel."
       },
       "4": {
-        "text": "For thus saith the Lord to the house of Israel: Seek ye me, and you shall live."
+        "text": "For thus saith the Lord to the house of Israel: Seek ye me, and you shall live.",
+        "paragraph_start": true
       },
       "5": {
         "text": "But seek not Bethel, and go not into Galgal, neither shall you pass over to Bersabee: for Galgal shall go into captivity, and Bethel shall be unprofitable.",
@@ -294,7 +311,8 @@
         "text": "Hate evil, and love good, and establish judgment in the gate: it may be the Lord the God of hosts may have mercy on the remnant of Joseph."
       },
       "16": {
-        "text": "Therefore thus saith the Lord the God of hosts the sovereign Lord: In every street there shall be wailing: and in all places that are without, they shall say: Alas, alas! and they shall call the husbandman to mourning, and such as are skillful in lamentation to lament."
+        "text": "Therefore thus saith the Lord the God of hosts the sovereign Lord: In every street there shall be wailing: and in all places that are without, they shall say: Alas, alas! and they shall call the husbandman to mourning, and such as are skillful in lamentation to lament.",
+        "paragraph_start": true
       },
       "17": {
         "text": "And in all vineyards there shall be wailing: because I will pass through in the midst of thee, saith the Lord."
@@ -309,7 +327,8 @@
         "text": "Shall not the day of the Lord be darkness, and not light: and obscurity, and no brightness in it?"
       },
       "21": {
-        "text": "I hate, and have rejected your festivities: and I will not receive the odour of your assemblies."
+        "text": "I hate, and have rejected your festivities: and I will not receive the odour of your assemblies.",
+        "paragraph_start": true
       },
       "22": {
         "text": "And if you offer me holocausts, and your gifts, I will not receive them: neither will I regard the vows of your fat beasts."
@@ -352,7 +371,8 @@
     },
     "6": {
       "1": {
-        "text": "Woe to you that are wealthy in Sion, and to you that have confidence in the mountain of Samaria: ye great men, heads of the people, that go in with state into the house of Israel."
+        "text": "Woe to you that are wealthy in Sion, and to you that have confidence in the mountain of Samaria: ye great men, heads of the people, that go in with state into the house of Israel.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Pass ye over to Chalane, and see, and go from thence into Emath the great: and go down into Geth of the Philistines, and to all the best kingdoms of these: if their border be larger than your border."
@@ -370,10 +390,12 @@
         "text": "That drink wine in bowls, and anoint themselves with the best ointments: and they are not concerned for the affliction of Joseph."
       },
       "7": {
-        "text": "Wherefore now they shall go captive at the head of them that go into captivity: and the faction of the luxurious ones shall be taken away."
+        "text": "Wherefore now they shall go captive at the head of them that go into captivity: and the faction of the luxurious ones shall be taken away.",
+        "paragraph_start": true
       },
       "8": {
-        "text": "The Lord God hath sworn by his own soul, saith the Lord the God of hosts: I detest the pride of Jacob, and I hate his houses, and I will deliver up the city with the inhabitants thereof."
+        "text": "The Lord God hath sworn by his own soul, saith the Lord the God of hosts: I detest the pride of Jacob, and I hate his houses, and I will deliver up the city with the inhabitants thereof.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And if there remain ten men in one house, they also shall die."
@@ -385,7 +407,8 @@
         "text": "And he shall answer: There is an end. And he shall any to him: Hold thy peace, and mention not the name of the Lord."
       },
       "12": {
-        "text": "For behold the Lord hath commanded, and he will strike the greater house with breaches, and the lesser house with clefts."
+        "text": "For behold the Lord hath commanded, and he will strike the greater house with breaches, and the lesser house with clefts.",
+        "paragraph_start": true
       },
       "13": {
         "text": "Can horses run upon the rocks, or can any one plough with buffles? for you have turned judgment into bitterness, and the fruit of justice into wormwood."
@@ -400,6 +423,7 @@
     "7": {
       "1": {
         "text": "These things the Lord God shewed to me: and behold the locust was formed in the beginning of the shooting up of the latter rain, and lo, it was the latter rain after the king’s mowing.",
+        "paragraph_start": true,
         "footnotes": [
           "The locust, etc.... These judgments by locusts and fire, which, by the prophet’s intercession, were moderated, signify the former invasions of the Assyrians under Phul and Theglathphalasar, before the utter desolation of Israel by Salmanasar."
         ]
@@ -411,7 +435,8 @@
         "text": "The Lord had pity upon this: It shall not be, said the Lord."
       },
       "4": {
-        "text": "These things the Lord God shewed to me: and behold the Lord called for judgment unto fire, and it devoured the great deep, and ate up a part at the same time."
+        "text": "These things the Lord God shewed to me: and behold the Lord called for judgment unto fire, and it devoured the great deep, and ate up a part at the same time.",
+        "paragraph_start": true
       },
       "5": {
         "text": "And I said: O Lord God, cease, I beseech thee, who shall raise up Jacob, for he is a little one?"
@@ -420,7 +445,8 @@
         "text": "The Lord had pity upon this. Yea this also shall not be, said the Lord God."
       },
       "7": {
-        "text": "These things the Lord shewed to me: and behold the Lord was standing upon a plastered wall, and in his hand a mason’s trowel."
+        "text": "These things the Lord shewed to me: and behold the Lord was standing upon a plastered wall, and in his hand a mason’s trowel.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And the Lord said to me: What seest thou, Amos? And I said: A mason’s trowel. And the Lord said: Behold, I will lay down the trowel in the midst of my people Israel. I will plaster them over no more."
@@ -429,7 +455,8 @@
         "text": "And the high places of the idol shall be thrown down, and the sanctuaries of Israel shall be laid waste: and I will rise up against the house of Jeroboam with the sword."
       },
       "10": {
-        "text": "And Amasias the priest of Bethel sent to Jeroboam king of Israel, saying: Amos hath rebelled against thee in the midst of the house of Israel: the land is not able to bear all his words."
+        "text": "And Amasias the priest of Bethel sent to Jeroboam king of Israel, saying: Amos hath rebelled against thee in the midst of the house of Israel: the land is not able to bear all his words.",
+        "paragraph_start": true
       },
       "11": {
         "text": "For thus saith Amos: Jeroboam shall die by the sword, and Israel shall be carried away captive out of their own land.",
@@ -459,6 +486,7 @@
       },
       "14": {
         "text": "And Amos answered and said to Amasias: I am not a prophet, nor am I the son of a prophet: but I am a herdsman plucking wild figs.",
+        "paragraph_start": true,
         "footnotes": [
           "I am not a prophet.... That is, I am not a prophet by education: nor is prophesying my calling or profession: but I am a herdsman, whom God was pleased to send hither to prophesy to Israel."
         ]
@@ -468,6 +496,7 @@
       },
       "16": {
         "text": "And now hear thou the word of the Lord: Thou sayest, thou shalt not prophesy against Israel, and thou shalt not drop thy word upon the house of the idol.",
+        "paragraph_start": true,
         "footnotes": [
           "The house of the idol.... Viz., of the calf worshipped in Bethel."
         ]
@@ -478,7 +507,8 @@
     },
     "8": {
       "1": {
-        "text": "These things the Lord shewed to me: and behold a hook to draw down the fruit."
+        "text": "These things the Lord shewed to me: and behold a hook to draw down the fruit.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he said: What seest thou, Amos? And I said: A hook to draw down fruit. And the Lord said to me: The end is come upon my people Israel: I will not again pass by them any more."
@@ -487,7 +517,8 @@
         "text": "And the hinges of the temple shall screak in that day, saith the Lord God: many shall die: silence shall be cast in every place."
       },
       "4": {
-        "text": "Hear this, you that crush the poor, and make the needy of the land to fail,"
+        "text": "Hear this, you that crush the poor, and make the needy of the land to fail,",
+        "paragraph_start": true
       },
       "5": {
         "text": "Saying: When will the month be over, and we shall sell our wares: and the sabbath, and we shall open the corn: that we may lessen the measure, and increase the sicle, and may convey in deceitful balances,"
@@ -508,7 +539,8 @@
         "text": "And I will turn your feasts into mourning, and all your songs into lamentation: and I will bring up sackcloth upon every back of yours, and baldness upon every head: and I will make it as the mourning of an only son, and the latter end thereof as a bitter day."
       },
       "11": {
-        "text": "Behold the days come, saith the Lord, and I will send forth a famine into the land: not a famine of bread, nor a thirst of water, but of hearing the word of the Lord."
+        "text": "Behold the days come, saith the Lord, and I will send forth a famine into the land: not a famine of bread, nor a thirst of water, but of hearing the word of the Lord.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And they shall move from sea to sea, and from the north to the east: they shall go about seeking the word of the Lord, and shall not find it."
@@ -522,7 +554,8 @@
     },
     "9": {
       "1": {
-        "text": "I saw the Lord standing upon the altar, and he said: Strike the hinges, and let the lintels be shook: for there is covetousness in the head of them all, and I will slay the last of them with the sword: there shall be no flight for them: they shall flee, and he that shall flee of them shall not be delivered."
+        "text": "I saw the Lord standing upon the altar, and he said: Strike the hinges, and let the lintels be shook: for there is covetousness in the head of them all, and I will slay the last of them with the sword: there shall be no flight for them: they shall flee, and he that shall flee of them shall not be delivered.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Though they go down even to hell, thence shall my hand bring them out: and though they climb up to heaven, thence will I bring them down."
@@ -558,7 +591,8 @@
         "text": "All the sinners of my people shall fall by the sword: who say: The evils shall not approach, and shall not come upon us."
       },
       "11": {
-        "text": "In that day I will raise up the tabernacle of David, that is fallen: and I will close up the breaches of the walls thereof, and repair what was fallen: and I will rebuild it as in the days of old."
+        "text": "In that day I will raise up the tabernacle of David, that is fallen: and I will close up the breaches of the walls thereof, and repair what was fallen: and I will rebuild it as in the days of old.",
+        "paragraph_start": true
       },
       "12": {
         "text": "That they may possess the remnant of Edom, and all nations, because my name is invoked upon them: saith the Lord that doth these things."

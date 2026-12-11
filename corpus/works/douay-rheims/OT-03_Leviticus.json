@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "And the Lord called Moses, and spoke to him from the tabernacle of the testimony, saying:"
+        "text": "And the Lord called Moses, and spoke to him from the tabernacle of the testimony, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Speak to the children of Israel, and thou shalt say to them: The man among you that shall offer to the Lord a sacrifice of the cattle, that is, offering victims of oxen and sheep,"
@@ -29,7 +30,8 @@
         ]
       },
       "4": {
-        "text": "And he shall put his hand upon the head of the victim, and it shall be acceptable, and help to its expiation."
+        "text": "And he shall put his hand upon the head of the victim, and it shall be acceptable, and help to its expiation.",
+        "paragraph_start": true
       },
       "5": {
         "text": "And he shall immolate the calf before the Lord, and the priests the sons of Aaron shall offer the blood thereof, pouring it round about the altar, which is before the door of the tabernacle."
@@ -47,7 +49,8 @@
         "text": "The entrails and feet being washed with water: and the priest shall burn them upon the altar for a holocaust, and a sweet savour to the Lord."
       },
       "10": {
-        "text": "And if the offering be of the hocks, a holocaust of sheep or of goats, he shall offer a male without blemish:"
+        "text": "And if the offering be of the hocks, a holocaust of sheep or of goats, he shall offer a male without blemish:",
+        "paragraph_start": true
       },
       "11": {
         "text": "And he shall immolate it at the side of the altar that looketh to the north, before the Lord: but the sons of Aaron shall pour the blood thereof upon the altar round about:"
@@ -59,7 +62,8 @@
         "text": "But the entrails and the feet they shall wash with water. And the priest shall offer it all and burn it all upon the altar for a holocaust, and most sweet savour to the Lord."
       },
       "14": {
-        "text": "But if the oblation of a holocaust to the Lord be of birds, of turtles, or of young pigeons,"
+        "text": "But if the oblation of a holocaust to the Lord be of birds, of turtles, or of young pigeons,",
+        "paragraph_start": true
       },
       "15": {
         "text": "The priest shall offer it at the altar: and twisting back the neck, and breaking the place of the wound, he shall make the blood run down upon the brim of the altar."
@@ -73,7 +77,8 @@
     },
     "2": {
       "1": {
-        "text": "When any one shall offer an oblation of sacrifice to the Lord, his offering shall be of fine flour, and he shall pour oil upon it, and put frankincense,"
+        "text": "When any one shall offer an oblation of sacrifice to the Lord, his offering shall be of fine flour, and he shall pour oil upon it, and put frankincense,",
+        "paragraph_start": true
       },
       "2": {
         "text": "And shall bring it to the sons of Aaron the priests: and one of them shall take a handful of the flour and oil, and all the frankincense, and shall put it a memorial upon the altar for a most sweet savour to the Lord."
@@ -85,16 +90,19 @@
         ]
       },
       "4": {
-        "text": "But when thou offerest a sacrifice baked in the oven of flour, to wit, loaves without leaven, tempered with oil, and unleavened wafers, anointed with oil:"
+        "text": "But when thou offerest a sacrifice baked in the oven of flour, to wit, loaves without leaven, tempered with oil, and unleavened wafers, anointed with oil:",
+        "paragraph_start": true
       },
       "5": {
-        "text": "If thy oblation be from the fryingpan, of flour tempered with oil, and without leaven,"
+        "text": "If thy oblation be from the fryingpan, of flour tempered with oil, and without leaven,",
+        "paragraph_start": true
       },
       "6": {
         "text": "Thou shalt divide it into little pieces, and shalt pour oil upon it."
       },
       "7": {
-        "text": "And if the sacrifice be from the gridiron, in like manner the flour shall be tempered with oil:"
+        "text": "And if the sacrifice be from the gridiron, in like manner the flour shall be tempered with oil:",
+        "paragraph_start": true
       },
       "8": {
         "text": "And when thou offerest it to the Lord, thou shalt deliver it to the hands of the priest."
@@ -107,12 +115,14 @@
       },
       "11": {
         "text": "Every oblation that is offered to the Lord shall be made without leaven, neither shall any leaven or honey be burnt in the sacrifice to the Lord.",
+        "paragraph_start": true,
         "footnotes": [
           "Without leaven or honey.... No leaven nor honey was to be used in the sacrifice offered to God; to signify that we are to exclude from the pure worship of the gospel, all double dealing and affection to carnal pleasures."
         ]
       },
       "12": {
-        "text": "You shall offer only the firstfruits of them and gifts: but they shall not be put upon the altar, for a savour of sweetness,"
+        "text": "You shall offer only the firstfruits of them and gifts: but they shall not be put upon the altar, for a savour of sweetness,",
+        "paragraph_start": true
       },
       "13": {
         "text": "Whatsoever sacrifice thou offerest, thou shalt season it with salt, neither shalt thou take away the salt of the covenant of thy God from thy sacrifice. In all thy oblations thou shalt offer salt.",
@@ -133,6 +143,7 @@
     "3": {
       "1": {
         "text": "And if his oblation be a sacrifice of peace offerings, and he will offer of the herd, whether male or female, he shall offer them without blemish before the Lord.",
+        "paragraph_start": true,
         "footnotes": [
           "Peace offerings.... Peace, in the scripture language, signifies happiness, welfare or prosperity; in a word, all kind of blessings.—Such sacrifices, therefore, as were offered either on occasion of blessings received, or to obtain new favours, were called pacific or peace offerings. In these, some part of the victim was consumed with fire on the altar of God; other parts were eaten by the priests and by the persons for whom the sacrifice was offered."
         ]
@@ -150,7 +161,8 @@
         "text": "And they shall burn them upon the altar, for a holocaust, putting fire under the wood: for an oblation of most sweet savour to the Lord."
       },
       "6": {
-        "text": "But if his oblation and the sacrifice of peace offering be of the flock, whether he offer male or female, they shall be without blemish."
+        "text": "But if his oblation and the sacrifice of peace offering be of the flock, whether he offer male or female, they shall be without blemish.",
+        "paragraph_start": true
       },
       "7": {
         "text": "If he offer a lamb before the Lord,"
@@ -168,7 +180,8 @@
         "text": "And the priest shall burn them upon the altar, for the food of the fire, and of the oblation of the Lord."
       },
       "12": {
-        "text": "If his offering be a goat, and he offer it to the Lord,"
+        "text": "If his offering be a goat, and he offer it to the Lord,",
+        "paragraph_start": true
       },
       "13": {
         "text": "He shall put his hand upon the head thereof: and shall immolate it in the entry of the tabernacle of the testimony. And the sons of Aaron shall pour the blood thereof round about upon the altar."
@@ -191,7 +204,8 @@
     },
     "4": {
       "1": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Say to the children of Israel: The soul that sinneth through ignorance, and doth any thing concerning any of the commandments of the Lord, which he commanded not to be done:",
@@ -233,7 +247,8 @@
         "text": "And the rest of the body he shall carry forth without the camp into a clean place where the ashes are wont to be poured out, and he shall burn them upon a pile of wood, they shall be burnt in the place where the ashes are poured out."
       },
       "13": {
-        "text": "And if all the multitude of Israel shall be ignorant, and through ignorance shall do that which is against the commandment of the Lord,"
+        "text": "And if all the multitude of Israel shall be ignorant, and through ignorance shall do that which is against the commandment of the Lord,",
+        "paragraph_start": true
       },
       "14": {
         "text": "And afterwards shall understand their sin, they shall offer for their sin a calf, and shall bring it to the door of the tabernacle."
@@ -260,7 +275,8 @@
         "text": "But the calf itself he shall carry forth without the camp, and shall burn it as he did the former calf: because it is for the sin of the multitude."
       },
       "22": {
-        "text": "If a prince shall sin, and through ignorance do any one of the things that the law of the Lord forbiddeth,"
+        "text": "If a prince shall sin, and through ignorance do any one of the things that the law of the Lord forbiddeth,",
+        "paragraph_start": true
       },
       "23": {
         "text": "And afterwards shall come to know his sin, he shall offer a buck goat without blemish, a sacrifice to the Lord."
@@ -275,7 +291,8 @@
         "text": "But the fat he shall burn upon it, as is wont to be done with the victims of peace offerings: and the priest shall pray for him, and for his sin, and it shall be forgiven him."
       },
       "27": {
-        "text": "And if any one of the people of the land shall sin through ignorance, doing any of those things that by the law of the Lord are forbidden, and offending,"
+        "text": "And if any one of the people of the land shall sin through ignorance, doing any of those things that by the law of the Lord are forbidden, and offending,",
+        "paragraph_start": true
       },
       "28": {
         "text": "And shall come to know his sin, he shall offer a she goat without blemish."
@@ -304,7 +321,8 @@
     },
     "5": {
       "1": {
-        "text": "If any one sin, and hear the voice of one swearing, and is a witness either because he himself hath seen, or is privy to it: if he do not utter it, he shall bear his iniquity."
+        "text": "If any one sin, and hear the voice of one swearing, and is a witness either because he himself hath seen, or is privy to it: if he do not utter it, he shall bear his iniquity.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Whosoever toucheth any unclean thing, either that which hath been killed by a beast, or died of itself, or any other creeping thing: and forgetteth his uncleanness, he is guilty, and hath offended:"
@@ -322,7 +340,8 @@
         "text": "And offer of the flocks an ewe lamb, or a she goat, and the priest shall pray for him and for his sin:"
       },
       "7": {
-        "text": "But if he be not able to offer a beast, let him offer two turtles, or two young pigeons to the Lord, one for sin, and the other for a holocaust,"
+        "text": "But if he be not able to offer a beast, let him offer two turtles, or two young pigeons to the Lord, one for sin, and the other for a holocaust,",
+        "paragraph_start": true
       },
       "8": {
         "text": "And he shall give them to the priest: who shall offer the first for sin, and twist back the head of it to the little pinions, so that it stick to the neck, and be not altogether broken off."
@@ -334,7 +353,8 @@
         "text": "And the other he shall burn for a holocaust, as is wont to be done: and the priest shall pray for him, and for his sin, and it shall be forgiven him."
       },
       "11": {
-        "text": "And if his hand be not able to offer two turtles, or two young pigeons, he shall offer for his sin the tenth part of an ephi of flour. He shall not put oil upon it, nor put any frankincense thereon, because it is for sin:"
+        "text": "And if his hand be not able to offer two turtles, or two young pigeons, he shall offer for his sin the tenth part of an ephi of flour. He shall not put oil upon it, nor put any frankincense thereon, because it is for sin:",
+        "paragraph_start": true
       },
       "12": {
         "text": "And he shall deliver it to the priest: who shall take a handful thereof, and shall burn it upon the altar for a memorial of him that offered it:"
@@ -343,7 +363,8 @@
         "text": "Praying for him and making atonement: but the part that is left, he himself shall have for a gift."
       },
       "14": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "15": {
         "text": "If any one shall sin through mistake, transgressing the ceremonies in those things that are sacrificed to the Lord, he shall offer for his offence a ram without blemish out of the flocks, that may be bought for two sicles, according to the weight of the sanctuary:"
@@ -352,7 +373,8 @@
         "text": "And he shall make good the damage itself which he hath done, and shall add the fifth part besides, delivering it to the priest, who shall pray for him, offering the ram, and it shall be forgiven him."
       },
       "17": {
-        "text": "If any one sin through ignorance, and do one of those things which by the law of the Lord are forbidden, and being guilty of sin, understand his iniquity,"
+        "text": "If any one sin through ignorance, and do one of those things which by the law of the Lord are forbidden, and being guilty of sin, understand his iniquity,",
+        "paragraph_start": true
       },
       "18": {
         "text": "He shall offer of the hocks a ram without blemish to the priest, according to the measure and estimation of the sin: and the priest shall pray for him, because he did it ignorantly: and it shall be forgiven him,"
@@ -363,7 +385,8 @@
     },
     "6": {
       "1": {
-        "text": "The Lord spoke to Moses, saying:"
+        "text": "The Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Whosoever shall sin, and despising the Lord, shall deny to his neighbour the thing delivered to his keeping, which was committed to his trust; or shall by force extort any thing, or commit oppression;"
@@ -384,7 +407,8 @@
         "text": "And he shall pray for him before the Lord, and he shall have forgiveness for every thing in doing of which he hath sinned."
       },
       "8": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "9": {
         "text": "Command Aaron and his sons: This is the law of a holocaust: It shall be burnt upon the altar, all night until morning: the fire shall be of the same altar."
@@ -419,7 +443,8 @@
         ]
       },
       "14": {
-        "text": "This is the law of the sacrifice and libations, which the children of Aaron shall offer before the Lord, and before the altar."
+        "text": "This is the law of the sacrifice and libations, which the children of Aaron shall offer before the Lord, and before the altar.",
+        "paragraph_start": true
       },
       "15": {
         "text": "The priest shall take a handful of the flour that is tempered with oil, and all the frankincense that is put upon the flour: and he shall burn it on the altar for a memorial of most sweet odour to the Lord:"
@@ -434,7 +459,8 @@
         "text": "The males only of the race of Aaron shall eat it. It shall be an ordinance everlasting in your generations concerning the sacrifices of the Lord: Every one that toucheth them shall be sanctified."
       },
       "19": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "20": {
         "text": "This is the oblation of Aaron, and of his sons, which they must offer to the Lord, in the day of their anointing: They shall offer the tenth part of an ephi of flour for a perpetual sacrifice, half of it in the morning, and half of it in the evening:"
@@ -449,7 +475,8 @@
         "text": "For every sacrifice of the priest shall be consumed with fire, neither shall any man eat thereof."
       },
       "24": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "25": {
         "text": "Say to Aaron and his sons: This is the law of the victim for sin: in the place where the holocaust is offered, it shall be immolated before the Lord. It is holy of holies."
@@ -473,6 +500,7 @@
     "7": {
       "1": {
         "text": "This also is the law of the sacrifice for a trespass, it is most holy:",
+        "paragraph_start": true,
         "footnotes": [
           "Trespass.... Trespasses, for which these offerings were to be made, were lesser offences than those for which the sin offerings were appointed."
         ]
@@ -505,7 +533,8 @@
         "text": "Whether they be tempered with oil, or dry, all the sons of Aaron shall have one as much as another."
       },
       "11": {
-        "text": "This is the law of the sacrifice of peace offerings that is offered to the Lord."
+        "text": "This is the law of the sacrifice of peace offerings that is offered to the Lord.",
+        "paragraph_start": true
       },
       "12": {
         "text": "If the oblation be for thanksgiving, they shall offer leaves without leaven tempered with oil, and unleavened wafers anointed with oil, and fine flour fried, and cakes tempered and mingled with oil:"
@@ -538,7 +567,8 @@
         "text": "And he that hath touched the uncleanness of man, or of beast, or of any thing that can defile, and shall eat of such kind of flesh, shall be cut off from his people."
       },
       "22": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "23": {
         "text": "Say to the children of Israel: The fat of a sheep, and of an ox, and of a goat you shall not eat."
@@ -556,7 +586,8 @@
         "text": "Every one that eateth blood, shall perish from among the people."
       },
       "28": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "29": {
         "text": "Speak to the children of Israel, saying: He that offereth a victim of peace offerings to the Lord, let him offer therewith a sacrifice also, that is, the libations thereof."
@@ -577,7 +608,8 @@
         "text": "For the breast that is elevated and the shoulder that is separated I have taken of the children of Israel, from off their victims of peace offerings, and have given them to Aaron the priest, and to his sons, by a law for ever, from all the people of Israel."
       },
       "35": {
-        "text": "This is the anointing of Aaron and his sons, in the ceremonies of the Lord, in the day when Moses offered them, that they might do the office of priesthood,"
+        "text": "This is the anointing of Aaron and his sons, in the ceremonies of the Lord, in the day when Moses offered them, that they might do the office of priesthood,",
+        "paragraph_start": true
       },
       "36": {
         "text": "And the things that the Lord commanded to be given them by the children of Israel, by a perpetual observance in their generations."
@@ -591,7 +623,8 @@
     },
     "8": {
       "1": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Take Aaron with his sons, their vestments, and the oil of unction, a calf for sin, two rams, a basket with unleavened bread,"
@@ -615,7 +648,8 @@
         "text": "And binding it with the girdle, he fitted it to the rational, on which was Doctrine and Truth."
       },
       "9": {
-        "text": "He put also the mitre upon his head: and upon the mitre over the forehead, he put the plate of gold, consecrated with sanctification, as the Lord had commanded him."
+        "text": "He put also the mitre upon his head: and upon the mitre over the forehead, he put the plate of gold, consecrated with sanctification, as the Lord had commanded him.",
+        "paragraph_start": true
       },
       "10": {
         "text": "He took also the oil of unction, with which he anointed the tabernacle, with all the furniture thereof."
@@ -630,7 +664,8 @@
         "text": "And after he had offered his sons, he vested them with linen tunicks, and girded them with girdles, and put mitres on them as the Lord had commanded."
       },
       "14": {
-        "text": "He offered also the calf for sin: and when Aaron and his sons had put their hands upon the head thereof,"
+        "text": "He offered also the calf for sin: and when Aaron and his sons had put their hands upon the head thereof,",
+        "paragraph_start": true
       },
       "15": {
         "text": "He immolated it: and took the blood, and dipping his finger in it, he touched the horns of the altar round about. Which being expiated, and sanctified, he poured the rest of the blood at the bottom thereof."
@@ -642,7 +677,8 @@
         "text": "And the calf with the skin, and the flesh and the dung, he burnt without the camp, as the Lord had commanded."
       },
       "18": {
-        "text": "He offered also a ram for a holocaust: and when Aaron and his sons had put their hands upon its head,"
+        "text": "He offered also a ram for a holocaust: and when Aaron and his sons had put their hands upon its head,",
+        "paragraph_start": true
       },
       "19": {
         "text": "He immolated it, and poured the blood thereof round about upon the altar."
@@ -654,7 +690,8 @@
         "text": "Having first washed the entrails, and the feet, and the whole ram together he burnt upon the altar, because it was a holocaust of most sweet odour to the Lord, as he had commanded him."
       },
       "22": {
-        "text": "He offered also the second ram, in the consecration of priests: and Aaron, and his sons put their hands upon the head thereof:"
+        "text": "He offered also the second ram, in the consecration of priests: and Aaron, and his sons put their hands upon the head thereof:",
+        "paragraph_start": true
       },
       "23": {
         "text": "And when Moses had immolated it, he took of the blood thereof, and touched the tip of Aaron’s right ear, and the thumb of his right hand, and in like manner also the great toe of his right foot."
@@ -681,7 +718,8 @@
         "text": "And taking the ointment, and the blood that was upon the altar, he sprinkled Aaron, and his vestments, and his sons, and their vestments with it."
       },
       "31": {
-        "text": "And when he had sanctified them in their vestments, he commanded them, saying: Boil the flesh before the door of the tabernacle, and there eat it. Eat ye also the loaves of consecration, that are laid in the basket, as the Lord commanded me, saying: Aaron and his sons shall eat them:"
+        "text": "And when he had sanctified them in their vestments, he commanded them, saying: Boil the flesh before the door of the tabernacle, and there eat it. Eat ye also the loaves of consecration, that are laid in the basket, as the Lord commanded me, saying: Aaron and his sons shall eat them:",
+        "paragraph_start": true
       },
       "32": {
         "text": "And whatsoever shall be left of the flesh and the leaves, shall be consumed with fire."
@@ -701,7 +739,8 @@
     },
     "9": {
       "1": {
-        "text": "And when the eighth day was come, Moses called Aaron and his sons, and the ancients of Israel, and said to Aaron:"
+        "text": "And when the eighth day was come, Moses called Aaron and his sons, and the ancients of Israel, and said to Aaron:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Take of the herd a calf for sin, and a ram for a holocaust, both without blemish, and offer them before the Lord."
@@ -713,7 +752,8 @@
         "text": "Also a bullock and a ram for peace offerings: and immolate them before the Lord, offering for the sacrifice of every one of them flour tempered with oil; for today the Lord will appear to you."
       },
       "5": {
-        "text": "They brought therefore all things that Moses had commanded before the door of the tabernacle: where when all the multitude stood,"
+        "text": "They brought therefore all things that Moses had commanded before the door of the tabernacle: where when all the multitude stood,",
+        "paragraph_start": true
       },
       "6": {
         "text": "Moses said: This is the word, which the Lord hath commanded: do it, and his glory will appear to you."
@@ -722,7 +762,8 @@
         "text": "And he said to Aaron: Approach to the altar, and offer sacrifice for thy sin: offer the holocaust, and pray for thyself and for the people: and when thou hast slain the people’s victim, pray for them, as the Lord hath commanded."
       },
       "8": {
-        "text": "And forthwith Aaron, approaching to the altar, immolated the calf for his sin:"
+        "text": "And forthwith Aaron, approaching to the altar, immolated the calf for his sin:",
+        "paragraph_start": true
       },
       "9": {
         "text": "And his sons brought him the blood of it: and he dipped his finger therein, and touched the horns of the altar, and poured the rest at the foot thereof."
@@ -743,7 +784,8 @@
         "text": "Having first washed the entrails and the feet with water."
       },
       "15": {
-        "text": "Then offering for the sin of the people, he slew the he goat: and expiating the altar,"
+        "text": "Then offering for the sin of the people, he slew the he goat: and expiating the altar,",
+        "paragraph_start": true
       },
       "16": {
         "text": "He offered the holocaust:"
@@ -767,7 +809,8 @@
         "text": "And stretching forth his hands to the people, he blessed them. And so the victims for sin, and the holocausts, and the peace offerings being finished, he came down."
       },
       "23": {
-        "text": "And Moses and Aaron went into the tabernacle of the testimony, and afterwards came forth and blessed the people. And the glory of the Lord appeared to all the multitude:"
+        "text": "And Moses and Aaron went into the tabernacle of the testimony, and afterwards came forth and blessed the people. And the glory of the Lord appeared to all the multitude:",
+        "paragraph_start": true
       },
       "24": {
         "text": "And behold a fire, coming forth from the Lord, devoured the holocaust, and the fat that was upon the altar: which when the multitude saw, they praised the Lord, falling on their faces."
@@ -775,13 +818,15 @@
     },
     "10": {
       "1": {
-        "text": "And Nadab and Abiu, the sons of Aaron, taking their censers, put fire therein, and incense on it, offering before the Lord strange fire: which was not commanded them."
+        "text": "And Nadab and Abiu, the sons of Aaron, taking their censers, put fire therein, and incense on it, offering before the Lord strange fire: which was not commanded them.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And fire coming out from the Lord destroyed them, and they died before the Lord."
       },
       "3": {
-        "text": "And Moses said to Aaron: This is what the Lord hath spoken: I will be sanctified in them that approach to me, and I will be glorified in the sight of all the people. And when Aaron heard this, he held his peace."
+        "text": "And Moses said to Aaron: This is what the Lord hath spoken: I will be sanctified in them that approach to me, and I will be glorified in the sight of all the people. And when Aaron heard this, he held his peace.",
+        "paragraph_start": true
       },
       "4": {
         "text": "And Moses called Misael and Elisaphan, the sons of Oziel, the uncle of Aaron, and said to them: Go and take away your brethren from before the sanctuary, and carry them without the camp."
@@ -796,7 +841,8 @@
         "text": "But you shall not go out of the door of the tabernacle, otherwise you shall perish, for the oil of the holy unction is on you. And they did all things according to the precept of Moses."
       },
       "8": {
-        "text": "The Lord also said to Aaron:"
+        "text": "The Lord also said to Aaron:",
+        "paragraph_start": true
       },
       "9": {
         "text": "You shall not drink wine nor any thing that may make drunk, thou nor thy sons, when you enter into the tabernacle of the testimony, lest you die: because it is an everlasting precept through your generations:"
@@ -808,7 +854,8 @@
         "text": "And may teach the children of Israel all my ordinances which the Lord hath spoken to them by the hand of Moses."
       },
       "12": {
-        "text": "And Moses spoke to Aaron, and to Eleazar and Ithamar, his sons that were left: Take the sacrifice that is remaining of the oblation of the Lord, and eat it without leaven beside the altar, because it is holy of holies."
+        "text": "And Moses spoke to Aaron, and to Eleazar and Ithamar, his sons that were left: Take the sacrifice that is remaining of the oblation of the Lord, and eat it without leaven beside the altar, because it is holy of holies.",
+        "paragraph_start": true
       },
       "13": {
         "text": "And you shall eat it in a holy place: which is given to thee and thy sons of the oblations of the Lord, as it hath been commanded me."
@@ -820,7 +867,8 @@
         "text": "Because they have elevated before the Lord the shoulder and the breast, and the fat that is burnt on the altar, and they belong to thee and to thy sons by a perpetual law, as the Lord hath commanded."
       },
       "16": {
-        "text": "While these things were a doing, when Moses sought for the buck goat, that had been offered for sin, he found it burnt: and being angry with Eleazar and Ithamar, the sons of Aaron that were left, he said:"
+        "text": "While these things were a doing, when Moses sought for the buck goat, that had been offered for sin, he found it burnt: and being angry with Eleazar and Ithamar, the sons of Aaron that were left, he said:",
+        "paragraph_start": true
       },
       "17": {
         "text": "Why did you not eat in the holy place the sacrifice for sin, which is most holy, and given to you, that you may bear the iniquity of the people, and may pray for them in the sight of the Lord,"
@@ -837,7 +885,8 @@
     },
     "11": {
       "1": {
-        "text": "And the Lord spoke to Moses and Aaron, saying:"
+        "text": "And the Lord spoke to Moses and Aaron, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Say to the children of Israel: These are the animals which you are to eat of all the living things of the earth.",
@@ -870,7 +919,8 @@
         "text": "The flesh of these you shall not eat, nor shall you touch their carcasses, because they are unclean to you."
       },
       "9": {
-        "text": "These are the things that breed in the waters, and which it is lawful to eat. All that hath fins, and scales, as well in the sea, as in the rivers, and the pools, you shall eat."
+        "text": "These are the things that breed in the waters, and which it is lawful to eat. All that hath fins, and scales, as well in the sea, as in the rivers, and the pools, you shall eat.",
+        "paragraph_start": true
       },
       "10": {
         "text": "But whatsoever hath not fins and scales, of those things that move and live in the waters, shall be an abomination to you,"
@@ -883,6 +933,7 @@
       },
       "13": {
         "text": "Of birds these are they which you must not eat, and which are to be avoided by you: The eagle, and the griffon, and the osprey,",
+        "paragraph_start": true,
         "footnotes": [
           "The griffon.... Not the monster which the painter represent, which hath no being upon earth; but a bird of the eagle kind, larger than the common."
         ]
@@ -906,7 +957,8 @@
         "text": "The heron, and the charadrion according to its kind, the houp also, and the bat."
       },
       "20": {
-        "text": "Of things that fly, whatsoever goeth upon four feet, shall be abominable to you."
+        "text": "Of things that fly, whatsoever goeth upon four feet, shall be abominable to you.",
+        "paragraph_start": true
       },
       "21": {
         "text": "But whatsoever walketh upon four feet, but hath the legs behind longer, wherewith it hoppeth upon the earth,"
@@ -933,7 +985,8 @@
         "text": "And he that shall carry such carcasses, shall wash his clothes, and shall be unclean until evening: because all these things are unclean to you."
       },
       "29": {
-        "text": "These also shall be reckoned among unclean things, of all that move upon the earth, the weasel, and the mouse, and the crocodile, every one according to their kind:"
+        "text": "These also shall be reckoned among unclean things, of all that move upon the earth, the weasel, and the mouse, and the crocodile, every one according to their kind:",
+        "paragraph_start": true
       },
       "30": {
         "text": "The shrew, and the chameleon, and the stello, and the lizard, and the mole:"
@@ -954,7 +1007,8 @@
         "text": "And upon whatsoever thing any of these dead beasts shall fall, it shall be unclean: whether it be oven, or pots with feet, they shall be destroyed, and shall be unclean."
       },
       "36": {
-        "text": "But fountains and cisterns, and all gatherings together of waters shall be clean. He that toucheth their carcasses shall be defiled."
+        "text": "But fountains and cisterns, and all gatherings together of waters shall be clean. He that toucheth their carcasses shall be defiled.",
+        "paragraph_start": true
       },
       "37": {
         "text": "If it fall upon seed corn, it shall not defile it."
@@ -975,7 +1029,8 @@
         "text": "Whatsoever goeth upon the breast on four feet, or hath many feet, or traileth on the earth, you shall not eat, because it is abominable."
       },
       "43": {
-        "text": "Do not defile your souls, nor touch aught thereof, lest you be unclean,"
+        "text": "Do not defile your souls, nor touch aught thereof, lest you be unclean,",
+        "paragraph_start": true
       },
       "44": {
         "text": "For I am the Lord your God: be holy because I am holy. Defile not your souls by any creeping thing, that moveth upon the earth."
@@ -992,7 +1047,8 @@
     },
     "12": {
       "1": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Speak to the children of Israel, and thou shalt say to them: If a woman having received seed shall bear a man child, she shall be unclean seven days, according to the days of the separation of her flowers."
@@ -1007,7 +1063,8 @@
         "text": "But if she shall bear a maid child, she shall be unclean two weeks, according to the custom of her monthly courses, and she shall remain in the blood of her purification sixty-six days."
       },
       "6": {
-        "text": "And when the days of her purification are expired, for a son, or for a daughter, she shall bring to the door of the tabernacle of the testimony, a lamb of a year old for a holocaust, and a young pigeon or a turtle for sin, and shall deliver them to the priest:"
+        "text": "And when the days of her purification are expired, for a son, or for a daughter, she shall bring to the door of the tabernacle of the testimony, a lamb of a year old for a holocaust, and a young pigeon or a turtle for sin, and shall deliver them to the priest:",
+        "paragraph_start": true
       },
       "7": {
         "text": "Who shall offer them before the Lord, and shall pray for her, and so she shall be cleansed from the issue of her blood. This is the law for her that beareth a man child or a maid child."
@@ -1018,7 +1075,8 @@
     },
     "13": {
       "1": {
-        "text": "And the Lord spoke to Moses and Aaron, saying:"
+        "text": "And the Lord spoke to Moses and Aaron, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "The man in whose skin or flesh shalt arise a different colour or a blister, or as it were something shining, that is, the stroke of the leprosy, shall be brought to Aaron the priest, or any one of his sons."
@@ -1042,7 +1100,8 @@
         "text": "And shall be condemned of uncleanness."
       },
       "9": {
-        "text": "If the stroke of the leprosy be in a man, he shall be brought to the priest,"
+        "text": "If the stroke of the leprosy be in a man, he shall be brought to the priest,",
+        "paragraph_start": true
       },
       "10": {
         "text": "And he shall view him. And when there shall be a white colour in the skin, and it shall have changed the look of the hair, and the living flesh itself shall appear:"
@@ -1069,7 +1128,8 @@
         "text": "The priest shall view him, and shall judge him to be clean."
       },
       "18": {
-        "text": "When also there has been an ulcer in the flesh and the skin, and it has been healed,"
+        "text": "When also there has been an ulcer in the flesh and the skin, and it has been healed,",
+        "paragraph_start": true
       },
       "19": {
         "text": "And in the place of the ulcer, there appeareth a white scar, or somewhat red, the man shall be brought to the priest:"
@@ -1087,7 +1147,8 @@
         "text": "But if it stay in its place, it is but the scar of an ulcer, and the man shall be clean."
       },
       "24": {
-        "text": "The flesh also and skin that hath been burnt, and after it is healed hath a white or a red scar,"
+        "text": "The flesh also and skin that hath been burnt, and after it is healed hath a white or a red scar,",
+        "paragraph_start": true
       },
       "25": {
         "text": "The priest shall view it, and if he see it turned white, and the place thereof is lower than the other skin: he shall declare him unclean, because the evil of leprosy is broken out in the scar."
@@ -1102,7 +1163,8 @@
         "text": "But if the whiteness stay in its place, and be not very clear, it is the sore of a burning, and therefore he shall be cleansed, because it is only the scar of a burning."
       },
       "29": {
-        "text": "If the leprosy break out in the head or the beard of a man or woman, the Priest shall see them,"
+        "text": "If the leprosy break out in the head or the beard of a man or woman, the Priest shall see them,",
+        "paragraph_start": true
       },
       "30": {
         "text": "And if the place be lower than the other flesh, and the hair yellow, and thinner than usual: he shall declare them unclean, because it is the leprosy of the head and the beard;"
@@ -1129,7 +1191,8 @@
         "text": "But if the spot be stayed, and the hair be black, let him know that the man is healed, and let him confidently pronounce him clean."
       },
       "38": {
-        "text": "If a whiteness appear in the skin of a man or a woman,"
+        "text": "If a whiteness appear in the skin of a man or a woman,",
+        "paragraph_start": true
       },
       "39": {
         "text": "The priest shall view them. If he find that a darkish whiteness shineth in the skin, let him know that it is not the leprosy, but a white blemish, and that the man is clean."
@@ -1156,7 +1219,8 @@
         "text": "All the time that he is a leper and unclean, he shall dwell alone without the camp."
       },
       "47": {
-        "text": "A woollen or linen garment that shall have the leprosy"
+        "text": "A woollen or linen garment that shall have the leprosy",
+        "paragraph_start": true
       },
       "48": {
         "text": "In the warp, and the woof, or a skin. or whatsoever is made of a skin,"
@@ -1180,7 +1244,8 @@
         "text": "He shall give orders, and they shall wash that part wherein the leprosy is, and he shall shut it up other seven days."
       },
       "55": {
-        "text": "And when he shall see that the former colour is not returned, nor yet the leprosy spread, he shall judge it unclean, and shall burn it with fire, for the leprosy has taken hold of the outside of the garment, or through the whole."
+        "text": "And when he shall see that the former colour is not returned, nor yet the leprosy spread, he shall judge it unclean, and shall burn it with fire, for the leprosy has taken hold of the outside of the garment, or through the whole.",
+        "paragraph_start": true
       },
       "56": {
         "text": "But if the place of the leprosy be somewhat dark, after the garment is washed, he shall tear it off, and divide it from that which is sound."
@@ -1197,7 +1262,8 @@
     },
     "14": {
       "1": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "This is the rite of a leper, when he is to be cleansed: he shall be brought to the priest:"
@@ -1233,7 +1299,8 @@
         ]
       },
       "11": {
-        "text": "And when the priest that purifieth the man, hath presented him, and all these things before the Lord, at the door of the tabernacle of the testimony,"
+        "text": "And when the priest that purifieth the man, hath presented him, and all these things before the Lord, at the door of the tabernacle of the testimony,",
+        "paragraph_start": true
       },
       "12": {
         "text": "He shall take a. lamb, and offer it for a trespass offering with the sextary of oil: and having offered all before the Lord,"
@@ -1266,7 +1333,8 @@
         "text": "And put it on the altar with the libations thereof, and the man shall be rightly cleansed."
       },
       "21": {
-        "text": "But if he be poor, and his hand cannot find the things aforesaid: he shall take a lamb for an offering for trespass, that the priest may pray for him, and a tenth part of hour tempered with oil for a sacrifice, and a sextary of oil,"
+        "text": "But if he be poor, and his hand cannot find the things aforesaid: he shall take a lamb for an offering for trespass, that the priest may pray for him, and a tenth part of hour tempered with oil for a sacrifice, and a sextary of oil,",
+        "paragraph_start": true
       },
       "22": {
         "text": "And two turtles or two young pigeons, of which one may be for sin, and the other for a holocaust:"
@@ -1302,7 +1370,8 @@
         "text": "This is the sacrifice of a leper, that is not able to have all things that appertain to his cleansing."
       },
       "33": {
-        "text": "And the Lord spoke to Moses and Aaron, saying:"
+        "text": "And the Lord spoke to Moses and Aaron, saying:",
+        "paragraph_start": true
       },
       "34": {
         "text": "When you shall be come into the land of Chanaan, which I will give you for a possession, if there be the plague of leprosy in a house,"
@@ -1314,7 +1383,8 @@
         "text": "And he shall command, that they carry forth all things out of the house, before he go into it, and see whether it have the leprosy, lest all things become unclean that are in the house. And afterwards he shall go in to view the leprosy of the house."
       },
       "37": {
-        "text": "And if he see in the walls thereof as it were little dints, disfigured with paleness or redness, and lower than all the rest,"
+        "text": "And if he see in the walls thereof as it were little dints, disfigured with paleness or redness, and lower than all the rest,",
+        "paragraph_start": true
       },
       "38": {
         "text": "He shall go out of the door of the house, and forthwith shut it up seven days,"
@@ -1332,7 +1402,8 @@
         "text": "And that other stones be laid in the place of them that were taken away, and the house be plastered with other mortar."
       },
       "43": {
-        "text": "But if, after the stones be taken out, and the dust scraped off, and it be plastered with other earth,"
+        "text": "But if, after the stones be taken out, and the dust scraped off, and it be plastered with other earth,",
+        "paragraph_start": true
       },
       "44": {
         "text": "The priest going in perceive that the leprosy is returned, and the walls full of spots, it is a lasting leprosy, and the house is unclean:"
@@ -1365,7 +1436,8 @@
         "text": "And when he hath let go the sparrow to fly freely away into the field, he shall pray for the house, and it shall be rightly cleansed."
       },
       "54": {
-        "text": "This is the law of every kind of leprosy and stroke."
+        "text": "This is the law of every kind of leprosy and stroke.",
+        "paragraph_start": true
       },
       "55": {
         "text": "Of the leprosy of garments and houses,"
@@ -1379,7 +1451,8 @@
     },
     "15": {
       "1": {
-        "text": "And the Lord spoke to Moses and Aaron, saying:"
+        "text": "And the Lord spoke to Moses and Aaron, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Speak to the children of Israel, and say to them: The man that hath an issue of seed, shall be unclean.",
@@ -1403,7 +1476,8 @@
         "text": "He that toucheth his flesh, shall wash his clothes: and being himself washed with water shall be unclean until the evening."
       },
       "8": {
-        "text": "If such a man cast his spittle upon him that is clean, he shall wash his clothes: and being washed with water, he shall be unclean until the evening."
+        "text": "If such a man cast his spittle upon him that is clean, he shall wash his clothes: and being washed with water, he shall be unclean until the evening.",
+        "paragraph_start": true
       },
       "9": {
         "text": "The saddle on which he hath sitten shall be unclean."
@@ -1436,7 +1510,8 @@
         "text": "The woman, with whom he copulateth, shall be washed with water, and shall be unclean until the evening."
       },
       "19": {
-        "text": "The woman, who at the return of the month, hath her issue of blood, shall be separated seven days."
+        "text": "The woman, who at the return of the month, hath her issue of blood, shall be separated seven days.",
+        "paragraph_start": true
       },
       "20": {
         "text": "Every one that toucheth her, shall be unclean until the evening."
@@ -1457,7 +1532,8 @@
         "text": "The woman that hath an issue of blood many days out of her ordinary time, or that ceaseth not to flow after the monthly courses, as long as she is subject to this disease, shall be unclean, in the same manner as if she were in her flowers."
       },
       "26": {
-        "text": "Every bed on which she sleepeth, and every vessel on which she sitteth, shall be defiled."
+        "text": "Every bed on which she sleepeth, and every vessel on which she sitteth, shall be defiled.",
+        "paragraph_start": true
       },
       "27": {
         "text": "Whosoever toucheth them shall wash his clothes: and himself being washed with water, shall be unclean until the evening."
@@ -1483,7 +1559,8 @@
     },
     "16": {
       "1": {
-        "text": "And the Lord spoke to Moses, after the death of the two sons of Aaron, when they were slain upon their offering strange fire:"
+        "text": "And the Lord spoke to Moses, after the death of the two sons of Aaron, when they were slain upon their offering strange fire:",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he commanded him, saying, Speak to Aaron thy brother, that he enter not at all into the sanctuary, which is within the veil before the propitiatory, with which the ark is covered, lest he die, (for I will appear in a cloud over the oracle,)",
@@ -1512,7 +1589,8 @@
         "text": "He shall be vested with a linen tunick, he shall cover his nakedness with linen breeches: he shall be girded with a linen girdle, and he shall put a linen mitre upon his head: for these are holy vestments: all which he shall put on, after he is washed."
       },
       "5": {
-        "text": "And he shall receive from the whole multitude of the children of Israel two buck goats for sin, and one ram for a holocaust."
+        "text": "And he shall receive from the whole multitude of the children of Israel two buck goats for sin, and one ram for a holocaust.",
+        "paragraph_start": true
       },
       "6": {
         "text": "And when he hath offered the calf and prayed for himself, and for his own house,"
@@ -1542,7 +1620,8 @@
         "text": "He shall take also of the blood of the calf, and sprinkle with his finger seven times towards the propitiatory to the east."
       },
       "15": {
-        "text": "And when he hath killed the buck goat for the sin of the people, he shall carry in the blood thereof within the veil, as he was commanded to do with the blood of the calf, that he may sprinkle it over against the oracle,"
+        "text": "And when he hath killed the buck goat for the sin of the people, he shall carry in the blood thereof within the veil, as he was commanded to do with the blood of the calf, that he may sprinkle it over against the oracle,",
+        "paragraph_start": true
       },
       "16": {
         "text": "And may expiate the sanctuary from the uncleanness of the children of Israel, and from their transgressions, and all their sins. According to this rite shall he do to the tabernacle of the testimony, which is fixed among them in the midst of the filth of their habitation."
@@ -1557,7 +1636,8 @@
         "text": "And sprinkling with his finger seven times, let him expiate, and sanctify it from the uncleanness of the children of Israel."
       },
       "20": {
-        "text": "After he hath cleansed the sanctuary, and the tabernacle, and the altar, then let him offer the living goat:"
+        "text": "After he hath cleansed the sanctuary, and the tabernacle, and the altar, then let him offer the living goat:",
+        "paragraph_start": true
       },
       "21": {
         "text": "And putting both hands upon his head, let him confess all the iniquities of the children of Israel, and all their offences and sins: and praying that they may light on his head, he shall turn him out by a man ready for it, into the desert."
@@ -1584,7 +1664,8 @@
         "text": "And whosoever burneth them shall wash his clothes, and flesh with water, and so shall enter into the camp."
       },
       "29": {
-        "text": "And this shall be to you an everlasting ordinance: The seventh month, the tenth day of the month, you shall afflict your souls, and shall do no work, whether it be one of your own country, or a stranger that sojourneth among you."
+        "text": "And this shall be to you an everlasting ordinance: The seventh month, the tenth day of the month, you shall afflict your souls, and shall do no work, whether it be one of your own country, or a stranger that sojourneth among you.",
+        "paragraph_start": true
       },
       "30": {
         "text": "Upon this day shall be the expiation for you, and the cleansing from all your sins: you shall be cleansed before the Lord."
@@ -1604,7 +1685,8 @@
     },
     "17": {
       "1": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Speak to Aaron and his sons, and to all the children of Israel, saying to them: This is the word, which the Lord hath commanded, saying:"
@@ -1628,13 +1710,15 @@
         "text": "And they shall no more sacrifice their victims to devils, with whom they have committed fornication. It shall be an ordinance for ever to them and to their posterity."
       },
       "8": {
-        "text": "And thou shalt say to them: The man of the house of Israel, and of the strangers who sojourn among you, that offereth a holocaust or a victim,"
+        "text": "And thou shalt say to them: The man of the house of Israel, and of the strangers who sojourn among you, that offereth a holocaust or a victim,",
+        "paragraph_start": true
       },
       "9": {
         "text": "And bringeth it not to the door of the tabernacle of the testimony, that it may be offered to the Lord, shall perish from among his people."
       },
       "10": {
         "text": "If any man whosoever of the house of Israel, and of the strangers that sojourn among them, eat blood, I will set my face against his soul, and will cut him off from among his people:",
+        "paragraph_start": true,
         "footnotes": [
           "Eat blood.... To eat blood was forbidden in the law; partly, because God reserved it to himself, to be offered in sacrifices on the altar, as to the Lord of life and death; and as a figure of the blood of Christ; and partly, to give men a horror of shedding blood. Gen. 9.4, 5, 6."
         ],
@@ -1698,7 +1782,8 @@
     },
     "18": {
       "1": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Speak to the children of Israel, and thou shalt say to them: I am the Lord your God."
@@ -1713,7 +1798,8 @@
         "text": "Keep my laws and my judgments, which if a man do, he shall live in them. I am the Lord."
       },
       "6": {
-        "text": "No man shall approach to her that is near of kin to him, to uncover her nakedness. I am the Lord."
+        "text": "No man shall approach to her that is near of kin to him, to uncover her nakedness. I am the Lord.",
+        "paragraph_start": true
       },
       "7": {
         "text": "Thou shalt not uncover the nakedness of thy father, or the nakedness of thy mother: she is thy mother, thou shalt not uncover her nakedness."
@@ -1734,7 +1820,8 @@
         "text": "Thou shalt not uncover the nakedness of thy father’s sister: because she is the flesh of thy father."
       },
       "13": {
-        "text": "Thou shalt not uncover the nakedness of thy mother’s sister: because she is thy mother’s flesh."
+        "text": "Thou shalt not uncover the nakedness of thy mother’s sister: because she is thy mother’s flesh.",
+        "paragraph_start": true
       },
       "14": {
         "text": "Thou shalt not uncover the nakedness of thy father’s brother: neither shalt thou approach to his wife, who is joined to thee by affinity."
@@ -1752,7 +1839,8 @@
         "text": "Thou shalt not take thy wife’s sister for a harlot, to rival her, neither shalt thou discover her nakedness, while she is yet living."
       },
       "19": {
-        "text": "Thou shalt not approach to a woman having her flowers, neither shalt thou uncover her nakedness."
+        "text": "Thou shalt not approach to a woman having her flowers, neither shalt thou uncover her nakedness.",
+        "paragraph_start": true
       },
       "20": {
         "text": "Thou shalt not lie with thy neighbour’s wife, nor be defiled with mingling of seed."
@@ -1793,19 +1881,23 @@
     },
     "19": {
       "1": {
-        "text": "The Lord spoke to Moses, saying:"
+        "text": "The Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Speak to all the congregation of the children of Israel, and thou shalt say to them: Be ye holy, because I the Lord your God am holy."
       },
       "3": {
-        "text": "Let every one fear his father, and his mother. Keep my sabbaths. I am the Lord your God."
+        "text": "Let every one fear his father, and his mother. Keep my sabbaths. I am the Lord your God.",
+        "paragraph_start": true
       },
       "4": {
-        "text": "Turn ye not to idols, nor make to yourselves molten gods. I am the Lord your God."
+        "text": "Turn ye not to idols, nor make to yourselves molten gods. I am the Lord your God.",
+        "paragraph_start": true
       },
       "5": {
-        "text": "If ye offer in sacrifice a peace offering to the Lord, that he may be favourable,"
+        "text": "If ye offer in sacrifice a peace offering to the Lord, that he may be favourable,",
+        "paragraph_start": true
       },
       "6": {
         "text": "You shall eat it on the same day it was offered, and the next day: and whatsoever shall be left until the third day, you shall burn with fire."
@@ -1817,43 +1909,54 @@
         "text": "And shall bear his iniquity, because he hath defiled the holy thing of the Lord, and that soul shall perish from among his people."
       },
       "9": {
-        "text": "When thou reapest the corn of thy land, thou shalt not cut down all that is on the face of the earth to the very ground: nor shalt thou gather the ears that remain."
+        "text": "When thou reapest the corn of thy land, thou shalt not cut down all that is on the face of the earth to the very ground: nor shalt thou gather the ears that remain.",
+        "paragraph_start": true
       },
       "10": {
         "text": "Neither shalt thou gather the bunches and grapes that fall down in thy vineyard, but shalt leave them to the poor and the strangers to take. I am the Lord your God."
       },
       "11": {
-        "text": "You shall not steal. You shall not lie, neither shall any man deceive his neighbour."
+        "text": "You shall not steal. You shall not lie, neither shall any man deceive his neighbour.",
+        "paragraph_start": true
       },
       "12": {
-        "text": "Thou shalt not swear falsely by my name, nor profane the name of thy God. I am the Lord."
+        "text": "Thou shalt not swear falsely by my name, nor profane the name of thy God. I am the Lord.",
+        "paragraph_start": true
       },
       "13": {
-        "text": "Thou shalt not calumniate thy neighbour, nor oppress him by violence. The wages of him that hath been hired by thee shall not abide with thee until the morning."
+        "text": "Thou shalt not calumniate thy neighbour, nor oppress him by violence. The wages of him that hath been hired by thee shall not abide with thee until the morning.",
+        "paragraph_start": true
       },
       "14": {
-        "text": "Thou shalt not speak evil of the deaf, nor put a stumblingblock before the blind: but thou shalt fear the Lord thy God, because I am the Lord."
+        "text": "Thou shalt not speak evil of the deaf, nor put a stumblingblock before the blind: but thou shalt fear the Lord thy God, because I am the Lord.",
+        "paragraph_start": true
       },
       "15": {
-        "text": "Thou shalt not do that which is unjust, nor judge unjustly. Respect not the person of the poor, nor honour the countenance of the mighty. But judge thy neighbour according to justice."
+        "text": "Thou shalt not do that which is unjust, nor judge unjustly. Respect not the person of the poor, nor honour the countenance of the mighty. But judge thy neighbour according to justice.",
+        "paragraph_start": true
       },
       "16": {
-        "text": "Thou shalt not be a detractor nor a whisperer among the people. Thou shalt not stand against the blood of thy neighbour. I am the Lord."
+        "text": "Thou shalt not be a detractor nor a whisperer among the people. Thou shalt not stand against the blood of thy neighbour. I am the Lord.",
+        "paragraph_start": true
       },
       "17": {
-        "text": "Thou shalt not hate thy brother in thy heart, but reprove him openly, lest thou incur sin through him."
+        "text": "Thou shalt not hate thy brother in thy heart, but reprove him openly, lest thou incur sin through him.",
+        "paragraph_start": true
       },
       "18": {
-        "text": "Seek not revenge, nor be mindful of the injury of thy citizens. Thou shalt love thy friend as thyself. I am the Lord."
+        "text": "Seek not revenge, nor be mindful of the injury of thy citizens. Thou shalt love thy friend as thyself. I am the Lord.",
+        "paragraph_start": true
       },
       "19": {
         "text": "Keep ye my laws. Thou shalt not make thy cattle to gender with beasts of any other kind. Thou shalt not sow thy field with different seeds. Thou shalt not wear a garment that is woven of two sorts.",
+        "paragraph_start": true,
         "footnotes": [
           "Different seeds, etc.... This law tends to recommend simplicity and plain dealing in all things, and to teach the people not to join any false worship or heresy with the worship of the true God."
         ]
       },
       "20": {
-        "text": "If a man carnally lie with a woman that is a bondservant and marriageable, and yet not redeemed with a price, nor made free: they both shall be scourged, and they shall not be put to death, because she was not a free woman."
+        "text": "If a man carnally lie with a woman that is a bondservant and marriageable, and yet not redeemed with a price, nor made free: they both shall be scourged, and they shall not be put to death, because she was not a free woman.",
+        "paragraph_start": true
       },
       "21": {
         "text": "And for his trespass he shall offer a ram to the Lord, at the door of the tabernacle of the testimony:"
@@ -1863,6 +1966,7 @@
       },
       "23": {
         "text": "When you shall be come into the land, and shall have planted in it fruit trees, you shall take away the firstfruits of them: the fruit that comes forth shall be unclean to you, neither shall you eat of them.",
+        "paragraph_start": true,
         "footnotes": [
           "Firstfruits.... Proeputia, literally, their foreskins; it alludes to circumcision, and signifies that for the first three years the trees were to be as uncircumcised, and their fruit unclean: till in the fourth year their increase was sanctified and given to the Lord, that is, to the priests."
         ]
@@ -1874,7 +1978,8 @@
         "text": "And in the fifth year you shall eat the fruits thereof, gathering the increase thereof. I am the Lord your God."
       },
       "26": {
-        "text": "You shall not eat with blood. You shall not divine nor observe dreams."
+        "text": "You shall not eat with blood. You shall not divine nor observe dreams.",
+        "paragraph_start": true
       },
       "27": {
         "text": "Nor shall you cut your hair roundwise: nor shave your beard."
@@ -1883,25 +1988,31 @@
         "text": "You shall not make any cuttings in your flesh, for the dead, neither shall you make in yourselves any figures or marks: I am the Lord."
       },
       "29": {
-        "text": "Make not thy daughter a common strumpet, lest the land be defiled, and filled with wickedness."
+        "text": "Make not thy daughter a common strumpet, lest the land be defiled, and filled with wickedness.",
+        "paragraph_start": true
       },
       "30": {
-        "text": "Keep ye my sabbaths, and reverence my sanctuary. I am the Lord."
+        "text": "Keep ye my sabbaths, and reverence my sanctuary. I am the Lord.",
+        "paragraph_start": true
       },
       "31": {
-        "text": "Go not aside after wizards, neither ask any thing of soothsayers, to be defiled by them: I am the Lord your God."
+        "text": "Go not aside after wizards, neither ask any thing of soothsayers, to be defiled by them: I am the Lord your God.",
+        "paragraph_start": true
       },
       "32": {
-        "text": "Rise up before the hoary head, and honour the person of the aged man: and fear the Lord thy God. I am the Lord."
+        "text": "Rise up before the hoary head, and honour the person of the aged man: and fear the Lord thy God. I am the Lord.",
+        "paragraph_start": true
       },
       "33": {
-        "text": "If a stranger dwell in your land, and abide among you, do not upbraid him:"
+        "text": "If a stranger dwell in your land, and abide among you, do not upbraid him:",
+        "paragraph_start": true
       },
       "34": {
         "text": "But let him be among you as one of the same country: and you shall love him as yourselves: for you were strangers in the land of Egypt. I am the Lord your God."
       },
       "35": {
-        "text": "Do not any unjust thing in judgment, in rule, in weight, or in measure."
+        "text": "Do not any unjust thing in judgment, in rule, in weight, or in measure.",
+        "paragraph_start": true
       },
       "36": {
         "text": "Let the balance be just and the weights equal, the bushel just, and the sextary equal. I am the Lord your God, that brought you out of the land of Egypt."
@@ -1912,7 +2023,8 @@
     },
     "20": {
       "1": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Thus shalt thou say to the children of Israel: If any man of the children of Israel, or of the strangers, that dwell in Israel, give of his seed to the idol Moloch, dying let him die: the people of the land shall stone him."
@@ -1927,19 +2039,23 @@
         "text": "I will set my face against that man, and his kindred, and will cut off both him and all that consented with him, to commit fornication with Moloch, out of the midst of their people."
       },
       "6": {
-        "text": "The soul that shall go aside after magicians, and soothsayers, and shall commit fornication with them, I will set my face against that soul, and destroy it out of the midst of its people."
+        "text": "The soul that shall go aside after magicians, and soothsayers, and shall commit fornication with them, I will set my face against that soul, and destroy it out of the midst of its people.",
+        "paragraph_start": true
       },
       "7": {
-        "text": "Sanctify yourselves, and be ye holy because I am the Lord your God."
+        "text": "Sanctify yourselves, and be ye holy because I am the Lord your God.",
+        "paragraph_start": true
       },
       "8": {
         "text": "Keep my precepts, and do them. I am the Lord that sanctify you."
       },
       "9": {
-        "text": "He that curseth his father, or mother, dying let him die: he hath cursed his father, and mother, let his blood be upon him."
+        "text": "He that curseth his father, or mother, dying let him die: he hath cursed his father, and mother, let his blood be upon him.",
+        "paragraph_start": true
       },
       "10": {
-        "text": "If any man commit adultery with the wife of another, and defile his neighbour’s wife, let them be put to death, both the adulterer and the adulteress."
+        "text": "If any man commit adultery with the wife of another, and defile his neighbour’s wife, let them be put to death, both the adulterer and the adulteress.",
+        "paragraph_start": true
       },
       "11": {
         "text": "If a man lie with his stepmother, and discover the nakedness of his father, let them both be put to death: their blood be upon them."
@@ -1978,7 +2094,8 @@
         "text": "He that marrieth his brother’s wife, doth an unlawful thing, he hath uncovered his brother’s nakedness: they shall be without children."
       },
       "22": {
-        "text": "Keep my laws and my judgments, and do them: lest the land into which you are to enter to dwell therein, vomit you also out."
+        "text": "Keep my laws and my judgments, and do them: lest the land into which you are to enter to dwell therein, vomit you also out.",
+        "paragraph_start": true
       },
       "23": {
         "text": "Walk not after the laws of the nations, which I will cast out before you. For they have done all these things, and therefore I abhorred them."
@@ -1993,12 +2110,14 @@
         "text": "You shall be holy unto me, because I the Lord am holy, and I have separated you from other people, that you should be mine."
       },
       "27": {
-        "text": "A man, or woman, in whom there is a pythonical or divining spirit, dying let them die: they shall stone them: their blood be upon them."
+        "text": "A man, or woman, in whom there is a pythonical or divining spirit, dying let them die: they shall stone them: their blood be upon them.",
+        "paragraph_start": true
       }
     },
     "21": {
       "1": {
         "text": "The Lord said also to Moses: Speak to the priests the sons of Aaron, and thou shalt say to them: Let not a priest incur an uncleanness at the death of his citizens:",
+        "paragraph_start": true,
         "footnotes": [
           "An uncleanness.... Viz., such as was contracted in laying out the dead body, or touching it; or in going into the house, or assisting at the funeral, etc."
         ]
@@ -2025,10 +2144,12 @@
         "text": "And offer the leaves of proposition. Let them therefore be holy, because I also am holy, the Lord, who sanctify them."
       },
       "9": {
-        "text": "If the daughter of a priest be taken in whoredom, and dishonour the name of her father, she shall be burnt with fire."
+        "text": "If the daughter of a priest be taken in whoredom, and dishonour the name of her father, she shall be burnt with fire.",
+        "paragraph_start": true
       },
       "10": {
-        "text": "The high priest, that is to say, the priest, is the greatest among his brethren. upon whose head the oil of unction hath been poured, and whose hands have been consecrated for the priesthood, and who hath been vested with the holy vestments, shall not uncover his head, he shall not rend his garments:"
+        "text": "The high priest, that is to say, the priest, is the greatest among his brethren. upon whose head the oil of unction hath been poured, and whose hands have been consecrated for the priesthood, and who hath been vested with the holy vestments, shall not uncover his head, he shall not rend his garments:",
+        "paragraph_start": true
       },
       "11": {
         "text": "Nor shall he go in at all to any dead person: not even for his father, or his mother, shall he be defiled:"
@@ -2046,7 +2167,8 @@
         "text": "He shall not mingle the stock of his kindred with the common people of his nation: for I am the Lord who sanctify him."
       },
       "16": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "17": {
         "text": "Say to Aaron: Whosoever of thy seed throughout their families, hath a blemish, he shall not offer bread to his God."
@@ -2075,7 +2197,8 @@
     },
     "22": {
       "1": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Speak to Aaron and to his sons, that they beware of those things that are consecrated of the children of Israel, and defile not the name of the things sanctified to me, which they offer. I am the Lord."
@@ -2105,7 +2228,8 @@
         "text": "Let them keep my precepts, that they may not fall into sin, and die in the sanctuary, when they shall have defiled it. I am the Lord who sanctify them."
       },
       "10": {
-        "text": "No stranger shall eat of the sanctified things: a sojourner of the priests, or a hired servant, shall not eat of them."
+        "text": "No stranger shall eat of the sanctified things: a sojourner of the priests, or a hired servant, shall not eat of them.",
+        "paragraph_start": true
       },
       "11": {
         "text": "But he whom the priest hath bought, and he that is his servant, born in his house, these shall eat of them."
@@ -2117,7 +2241,8 @@
         "text": "But if she be a widow, or divorced, and having no children return to her father’s house, she shall eat of her father’s meats, as she was wont to do when she was a maid, no stranger hath leave to eat of them."
       },
       "14": {
-        "text": "He that eateth of the sanctified things through ignorance, shall add the fifth part with that which he ate, and shall give it to the priest into the sanctuary."
+        "text": "He that eateth of the sanctified things through ignorance, shall add the fifth part with that which he ate, and shall give it to the priest into the sanctuary.",
+        "paragraph_start": true
       },
       "15": {
         "text": "And they shall not profane the sanctified things of the children of Israel, which they offer to the Lord:"
@@ -2126,7 +2251,8 @@
         "text": "Lest perhaps they bear the iniquity of their trespass, when they shall have eaten the sanctified things. I am the Lord who sanctify them."
       },
       "17": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "18": {
         "text": "Speak to Aaron, and to his sons, and to all the children of Israel, and thou shalt say to them: The man of the house of Israel, and of the strangers who dwell with you, that offereth his oblation, either paying his vows, or offering of his own accord, whatsoever it be which he presenteth for a holocaust of the Lord,"
@@ -2153,7 +2279,8 @@
         "text": "You shall not offer bread to your God, from the hand of a stranger, nor any other thing that he would give: because they are all corrupted, and defiled: you shall not receive them."
       },
       "26": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "27": {
         "text": "When a bullock, or a sheep, or a goat, is brought forth, they shall be seven days under the udder of their dam: but the eighth day, and thenceforth, they may be offered to the Lord."
@@ -2179,7 +2306,8 @@
     },
     "23": {
       "1": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Speak to the children of Israel, and thou shalt say to them: These are the feasts of the Lord, which you shall call holy."
@@ -2188,7 +2316,8 @@
         "text": "Six days shall ye do work: the seventh day, because it is the rest of the sabbath, shall be called holy. You shall do no work on that day: it is the sabbath of the Lord in all your habitations."
       },
       "4": {
-        "text": "These also are the holy days of the Lord, which you must celebrate in their seasons."
+        "text": "These also are the holy days of the Lord, which you must celebrate in their seasons.",
+        "paragraph_start": true
       },
       "5": {
         "text": "The first month, the fourteenth day of the month at evening, is the phase of the Lord:"
@@ -2203,7 +2332,8 @@
         "text": "But you shall offer sacrifice in fire to the Lord seven days. And the seventh day shall be more solemn, and more holy: and you shall do no servile work therein."
       },
       "9": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "10": {
         "text": "Speak to the children of Israel, and thou shalt say to them: When you shall have entered into the land which I will give you, and shall reap your corn, you shall bring sheaves of ears, the firstfruits of your harvest to the priest:"
@@ -2221,7 +2351,8 @@
         "text": "You shall not eat either bread, or parched corn, or frumenty of the harvest, until the day that you shall offer thereof to your God. It is a precept for ever throughout your generations, and all your dwellings."
       },
       "15": {
-        "text": "You shall count therefore from the morrow after the sabbath, wherein you offered the sheaf of the firstfruits, seven full weeks."
+        "text": "You shall count therefore from the morrow after the sabbath, wherein you offered the sheaf of the firstfruits, seven full weeks.",
+        "paragraph_start": true
       },
       "16": {
         "text": "Even unto the marrow after the seventh week be expired, that is to say, fifty days, and so you shall offer a new sacrifice to the Lord."
@@ -2242,10 +2373,12 @@
         "text": "And you shall call this day most solemn, and most holy. You shall do no servile work therein. It shall be an everlasting ordinance in all your dwellings and generations."
       },
       "22": {
-        "text": "And when you reap the corn of your land, you shall not cut it to the very ground: neither shall you gather the ears that remain; but you shall leave them for the poor and for the strangers. I am the Lord your God."
+        "text": "And when you reap the corn of your land, you shall not cut it to the very ground: neither shall you gather the ears that remain; but you shall leave them for the poor and for the strangers. I am the Lord your God.",
+        "paragraph_start": true
       },
       "23": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "24": {
         "text": "Say to the children of Israel: The seventh month, on the first day of the month, you shall keep a sabbath, a memorial, with she sound of trumpets, and it shall be called holy."
@@ -2254,7 +2387,8 @@
         "text": "You shall do no servile work therein, and you shall offer a holocaust to the Lord."
       },
       "26": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "27": {
         "text": "Upon the tenth day of this seventh month shall be the day of atonement, it shall be most solemn, and shall be called holy: and you shall afflict your souls on that day, and shall offer a holocaust to the Lord."
@@ -2275,7 +2409,8 @@
         "text": "It is a sabbath of rest, and you shell afflict your souls beginning on the ninth day of the month: from evening until evening you shall celebrate your sabbaths."
       },
       "33": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "34": {
         "text": "Say to the children of Israel: From the fifteenth day of this same seventh month, shall be kept the feast of tabernacles seven days to the Lord."
@@ -2313,7 +2448,8 @@
     },
     "24": {
       "1": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Command the children of Israel, that they bring unto thee the finest and dearest oil of olives, to furnish the lamps continually,"
@@ -2325,7 +2461,8 @@
         "text": "They shall be set upon the most pure candlestick before the Lord continually."
       },
       "5": {
-        "text": "Thou shalt take also fine hour, and shalt bake twelve leaves thereof, two tenths shall be in every loaf:"
+        "text": "Thou shalt take also fine hour, and shalt bake twelve leaves thereof, two tenths shall be in every loaf:",
+        "paragraph_start": true
       },
       "6": {
         "text": "And thou shalt set them six and six one against another upon the most clean table before the Lord:"
@@ -2340,7 +2477,8 @@
         "text": "And they shall be Aaron’s and his sons’, that they may eat them in the holy place: because it is most holy of the sacrifices of the Lord by a perpetual right."
       },
       "10": {
-        "text": "And behold there went out the son of a woman of Israel, whom she had of an Egyptian, among the children of Israel, and fell at words in the camp with a man of Israel."
+        "text": "And behold there went out the son of a woman of Israel, whom she had of an Egyptian, among the children of Israel, and fell at words in the camp with a man of Israel.",
+        "paragraph_start": true
       },
       "11": {
         "text": "And when he had blasphemed the name, and had cursed it, he was brought to Moses: (now his mother was called Salumith, the daughter of Dabri, of the tribe of Dan:)"
@@ -2361,7 +2499,8 @@
         "text": "And he that blasphemeth the name of the Lord, dying let him die: all the multitude shall stone him, whether he be a native or a stranger. He that blasphemeth the name of the Lord, dying let him die."
       },
       "17": {
-        "text": "He that striketh and killeth a man, dying let him die."
+        "text": "He that striketh and killeth a man, dying let him die.",
+        "paragraph_start": true
       },
       "18": {
         "text": "He that killeth a beast, shall make it good, that is to say, shall give beast for beast."
@@ -2379,12 +2518,14 @@
         "text": "Let there be equal judgment among you, whether he be a stranger, or a native that offends: because I am the Lord your God."
       },
       "23": {
-        "text": "And Moses spoke to the children of Israel: and they brought forth him that had blasphemed, without the camp, and they stoned him. And the children of Israel did as the Lord had commanded Moses."
+        "text": "And Moses spoke to the children of Israel: and they brought forth him that had blasphemed, without the camp, and they stoned him. And the children of Israel did as the Lord had commanded Moses.",
+        "paragraph_start": true
       }
     },
     "25": {
       "1": {
-        "text": "And the Lord spoke to Moses in mount Sinai, saying:"
+        "text": "And the Lord spoke to Moses in mount Sinai, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Speak to the children of Israel, and thou shalt say to them: When you shall have entered into the land which I will give you, observe the rest of the sabbath to the Lord."
@@ -2405,7 +2546,8 @@
         "text": "All things that grow shall be meat to thy beasts and to thy cattle."
       },
       "8": {
-        "text": "Thou shalt also number to thee seven weeks of years, that is to say, seven times seven, which together make forty-nine years:"
+        "text": "Thou shalt also number to thee seven weeks of years, that is to say, seven times seven, which together make forty-nine years:",
+        "paragraph_start": true
       },
       "9": {
         "text": "And thou shalt sound the trumpet in the seventh month, the tenth day of the month, in the time of the expiation in all your land."
@@ -2438,7 +2580,8 @@
         "text": "Do not afflict your countrymen, but let every one fear his God: because I am the Lord your God."
       },
       "18": {
-        "text": "Do my precepts, and keep my judgments, and fulfill them: that you may dwell in the land without any fear,"
+        "text": "Do my precepts, and keep my judgments, and fulfill them: that you may dwell in the land without any fear,",
+        "paragraph_start": true
       },
       "19": {
         "text": "And the ground may yield you its fruits, of which you may eat your fill, fearing no mall’s invasion."
@@ -2453,13 +2596,15 @@
         "text": "And the eighth year you shall sow, and shall eat of the old fruits, until the ninth year: till new grow up, you shall eat the old store."
       },
       "23": {
-        "text": "The land also shall not be sold for ever: because it is mine, and you are strangers and sojourners with me."
+        "text": "The land also shall not be sold for ever: because it is mine, and you are strangers and sojourners with me.",
+        "paragraph_start": true
       },
       "24": {
         "text": "For which cause all the country of your possession shall be under the condition of redemption."
       },
       "25": {
-        "text": "If thy brother being impoverished sell his little possession, and his kinsman will, he may redeem what he had sold."
+        "text": "If thy brother being impoverished sell his little possession, and his kinsman will, he may redeem what he had sold.",
+        "paragraph_start": true
       },
       "26": {
         "text": "But if he have no kinsman, and he himself can find the price to redeem it:"
@@ -2489,7 +2634,8 @@
         "text": "But let not their suburbs be sold, because it is a perpetual possession."
       },
       "35": {
-        "text": "If thy brother be impoverished, and weak of hand, and thou receive him as a stranger and sojourner, and he live with thee,"
+        "text": "If thy brother be impoverished, and weak of hand, and thou receive him as a stranger and sojourner, and he live with thee,",
+        "paragraph_start": true
       },
       "36": {
         "text": "Take not usury of him nor more than thou gavest: fear thy God, that thy brother may live with thee."
@@ -2501,7 +2647,8 @@
         "text": "I am the Lord your God, who brought you out of the land of Egypt, that I might give you the land of Chanaan, and might be your God."
       },
       "39": {
-        "text": "If thy brother constrained by poverty, sell himself to thee, thou shalt not oppress him with the service of bondservants:"
+        "text": "If thy brother constrained by poverty, sell himself to thee, thou shalt not oppress him with the service of bondservants:",
+        "paragraph_start": true
       },
       "40": {
         "text": "But he shall be as a hireling, and a sojourner: he shall work with thee until the year of the jubilee,"
@@ -2525,7 +2672,8 @@
         "text": "And by right of inheritance shall leave them to your posterity, and shall possess them for ever. But oppress not your brethren the children of Israel by might."
       },
       "47": {
-        "text": "If the hand of a stranger or a sojourner grow strong among you, and thy brother being impoverished sell himself to him, or to any of his race:"
+        "text": "If the hand of a stranger or a sojourner grow strong among you, and thy brother being impoverished sell himself to him, or to any of his race:",
+        "paragraph_start": true
       },
       "48": {
         "text": "After the sale he may be redeemed. He that will of his brethren shall redeem him:"
@@ -2554,13 +2702,16 @@
     },
     "26": {
       "1": {
-        "text": "I am the Lord your God: you shall not make to yourselves any idol or graven thing, neither shall you erect pillars, nor set up a remarkable stone in your land, to adore it: for I am the Lord your God."
+        "text": "I am the Lord your God: you shall not make to yourselves any idol or graven thing, neither shall you erect pillars, nor set up a remarkable stone in your land, to adore it: for I am the Lord your God.",
+        "paragraph_start": true
       },
       "2": {
-        "text": "Keep my sabbaths, and reverence my sanctuary: I am the Lord."
+        "text": "Keep my sabbaths, and reverence my sanctuary: I am the Lord.",
+        "paragraph_start": true
       },
       "3": {
-        "text": "If you walk in my precepts, and keep my commandments, and do them, I will give you rein in due seasons."
+        "text": "If you walk in my precepts, and keep my commandments, and do them, I will give you rein in due seasons.",
+        "paragraph_start": true
       },
       "4": {
         "text": "And the ground shall bring forth its increase, and the trees shall be filled with fruit."
@@ -2593,7 +2744,8 @@
         "text": "I am the Lord your God: who have brought you out of the land of the Egyptians, that you should not serve them, and who have broken the chains of your necks, that you might go upright."
       },
       "14": {
-        "text": "But if you will not hear me, nor do all my commandments,"
+        "text": "But if you will not hear me, nor do all my commandments,",
+        "paragraph_start": true
       },
       "15": {
         "text": "If you despise my laws, and contemn my judgments so as not to do those things which are appointed by me, and to make void my covenant:"
@@ -2614,7 +2766,8 @@
         "text": "Your labour shall be spent in vain, the ground shall not bring forth her increase, nor the trees yield their fruit."
       },
       "21": {
-        "text": "If you walk contrary to me, and will not hearken to me, I will bring seven times more plagues upon you for your sins:"
+        "text": "If you walk contrary to me, and will not hearken to me, I will bring seven times more plagues upon you for your sins:",
+        "paragraph_start": true
       },
       "22": {
         "text": "And I will send in upon you the beasts of the held, to destroy you and your cattle, and make you few in number, and that your highways may be desolate."
@@ -2632,7 +2785,8 @@
         "text": "After I shall have broken the staff of your bread: so that ten women shall bake your bread in one oven, and give it out by weight: and you shall eat, and shall not be filled."
       },
       "27": {
-        "text": "But if you will not for all this hearken to me, but will walk against me:"
+        "text": "But if you will not for all this hearken to me, but will walk against me:",
+        "paragraph_start": true
       },
       "28": {
         "text": "I will also go against you with opposite fury, and I will chastise you with seven plagues for your sins,"
@@ -2653,7 +2807,8 @@
         "text": "And I will scatter you among the Gentiles, and I will draw out the sword after you, and your land shall be desert, and your cities destroyed."
       },
       "34": {
-        "text": "Then shall the land enjoy her sabbaths all the days of her desolation: when you shall be"
+        "text": "Then shall the land enjoy her sabbaths all the days of her desolation: when you shall be",
+        "paragraph_start": true
       },
       "35": {
         "text": "In the enemy’s land, she shall keep a sabbath, and rest in the sabbaths of her desolation, because she did not rest in your sabbaths when you dwelt therein."
@@ -2674,7 +2829,8 @@
         "text": "Until they confess their iniquities and the iniquities of their ancestors, whereby they have transgressed me, and walked contrary unto me."
       },
       "41": {
-        "text": "Therefore I also will walk them, and bring them into their enemies’ land until their uncircumcised mind be ashamed: then shall they pray for their sins."
+        "text": "Therefore I also will walk them, and bring them into their enemies’ land until their uncircumcised mind be ashamed: then shall they pray for their sins.",
+        "paragraph_start": true
       },
       "42": {
         "text": "And I will remember my covenant, that I made with Jacob, and Isaac, and Abraham. I will remember also the land:"
@@ -2691,7 +2847,8 @@
     },
     "27": {
       "1": {
-        "text": "And the Lord spoke to Moses, saying:"
+        "text": "And the Lord spoke to Moses, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Speak to the children of Israel, and thou shalt say to them: The man that shall have made a vow, and promised his soul to God, shall give the price according to estimation."
@@ -2712,7 +2869,8 @@
         "text": "A man that is sixty years old or upward, shall give fifteen aisles: a woman ten."
       },
       "8": {
-        "text": "If he be poor, and not able to pay tile estimation, he shall stand before tile priest: and as much as he shall value him at, and see him able to pay, so much shall he give."
+        "text": "If he be poor, and not able to pay tile estimation, he shall stand before tile priest: and as much as he shall value him at, and see him able to pay, so much shall he give.",
+        "paragraph_start": true
       },
       "9": {
         "text": "But a beast that may be sacrificed to the Lord, if ally one shall vow, shall be holy,"
@@ -2730,7 +2888,8 @@
         "text": "Which if he that offereth it will give, he shall add above the estimation the fifth part."
       },
       "14": {
-        "text": "If a man shall vow his house, and sanctify it to the Lord, the priest shall consider it, whether it be good or bad, and it shall be sold according to the price, which he shall appoint."
+        "text": "If a man shall vow his house, and sanctify it to the Lord, the priest shall consider it, whether it be good or bad, and it shall be sold according to the price, which he shall appoint.",
+        "paragraph_start": true
       },
       "15": {
         "text": "But if he that vowed, will redeem it, he shall give the fifth part of the estimation over and above, and shall have the house."
@@ -2766,7 +2925,8 @@
         "text": "All estimation shall be made according to the side of the sanctuary. A sicle hath twenty obols."
       },
       "26": {
-        "text": "The firstborn, which belong to the Lord, no man may sanctify and vow: whether it be bullock, or sheep, they are the Lord’s."
+        "text": "The firstborn, which belong to the Lord, no man may sanctify and vow: whether it be bullock, or sheep, they are the Lord’s.",
+        "paragraph_start": true
       },
       "27": {
         "text": "And if it be an unclean beast, he that offereth it shall redeem it, according to thy estimation, and shall add the fifth part of the price. If he will not redeem it, it shall be sold to another for how much soever it was estimated by thee."

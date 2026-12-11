@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "Paul and Sylvanus and Timothy: to the church of the Thessalonians, in God the Father, and in the Lord Jesus Christ."
+        "text": "Paul and Sylvanus and Timothy: to the church of the Thessalonians, in God the Father, and in the Lord Jesus Christ.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Grace be to you and peace. We give thanks to God always for you all; making a remembrance of you in our prayers without ceasing,"
@@ -49,7 +50,8 @@
     },
     "2": {
       "1": {
-        "text": "For yourselves know, brethren, our entrance in unto you, that it was not in vain:"
+        "text": "For yourselves know, brethren, our entrance in unto you, that it was not in vain:",
+        "paragraph_start": true
       },
       "2": {
         "text": "But having suffered many things before, and been shamefully treated (as you know) at Philippi, we had confidence in our God, to speak unto you the gospel of God in much carefulness."
@@ -85,7 +87,8 @@
         "text": "We testified to every one of you, that you would walk worthy of God, who hath called you unto his kingdom and glory."
       },
       "13": {
-        "text": "Therefore, we also give thanks to God without ceasing: because, that when you had received of us the word of the hearing of God, you received it not as the word of men, but (as it is indeed) the word of God, who worketh in you that have believed."
+        "text": "Therefore, we also give thanks to God without ceasing: because, that when you had received of us the word of the hearing of God, you received it not as the word of men, but (as it is indeed) the word of God, who worketh in you that have believed.",
+        "paragraph_start": true
       },
       "14": {
         "text": "For you, brethren, are become followers of the churches of God which are in Judea, in Christ Jesus: for you also have suffered the same things from your own coutrymen, even as they have from the Jews,"
@@ -100,7 +103,8 @@
         ]
       },
       "17": {
-        "text": "But we, brethren, being taken away from you for a short time, in sight, not in heart, have hastened the more abundantly to see your face with great desire."
+        "text": "But we, brethren, being taken away from you for a short time, in sight, not in heart, have hastened the more abundantly to see your face with great desire.",
+        "paragraph_start": true
       },
       "18": {
         "text": "For we would have come unto you, I Paul indeed, once and again: but Satan hath hindered us."
@@ -114,7 +118,8 @@
     },
     "3": {
       "1": {
-        "text": "For which cause, forbearing no longer, we thought it good to remain at Athens alone:"
+        "text": "For which cause, forbearing no longer, we thought it good to remain at Athens alone:",
+        "paragraph_start": true
       },
       "2": {
         "text": "And we sent Timothy, our brother, and the minister of God in the gospel of Christ, to confirm you and exhort you concerning your faith:"
@@ -129,7 +134,8 @@
         "text": "For this cause also, I, forbearing no longer, sent to know your faith: lest perhaps he that tempteth should have tempted you, and our labour should be made vain."
       },
       "6": {
-        "text": "But now when Timothy came to us from you, and related to us your faith and charity, and that you have a good remembrance of us always, desiring to see us as we also to see you;"
+        "text": "But now when Timothy came to us from you, and related to us your faith and charity, and that you have a good remembrance of us always, desiring to see us as we also to see you;",
+        "paragraph_start": true
       },
       "7": {
         "text": "Therefore we were comforted, brethren, in you, in all our necessity and tribulation, by your faith,"
@@ -155,7 +161,8 @@
     },
     "4": {
       "1": {
-        "text": "For the rest therefore, brethren, we pray and beseech you in the Lord Jesus, that as you have received from us, how you ought to walk, and to please God, so also you would walk, that you may abound the more."
+        "text": "For the rest therefore, brethren, we pray and beseech you in the Lord Jesus, that as you have received from us, how you ought to walk, and to please God, so also you would walk, that you may abound the more.",
+        "paragraph_start": true
       },
       "2": {
         "text": "For you know what precepts I have given to you by the Lord Jesus."
@@ -188,7 +195,8 @@
         "text": "And that you use your endeavour to be quiet, and that you do your own business, and work with your own hands, as we commanded you: and that you walk honestly towards them that are without; and that you want nothing of any man’s."
       },
       "12": {
-        "text": "And we will not have you ignorant, brethren, concerning them that are asleep, that you be not sorrowful, even as others who have no hope."
+        "text": "And we will not have you ignorant, brethren, concerning them that are asleep, that you be not sorrowful, even as others who have no hope.",
+        "paragraph_start": true
       },
       "13": {
         "text": "For if we believe that Jesus died, and rose again; even so them who have slept through Jesus, will God bring with him."
@@ -208,7 +216,8 @@
     },
     "5": {
       "1": {
-        "text": "But of the times and moments, brethren, you need not, that we should write to you;"
+        "text": "But of the times and moments, brethren, you need not, that we should write to you;",
+        "paragraph_start": true
       },
       "2": {
         "text": "For yourselves know perfectly, that the day of the Lord shall so come, as a thief in the night."
@@ -241,7 +250,8 @@
         "text": "For which cause comfort one another; and edify one another, as you also do."
       },
       "12": {
-        "text": "And we beseech you, brethren, to know them who labour among you, and are over you in the Lord, and admonish you:"
+        "text": "And we beseech you, brethren, to know them who labour among you, and are over you in the Lord, and admonish you:",
+        "paragraph_start": true
       },
       "13": {
         "text": "That you esteem them more abundantly in charity, for their work’s sake. Have peace with them."
@@ -265,7 +275,8 @@
         "text": "In all things give thanks; for this is the will of God in Christ Jesus concerning you all."
       },
       "19": {
-        "text": "Extinguish not the spirit."
+        "text": "Extinguish not the spirit.",
+        "paragraph_start": true
       },
       "20": {
         "text": "Despise not prophecies."
@@ -286,7 +297,8 @@
         "text": "Brethren, pray for us."
       },
       "26": {
-        "text": "Salute all the brethren with a holy kiss."
+        "text": "Salute all the brethren with a holy kiss.",
+        "paragraph_start": true
       },
       "27": {
         "text": "I charge you by the Lord, that this epistle be read to all the holy brethren."

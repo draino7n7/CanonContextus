@@ -527,6 +527,83 @@ class VerifyCorpusTests(unittest.TestCase):
         self.assertTrue(any("duplicate canonical node ID" in err for err in errors))
         self.assertTrue(any("douay-rheims:John.99.99" in err and "does not exist" in err for err in errors))
 
+    def test_validates_and_rejects_invalid_douay_rheims_flow_flags(self) -> None:
+        root = self._create_temp_repo()
+        dr_dir = root / "corpus" / "works" / "douay-rheims"
+        dr_dir.mkdir(parents=True)
+
+        catalog_path = root / "corpus" / "catalog.json"
+        catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+        catalog["works"] = [
+            {
+                "work": "douay-rheims",
+                "work_title": "Douay-Rheims Catholic Bible (1899)",
+                "text_status": "public_domain",
+            }
+        ]
+        catalog_path.write_text(json.dumps(catalog, indent=2), encoding="utf-8")
+        (root / "documents" / "references.md").write_text(
+            "# Ledger\n- `douay-rheims`: [eBible](https://ebible.org/find/details.php?id=engDRA)\n",
+            encoding="utf-8",
+        )
+        (dr_dir / "manifest.json").write_text(
+            json.dumps(
+                {
+                    "work": "douay-rheims",
+                    "work_title": "Douay-Rheims Catholic Bible (1899)",
+                    "text_status": "public_domain",
+                    "files": ["OT-21_Psalms.json"],
+                },
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+        (dr_dir / "OT-21_Psalms.json").write_text(
+            json.dumps(
+                {
+                    "work": "douay-rheims",
+                    "work_title": "Douay-Rheims Catholic Bible (1899)",
+                    "osis": "Ps",
+                    "chapters": {
+                        "22": {
+                            "1": {"text": "The Lord ruleth me.", "poetry": True, "stanza_start": True},
+                            "2": {"text": "He hath set me in a place of pasture.", "poetry": True},
+                        }
+                    },
+                },
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+        self.assertEqual(verify_corpus(root), [])
+
+        # Inject un-omitted False, non-boolean int/str, mutually exclusive flags, and orphan stanza_start
+        (dr_dir / "OT-21_Psalms.json").write_text(
+            json.dumps(
+                {
+                    "work": "douay-rheims",
+                    "work_title": "Douay-Rheims Catholic Bible (1899)",
+                    "osis": "Ps",
+                    "chapters": {
+                        "22": {
+                            "1": {"text": "Verse one.", "paragraph_start": False, "poetry": "yes"},
+                            "2": {"text": "Verse two.", "stanza_start": 1},
+                            "3": {"text": "Verse three.", "paragraph_start": True, "poetry": True},
+                            "4": {"text": "Verse four.", "stanza_start": True},
+                        }
+                    },
+                },
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+        errors = verify_corpus(root)
+        self.assertTrue(any("'paragraph_start' must be strictly boolean true" in err for err in errors))
+        self.assertTrue(any("'poetry' must be strictly boolean true" in err for err in errors))
+        self.assertTrue(any("'stanza_start' must be strictly boolean true" in err for err in errors))
+        self.assertTrue(any("cannot simultaneously set 'paragraph_start' and 'poetry'" in err for err in errors))
+        self.assertTrue(any("'stanza_start' requires 'poetry': true" in err for err in errors))
+
 
 if __name__ == "__main__":
     unittest.main()

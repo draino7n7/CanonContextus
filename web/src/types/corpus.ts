@@ -280,6 +280,9 @@ export interface DouayRheimsVerseNode {
   dual_label?: string;
   modern_ref?: ModernVerseRef;
   text: string;
+  paragraph_start?: boolean;
+  poetry?: boolean;
+  stanza_start?: boolean;
   footnotes?: string[];
   citations?: ScriptureCitation[];
   outgoing_count: number;

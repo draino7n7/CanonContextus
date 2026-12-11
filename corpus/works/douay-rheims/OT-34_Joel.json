@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "The word of the Lord that came to Joel the son of Phatuel."
+        "text": "The word of the Lord that came to Joel the son of Phatuel.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Hear this, ye old men, and give ear, all ye inhabitants of the land: did this ever happen in your days, or in the days of your fathers?"
@@ -41,7 +42,8 @@
         "text": "He hath laid my vineyard waste, and hath pilled off the bark of my fig tree: he hath stripped it bare, and cast it away; the branches thereof are made white."
       },
       "8": {
-        "text": "Lament like a virgin girded with sackcloth for the husband of her youth."
+        "text": "Lament like a virgin girded with sackcloth for the husband of her youth.",
+        "paragraph_start": true
       },
       "9": {
         "text": "Sacrifice and libation is cut off from the house of the Lord: the priests, the Lord’s ministers, have mourned:"
@@ -59,7 +61,8 @@
         "text": "Gird yourselves, and lament, O ye priests, howl, ye ministers of the altars: go in, lie in sackcloth, ye ministers of my God: because sacrifice and libation is cut off from the house of your God."
       },
       "14": {
-        "text": "Sanctify ye a fast, call an assembly; gather together the ancients, all the inhabitants of the land into the house of your God: and cry ye to the Lord:"
+        "text": "Sanctify ye a fast, call an assembly; gather together the ancients, all the inhabitants of the land into the house of your God: and cry ye to the Lord:",
+        "paragraph_start": true
       },
       "15": {
         "text": "Ah, ah, ah, for the day: because the day of the Lord is at hand, and it shall come like destruction from the mighty."
@@ -83,6 +86,7 @@
     "2": {
       "1": {
         "text": "Blow ye the trumpet in Sion, sound an alarm in my holy mountain, let all the inhabitants of the land tremble: because the day of the Lord cometh, because it is nigh at hand,",
+        "paragraph_start": true,
         "footnotes": [
           "The day of the Lord.... That is, the time when he will execute justice upon sinners."
         ]
@@ -121,7 +125,8 @@
         "text": "And the Lord hath uttered his voice before the face of his army: for his armies are exceeding great, for they are strong and execute his word: for the day of the Lord is great and very terrible: and who can stand it?"
       },
       "12": {
-        "text": "Now therefore saith the Lord: Be converted to me with all your heart, in fasting, and in weeping, and in mourning."
+        "text": "Now therefore saith the Lord: Be converted to me with all your heart, in fasting, and in weeping, and in mourning.",
+        "paragraph_start": true
       },
       "13": {
         "text": "And rend your hearts, and not your garments, and turn to the Lord your God: for he is gracious and merciful, patient and rich in mercy, and ready to repent of the evil."
@@ -130,7 +135,8 @@
         "text": "Who knoweth but he will return, and forgive, and leave a blessing behind him, sacrifice and libation to the Lord your God?"
       },
       "15": {
-        "text": "Blow the trumpet in Sion, sanctify a fast, call a solemn assembly,"
+        "text": "Blow the trumpet in Sion, sanctify a fast, call a solemn assembly,",
+        "paragraph_start": true
       },
       "16": {
         "text": "Gather together the people, sanctify the church, assemble the ancients, gather together the little ones, and them that suck at the breasts: let the bridegroom go forth from his bed, and the bride out of her bride chamber."
@@ -139,7 +145,8 @@
         "text": "Between the porch and the altar the priests the Lord’s ministers shall weep, and shall say: Spare, O Lord, spare thy people: and give not thy inheritance to reproach, that the heathen should rule over them. Why should they say among the nations: Where is their God?"
       },
       "18": {
-        "text": "The Lord hath been zealous for his land, and hath spared his people."
+        "text": "The Lord hath been zealous for his land, and hath spared his people.",
+        "paragraph_start": true
       },
       "19": {
         "text": "And the Lord answered and said to his people: Behold I will send you corn, and wine, and oil, and you shall be filled with them: and I will no more make you a reproach among the nations."
@@ -151,7 +158,8 @@
         ]
       },
       "21": {
-        "text": "Fear not, O land, be glad and rejoice: for the Lord hath done great things."
+        "text": "Fear not, O land, be glad and rejoice: for the Lord hath done great things.",
+        "paragraph_start": true
       },
       "22": {
         "text": "Fear not, ye beasts of the fields: for the beautiful places of the wilderness are sprung, for the tree hath brought forth its fruit, the fig tree, and the vine have yielded their strength."
@@ -172,7 +180,8 @@
         "text": "And you shall know that I am in the midst of Israel: and I am the Lord your God, and there is none besides: and my people shall not be confounded for ever."
       },
       "28": {
-        "text": "And it shall come to pass after this, that I will pour out my spirit upon all flesh: and your sons and your daughters shall prophesy: your old men shall dream dreams, and your young men shall see visions."
+        "text": "And it shall come to pass after this, that I will pour out my spirit upon all flesh: and your sons and your daughters shall prophesy: your old men shall dream dreams, and your young men shall see visions.",
+        "paragraph_start": true
       },
       "29": {
         "text": "Moreover upon my servants and handmaids in those days I will pour forth my spirit."
@@ -189,7 +198,8 @@
     },
     "3": {
       "1": {
-        "text": "For behold in those days, and in that time when I shall bring back the captivity of Juda and Jerusalem:"
+        "text": "For behold in those days, and in that time when I shall bring back the captivity of Juda and Jerusalem:",
+        "paragraph_start": true
       },
       "2": {
         "text": "I will gather together all nations, and will bring them down into the valley of Josaphat: and I will plead with them there for my people, and for my inheritance Israel, whom they have scattered among the nations, and have parted my land."
@@ -213,7 +223,8 @@
         "text": "And I will sell your sons, and your daughters by the hands of the children of Juda, and they shall sell them to the Sabeans, a nation far off, for the Lord hath spoken it."
       },
       "9": {
-        "text": "Proclaim ye this among the nations: prepare war, rouse up the strong: let them come, let all the men of war come up."
+        "text": "Proclaim ye this among the nations: prepare war, rouse up the strong: let them come, let all the men of war come up.",
+        "paragraph_start": true
       },
       "10": {
         "text": "Cut your ploughshares into swords, and your spades into spears. Let the weak say: I am strong."
@@ -241,6 +252,7 @@
       },
       "18": {
         "text": "And it shall come to pass in that day, that the mountains shall drop down sweetness, and the hills shall flow with milk: and waters shall flow through all the rivers of Juda: and a fountain shall come forth of the house of the Lord, and shall water the torrent of thorns.",
+        "paragraph_start": true,
         "footnotes": [
           "A fountain shall come forth of the house of the Lord, etc.... Viz., the fountain of grace in the church militant, and of glory in the church triumphant: which shall water the torrent or valley of thorns, that is, the souls that before, like barren ground brought forth nothing but thorns; or that were afflicted with the thorns of crosses and tribulations."
         ]

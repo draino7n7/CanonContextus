@@ -429,6 +429,9 @@ def _compile_chapter_work(
                     node_out["modern_ref"] = modern_ref
 
                 node_out["text"] = text_val
+                for flow_flag in ("paragraph_start", "poetry", "stanza_start"):
+                    if v_obj.get(flow_flag) is True:
+                        node_out[flow_flag] = True
                 if "footnotes" in v_obj:
                     node_out["footnotes"] = v_obj["footnotes"]
                 if "citations" in v_obj:

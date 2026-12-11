@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "Paul, an apostle, not of men, neither by man, but by Jesus Christ, and God the Father, who raised him from the dead,"
+        "text": "Paul, an apostle, not of men, neither by man, but by Jesus Christ, and God the Father, who raised him from the dead,",
+        "paragraph_start": true
       },
       "2": {
         "text": "And all the brethren who are with me, to the churches of Galatia."
@@ -32,7 +33,8 @@
         "text": "To whom is glory for ever and ever. Amen."
       },
       "6": {
-        "text": "I wonder that you are so soon removed from him that called you into the grace of Christ, unto another gospel."
+        "text": "I wonder that you are so soon removed from him that called you into the grace of Christ, unto another gospel.",
+        "paragraph_start": true
       },
       "7": {
         "text": "Which is not another, only there are some that trouble you, and would pervert the gospel of Christ."
@@ -44,7 +46,8 @@
         "text": "As we said before, so now I say again: If any one preach to you a gospel, besides that which you have received, let him be anathema."
       },
       "10": {
-        "text": "For do I now persuade men, or God? Or do I seek to please men? If I yet pleased men, I should not be the servant of Christ."
+        "text": "For do I now persuade men, or God? Or do I seek to please men? If I yet pleased men, I should not be the servant of Christ.",
+        "paragraph_start": true
       },
       "11": {
         "text": "For I give you to understand, brethren, that the gospel which was preached by me is not according to man."
@@ -59,7 +62,8 @@
         "text": "And I made progress in the Jews’ religion above many of my equals in my own nation, being more abundantly zealous for the traditions of my fathers."
       },
       "15": {
-        "text": "But when it pleased him, who separated me from my mother’s womb, and called me by his grace,"
+        "text": "But when it pleased him, who separated me from my mother’s womb, and called me by his grace,",
+        "paragraph_start": true
       },
       "16": {
         "text": "To reveal his Son in me, that I might preach him among the Gentiles, immediately I condescended not to flesh and blood."
@@ -91,7 +95,8 @@
     },
     "2": {
       "1": {
-        "text": "Then, after fourteen years, I went up again to Jerusalem with Barnabas, taking Titus also with me."
+        "text": "Then, after fourteen years, I went up again to Jerusalem with Barnabas, taking Titus also with me.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And I went up according to revelation; and communicated to them the gospel, which I preach among the Gentiles, but apart to them who seemed to be some thing: lest perhaps I should run, or had run in vain."
@@ -132,7 +137,8 @@
         "text": "(For he who wrought in Peter to the apostleship of the circumcision, wrought in me also among the Gentiles.)"
       },
       "9": {
-        "text": "And when they had known the grace that was given to me, James and Cephas and John, who seemed to be pillars, gave to me and Barnabas the right hands of fellowship: that we should go unto the Gentiles, and they unto the circumcision:"
+        "text": "And when they had known the grace that was given to me, James and Cephas and John, who seemed to be pillars, gave to me and Barnabas the right hands of fellowship: that we should go unto the Gentiles, and they unto the circumcision:",
+        "paragraph_start": true
       },
       "10": {
         "text": "Only that we should be mindful of the poor: which same thing also I was careful to do."
@@ -150,7 +156,8 @@
         "text": "And to his dissimulation the rest of the Jews consented, so that Barnabas also was led by them into that dissimulation."
       },
       "14": {
-        "text": "But when I saw that they walked not uprightly unto the truth of the gospel, I said to Cephas before them all: If thou, being a Jew, livest after the manner of the Gentiles, and not as the Jews do, how dost thou compel the Gentiles to live as do the Jews?"
+        "text": "But when I saw that they walked not uprightly unto the truth of the gospel, I said to Cephas before them all: If thou, being a Jew, livest after the manner of the Gentiles, and not as the Jews do, how dost thou compel the Gentiles to live as do the Jews?",
+        "paragraph_start": true
       },
       "15": {
         "text": "We by nature are Jews, and not of the Gentiles sinners."
@@ -176,7 +183,8 @@
     },
     "3": {
       "1": {
-        "text": "O senseless Galatians, who hath bewitched you that you should not obey the truth, before whose eyes Jesus Christ hath been set forth, crucified among you?"
+        "text": "O senseless Galatians, who hath bewitched you that you should not obey the truth, before whose eyes Jesus Christ hath been set forth, crucified among you?",
+        "paragraph_start": true
       },
       "2": {
         "text": "This only would I learn of you: Did you receive the Spirit by the works of the law, or by the hearing of faith?"
@@ -194,7 +202,8 @@
         "text": "As it is written: Abraham believed God, and it was reputed to him unto justice."
       },
       "7": {
-        "text": "Know ye therefore, that they who are of faith, the same are the children of Abraham."
+        "text": "Know ye therefore, that they who are of faith, the same are the children of Abraham.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And the scripture, foreseeing, that God justifieth the Gentiles by faith, told unto Abraham before: In thee shall all nations be blessed."
@@ -224,7 +233,8 @@
         "text": "To Abraham were the promises made and to his seed. He saith not, And to his seeds, as of many: but as of one, And to thy seed, which is Christ."
       },
       "17": {
-        "text": "Now this I say, that the testament which was confirmed by God, the law which was made after four hundred and thirty years, doth not disannul, to make the promise of no effect."
+        "text": "Now this I say, that the testament which was confirmed by God, the law which was made after four hundred and thirty years, doth not disannul, to make the promise of no effect.",
+        "paragraph_start": true
       },
       "18": {
         "text": "For if the inheritance be of the law, it is no more of promise. But God gave it to Abraham by promise."
@@ -248,7 +258,8 @@
         ]
       },
       "23": {
-        "text": "But before the faith came, we were kept under the law shut up, unto that faith which was to be revealed."
+        "text": "But before the faith came, we were kept under the law shut up, unto that faith which was to be revealed.",
+        "paragraph_start": true
       },
       "24": {
         "text": "Wherefore the law was our pedagogue in Christ, that we might be justified by faith.",
@@ -277,7 +288,8 @@
     },
     "4": {
       "1": {
-        "text": "Now I say, as long as the heir is a child, he differeth nothing from a servant, though he be lord of all;"
+        "text": "Now I say, as long as the heir is a child, he differeth nothing from a servant, though he be lord of all;",
+        "paragraph_start": true
       },
       "2": {
         "text": "But is under tutors and governors until the time appointed by the father:"
@@ -301,7 +313,8 @@
         "text": "Therefore now he is not a servant, but a son. And if a son, an heir also through God."
       },
       "8": {
-        "text": "But then indeed, not knowing God, you served them, who, by nature, are not gods."
+        "text": "But then indeed, not knowing God, you served them, who, by nature, are not gods.",
+        "paragraph_start": true
       },
       "9": {
         "text": "But now, after that you have known God, or rather are known by God: how turn you again to the weak and needy elements, which you desire to serve again?"
@@ -316,7 +329,8 @@
         "text": "I am afraid of you, lest perhaps I have laboured in vain among you."
       },
       "12": {
-        "text": "Be ye as I, because I also am as you: brethren, I beseech you: you have not injured me at all."
+        "text": "Be ye as I, because I also am as you: brethren, I beseech you: you have not injured me at all.",
+        "paragraph_start": true
       },
       "13": {
         "text": "And you know, how through infirmity of the flesh, I preached the gospel to you heretofore: and your temptation in my flesh,"
@@ -343,7 +357,8 @@
         "text": "And I would willingly be present with you now, and change my voice: because I am ashamed for you."
       },
       "21": {
-        "text": "Tell me, you that desire to be under the law, have you not read the law?"
+        "text": "Tell me, you that desire to be under the law, have you not read the law?",
+        "paragraph_start": true
       },
       "22": {
         "text": "For it is written that Abraham had two sons: the one by a bondwoman, and the other by a free woman."
@@ -378,10 +393,12 @@
     },
     "5": {
       "1": {
-        "text": "Stand fast, and be not held again under the yoke of bondage."
+        "text": "Stand fast, and be not held again under the yoke of bondage.",
+        "paragraph_start": true
       },
       "2": {
-        "text": "Behold, I Paul tell you, that if you be circumcised, Christ shall profit you nothing."
+        "text": "Behold, I Paul tell you, that if you be circumcised, Christ shall profit you nothing.",
+        "paragraph_start": true
       },
       "3": {
         "text": "And I testify again to every man circumcising himself, that he is a debtor to the whole law."
@@ -402,7 +419,8 @@
         "text": "This persuasion is not from him that calleth you."
       },
       "9": {
-        "text": "A little leaven corrupteth the whole lump."
+        "text": "A little leaven corrupteth the whole lump.",
+        "paragraph_start": true
       },
       "10": {
         "text": "I have confidence in you in the Lord: that you will not be of another mind: but he that troubleth you, shall bear the judgment, whosoever he be."
@@ -432,7 +450,8 @@
         "text": "But if you are led by the spirit, you are not under the law."
       },
       "19": {
-        "text": "Now the works of the flesh are manifest, which are fornication, uncleanness, immodesty, luxury,"
+        "text": "Now the works of the flesh are manifest, which are fornication, uncleanness, immodesty, luxury,",
+        "paragraph_start": true
       },
       "20": {
         "text": "Idolatry, witchcrafts, enmities, contentions, emulations, wraths, quarrels, dissensions, sects,"
@@ -458,7 +477,8 @@
     },
     "6": {
       "1": {
-        "text": "Brethren, and if a man be overtaken in any fault, you, who are spiritual, instruct such a one in the spirit of meekness, considering thyself, lest thou also be tempted."
+        "text": "Brethren, and if a man be overtaken in any fault, you, who are spiritual, instruct such a one in the spirit of meekness, considering thyself, lest thou also be tempted.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Bear ye one another’s burdens; and so you shall fulfill the law of Christ."
@@ -476,7 +496,8 @@
         "text": "And let him that is instructed in the word, communicate to him that instructeth him, in all good things."
       },
       "7": {
-        "text": "Be not deceived, God is not mocked."
+        "text": "Be not deceived, God is not mocked.",
+        "paragraph_start": true
       },
       "8": {
         "text": "For what things a man shall sow, those also shall he reap. For he that soweth in his flesh, of the flesh also shall reap corruption. But he that soweth in the spirit, of the spirit shall reap life everlasting."

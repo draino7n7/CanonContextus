@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "After the death of Josue the children of Israel consulted the Lord, saying: Who shall go up before us against the Chanaanite, and shall be the leader of the war?"
+        "text": "After the death of Josue the children of Israel consulted the Lord, saying: Who shall go up before us against the Chanaanite, and shall be the leader of the war?",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the Lord said: Juda shall go up: behold I have delivered the land into his hands."
@@ -58,7 +59,8 @@
         ]
       },
       "9": {
-        "text": "And afterwards they went down and fought against the Chanaanite, who dwelt in the mountains, and in the south, and in the plains."
+        "text": "And afterwards they went down and fought against the Chanaanite, who dwelt in the mountains, and in the south, and in the plains.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And Juda going forward against the Chanaanite, that dwelt in Hebron (the name whereof was in former times Cariath-Arbe) slew Sesai, and Ahiman, and Tholmai:",
@@ -100,6 +102,7 @@
       },
       "16": {
         "text": "And the children of the Cinite, the kinsman of Moses, went up from the city of palms, with the children of Juda into the wilderness of his lot, which is at the south side of Arad, and they dwelt with him.",
+        "paragraph_start": true,
         "footnotes": [
           "The Cinite.... Jethro the father in law of Moses was called Cinoeus, or the Cinite; and his children who came along with the children of Israel settled themselves among them in the land of Chanaan, embracing their worship and religion. From these the Rechabites sprung, of whom see Jer. 35.—Ibid. The city of palms.... Jericho, so called from the abundance of palm trees."
         ],
@@ -149,10 +152,12 @@
         "text": "And they gave Hebron to Caleb, as Moses had said, who destroyed out of it the three sons of Enac."
       },
       "21": {
-        "text": "But the sons of Benjamin did not destroy the Jebusites that inhabited Jerusalem: and the Jebusite hath dwelt with the sons of Benjamin in Jerusalem until this present day."
+        "text": "But the sons of Benjamin did not destroy the Jebusites that inhabited Jerusalem: and the Jebusite hath dwelt with the sons of Benjamin in Jerusalem until this present day.",
+        "paragraph_start": true
       },
       "22": {
-        "text": "The house of Joseph also went up against Bethel, and the Lord was with them."
+        "text": "The house of Joseph also went up against Bethel, and the Lord was with them.",
+        "paragraph_start": true
       },
       "23": {
         "text": "For when they were besieging the city, which before was called Luza,"
@@ -167,25 +172,30 @@
         "text": "Who being sent away, went into the land of Hethim, and built there a city, and called it Luza: which is so called until this day."
       },
       "27": {
-        "text": "Manasses also did not destroy Bethsan, and Thanac with their villages, nor the inhabitants of Dor, and Jeblaam, and Mageddo with their villages. And the Chanaanite began to dwell with them."
+        "text": "Manasses also did not destroy Bethsan, and Thanac with their villages, nor the inhabitants of Dor, and Jeblaam, and Mageddo with their villages. And the Chanaanite began to dwell with them.",
+        "paragraph_start": true
       },
       "28": {
         "text": "But after Israel was grown strong he made them tributaries, and would not destroy them."
       },
       "29": {
-        "text": "Ephraim also did not slay the Chanaanite that dwelt in Gazer, but dwelt with him."
+        "text": "Ephraim also did not slay the Chanaanite that dwelt in Gazer, but dwelt with him.",
+        "paragraph_start": true
       },
       "30": {
-        "text": "Zabulon destroyed not the inhabitants of Cetron, and Naalol: but the Chanaanite dwelt among them, and became their tributaries."
+        "text": "Zabulon destroyed not the inhabitants of Cetron, and Naalol: but the Chanaanite dwelt among them, and became their tributaries.",
+        "paragraph_start": true
       },
       "31": {
-        "text": "Aser also destroyed not the inhabitants of Accho, and of Sidon, of Ahalab, and of Achazib, and of Helba, and of Aphec, and of Rohob:"
+        "text": "Aser also destroyed not the inhabitants of Accho, and of Sidon, of Ahalab, and of Achazib, and of Helba, and of Aphec, and of Rohob:",
+        "paragraph_start": true
       },
       "32": {
         "text": "And he dwelt in the midst of the Chanaanites the inhabitants of that land, and did not slay them."
       },
       "33": {
-        "text": "Nephtali also destroyed not the inhabitants of Bethsames, and of Bethanath: and he dwelt in the midst of the Chanaanites the inhabitants of the land, and the Bethsamites and Bethanites were tributaries to him."
+        "text": "Nephtali also destroyed not the inhabitants of Bethsames, and of Bethanath: and he dwelt in the midst of the Chanaanites the inhabitants of the land, and the Bethsamites and Bethanites were tributaries to him.",
+        "paragraph_start": true
       },
       "34": {
         "text": "And the Amorrhite straitened the children of Dan in the mountain, and gave them not place to go down to the plain:"
@@ -203,6 +213,7 @@
     "2": {
       "1": {
         "text": "And an angel of the Lord went up from Galgal to the place of weepers, and said: I made you go out of Egypt, and have brought you into the land for which I swore to your fathers: and I promised that I would not make void my covenant with you for ever:",
+        "paragraph_start": true,
         "footnotes": [
           "An angel.... Taking the shape of a man."
         ]
@@ -221,6 +232,7 @@
       },
       "6": {
         "text": "And Josue sent away the people, and the children of Israel went every one to his own possession to hold it:",
+        "paragraph_start": true,
         "footnotes": [
           "And Josue, etc.... This is here inserted out of Jos. 24, by way of recapitulation of what had happened before, and by way of an introduction to that which follows."
         ],
@@ -252,7 +264,8 @@
         "text": "And all that generation was gathered to their fathers: and there arose others that knew not the Lord, and the works which he had done for Israel."
       },
       "11": {
-        "text": "And the children of Israel did evil in the sight of the Lord, and they served Baalim."
+        "text": "And the children of Israel did evil in the sight of the Lord, and they served Baalim.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And they left the Lord the God of their fathers, who had brought them out of the land of Egypt: and they followed strange gods, and the gods of the people that dwelt round about them, and they adored them: and they provoked the Lord to anger.",
@@ -264,13 +277,15 @@
         "text": "Forsaking him, and serving Baal and Astaroth."
       },
       "14": {
-        "text": "And the Lord being angry against Israel, delivered them into the hands of plunderers: who took them and sold them to their enemies, that dwelt round about: neither could they stand against their enemies:"
+        "text": "And the Lord being angry against Israel, delivered them into the hands of plunderers: who took them and sold them to their enemies, that dwelt round about: neither could they stand against their enemies:",
+        "paragraph_start": true
       },
       "15": {
         "text": "But whithersoever they meant to go, the hand of the Lord was upon them, as he had said, and as he had sworn to them: and they were greatly distressed."
       },
       "16": {
-        "text": "And the Lord raised up judges, to deliver them from the hands of those that oppressed them: but they would not hearken to them,"
+        "text": "And the Lord raised up judges, to deliver them from the hands of those that oppressed them: but they would not hearken to them,",
+        "paragraph_start": true
       },
       "17": {
         "text": "Committing fornication with strange gods, and adoring them. They quickly forsook the way, in which their fathers had walked: and hearing the commandments of the Lord, they did all things contrary."
@@ -282,7 +297,8 @@
         "text": "But after the judge was dead, they returned, and did much worse things than their fathers had done, following strange gods, serving them and adoring them. They left not their own inventions, and the stubborn way, by which they were accustomed to walk."
       },
       "20": {
-        "text": "And the wrath of the Lord was kindled against Israel, and he said: Behold this nation hath made void my covenant, which I had made with their fathers, and hath despised to hearken to my voice:"
+        "text": "And the wrath of the Lord was kindled against Israel, and he said: Behold this nation hath made void my covenant, which I had made with their fathers, and hath despised to hearken to my voice:",
+        "paragraph_start": true
       },
       "21": {
         "text": "I also will not destroy the nations which Josue left, when he died:"
@@ -296,7 +312,8 @@
     },
     "3": {
       "1": {
-        "text": "These are the nations which the Lord left, that by them he might instruct Israel, and all that had not known the wars of the Chanaanites:"
+        "text": "These are the nations which the Lord left, that by them he might instruct Israel, and all that had not known the wars of the Chanaanites:",
+        "paragraph_start": true
       },
       "2": {
         "text": "That afterwards their children might learn to fight with their enemies, and to be trained up to war:"
@@ -308,7 +325,8 @@
         "text": "And he left them, that he might try Israel by them, whether they would hear the commandments of the Lord, which he had commanded their fathers by the hand of Moses, or not."
       },
       "5": {
-        "text": "So the children of Israel dwelt in the midst of the Chanaanite, and the Hethite, and the Amorrhite, and the Pherezite, and the Hevite, and the Jebusite:"
+        "text": "So the children of Israel dwelt in the midst of the Chanaanite, and the Hethite, and the Amorrhite, and the Pherezite, and the Hevite, and the Jebusite:",
+        "paragraph_start": true
       },
       "6": {
         "text": "And they took their daughters to wives, and they gave their own daughters to their sons, and they served their gods."
@@ -318,6 +336,7 @@
       },
       "8": {
         "text": "And the Lord being angry with Israel, delivered them into the hands of Chusan Rasathaim king of Mesopotamia, and they served him eight years.",
+        "paragraph_start": true,
         "footnotes": [
           "Mesopotamia.... In Hebrew Aramnaharim. Syria of the two rivers: so called because it lies between the Euphrates and the Tigris. It is absolutely called Syria, ver. 10."
         ],
@@ -346,7 +365,8 @@
         "text": "And the land rested forty years, and Othoniel the son of Cenez died."
       },
       "12": {
-        "text": "And the children of Israel did evil again in the sight of the Lord: who strengthened against them Eglon king of Moab: because they did evil in his sight."
+        "text": "And the children of Israel did evil again in the sight of the Lord: who strengthened against them Eglon king of Moab: because they did evil in his sight.",
+        "paragraph_start": true
       },
       "13": {
         "text": "And he joined to him the children of Ammon, and Amalec: and he went and overthrew Israel, and possessed the city of palm trees."
@@ -367,7 +387,8 @@
         "text": "And when he had presented the gifts unto him, he followed his companions that came along with him."
       },
       "19": {
-        "text": "Then returning from Galgal, where the idols were, be said to the king: I have a secret message to thee, O king. And he commanded silence: and all being gone out that were about him,"
+        "text": "Then returning from Galgal, where the idols were, be said to the king: I have a secret message to thee, O king. And he commanded silence: and all being gone out that were about him,",
+        "paragraph_start": true
       },
       "20": {
         "text": "Aod went in to him: now he was sitting in a summer parlour alone, and he said: I have a word from God to thee. And he forthwith rose up from his throne,",
@@ -406,12 +427,14 @@
         "text": "And Moab was humbled that day under the hand of Israel: and the land rested eighty years."
       },
       "31": {
-        "text": "After him was Samgar the son of Anath, who slew of the Philistines six hundred men with a ploughshare: and he also defended Israel."
+        "text": "After him was Samgar the son of Anath, who slew of the Philistines six hundred men with a ploughshare: and he also defended Israel.",
+        "paragraph_start": true
       }
     },
     "4": {
       "1": {
-        "text": "And the children of Israel again did evil in the sight of the Lord after the death of Aod,"
+        "text": "And the children of Israel again did evil in the sight of the Lord after the death of Aod,",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the Lord delivered them up into the hands of Jaban king of Chanaan, who reigned in Asor: and he had a general of his army named Sisara, and he dwelt in Haroseth of the Gentiles."
@@ -420,7 +443,8 @@
         "text": "And the children of Israel cried to the Lord: for he had nine hundred chariots set with scythes, and for twenty years had grievously oppressed them."
       },
       "4": {
-        "text": "And there was at that time Debbora a prophetess the wife of Lapidoth, who judged the people,"
+        "text": "And there was at that time Debbora a prophetess the wife of Lapidoth, who judged the people,",
+        "paragraph_start": true
       },
       "5": {
         "text": "And she sat under a palm tree, which was called by her name, between Rama and Bethel in mount Ephraim: and the children of Israel came up to her for all judgment."
@@ -438,7 +462,8 @@
         "text": "She said to him: I will go indeed with thee, but at this time the victory shall not be attributed to thee, because Sisara shall be delivered into the hand of a woman. Debbora therefore arose, and went with Barac to Cedes."
       },
       "10": {
-        "text": "And he called unto him Zabulon and Nepbtali, and went up with ten thousand fighting men, having Debbora in his company."
+        "text": "And he called unto him Zabulon and Nepbtali, and went up with ten thousand fighting men, having Debbora in his company.",
+        "paragraph_start": true
       },
       "11": {
         "text": "Now Haber the Cinite had some time before departed from the rest of the Cinites his brethren the sons of Hobab, the kinsman of Moses: and had pitched his tents unto the valley which is called Sellnim, and was near Cedes."
@@ -459,10 +484,12 @@
         "text": "And Barac pursued after the fleeing chariots and the army unto Haroseth of the Gentiles, and all the multitude of the enemies was utterly destroyed."
       },
       "17": {
-        "text": "But Sisara fleeing came to the tent of Jahel the wife of Haber the Cinite, for there was peace between Jabin the king of Asor, and the house of Haber the Cinite."
+        "text": "But Sisara fleeing came to the tent of Jahel the wife of Haber the Cinite, for there was peace between Jabin the king of Asor, and the house of Haber the Cinite.",
+        "paragraph_start": true
       },
       "18": {
-        "text": "And Jahel went forth to meet Sisara, and said to him: Come in to me, my lord, come in, fear not. He went in to her tent, and being covered by her with a cloak,"
+        "text": "And Jahel went forth to meet Sisara, and said to him: Come in to me, my lord, come in, fear not. He went in to her tent, and being covered by her with a cloak,",
+        "paragraph_start": true
       },
       "19": {
         "text": "Said to her: Give me, I beseech thee, a little water, for I am very thirsty. She opened a bottle of milk, and gave him to drink, and covered him."
@@ -485,7 +512,8 @@
     },
     "5": {
       "1": {
-        "text": "In that day Debbora and Barac son of Abinoem sung, and said:"
+        "text": "In that day Debbora and Barac son of Abinoem sung, and said:",
+        "paragraph_start": true
       },
       "2": {
         "text": "O you of Israel, that have willingly offered your lives to danger, bless the Lord."
@@ -501,6 +529,7 @@
       },
       "6": {
         "text": "In the days of Samgar the son of Anath, in the days of Jahel the paths rested: and they that went by them, walked through by-ways.",
+        "paragraph_start": true,
         "footnotes": [
           "The paths rested.... The ways to the sanctuary of God were unfrequented: and men walked in the by-ways of error and sin."
         ]
@@ -521,7 +550,8 @@
         "text": "Where the chariots were dashed together, and the army of the enemies was choked, there let the justices of the Lord be rehearsed, and his clemency towards the brave men of Israel: then the people of the Lord went down to the gates, and obtained the sovereignty."
       },
       "12": {
-        "text": "Arise, arise, O Debbora, arise, arise, and utter a canticle. Arise, Barac, and take hold of thy captives, O son of Abinoem."
+        "text": "Arise, arise, O Debbora, arise, arise, and utter a canticle. Arise, Barac, and take hold of thy captives, O son of Abinoem.",
+        "paragraph_start": true
       },
       "13": {
         "text": "The remnants of the people are saved, the Lord hath fought among the valiant ones."
@@ -592,7 +622,8 @@
         ]
       },
       "24": {
-        "text": "Blessed among women be Jahel the wife of Haber the Cinite, and blessed be she in her tent."
+        "text": "Blessed among women be Jahel the wife of Haber the Cinite, and blessed be she in her tent.",
+        "paragraph_start": true
       },
       "25": {
         "text": "He asked her water and she gave him milk, and offered him butter in a dish fit for princes."
@@ -621,7 +652,8 @@
     },
     "6": {
       "1": {
-        "text": "And the children of Israel again did evil in the sight of the Lord: and he delivered them into the hand of Madian seven years."
+        "text": "And the children of Israel again did evil in the sight of the Lord: and he delivered them into the hand of Madian seven years.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And they were grievously oppressed by them. And they made themselves dens and eaves in the mountains, and strong holds to resist."
@@ -639,7 +671,8 @@
         "text": "And Israel was humbled exceedingly in the sight of Madian."
       },
       "7": {
-        "text": "And he cried to the Lord desiring help against the Madianites."
+        "text": "And he cried to the Lord desiring help against the Madianites.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And he sent unto them a prophet, and he spoke: Thus saith the Lord the God of Israel: I made you to come up out of Egypt, and brought you out of the house of bondage,"
@@ -651,7 +684,8 @@
         "text": "And I said: I am the Lord your God, fear not the gods of the Amorrhites, in whose land you dwell. And you would not hear my voice."
       },
       "11": {
-        "text": "And an angel of the Lord came, and sat under an oak, that was in Ephra, and belonged to Joas the father of the family of Ezri. And when Gedeon his son was threshing and cleansing wheat by the winepress, to flee from Madian,"
+        "text": "And an angel of the Lord came, and sat under an oak, that was in Ephra, and belonged to Joas the father of the family of Ezri. And when Gedeon his son was threshing and cleansing wheat by the winepress, to flee from Madian,",
+        "paragraph_start": true
       },
       "12": {
         "text": "The angel of the Lord appeared to him, and said: The Lord is with thee, O most valiant of men."
@@ -678,7 +712,8 @@
         "text": "And depart not hence, till I return to thee, and bring a sacrifice, and offer it to thee. And he answered: I will wait thy coming."
       },
       "19": {
-        "text": "So Gedeon went in, and boiled a kid, and made unleavened loaves of a measure of flour: and putting the flesh in a basket, and the broth of the flesh into a pot, he carried all under the oak, and presented to him."
+        "text": "So Gedeon went in, and boiled a kid, and made unleavened loaves of a measure of flour: and putting the flesh in a basket, and the broth of the flesh into a pot, he carried all under the oak, and presented to him.",
+        "paragraph_start": true
       },
       "20": {
         "text": "And the angel of the Lord said to him: Take the flesh and the unleavened loaves, and lay them upon that rock, and pour out the broth thereon. And when he had done so,"
@@ -687,7 +722,8 @@
         "text": "The angel of the Lord put forth the tip of the rod, which he held in his hand, and touched the flesh and the unleavened loaves: and there arose a fire from the rock, and consumed the flesh and the unleavened loaves: and the angel of the Lord vanished out of his sight."
       },
       "22": {
-        "text": "And Gedeon seeing that it was the angel of the Lord, said: Alas, my Lord God: for I have seen the angel of the Lord face to face."
+        "text": "And Gedeon seeing that it was the angel of the Lord, said: Alas, my Lord God: for I have seen the angel of the Lord face to face.",
+        "paragraph_start": true
       },
       "23": {
         "text": "And the Lord said to him: Peace be with thee: fear not, thou shalt not die."
@@ -699,13 +735,15 @@
         "text": "That night the Lord said to him: Take a bullock of thy father’s, and another bullock of seven years, and thou shalt destroy the altar of Baal, which is thy father’s: and cut down the grove that is about the altar:"
       },
       "26": {
-        "text": "And thou shalt build an altar to the Lord thy God in the top of this rock, whereupon thou didst lay the sacrifice before: and thou shalt take the second bullock, and shalt offer a holocaust upon a pile of the wood, which thou shalt cut down out of the grove."
+        "text": "And thou shalt build an altar to the Lord thy God in the top of this rock, whereupon thou didst lay the sacrifice before: and thou shalt take the second bullock, and shalt offer a holocaust upon a pile of the wood, which thou shalt cut down out of the grove.",
+        "paragraph_start": true
       },
       "27": {
         "text": "Then Gedeon taking ten men of his servants, did as the Lord had commanded him. But fearing his father’s house, and the men of that city, he would not do it by day, but did all by night."
       },
       "28": {
-        "text": "And when the men of that town were risen in the morning, they saw the altar of Baal destroyed, and the grove cut down, and the second bullock laid upon the altar, which then was built."
+        "text": "And when the men of that town were risen in the morning, they saw the altar of Baal destroyed, and the grove cut down, and the second bullock laid upon the altar, which then was built.",
+        "paragraph_start": true
       },
       "29": {
         "text": "And they said one to another: Who hath done this? And when they inquired for the author of the fact, it was said: Gedeon the son of Joas did all this."
@@ -720,7 +758,8 @@
         "text": "From that day Gedeon was called Jerobaal, because Joss had said: Let Baal revenge himself on him that hath cast down his altar."
       },
       "33": {
-        "text": "Now all Madian, and Amalec, and the eastern people were gathered together, and passing over the Jordan, camped in the valley of Jezrael."
+        "text": "Now all Madian, and Amalec, and the eastern people were gathered together, and passing over the Jordan, camped in the valley of Jezrael.",
+        "paragraph_start": true
       },
       "34": {
         "text": "But the spirit of the Lord came upon Gedeon, and be sounded the trumpet and called together the house of Abiezer, to follow him."
@@ -729,7 +768,8 @@
         "text": "And he sent messengers into all Manasses, and they also followed him: and other messengers into Aser and Zabulon and Nephtali, and they came to meet him."
       },
       "36": {
-        "text": "And Gedeon said to God: If thou wilt save Israel by my hand, as thou hast said,"
+        "text": "And Gedeon said to God: If thou wilt save Israel by my hand, as thou hast said,",
+        "paragraph_start": true
       },
       "37": {
         "text": "I will put this fleece of wool on the floor: if there be dew on the fleece only, and it be dry on all the ground beside, I, shall know that by my hand, as thou hast said, thou wilt deliver Israel."
@@ -746,7 +786,8 @@
     },
     "7": {
       "1": {
-        "text": "Then Jerobaal, who is the same as Gedeon, rising up early and all the people with him, came to the fountain that is called Harad. Now the camp of Madian was in the valley on the north side of the high hill."
+        "text": "Then Jerobaal, who is the same as Gedeon, rising up early and all the people with him, came to the fountain that is called Harad. Now the camp of Madian was in the valley on the north side of the high hill.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the Lord said to Gedeon: The people that are with thee are many, and Madian shall not be delivered into their hands: lest Israel should glory against me, and say: I was delivered by my own strength.",
@@ -776,7 +817,8 @@
         "text": "So taking victuals and trumpets according to their number, he ordered all the rest of the multitude to depart to their tents: and he with the three hundred gave himself to the battle. Now the camp of Madian was beneath him in the valley."
       },
       "9": {
-        "text": "The same night the Lord said to him: Arise, and go down into the camp: because I have delivered them into thy hand."
+        "text": "The same night the Lord said to him: Arise, and go down into the camp: because I have delivered them into thy hand.",
+        "paragraph_start": true
       },
       "10": {
         "text": "But if thou be afraid to go alone, let Phara thy servant go down with thee."
@@ -797,10 +839,12 @@
         "text": "He to whom he spoke, answered: This is nothing else but the sword of Gedeon the son of Joas a man of Israel. For the Lord hath delivered Madian, and all their camp into his hand."
       },
       "15": {
-        "text": "And when Gedeon had heard the dream, and the interpretation thereof, he adored: and returned to the camp of Israel, and said: Arise, for the Lord hath delivered the camp of Madian into our hands."
+        "text": "And when Gedeon had heard the dream, and the interpretation thereof, he adored: and returned to the camp of Israel, and said: Arise, for the Lord hath delivered the camp of Madian into our hands.",
+        "paragraph_start": true
       },
       "16": {
-        "text": "And he divided the three hundred men into three parts, and gave them trumpets in their hands, and empty pitchers, and lamps within the pitchers."
+        "text": "And he divided the three hundred men into three parts, and gave them trumpets in their hands, and empty pitchers, and lamps within the pitchers.",
+        "paragraph_start": true
       },
       "17": {
         "text": "And he said to them: What you shall see me do, do you the same: I will go into one part of the camp, and do you as I shall do."
@@ -810,6 +854,7 @@
       },
       "19": {
         "text": "And Gedeon, and the three hundred men that were with him, went into part of the camp, at the beginning of the midnight watch, and the watchmen being alarmed, they began to sound their trumpets, and to clap the pitchers one against another.",
+        "paragraph_start": true,
         "footnotes": [
           "Their trumpets, etc.... In a mystical sense, the preachers of the gospel, in order to spiritual conquests, must not only sound with the trumpet of the word of God, but must also break their earthen pitchers, by the mortification of the flesh and its passions, and carry lamps in their hands by the light of their virtues."
         ]
@@ -827,7 +872,8 @@
         "text": "Fleeing as far as Bethsetta, and the border of Abelmahula in Tebbath. But the men of Israel shouting from Nephtali and Aser, and from all Manasses pursued after Madian."
       },
       "24": {
-        "text": "And Gedeon sent messengers into all mount Ephraim, saying: Come down to meet Madian, and take the waters before them to Bethbera and the Jordan. And all Ephraim shouted, and took the waters before them and the Jordan as far as Bethbera."
+        "text": "And Gedeon sent messengers into all mount Ephraim, saying: Come down to meet Madian, and take the waters before them to Bethbera and the Jordan. And all Ephraim shouted, and took the waters before them and the Jordan as far as Bethbera.",
+        "paragraph_start": true
       },
       "25": {
         "text": "And having taken two men of Madian, Oreb and Zeb: Oreb they slew in the rock of Oreb, and Zeb in the winepress of Zeb. And they pursued Madian, carrying the heads of Oreb and Zeb to Gedeon beyond the waters of the Jordan.",
@@ -838,7 +884,8 @@
     },
     "8": {
       "1": {
-        "text": "And the men of Ephraim said to him: What is this that thou meanest to do, that thou wouldst not call us when thou wentest to fight against Madian? and they chid him sharply and almost offered violence."
+        "text": "And the men of Ephraim said to him: What is this that thou meanest to do, that thou wouldst not call us when thou wentest to fight against Madian? and they chid him sharply and almost offered violence.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he answered them: What could I have done like to that which you have done? Is not one bunch of grapes of Ephraim better than the vintages of Abiezer?",
@@ -850,34 +897,40 @@
         "text": "The Lord hath delivered into your bands the princes of Madian, Oreb and Zeb: what could I have done like to what you have done? And when he had said this, their spirit was appeased, with which they swelled against him."
       },
       "4": {
-        "text": "And when Gedeon was come to the Jordan, he passed over it with the three hundred men, that were with him: who were so weary that they could not pursue after them that fled."
+        "text": "And when Gedeon was come to the Jordan, he passed over it with the three hundred men, that were with him: who were so weary that they could not pursue after them that fled.",
+        "paragraph_start": true
       },
       "5": {
         "text": "And he said to the men of Soccoth: Give, I beseech you, bread to the people that is with me, for they are faint: that we may pursue Zebee, and Salmana the kings of Madian."
       },
       "6": {
-        "text": "The princes of Soccoth answered: Peradventure the palms of the hands of Zebee and Salmana are in thy hand, and therefore thou demandest that we should give bread to thy army."
+        "text": "The princes of Soccoth answered: Peradventure the palms of the hands of Zebee and Salmana are in thy hand, and therefore thou demandest that we should give bread to thy army.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And he said to them: When the Lord therefore shall have delivered Zebee and Salmana into my hands, I will thresh your flesh with the thorns and briers of the desert."
       },
       "8": {
-        "text": "And going up from thence, he came to Phanuel: and he spoke the like things to the men of that place. And they also answered him, as the men of Soccoth had answered."
+        "text": "And going up from thence, he came to Phanuel: and he spoke the like things to the men of that place. And they also answered him, as the men of Soccoth had answered.",
+        "paragraph_start": true
       },
       "9": {
         "text": "He said therefore to them also: When I shall return a conqueror in peace, I will destroy this tower."
       },
       "10": {
-        "text": "But Zebee and Salmana were resting with all their army. For fifteen thousand men were left of all the troops of the eastern people, and one hundred and twenty thousand warriors that drew the sword, were slain."
+        "text": "But Zebee and Salmana were resting with all their army. For fifteen thousand men were left of all the troops of the eastern people, and one hundred and twenty thousand warriors that drew the sword, were slain.",
+        "paragraph_start": true
       },
       "11": {
-        "text": "And Gedeon went up by the way of them that dwelt in tents, on the east of Nobe and Jegbaa, and smote the camp of the enemies, who were secure, and suspected no hurt."
+        "text": "And Gedeon went up by the way of them that dwelt in tents, on the east of Nobe and Jegbaa, and smote the camp of the enemies, who were secure, and suspected no hurt.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And Zebee and Salmana fled, and Gedeon pursued and took them, all their host being put in confusion."
       },
       "13": {
-        "text": "And returning from the battle before the sun rising,"
+        "text": "And returning from the battle before the sun rising,",
+        "paragraph_start": true
       },
       "14": {
         "text": "He took a boy of the men of Soccoth: and he asked him the names of the princes and ancients of Soccoth, and he described unto him seventy-seven men."
@@ -892,7 +945,8 @@
         "text": "And he demolished the tower of Phanuel, and slew the men of the city."
       },
       "18": {
-        "text": "And he said to Zebee and Salmana: What manner of men were they whom you slew in Thabor? They answered: They were like thee, and one of them as the son of a king."
+        "text": "And he said to Zebee and Salmana: What manner of men were they whom you slew in Thabor? They answered: They were like thee, and one of them as the son of a king.",
+        "paragraph_start": true
       },
       "19": {
         "text": "He answered them: They were my brethren, the sons of my mother. As the Lord liveth, if you had saved them, I would not kill you."
@@ -904,13 +958,15 @@
         "text": "And Zebee and Salmana said: Do thou rise, and run upon us: because the strength of a man is according to his age: Gedeon rose up and slew Zebee and Salmana: and he took the ornaments and bosses, with which the necks of the camels of kings are wont to be adorned."
       },
       "22": {
-        "text": "And all the men of Israel said to Gedeon: Rule thou over us and thy son, and thy son’s son: because thou hast delivered us from the hand of Madian."
+        "text": "And all the men of Israel said to Gedeon: Rule thou over us and thy son, and thy son’s son: because thou hast delivered us from the hand of Madian.",
+        "paragraph_start": true
       },
       "23": {
         "text": "And he said to them: I will not rule over you, neither shall my son rule over you, but the Lord shall rule over you."
       },
       "24": {
-        "text": "And he said to them: I desire one request of you: Give me the earlets of your spoils. For the Ismaelites were accustomed to wear golden earlets."
+        "text": "And he said to them: I desire one request of you: Give me the earlets of your spoils. For the Ismaelites were accustomed to wear golden earlets.",
+        "paragraph_start": true
       },
       "25": {
         "text": "They answered: We will give them most willingly. And spreading a mantle on the ground, they cast upon it the earlets of the spoils."
@@ -925,10 +981,12 @@
         ]
       },
       "28": {
-        "text": "But Madian was humbled before the children of Israel, neither could they any more lift up their beads: but the land rested for forty years, while Gedeon presided."
+        "text": "But Madian was humbled before the children of Israel, neither could they any more lift up their beads: but the land rested for forty years, while Gedeon presided.",
+        "paragraph_start": true
       },
       "29": {
-        "text": "So Jerobaal the son of Joas went, and dwelt in his own house."
+        "text": "So Jerobaal the son of Joas went, and dwelt in his own house.",
+        "paragraph_start": true
       },
       "30": {
         "text": "And he had seventy sons, who came out of his thigh, for he had many wives."
@@ -940,7 +998,8 @@
         ]
       },
       "32": {
-        "text": "And Gedeon the son of Joas died in a good old age, and was buried in the sepulchre of his father in Ephra of the family of Ezri."
+        "text": "And Gedeon the son of Joas died in a good old age, and was buried in the sepulchre of his father in Ephra of the family of Ezri.",
+        "paragraph_start": true
       },
       "33": {
         "text": "But after Gedeon was dead, the children of Israel turned again, and committed fornication with Baalim. And they made a covenant with Baal, that he should be their god:"
@@ -954,7 +1013,8 @@
     },
     "9": {
       "1": {
-        "text": "And Abimelech the son of Jerobaal went to Sichem to his mother’s brethren and spoke to them, and to all the kindred of his mother’s father, saying:"
+        "text": "And Abimelech the son of Jerobaal went to Sichem to his mother’s brethren and spoke to them, and to all the kindred of his mother’s father, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Speak to all the men of Sichem: whether is better for you that seventy men all the sons of Jerobaal should rule over you, or that one man should rule over you? And withal consider that I am your bone, and your flesh."
@@ -989,7 +1049,8 @@
         "text": "And all the men of Sichem were gathered together, and all the families of the city of Mello: and they went and made Abimelech king, by the oak that stood in Sichem."
       },
       "7": {
-        "text": "This being told to Joatham, he went and stood on the top of mount Garizim: and lifting up his voice, he cried, and said: Hear me, ye men of Sichem, so may God hear you."
+        "text": "This being told to Joatham, he went and stood on the top of mount Garizim: and lifting up his voice, he cried, and said: Hear me, ye men of Sichem, so may God hear you.",
+        "paragraph_start": true
       },
       "8": {
         "text": "The trees went to anoint a king over them: and they said to the olive tree: Reign thou over us."
@@ -1022,7 +1083,8 @@
         "text": "And it answered them: If indeed you mean to make me king, come ye and rest under my shadow: but if you mean it not, let fire come out from the bramble, and devour the cedars of Libanus."
       },
       "16": {
-        "text": "Now therefore if you have done well, and without sin in appointing Abimelech king over you, and have dealt well with Jerobaal, and with his house, and have made a suitable return for the benefits of him, who fought for you,"
+        "text": "Now therefore if you have done well, and without sin in appointing Abimelech king over you, and have dealt well with Jerobaal, and with his house, and have made a suitable return for the benefits of him, who fought for you,",
+        "paragraph_start": true
       },
       "17": {
         "text": "And exposed his life to dangers, to deliver you from the hands of Madian,"
@@ -1040,7 +1102,8 @@
         "text": "And when he had said thus he fled, and went into Bera: and dwelt there for fear of Abimelech his brother."
       },
       "22": {
-        "text": "So Abimelech reigned over Israel for three years."
+        "text": "So Abimelech reigned over Israel for three years.",
+        "paragraph_start": true
       },
       "23": {
         "text": "And the Lord sent a very evil spirit between Abimelech and the inhabitants of Sichem: who began to detest him,"
@@ -1064,7 +1127,8 @@
         "text": "Would to God that some man would put this people under my hand, that I might remove Abimelech out of the way. And it was said to Abimelech: Gather together the multitude of an army, and come."
       },
       "30": {
-        "text": "For Zebul the ruler of the city, hearing the words of Gaal, the son of Obed, was very angry,"
+        "text": "For Zebul the ruler of the city, hearing the words of Gaal, the son of Obed, was very angry,",
+        "paragraph_start": true
       },
       "31": {
         "text": "And sent messengers privately to Abimelech, saying: Behold Gaal the son of Obed is come into Sichem with his brethren, and endeavoureth to set the city against thee."
@@ -1076,7 +1140,8 @@
         "text": "And betimes in the morning at sun rising set upon the city. And when he shall come out against thee with his people, do to him what thou shalt be able."
       },
       "34": {
-        "text": "Abimelech therefore arose with all his army by night, and laid ambushes near Sichem in four places."
+        "text": "Abimelech therefore arose with all his army by night, and laid ambushes near Sichem in four places.",
+        "paragraph_start": true
       },
       "35": {
         "text": "And Gaal the son of Obed went out, and stood in the entrance of the gate of the city. And Abimelech rose up, and all his army with him from the places of the ambushes."
@@ -1115,7 +1180,8 @@
         ]
       },
       "46": {
-        "text": "And when they who dwelt in the tower of Sichem had heard this, they went into the temple of their god Berith where they had made a covenant with him, and from thence the place had taken its name, and it was exceeding strong."
+        "text": "And when they who dwelt in the tower of Sichem had heard this, they went into the temple of their god Berith where they had made a covenant with him, and from thence the place had taken its name, and it was exceeding strong.",
+        "paragraph_start": true
       },
       "47": {
         "text": "Abimelech also hearing that the men of the tower of Sichem were gathered together,"
@@ -1127,7 +1193,8 @@
         "text": "So they cut down boughs from the trees, every man as fast as he could, and followed their leader. And surrounding the fort they set it on fire: and so it came to pass that with the smoke and with the fire a thousand persons were killed, men and women together, of the inhabitants of the tower of Sichem."
       },
       "50": {
-        "text": "Then Abimelech departing from thence came to the town of Thebes, which he surrounded and besieged with his army."
+        "text": "Then Abimelech departing from thence came to the town of Thebes, which he surrounded and besieged with his army.",
+        "paragraph_start": true
       },
       "51": {
         "text": "And there was in the midst of the city a high tower, to which both the men and the women were fled together, and all the princes of the city, and having shut and strongly barred the gate, they stood upon the battlements of the tower to defend themselves."
@@ -1145,7 +1212,8 @@
         "text": "And when he was dead, all the men of Israel that were with him, returned to their homes."
       },
       "56": {
-        "text": "And God repaid the evil, that Abimelech had done against his father, killing his seventy brethren."
+        "text": "And God repaid the evil, that Abimelech had done against his father, killing his seventy brethren.",
+        "paragraph_start": true
       },
       "57": {
         "text": "The Sichemites also were rewarded for what they had done, and the curse of Joatham the son of Jerobaal came upon them."
@@ -1154,6 +1222,7 @@
     "10": {
       "1": {
         "text": "After Abimelech there arose a ruler in Israel, Thola son of Phua the uncle of Abimelech, a man of Issachar, who dwelt in Samir of mount Ephraim:",
+        "paragraph_start": true,
         "footnotes": [
           "Uncle of Abimelech.... i. e., half brother to Gedeon, as being born of the same mother, but by a different father, and of a different tribe."
         ]
@@ -1162,7 +1231,8 @@
         "text": "And he judged Israel three and twenty years, and he died and was buried in Samir."
       },
       "3": {
-        "text": "To him succeeded Jair the Galaadite, who judged Israel for two and twenty years."
+        "text": "To him succeeded Jair the Galaadite, who judged Israel for two and twenty years.",
+        "paragraph_start": true
       },
       "4": {
         "text": "Having thirty sons that rode on thirty ass colts, and were princes of thirty cities, which from his name were called Havoth Jair, that is, the towns of Jair, until this present day in the land of Galaad.",
@@ -1188,7 +1258,8 @@
         "text": "And Jair died: and was buried in the place which was called Camon."
       },
       "6": {
-        "text": "But the children of Israel, adding new sins to their old ones, did evil in the sight of the Lord, and served idols, Baalim and Astaroth, and the gods of Syria and of Sidon and of Moab and of the children of Ammon and of the Philistines: and they left the Lord, and did not serve him."
+        "text": "But the children of Israel, adding new sins to their old ones, did evil in the sight of the Lord, and served idols, Baalim and Astaroth, and the gods of Syria and of Sidon and of Moab and of the children of Ammon and of the Philistines: and they left the Lord, and did not serve him.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And the Lord being angry with them, delivered them into the hands of the Philistines and of the children of Ammon."
@@ -1200,7 +1271,8 @@
         "text": "Insomuch that the children of Ammon passing over the Jordan, wasted Juda and Benjamin and Ephraim: and Israel was distressed exceedingly."
       },
       "10": {
-        "text": "And they cried to the Lord, and said: We have sinned against thee, because we have forsaken the Lord our God, and have served Baalim."
+        "text": "And they cried to the Lord, and said: We have sinned against thee, because we have forsaken the Lord our God, and have served Baalim.",
+        "paragraph_start": true
       },
       "11": {
         "text": "And the Lord said to them: Did not the Egyptians and the Amorrhites, and the children of Ammon and the Philistines,"
@@ -1215,7 +1287,8 @@
         "text": "Go and call upon the gods which you have chosen: let them deliver you in the time of distress."
       },
       "15": {
-        "text": "And the children of Israel said to the Lord: We have sinned, do thou unto us whatsoever pleaseth thee: only deliver us this time."
+        "text": "And the children of Israel said to the Lord: We have sinned, do thou unto us whatsoever pleaseth thee: only deliver us this time.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And saying these things, they cast away out of their coasts all the idols of strange gods and served the Lord their God: and he was touched with their miseries."
@@ -1229,7 +1302,8 @@
     },
     "11": {
       "1": {
-        "text": "There was at that time Jephte the Galaadite, a most valiant man and a warrior, the son of a woman that was a harlot, and his father was Galaad."
+        "text": "There was at that time Jephte the Galaadite, a most valiant man and a warrior, the son of a woman that was a harlot, and his father was Galaad.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Now Galaad had a wife of whom he had sons: who after they were grown up, thrust out Jephte, saying: Thou canst not inherit in the house of our father, because thou art born of another mother."
@@ -1238,7 +1312,8 @@
         "text": "Then he fled and avoided them and dwelt in the land of Tob: and there were gathered to him needy men, and robbers, and they followed him as their prince."
       },
       "4": {
-        "text": "In those days the children of Ammon made war against Israel."
+        "text": "In those days the children of Ammon made war against Israel.",
+        "paragraph_start": true
       },
       "5": {
         "text": "And as they pressed hard upon them, the ancients of Galaad went to fetch Jephte out of the land of Tob to help them:"
@@ -1262,7 +1337,8 @@
         "text": "Jephte therefore went with the princes of Galaad, and all the people made him their prince. And Jephte spoke all his words before the Lord in Maspha."
       },
       "12": {
-        "text": "And he sent messengers to the king of the children of Ammon, to say in his name, What hast thou to do with me, that thou art come against me, to waste my land?"
+        "text": "And he sent messengers to the king of the children of Ammon, to say in his name, What hast thou to do with me, that thou art come against me, to waste my land?",
+        "paragraph_start": true
       },
       "13": {
         "text": "And he answered them: I Because Israel took away my land when he came up out of Egypt, from the confines of the Arnon unto the Jaboc and the Jordan: now therefore restore the same peaceably to me."
@@ -1289,7 +1365,8 @@
         "text": "But he also despising the words of Israel, suffered him not to pass through his borders: but gathering an infinite multitude, went out against him to Jasa, and made strong opposition."
       },
       "21": {
-        "text": "And the Lord delivered him with all his army into the hands of Israel, and he slew him, and possessed all the land of the Amorrhite the inhabitant of that country,"
+        "text": "And the Lord delivered him with all his army into the hands of Israel, and he slew him, and possessed all the land of the Amorrhite the inhabitant of that country,",
+        "paragraph_start": true
       },
       "22": {
         "text": "And all the coasts thereof from the Arnon to the Jaboc, and from the wilderness to the Jordan."
@@ -1316,7 +1393,8 @@
         "text": "And the king of the children of Ammon would not hearken to the words of Jephte, which he sent him by the messengers."
       },
       "29": {
-        "text": "Therefore the spirit of the Lord came upon Jephte, and going round Galaad, and Manasses, and Maspha of Galaad, and passing over from thence to the children of Ammon,"
+        "text": "Therefore the spirit of the Lord came upon Jephte, and going round Galaad, and Manasses, and Maspha of Galaad, and passing over from thence to the children of Ammon,",
+        "paragraph_start": true
       },
       "30": {
         "text": "He made a vow to the Lord, saying: If thou wilt deliver the children of Ammon into my hands,"
@@ -1354,13 +1432,15 @@
         ]
       },
       "32": {
-        "text": "And Jephte passed over to the children of Ammon, to fight against them: and the Lord delivered them into his hands."
+        "text": "And Jephte passed over to the children of Ammon, to fight against them: and the Lord delivered them into his hands.",
+        "paragraph_start": true
       },
       "33": {
         "text": "And he smote them from Aroer till you come to Mennith, twenty cities, and as far as Abel, which is set with vineyards, with a very great slaughter: and the children of Ammon were humbled by the children of Israel."
       },
       "34": {
-        "text": "And when Jephte returned into Maspha to his house, his only daughter met him with timbrels and with dances: for he had no other children."
+        "text": "And when Jephte returned into Maspha to his house, his only daughter met him with timbrels and with dances: for he had no other children.",
+        "paragraph_start": true
       },
       "35": {
         "text": "And when he saw her, he rent his garments, and said: Alas! my daughter, thou hast deceived me, and thou thyself art deceived: for I have opened my mouth to the Lord, and I can do no other thing."
@@ -1400,7 +1480,8 @@
     },
     "12": {
       "1": {
-        "text": "But behold there arose a sedition in Ephraim. And passing towards the north, they said to Jephte: When thou wentest to fight against the children of Ammon, why wouldst thou not call us, that we might go with thee? Therefore we will burn thy house."
+        "text": "But behold there arose a sedition in Ephraim. And passing towards the north, they said to Jephte: When thou wentest to fight against the children of Ammon, why wouldst thou not call us, that we might go with thee? Therefore we will burn thy house.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he answered them: I and my people were at great strife with the children of Ammon: and I called you to assist me, and you would not do it."
@@ -1421,7 +1502,8 @@
         "text": "And Jephte the Galaadite judged Israel six years: and he died, and was buried in his city of Galaad."
       },
       "8": {
-        "text": "After him Abesan of Bethlehem judged Israel:"
+        "text": "After him Abesan of Bethlehem judged Israel:",
+        "paragraph_start": true
       },
       "9": {
         "text": "He had thirty sons, and as many daughters, whom he sent abroad, and gave to husbands, and took wives for his sons of the same number, bringing them into his house. And he judged Israel seven years:"
@@ -1430,13 +1512,15 @@
         "text": "And he died, and was buried in Bethlehem."
       },
       "11": {
-        "text": "To him succeeded Ahialon a Zabulonite: and he judged Israel ten years:"
+        "text": "To him succeeded Ahialon a Zabulonite: and he judged Israel ten years:",
+        "paragraph_start": true
       },
       "12": {
         "text": "And he died, and was buried in Zabulon."
       },
       "13": {
-        "text": "After him Abdon, the son of Illel, a Pharathonite, judged Israel:"
+        "text": "After him Abdon, the son of Illel, a Pharathonite, judged Israel:",
+        "paragraph_start": true
       },
       "14": {
         "text": "And he had forty sons, and of them thirty grandsons, mounted upon seventy ass colts, and he judged Israel eight years:"
@@ -1447,10 +1531,12 @@
     },
     "13": {
       "1": {
-        "text": "And the children of Israel did evil again in the sight of the Lord: and he delivered them into the hands of the Philistines forty years."
+        "text": "And the children of Israel did evil again in the sight of the Lord: and he delivered them into the hands of the Philistines forty years.",
+        "paragraph_start": true
       },
       "2": {
-        "text": "Now there was a certain man of Saraa, and of the race of Dan, whose name was Manue, and his wife was barren."
+        "text": "Now there was a certain man of Saraa, and of the race of Dan, whose name was Manue, and his wife was barren.",
+        "paragraph_start": true
       },
       "3": {
         "text": "And an angel of the Lord appeared to her, and said: Thou art barren and without children: but thou shalt conceive and bear a son."
@@ -1462,13 +1548,15 @@
         "text": "Because thou shalt conceive and bear a son, and no razor shall touch his head: for he shall be a Nazarite of God, from his infancy, and from his mother’s womb, and he shall begin to deliver Israel from the hands of the Philistines."
       },
       "6": {
-        "text": "And when she was come to her husband she said to him: A man of God came to me, having the countenance of an angel, very awful. And when I asked him who he was, and whence he came, and by what name he was called, he would not tell me."
+        "text": "And when she was come to her husband she said to him: A man of God came to me, having the countenance of an angel, very awful. And when I asked him who he was, and whence he came, and by what name he was called, he would not tell me.",
+        "paragraph_start": true
       },
       "7": {
         "text": "But he answered thus: Behold thou shalt conceive and bear a son: beware thou drink no wine, nor strong drink, nor eat any unclean thing: for the child shall be a Nazarite of God from his infancy, from his mother’s womb until the day of his death."
       },
       "8": {
-        "text": "Then Manue prayed to the Lord, and said: I beseech thee, O Lord, that the mail of God, whom thou didst send, may come again, and teach us what we ought to do concerning the child that shall be born."
+        "text": "Then Manue prayed to the Lord, and said: I beseech thee, O Lord, that the mail of God, whom thou didst send, may come again, and teach us what we ought to do concerning the child that shall be born.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And the Lord heard the prayer of Manue, and the angel of the Lord appeared again to his wife as she was sitting in the field. But Manue her husband was not with her. And when she saw the angel,"
@@ -1506,7 +1594,8 @@
         "text": "And let her eat nothing that cometh of the vine, neither let her drink wine or strong drink, nor eat any unclean thing: and whatsoever I have commanded her, let her fulfill and observe."
       },
       "15": {
-        "text": "And Manue said to the angel of the Lord: I beseech thee to consent to my request, and let us dress a kid for thee."
+        "text": "And Manue said to the angel of the Lord: I beseech thee to consent to my request, and let us dress a kid for thee.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And the angel answered him: If thou press me, I will not eat of thy bread: but if thou wilt offer a holocaust, offer it to the Lord. And Manue knew not it was the angel of the Lord."
@@ -1550,7 +1639,8 @@
         "text": "And his wife answered him: If the Lord had a mind to kill us, he would not have received a holocaust and libations at our hands, neither would he have shewed us all these things, nor have told us the things that are to come."
       },
       "24": {
-        "text": "And she bore a son, and called his name Samson. And the child grew, and the Lord blessed him."
+        "text": "And she bore a son, and called his name Samson. And the child grew, and the Lord blessed him.",
+        "paragraph_start": true
       },
       "25": {
         "text": "And the spirit of the Lord began to be with him in the camp of Dan, between Saraa and Esthaol."
@@ -1558,7 +1648,8 @@
     },
     "14": {
       "1": {
-        "text": "Then Samson went down to Thamnatlia, and seeing there a woman of the daughters of the Philistines,"
+        "text": "Then Samson went down to Thamnatlia, and seeing there a woman of the daughters of the Philistines,",
+        "paragraph_start": true
       },
       "2": {
         "text": "He came up, and told his father and his mother, saying: I saw a woman in Thamnatha of the daughters of the Philistines: I beseech you, take her for me to wife."
@@ -1587,7 +1678,8 @@
         "text": "Now his parents knew not that the thing was done by the Lord, and that he sought an occasion against the Philistines: for at that time the Philistines had dominion over Israel."
       },
       "5": {
-        "text": "Then Samson went down with his father and mother to Thamnatha. And when they were come to the vineyards of the town, behold a young lion met him raging and roaring."
+        "text": "Then Samson went down with his father and mother to Thamnatha. And when they were come to the vineyards of the town, behold a young lion met him raging and roaring.",
+        "paragraph_start": true
       },
       "6": {
         "text": "And the spirit of the Lord came upon Samson, and he tore the lion as he would have torn a kid in pieces, having nothing at all in his hand: and he would not tell this to his father and mother."
@@ -1596,19 +1688,22 @@
         "text": "And he went down and spoke to the woman that had pleased his eyes."
       },
       "8": {
-        "text": "And after some days returning to take her, he went aside to see the carcass of the lion, and behold there was a swarm of bees in the mouth of the lion and a honeycomb."
+        "text": "And after some days returning to take her, he went aside to see the carcass of the lion, and behold there was a swarm of bees in the mouth of the lion and a honeycomb.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And when be had taken it in his hands, he went on eating: and coming to his father and mother, he gave them of it, and they ate: but he would not tell them, that he had taken the honey from the body of the lion."
       },
       "10": {
-        "text": "So his father went down to the woman, and made a feast for his son Samson: for so the young men used to do."
+        "text": "So his father went down to the woman, and made a feast for his son Samson: for so the young men used to do.",
+        "paragraph_start": true
       },
       "11": {
         "text": "And when the citizens of that place saw him, they brought him thirty companions to be with him."
       },
       "12": {
-        "text": "And Samson said to them: I will propose to you a riddle, which if you declare unto me within the seven days of the feast, I will give you thirty shirts, and as many coats:"
+        "text": "And Samson said to them: I will propose to you a riddle, which if you declare unto me within the seven days of the feast, I will give you thirty shirts, and as many coats:",
+        "paragraph_start": true
       },
       "13": {
         "text": "But if you shall not be able to declare it, you shall give me thirty shirts and the same number of coats. They answered him: Put forth the riddle that we may hear it."
@@ -1629,7 +1724,8 @@
         "text": "And they on the seventh day before the sun went down said to him: What is sweeter than honey? and what is stronger than a lion? And he said to them: If you had not ploughed with my heifer, you had not found out my riddle."
       },
       "19": {
-        "text": "And the spirit of the Lord came upon him, and he went down to Ascalon, and slew there thirty men, whose garments he took away and gave to them that had declared the riddle. And being exceeding angry he went up to his father’s house:"
+        "text": "And the spirit of the Lord came upon him, and he went down to Ascalon, and slew there thirty men, whose garments he took away and gave to them that had declared the riddle. And being exceeding angry he went up to his father’s house:",
+        "paragraph_start": true
       },
       "20": {
         "text": "But his wife took one of his friends and bridal companions for her husband."
@@ -1637,13 +1733,15 @@
     },
     "15": {
       "1": {
-        "text": "And a while after, when the days of the wheat harvest were at hand, Samson came, meaning to visit his wife, and he brought her a kid of the flock. And when he would have gone into her chamber as usual, her father would not suffer him, saying:"
+        "text": "And a while after, when the days of the wheat harvest were at hand, Samson came, meaning to visit his wife, and he brought her a kid of the flock. And when he would have gone into her chamber as usual, her father would not suffer him, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "I thought thou hadst hated her, and therefore I gave her to thy friend: but she hath a sister, who is younger and fairer than she, take her to wife instead of her."
       },
       "3": {
-        "text": "And Samson answered him: From this day I shall be blameless in what I do against the Philistines: for I will do you evils."
+        "text": "And Samson answered him: From this day I shall be blameless in what I do against the Philistines: for I will do you evils.",
+        "paragraph_start": true
       },
       "4": {
         "text": "And he went and caught three hundred foxes, and coupled them tail to tail, and fastened torches between the tails.",
@@ -1655,16 +1753,19 @@
         "text": "And setting them on fire he let the foxes go, that they might run about hither and thither. And they presently went into the standing corn of the Philistines. Which being set on fire, both the corn that was already carried together, and that which was yet standing, was all burnt, insomuch, that the flame consumed also the vineyards and the oliveyards."
       },
       "6": {
-        "text": "Then the Philistines said: Who hath done this thing? And it was answered: Samson the son in law of the Thamnathite, because he took away his wife, and gave her to another, hath done these things. And the Philistines went up and burnt both the woman and her father."
+        "text": "Then the Philistines said: Who hath done this thing? And it was answered: Samson the son in law of the Thamnathite, because he took away his wife, and gave her to another, hath done these things. And the Philistines went up and burnt both the woman and her father.",
+        "paragraph_start": true
       },
       "7": {
-        "text": "But Samson said to them: Although you have done this, yet will I be revenged of you, and then I will be quiet."
+        "text": "But Samson said to them: Although you have done this, yet will I be revenged of you, and then I will be quiet.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And he made a great slaughter of them, so that in astonishment they laid the calf of the leg upon the thigh. And going down he dwelt in a cavern of the rock Etam."
       },
       "9": {
-        "text": "Then the Philistines going up into the land of Juda, camped in the place which afterwards was called Lechi, that is, the Jawbone, where their army was spread."
+        "text": "Then the Philistines going up into the land of Juda, camped in the place which afterwards was called Lechi, that is, the Jawbone, where their army was spread.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And the men of the tribe of Juda said to them: Why are you come up against us? They answered: We are come to bind Samson, and to pay him for what he hath done against us."
@@ -1679,7 +1780,8 @@
         "text": "They said: We will not kill thee: but we will deliver thee up bound. And they bound him with two new cords, and brought him from the rock Etam."
       },
       "14": {
-        "text": "Now when he was come to the place of the Jawbone, and the Philistines shouting went to meet him, the spirit of the Lord came strongly upon him: and as the flax is wont to be consumed at the approach of fire, so the bands with which he was bound were broken and loosed."
+        "text": "Now when he was come to the place of the Jawbone, and the Philistines shouting went to meet him, the spirit of the Lord came strongly upon him: and as the flax is wont to be consumed at the approach of fire, so the bands with which he was bound were broken and loosed.",
+        "paragraph_start": true
       },
       "15": {
         "text": "And finding a jawbone, even the jawbone of an ass which lay there, catching it up, be slew therewith a thousand men."
@@ -1691,7 +1793,8 @@
         "text": "And when he had ended these words singing, he threw the jawbone out of his hand, and called the name of that place Ramathlechi, which is interpreted the lifting up of the jawbone."
       },
       "18": {
-        "text": "Arid being very thirsty, he cried to the Lord, and said: Thou hast given this very great deliverance and victory into the hand of thy servant: and behold I die for thirst, and shall fall into the hands of the uncircumcised."
+        "text": "Arid being very thirsty, he cried to the Lord, and said: Thou hast given this very great deliverance and victory into the hand of thy servant: and behold I die for thirst, and shall fall into the hands of the uncircumcised.",
+        "paragraph_start": true
       },
       "19": {
         "text": "Then the Lord opened a great tooth in the jaw of the ass, and waters issued out of it. And when he had drank them he refreshed his spirit, and recovered his strength. Therefore the name of that place was called, The Spring of him that invoked from the jawbone, until this present day."
@@ -1702,7 +1805,8 @@
     },
     "16": {
       "1": {
-        "text": "He went also into Gaza, and saw there a woman a harlot, and went in unto her."
+        "text": "He went also into Gaza, and saw there a woman a harlot, and went in unto her.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And when the Philistines had beard this, and it was noised about among them, that Samson was come into the city, they surrounded him, setting guards at the gate of the city, and watching there all the night in silence, that in the morning they might kill him as he went out."
@@ -1712,6 +1816,7 @@
       },
       "4": {
         "text": "After this he loved a woman, who dwelt in the valley of Sorec, and she was called Dalila.",
+        "paragraph_start": true,
         "footnotes": [
           "Dalila.... Some are of opinion she was married to Samson; others that she was his harlot. If the latter opinion be true, we cannot wonder that, in punishment of his lust, the Lord delivered him up, by her means, into the hands of his enemies. However if he was guilty, it is not to be doubted but that under his afflictions he heartily repented and returned to God, and so obtained forgiveness of his sins."
         ]
@@ -1720,7 +1825,8 @@
         "text": "And the princes of the Philistines came to her, and said: Deceive him, and learn of him wherein his great strength lieth, and how we may be able to overcome him, to bind and afflict him: which if thou shalt do, we will give thee every one of us eleven hundred pieces of silver."
       },
       "6": {
-        "text": "And Dalila said to Samson: Tell me, I beseech thee, wherein thy greatest strength lieth, and what it is wherewith if thou wert bound thou couldst not break loose."
+        "text": "And Dalila said to Samson: Tell me, I beseech thee, wherein thy greatest strength lieth, and what it is wherewith if thou wert bound thou couldst not break loose.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And Samson answered her: If I shall be bound with seven cords made of sinews not yet dry, but still moist, I shall be weak like other men."
@@ -1747,7 +1853,8 @@
         "text": "And when Dalila had done this, she said to him: The Philistines are upon thee, Samson. And awaking out of his sleep he drew out the nail with the hairs and the lace."
       },
       "15": {
-        "text": "And Dalila said to him: How dost thou say thou lovest me, when thy mind is not with me? Thou hast told me lies these three times, and wouldst not tell me wherein thy great strength lieth."
+        "text": "And Dalila said to him: How dost thou say thou lovest me, when thy mind is not with me? Thou hast told me lies these three times, and wouldst not tell me wherein thy great strength lieth.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And when she pressed him much, and continually hung upon him for many days, giving him no time to rest, his soul fainted away, and was wearied even until death."
@@ -1756,7 +1863,8 @@
         "text": "Then opening the truth of the thing, he said to her: The razor hath never come upon my head, for I am a Nazarite, that is to say, consecrated to God from my mother’s womb: if my head be shaven, my strength shall depart from me, and I shall become weak, and shall be like other men."
       },
       "18": {
-        "text": "Then seeing that be had discovered to her all his mind, she sent to the princes of the Philistines, saying: Come up this once more, for now he hath opened his heart to me. And they went up taking with them the money which they had promised."
+        "text": "Then seeing that be had discovered to her all his mind, she sent to the princes of the Philistines, saying: Come up this once more, for now he hath opened his heart to me. And they went up taking with them the money which they had promised.",
+        "paragraph_start": true
       },
       "19": {
         "text": "But she made him sleep upon her knees, and lay his head in her bosom. And she called a barber, and shaved his seven locks, and began to drive him away, and thrust him from her: for immediately his strength departed from him."
@@ -1765,10 +1873,12 @@
         "text": "And she said: The Philistines are upon thee, Samson. And awaking from sleep, he said in his mind: I will go out as I did before, and shake myself, not knowing that the Lord was departed from him."
       },
       "21": {
-        "text": "Then the Philistines seized upon him, and forthwith pulled out his eyes, and led him bound in chains to Gaza, and shutting him up in prison made him grind."
+        "text": "Then the Philistines seized upon him, and forthwith pulled out his eyes, and led him bound in chains to Gaza, and shutting him up in prison made him grind.",
+        "paragraph_start": true
       },
       "22": {
-        "text": "And now his hair began to grow again."
+        "text": "And now his hair began to grow again.",
+        "paragraph_start": true
       },
       "23": {
         "text": "And the princes of the Philistines assembled together, to offer great sacrifices to Dagon their god, and to make merry, saying: Our god hath delivered our enemy Samson into our hands."
@@ -1806,7 +1916,8 @@
     },
     "17": {
       "1": {
-        "text": "There was at that time a man of mount Ephraim whose name was Michas,"
+        "text": "There was at that time a man of mount Ephraim whose name was Michas,",
+        "paragraph_start": true
       },
       "2": {
         "text": "Who said to his mother: The eleven hundred pieces of silver, which thou hadst put aside for thyself, and concerning which thou didst swear in my hearing, behold I have, and they are with me. And she said to him: Blessed be my son by the Lord."
@@ -1827,7 +1938,8 @@
         "text": "In those days there was no king in Israel, but every one did that which seemed right to himself."
       },
       "7": {
-        "text": "There was also another young man of Bethlehem Juda, of the kindred thereof: and he was a Levite, and dwelt there."
+        "text": "There was also another young man of Bethlehem Juda, of the kindred thereof: and he was a Levite, and dwelt there.",
+        "paragraph_start": true
       },
       "8": {
         "text": "Now he went out from the city of Bethlehem, and desired to sojourn wheresoever he should find it convenient for him. And when he was come to mount Ephraim, as he was on his journey, and had turned aside a little into the house of Michas,"
@@ -1851,6 +1963,7 @@
     "18": {
       "1": {
         "text": "In those days there was no king in Israel, and the tribe of Dan sought them an inheritance to dwell in: for unto that day they had not received their lot among the other tribes.",
+        "paragraph_start": true,
         "footnotes": [
           "Not received, etc.... They had their portions assigned them, Jos. 19.40. But, through their own sloth, possessed as yet but a small part of it. See Judges 1.34."
         ],
@@ -1897,7 +2010,8 @@
         "text": "He answered them: Go in peace, the Lord looketh on your way, and the journey that you go."
       },
       "7": {
-        "text": "So the five men going on came to Lais: and they saw how the people dwelt therein without any fear, according to the custom of the Sidonians, secure and easy, having no man at all to oppose them, being very rich, and living separated, at a distance from Sidon and from all men."
+        "text": "So the five men going on came to Lais: and they saw how the people dwelt therein without any fear, according to the custom of the Sidonians, secure and easy, having no man at all to oppose them, being very rich, and living separated, at a distance from Sidon and from all men.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And they returned to their brethren in Saraa and Esthaol, who asked them what they had done? to whom they answered:"
@@ -1909,7 +2023,8 @@
         "text": "We shall come to a people that is secure, into a spacious country, and the Lord will deliver the place to us, in which there is no want of any thing that groweth on the earth."
       },
       "11": {
-        "text": "There went therefore of the kindred of Dan, to wit, from Saraa and Esthaol, six hundred men, furnished with arms for war,"
+        "text": "There went therefore of the kindred of Dan, to wit, from Saraa and Esthaol, six hundred men, furnished with arms for war,",
+        "paragraph_start": true
       },
       "12": {
         "text": "And going up they lodged in Cariathiarim of Juda: which place from that time is called the camp of Dan, and is behind Cariathiarim."
@@ -1921,7 +2036,8 @@
         "text": "The five men, that before had been sent to view the land of Lais, said to the rest of their brethren: You know that in these houses there is an ephod, and theraphim, and a graven, and a molten god: see what you are pleased to do."
       },
       "15": {
-        "text": "And when they had turned a little aside, they went into the house of the young man the Levite, who was in the house of Michas: and they saluted him with words of peace."
+        "text": "And when they had turned a little aside, they went into the house of the young man the Levite, who was in the house of Michas: and they saluted him with words of peace.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And the six hundred men stood before the door, appointed with their arms."
@@ -1948,7 +2064,8 @@
         "text": "And began to shout out after them. They looked back, and said to Michas: What aileth thee? Why dost thou cry?"
       },
       "24": {
-        "text": "And he answered: You have taken away my gods which I have made me and the priest, and all that I have, and do you say: What aileth thee?"
+        "text": "And he answered: You have taken away my gods which I have made me and the priest, and all that I have, and do you say: What aileth thee?",
+        "paragraph_start": true
       },
       "25": {
         "text": "And the children of Dan said to him: See thou say no more to us, lest men enraged come upon thee, and thou perish with all thy house."
@@ -1957,7 +2074,8 @@
         "text": "And so they went on the journey they had begun. But Michas seeing that they were stronger than he, returned to his house."
       },
       "27": {
-        "text": "And the six hundred men took the priest, and the things we spoke of before, and came to Lais to a people that was quiet and secure, and smote them with the edge of the sword: and the city was burnt with fire,"
+        "text": "And the six hundred men took the priest, and the things we spoke of before, and came to Lais to a people that was quiet and secure, and smote them with the edge of the sword: and the city was burnt with fire,",
+        "paragraph_start": true
       },
       "28": {
         "text": "There being no man at all who brought them any succour, because they dwelt far from Sidon, and had no society or business with any man. And the city was in the land of Rohob: and they rebuilt it and dwelt therein."
@@ -1966,7 +2084,8 @@
         "text": "Calling the name of the city Dan after the name of their father, who was the son of Israel, which before was called Lais."
       },
       "30": {
-        "text": "And they set up to themselves the graven idol, and Jonathan the son of Gersam the son of Moses, he and his sons were priests in the tribe of Dan, until the day of their captivity."
+        "text": "And they set up to themselves the graven idol, and Jonathan the son of Gersam the son of Moses, he and his sons were priests in the tribe of Dan, until the day of their captivity.",
+        "paragraph_start": true
       },
       "31": {
         "text": "And the idol of Michas remained with them all the time that the house of God was in Silo. In those days there was no king in Israel."
@@ -1974,7 +2093,8 @@
     },
     "19": {
       "1": {
-        "text": "There was a certain Levite, who dwelt on the side of mount Ephraim, who took a wife of Bethlehem Juda:"
+        "text": "There was a certain Levite, who dwelt on the side of mount Ephraim, who took a wife of Bethlehem Juda:",
+        "paragraph_start": true
       },
       "2": {
         "text": "And she left him and returned to her father’s house in Bethlehem, and abode with him four months."
@@ -1986,7 +2106,8 @@
         "text": "And embraced the man. And the son in law tarried in the house of his father in law three days, eating with him and drinking familiarly."
       },
       "5": {
-        "text": "But on the fourth day arising early in the morning he desired to depart. But his father in law kept him, and said to him: Taste first a little bread, and strengthen thy stomach, and so thou shalt depart."
+        "text": "But on the fourth day arising early in the morning he desired to depart. But his father in law kept him, and said to him: Taste first a little bread, and strengthen thy stomach, and so thou shalt depart.",
+        "paragraph_start": true
       },
       "6": {
         "text": "And they sat down together, and ate and drank. And the father of the young woman said to his son in law: I beseech thee to stay here today, and let us make merry together."
@@ -2037,6 +2158,7 @@
       },
       "16": {
         "text": "And behold they saw an old man, returning out of the field and from his work in the evening, and he also was of mount Ephraim, and dwelt as a stranger in Gabaa; but the men of that country were the children of Jemini.",
+        "paragraph_start": true,
         "footnotes": [
           "Jemini.... That is, Benjamin."
         ]
@@ -2057,7 +2179,8 @@
         "text": "And he brought him into his house, and gave provender to his asses: and after they had washed their feet, he entertained them with a feast."
       },
       "22": {
-        "text": "While they were making merry, and refreshing their bodies with meat and drink, after the labour of the journey, the men of that city, sons of Belial, (that is, without yoke,) came and beset the old man’s house, and began to knock at the door, calling to the master of the house, and saying: Bring forth the man that came into thy house, that we may abuse him."
+        "text": "While they were making merry, and refreshing their bodies with meat and drink, after the labour of the journey, the men of that city, sons of Belial, (that is, without yoke,) came and beset the old man’s house, and began to knock at the door, calling to the master of the house, and saying: Bring forth the man that came into thy house, that we may abuse him.",
+        "paragraph_start": true
       },
       "23": {
         "text": "And the old man went out to them, and said: Do not so, my brethren, do not so wickedly: because this man is come into my lodging, and cease I pray you from this folly."
@@ -2078,7 +2201,8 @@
         "text": "He thinking she was taking her rest, said to her: Arise, and let us be going. But as she made no answer, perceiving she was dead, he took her up, and laid her upon his ass, and returned to his house."
       },
       "29": {
-        "text": "And when he was come home he took a sword, and divided the dead body of his wife with her bones into twelve parts, and sent the pieces into all the borders of Israel."
+        "text": "And when he was come home he took a sword, and divided the dead body of his wife with her bones into twelve parts, and sent the pieces into all the borders of Israel.",
+        "paragraph_start": true
       },
       "30": {
         "text": "And when every one had seen this, they all cried out: There was never such a thing done in Israel from the day that our fathers came up out of Egypt, until this day: give sentence, and decree in common what ought to be done."
@@ -2086,7 +2210,8 @@
     },
     "20": {
       "1": {
-        "text": "Then all the children of Israel went out and gathered together as one man from Dan to Bersabee, with the land of Galaad, to the Lord in Maspha:"
+        "text": "Then all the children of Israel went out and gathered together as one man from Dan to Bersabee, with the land of Galaad, to the Lord in Maspha:",
+        "paragraph_start": true
       },
       "2": {
         "text": "And all the chiefs of the people, and all the tribes of Israel met together in the assembly of the people of God, four hundred thousand footmen fit for war."
@@ -2107,7 +2232,8 @@
         "text": "You are all here, O children of Israel, determine what you ought to do."
       },
       "8": {
-        "text": "And all the people standing, answered as by the voice of one man: We will not return to our tents, neither shall any one of us go into his own house:"
+        "text": "And all the people standing, answered as by the voice of one man: We will not return to our tents, neither shall any one of us go into his own house:",
+        "paragraph_start": true
       },
       "9": {
         "text": "But this we will do in common against Gabaa:"
@@ -2119,7 +2245,8 @@
         "text": "And all Israel were gathered together against the city, as one man, with one mind, and one counsel:"
       },
       "12": {
-        "text": "And they sent messengers to all the tribe of Benjamin to say to them: Why hath so great an abomination been found among you?"
+        "text": "And they sent messengers to all the tribe of Benjamin to say to them: Why hath so great an abomination been found among you?",
+        "paragraph_start": true
       },
       "13": {
         "text": "Deliver up the men of Gabaa, that have committed this heinous crime, that they may die, and the evil may be taken away out of Israel. But they would not hearken to the proposition of their brethren the children of Israel:"
@@ -2137,7 +2264,8 @@
         "text": "Of the men of Israel also, beside the children of Benjamin, were found four hundred thousand that drew swords, and were prepared to fight."
       },
       "18": {
-        "text": "And they arose and came to the house of God, that is, to Silo: and they consulted God, and said: Who shall be in our army the first to go to the battle against the children of Benjamin? And the Lord answered them: Let Juda be your leader."
+        "text": "And they arose and came to the house of God, that is, to Silo: and they consulted God, and said: Who shall be in our army the first to go to the battle against the children of Benjamin? And the Lord answered them: Let Juda be your leader.",
+        "paragraph_start": true
       },
       "19": {
         "text": "And forthwith the children of Israel rising in the morning, camped by Gabaa:"
@@ -2164,7 +2292,8 @@
         "text": "The children of Benjamin sallied forth out of the gates of Gabaa: and meeting them made so great a slaughter of them, as to kill eighteen thousand men that drew the sword."
       },
       "26": {
-        "text": "Wherefore all the children of Israel came to the house of God, and sat and wept before the Lord: and they fasted that day till the evening, and offered to him holocausts, and victims of peace offerings,"
+        "text": "Wherefore all the children of Israel came to the house of God, and sat and wept before the Lord: and they fasted that day till the evening, and offered to him holocausts, and victims of peace offerings,",
+        "paragraph_start": true
       },
       "27": {
         "text": "And inquired of him concerning their state. At that time the ark of the covenant of the Lord was there,"
@@ -2185,7 +2314,8 @@
         "text": "For they thought to cut them off, as they did before. But they artfully feigning a flight, designed to draw them away from the city, and by their seeming to flee to bring them to the highways aforesaid."
       },
       "33": {
-        "text": "Then all the children of Israel rising up out of the places where they were, set their army in battle array, in the place which is called Baalthamar. The ambushes also which were about the city, began by little and little to come forth,"
+        "text": "Then all the children of Israel rising up out of the places where they were, set their army in battle array, in the place which is called Baalthamar. The ambushes also which were about the city, began by little and little to come forth,",
+        "paragraph_start": true
       },
       "34": {
         "text": "And to march from the west side of the city. And other ten thousand men chosen out of all Israel attacked the inhabitants of the city. And the battle grew hot against the children of Benjamin: and they understood not that present death threatened them on every side."
@@ -2203,7 +2333,8 @@
         "text": "Now the children of Israel had given a sign to them, whom they had laid in ambushes, that after they had taken the city, they should make a fire: that by the smoke rising on high, they might shew that the city was taken."
       },
       "39": {
-        "text": "And when the children of Israel saw this in the battle (for the children of Benjamin thought they fled and pursued them vigorously, killing thirty men of their army)"
+        "text": "And when the children of Israel saw this in the battle (for the children of Benjamin thought they fled and pursued them vigorously, killing thirty men of their army)",
+        "paragraph_start": true
       },
       "40": {
         "text": "And perceived as it were a pillar of smoke rise up from the city; and Benjamin looking back, saw that the city was taken, and that the flames ascended on high:"
@@ -2235,7 +2366,8 @@
     },
     "21": {
       "1": {
-        "text": "Now the children of Israel had also sworn in Maspha, saying: None of us shall give of his daughters to the children of Benjamin to wife."
+        "text": "Now the children of Israel had also sworn in Maspha, saying: None of us shall give of his daughters to the children of Benjamin to wife.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And they all came to the house of God in Silo, and abiding before him till the evening, lifted up their voices, and began to lament and weep, saying:"
@@ -2256,7 +2388,8 @@
         "text": "Whence shall they take wives? For we have all in general sworn, not to give our daughters to them."
       },
       "8": {
-        "text": "Therefore they said: Who is thereof all the tribes of Israel, that came not up to the Lord to Maspha. And behold the inhabitants of Jabes Galaad were found not to have been in that army."
+        "text": "Therefore they said: Who is thereof all the tribes of Israel, that came not up to the Lord to Maspha. And behold the inhabitants of Jabes Galaad were found not to have been in that army.",
+        "paragraph_start": true
       },
       "9": {
         "text": "(At that time also when they were in Silo, no one of them was found there.)"
@@ -2280,7 +2413,8 @@
         "text": "And all Israel was very sorry, and repented for the destroying of one tribe out of Israel."
       },
       "16": {
-        "text": "And the ancients said: What shall we do with the rest, that have not received wives? for all the women in Benjamin are dead."
+        "text": "And the ancients said: What shall we do with the rest, that have not received wives? for all the women in Benjamin are dead.",
+        "paragraph_start": true
       },
       "17": {
         "text": "And we must use all care, and provide with great diligence, that one tribe be not destroyed out of Israel."

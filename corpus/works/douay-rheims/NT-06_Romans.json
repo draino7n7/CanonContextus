@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God,"
+        "text": "Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God,",
+        "paragraph_start": true
       },
       "2": {
         "text": "Which he had promised before, by his prophets, in the holy scriptures,"
@@ -41,7 +42,8 @@
         "text": "To all that are at Rome, the beloved of God, called to be saints. Grace to you, and peace from God our Father, and from the Lord Jesus Christ."
       },
       "8": {
-        "text": "First I give thanks to my God, through Jesus Christ, for you all, because your faith is spoken of in the whole world."
+        "text": "First I give thanks to my God, through Jesus Christ, for you all, because your faith is spoken of in the whole world.",
+        "paragraph_start": true
       },
       "9": {
         "text": "For God is my witness, whom I serve in my spirit in the gospel of his Son, that without ceasing I make a commemoration of you;"
@@ -71,7 +73,8 @@
         "text": "For the justice of God is revealed therein, from faith unto faith, as it is written: The just man liveth by faith."
       },
       "18": {
-        "text": "For the wrath of God is revealed from heaven against all ungodliness and injustice of those men that detain the truth of God in injustice:"
+        "text": "For the wrath of God is revealed from heaven against all ungodliness and injustice of those men that detain the truth of God in injustice:",
+        "paragraph_start": true
       },
       "19": {
         "text": "Because that which is known of God is manifest in them. For God hath manifested it unto them."
@@ -89,7 +92,8 @@
         "text": "And they changed the glory of the incorruptible God into the likeness of the image of a corruptible man, and of birds, and of fourfooted beasts, and of creeping things."
       },
       "24": {
-        "text": "Wherefore God gave them up to the desires of their heart, unto uncleanness, to dishonour their own bodies among themselves."
+        "text": "Wherefore God gave them up to the desires of their heart, unto uncleanness, to dishonour their own bodies among themselves.",
+        "paragraph_start": true
       },
       "25": {
         "text": "Who changed the truth of God into a lie; and worshipped and served the creature rather than the Creator, who is blessed for ever. Amen."
@@ -121,7 +125,8 @@
     },
     "2": {
       "1": {
-        "text": "Wherefore thou art inexcusable, O man, whosoever thou art that judgest. For wherein thou judgest another, thou condemnest thyself. For thou dost the same things which thou judgest."
+        "text": "Wherefore thou art inexcusable, O man, whosoever thou art that judgest. For wherein thou judgest another, thou condemnest thyself. For thou dost the same things which thou judgest.",
+        "paragraph_start": true
       },
       "2": {
         "text": "For we know that the judgment of God is, according to truth, against them that do such things."
@@ -139,7 +144,8 @@
         "text": "Who will render to every man according to his works."
       },
       "7": {
-        "text": "To them indeed, who according to patience in good work, seek glory and honour and incorruption, eternal life:"
+        "text": "To them indeed, who according to patience in good work, seek glory and honour and incorruption, eternal life:",
+        "paragraph_start": true
       },
       "8": {
         "text": "But to them that are contentious, and who obey not the truth, but give credit to iniquity, wrath and indignation."
@@ -169,7 +175,8 @@
         "text": "In the day when God shall judge the secrets of men by Jesus Christ, according to my gospel."
       },
       "17": {
-        "text": "But if thou art called a Jew and restest in the law, and makest thy boast of God,"
+        "text": "But if thou art called a Jew and restest in the law, and makest thy boast of God,",
+        "paragraph_start": true
       },
       "18": {
         "text": "And knowest his will, and approvest the more profitable things, being instructed by the law,"
@@ -190,7 +197,8 @@
         "text": "Thou that makest thy boast of the law, by transgression of the law dishonourest God."
       },
       "24": {
-        "text": "(For the name of God through you is blasphemed among the Gentiles, as it is written.)"
+        "text": "(For the name of God through you is blasphemed among the Gentiles, as it is written.)",
+        "paragraph_start": true
       },
       "25": {
         "text": "Circumcision profiteth indeed, if thou keep the law; but if thou be a transgressor of the law, thy circumcision is made uncircumcision."
@@ -210,7 +218,8 @@
     },
     "3": {
       "1": {
-        "text": "What advantage then hath the Jew, or what is the profit of circumcision?"
+        "text": "What advantage then hath the Jew, or what is the profit of circumcision?",
+        "paragraph_start": true
       },
       "2": {
         "text": "Much every way. First indeed, because the words of God were committed to them."
@@ -251,7 +260,8 @@
         "text": "And not rather (as we are slandered, and as some affirm that we say) let us do evil, that there may come good? whose damnation is just."
       },
       "9": {
-        "text": "What then? Do we excel them? No, not so. For we have charged both Jews, and Greeks, that they are all under sin."
+        "text": "What then? Do we excel them? No, not so. For we have charged both Jews, and Greeks, that they are all under sin.",
+        "paragraph_start": true
       },
       "10": {
         "text": "As it is written: There is not any man just.",
@@ -284,13 +294,15 @@
         "text": "There is no fear of God before their eyes."
       },
       "19": {
-        "text": "Now we know, that what things soever the law speaketh, it speaketh to them that are in the law; that every mouth may be stopped, and all the world may be made subject to God."
+        "text": "Now we know, that what things soever the law speaketh, it speaketh to them that are in the law; that every mouth may be stopped, and all the world may be made subject to God.",
+        "paragraph_start": true
       },
       "20": {
         "text": "Because by the works of the law no flesh shall be justified before him. For by the law is the knowledge of sin."
       },
       "21": {
-        "text": "But now without the law the justice of God is made manifest, being witnessed by the law and the prophets."
+        "text": "But now without the law the justice of God is made manifest, being witnessed by the law and the prophets.",
+        "paragraph_start": true
       },
       "22": {
         "text": "Even the justice of God, by faith of Jesus Christ, unto all and upon all them that believe in him: for there is no distinction:"
@@ -354,7 +366,8 @@
     },
     "4": {
       "1": {
-        "text": "What shall we say then that Abraham hath found, who is our father according to the flesh."
+        "text": "What shall we say then that Abraham hath found, who is our father according to the flesh.",
+        "paragraph_start": true
       },
       "2": {
         "text": "For if Abraham were justified by works, he hath whereof to glory, but not before God.",
@@ -388,6 +401,7 @@
       },
       "8": {
         "text": "Blessed is the man to whom the Lord hath not imputed sin.",
+        "paragraph_start": true,
         "footnotes": [
           "Blessed is the man to whom the Lord hath not imputed sin.... That is, blessed is the man who hath retained his baptismal innocence, that no grievous sin can be imputed to him. And, likewise, blessed is the man, who after fall into sin, hath done penance and leads a virtuous life, by frequenting the sacraments necessary for obtaining the grace to prevent a relapse, that sin is no more imputed to him."
         ]
@@ -423,7 +437,8 @@
         ]
       },
       "16": {
-        "text": "Therefore is it of faith, that according to grace the promise might be firm to all the seed; not to that only which is of the law, but to that also which is of the faith of Abraham, who is the father of us all,"
+        "text": "Therefore is it of faith, that according to grace the promise might be firm to all the seed; not to that only which is of the law, but to that also which is of the faith of Abraham, who is the father of us all,",
+        "paragraph_start": true
       },
       "17": {
         "text": "(As it is written: I have made thee a father of many nations,) before God, whom he believed, who quickeneth the dead; and calleth those things that are not, as those that are."
@@ -455,7 +470,8 @@
     },
     "5": {
       "1": {
-        "text": "Being justified therefore by faith, let us have peace with God, through our Lord Jesus Christ:"
+        "text": "Being justified therefore by faith, let us have peace with God, through our Lord Jesus Christ:",
+        "paragraph_start": true
       },
       "2": {
         "text": "By whom also we have access through faith into this grace, wherein we stand, and glory in the hope of the glory of the sons of God."
@@ -489,6 +505,7 @@
       },
       "12": {
         "text": "Wherefore as by one man sin entered into this world, and by sin death; and so death passed upon all men, in whom all have sinned.",
+        "paragraph_start": true,
         "footnotes": [
           "By one man.... Adam, from whom we all contracted original sin."
         ]
@@ -529,7 +546,8 @@
     },
     "6": {
       "1": {
-        "text": "What shall we say, then? shall we continue in sin, that grace may abound?"
+        "text": "What shall we say, then? shall we continue in sin, that grace may abound?",
+        "paragraph_start": true
       },
       "2": {
         "text": "God forbid. For we that are dead to sin, how shall we live any longer therein?"
@@ -553,7 +571,8 @@
         "text": "For he that is dead is justified from sin."
       },
       "8": {
-        "text": "Now if we be dead with Christ, we believe that we shall live also together with Christ:"
+        "text": "Now if we be dead with Christ, we believe that we shall live also together with Christ:",
+        "paragraph_start": true
       },
       "9": {
         "text": "Knowing that Christ rising again from the dead, dieth now no more, death shall no more have dominion over him."
@@ -574,7 +593,8 @@
         "text": "For sin shall not have dominion over you; for you are not under the law, but under grace."
       },
       "15": {
-        "text": "What then? Shall we sin, because we are not under the law, but under grace? God forbid."
+        "text": "What then? Shall we sin, because we are not under the law, but under grace? God forbid.",
+        "paragraph_start": true
       },
       "16": {
         "text": "Know you not, that to whom you yield yourselves servants to obey, his servants you are whom you obey, whether it be of sin unto death, or of obedience unto justice."
@@ -604,6 +624,7 @@
     "7": {
       "1": {
         "text": "Know you not, brethren, (for I speak to them that know the law,) that the law hath dominion over a man, as long as it liveth?",
+        "paragraph_start": true,
         "footnotes": [
           "As long as it liveth; ... or, as long as he liveth."
         ]
@@ -624,7 +645,8 @@
         "text": "But now we are loosed from the law of death, wherein we were detained; so that we should serve in newness of spirit, and not in the oldness of the letter."
       },
       "7": {
-        "text": "What shall we say, then? Is the law sin? God forbid. But I do not know sin, but by the law; for I had not known concupiscence, if the law did not say: Thou shalt not covet."
+        "text": "What shall we say, then? Is the law sin? God forbid. But I do not know sin, but by the law; for I had not known concupiscence, if the law did not say: Thou shalt not covet.",
+        "paragraph_start": true
       },
       "8": {
         "text": "But sin taking occasion by the commandment, wrought in me all manner of concupiscence. For without the law sin was dead.",
@@ -642,7 +664,8 @@
         "text": "For sin, taking occasion by the commandment, seduced me, and by it killed me."
       },
       "12": {
-        "text": "Wherefore the law indeed is holy, and the commandment holy, and just, and good."
+        "text": "Wherefore the law indeed is holy, and the commandment holy, and just, and good.",
+        "paragraph_start": true
       },
       "13": {
         "text": "Was that then which is good, made death unto me? God forbid. But sin, that it may appear sin, by that which is good, wrought death in me; that sin, by the commandment, might become sinful above measure.",
@@ -672,7 +695,8 @@
         "text": "For the good which I will, I do not; but the evil which I will not, that I do."
       },
       "20": {
-        "text": "Now if I do that which I will not, it is no more I that do it, but sin that dwelleth in me."
+        "text": "Now if I do that which I will not, it is no more I that do it, but sin that dwelleth in me.",
+        "paragraph_start": true
       },
       "21": {
         "text": "I find then a law, that when I have a will to do good, evil is present with me."
@@ -692,7 +716,8 @@
     },
     "8": {
       "1": {
-        "text": "There is now therefore no condemnation to them that are in Christ Jesus, who walk not according to the flesh."
+        "text": "There is now therefore no condemnation to them that are in Christ Jesus, who walk not according to the flesh.",
+        "paragraph_start": true
       },
       "2": {
         "text": "For the law of the spirit of life, in Christ Jesus, hath delivered me from the law of sin and of death."
@@ -725,7 +750,8 @@
         "text": "And if the Spirit of him that raised up Jesus from the dead, dwell in you; he that raised up Jesus Christ from the dead, shall quicken also your mortal bodies, because of his Spirit that dwelleth in you."
       },
       "12": {
-        "text": "Therefore, brethren, we are debtors, not to the flesh, to live according to the flesh."
+        "text": "Therefore, brethren, we are debtors, not to the flesh, to live according to the flesh.",
+        "paragraph_start": true
       },
       "13": {
         "text": "For if you live according to the flesh, you shall die: but if by the Spirit you mortify the deeds of the flesh, you shall live."
@@ -808,7 +834,8 @@
         "text": "And if sons, heirs also; heirs indeed of God, and joint heirs with Christ: yet so, if we suffer with him, that we may be also glorified with him."
       },
       "18": {
-        "text": "For I reckon that the sufferings of this time are not worthy to be compared with the glory to come, that shall be revealed in us."
+        "text": "For I reckon that the sufferings of this time are not worthy to be compared with the glory to come, that shall be revealed in us.",
+        "paragraph_start": true
       },
       "19": {
         "text": "For the expectation of the creature waiteth for the revelation of the sons of God.",
@@ -832,7 +859,8 @@
         "text": "For we are saved by hope. But hope that is seen, is not hope. For what a man seeth, why doth he hope for?"
       },
       "25": {
-        "text": "But if we hope for that which we see not, we wait for it with patience."
+        "text": "But if we hope for that which we see not, we wait for it with patience.",
+        "paragraph_start": true
       },
       "26": {
         "text": "Likewise the Spirit also helpeth our infirmity. For we know not what we should pray for as we ought; but the Spirit himself asketh for us with unspeakable groanings.",
@@ -859,7 +887,8 @@
         "text": "What shall we then say to these things? If God be for us, who is against us?"
       },
       "32": {
-        "text": "He that spared not even his own Son, but delivered him up for us all, how hath he not also, with him, given us all things?"
+        "text": "He that spared not even his own Son, but delivered him up for us all, how hath he not also, with him, given us all things?",
+        "paragraph_start": true
       },
       "33": {
         "text": "Who shall accuse against the elect of God? God that justifieth."
@@ -888,7 +917,8 @@
     },
     "9": {
       "1": {
-        "text": "I speak the truth in Christ, I lie not, my conscience bearing me witness in the Holy Ghost:"
+        "text": "I speak the truth in Christ, I lie not, my conscience bearing me witness in the Holy Ghost:",
+        "paragraph_start": true
       },
       "2": {
         "text": "That I have great sadness, and continual sorrow in my heart."
@@ -907,6 +937,7 @@
       },
       "6": {
         "text": "Not as though the word of God hath miscarried. For all are not Israelites that are of Israel:",
+        "paragraph_start": true,
         "footnotes": [
           "All are not Israelites, etc.... Not all, who are the carnal seed of Israel, are true Israelites in God’s account: who, as by his free grace, he heretofore preferred Isaac before Ismael, and Jacob before Esau, so he could, and did by the like free grace, election and mercy, raise up spiritual children by faith to Abraham and Israel, from among the Gentiles, and prefer them before the carnal Jews."
         ]
@@ -936,7 +967,8 @@
         "text": "As it is written: Jacob I have loved, but Esau I have hated."
       },
       "14": {
-        "text": "What shall we say then? Is there injustice with God? God forbid."
+        "text": "What shall we say then? Is there injustice with God? God forbid.",
+        "paragraph_start": true
       },
       "15": {
         "text": "For he saith to Moses: I will have mercy on whom I will have mercy; and I will shew mercy to whom I will shew mercy."
@@ -955,6 +987,7 @@
       },
       "18": {
         "text": "Therefore he hath mercy on whom he will; and whom he will, he hardeneth.",
+        "paragraph_start": true,
         "footnotes": [
           "He hardeneth.... Not by being the cause or author of his sin, but by withholding his grace, and so leaving him in his sin, in punishment of his past demerits."
         ]
@@ -981,7 +1014,8 @@
         "text": "Even us, whom also he hath called, nor only of the Jews, but also of the Gentiles."
       },
       "25": {
-        "text": "As in Osee he saith: I will call that which was not my people, my people; and her that was not beloved, beloved; and her that had not obtained mercy, one that hath obtained mercy."
+        "text": "As in Osee he saith: I will call that which was not my people, my people; and her that was not beloved, beloved; and her that had not obtained mercy, one that hath obtained mercy.",
+        "paragraph_start": true
       },
       "26": {
         "text": "And it shall be, in the place where it was said unto them, You are not my people; there they shall be called the sons of the living God."
@@ -1013,7 +1047,8 @@
     },
     "10": {
       "1": {
-        "text": "Brethren, the will of my heart, indeed, and my prayer to God, is for them unto salvation."
+        "text": "Brethren, the will of my heart, indeed, and my prayer to God, is for them unto salvation.",
+        "paragraph_start": true
       },
       "2": {
         "text": "For I bear them witness, that they have a zeal of God, but not according to knowledge."
@@ -1037,7 +1072,8 @@
         "text": "Or who shall descend into the deep? that is, to bring up Christ again from the dead."
       },
       "8": {
-        "text": "But what saith the scripture? The word is nigh thee, even in thy mouth, and in thy heart. This is the word of faith, which we preach."
+        "text": "But what saith the scripture? The word is nigh thee, even in thy mouth, and in thy heart. This is the word of faith, which we preach.",
+        "paragraph_start": true
       },
       "9": {
         "text": "For if thou confess with thy mouth the Lord Jesus, and believe in thy heart that God hath raised him up from the dead, thou shalt be saved.",
@@ -1088,6 +1124,7 @@
       },
       "15": {
         "text": "And how shall they preach unless they be sent, as it is written: How beautiful are the feet of them that preach the gospel of peace, of them that bring glad tidings of good things!",
+        "paragraph_start": true,
         "footnotes": [
           "Unless they be sent.... Here is an evident proof against all new teachers, who have all usurped to themselves the ministry without any lawful mission, derived by succession from the apostles, to whom Christ said, John 20.21, As my Father hath sent me, I also send you."
         ],
@@ -1127,7 +1164,8 @@
     },
     "11": {
       "1": {
-        "text": "I say then: Hath God cast away his people? God forbid. For I also am an Israelite of the seed of Abraham, of the tribe of Benjamin."
+        "text": "I say then: Hath God cast away his people? God forbid. For I also am an Israelite of the seed of Abraham, of the tribe of Benjamin.",
+        "paragraph_start": true
       },
       "2": {
         "text": "God hath not cast away his people, which he foreknew. Know you not what the scripture saith of Elias; how he calleth on God against Israel?"
@@ -1151,7 +1189,8 @@
         ]
       },
       "7": {
-        "text": "What then? That which Israel sought, he hath not obtained: but the election hath obtained it; and the rest have been blinded."
+        "text": "What then? That which Israel sought, he hath not obtained: but the election hath obtained it; and the rest have been blinded.",
+        "paragraph_start": true
       },
       "8": {
         "text": "As it is written: God hath given them the spirit of insensibility; eyes that they should not see; and ears that they should not hear, until this present day.",
@@ -1175,7 +1214,8 @@
         "text": "Now if the offence of them be the riches of the world, and the diminution of them, the riches of the Gentiles; how much more the fulness of them?"
       },
       "13": {
-        "text": "For I say to you, Gentiles: as long indeed as I am the apostle of the Gentiles, I will honour my ministry,"
+        "text": "For I say to you, Gentiles: as long indeed as I am the apostle of the Gentiles, I will honour my ministry,",
+        "paragraph_start": true
       },
       "14": {
         "text": "If, by any means, I may provoke to emulation them who are my flesh, and may save some of them."
@@ -1217,7 +1257,8 @@
         "text": "For if thou wert cut out of the wild olive tree, which is natural to thee; and, contrary to nature, were grafted into the good olive tree; how much more shall they that are the natural branches, be grafted into their own olive tree?"
       },
       "25": {
-        "text": "For I would not have you ignorant, brethren, of this mystery, (lest you should be wise in your own conceits), that blindness in part has happened in Israel, until the fulness of the Gentiles should come in."
+        "text": "For I would not have you ignorant, brethren, of this mystery, (lest you should be wise in your own conceits), that blindness in part has happened in Israel, until the fulness of the Gentiles should come in.",
+        "paragraph_start": true
       },
       "26": {
         "text": "And so all Israel should be saved, as it is written: There shall come out of Sion, he that shall deliver, and shall turn away ungodliness from Jacob."
@@ -1247,7 +1288,8 @@
         ]
       },
       "33": {
-        "text": "O the depth of the riches of the wisdom and of the knowledge of God! How incomprehensible are his judgments, and how unsearchable his ways!"
+        "text": "O the depth of the riches of the wisdom and of the knowledge of God! How incomprehensible are his judgments, and how unsearchable his ways!",
+        "paragraph_start": true
       },
       "34": {
         "text": "For who hath known the mind of the Lord? Or who hath been his counsellor?"
@@ -1261,13 +1303,15 @@
     },
     "12": {
       "1": {
-        "text": "I BESEECH you therefore, brethren, by the mercy of God, that you present your bodies a living sacrifice, holy, pleasing unto God, your reasonable service."
+        "text": "I BESEECH you therefore, brethren, by the mercy of God, that you present your bodies a living sacrifice, holy, pleasing unto God, your reasonable service.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And be not conformed to this world; but be reformed in the newness of your mind, that you may prove what is the good, and the acceptable, and the perfect will of God."
       },
       "3": {
-        "text": "For I say, by the grace that is given me, to all that are among you, not to be more wise than it behoveth to be wise, but to be wise unto sobriety, and according as God hath divided to every one the measure of faith."
+        "text": "For I say, by the grace that is given me, to all that are among you, not to be more wise than it behoveth to be wise, but to be wise unto sobriety, and according as God hath divided to every one the measure of faith.",
+        "paragraph_start": true
       },
       "4": {
         "text": "For as in one body we have many members, but all the members have not the same office:"
@@ -1285,7 +1329,8 @@
         "text": "He that exhorteth, in exhorting; he that giveth, with simplicity; he that ruleth, with carefulness; he that sheweth mercy, with cheerfulness."
       },
       "9": {
-        "text": "Let love be without dissimulation. Hating that which is evil, cleaving to that which is good."
+        "text": "Let love be without dissimulation. Hating that which is evil, cleaving to that which is good.",
+        "paragraph_start": true
       },
       "10": {
         "text": "Loving one another with the charity of brotherhood, with honour preventing one another."
@@ -1306,7 +1351,8 @@
         "text": "Rejoice with them that rejoice; weep with them that weep."
       },
       "16": {
-        "text": "Being of one mind one towards another. Not minding high things, but consenting to the humble. Be not wise in your own conceits."
+        "text": "Being of one mind one towards another. Not minding high things, but consenting to the humble. Be not wise in your own conceits.",
+        "paragraph_start": true
       },
       "17": {
         "text": "To no man rendering evil for evil. Providing good things, not only in the sight of God, but also in the sight of all men."
@@ -1326,7 +1372,8 @@
     },
     "13": {
       "1": {
-        "text": "Let every soul be subject to higher powers: for there is no power but from God: and those that are, are ordained of God."
+        "text": "Let every soul be subject to higher powers: for there is no power but from God: and those that are, are ordained of God.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Therefore he that resisteth the power, resisteth the ordinance of God. And they that resist, purchase to themselves damnation."
@@ -1338,7 +1385,8 @@
         "text": "For he is God’s minister to thee, for good. But if thou do that which is evil, fear: for he beareth not the sword in vain. For he is God’s minister: an avenger to execute wrath upon him that doth evil."
       },
       "5": {
-        "text": "Wherefore be subject of necessity, not only for wrath, but also for conscience’ sake."
+        "text": "Wherefore be subject of necessity, not only for wrath, but also for conscience’ sake.",
+        "paragraph_start": true
       },
       "6": {
         "text": "For therefore also you pay tribute. For they are the ministers of God, serving unto this purpose."
@@ -1370,7 +1418,8 @@
     },
     "14": {
       "1": {
-        "text": "Now him that is weak in faith, take unto you: not in disputes about thoughts."
+        "text": "Now him that is weak in faith, take unto you: not in disputes about thoughts.",
+        "paragraph_start": true
       },
       "2": {
         "text": "For one believeth that he may eat all things: but he that is weak, let him eat herbs.",
@@ -1409,7 +1458,8 @@
         "text": "For it is written: As I live, saith the Lord, every knee shall bow to me, and every tongue shall confess to God."
       },
       "12": {
-        "text": "Therefore every one of us shall render account to God for himself."
+        "text": "Therefore every one of us shall render account to God for himself.",
+        "paragraph_start": true
       },
       "13": {
         "text": "Let us not therefore judge one another any more. But judge this rather, that you put not a stumblingblock or a scandal in your brother’s way."
@@ -1450,7 +1500,8 @@
     },
     "15": {
       "1": {
-        "text": "Now we that are stronger, ought to bear the infirmities of the weak, and not to please ourselves."
+        "text": "Now we that are stronger, ought to bear the infirmities of the weak, and not to please ourselves.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Let every one of you please his neighbour unto good, to edification."
@@ -1468,7 +1519,8 @@
         "text": "That with one mind, and with one mouth, you may glorify God and the Father of our Lord Jesus Christ."
       },
       "7": {
-        "text": "Wherefore receive one another, as Christ also hath received you unto the honour of God."
+        "text": "Wherefore receive one another, as Christ also hath received you unto the honour of God.",
+        "paragraph_start": true
       },
       "8": {
         "text": "For I say that Christ Jesus was minister of the circumcision for the truth of God, to confirm the promises made unto the fathers.",
@@ -1489,7 +1541,8 @@
         "text": "And again Isaias saith: There shall be a root of Jesse; and he that shall rise up to rule the Gentiles, in him the Gentiles shall hope."
       },
       "13": {
-        "text": "Now the God of hope fill you with all joy and peace in believing; that you may abound in hope, and in the power of the Holy Ghost."
+        "text": "Now the God of hope fill you with all joy and peace in believing; that you may abound in hope, and in the power of the Holy Ghost.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And I myself also, my brethren, am assured of you, that you also are full of love, replenished with all knowledge, so that you are able to admonish one another."
@@ -1510,7 +1563,8 @@
         "text": "By the virtue of signs and wonders, in the power of the Holy Ghost, so that from Jerusalem round about as far as unto Illyricum, I have replenished the gospel of Christ."
       },
       "20": {
-        "text": "And I have so preached this gospel, not where Christ was named, lest I should build upon another man’s foundation."
+        "text": "And I have so preached this gospel, not where Christ was named, lest I should build upon another man’s foundation.",
+        "paragraph_start": true
       },
       "21": {
         "text": "But as it is written: They to whom he was not spoken of, shall see, and they that have not heard shall understand."
@@ -1540,7 +1594,8 @@
         "text": "And I know, that when I come to you, I shall come in the abundance of the blessing of the gospel of Christ."
       },
       "30": {
-        "text": "I beseech you therefore, brethren, through our Lord Jesus Christ, and by the charity of the Holy Ghost, that you help me in your prayers for me to God,"
+        "text": "I beseech you therefore, brethren, through our Lord Jesus Christ, and by the charity of the Holy Ghost, that you help me in your prayers for me to God,",
+        "paragraph_start": true
       },
       "31": {
         "text": "That I may be delivered from the unbelievers that are in Judea, and that the oblation of my service may be acceptable in Jerusalem to the saints."
@@ -1554,7 +1609,8 @@
     },
     "16": {
       "1": {
-        "text": "And I commend to you Phebe, our sister, who is in the ministry of the church, that is in Cenchrae:"
+        "text": "And I commend to you Phebe, our sister, who is in the ministry of the church, that is in Cenchrae:",
+        "paragraph_start": true
       },
       "2": {
         "text": "That you receive her in the Lord as becometh saints; and that you assist her in whatsoever business she shall have need of you. For she also hath assisted many, and myself also."
@@ -1575,7 +1631,8 @@
         "text": "Salute Andronicus and Junias, my kinsmen and fellow prisoners: who are of note among the apostles, who also were in Christ before me."
       },
       "8": {
-        "text": "Salute Ampliatus, most beloved to me in the Lord."
+        "text": "Salute Ampliatus, most beloved to me in the Lord.",
+        "paragraph_start": true
       },
       "9": {
         "text": "Salute Urbanus, our helper in Christ Jesus, and Stachys, my beloved."
@@ -1602,7 +1659,8 @@
         "text": "Salute one another with an holy kiss. All the churches of Christ salute you."
       },
       "17": {
-        "text": "Now I beseech you, brethren, to mark them who make dissensions and offences contrary to the doctrine which you have learned, and avoid them."
+        "text": "Now I beseech you, brethren, to mark them who make dissensions and offences contrary to the doctrine which you have learned, and avoid them.",
+        "paragraph_start": true
       },
       "18": {
         "text": "For they that are such, serve not Christ our Lord, but their own belly; and by pleasing speeches and good words, seduce the hearts of the innocent."
@@ -1614,7 +1672,8 @@
         "text": "And the God of peace crush Satan under your feet speedily. The grace of our Lord Jesus Christ be with you."
       },
       "21": {
-        "text": "Timothy, my fellow labourer, saluteth you, and Lucius, and Jason, and Sosipater, my kinsmen."
+        "text": "Timothy, my fellow labourer, saluteth you, and Lucius, and Jason, and Sosipater, my kinsmen.",
+        "paragraph_start": true
       },
       "22": {
         "text": "I Tertius, who wrote this epistle, salute you in the Lord."
@@ -1626,7 +1685,8 @@
         "text": "The grace of our Lord Jesus Christ be with you all. Amen."
       },
       "25": {
-        "text": "Now to him that is able to establish you, according to my gospel, and the preaching of Jesus Christ, according to the revelation of the mystery, which was kept secret from eternity,"
+        "text": "Now to him that is able to establish you, according to my gospel, and the preaching of Jesus Christ, according to the revelation of the mystery, which was kept secret from eternity,",
+        "paragraph_start": true
       },
       "26": {
         "text": "(Which now is made manifest by the scriptures of the prophets, according to the precept of the eternal God, for the obedience of faith,) known among all nations;"

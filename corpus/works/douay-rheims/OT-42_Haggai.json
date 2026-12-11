@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "In the second year of Darius the king, in the sixth month, in the first day of the month, the word of the Lord came by the hand of Aggeus the prophet, to Zorobabel the son of Salathiel, governor of Juda, and to Jesus the son of Josedec the high priest, saying:"
+        "text": "In the second year of Darius the king, in the sixth month, in the first day of the month, the word of the Lord came by the hand of Aggeus the prophet, to Zorobabel the son of Salathiel, governor of Juda, and to Jesus the son of Josedec the high priest, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Thus saith the Lord of hosts, saying: This people saith: The time is not yet come for building the house of the Lord."
@@ -35,7 +36,8 @@
         "text": "You have sowed much, and brought in little: you have eaten, but have not had enough: you have drunk, but have not been filled with drink: you have clothed yourselves, but have not been warmed: and he that hath earned wages, put them into a bag with holes."
       },
       "7": {
-        "text": "Thus saith the Lord of hosts: Set Your hearts upon your ways:"
+        "text": "Thus saith the Lord of hosts: Set Your hearts upon your ways:",
+        "paragraph_start": true
       },
       "8": {
         "text": "Go up to the mountain, bring timber, and build the house: and it shall be acceptable to me, and I shall be glorified, saith the Lord."
@@ -50,7 +52,8 @@
         "text": "And I called for a drought upon the land, and upon the mountains, and upon the corn, and upon the wine, and upon the oil, and upon all that the ground bringeth forth, and upon men, and upon beasts, and upon all the labour of the hands."
       },
       "12": {
-        "text": "Then Zorobabel the son of Salathiel, and Jesus the son of Josedec the high priest, and all the remnant of the people hearkened to the voice of the Lord their God, and to the words of Aggeus the prophet, as the Lord their God sent him to them: and the people feared before the Lord."
+        "text": "Then Zorobabel the son of Salathiel, and Jesus the son of Josedec the high priest, and all the remnant of the people hearkened to the voice of the Lord their God, and to the words of Aggeus the prophet, as the Lord their God sent him to them: and the people feared before the Lord.",
+        "paragraph_start": true
       },
       "13": {
         "text": "And Aggeus the messenger of the Lord, as one of the messengers of the Lord, spoke, saying to the people: I am with you, saith the Lord."
@@ -61,10 +64,12 @@
     },
     "2": {
       "1": {
-        "text": "In the four and twentieth day of the month, in the sixth month, in the second year of Darius the king, they began."
+        "text": "In the four and twentieth day of the month, in the sixth month, in the second year of Darius the king, they began.",
+        "paragraph_start": true
       },
       "2": {
-        "text": "And in the seventh month, the word of the Lord came by the hand of Aggeus the prophet, saying:"
+        "text": "And in the seventh month, the word of the Lord came by the hand of Aggeus the prophet, saying:",
+        "paragraph_start": true
       },
       "3": {
         "text": "Speak to Zorobabel the son of Salathiel the governor of Juda, and to Jesus the son of Josedec the high priest, and to the rest of the people, saying:"
@@ -91,7 +96,8 @@
         "text": "Great shall be the glory of this last house more than of the first, saith the Lord of hosts: and in this place I will give peace, saith the Lord of hosts."
       },
       "11": {
-        "text": "In the four and twentieth day of the ninth month, in the second year of Darius the king, the word of the Lord came to Aggeus the prophet, saying:"
+        "text": "In the four and twentieth day of the ninth month, in the second year of Darius the king, the word of the Lord came to Aggeus the prophet, saying:",
+        "paragraph_start": true
       },
       "12": {
         "text": "Thus saith the Lord of hosts: Ask the priests the law, saying:"
@@ -150,7 +156,8 @@
         "text": "Is the seed as yet sprung up? or hath the vine, and the fig tree, and the pomegranate, and the olive tree as yet flourished? from this day I will bless you."
       },
       "21": {
-        "text": "And the word of the Lord came a second time to Aggeus in the four and twentieth day of the month, saying:"
+        "text": "And the word of the Lord came a second time to Aggeus in the four and twentieth day of the month, saying:",
+        "paragraph_start": true
       },
       "22": {
         "text": "Speak to Zorobabel the governor of Juda, saying: I will move both heaven and earth."

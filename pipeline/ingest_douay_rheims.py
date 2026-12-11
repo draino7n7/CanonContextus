@@ -78,6 +78,31 @@ _PG_ALL_CAPS_RE = re.compile(r"^[A-Z0-9 ,.’'\-:;]+$")
 
 _SCRIPREF_RE = re.compile(r'<scripRef(?:\s+passage="[^"]*")?>(.*?)</scripRef>', re.DOTALL)
 
+POETIC_WHOLE_BOOKS: Set[str] = {"Ps", "Song", "Prov", "Wis"}
+POETIC_PROLOGUE_BOOKS: Set[str] = {"Sir", "Lam"}
+_PS118_SECTION_HEADERS: Set[str] = {
+    "ALEPH.", "BETH.", "GIMEL.", "DALETH.", "HE.", "VAU.", "ZAIN.", "HETH.",
+    "TETH.", "JOD.", "CAPH.", "LAMED.", "MEM.", "NUN.", "SAMECH.", "AIN.",
+    "PHE.", "SADE.", "COPH.", "RES.", "SIN.", "TAU.", "THAU.",
+}
+_SENTENCE_END_RE = re.compile(r'[.?!][\'")\]’”*]*$')
+_COLON_SUBORD_RE = re.compile(
+    r"^(?:Who|Whom|Whose|Which|Where|Whereby|Wherein|Whereof|That|Until|Till|Although|Though)\b"
+)
+_TRANSITION_OPENER_RE = re.compile(
+    r"^(?:And it came to pass|Now it came to pass|In those days|After these things|"
+    r"And after these things|After this|The next day|In the meantime|When therefore|"
+    r"And when|Now when|But when|Then |Therefore |Moreover |Nevertheless |Wherefore |"
+    r"Now |And the Lord|And Jesus|Then Jesus|Jesus therefore|And Mary|And he said|"
+    r"And they said|Hear |Thus saith|Amen, amen|Finally|Lastly)\b"
+)
+_EXPLANATORY_OPENER_RE = re.compile(r"^(?:For |Because )")
+
+PROSE_MIN_PARAGRAPH_VERSES = 4
+PROSE_TARGET_PARAGRAPH_VERSES = 7
+PROSE_MAX_PARAGRAPH_VERSES = 12
+POETRY_MAX_STANZA_VERSES = 14
+
 # Mapping from CrossWire TSK book abbreviations to canonical OSIS IDs
 TSK_BOOK_MAP: Dict[str, str] = {
     "Ge": "Gen",
@@ -243,6 +268,26 @@ def ensure_usfm_dir(
     with zipfile.ZipFile(zip_path) as zf:
         zf.extractall(extracted)
     return extracted
+
+
+def ensure_engkjv_usfm_dir(
+    source_dir: Path,
+    skip_download: bool = False,
+) -> Path:
+    """Locate or download and extract the public-domain eng-kjv2006 USFM directory."""
+    kjv_usfm_dir = source_dir / "eng_kjv" / "usfm"
+    if kjv_usfm_dir.exists() and any(kjv_usfm_dir.glob("*.usfm")):
+        return kjv_usfm_dir
+
+    kjv_zip = download_if_missing(
+        ENGKJV_USFM_ZIP_URL,
+        source_dir / "eng_kjv" / "eng-kjv2006_usfm.zip",
+        skip_download=skip_download,
+    )
+    kjv_usfm_dir.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(kjv_zip) as zf:
+        zf.extractall(kjv_usfm_dir)
+    return kjv_usfm_dir
 
 
 def _clean_usfm_note_payload(raw_note: str, note_kind: str) -> str:
@@ -517,6 +562,292 @@ def parse_pg1581_challoner_notes_and_prologues(
     return notes_by_coord, prologues
 
 
+def parse_pg1581_ps118_stanzas(pg_text: Optional[str]) -> Set[int]:
+    """
+    Extract Psalm 118 (`ALEPH` through `THAU`/`TAU`) 8-verse acrostic stanza openings
+    from Project Gutenberg eBook #1581 text.
+    """
+    default_stanzas = {1 + 8 * i for i in range(22)}
+    if not pg_text:
+        return default_stanzas
+
+    start_marker = "*** START OF THE PROJECT GUTENBERG"
+    end_marker = "*** END OF THE PROJECT GUTENBERG"
+    start_idx = pg_text.find(start_marker)
+    end_idx = pg_text.find(end_marker)
+    body = pg_text[start_idx:end_idx] if start_idx != -1 and end_idx != -1 else pg_text
+
+    ch118_match = re.search(r"Psalms Chapter 118\b(.*)$", body, re.DOTALL)
+    if not ch118_match:
+        return default_stanzas
+    section = ch118_match.group(1)
+    next_ch = re.search(r"Psalms Chapter 119\b", section)
+    if next_ch:
+        section = section[: next_ch.start()]
+
+    stanza_starts: Set[int] = set()
+    expect_verse = False
+    for raw_p in re.split(r"\r?\n\s*\r?\n", section):
+        pf = re.sub(r"\s+", " ", raw_p.strip())
+        if not pf:
+            continue
+        if pf in _PS118_SECTION_HEADERS:
+            expect_verse = True
+            continue
+        if expect_verse:
+            m_v = re.match(r"^118:(\d+)\.", pf)
+            if m_v:
+                stanza_starts.add(int(m_v.group(1)))
+                expect_verse = False
+
+    return stanza_starts if len(stanza_starts) == 22 else default_stanzas
+
+
+def is_poetic_verse(osis: str, ch_key: str, verse_num: int) -> bool:
+    """Return True when a Douay-Rheims verse belongs to a poetic/psalter book or section."""
+    if osis in POETIC_WHOLE_BOOKS:
+        return True
+    if osis in POETIC_PROLOGUE_BOOKS:
+        return ch_key != "P"
+    if osis == "Job":
+        ch_num = int(ch_key)
+        return (3 <= ch_num <= 41) or (ch_num == 42 and 1 <= verse_num <= 6)
+    return False
+
+
+def parse_engkjv_flow_markers(
+    kjv_usfm_dir: Path, catalog: VersificationCatalog
+) -> Tuple[Dict[str, Dict[str, Set[int]]], Dict[str, Dict[str, Set[int]]]]:
+    """
+    Parse `\\p` paragraph markers and `\\b` poetic stanza markers from public-domain
+    `eng-kjv2006` USFM files and map them to Douay-Rheims Vulgate coordinates via
+    `VersificationCatalog`.
+    """
+    _, _, kjv_max_v = _build_kjv_slots_and_bounds(kjv_usfm_dir, catalog)
+    by_usfm = {b.usfm: b for b in catalog.all_books()}
+    kjv_p: Dict[str, Dict[str, Set[int]]] = {}
+    kjv_b: Dict[str, Dict[str, Set[int]]] = {}
+
+    for usfm_path in sorted(kjv_usfm_dir.glob("*.usfm")):
+        raw = usfm_path.read_text(encoding="utf-8")
+        m_id = re.search(r"^\\id\s+(\S+)", raw, re.MULTILINE)
+        if not m_id:
+            continue
+        binfo = by_usfm.get(m_id.group(1).strip().upper())
+        if binfo is None:
+            continue
+
+        cur_ch: Optional[int] = None
+        pending_p = False
+        pending_b = False
+
+        for line in raw.splitlines():
+            stripped = line.strip()
+            if not stripped:
+                continue
+            m_ch = re.match(r"^\\c\s+(\d+)", stripped)
+            if m_ch:
+                cur_ch = int(m_ch.group(1))
+                pending_p = False
+                pending_b = False
+                continue
+            if stripped == "\\p":
+                pending_p = True
+                continue
+            if stripped == "\\b":
+                pending_b = True
+                continue
+            m_v = re.match(r"^\\v\s+(\d+)", stripped)
+            if m_v and cur_ch is not None:
+                v_num = int(m_v.group(1))
+                if pending_p or pending_b:
+                    mapped_ids = kjv_to_vulgate_ids(
+                        binfo.osis, cur_ch, v_num, catalog, kjv_max_v
+                    )
+                    if mapped_ids:
+                        _, coord = mapped_ids[0].split(":", 1)
+                        d_osis, d_ch, d_v = coord.split(".")
+                        d_v_int = int(d_v)
+                        if pending_p:
+                            kjv_p.setdefault(d_osis, {}).setdefault(d_ch, set()).add(d_v_int)
+                        if pending_b:
+                            kjv_b.setdefault(d_osis, {}).setdefault(d_ch, set()).add(d_v_int)
+                pending_p = False
+                pending_b = False
+
+    return kjv_p, kjv_b
+
+
+def _is_valid_prose_break(verses: Dict[str, Dict[str, Any]], verse_num: int) -> bool:
+    """Return True when breaking before `verse_num` does not split a sentence mid-clause."""
+    if verse_num <= 1 or str(verse_num - 1) not in verses:
+        return True
+    prev_txt = str(verses[str(verse_num - 1)]["text"]).strip()
+    cur_txt = str(verses[str(verse_num)]["text"]).strip()
+    if _SENTENCE_END_RE.search(prev_txt):
+        return True
+    if prev_txt.endswith(":") and not _COLON_SUBORD_RE.match(cur_txt):
+        return True
+    return False
+
+
+def _subdivide_long_span(
+    verses: Dict[str, Dict[str, Any]],
+    span_start: int,
+    span_end_exclusive: int,
+    min_verses: int = PROSE_MIN_PARAGRAPH_VERSES,
+    target_verses: int = PROSE_TARGET_PARAGRAPH_VERSES,
+    max_verses: int = PROSE_MAX_PARAGRAPH_VERSES,
+) -> List[int]:
+    """
+    Deterministically split an unbroken span `[span_start, span_end_exclusive)` at
+    terminal sentence boundaries (`[.?!]`) into comfortable multi-verse sections.
+    """
+    breaks: List[int] = []
+    cur = span_start
+    while span_end_exclusive - cur > max_verses:
+        lo = cur + min_verses
+        hi = min(span_end_exclusive - min_verses, cur + max_verses)
+        candidates = [
+            v
+            for v in range(lo, hi + 1)
+            if _SENTENCE_END_RE.search(str(verses[str(v - 1)]["text"]).strip())
+        ]
+        if not candidates:
+            candidates = [
+                v
+                for v in range(lo, span_end_exclusive - min_verses + 1)
+                if _SENTENCE_END_RE.search(str(verses[str(v - 1)]["text"]).strip())
+            ]
+            if not candidates:
+                break
+
+        best_v = candidates[0]
+        best_score = -(10**9)
+        for v in candidates:
+            cur_txt = str(verses[str(v)]["text"]).strip()
+            score = -abs((v - cur) - target_verses)
+            if _TRANSITION_OPENER_RE.match(cur_txt):
+                score += 8
+            if _EXPLANATORY_OPENER_RE.match(cur_txt):
+                score -= 4
+            if score > best_score:
+                best_score = score
+                best_v = v
+        breaks.append(best_v)
+        cur = best_v
+
+    return breaks
+
+
+def compute_chapter_flow_flags(
+    osis: str,
+    ch_key: str,
+    verses: Dict[str, Dict[str, Any]],
+    kjv_p: Dict[str, Dict[str, Set[int]]],
+    kjv_b: Dict[str, Dict[str, Set[int]]],
+    ps118_stanzas: Set[int],
+) -> Tuple[Set[int], Set[int], Set[int]]:
+    """
+    Compute `(paragraph_starts, poetic_verses, stanza_starts)` for a single chapter.
+
+    Ensures `paragraph_starts` and `poetic_verses` are strictly disjoint, `stanza_starts`
+    is a subset of `poetic_verses`, and prose paragraphs never split mid-sentence.
+    """
+    v_nums = sorted(int(k) for k in verses.keys())
+    prose_vs = [v for v in v_nums if not is_poetic_verse(osis, ch_key, v)]
+    poetic_vs = [v for v in v_nums if is_poetic_verse(osis, ch_key, v)]
+
+    para_starts: Set[int] = set()
+    if prose_vs:
+        p_lo, p_hi = prose_vs[0], prose_vs[-1] + 1
+        para_starts.add(p_lo)
+        if osis == "Esth" and ch_key == "10" and 4 in prose_vs:
+            para_starts.add(4)
+        if osis == "Dan" and ch_key == "3":
+            for dv in (25, 51, 91):
+                if dv in prose_vs:
+                    para_starts.add(dv)
+
+        raw_kjv_p = sorted(
+            v for v in kjv_p.get(osis, {}).get(ch_key, set()) if p_lo < v < p_hi
+        )
+        for v in raw_kjv_p:
+            if _is_valid_prose_break(verses, v):
+                para_starts.add(v)
+            else:
+                for off in range(1, 4):
+                    nv = v + off
+                    if nv < p_hi and _is_valid_prose_break(verses, nv):
+                        if not any(abs(nv - ex) <= 1 for ex in para_starts):
+                            para_starts.add(nv)
+                        break
+
+        sorted_p = sorted(para_starts)
+        bounds = [*sorted_p, p_hi]
+        for idx in range(len(sorted_p)):
+            para_starts.update(_subdivide_long_span(verses, bounds[idx], bounds[idx + 1]))
+
+    stanza_starts: Set[int] = set()
+    if poetic_vs:
+        q_lo, q_hi = poetic_vs[0], poetic_vs[-1] + 1
+        stanza_starts.add(q_lo)
+
+        if osis == "Ps":
+            if ch_key == "118":
+                stanza_starts.update(v for v in ps118_stanzas if q_lo <= v < q_hi)
+            else:
+                for v in sorted(kjv_b.get("Ps", {}).get(ch_key, set())):
+                    if q_lo < v < q_hi:
+                        prev_txt = str(verses[str(v - 1)]["text"]).strip()
+                        if prev_txt and prev_txt[-1].isalpha():
+                            for off in range(1, 3):
+                                nv = v + off
+                                if nv < q_hi and _SENTENCE_END_RE.search(
+                                    str(verses[str(nv - 1)]["text"]).strip()
+                                ):
+                                    stanza_starts.add(nv)
+                                    break
+                        else:
+                            stanza_starts.add(v)
+        elif osis == "Lam" and ch_key == "3":
+            prev_prefix: Optional[str] = None
+            for v in poetic_vs:
+                prefix = str(verses[str(v)]["text"]).split(".", 1)[0].strip()
+                if prefix != prev_prefix:
+                    stanza_starts.add(v)
+                    prev_prefix = prefix
+        else:
+            raw_kjv_stanzas = sorted(
+                v for v in kjv_p.get(osis, {}).get(ch_key, set()) if q_lo < v < q_hi
+            )
+            for v in raw_kjv_stanzas:
+                if _is_valid_prose_break(verses, v):
+                    stanza_starts.add(v)
+                else:
+                    for off in range(1, 3):
+                        nv = v + off
+                        if nv < q_hi and _is_valid_prose_break(verses, nv):
+                            stanza_starts.add(nv)
+                            break
+
+            sorted_s = sorted(stanza_starts)
+            bounds = [*sorted_s, q_hi]
+            for idx in range(len(sorted_s)):
+                stanza_starts.update(
+                    _subdivide_long_span(
+                        verses,
+                        bounds[idx],
+                        bounds[idx + 1],
+                        min_verses=PROSE_MIN_PARAGRAPH_VERSES,
+                        target_verses=PROSE_TARGET_PARAGRAPH_VERSES,
+                        max_verses=POETRY_MAX_STANZA_VERSES,
+                    )
+                )
+
+    return para_starts, set(poetic_vs), stanza_starts
+
+
 def _build_valid_node_sets(
     parsed_books: Dict[str, ParsedUSFMBook]
 ) -> Tuple[Set[str], Set[str]]:
@@ -575,6 +906,9 @@ def build_douay_rheims_corpus(
     usfm_dir: Path,
     pg_path: Optional[Path],
     catalog: VersificationCatalog,
+    source_dir: Optional[Path] = None,
+    kjv_usfm_dir: Optional[Path] = None,
+    skip_download: bool = False,
 ) -> Dict[str, Any]:
     """
     Build all 73 Douay-Rheims book JSON payloads and manifest.json, and register
@@ -595,10 +929,19 @@ def build_douay_rheims_corpus(
 
     pg_notes: Dict[Tuple[str, str, str], List[str]] = {}
     pg_prologues: Dict[str, str] = {}
+    pg_text: Optional[str] = None
     if pg_path is not None and pg_path.exists():
+        pg_text = pg_path.read_text(encoding="utf-8")
         pg_notes, pg_prologues = parse_pg1581_challoner_notes_and_prologues(
-            pg_path.read_text(encoding="utf-8"), catalog
+            pg_text, catalog
         )
+
+    resolved_kjv_dir = kjv_usfm_dir or ensure_engkjv_usfm_dir(
+        source_dir or (repo_root / ".cache"),
+        skip_download=skip_download,
+    )
+    kjv_p, kjv_b = parse_engkjv_flow_markers(resolved_kjv_dir, catalog)
+    ps118_stanzas = parse_pg1581_ps118_stanzas(pg_text)
 
     # Inject Sirach & Lamentations Prologues ("P") when available and marked has_prologue
     for binfo in catalog.all_books():
@@ -643,6 +986,14 @@ def build_douay_rheims_corpus(
 
         for ch_key in ordered_ch_keys:
             ch_verses = pbook.chapters[ch_key]
+            para_starts, poetic_vs, stanza_starts = compute_chapter_flow_flags(
+                osis=binfo.osis,
+                ch_key=ch_key,
+                verses=ch_verses,
+                kjv_p=kjv_p,
+                kjv_b=kjv_b,
+                ps118_stanzas=ps118_stanzas,
+            )
             out_ch: Dict[str, Dict[str, Any]] = {}
             for v_key in sorted(ch_verses.keys(), key=lambda x: int(x)):
                 raw_v = ch_verses[v_key]
@@ -670,7 +1021,14 @@ def build_douay_rheims_corpus(
                     valid_chapters=valid_chapters,
                 )
 
+                v_num = int(v_key)
                 verse_obj: Dict[str, Any] = {"text": v_text}
+                if v_num in para_starts:
+                    verse_obj["paragraph_start"] = True
+                if v_num in poetic_vs:
+                    verse_obj["poetry"] = True
+                if v_num in stanza_starts:
+                    verse_obj["stanza_start"] = True
                 if combined_notes:
                     verse_obj["footnotes"] = combined_notes
                     total_footnotes += len(combined_notes)
@@ -971,16 +1329,7 @@ def build_tsk_cross_reference_links(
         with zipfile.ZipFile(zip_path) as zf:
             zf.extractall(tsk_extracted)
 
-    kjv_usfm_dir = source_dir / "eng_kjv" / "usfm"
-    if not kjv_usfm_dir.exists() or not any(kjv_usfm_dir.glob("*.usfm")):
-        kjv_zip = download_if_missing(
-            ENGKJV_USFM_ZIP_URL,
-            source_dir / "eng_kjv" / "eng-kjv2006_usfm.zip",
-            skip_download=skip_download,
-        )
-        kjv_usfm_dir.mkdir(parents=True, exist_ok=True)
-        with zipfile.ZipFile(kjv_zip) as zf:
-            zf.extractall(kjv_usfm_dir)
+    kjv_usfm_dir = ensure_engkjv_usfm_dir(source_dir, skip_download=skip_download)
 
     ot_slots, nt_slots, kjv_max_v = _build_kjv_slots_and_bounds(kjv_usfm_dir, catalog)
     ot_txt = _read_zcom_entries(tsk_mod_dir, "ot")
@@ -1196,6 +1545,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         usfm_dir=usfm_dir,
         pg_path=pg_path,
         catalog=catalog,
+        source_dir=source_dir,
+        skip_download=args.skip_download,
     )
     print(
         f"Ingested douay-rheims: {stats['books']} books, {stats['verses']} verses/prologues, "
