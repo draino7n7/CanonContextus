@@ -216,7 +216,7 @@ describe("CardDeck Layout, Stack Mutations, Left Spines & Mobile Switcher", () =
     expect(cards[0]).toHaveClass("study-card--active");
   });
 
-  it("supports mobile compact chain breadcrumb switcher navigation", async () => {
+  it("supports mobile compact chain breadcrumb switcher navigation when switching into Study Mode", async () => {
     const user = userEvent.setup();
     Object.defineProperty(window, "innerWidth", {
       value: 390,
@@ -234,6 +234,11 @@ describe("CardDeck Layout, Stack Mutations, Left Spines & Mobile Switcher", () =
 
     render(<App client={client} />);
     await screen.findByText(/Except you eat the flesh of the Son of man/i);
+
+    // Mobile defaults to Read Mode; return to Study Chain to access mobile CardDeck switcher
+    await user.click(
+      await screen.findByRole("button", { name: "Return to Study Chain" }),
+    );
     await screen.findByRole("link", { name: "Read CCC 1384 on Vatican.va" });
 
     const track = screen.getByLabelText("Horizontal Card Deck");

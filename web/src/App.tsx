@@ -1,11 +1,18 @@
 import { useEffect, useState } from "react";
-import { LibraryHeader } from "./components/LibraryHeader";
-import { LibraryFooter } from "./components/LibraryFooter";
 import { CardDeck } from "./components/CardDeck";
+import { LibraryFooter } from "./components/LibraryFooter";
+import { LibraryHeader } from "./components/LibraryHeader";
+import { ReadBookFrame } from "./components/ReadBookFrame";
 import { TocDrawer } from "./components/TocDrawer";
 import { WelcomeShelf } from "./components/WelcomeShelf";
 import { dataClient, type StaticDataClient } from "./data/client";
 import type { PagefindClient } from "./lib/pagefindClient";
+import {
+  applyReaderModeToDocument,
+  getInitialReaderMode,
+  persistReaderMode,
+  type ReaderMode,
+} from "./lib/readerMode";
 import {
   applyThemeToDocument,
   getInitialTheme,
@@ -23,6 +30,9 @@ export interface AppProps {
 export function App({ client = dataClient, searchClient }: AppProps) {
   const studyChain = useStudyChain();
   const [theme, setTheme] = useState<ThemeMode>(() => getInitialTheme());
+  const [readerMode, setReaderMode] = useState<ReaderMode>(() =>
+    getInitialReaderMode(),
+  );
   const [catalog, setCatalog] = useState<CatalogData | null>(null);
   const [loadingCatalog, setLoadingCatalog] = useState<boolean>(true);
   const [catalogError, setCatalogError] = useState<string | null>(null);
@@ -33,6 +43,10 @@ export function App({ client = dataClient, searchClient }: AppProps) {
     applyThemeToDocument(theme);
     persistTheme(theme);
   }, [theme]);
+
+  useEffect(() => {
+    applyReaderModeToDocument(readerMode);
+  }, [readerMode]);
 
   useEffect(() => {
     let cancelled = false;
@@ -67,13 +81,22 @@ export function App({ client = dataClient, searchClient }: AppProps) {
     setTheme((prev) => (prev === "light" ? "dark" : "light"));
   };
 
+  const handleChangeReaderMode = (nextMode: ReaderMode) => {
+    setReaderMode(nextMode);
+    persistReaderMode(nextMode);
+  };
+
   const handleBrowseWork = (work: string) => {
     setTocSelectedWork(work);
     setTocOpen(true);
   };
 
   const handleSelectNode = (nodeId: string, mode: "open" | "append") => {
-    if (mode === "append" && studyChain.chain.length > 0) {
+    if (
+      mode === "append" &&
+      readerMode === "study" &&
+      studyChain.chain.length > 0
+    ) {
       studyChain.appendNode(nodeId);
       return;
     }
@@ -86,10 +109,12 @@ export function App({ client = dataClient, searchClient }: AppProps) {
         chainLength={studyChain.chain.length}
         shareUrl={studyChain.shareUrl}
         theme={theme}
+        readerMode={readerMode}
         tocOpen={tocOpen}
         client={client}
         searchClient={searchClient}
         onSelectJumpNode={handleSelectNode}
+        onChangeReaderMode={handleChangeReaderMode}
         onToggleToc={() => setTocOpen((prev) => !prev)}
         onToggleTheme={handleToggleTheme}
         onClearChain={studyChain.clearChain}
@@ -101,9 +126,22 @@ export function App({ client = dataClient, searchClient }: AppProps) {
             catalog={catalog}
             catalogError={catalogError}
             loadingCatalog={loadingCatalog}
+            readerMode={readerMode}
             onOpenChain={studyChain.openChain}
             onOpenSingle={studyChain.openSingle}
             onBrowseWork={handleBrowseWork}
+            onSwitchMode={handleChangeReaderMode}
+          />
+        ) : readerMode === "read" ? (
+          <ReadBookFrame
+            chain={studyChain.chain}
+            activeIndex={studyChain.activeIndex}
+            client={client}
+            onReplaceNode={studyChain.replaceCardNode}
+            onOpenAfterCard={studyChain.openAfterCard}
+            onCloseCard={studyChain.closeCard}
+            onClearChain={studyChain.clearChain}
+            onReturnToStudyMode={() => handleChangeReaderMode("study")}
           />
         ) : (
           <CardDeck
@@ -126,7 +164,7 @@ export function App({ client = dataClient, searchClient }: AppProps) {
         client={client}
         works={catalog?.works ?? []}
         selectedWork={tocSelectedWork}
-        hasActiveChain={studyChain.chain.length > 0}
+        hasActiveChain={readerMode === "study" && studyChain.chain.length > 0}
         onSelectWork={setTocSelectedWork}
         onSelectNode={handleSelectNode}
         onClose={() => setTocOpen(false)}
