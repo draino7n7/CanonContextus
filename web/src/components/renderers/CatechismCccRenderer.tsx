@@ -10,7 +10,7 @@ import {
 
 export interface CatechismCccRendererProps extends NodeRendererContextProps {
   chunk: CatechismCccChunkData;
-  setFocusedElement: (el: HTMLDivElement | null) => void;
+  setFocusedElement: (el: HTMLElement | null) => void;
 }
 
 function splitCccCitations(citations?: readonly ScriptureCitation[]): {
@@ -32,16 +32,135 @@ function splitCccCitations(citations?: readonly ScriptureCitation[]): {
   return { scripture, internal };
 }
 
+function CatechismCccReadView({
+  chunk,
+  focusNodeId,
+  setFocusedElement,
+  onSwitchToStudyMode,
+}: Pick<
+  CatechismCccRendererProps,
+  "chunk" | "focusNodeId" | "setFocusedElement" | "onSwitchToStudyMode"
+>) {
+  const hierarchySteps = [
+    chunk.part_title,
+    chunk.section_title,
+    chunk.chapter_title,
+    chunk.article_title,
+    chunk.subsection_title,
+  ].filter((item): item is string => Boolean(item && item.trim()));
+  const firstNodeId = chunk.nodes[0]?.id;
+
+  return (
+    <div className="read-flow read-flow--ccc">
+      <div className="read-ccc-notice" role="note">
+        <p className="read-ccc-notice__text">
+          <strong>External Vatican.va Edition (REQ-ARCH-03):</strong> The text
+          of the 1992 Catechism of the Catholic Church is copyrighted and hosted
+          officially on Vatican.va (zero copyrighted prose is stored here). Read
+          each section on Vatican.va or switch to Study Mode to inspect Scripture
+          and Catechism cross-references.
+        </p>
+        <div className="read-ccc-notice__actions">
+          {chunk.external_url && chunk.external_url.startsWith("https://") && (
+            <a
+              className="btn btn--primary btn--sm"
+              href={chunk.external_url}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Read Section on Vatican.va
+            </a>
+          )}
+          {onSwitchToStudyMode && (
+            <button
+              type="button"
+              className="btn btn--sm"
+              onClick={onSwitchToStudyMode}
+            >
+              Switch to Study Mode
+            </button>
+          )}
+        </div>
+      </div>
+
+      {hierarchySteps.length > 0 && (
+        <div className="read-ccc-outline">
+          <h2 className="read-section-heading">Structural Outline</h2>
+          <ol
+            className="ccc-hierarchy-list"
+            aria-label="Catechism Structural Hierarchy"
+          >
+            {hierarchySteps.map((step, idx) => (
+              <li key={`${step}-${idx}`} className="ccc-hierarchy-list__item">
+                {step}
+              </li>
+            ))}
+          </ol>
+        </div>
+      )}
+
+      <ul className="read-ccc-paragraphs" aria-label="Catechism Paragraphs">
+        {chunk.nodes.map((node) => {
+          const isTargeted = node.id === focusNodeId;
+          const isGentleHighlight = isTargeted && node.id !== firstNodeId;
+          const hasValidExternalUrl = node.external_url.startsWith("https://");
+
+          return (
+            <li
+              key={node.id}
+              ref={isTargeted ? setFocusedElement : undefined}
+              data-node-id={node.id}
+              className={`read-ccc-item ${
+                isGentleHighlight ? "read-verse--focused" : ""
+              }`}
+              aria-current={isTargeted ? "location" : undefined}
+            >
+              <div className="read-ccc-item__meta">
+                <span className="read-ccc-item__label">{node.label}</span>
+                <span className="read-ccc-item__crumb">{node.breadcrumb}</span>
+              </div>
+              {hasValidExternalUrl && (
+                <a
+                  className="btn btn--quiet btn--sm read-ccc-item__link"
+                  href={node.external_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title={`Read ${node.label} on Vatican.va`}
+                >
+                  Read on Vatican.va
+                </a>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
+
 export function CatechismCccRenderer({
   chunk,
   cardIndex,
   focusNodeId,
   activeLinksNodeId,
+  mode = "study",
   setFocusedElement,
   onFocusNode,
   onOpenAfterCard,
   onInspectLinks,
+  onSwitchToStudyMode,
 }: CatechismCccRendererProps) {
+  if (mode === "read") {
+    return (
+      <CatechismCccReadView
+        chunk={chunk}
+        focusNodeId={focusNodeId}
+        setFocusedElement={setFocusedElement}
+        onSwitchToStudyMode={onSwitchToStudyMode}
+      />
+    );
+  }
+
   const hierarchySteps = [
     chunk.part_title,
     chunk.section_title,

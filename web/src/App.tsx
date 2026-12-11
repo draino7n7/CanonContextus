@@ -14,6 +14,12 @@ import {
   type ReaderMode,
 } from "./lib/readerMode";
 import {
+  applyReaderSettingsToDocument,
+  getInitialReaderSettings,
+  persistReaderSettings,
+  type ReaderSettings,
+} from "./lib/readerSettings";
+import {
   applyThemeToDocument,
   getInitialTheme,
   persistTheme,
@@ -33,6 +39,9 @@ export function App({ client = dataClient, searchClient }: AppProps) {
   const [readerMode, setReaderMode] = useState<ReaderMode>(() =>
     getInitialReaderMode(),
   );
+  const [readerSettings, setReaderSettings] = useState<ReaderSettings>(() =>
+    getInitialReaderSettings(),
+  );
   const [catalog, setCatalog] = useState<CatalogData | null>(null);
   const [loadingCatalog, setLoadingCatalog] = useState<boolean>(true);
   const [catalogError, setCatalogError] = useState<string | null>(null);
@@ -47,6 +56,10 @@ export function App({ client = dataClient, searchClient }: AppProps) {
   useEffect(() => {
     applyReaderModeToDocument(readerMode);
   }, [readerMode]);
+
+  useEffect(() => {
+    applyReaderSettingsToDocument(readerSettings);
+  }, [readerSettings]);
 
   useEffect(() => {
     let cancelled = false;
@@ -84,6 +97,11 @@ export function App({ client = dataClient, searchClient }: AppProps) {
   const handleChangeReaderMode = (nextMode: ReaderMode) => {
     setReaderMode(nextMode);
     persistReaderMode(nextMode);
+  };
+
+  const handleChangeReaderSettings = (nextSettings: ReaderSettings) => {
+    setReaderSettings(nextSettings);
+    persistReaderSettings(nextSettings);
   };
 
   const handleBrowseWork = (work: string) => {
@@ -137,6 +155,9 @@ export function App({ client = dataClient, searchClient }: AppProps) {
             chain={studyChain.chain}
             activeIndex={studyChain.activeIndex}
             client={client}
+            readerSettings={readerSettings}
+            onChangeReaderSettings={handleChangeReaderSettings}
+            onOpenToc={handleBrowseWork}
             onReplaceNode={studyChain.replaceCardNode}
             onOpenAfterCard={studyChain.openAfterCard}
             onCloseCard={studyChain.closeCard}

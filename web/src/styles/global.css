@@ -943,9 +943,27 @@ input {
   border-top: 4px solid var(--accent-primary);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-card);
-  overflow: hidden;
+  overflow: visible;
+  scroll-margin-top: 84px;
   display: flex;
   flex-direction: column;
+  --reader-font-size: var(--reader-font-size-md);
+}
+
+.read-book__paper[data-font-size="sm"] {
+  --reader-font-size: var(--reader-font-size-sm);
+}
+
+.read-book__paper[data-font-size="md"] {
+  --reader-font-size: var(--reader-font-size-md);
+}
+
+.read-book__paper[data-font-size="lg"] {
+  --reader-font-size: var(--reader-font-size-lg);
+}
+
+.read-book__paper[data-font-size="xl"] {
+  --reader-font-size: var(--reader-font-size-xl);
 }
 
 .read-book__paper--douay-rheims {
@@ -965,9 +983,12 @@ input {
 }
 
 .read-book__header {
+  position: relative;
   padding: 1.25rem 1.65rem 1rem;
   background-color: var(--bg-elevated);
   border-bottom: 1px solid var(--border-subtle);
+  border-top-left-radius: calc(var(--radius-lg) - 4px);
+  border-top-right-radius: calc(var(--radius-lg) - 4px);
   display: flex;
   flex-direction: column;
   gap: 0.45rem;
@@ -986,6 +1007,129 @@ input {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.45rem;
+  min-width: 0;
+}
+
+.read-book__header-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+/* Reader Appearance Menu (Aa) */
+.reader-appearance {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.reader-appearance__trigger {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  min-width: 2.35rem;
+}
+
+.reader-appearance__popover {
+  position: absolute;
+  top: calc(100% + 0.45rem);
+  right: 0;
+  z-index: 28;
+  width: min(280px, calc(100vw - 2.5rem));
+  padding: 0.85rem 0.95rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  border-top: 3px solid var(--accent-primary);
+  background-color: var(--bg-surface);
+  box-shadow: var(--shadow-modal);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  text-align: left;
+}
+
+.reader-appearance__section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+}
+
+.reader-appearance__label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+}
+
+.reader-appearance__sizes {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+
+.reader-appearance__size-btn {
+  padding: 0.35rem 0.25rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-inset);
+  color: var(--text-primary);
+  font-family: var(--font-serif);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.reader-appearance__size-btn:hover:not(.reader-appearance__size-btn--active) {
+  border-color: var(--accent-primary);
+  background-color: var(--bg-elevated);
+}
+
+.reader-appearance__size-btn--active {
+  background-color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: var(--text-on-accent);
+}
+
+.reader-appearance__toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border-subtle);
+  cursor: pointer;
+}
+
+.reader-appearance__toggle-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+  min-width: 0;
+}
+
+.reader-appearance__toggle-title {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.reader-appearance__toggle-desc {
+  font-size: 0.73rem;
+  color: var(--text-muted);
+  line-height: 1.35;
+}
+
+.reader-appearance__checkbox {
+  width: 1.05rem;
+  height: 1.05rem;
+  flex-shrink: 0;
+  accent-color: var(--accent-primary);
+  cursor: pointer;
 }
 
 .read-book__work-label {
@@ -1030,10 +1174,10 @@ input {
 }
 
 .read-book__body {
-  padding: 1.35rem 1.65rem 1.5rem;
+  padding: 1.5rem 1.85rem 1.75rem;
   display: flex;
   flex-direction: column;
-  gap: 0.85rem;
+  gap: 0.95rem;
   min-width: 0;
   overflow-wrap: break-word;
 }
@@ -1042,10 +1186,392 @@ input {
   padding: 0.9rem 1.65rem 1.1rem;
   border-top: 1px solid var(--border-subtle);
   background-color: var(--bg-inset);
+  border-bottom-left-radius: calc(var(--radius-lg) - 1px);
+  border-bottom-right-radius: calc(var(--radius-lg) - 1px);
 }
 
 .read-book__paper .link-drawer {
   max-height: none;
+}
+
+/* Distraction-Free Read Mode Book Flow & Psalter Poetry */
+.read-flow {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.read-flow [data-node-id] {
+  scroll-margin-top: 88px;
+}
+
+.read-prose__para {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--reader-font-size, var(--reader-font-size-md));
+  line-height: var(--reader-line-height);
+  color: var(--text-primary);
+}
+
+.read-dr-prose .read-prose__para + .read-prose__para {
+  margin-top: 0.55em;
+  text-indent: 1.25em;
+}
+
+.read-trent-prose .read-prose__para + .read-prose__para {
+  margin-top: 0.9em;
+}
+
+.read-verse-num {
+  font-family: var(--font-sans);
+  font-size: 0.68em;
+  font-weight: 600;
+  line-height: 0;
+  vertical-align: 0.42em;
+  color: var(--text-muted);
+  margin-right: 0.12em;
+  user-select: none;
+}
+
+.read-verse--focused {
+  background-color: var(--bg-highlight);
+  border-radius: 3px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.read-verse.read-verse--focused {
+  padding: 0.05em 0.2em;
+  margin: 0 -0.1em;
+}
+
+.read-poetry__line.read-verse--focused,
+.read-poetry__superscription.read-verse--focused,
+.read-trent__para.read-verse--focused,
+.read-bc-qa.read-verse--focused,
+.read-bc-prayer.read-verse--focused,
+.read-bc-intro.read-verse--focused,
+.read-ccc-item.read-verse--focused {
+  padding: 0.25rem 0.5rem;
+  margin-left: -0.5rem;
+  margin-right: -0.5rem;
+  border-left: 3px solid var(--accent-gold);
+}
+
+[data-theme="dark"] .read-poetry__line.read-verse--focused,
+[data-theme="dark"] .read-poetry__superscription.read-verse--focused,
+[data-theme="dark"] .read-trent__para.read-verse--focused,
+[data-theme="dark"] .read-bc-qa.read-verse--focused,
+[data-theme="dark"] .read-bc-prayer.read-verse--focused,
+[data-theme="dark"] .read-bc-intro.read-verse--focused,
+[data-theme="dark"] .read-ccc-item.read-verse--focused {
+  border-left-color: var(--accent-primary);
+}
+
+.read-poetry {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.read-poetry__stanza {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+}
+
+.read-poetry__line {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--reader-font-size, var(--reader-font-size-md));
+  line-height: var(--reader-poetry-line-height);
+  color: var(--text-primary);
+  padding-left: 1.5rem;
+  text-indent: -1.5rem;
+}
+
+.read-poetry__line.read-verse--focused {
+  padding-left: calc(1.5rem + 0.5rem);
+}
+
+.read-poetry__superscription {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-serif);
+  font-size: calc(var(--reader-font-size, var(--reader-font-size-md)) * 0.94);
+  font-style: italic;
+  line-height: var(--reader-poetry-line-height);
+  color: var(--text-secondary);
+}
+
+.read-section-heading {
+  margin: 1.15rem 0 0.2rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--border-subtle);
+  font-family: var(--font-serif);
+  font-size: calc(var(--reader-font-size, var(--reader-font-size-md)) * 1.06);
+  font-weight: 700;
+  color: var(--accent-primary);
+  letter-spacing: 0.01em;
+}
+
+.read-trent-head {
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.read-trent-head__part {
+  margin: 0 0 0.2rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--work-trent);
+}
+
+.read-trent-head__chapter {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: calc(var(--reader-font-size, var(--reader-font-size-md)) * 1.14);
+  line-height: 1.3;
+  color: var(--text-primary);
+}
+
+.read-trent-quote {
+  margin: 0.7rem 0 0;
+  padding: 0.5rem 0.85rem;
+  border-left: 3px solid var(--work-trent);
+  background-color: var(--bg-inset);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: calc(var(--reader-font-size, var(--reader-font-size-md)) * 0.96);
+  line-height: var(--reader-line-height);
+  color: var(--text-secondary);
+}
+
+.read-bc-prayer,
+.read-bc-intro,
+.read-bc-qa {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.read-bc-prayer {
+  padding: 0.25rem 0 0.25rem 0.9rem;
+  border-left: 3px solid var(--work-baltimore);
+}
+
+.read-bc-prayer__title,
+.read-bc-intro__title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: calc(var(--reader-font-size, var(--reader-font-size-md)) * 1.04);
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.read-bc-intro {
+  padding: 0.75rem 0.95rem;
+  background-color: var(--bg-inset);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+}
+
+.read-bc-qa + .read-bc-qa {
+  margin-top: 0.55rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.read-bc-qa__question {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--reader-font-size, var(--reader-font-size-md));
+  font-weight: 700;
+  line-height: 1.56;
+  color: var(--text-primary);
+}
+
+.read-bc-qa__answer {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.read-bc-qa__marker {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--work-baltimore);
+  flex-shrink: 0;
+}
+
+.read-bc-qa__marker--answer {
+  font-size: var(--reader-font-size, var(--reader-font-size-md));
+  line-height: var(--reader-line-height);
+  color: var(--accent-primary);
+}
+
+.read-bc-qa__answer-text {
+  flex: 1 1 auto;
+  white-space: pre-line;
+}
+
+.read-ccc-notice {
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--work-ccc);
+  background-color: var(--bg-inset);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.read-ccc-notice__text {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--text-primary);
+}
+
+.read-ccc-notice__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.read-ccc-outline {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.read-ccc-paragraphs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.read-ccc-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 0.85rem;
+  padding: 0.65rem 0.8rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-inset);
+}
+
+.read-ccc-item__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+  flex: 1 1 200px;
+}
+
+.read-ccc-item__label {
+  font-family: var(--font-serif);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--work-ccc);
+}
+
+.read-ccc-item__crumb {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.read-ccc-item__link {
+  flex-shrink: 0;
+}
+
+.read-endnotes {
+  margin-top: 1.5rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--border-strong);
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.read-endnotes__heading {
+  margin: 0 0 0.45rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-gold);
+}
+
+.read-versification-note {
+  padding: 0.78rem 0.95rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent-gold);
+  background-color: var(--bg-inset);
+}
+
+.read-versification-note__text {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 0.92rem;
+  line-height: 1.58;
+  color: var(--text-primary);
+}
+
+.read-endnotes__section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.read-endnotes__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.read-endnotes__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+}
+
+.read-endnotes__ref {
+  flex: 0 0 auto;
+  min-width: 3.1rem;
+  font-family: var(--font-mono);
+  font-size: 0.77rem;
+  font-weight: 700;
+  color: var(--accent-primary);
+  padding-top: 0.22rem;
+}
+
+.read-endnotes__body {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.read-endnotes__para {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: var(--text-secondary);
 }
 
 /* Card Deck, Left Spines & Study Card */
@@ -2346,18 +2872,46 @@ input {
 
   .read-book__paper {
     border-radius: var(--radius-md);
+    scroll-margin-top: 16px;
   }
 
   .read-book__header {
     padding: 0.95rem 1rem 0.8rem;
+    border-top-left-radius: calc(var(--radius-md) - 4px);
+    border-top-right-radius: calc(var(--radius-md) - 4px);
   }
 
   .read-book__body {
-    padding: 1rem 1rem 1.2rem;
+    padding: 1.05rem 1rem 1.25rem;
   }
 
   .read-book__footer {
     padding: 0.8rem 1rem 0.95rem;
+    border-bottom-left-radius: calc(var(--radius-md) - 1px);
+    border-bottom-right-radius: calc(var(--radius-md) - 1px);
+  }
+
+  .read-flow [data-node-id] {
+    scroll-margin-top: 16px;
+  }
+
+  .read-poetry__line {
+    padding-left: 1.15rem;
+    text-indent: -1.15rem;
+  }
+
+  .read-poetry__line.read-verse--focused {
+    padding-left: calc(1.15rem + 0.5rem);
+  }
+
+  .read-endnotes__item {
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .read-endnotes__ref {
+    min-width: 0;
+    padding-top: 0;
   }
 
   .study-card__body {

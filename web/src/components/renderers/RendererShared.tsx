@@ -1,4 +1,6 @@
 import { useId, useState } from "react";
+import type { ReaderMode } from "../../lib/readerMode";
+import type { ReaderSettings } from "../../lib/readerSettings";
 import type { ScriptureCitation } from "../../types/corpus";
 import { RichText } from "../RichText";
 
@@ -6,9 +8,12 @@ export interface NodeRendererContextProps {
   cardIndex: number;
   focusNodeId: string;
   activeLinksNodeId: string | null;
+  mode?: ReaderMode;
+  readerSettings?: ReaderSettings;
   onFocusNode: (nodeId: string) => void;
   onOpenAfterCard: (cardIndex: number, nodeId: string) => void;
   onInspectLinks: (nodeId: string, label: string) => void;
+  onSwitchToStudyMode?: () => void;
 }
 
 export interface CitationChipListProps {
@@ -166,5 +171,70 @@ export function ExpandableNotes({
         </div>
       )}
     </div>
+  );
+}
+
+export interface ReadEndnoteEntry {
+  nodeId: string;
+  refLabel: string;
+  items: readonly string[];
+}
+
+export interface ReadEndnotesSectionProps {
+  versificationNote?: string | null;
+  footnotesHeading?: string;
+  footnotes?: readonly ReadEndnoteEntry[];
+  showFootnotes: boolean;
+}
+
+export function ReadEndnotesSection({
+  versificationNote,
+  footnotesHeading,
+  footnotes,
+  showFootnotes,
+}: ReadEndnotesSectionProps) {
+  const hasVersification = Boolean(versificationNote);
+  const hasAuthorFootnotes =
+    showFootnotes && Boolean(footnotes && footnotes.length > 0);
+
+  if (!hasVersification && !hasAuthorFootnotes) {
+    return null;
+  }
+
+  return (
+    <aside className="read-endnotes" aria-label="Chapter Notes">
+      {versificationNote && (
+        <div
+          className="read-versification-note"
+          role="note"
+          aria-label="Versification Note"
+        >
+          <h2 className="read-endnotes__heading">Versification Note</h2>
+          <p className="read-versification-note__text">{versificationNote}</p>
+        </div>
+      )}
+
+      {hasAuthorFootnotes && footnotes && (
+        <div className="read-endnotes__section">
+          <h2 className="read-endnotes__heading">
+            {footnotesHeading ?? "Notes"}
+          </h2>
+          <ol className="read-endnotes__list">
+            {footnotes.map((entry) => (
+              <li key={entry.nodeId} className="read-endnotes__item">
+                <span className="read-endnotes__ref">{entry.refLabel}</span>
+                <div className="read-endnotes__body">
+                  {entry.items.map((note, idx) => (
+                    <p key={idx} className="read-endnotes__para">
+                      <RichText text={note} />
+                    </p>
+                  ))}
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      )}
+    </aside>
   );
 }
