@@ -8,7 +8,7 @@ This document defines the workflow for reviewing, documenting, and merging Pull 
 
 The **PR Reviewer & Documentation Agent** serves as the quality, copyright/provenance, and documentation gatekeeper for the repository:
 1. Inspect the PR diff, linked issue acceptance criteria, and resolver handoff notes.
-2. Independently execute all Python verification, unit test, and web build suites inside the feature worktree.
+2. Independently execute all Python verification, unit test, web build suites, and capability-aware live visual browser inspection (for `web/` UI, CSS, theme, or component PRs) inside the feature worktree.
 3. Audit strict compliance with `.agents/rules/references_and_copyright.md` and `documents/references.md`.
 4. Synchronize `documents/requirements.md`, `documents/manual_testing.md`, and `README.md` on the feature branch.
 5. Remove the feature worktree, merge the PR with a standard merge commit (`--merge`), and synchronize local `main`.
@@ -46,11 +46,29 @@ npm --prefix <worktree_path>/web test
 npm --prefix <worktree_path>/web run build
 ```
 
-### 4. Review Checklist
+### 4. Visual Browser Verification (Web UI PRs)
+Applies whenever a PR modifies `web/` UI, CSS/theme tokens, components, or renderers:
+1. **Capability Check & Fallback:** When the `browser` subagent (or equivalent live browser inspection capability) is available in the reviewer's runtime environment, independent live visual inspection inside `<worktree_path>` is mandatory prior to merging. If running in a headless/CLI environment that lacks any live visual browser tool, explicitly note that runtime capability constraint in the review summary and verify that the PR body includes either complete visual inspection results or an explicit headless fallback disclosure.
+2. **Worktree Preview Server Lifecycle:** Ensure `<worktree_path>/web/node_modules` and compiled static reader data exist (`npm --prefix <worktree_path>/web ci` if needed, plus `npm --prefix <worktree_path>/web run build:data` or `npm --prefix <worktree_path>/web run build:search` if `web/public/data/` is absent), run `npm --prefix <worktree_path>/web run build`, and start an isolated preview server as a background daemon task (`IsDaemon: true`):
+   ```powershell
+   npx --prefix <worktree_path>/web vite preview --port <PORT> --strictPort
+   ```
+3. **Mandatory Themes, Viewports & Routes:** Invoke the `browser` subagent to inspect `http://localhost:<PORT>/` across both **Warm Parchment Light (`[data-theme="light"]`)** and **Dark (`[data-theme="dark"]`)** themes and both **Desktop (`1440x900`)** and **Mobile (`390x844`)** viewports, covering:
+   - The Welcome Shelf (`/`).
+   - A representative multi-work Card Deck study chain (`/#douay-rheims:John.6.54|catechism-of-trent:2.4.25|baltimore-catechism:L23.Q905|catechism-ccc:1384`).
+   - All UI elements, styles, or interactions modified by the PR.
+4. **Aesthetic, Contrast & Layout Evaluation:** Confirm pleasing color harmony across surfaces and accents, legible foreground/background contrast on prose, badges, buttons, focus rings, and links, clean typography and alignment, zero mobile horizontal page overflow (`documentElement.scrollWidth <= window.innerWidth`), and zero console or network errors.
+5. **Server Teardown & Defect Gate:** Terminate the background preview server task cleanly (`manage_task` with `Action: 'kill'`) after inspection. If visual quality, color harmony, contrast, or layout is defective, do **NOT** merge; request changes immediately:
+   ```powershell
+   gh pr review <pr_number> --request-changes --body "<Detailed visual quality, color harmony, contrast, or layout findings>"
+   ```
+
+### 5. Review Checklist
 - [ ] All acceptance criteria in the linked issue are met and dependencies are `CLOSED`.
 - [ ] Work slugs are clear and human-readable (`>= 5` chars) and every manifest/content JSON includes `"work_title"`.
 - [ ] Zero copyrighted prose exists in `"external_copyrighted"` works, zero restricted third-party XML markup was imported, and `documents/references.md` cites verified pre-1931 primary sources using `https://` links.
 - [ ] `pipeline/` scripts use only the Python 3.11+ standard library with type annotations and unit tests.
+- [ ] For `web/` UI, CSS/theme, component, or renderer PRs: independent visual browser inspection passed across Light (`[data-theme="light"]`) and Dark (`[data-theme="dark"]`) themes on Desktop (`1440x900`) and Mobile (`390x844`) viewports with pleasing color harmony, high contrast, zero mobile overflow, and zero console/network errors (or headless runtime capability constraints were verified and disclosed).
 - [ ] Zero em-dashes or parenthetical en-dashes appear in added documentation, UI strings, or comments.
 
 ---
