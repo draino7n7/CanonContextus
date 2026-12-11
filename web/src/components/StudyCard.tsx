@@ -50,9 +50,9 @@ export function StudyCard({
   });
 
   const bodyRef = useRef<HTMLDivElement | null>(null);
-  const focusedElRef = useRef<HTMLDivElement | null>(null);
+  const focusedElRef = useRef<HTMLElement | null>(null);
 
-  const setFocusedElement = useCallback((el: HTMLDivElement | null) => {
+  const setFocusedElement = useCallback((el: HTMLElement | null) => {
     focusedElRef.current = el;
   }, []);
 

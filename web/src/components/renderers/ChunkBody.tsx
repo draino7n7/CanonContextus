@@ -1,3 +1,4 @@
+import { DEFAULT_READER_SETTINGS } from "../../lib/readerSettings";
 import type {
   BaltimoreCatechismChunkData,
   CatechismCccChunkData,
@@ -14,12 +15,14 @@ import { DouayRheimsRenderer } from "./DouayRheimsRenderer";
 import {
   CitationChipList,
   NodeLinkBadge,
+  ReadEndnotesSection,
   type NodeRendererContextProps,
+  type ReadEndnoteEntry,
 } from "./RendererShared";
 
 export interface ChunkBodyProps extends NodeRendererContextProps {
   chunk: ReaderChunkData;
-  setFocusedElement: (el: HTMLDivElement | null) => void;
+  setFocusedElement: (el: HTMLElement | null) => void;
 }
 
 function isChapterChunk(chunk: ReaderChunkData): chunk is ChapterChunkData {
@@ -57,11 +60,68 @@ function GenericPublicDomainRenderer({
   cardIndex,
   focusNodeId,
   activeLinksNodeId,
+  mode = "study",
+  readerSettings = DEFAULT_READER_SETTINGS,
   setFocusedElement,
   onFocusNode,
   onOpenAfterCard,
   onInspectLinks,
 }: ChunkBodyProps & { chunk: GenericPublicDomainChunkData }) {
+  if (mode === "read") {
+    const firstNodeId = chunk.nodes[0]?.id;
+    const noteEntries: ReadEndnoteEntry[] = chunk.nodes
+      .filter(
+        (node) =>
+          (node.footnotes && node.footnotes.length > 0) ||
+          (node.notes && node.notes.length > 0),
+      )
+      .map((node) => ({
+        nodeId: node.id,
+        refLabel: node.label,
+        items: [...(node.footnotes ?? []), ...(node.notes ?? [])],
+      }));
+
+    return (
+      <div className="read-flow">
+        {chunk.nodes.map((node) => {
+          const isTargeted = node.id === focusNodeId;
+          const isGentleHighlight = isTargeted && node.id !== firstNodeId;
+          return (
+            <div
+              key={node.id}
+              ref={isTargeted ? setFocusedElement : undefined}
+              data-node-id={node.id}
+              className={`read-generic-node ${
+                isGentleHighlight ? "read-verse--focused" : ""
+              }`}
+              aria-current={isTargeted ? "location" : undefined}
+            >
+              {node.section_title && (
+                <h2 className="read-section-heading">{node.section_title}</h2>
+              )}
+              {node.title && (
+                <h3 className="read-bc-intro__title">{node.title}</h3>
+              )}
+              <p className="read-prose__para">
+                {readerSettings.showNumbers && (
+                  <>
+                    <sup className="read-verse-num">{node.label}</sup>{" "}
+                  </>
+                )}
+                <RichText text={node.text} />
+              </p>
+            </div>
+          );
+        })}
+        <ReadEndnotesSection
+          footnotesHeading="Notes"
+          footnotes={noteEntries}
+          showFootnotes={readerSettings.showFootnotes}
+        />
+      </div>
+    );
+  }
+
   return (
     <>
       {chunk.nodes.map((node) => {
@@ -118,10 +178,13 @@ export function ChunkBody({
   cardIndex,
   focusNodeId,
   activeLinksNodeId,
+  mode = "study",
+  readerSettings = DEFAULT_READER_SETTINGS,
   setFocusedElement,
   onFocusNode,
   onOpenAfterCard,
   onInspectLinks,
+  onSwitchToStudyMode,
 }: ChunkBodyProps) {
   if (isChapterChunk(chunk)) {
     return (
@@ -130,6 +193,8 @@ export function ChunkBody({
         cardIndex={cardIndex}
         focusNodeId={focusNodeId}
         activeLinksNodeId={activeLinksNodeId}
+        mode={mode}
+        readerSettings={readerSettings}
         setFocusedElement={setFocusedElement}
         onFocusNode={onFocusNode}
         onOpenAfterCard={onOpenAfterCard}
@@ -144,6 +209,8 @@ export function ChunkBody({
         cardIndex={cardIndex}
         focusNodeId={focusNodeId}
         activeLinksNodeId={activeLinksNodeId}
+        mode={mode}
+        readerSettings={readerSettings}
         setFocusedElement={setFocusedElement}
         onFocusNode={onFocusNode}
         onOpenAfterCard={onOpenAfterCard}
@@ -158,6 +225,8 @@ export function ChunkBody({
         cardIndex={cardIndex}
         focusNodeId={focusNodeId}
         activeLinksNodeId={activeLinksNodeId}
+        mode={mode}
+        readerSettings={readerSettings}
         setFocusedElement={setFocusedElement}
         onFocusNode={onFocusNode}
         onOpenAfterCard={onOpenAfterCard}
@@ -172,10 +241,13 @@ export function ChunkBody({
         cardIndex={cardIndex}
         focusNodeId={focusNodeId}
         activeLinksNodeId={activeLinksNodeId}
+        mode={mode}
+        readerSettings={readerSettings}
         setFocusedElement={setFocusedElement}
         onFocusNode={onFocusNode}
         onOpenAfterCard={onOpenAfterCard}
         onInspectLinks={onInspectLinks}
+        onSwitchToStudyMode={onSwitchToStudyMode}
       />
     );
   }
@@ -185,6 +257,8 @@ export function ChunkBody({
       cardIndex={cardIndex}
       focusNodeId={focusNodeId}
       activeLinksNodeId={activeLinksNodeId}
+      mode={mode}
+      readerSettings={readerSettings}
       setFocusedElement={setFocusedElement}
       onFocusNode={onFocusNode}
       onOpenAfterCard={onOpenAfterCard}

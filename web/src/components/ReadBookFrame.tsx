@@ -1,14 +1,24 @@
-import { useCallback, useEffect, useRef } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import type { StaticDataClient } from "../data/client";
+import {
+  applyReaderSettingsToDocument,
+  getInitialReaderSettings,
+  persistReaderSettings,
+  type ReaderSettings,
+} from "../lib/readerSettings";
 import { useChunkLoader } from "../lib/useChunkLoader";
 import { getWorkDisplayMeta } from "../lib/workMeta";
 import { LinkDrawer } from "./LinkDrawer";
+import { ReaderAppearanceMenu } from "./ReaderAppearanceMenu";
 import { ChunkBody } from "./renderers/ChunkBody";
 
 export interface ReadBookFrameProps {
   chain: readonly string[];
   activeIndex: number;
   client: StaticDataClient;
+  readerSettings?: ReaderSettings;
+  onChangeReaderSettings?: (next: ReaderSettings) => void;
+  onOpenToc?: (work: string) => void;
   onReplaceNode: (index: number, nodeId: string) => void;
   onOpenAfterCard: (index: number, nodeId: string) => void;
   onCloseCard: (index: number) => void;
@@ -20,12 +30,33 @@ export function ReadBookFrame({
   chain,
   activeIndex,
   client,
+  readerSettings: controlledSettings,
+  onChangeReaderSettings,
+  onOpenToc,
   onReplaceNode,
   onOpenAfterCard,
   onCloseCard,
   onClearChain,
   onReturnToStudyMode,
 }: ReadBookFrameProps) {
+  const [internalSettings, setInternalSettings] = useState<ReaderSettings>(() =>
+    getInitialReaderSettings(),
+  );
+  const readerSettings = controlledSettings ?? internalSettings;
+
+  const handleChangeSettings = useCallback(
+    (next: ReaderSettings) => {
+      if (onChangeReaderSettings) {
+        onChangeReaderSettings(next);
+        return;
+      }
+      setInternalSettings(next);
+      persistReaderSettings(next);
+      applyReaderSettingsToDocument(next);
+    },
+    [onChangeReaderSettings],
+  );
+
   const safeActiveIndex =
     chain.length > 0 ? Math.max(0, Math.min(activeIndex, chain.length - 1)) : 0;
   const canonicalId = chain[safeActiveIndex] ?? "";
@@ -47,10 +78,10 @@ export function ReadBookFrame({
   });
 
   const bookTopRef = useRef<HTMLElement | null>(null);
-  const focusedElRef = useRef<HTMLDivElement | null>(null);
+  const focusedElRef = useRef<HTMLElement | null>(null);
   const prevChunkKeyRef = useRef<string | null>(null);
 
-  const setFocusedElement = useCallback((el: HTMLDivElement | null) => {
+  const setFocusedElement = useCallback((el: HTMLElement | null) => {
     focusedElRef.current = el;
   }, []);
 
@@ -69,9 +100,15 @@ export function ReadBookFrame({
       state.chunk.nodes[0].id !== focusNodeId;
 
     if (isNonFirstFocus && focusedElRef.current) {
-      focusedElRef.current.scrollIntoView?.({ block: "center" });
+      focusedElRef.current.scrollIntoView?.({
+        behavior: "smooth",
+        block: "center",
+      });
     } else if (chunkChanged) {
-      bookTopRef.current?.scrollIntoView?.({ block: "start" });
+      bookTopRef.current?.scrollIntoView?.({
+        behavior: "smooth",
+        block: "start",
+      });
     }
   }, [state.status, state.chunk, state.route?.focusNodeId, canonicalId]);
 
@@ -105,6 +142,17 @@ export function ReadBookFrame({
         >
           <span aria-hidden="true">&lsaquo;</span> Previous
         </button>
+
+        {position === "bottom" && onOpenToc && (
+          <button
+            type="button"
+            className="btn btn--quiet btn--sm read-book__toc-btn"
+            onClick={() => onOpenToc(chunk.work)}
+          >
+            Chapters
+          </button>
+        )}
+
         <button
           type="button"
           className="btn btn--sm read-book__nav-btn"
@@ -143,6 +191,7 @@ export function ReadBookFrame({
 
       <article
         ref={bookTopRef}
+        data-font-size={readerSettings.fontSize}
         className={`read-book__paper read-book__paper--${chunk?.work ?? workHint}`}
         aria-label={chunk ? `${chunk.work_title}: ${chunk.title}` : canonicalId}
       >
@@ -158,13 +207,19 @@ export function ReadBookFrame({
                 </span>
               )}
             </div>
-            <button
-              type="button"
-              className="btn btn--quiet btn--sm"
-              onClick={onClearChain}
-            >
-              All Books
-            </button>
+            <div className="read-book__header-actions">
+              <button
+                type="button"
+                className="btn btn--quiet btn--sm"
+                onClick={onClearChain}
+              >
+                All Books
+              </button>
+              <ReaderAppearanceMenu
+                settings={readerSettings}
+                onChangeSettings={handleChangeSettings}
+              />
+            </div>
           </div>
 
           <h1 className="read-book__title">
@@ -210,10 +265,13 @@ export function ReadBookFrame({
               cardIndex={safeActiveIndex}
               focusNodeId={focusNodeId}
               activeLinksNodeId={activeLinksTarget?.nodeId ?? null}
+              mode="read"
+              readerSettings={readerSettings}
               setFocusedElement={setFocusedElement}
               onFocusNode={handleFocusNode}
               onOpenAfterCard={onOpenAfterCard}
               onInspectLinks={handleInspectLinks}
+              onSwitchToStudyMode={onReturnToStudyMode}
             />
           )}
         </div>
