@@ -174,7 +174,7 @@ This document lists manual verification checklists for **Canon Contextus** acros
 1. Start the local reader against compiled `web/public/data/` (`npm --prefix web run dev` or `npm --prefix web run preview`) and open the served root URL (e.g., `http://localhost:4173/` or `http://localhost:5173/`) with an empty URL hash.
 2. Inspect the Welcome Shelf statistics, Curated Starter Study Chains, and Wave 1 Library Works cards.
 3. **Expected Result:**
-   - Header displays `Canon Contextus`, `Browse Library`, `Copy Study Link`, and `Dark Theme` toggle.
+   - Header displays `Canon Contextus`, `Browse Library`, `Copy Study Link`, and `Dark Theme` toggle, and the site footer (`LibraryFooter`) links to `https://github.com/draino7n7/CanonContextus`, `LICENSE`, and `mailto:contact@canoncontextus.org`.
    - Live corpus statistics display `4` Catalog Works, `1,785` Reader Chunks, `43,580` Addressable Nodes, and `390,612` Verified Cross-References.
    - All 4 Wave 1 works (`Douay-Rheims Catholic Bible (1899)`, `Baltimore Catechism No. 3 (1885)`, `Catechism of the Council of Trent (1923)`, and `Catechism of the Catholic Church (1992 Citation Index)`) appear with `Public Domain` or `External Citation Index` badges, `Start Reading` / `Browse TOC` buttons, and an external `Vatican.va Index` link (`https://www.vatican.va/archive/ENG0015/_INDEX.HTM`) on `catechism-ccc`.
    - Zero console errors and zero failed network requests appear in browser DevTools.

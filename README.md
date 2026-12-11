@@ -21,7 +21,9 @@ An open-source Catholic digital library and cross-reference reader linking Sacre
 ```text
 CanonContextus/
 ├── AGENTS.md                        # Operational guide for AI agents and contributors
+├── CONTRIBUTING.md                  # Contribution workflow, provenance rules, and local setup
 ├── README.md                        # Project overview and usage instructions
+├── SECURITY.md                      # Security vulnerability and provenance contact policy
 ├── LICENSE                          # Public Domain dedication (The Unlicense)
 ├── .agents/                         # Antigravity workspace rules and orchestration skills
 │   ├── rules/                       # Security and provenance/copyright guardrails
@@ -128,6 +130,17 @@ python pipeline/ingest_catechism_ccc.py --source-dir .cache/catechism-ccc --skip
 - **[Canonical References & Provenance Ledger (`documents/references.md`)](documents/references.md):** Primary source editions, publication dates, *Imprimatur* records, and copyright verification links for every work in the corpus.
 - **[Manual Testing Guide (`documents/manual_testing.md`)](documents/manual_testing.md):** Validation checklists for data integrity and reader UI workflows.
 - **[AI Agent Operations Guide (`AGENTS.md`)](AGENTS.md):** Environment constraints, testing gates, and multi-agent issue orchestration rules.
+- **[Contributing Guide (`CONTRIBUTING.md`)](CONTRIBUTING.md):** Contribution workflow, pre-1931 provenance rules, and local verification setup.
+- **[Security Policy (`SECURITY.md`)](SECURITY.md):** Private vulnerability reporting and provenance contact procedures.
+
+---
+
+## Contact & Community
+
+- **Website:** [https://canoncontextus.org](https://canoncontextus.org)
+- **GitHub Repository:** [github.com/draino7n7/CanonContextus](https://github.com/draino7n7/CanonContextus)
+- **Email:** [contact@canoncontextus.org](mailto:contact@canoncontextus.org)
+- **Issues & Feature Requests:** [GitHub Issues](https://github.com/draino7n7/CanonContextus/issues)
 
 ---
 

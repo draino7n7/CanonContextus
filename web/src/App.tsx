@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { LibraryHeader } from "./components/LibraryHeader";
+import { LibraryFooter } from "./components/LibraryFooter";
 import { CardDeck } from "./components/CardDeck";
 import { TocDrawer } from "./components/TocDrawer";
 import { WelcomeShelf } from "./components/WelcomeShelf";
@@ -117,6 +118,8 @@ export function App({ client = dataClient, searchClient }: AppProps) {
           />
         )}
       </main>
+
+      <LibraryFooter />
 
       <TocDrawer
         isOpen={tocOpen}

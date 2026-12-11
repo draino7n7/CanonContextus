@@ -41,6 +41,12 @@ describe("Reader Shell App", () => {
       "href",
       "https://www.vatican.va/archive/ENG0015/_INDEX.HTM",
     );
+    expect(
+      screen.getByRole("link", { name: "GitHub Repository" }),
+    ).toHaveAttribute("href", "https://github.com/draino7n7/CanonContextus");
+    expect(
+      screen.getByRole("link", { name: "contact@canoncontextus.org" }),
+    ).toHaveAttribute("href", "mailto:contact@canoncontextus.org");
   });
 
   it("toggles parchment light and dark themes and persists selection", async () => {
