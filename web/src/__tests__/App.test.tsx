@@ -51,22 +51,35 @@ describe("Reader Shell App", () => {
 
   it("toggles parchment light and dark themes and persists selection", async () => {
     const user = userEvent.setup();
+    const meta = document.createElement("meta");
+    meta.name = "theme-color";
+    meta.content = "#7B1E26";
+    document.head.appendChild(meta);
+
     const client = createDataClient({
       baseUrl: "/data/",
       fetchFn: createMockFetch(createFixtureMap()),
     });
 
-    render(<App client={client} />);
-    await screen.findByText("Douay-Rheims Catholic Bible (1899)");
+    try {
+      render(<App client={client} />);
+      await screen.findByText("Douay-Rheims Catholic Bible (1899)");
 
-    const toggleButton = screen.getByRole("button", {
-      name: /Switch to Dark Theme/i,
-    });
-    expect(document.documentElement.dataset.theme).toBe("light");
+      const toggleButton = screen.getByRole("button", {
+        name: /Switch to Dark Theme/i,
+      });
+      expect(document.documentElement.dataset.theme).toBe("light");
+      expect(document.documentElement.style.colorScheme).toBe("light");
+      expect(meta.getAttribute("content")).toBe("#7B1E26");
 
-    await user.click(toggleButton);
-    expect(document.documentElement.dataset.theme).toBe("dark");
-    expect(window.localStorage.getItem("canon-contextus-theme")).toBe("dark");
+      await user.click(toggleButton);
+      expect(document.documentElement.dataset.theme).toBe("dark");
+      expect(document.documentElement.style.colorScheme).toBe("dark");
+      expect(meta.getAttribute("content")).toBe("#26231f");
+      expect(window.localStorage.getItem("canon-contextus-theme")).toBe("dark");
+    } finally {
+      meta.remove();
+    }
   });
 
   it("loads a multi-work URL hash study chain and handles external_copyrighted metadata", async () => {

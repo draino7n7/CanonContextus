@@ -34,4 +34,11 @@ export function applyThemeToDocument(theme: ThemeMode): void {
   }
   document.documentElement.dataset.theme = theme;
   document.documentElement.style.colorScheme = theme;
+  const themeColorMeta = document.querySelector('meta[name="theme-color"]');
+  if (themeColorMeta) {
+    themeColorMeta.setAttribute(
+      "content",
+      theme === "dark" ? "#26231f" : "#7B1E26",
+    );
+  }
 }
