@@ -51,7 +51,7 @@ Applies whenever a PR modifies `web/` UI, CSS/theme tokens, components, or rende
 1. **Capability Check & Fallback:** When the `browser` subagent (or equivalent live browser inspection capability) is available in the reviewer's runtime environment, independent live visual inspection inside `<worktree_path>` is mandatory prior to merging. If running in a headless/CLI environment that lacks any live visual browser tool, explicitly note that runtime capability constraint in the review summary and verify that the PR body includes either complete visual inspection results or an explicit headless fallback disclosure.
 2. **Worktree Preview Server Lifecycle:** Ensure `<worktree_path>/web/node_modules` and compiled static reader data exist (`npm --prefix <worktree_path>/web ci` if needed, plus `npm --prefix <worktree_path>/web run build:data` or `npm --prefix <worktree_path>/web run build:search` if `web/public/data/` is absent), run `npm --prefix <worktree_path>/web run build`, and start an isolated preview server as a background daemon task (`IsDaemon: true`):
    ```powershell
-   npx --prefix <worktree_path>/web vite preview --port <PORT> --strictPort
+   npm --prefix <worktree_path>/web run preview -- --port <PORT> --strictPort
    ```
 3. **Mandatory Themes, Viewports & Routes:** Invoke the `browser` subagent to inspect `http://localhost:<PORT>/` across both **Warm Parchment Light (`[data-theme="light"]`)** and **Dark (`[data-theme="dark"]`)** themes and both **Desktop (`1440x900`)** and **Mobile (`390x844`)** viewports, covering:
    - The Welcome Shelf (`/`).
