@@ -3,6 +3,7 @@ import userEvent from "@testing-library/user-event";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import App from "../App";
 import { createDataClient } from "../data/client";
+import { formatReleaseTag, REPOSITORY_URL } from "../lib/releaseVersion";
 import { createFixtureMap, createMockFetch } from "../test/mockFixtures";
 
 describe("Reader Shell App", () => {
@@ -47,6 +48,29 @@ describe("Reader Shell App", () => {
     expect(
       screen.getByRole("link", { name: "contact@canoncontextus.org" }),
     ).toHaveAttribute("href", "mailto:contact@canoncontextus.org");
+
+    const expectedTag = formatReleaseTag(__APP_VERSION__);
+    const releaseLink = screen.getByRole("link", { name: expectedTag });
+    expect(releaseLink).toHaveAttribute(
+      "href",
+      `${REPOSITORY_URL}/releases/tag/${expectedTag}`,
+    );
+    expect(releaseLink).toHaveAttribute("target", "_blank");
+    expect(releaseLink).toHaveAttribute("rel", "noopener noreferrer");
+
+    if (!__APP_IS_EXACT_RELEASE__ && __APP_COMMIT_SHA__.length >= 7) {
+      const shortSha = __APP_COMMIT_SHA__.slice(0, 7);
+      const commitLink = screen.getByRole("link", {
+        name: `Deployed commit ${shortSha} on GitHub`,
+      });
+      expect(commitLink).toHaveTextContent(`(${shortSha})`);
+      expect(commitLink).toHaveAttribute(
+        "href",
+        `${REPOSITORY_URL}/commit/${__APP_COMMIT_SHA__}`,
+      );
+      expect(commitLink).toHaveAttribute("target", "_blank");
+      expect(commitLink).toHaveAttribute("rel", "noopener noreferrer");
+    }
   });
 
   it("toggles parchment light and dark themes and persists selection", async () => {

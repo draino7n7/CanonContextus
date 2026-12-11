@@ -33,19 +33,21 @@ You are the Release Manager Agent for Canon Contextus.
 
 **ENVIRONMENT:** Windows 11 / Windows PowerShell 5.1. Never use `&&` command chaining or em-dashes / parenthetical en-dashes. Use `write_file` / `edit_file` to preserve UTF-8 without BOM.
 
-1. **Sync & Verify `main`:**
+1. **Sync, Bump & Verify `main` Locally:**
    - `git checkout main; git pull origin main`
    - `python pipeline/verify_corpus.py`
    - `python -m unittest discover -s pipeline -p "test_*.py" -v`
-   - If `web/package.json` exists, update `"version"` in `web/package.json` to `<VERSION>`, run `npm --prefix web test` and `npm --prefix web run build`, and commit `"chore: bump version to <VERSION>"` to `main` (`git push origin main`).
+   - If `web/package.json` exists, update `"version"` in `web/package.json` to `<VERSION>`, commit `"chore: bump version to <VERSION>"` locally on `main`, and tag `git tag v<VERSION>` locally on that commit before pushing `main`, then run `npm --prefix web test` and `npm --prefix web run build` so the local build verifies exact-release footer rendering (`v<VERSION>` without a commit suffix).
 2. **Draft Release Notes:**
    - Query merged PRs (`gh pr list --state merged --limit 25 --json number,title,mergedAt`) and write concise release notes to `release_notes.md` via `write_file`.
-3. **Create Draft Release & Push Tag:**
-   - `gh release create v<VERSION> --draft --title "Canon Contextus v<VERSION>" --notes-file release_notes.md`
-   - `git tag v<VERSION>; git push origin v<VERSION>`
-   - `Remove-Item -Force release_notes.md -ErrorAction SilentlyContinue`
+3. **Push Tag Before Pushing `main` & Create Draft Release:**
+   - Push the tag first (or together with `main`) so `origin` already has `v<VERSION>` pointing at the release commit before `.github/workflows/deploy.yml` triggers on `main`:
+     - `git push origin v<VERSION>`
+     - `gh release create v<VERSION> --draft --title "Canon Contextus v<VERSION>" --notes-file release_notes.md`
+     - `Remove-Item -Force release_notes.md -ErrorAction SilentlyContinue`
+     - `git push origin main`
 4. **Verify CI & Publish:**
-   - Wait 15 seconds, retrieve the latest `verify.yml` run ID (`gh run list --workflow=verify.yml --limit 1 --json databaseId -q ".[0].databaseId"`), and watch it (`gh run watch <RUN_ID> --exit-status`).
+   - Wait 15 seconds, retrieve the latest `verify.yml` run ID (`gh run list --workflow=verify.yml --limit 1 --json databaseId -q ".[0].databaseId"`), and watch both `verify.yml` and `deploy.yml` (`gh run watch <RUN_ID> --exit-status`).
    - If any workflow fails, do NOT publish the draft release; fetch `gh run view <RUN_ID> --log-failed` and report back.
    - Once green, publish: `gh release edit v<VERSION> --draft=false` and report the release URL.
 ```
