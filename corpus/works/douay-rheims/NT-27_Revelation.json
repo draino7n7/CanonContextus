@@ -18,6 +18,7 @@
     "1": {
       "1": {
         "text": "The Revelation of Jesus Christ, which God gave unto him, to make known to his servants the things which must shortly come to pass: and signified, sending by his angel to his servant John,",
+        "paragraph_start": true,
         "footnotes": [
           "The things which must shortly come; ... and again it is said, ver. 3, The time is at hand.... This can not be meant of all the things prophesied in the Apocalypse, where mention is made also of the day of judgment, and of the glory of heaven at the end of the world. That some things were to come to pass shortly, is evident, by what is said to the Seven Churches, chap. 2 and 3, Or that the persecutions foretold should begin shortly. Or that these words signified, that all time is short, and that from the coming of Christ, we are now in the last age or last hour. See 1 John 2.18."
         ],
@@ -97,7 +98,8 @@
         ]
       },
       "9": {
-        "text": "I John, your brother and your partner in tribulation, and in the kingdom, and patience in Christ Jesus, was in the island, which is called Patmos, for the word of God, and for the testimony of Jesus."
+        "text": "I John, your brother and your partner in tribulation, and in the kingdom, and patience in Christ Jesus, was in the island, which is called Patmos, for the word of God, and for the testimony of Jesus.",
+        "paragraph_start": true
       },
       "10": {
         "text": "I was in the spirit on the Lord’s day, and heard behind me a great voice, as of a trumpet,"
@@ -127,7 +129,8 @@
         "text": "And alive, and was dead, and behold I am living for ever and ever, and have the keys of death and of hell."
       },
       "19": {
-        "text": "Write therefore the things which thou hast seen, and which are, and which must be done hereafter."
+        "text": "Write therefore the things which thou hast seen, and which are, and which must be done hereafter.",
+        "paragraph_start": true
       },
       "20": {
         "text": "The mystery of the seven stars, which thou sawest in my right hand, and the seven golden candlesticks. The seven stars are the angels of the seven churches. And the seven candlesticks are the seven churches."
@@ -135,7 +138,8 @@
     },
     "2": {
       "1": {
-        "text": "Unto the angel of the church of Ephesus write: These things saith he, who holdeth the seven stars in his right hand, who walketh in the midst of the seven golden candlesticks:"
+        "text": "Unto the angel of the church of Ephesus write: These things saith he, who holdeth the seven stars in his right hand, who walketh in the midst of the seven golden candlesticks:",
+        "paragraph_start": true
       },
       "2": {
         "text": "I know thy works, and thy labour, and thy patience, and how thou canst not bear them that are evil, and thou hast tried them, who say they are apostles, and are not, and hast found them liars:"
@@ -156,7 +160,8 @@
         "text": "He, that hath an ear, let him hear what the Spirit saith to the churches: To him, that overcometh, I will give to eat of the tree of life, which is in the paradise of my God."
       },
       "8": {
-        "text": "And to the angel of the church of Smyrna write: These things saith the First and the Last, who was dead, and is alive:"
+        "text": "And to the angel of the church of Smyrna write: These things saith the First and the Last, who was dead, and is alive:",
+        "paragraph_start": true
       },
       "9": {
         "text": "I know thy tribulation and thy poverty, but thou art rich: and thou art blasphemed by them that say they are Jews and are not, but are the synagogue of Satan."
@@ -168,7 +173,8 @@
         "text": "He, that hath an ear, let him hear what the Spirit saith to the churches: He that shall overcome, shall not be hurt by the second death."
       },
       "12": {
-        "text": "And to the angel of the church of Pergamus write: These things, saith he, that hath the sharp two edged sword:"
+        "text": "And to the angel of the church of Pergamus write: These things, saith he, that hath the sharp two edged sword:",
+        "paragraph_start": true
       },
       "13": {
         "text": "I know where thou dwellest, where the seat of Satan is: and thou holdest fast my name, and hast not denied my faith. Even in those days when Antipas was my faithful witness, who was slain among you, where Satan dwelleth."
@@ -186,7 +192,8 @@
         "text": "He, that hath an ear, let him hear what the Spirit saith to the churches: To him that overcometh, I will give the hidden manna, and will give him a white counter, and in the counter, a new name written, which no man knoweth, but he that receiveth it."
       },
       "18": {
-        "text": "And to the angel of the church of Thyatira write: These things saith the Son of God, who hath his eyes like to a flame of fire, and his feet like to fine brass."
+        "text": "And to the angel of the church of Thyatira write: These things saith the Son of God, who hath his eyes like to a flame of fire, and his feet like to fine brass.",
+        "paragraph_start": true
       },
       "19": {
         "text": "I know thy works, and thy faith, and thy charity, and thy ministry, and thy patience, and thy last works which are more than the former."
@@ -227,7 +234,8 @@
     },
     "3": {
       "1": {
-        "text": "And to the angel of the church of Sardis, write: These things saith he, that hath the seven spirits of God, and the seven stars: I know thy works, that thou hast the name of being alive: and thou art dead."
+        "text": "And to the angel of the church of Sardis, write: These things saith he, that hath the seven spirits of God, and the seven stars: I know thy works, that thou hast the name of being alive: and thou art dead.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Be watchful and strengthen the things that remain, which are ready to die. For I find not thy works full before my God."
@@ -245,7 +253,8 @@
         "text": "He that hath an ear, let him hear what the Spirit saith to the churches."
       },
       "7": {
-        "text": "And to the angel of the church of Philadelphia, write: These things saith the Holy One and the true one, he that hath the key of David; he that openeth, and no man shutteth; shutteth, and no man openeth:"
+        "text": "And to the angel of the church of Philadelphia, write: These things saith the Holy One and the true one, he that hath the key of David; he that openeth, and no man shutteth; shutteth, and no man openeth:",
+        "paragraph_start": true
       },
       "8": {
         "text": "I know thy works. Behold, I have given before thee a door opened, which no man can shut: because thou hast a little strength, and hast kept my word, and hast not denied my name."
@@ -267,6 +276,7 @@
       },
       "14": {
         "text": "And to the angel of the church of Laodicea, write: These things saith the Amen, the faithful and true witness, who is the beginning of the creation of God:",
+        "paragraph_start": true,
         "footnotes": [
           "The Amen, ... that is, the true one, the Truth itself; the Word and Son of God. The beginning ... that is, the principle, the source, and the efficient cause of the whole creation."
         ]
@@ -298,7 +308,8 @@
     },
     "4": {
       "1": {
-        "text": "After these things I looked, and behold a door was opened in heaven, and the first voice which I heard, as it were, of a trumpet speaking with me, said: Come up hither, and I will shew thee the things which must be done hereafter."
+        "text": "After these things I looked, and behold a door was opened in heaven, and the first voice which I heard, as it were, of a trumpet speaking with me, said: Come up hither, and I will shew thee the things which must be done hereafter.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And immediately I was in the spirit: and behold there was a throne set in heaven, and upon the throne one sitting."
@@ -333,7 +344,8 @@
     },
     "5": {
       "1": {
-        "text": "And I saw in the right hand of him that sat on the throne, a book written within and without, sealed with seven seals."
+        "text": "And I saw in the right hand of him that sat on the throne, a book written within and without, sealed with seven seals.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And I saw a strong angel, proclaiming with a loud voice: Who is worthy to open the book, and to loose the seals thereof?"
@@ -355,6 +367,7 @@
       },
       "8": {
         "text": "And when he had opened the book, the four living creatures, and the four and twenty ancients fell down before the Lamb, having every one of them harps, and golden vials full of odours, which are the prayers of saints:",
+        "paragraph_start": true,
         "footnotes": [
           "The prayers of saints.... Here we see that the saints in heaven offer up to Christ the prayers of the faithful upon earth."
         ]
@@ -380,7 +393,8 @@
     },
     "6": {
       "1": {
-        "text": "And I saw that the Lamb had opened one of the seven seals, and I heard one of the four living creatures, as it were the voice of thunder, saying: Come, and see."
+        "text": "And I saw that the Lamb had opened one of the seven seals, and I heard one of the four living creatures, as it were the voice of thunder, saying: Come, and see.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And I saw: and behold a white horse, and he that sat on him had a bow, and there was a crown given him, and he went forth conquering that he might conquer.",
@@ -401,7 +415,8 @@
         "text": "And I heard as it were a voice in the midst of the four living creatures, saying: Two pounds of wheat for a penny, and thrice two pounds of barley for a penny, and see thou hurt not the wine and the oil."
       },
       "7": {
-        "text": "And when he had opened the fourth seal, I heard the voice of the fourth living creature, saying: Come, and see."
+        "text": "And when he had opened the fourth seal, I heard the voice of the fourth living creature, saying: Come, and see.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And behold a pale horse, and he that sat upon him, his name was Death, and hell followed him. And power was given to him over the four parts of the earth, to kill with sword, with famine, and with death, and with the beasts of the earth."
@@ -442,7 +457,8 @@
     },
     "7": {
       "1": {
-        "text": "After these things, I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that they should not blow upon the earth, nor upon the sea, nor on any tree."
+        "text": "After these things, I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that they should not blow upon the earth, nor upon the sea, nor on any tree.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And I saw another angel ascending from the rising of the sun, having the sign of the living God; and he cried with a loud voice to the four angels, to whom it was given to hurt the earth and the sea,"
@@ -466,7 +482,8 @@
         "text": "Of the tribe of Zabulon, twelve thousand signed: Of the tribe of Joseph, twelve thousand signed: Of the tribe of Benjamin, twelve thousand signed."
       },
       "9": {
-        "text": "After this I saw a great multitude, which no man could number, of all nations, and tribes, and peoples, and tongues, standing before the throne, and in sight of the Lamb, clothed with white robes, and palms in their hands:"
+        "text": "After this I saw a great multitude, which no man could number, of all nations, and tribes, and peoples, and tongues, standing before the throne, and in sight of the Lamb, clothed with white robes, and palms in their hands:",
+        "paragraph_start": true
       },
       "10": {
         "text": "And they cried with a loud voice, saying: Salvation to our God, who sitteth upon the throne, and to the Lamb."
@@ -495,7 +512,8 @@
     },
     "8": {
       "1": {
-        "text": "And when he had opened the seventh seal, there was silence in heaven, as it were for half an hour."
+        "text": "And when he had opened the seventh seal, there was silence in heaven, as it were for half an hour.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And I saw seven angels standing in the presence of God; and there were given to them seven trumpets."
@@ -513,7 +531,8 @@
         "text": "And the seven angels, who had the seven trumpets, prepared themselves to sound the trumpet."
       },
       "7": {
-        "text": "And the first angel sounded the trumpet, and there followed hail and fire, mingled with blood, and it was cast on the earth, and the third part of the earth was burnt up, and the third part of the trees was burnt up, and all green grass was burnt up."
+        "text": "And the first angel sounded the trumpet, and there followed hail and fire, mingled with blood, and it was cast on the earth, and the third part of the earth was burnt up, and the third part of the trees was burnt up, and all green grass was burnt up.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And the second angel sounded the trumpet: and as it were a great mountain, burning with fire, was cast into the sea, and the third part of the sea became blood:"
@@ -537,6 +556,7 @@
     "9": {
       "1": {
         "text": "And the fifth angel sounded the trumpet, and I saw a star fall from heaven upon the earth, and there was given to him the key of the bottomless pit.",
+        "paragraph_start": true,
         "footnotes": [
           "A star full.... This may mean the fall and apostasy of great and learned men from the true faith. Or a whole nation falling into error and separating from the church, not having the sign of God in their foreheads. And there was given to him the key of the bottomless pit.... That is, to the angel, not to the fallen star. To this angel was given the power, which is here signified by a key, of opening hell."
         ]
@@ -578,7 +598,8 @@
         "text": "One woe is past, and behold there come yet two woes more hereafter."
       },
       "13": {
-        "text": "And the sixth angel sounded the trumpet: and I heard a voice from the four horns of the great altar, which is before the eyes of God,"
+        "text": "And the sixth angel sounded the trumpet: and I heard a voice from the four horns of the great altar, which is before the eyes of God,",
+        "paragraph_start": true
       },
       "14": {
         "text": "Saying to the sixth angel, who had the trumpet: Loose the four angels, who are bound in the great river Euphrates."
@@ -607,7 +628,8 @@
     },
     "10": {
       "1": {
-        "text": "And I saw another mighty angel come down from heaven, clothed with a cloud, and a rainbow was on his head, and his face was as the sun, and his feet as pillars of fire."
+        "text": "And I saw another mighty angel come down from heaven, clothed with a cloud, and a rainbow was on his head, and his face was as the sun, and his feet as pillars of fire.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he had in his hand a little book open: and he set his right foot upon the sea, and his left foot upon the earth."
@@ -645,7 +667,8 @@
     },
     "11": {
       "1": {
-        "text": "And there was given me a reed like unto a rod: and it was said to me: Arise, and measure the temple of God, and the altar and them that adore therein."
+        "text": "And there was given me a reed like unto a rod: and it was said to me: Arise, and measure the temple of God, and the altar and them that adore therein.",
+        "paragraph_start": true
       },
       "2": {
         "text": "But the court, which is without the temple, cast out, and measure it not: because it is given unto the Gentiles, and the holy city they shall tread under foot two and forty months:"
@@ -666,7 +689,8 @@
         "text": "These have power to shut heaven, that it rain not in the days of their prophecy: and they have power over waters to turn them into blood, and to strike the earth with all plagues as often as they will."
       },
       "7": {
-        "text": "And when they shall have finished their testimony, the beast, that ascendeth out of the abyss, shall make war against them, and shall overcome them, and kill them."
+        "text": "And when they shall have finished their testimony, the beast, that ascendeth out of the abyss, shall make war against them, and shall overcome them, and kill them.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And their bodies shall lie in the streets of the great city, which is called spiritually, Sodom and Egypt, where their Lord also was crucified."
@@ -687,7 +711,8 @@
         "text": "And at that hour there was made a great earthquake, and the tenth part of the city fell: and there were slain in the earthquake names of men seven thousand: and the rest were cast into a fear, and gave glory to the God of heaven."
       },
       "14": {
-        "text": "The second woe is past: and behold the third woe will come quickly."
+        "text": "The second woe is past: and behold the third woe will come quickly.",
+        "paragraph_start": true
       },
       "15": {
         "text": "And the seventh angel sounded the trumpet: and there were great voices in heaven, saying: The kingdom of this world is become our Lord’s and his Christ’s, and he shall reign for ever and ever. Amen."
@@ -708,6 +733,7 @@
     "12": {
       "1": {
         "text": "And a great sign appeared in heaven: A woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars:",
+        "paragraph_start": true,
         "footnotes": [
           "A woman.... The church of God. It may also, by allusion, be applied to our blessed Lady. The church is clothed with the sun, that is, with Christ: she hath the moon, that is, the changeable things of the world, under her feet: and the twelve stars with which she is crowned, are the twelve apostles: she is in labour and pain, whilst she brings forth her children, and Christ in them, in the midst of afflictions and persecutions."
         ]
@@ -743,7 +769,8 @@
         "text": "And they overcame him by the blood of the Lamb, and by the word of the testimony, and they loved not their lives unto death."
       },
       "12": {
-        "text": "Therefore rejoice, O heavens, and you that dwell therein. Woe to the earth, and to the sea, because the devil is come down unto you, having great wrath, knowing that he hath but a short time."
+        "text": "Therefore rejoice, O heavens, and you that dwell therein. Woe to the earth, and to the sea, because the devil is come down unto you, having great wrath, knowing that he hath but a short time.",
+        "paragraph_start": true
       },
       "13": {
         "text": "And when the dragon saw that he was cast unto the earth, he persecuted the woman, who brought forth the man child:"
@@ -761,12 +788,14 @@
         "text": "And the dragon was angry against the woman: and went to make war with the rest of her seed, who keep the commandments of God, and have the testimony of Jesus Christ."
       },
       "18": {
-        "text": "And he stood upon the sand of the sea."
+        "text": "And he stood upon the sand of the sea.",
+        "paragraph_start": true
       }
     },
     "13": {
       "1": {
         "text": "And I saw a beast coming up out of the sea, having seven heads and ten horns, and upon his horns ten diadems, and upon his heads names of blasphemy.",
+        "paragraph_start": true,
         "footnotes": [
           "A beast.... This first beast with seven heads and ten horns, is probably the whole company of infidels, enemies and persecutors of the people of God, from the beginning to the end of the world. The seven heads are seven kings, that is, seven principal kingdoms or empires, which have exercised, or shall exercise, tyrannical power over the people of God; of these, five were then fallen, viz.: the Egyptian, Assyrian, Chaldean, Persian, and Grecian monarchies: one was present, viz., the empire of Rome: and the seventh and chiefest was to come, viz., the great Antichrist and his empire. The ten horns may be understood of ten lesser persecutors."
         ]
@@ -797,6 +826,7 @@
       },
       "8": {
         "text": "And all that dwell upon the earth adored him, whose names are not written in the book of life of the Lamb, which was slain from the beginning of the world.",
+        "paragraph_start": true,
         "footnotes": [
           "Slain from the beginning, etc.... In the foreknowledge of God; and inasmuch as all mercy and grace, from the beginning, was given in view of his death and passion."
         ]
@@ -840,7 +870,8 @@
     },
     "14": {
       "1": {
-        "text": "And I beheld, and lo a lamb stood upon mount Sion, and with him an hundred forty-four thousand, having his name, and the name of his Father, written on their foreheads."
+        "text": "And I beheld, and lo a lamb stood upon mount Sion, and with him an hundred forty-four thousand, having his name, and the name of his Father, written on their foreheads.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And I heard a voice from heaven, as the noise of many waters, and as the voice of great thunder; and the voice which I heard, was as the voice of harpers, harping on their harps."
@@ -855,7 +886,8 @@
         "text": "And in their mouth there was found no lie; for they are without spot before the throne of God."
       },
       "6": {
-        "text": "And I saw another angel flying through the midst of heaven, having the eternal gospel, to preach unto them that sit upon the earth, and over every nation, and tribe, and tongue, and people:"
+        "text": "And I saw another angel flying through the midst of heaven, having the eternal gospel, to preach unto them that sit upon the earth, and over every nation, and tribe, and tongue, and people:",
+        "paragraph_start": true
       },
       "7": {
         "text": "Saying with a loud voice: Fear the Lord, and give him honour, because the hour of his judgment is come; and adore ye him, that made heaven and earth, the sea, and the fountains of waters."
@@ -885,7 +917,8 @@
         ]
       },
       "14": {
-        "text": "And I saw, and behold a white cloud; and upon the cloud one sitting like to the Son of man, having on his head a crown of gold, and in his hand a sharp sickle."
+        "text": "And I saw, and behold a white cloud; and upon the cloud one sitting like to the Son of man, having on his head a crown of gold, and in his hand a sharp sickle.",
+        "paragraph_start": true
       },
       "15": {
         "text": "And another angel came out from the temple crying with a loud voice to him that sat upon the cloud: Thrust in thy sickle, and reap, because the hour is come to reap: for the harvest of the earth is ripe."
@@ -908,7 +941,8 @@
     },
     "15": {
       "1": {
-        "text": "And I saw another sign in heaven, great and wonderful: seven angels having the seven last plagues. For in them is filled up the wrath of God."
+        "text": "And I saw another sign in heaven, great and wonderful: seven angels having the seven last plagues. For in them is filled up the wrath of God.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And I saw as it were a sea of glass mingled with fire, and them that had overcome the beast, and his image, and the number of his name, standing on the sea of glass, having the harps of God:"
@@ -934,7 +968,8 @@
     },
     "16": {
       "1": {
-        "text": "And I heard a great voice out of the temple, saying to the seven angels: Go, and pour out the seven vials of the wrath of God upon the earth."
+        "text": "And I heard a great voice out of the temple, saying to the seven angels: Go, and pour out the seven vials of the wrath of God upon the earth.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the first went, and poured out his vial upon the earth, and there fell a sore and grievous wound upon men, who had the character of the beast; and upon them that adored the image thereof."
@@ -955,7 +990,8 @@
         "text": "And I heard another, from the altar, saying: Yea, O Lord God Almighty, true and just are thy judgments."
       },
       "8": {
-        "text": "And the fourth angel poured out his vial upon the sun, and it was given unto him to afflict men with heat and fire:"
+        "text": "And the fourth angel poured out his vial upon the sun, and it was given unto him to afflict men with heat and fire:",
+        "paragraph_start": true
       },
       "9": {
         "text": "And men were scorched with great heat, and they blasphemed the name of God, who hath power over these plagues, neither did they penance to give him glory."
@@ -976,7 +1012,8 @@
         "text": "For they are the spirits of devils working signs, and they go forth unto the kings of the whole earth, to gather them to battle against the great day of the Almighty God."
       },
       "15": {
-        "text": "Behold, I come as a thief. Blessed is he that watcheth, and keepeth his garments, lest he walk naked, and they see his shame."
+        "text": "Behold, I come as a thief. Blessed is he that watcheth, and keepeth his garments, lest he walk naked, and they see his shame.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And he shall gather them together into a place, which in Hebrew is called Armagedon.",
@@ -1002,7 +1039,8 @@
     },
     "17": {
       "1": {
-        "text": "And there came one of the seven angels, who had the seven vials, and spoke with me, saying: Come, I will shew thee the condemnation of the great harlot, who sitteth upon many waters,"
+        "text": "And there came one of the seven angels, who had the seven vials, and spoke with me, saying: Come, I will shew thee the condemnation of the great harlot, who sitteth upon many waters,",
+        "paragraph_start": true
       },
       "2": {
         "text": "With whom the kings of the earth have committed fornication; and they who inhabit the earth, have been made drunk with the whine of her whoredom."
@@ -1027,6 +1065,7 @@
       },
       "8": {
         "text": "The beast, which thou sawest, was, and is not, and shall come up out of the bottomless pit, and go into destruction: and the inhabitants on the earth (whose names are not written in the book of life from the foundation of the world) shall wonder, seeing the beast that was, and is not.",
+        "paragraph_start": true,
         "footnotes": [
           "The beast which thou sawest.... This beast which supports Babylon, may signify the power of the devil: which was and is not, being much limited by the coming of Christ, but shall again exert itself under Antichrist. The seven heads of this beast are seven mountains or empires, instruments of his tyranny; of which five were then fallen. (See chap. 13.1, and below, ver. 10.) The beast itself is said to be the eighth, and is of the seven; because they all act under the devil, and by his instigation, so that his power is in them all, yet so as to make up, as it were, an eighth empire, distinct from them all."
         ],
@@ -1093,7 +1132,8 @@
     },
     "18": {
       "1": {
-        "text": "And after these things, I saw another angel come down from heaven, having great power: and the earth was enlightened with his glory."
+        "text": "And after these things, I saw another angel come down from heaven, having great power: and the earth was enlightened with his glory.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he cried out with a strong voice, saying: Babylon the great is fallen, is fallen; and is become the habitation of devils, and the hold of every unclean spirit, and the hold of every unclean and hateful bird:"
@@ -1114,7 +1154,8 @@
         "text": "As much as she hath glorified herself, and lived in delicacies, so much torment and sorrow give ye to her; because she saith in her heart: I sit a queen, and am no widow; and sorrow I shall not see."
       },
       "8": {
-        "text": "Therefore shall her plagues come in one day, death, and mourning, and famine, and she shall be burnt with the fire; because God is strong, who shall judge her."
+        "text": "Therefore shall her plagues come in one day, death, and mourning, and famine, and she shall be burnt with the fire; because God is strong, who shall judge her.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And the kings of the earth, who have committed fornication, and lived in delicacies with her, shall weep, and bewail themselves over her, when they shall see the smoke of her burning:"
@@ -1135,7 +1176,8 @@
         "text": "And the fruits of the desire of thy soul are departed from thee, and all fat and goodly things are perished from thee, and they shall find them no more at all."
       },
       "15": {
-        "text": "The merchants of these things, who were made rich, shall stand afar off from her, for fear of her torments, weeping and mourning."
+        "text": "The merchants of these things, who were made rich, shall stand afar off from her, for fear of her torments, weeping and mourning.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And saying: Alas! alas! that great city, which was clothed with fine linen, and purple, and scarlet, and was gilt with gold, and precious stones, and pearls."
@@ -1167,7 +1209,8 @@
     },
     "19": {
       "1": {
-        "text": "After these things I heard as it were the voice of much people in heaven, saying: Alleluia. Salvation, and glory, and power is to our God."
+        "text": "After these things I heard as it were the voice of much people in heaven, saying: Alleluia. Salvation, and glory, and power is to our God.",
+        "paragraph_start": true
       },
       "2": {
         "text": "For true and just are his judgments, who hath judged the great harlot which corrupted the earth with her fornication, and hath revenged the blood of his servants, at her hands."
@@ -1191,7 +1234,8 @@
         "text": "And it is granted to her that she should clothe herself with fine linen, glittering and white. For the fine linen are the justifications of saints."
       },
       "9": {
-        "text": "And he said to me: Write: Blessed are they that are called to the marriage supper of the Lamb. And he saith to me: These words of God are true."
+        "text": "And he said to me: Write: Blessed are they that are called to the marriage supper of the Lamb. And he saith to me: These words of God are true.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And I fell down before his feet, to adore him. And he saith to me: See thou do it not: I am thy fellow servant, and of thy brethren, who have the testimony of Jesus. Adore God. For the testimony of Jesus is the spirit of prophecy.",
@@ -1218,7 +1262,8 @@
         "text": "And he hath on his garment, and on his thigh written: KING OF KINGS, AND LORD OF LORDS."
       },
       "17": {
-        "text": "And I saw an angel standing in the sun, and he cried with a loud voice, saying to all the birds that did fly through the midst of heaven: Come, gather yourselves together to the great supper of God:"
+        "text": "And I saw an angel standing in the sun, and he cried with a loud voice, saying to all the birds that did fly through the midst of heaven: Come, gather yourselves together to the great supper of God:",
+        "paragraph_start": true
       },
       "18": {
         "text": "That you may eat the flesh of kings, and the flesh of tribunes, and the flesh of mighty men, and the flesh of horses, and of them that sit on them, and the flesh of all freemen and bondmen, and of little and of great."
@@ -1235,7 +1280,8 @@
     },
     "20": {
       "1": {
-        "text": "And I saw an angel coming down from heaven, having the key of the bottomless pit, and a great chain in his hand."
+        "text": "And I saw an angel coming down from heaven, having the key of the bottomless pit, and a great chain in his hand.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he laid hold on the dragon the old serpent, which is the devil and Satan, and bound him for a thousand years.",
@@ -1268,7 +1314,8 @@
         "text": "And the false prophet shall be tormented day and night for ever and ever."
       },
       "11": {
-        "text": "And I saw a great white throne, and one sitting upon it, from whose face the earth and heaven fled away, and there was no place found for them."
+        "text": "And I saw a great white throne, and one sitting upon it, from whose face the earth and heaven fled away, and there was no place found for them.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And I saw the dead, great and small, standing in the presence of the throne, and the books were opened; and another book was opened, which is the book of life; and the dead were judged by those things which were written in the books, according to their works."
@@ -1286,6 +1333,7 @@
     "21": {
       "1": {
         "text": "And I saw a new heaven and a new earth. For the first heaven and the first earth was gone, and the sea is now no more.",
+        "paragraph_start": true,
         "footnotes": [
           "The first heaven and the first earth was gone ... being changed, not as to their substance, but in their qualities."
         ]
@@ -1312,7 +1360,8 @@
         "text": "But the fearful, and unbelieving, and the abominable, and murderers, and whoremongers, and sorcerers, and idolaters, and all liars, they shall have their portion in the pool burning with fire and brimstone, which is the second death."
       },
       "9": {
-        "text": "And there came one of the seven angels, who had the vials full of the seven last plagues, and spoke with me, saying: Come, and I will shew thee the bride, the wife of the Lamb."
+        "text": "And there came one of the seven angels, who had the vials full of the seven last plagues, and spoke with me, saying: Come, and I will shew thee the bride, the wife of the Lamb.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And he took me up in spirit to a great and high mountain: and he shewed me the holy city Jerusalem coming down out of heaven from God,"
@@ -1333,7 +1382,8 @@
         "text": "And he that spoke with me, had a measure of a reed of gold, to measure the city and the gates thereof, and the wall."
       },
       "16": {
-        "text": "And the city lieth in a foursquare, and the length thereof is as great as the breadth: and he measured the city with the golden reed for twelve thousand furlongs, and the length and the height and the breadth thereof are equal."
+        "text": "And the city lieth in a foursquare, and the length thereof is as great as the breadth: and he measured the city with the golden reed for twelve thousand furlongs, and the length and the height and the breadth thereof are equal.",
+        "paragraph_start": true
       },
       "17": {
         "text": "And he measured the wall thereof an hundred and forty-four cubits, the measure of a man, which is of an angel.",
@@ -1374,7 +1424,8 @@
     },
     "22": {
       "1": {
-        "text": "And he showed me a river of water of life, clear as crystal, proceeding from the throne of God and of the Lamb."
+        "text": "And he showed me a river of water of life, clear as crystal, proceeding from the throne of God and of the Lamb.",
+        "paragraph_start": true
       },
       "2": {
         "text": "In the midst of the street thereof, and on both sides of the river, was the tree of life, bearing twelve fruits, yielding its fruits every month, and the leaves of the tree were for the healing of the nations."
@@ -1389,7 +1440,8 @@
         "text": "And night shall be no more: and they shall not need the light of the lamp, nor the light of the sun, because the Lord God shall enlighten them, and they shall reign for ever and ever."
       },
       "6": {
-        "text": "And he said to me: These words are most faithful and true. And the Lord God of the spirits of the prophets sent his angel to shew his servants the things which must be done shortly."
+        "text": "And he said to me: These words are most faithful and true. And the Lord God of the spirits of the prophets sent his angel to shew his servants the things which must be done shortly.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And, Behold I come quickly. Blessed is he that keepeth the words of the prophecy of this book."
@@ -1431,7 +1483,8 @@
         "text": "And the spirit and the bride say: Come. And he that heareth, let him say: Come. And he that thirsteth, let him come: and he that will, let him take the water of life, freely."
       },
       "18": {
-        "text": "For I testify to every one that heareth the words of the prophecy of this book: If any man shall add to these things, God shall add unto him the plagues written in this book."
+        "text": "For I testify to every one that heareth the words of the prophecy of this book: If any man shall add to these things, God shall add unto him the plagues written in this book.",
+        "paragraph_start": true
       },
       "19": {
         "text": "And if any man shall take away from the words of the book of this prophecy, God shall take away his part out of the book of life, and out of the holy city, and from these things that are written in this book."

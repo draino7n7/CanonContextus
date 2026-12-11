@@ -117,6 +117,63 @@ class DouayRheimsEncoderUnitTests(unittest.TestCase):
             self.assertNotEqual(proc.returncode, 0)
             self.assertIn("Missing cached source file", proc.stderr)
 
+    def test_flow_helper_poetic_ranges_pg1581_stanzas_and_sentence_breaks(self) -> None:
+        # Poetic vs prose book/section ranges
+        self.assertTrue(idr.is_poetic_verse("Ps", "22", 1))
+        self.assertTrue(idr.is_poetic_verse("Song", "1", 1))
+        self.assertTrue(idr.is_poetic_verse("Prov", "12", 5))
+        self.assertTrue(idr.is_poetic_verse("Wis", "7", 1))
+        self.assertFalse(idr.is_poetic_verse("Sir", "P", 1))
+        self.assertTrue(idr.is_poetic_verse("Sir", "1", 1))
+        self.assertFalse(idr.is_poetic_verse("Lam", "P", 1))
+        self.assertTrue(idr.is_poetic_verse("Lam", "3", 1))
+        self.assertFalse(idr.is_poetic_verse("Job", "1", 1))
+        self.assertFalse(idr.is_poetic_verse("Job", "2", 13))
+        self.assertTrue(idr.is_poetic_verse("Job", "3", 1))
+        self.assertTrue(idr.is_poetic_verse("Job", "42", 6))
+        self.assertFalse(idr.is_poetic_verse("Job", "42", 7))
+        self.assertFalse(idr.is_poetic_verse("Tob", "1", 1))
+
+        # PG #1581 Psalm 118 ALEPH..TAU header extraction
+        headers = [
+            "ALEPH.", "BETH.", "GIMEL.", "DALETH.", "HE.", "VAU.", "ZAIN.", "HETH.",
+            "TETH.", "JOD.", "CAPH.", "LAMED.", "MEM.", "NUN.", "SAMECH.", "AIN.",
+            "PHE.", "SADE.", "COPH.", "RES.", "SIN.", "TAU.",
+        ]
+        blocks = ["Psalms Chapter 118\n"]
+        for idx, hdr in enumerate(headers):
+            v_start = 1 + idx * 8
+            blocks.append(f"\n{hdr}\n\n118:{v_start}. Blessed verse {v_start}.\n")
+        blocks.append("\nPsalms Chapter 119\n")
+        parsed_stanzas = idr.parse_pg1581_ps118_stanzas("\n".join(blocks))
+        self.assertEqual(sorted(parsed_stanzas), [1 + 8 * i for i in range(22)])
+
+        # Synthetic prose chapter: mid-sentence KJV \p gets nudged to terminal punctuation,
+        # and long unbroken stretch > 12 verses is subdivided cleanly at sentence ends.
+        verses = {}
+        for v in range(1, 22):
+            if v == 5:
+                verses[str(v)] = {"text": "He walked along the road,"}
+            elif v in (6, 12, 13, 14):
+                verses[str(v)] = {"text": f"Verse {v} continues and finishes."}
+            else:
+                verses[str(v)] = {"text": f"Verse {v} ends cleanly."}
+        kjv_p = {"Tob": {"1": {6}}}  # 6 follows comma on v5 -> must nudge to v7
+        para_starts, poetic_vs, stanza_starts = idr.compute_chapter_flow_flags(
+            osis="Tob",
+            ch_key="1",
+            verses=verses,
+            kjv_p=kjv_p,
+            kjv_b={},
+            ps118_stanzas=set(),
+        )
+        self.assertEqual(poetic_vs, set())
+        self.assertEqual(stanza_starts, set())
+        self.assertIn(1, para_starts)
+        self.assertNotIn(6, para_starts)
+        self.assertIn(7, para_starts)
+        self.assertGreaterEqual(len(para_starts), 3)
+
 
 class DouayRheimsCorpusIntegrityTests(unittest.TestCase):
     """End-to-end validation of the committed 1899 Douay-Rheims corpus and links."""
@@ -319,6 +376,126 @@ class DouayRheimsCorpusIntegrityTests(unittest.TestCase):
         self.assertIn("douay-rheims:Isa.40.11", spot_edges["douay-rheims:Ps.22.1"])
         self.assertIn("douay-rheims:1Tim.3.16", spot_edges["douay-rheims:Isa.7.14"])
         self.assertIn("douay-rheims:John.6.56", spot_edges["douay-rheims:John.6.54"])
+
+    def test_prose_paragraph_and_poetic_stanza_flow_metadata(self) -> None:
+        # Preserve exact Wave 1 manifest counts
+        self.assertEqual(self.manifest["book_count"], 73)
+        self.assertEqual(self.manifest["verse_count"], 35813)
+        self.assertEqual(self.manifest["footnote_count"], 1943)
+        self.assertEqual(self.manifest["citation_count"], 508)
+
+        # Global invariants across all 73 books and 35,813 verses
+        sentence_end_re = re.compile(r'[.?!:][\'")\]’”*]*$')
+        for fname, book_obj in self.books_data.items():
+            osis = book_obj["osis"]
+            for ch_str, ch_verses in book_obj["chapters"].items():
+                ordered_vs = sorted(ch_verses.keys(), key=int)
+                for idx, v_str in enumerate(ordered_vs):
+                    v_obj = ch_verses[v_str]
+                    v_num = int(v_str)
+                    for flag in ("paragraph_start", "poetry", "stanza_start"):
+                        if flag in v_obj:
+                            self.assertIs(
+                                v_obj[flag],
+                                True,
+                                f"{fname} {ch_str}:{v_str} has non-True '{flag}': {v_obj[flag]!r}",
+                            )
+                    self.assertFalse(
+                        v_obj.get("paragraph_start") is True and v_obj.get("poetry") is True,
+                        f"{fname} {ch_str}:{v_str} sets both paragraph_start and poetry",
+                    )
+                    if v_obj.get("stanza_start") is True:
+                        self.assertIs(
+                            v_obj.get("poetry"),
+                            True,
+                            f"{fname} {ch_str}:{v_str} sets stanza_start without poetry",
+                        )
+
+                    expected_poetry = idr.is_poetic_verse(osis, ch_str, v_num)
+                    self.assertEqual(
+                        v_obj.get("poetry", False),
+                        expected_poetry,
+                        f"{fname} {ch_str}:{v_str} poetry mismatch",
+                    )
+
+                    # Every multi-verse prose paragraph break (after verse 1 and after Job 42:7)
+                    # must not break after a mid-sentence comma or bare alphabetic word.
+                    if v_obj.get("paragraph_start") is True and idx > 0 and not (
+                        osis == "Job" and ch_str == "42" and v_num == 7
+                    ):
+                        prev_txt = ch_verses[ordered_vs[idx - 1]]["text"].strip()
+                        self.assertRegex(
+                            prev_txt,
+                            sentence_end_re,
+                            f"Mid-sentence paragraph break at {osis} {ch_str}:{v_str} after {prev_txt[-40:]!r}",
+                        )
+
+        # Poetic spot checks: Ps.22, Ps.118, Song.1, Job.3, Lam.3
+        ps22 = self.books_data["OT-21_Psalms.json"]["chapters"]["22"]
+        self.assertTrue(all(v.get("poetry") is True for v in ps22.values()))
+        self.assertIs(ps22["1"].get("stanza_start"), True)
+        self.assertNotIn("stanza_start", ps22["2"])
+        self.assertNotIn("paragraph_start", ps22["1"])
+
+        ps118 = self.books_data["OT-21_Psalms.json"]["chapters"]["118"]
+        self.assertTrue(all(v.get("poetry") is True for v in ps118.values()))
+        ps118_stanzas = [int(k) for k, v in ps118.items() if v.get("stanza_start") is True]
+        self.assertEqual(sorted(ps118_stanzas), [1 + 8 * i for i in range(22)])
+
+        song1 = self.books_data["OT-24_Song-of-Songs.json"]["chapters"]["1"]
+        self.assertTrue(all(v.get("poetry") is True for v in song1.values()))
+        self.assertIs(song1["1"].get("stanza_start"), True)
+        self.assertGreaterEqual(
+            sum(1 for v in song1.values() if v.get("stanza_start") is True), 3
+        )
+
+        job = self.books_data["OT-20_Job.json"]["chapters"]
+        self.assertIs(job["1"]["1"].get("paragraph_start"), True)
+        self.assertTrue(all("poetry" not in v for v in job["1"].values()))
+        self.assertTrue(all("poetry" not in v for v in job["2"].values()))
+        self.assertTrue(all(v.get("poetry") is True for v in job["3"].values()))
+        self.assertIs(job["3"]["1"].get("stanza_start"), True)
+        self.assertEqual(
+            [int(k) for k, v in job["3"].items() if v.get("stanza_start") is True],
+            [1, 11, 20],
+        )
+        for v_i in range(1, 7):
+            self.assertIs(job["42"][str(v_i)].get("poetry"), True)
+            self.assertNotIn("paragraph_start", job["42"][str(v_i)])
+        self.assertIs(job["42"]["7"].get("paragraph_start"), True)
+        for v_i in range(7, 17):
+            self.assertNotIn("poetry", job["42"][str(v_i)])
+
+        # Sirach & Lamentations prologues are prose; chapters are poetic
+        sir = self.books_data["OT-26_Sirach.json"]["chapters"]
+        self.assertIs(sir["P"]["1"].get("paragraph_start"), True)
+        self.assertNotIn("poetry", sir["P"]["1"])
+        self.assertIs(sir["1"]["1"].get("poetry"), True)
+        self.assertIs(sir["1"]["1"].get("stanza_start"), True)
+
+        lam = self.books_data["OT-29_Lamentations.json"]["chapters"]
+        self.assertIs(lam["P"]["1"].get("paragraph_start"), True)
+        self.assertNotIn("poetry", lam["P"]["1"])
+        self.assertEqual(
+            sorted(int(k) for k, v in lam["3"].items() if v.get("stanza_start") is True),
+            [1 + 3 * i for i in range(22)],
+        )
+
+        # Long prose chapters have multiple deterministic paragraph_start breaks
+        for fname, ch_str, min_paras in (
+            ("OT-01_Genesis.json", "1", 5),
+            ("NT-04_John.json", "6", 6),
+            ("OT-17_Tobit.json", "1", 3),
+            ("OT-45_1-Maccabees.json", "1", 5),
+        ):
+            ch_map = self.books_data[fname]["chapters"][ch_str]
+            self.assertIs(ch_map["1"].get("paragraph_start"), True)
+            para_cnt = sum(1 for v in ch_map.values() if v.get("paragraph_start") is True)
+            self.assertGreaterEqual(
+                para_cnt,
+                min_paras,
+                f"Expected >= {min_paras} paragraphs in {fname} ch {ch_str}, got {para_cnt}",
+            )
 
 
 if __name__ == "__main__":

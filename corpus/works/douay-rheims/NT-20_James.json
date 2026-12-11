@@ -17,10 +17,12 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "James the servant of God, and of our Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting."
+        "text": "James the servant of God, and of our Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting.",
+        "paragraph_start": true
       },
       "2": {
         "text": "My brethren, count it all joy, when you shall fall into divers temptations;",
+        "paragraph_start": true,
         "footnotes": [
           "Into divers temptations.... The word temptation, in this epistle, is sometimes taken for trials by afflictions or persecutions, as in this place: at other times, it is to be understood, tempting, enticing, or drawing others into sin."
         ]
@@ -38,7 +40,8 @@
         "text": "But let him ask in faith, nothing wavering. For he that wavereth is like a wave of the sea, which is moved and carried about by the wind."
       },
       "7": {
-        "text": "Therefore let not that man think that he shall receive any thing of the Lord."
+        "text": "Therefore let not that man think that he shall receive any thing of the Lord.",
+        "paragraph_start": true
       },
       "8": {
         "text": "A double minded man is inconstant in all his ways."
@@ -77,7 +80,8 @@
         ]
       },
       "19": {
-        "text": "You know, my dearest brethren. And let every man be swift to hear, but slow to speak, and slow to anger."
+        "text": "You know, my dearest brethren. And let every man be swift to hear, but slow to speak, and slow to anger.",
+        "paragraph_start": true
       },
       "20": {
         "text": "For the anger of man worketh not the justice of God."
@@ -107,6 +111,7 @@
     "2": {
       "1": {
         "text": "My brethren, have not the faith of our Lord Jesus Christ of glory with respect of persons.",
+        "paragraph_start": true,
         "footnotes": [
           "With respect of persons.... The meaning is, that in matters relating to faith, the administering of the sacraments, and other spiritual functions in God’s church, there should be no respect of persons; but that the souls of the poor should be as much regarded as those of the rich. See Deut. 1.17."
         ],
@@ -144,7 +149,8 @@
         "text": "Do not they blaspheme the good name that is invoked upon you?"
       },
       "8": {
-        "text": "If then you fulfill the royal law, according to the scriptures, Thou shalt love thy neighbour as thyself; you do well."
+        "text": "If then you fulfill the royal law, according to the scriptures, Thou shalt love thy neighbour as thyself; you do well.",
+        "paragraph_start": true
       },
       "9": {
         "text": "But if you have respect to persons, you commit sin, being reproved by the law as transgressors."
@@ -168,7 +174,8 @@
         "text": "What shall it profit, my brethren, if a man say he hath faith, but hath not works? Shall faith be able to save him?"
       },
       "15": {
-        "text": "And if a brother or sister be naked, and want daily food:"
+        "text": "And if a brother or sister be naked, and want daily food:",
+        "paragraph_start": true
       },
       "16": {
         "text": "And one of you say to them: Go in peace, be ye warmed and filled; yet give them not those things that are necessary for the body, what shall it profit?"
@@ -206,7 +213,8 @@
     },
     "3": {
       "1": {
-        "text": "Be ye not many masters, my brethren, knowing that you receive the greater judgment."
+        "text": "Be ye not many masters, my brethren, knowing that you receive the greater judgment.",
+        "paragraph_start": true
       },
       "2": {
         "text": "For in many things we all offend. If any man offend not in word, the same is a perfect man. He is able also with a bridle to lead about the whole body."
@@ -230,7 +238,8 @@
         "text": "But the tongue no man can tame, an unquiet evil, full of deadly poison."
       },
       "9": {
-        "text": "By it we bless God and the Father: and by it we curse men, who are made after the likeness of God."
+        "text": "By it we bless God and the Father: and by it we curse men, who are made after the likeness of God.",
+        "paragraph_start": true
       },
       "10": {
         "text": "Out of the same mouth proceedeth blessing and cursing. My brethren, these things ought not so to be."
@@ -262,7 +271,8 @@
     },
     "4": {
       "1": {
-        "text": "From whence are wars and contentions among you? Are they not hence, from your concupiscences, which war in your members?"
+        "text": "From whence are wars and contentions among you? Are they not hence, from your concupiscences, which war in your members?",
+        "paragraph_start": true
       },
       "2": {
         "text": "You covet, and have not: you kill, and envy, and can not obtain. You contend and war, and you have not, because you ask not."
@@ -298,7 +308,8 @@
         "text": "There is one lawgiver, and judge, that is able to destroy and to deliver."
       },
       "13": {
-        "text": "But who art thou that judgest thy neighbour? Behold, now you that say: Today or tomorrow we will go into such a city, and there we will spend a year, and will traffic, and make our gain."
+        "text": "But who art thou that judgest thy neighbour? Behold, now you that say: Today or tomorrow we will go into such a city, and there we will spend a year, and will traffic, and make our gain.",
+        "paragraph_start": true
       },
       "14": {
         "text": "Whereas you know not what shall be on the morrow."
@@ -315,7 +326,8 @@
     },
     "5": {
       "1": {
-        "text": "Go to now, ye rich men, weep and howl in your miseries, which shall come upon you."
+        "text": "Go to now, ye rich men, weep and howl in your miseries, which shall come upon you.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Your riches are corrupted: and your garments are motheaten."
@@ -333,7 +345,8 @@
         "text": "You have condemned and put to death the Just One, and he resisted you not."
       },
       "7": {
-        "text": "Be patient therefore, brethren, until the coming of the Lord. Behold, the husbandman waiteth for the precious fruit of the earth: patiently bearing till he receive the early and latter rain."
+        "text": "Be patient therefore, brethren, until the coming of the Lord. Behold, the husbandman waiteth for the precious fruit of the earth: patiently bearing till he receive the early and latter rain.",
+        "paragraph_start": true
       },
       "8": {
         "text": "Be you therefore also patient, and strengthen your hearts: for the coming of the Lord is at hand."
@@ -355,6 +368,7 @@
       },
       "14": {
         "text": "Is any man sick among you? Let him bring in the priests of the church, and let them pray over him, anointing him with oil in the name of the Lord.",
+        "paragraph_start": true,
         "footnotes": [
           "Let him bring in, etc.... See here a plain warrant of scripture for the sacrament of extreme unction, that any controversy against its institution would be against the express words of the sacred text in the plainest terms."
         ]

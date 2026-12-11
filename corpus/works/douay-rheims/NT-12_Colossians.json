@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "Paul, an apostle of Jesus Christ, by the will of God, and Timothy, a brother,"
+        "text": "Paul, an apostle of Jesus Christ, by the will of God, and Timothy, a brother,",
+        "paragraph_start": true
       },
       "2": {
         "text": "To the saints and faithful brethren in Christ Jesus, who are at Colossa."
@@ -41,7 +42,8 @@
         "text": "Who also hath manifested to us your love in the spirit."
       },
       "9": {
-        "text": "Therefore we also, from the day that we heard it, cease not to pray for you, and to beg that you may be filled with the knowledge of his will, in all wisdom, and spiritual understanding:"
+        "text": "Therefore we also, from the day that we heard it, cease not to pray for you, and to beg that you may be filled with the knowledge of his will, in all wisdom, and spiritual understanding:",
+        "paragraph_start": true
       },
       "10": {
         "text": "That you may walk worthy of God, in all things pleasing; being fruitful in every good work, and increasing in the knowledge of God:"
@@ -68,7 +70,8 @@
         "text": "For in him were all things created in heaven and on earth, visible and invisible, whether thrones, or dominations, or principalities, or powers: all things were created by him and in him."
       },
       "17": {
-        "text": "And he is before all, and by him all things consist."
+        "text": "And he is before all, and by him all things consist.",
+        "paragraph_start": true
       },
       "18": {
         "text": "And he is the head of the body, the church, who is the beginning, the firstborn from the dead; that in all things he may hold the primacy:"
@@ -90,6 +93,7 @@
       },
       "24": {
         "text": "Who now rejoice in my sufferings for you, and fill up those things that are wanting of the sufferings of Christ, in my flesh, for his body, which is the church:",
+        "paragraph_start": true,
         "footnotes": [
           "Wanting.... There is no want in the sufferings of Christ in himself as head: but many sufferings are still wanting, or are still to come, in his body the church, and his members the faithful."
         ]
@@ -112,7 +116,8 @@
     },
     "2": {
       "1": {
-        "text": "For I would have you know, what manner of care I have for you and for them that are at Laodicea, and whosoever have not seen my face in the flesh:"
+        "text": "For I would have you know, what manner of care I have for you and for them that are at Laodicea, and whosoever have not seen my face in the flesh:",
+        "paragraph_start": true
       },
       "2": {
         "text": "That their hearts may be comforted, being instructed in charity, and unto all riches of fulness of understanding, unto the knowledge of the mystery of God the Father and of Christ Jesus:"
@@ -127,7 +132,8 @@
         "text": "For though I be absent in body, yet in spirit I am with you; rejoicing, and beholding your order, and the steadfastness of your faith which is in Christ."
       },
       "6": {
-        "text": "As therefore you have received Jesus Christ the Lord, walk ye in him;"
+        "text": "As therefore you have received Jesus Christ the Lord, walk ye in him;",
+        "paragraph_start": true
       },
       "7": {
         "text": "Rooted and built up in him, and confirmed in the faith, as also you have learned, abounding in him in thanksgiving."
@@ -148,7 +154,8 @@
         "text": "Buried with him in baptism, in whom also you are risen again by the faith of the operation of God, who hath raised him up from the dead."
       },
       "13": {
-        "text": "And you, when you were dead in your sins, and the uncircumcision of your flesh; he hath quickened together with him, forgiving you all offences:"
+        "text": "And you, when you were dead in your sins, and the uncircumcision of your flesh; he hath quickened together with him, forgiving you all offences:",
+        "paragraph_start": true
       },
       "14": {
         "text": "Blotting out the handwriting of the decree that was against us, which was contrary to us. And he hath taken the same out of the way, fastening it to the cross:"
@@ -201,7 +208,8 @@
         "text": "And not holding the head, from which the whole body, by joints and bands, being supplied with nourishment and compacted, groweth unto the increase of God."
       },
       "20": {
-        "text": "If then you be dead with Christ from the elements of this world, why do you yet decree as though living in the world?"
+        "text": "If then you be dead with Christ from the elements of this world, why do you yet decree as though living in the world?",
+        "paragraph_start": true
       },
       "21": {
         "text": "Touch not, taste not, handle not:",
@@ -218,7 +226,8 @@
     },
     "3": {
       "1": {
-        "text": "Therefore, if you be risen with Christ, seek the things that are above; where Christ is sitting at the right hand of God:"
+        "text": "Therefore, if you be risen with Christ, seek the things that are above; where Christ is sitting at the right hand of God:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Mind the things that are above, not the things that are upon the earth."
@@ -230,7 +239,8 @@
         "text": "When Christ shall appear, who is your life, then you also shall appear with him in glory."
       },
       "5": {
-        "text": "Mortify therefore your members which are upon the earth; fornication, uncleanness, lust, evil concupiscence, and covetousness, which is the service of idols."
+        "text": "Mortify therefore your members which are upon the earth; fornication, uncleanness, lust, evil concupiscence, and covetousness, which is the service of idols.",
+        "paragraph_start": true
       },
       "6": {
         "text": "For which things the wrath of God cometh upon the children of unbelief,"
@@ -251,7 +261,8 @@
         "text": "Where there is neither Gentile nor Jew, circumcision nor uncircumcision, Barbarian nor Scythian, bond nor free. But Christ is all, and in all."
       },
       "12": {
-        "text": "Put ye on therefore, as the elect of God, holy, and beloved, the bowels of mercy, benignity, humility, modesty, patience:"
+        "text": "Put ye on therefore, as the elect of God, holy, and beloved, the bowels of mercy, benignity, humility, modesty, patience:",
+        "paragraph_start": true
       },
       "13": {
         "text": "Bearing with one another, and forgiving one another, if any have a complaint against another: even as the Lord hath forgiven you, so do you also."
@@ -269,7 +280,8 @@
         "text": "All whatsoever you do in word or in work, do all in the name of the Lord Jesus Christ, giving thanks to God and the Father by him."
       },
       "18": {
-        "text": "Wives, be subject to your husbands, as it behoveth in the Lord."
+        "text": "Wives, be subject to your husbands, as it behoveth in the Lord.",
+        "paragraph_start": true
       },
       "19": {
         "text": "Husbands, love your wives, and be not bitter towards them."
@@ -295,10 +307,12 @@
     },
     "4": {
       "1": {
-        "text": "Masters, do to your servants that which is just and equal: knowing that you also have a master in heaven."
+        "text": "Masters, do to your servants that which is just and equal: knowing that you also have a master in heaven.",
+        "paragraph_start": true
       },
       "2": {
-        "text": "Be instant in prayer; watching in it with thanksgiving:"
+        "text": "Be instant in prayer; watching in it with thanksgiving:",
+        "paragraph_start": true
       },
       "3": {
         "text": "Praying withal for us also, that God may open unto us a door of speech to speak the mystery of Christ (for which also I am bound;)"
@@ -313,7 +327,8 @@
         "text": "Let your speech be always in grace seasoned with salt: that you may know how you ought to answer every man."
       },
       "7": {
-        "text": "All the things that concern me, Tychicus, our dearest brother, and faithful minister and fellow servant in the Lord, will make known to you,"
+        "text": "All the things that concern me, Tychicus, our dearest brother, and faithful minister and fellow servant in the Lord, will make known to you,",
+        "paragraph_start": true
       },
       "8": {
         "text": "Whom I have sent to you for this same purpose, that he may know the things that concern you, and comfort your hearts,"
@@ -322,7 +337,8 @@
         "text": "With Onesimus, a most beloved and faithful brother, who is one of you. All things that are done here, they shall make known to you."
       },
       "10": {
-        "text": "Aristarchus, my fellow prisoner, saluteth you, and Mark, the cousin german of Barnabus, touching whom you have received commandments; if he come unto you, receive him:"
+        "text": "Aristarchus, my fellow prisoner, saluteth you, and Mark, the cousin german of Barnabus, touching whom you have received commandments; if he come unto you, receive him:",
+        "paragraph_start": true
       },
       "11": {
         "text": "And Jesus, that is called Justus: who are of the circumcision: these only are my helpers in the kingdom of God; who have been a comfort to me."

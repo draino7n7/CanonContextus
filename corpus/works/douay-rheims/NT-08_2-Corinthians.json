@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "Paul, an apostle of Jesus Christ by the will of God, and Timothy our brother: to the church of God that is at Corinth, with all the saints that are in all Achaia:"
+        "text": "Paul, an apostle of Jesus Christ by the will of God, and Timothy our brother: to the church of God that is at Corinth, with all the saints that are in all Achaia:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Grace unto you and peace from God our Father, and from the Lord Jesus Christ."
@@ -50,7 +51,8 @@
         "text": "You helping withal in prayer for us: that for this gift obtained for us, by the means of many persons, thanks may be given by many in our behalf."
       },
       "12": {
-        "text": "For our glory is this, the testimony of our conscience, that in simplicity of heart and sincerity of God, and not in carnal wisdom, but in the grace of God, we have conversed in this world: and more abundantly towards you."
+        "text": "For our glory is this, the testimony of our conscience, that in simplicity of heart and sincerity of God, and not in carnal wisdom, but in the grace of God, we have conversed in this world: and more abundantly towards you.",
+        "paragraph_start": true
       },
       "13": {
         "text": "For we write no other things to you than what you have read and known. And I hope that you shall know unto the end:"
@@ -59,7 +61,8 @@
         "text": "As also you have known us in part, that we are your glory, as you also are ours, in the day of our Lord Jesus Christ."
       },
       "15": {
-        "text": "And in this confidence I had a mind to come to you before, that you might have a second grace:"
+        "text": "And in this confidence I had a mind to come to you before, that you might have a second grace:",
+        "paragraph_start": true
       },
       "16": {
         "text": "And to pass by you into Macedonia, and again from Macedonia to come to you, and by you to be brought on my way towards Judea."
@@ -94,7 +97,8 @@
     },
     "2": {
       "1": {
-        "text": "But I determined this with myself, not to come to you again in sorrow."
+        "text": "But I determined this with myself, not to come to you again in sorrow.",
+        "paragraph_start": true
       },
       "2": {
         "text": "For if I make you sorrowful, who is he then that can make me glad, but the same who is made sorrowful by me?"
@@ -130,7 +134,8 @@
         "text": "That we be not overreached by Satan. For we are not ignorant of his devices."
       },
       "12": {
-        "text": "And when I was come to Troas for the gospel of Christ, and a door was opened unto me in the Lord,"
+        "text": "And when I was come to Troas for the gospel of Christ, and a door was opened unto me in the Lord,",
+        "paragraph_start": true
       },
       "13": {
         "text": "I had no rest in my spirit, because I found not Titus my brother; but bidding them farewell, I went into Macedonia."
@@ -153,7 +158,8 @@
     },
     "3": {
       "1": {
-        "text": "Do we begin again to commend ourselves? Or do we need (as some do) epistles of commendation to you, or from you?"
+        "text": "Do we begin again to commend ourselves? Or do we need (as some do) epistles of commendation to you, or from you?",
+        "paragraph_start": true
       },
       "2": {
         "text": "You are our epistle, written in our hearts, which is known and read by all men:"
@@ -162,7 +168,8 @@
         "text": "Being manifested, that you are the epistle of Christ, ministered by us, and written not with ink, but with the Spirit of the living God; not in tables of stone, but in the fleshly tables of the heart."
       },
       "4": {
-        "text": "And such confidence we have, through Christ, towards God."
+        "text": "And such confidence we have, through Christ, towards God.",
+        "paragraph_start": true
       },
       "5": {
         "text": "Not that we are sufficient to think any thing of ourselves, as of ourselves: but our sufficiency is from God."
@@ -189,7 +196,8 @@
         "text": "For if that which is done away was glorious, much more that which remaineth is in glory."
       },
       "12": {
-        "text": "Having therefore such hope, we use much confidence:"
+        "text": "Having therefore such hope, we use much confidence:",
+        "paragraph_start": true
       },
       "13": {
         "text": "And not as Moses put a veil upon his face, that the children of Israel might not steadfastly look on the face of that which is made void."
@@ -212,7 +220,8 @@
     },
     "4": {
       "1": {
-        "text": "Therefore, seeing we have this ministration, according as we have obtained mercy, we faint not;"
+        "text": "Therefore, seeing we have this ministration, according as we have obtained mercy, we faint not;",
+        "paragraph_start": true
       },
       "2": {
         "text": "But we renounce the hidden things of dishonesty, not walking in craftiness, nor adulterating the word of God; but by manifestation of the truth commending ourselves to every man’s conscience, in the sight of God."
@@ -230,7 +239,8 @@
         "text": "For God, who commanded the light to shine out of darkness, hath shined in our hearts, to give the light of the knowledge of the glory of God, in the face of Christ Jesus."
       },
       "7": {
-        "text": "But we have this treasure in earthen vessels, that the excellency may be of the power of God, and not of us."
+        "text": "But we have this treasure in earthen vessels, that the excellency may be of the power of God, and not of us.",
+        "paragraph_start": true
       },
       "8": {
         "text": "In all things we suffer tribulation, but are not distressed; we are straitened, but are not destitute;"
@@ -268,7 +278,8 @@
     },
     "5": {
       "1": {
-        "text": "For we know, if our earthly house of this habitation be dissolved, that we have a building of God, a house not made with hands, eternal in heaven."
+        "text": "For we know, if our earthly house of this habitation be dissolved, that we have a building of God, a house not made with hands, eternal in heaven.",
+        "paragraph_start": true
       },
       "2": {
         "text": "For in this also we groan, desiring to be clothed upon with our habitation that is from heaven."
@@ -301,7 +312,8 @@
         ]
       },
       "11": {
-        "text": "Knowing therefore the fear of the Lord, we use persuasion to men; but to God we are manifest. And I trust also that in your consciences we are manifest."
+        "text": "Knowing therefore the fear of the Lord, we use persuasion to men; but to God we are manifest. And I trust also that in your consciences we are manifest.",
+        "paragraph_start": true
       },
       "12": {
         "text": "We commend not ourselves again to you, but give you occasion to glory in our behalf; that you may have somewhat to answer them who glory in face, and not in heart."
@@ -342,7 +354,8 @@
     },
     "6": {
       "1": {
-        "text": "And we helping do exhort you, that you receive not the grace of God in vain."
+        "text": "And we helping do exhort you, that you receive not the grace of God in vain.",
+        "paragraph_start": true
       },
       "2": {
         "text": "For he saith: In an accepted time have I heard thee; and in the day of salvation have I helped thee. Behold, now is the acceptable time; behold, now is the day of salvation."
@@ -372,7 +385,8 @@
         "text": "As sorrowful, yet always rejoicing; as needy, yet enriching many; as having nothing, and possessing all things."
       },
       "11": {
-        "text": "Our mouth is open to you, O ye Corinthians, our heart is enlarged."
+        "text": "Our mouth is open to you, O ye Corinthians, our heart is enlarged.",
+        "paragraph_start": true
       },
       "12": {
         "text": "You are not straitened in us, but in your own bowels you are straitened."
@@ -398,10 +412,12 @@
     },
     "7": {
       "1": {
-        "text": "Having therefore these promises, dearly beloved, let us cleanse ourselves from all defilement of the flesh and of the spirit, perfecting sactification in the fear of God."
+        "text": "Having therefore these promises, dearly beloved, let us cleanse ourselves from all defilement of the flesh and of the spirit, perfecting sactification in the fear of God.",
+        "paragraph_start": true
       },
       "2": {
-        "text": "Receive us. We have injured no man, we have corrupted no man, we have overreached no man."
+        "text": "Receive us. We have injured no man, we have corrupted no man, we have overreached no man.",
+        "paragraph_start": true
       },
       "3": {
         "text": "I speak not this to your condemnation. For we have said before, that you are in our hearts, to die together, and to live together."
@@ -431,7 +447,8 @@
         "text": "For behold this selfsame thing, that you were made sorrowful according to God, how great carefulness it worketh in you; yea defence, yea indignation, yea fear, yea desire, yea zeal, yea revenge: in all things you have shewed yourselves to be undefiled in the matter."
       },
       "12": {
-        "text": "Wherefore although I wrote to you, it was not for his sake that I did the wrong, nor for him that suffered it; but to manifest our carefulness that we have for you"
+        "text": "Wherefore although I wrote to you, it was not for his sake that I did the wrong, nor for him that suffered it; but to manifest our carefulness that we have for you",
+        "paragraph_start": true
       },
       "13": {
         "text": "Before God: therefore we were comforted. But in our consolation, we did the more abundantly rejoice for the joy of Titus, because his spirit was refreshed by you all."
@@ -448,7 +465,8 @@
     },
     "8": {
       "1": {
-        "text": "Now we make known unto you, brethren, the grace of God, that hath been given in the churches of Macedonia."
+        "text": "Now we make known unto you, brethren, the grace of God, that hath been given in the churches of Macedonia.",
+        "paragraph_start": true
       },
       "2": {
         "text": "That in much experience of tribulation, they have had abundance of joy; and their very deep poverty hath abounded unto the riches of their simplicity.",
@@ -481,7 +499,8 @@
         "text": "And herein I give my advice; for this is profitable for you, who have begun not only to do, but also to be willing, a year ago."
       },
       "11": {
-        "text": "Now therefore perform ye it also in deed; that as your mind is forward to be willing, so it may be also to perform, out of that which you have."
+        "text": "Now therefore perform ye it also in deed; that as your mind is forward to be willing, so it may be also to perform, out of that which you have.",
+        "paragraph_start": true
       },
       "12": {
         "text": "For if the will be forward, it is accepted according to that which a man hath, not according to that which he hath not."
@@ -502,7 +521,8 @@
         "text": "For indeed he accepted the exhortation; but being more careful, of his own will he went unto you."
       },
       "18": {
-        "text": "We have sent also with him the brother, whose praise is in the gospel through all the churches."
+        "text": "We have sent also with him the brother, whose praise is in the gospel through all the churches.",
+        "paragraph_start": true
       },
       "19": {
         "text": "And not that only, but he was also ordained by the churches companion of our travels, for this grace, which is administered by us, to the glory of the Lord, and our determined will:"
@@ -525,7 +545,8 @@
     },
     "9": {
       "1": {
-        "text": "For concerning the ministry that is done towards the saints, it is superfluous for me to write unto you."
+        "text": "For concerning the ministry that is done towards the saints, it is superfluous for me to write unto you.",
+        "paragraph_start": true
       },
       "2": {
         "text": "For I know your forward mind: for which I boast of you to the Macedonians. That Achaia also is ready from the year past, and your emulation hath provoked very many."
@@ -540,7 +561,8 @@
         "text": "Therefore I thought it necessary to desire the brethren that they would go to you before, and prepare this blessing before promised, to be ready, so as a blessing, not as covetousness."
       },
       "6": {
-        "text": "Now this I say: He who soweth sparingly, shall also reap sparingly: and he who soweth in blessings, shall also reap blessings."
+        "text": "Now this I say: He who soweth sparingly, shall also reap sparingly: and he who soweth in blessings, shall also reap blessings.",
+        "paragraph_start": true
       },
       "7": {
         "text": "Every one as he hath determined in his heart, not with sadness, or of necessity: for God loveth a cheerful giver."
@@ -572,7 +594,8 @@
     },
     "10": {
       "1": {
-        "text": "Now I Paul myself beseech you, by the mildness and modesty of Christ, who in presence indeed am lowly among you, but being absent, am bold toward you."
+        "text": "Now I Paul myself beseech you, by the mildness and modesty of Christ, who in presence indeed am lowly among you, but being absent, am bold toward you.",
+        "paragraph_start": true
       },
       "2": {
         "text": "But I beseech you, that I may not be bold when I am present, with that confidence wherewith I am thought to be bold, against some, who reckon us as if we walked according to the flesh."
@@ -590,7 +613,8 @@
         "text": "And having in readiness to revenge all disobedience, when your obedience shall be fulfilled."
       },
       "7": {
-        "text": "See the things that are according to outward appearance. If any man trust to himself, that he is Christ’s, let him think this again with himself, that as he is Christ’s, so are we also."
+        "text": "See the things that are according to outward appearance. If any man trust to himself, that he is Christ’s, let him think this again with himself, that as he is Christ’s, so are we also.",
+        "paragraph_start": true
       },
       "8": {
         "text": "For if also I should boast somewhat more of our power, which the Lord hath given us unto edification, and not for your destruction, I should not be ashamed."
@@ -629,6 +653,7 @@
     "11": {
       "1": {
         "text": "Would to God you could bear with some little of my folly: but do bear with me.",
+        "paragraph_start": true,
         "footnotes": [
           "My folly.... So he calls his reciting his own praises, which, commonly speaking is looked upon as a piece of folly and vanity; though the apostle was constrained to do it, for the good of the souls committed to his charge."
         ]
@@ -652,7 +677,8 @@
         "text": "Or did I commit a fault, humbling myself, that you might be exalted? Because I preached unto you the gospel of God freely?"
       },
       "8": {
-        "text": "I have taken from other churches, receiving wages of them for your ministry."
+        "text": "I have taken from other churches, receiving wages of them for your ministry.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And, when I was present with you, and wanted, I was chargeable to no man: for that which was wanting to me, the brethren supplied who came from Macedonia; and in all things I have kept myself from being burthensome to you, and so I will keep myself."
@@ -676,7 +702,8 @@
         "text": "Therefore it is no great thing if his ministers be transformed as the ministers of justice, whose end shall be according to their works."
       },
       "16": {
-        "text": "I say again, (let no man think me to be foolish, otherwise take me as one foolish, that I also may glory a little.)"
+        "text": "I say again, (let no man think me to be foolish, otherwise take me as one foolish, that I also may glory a little.)",
+        "paragraph_start": true
       },
       "17": {
         "text": "That which I speak, I speak not according to God, but as it were in foolishness, in this matter of glorying."
@@ -697,7 +724,8 @@
         "text": "They are Hebrews: so am I. They are Israelites: so am I. They are the seed of Abraham: so am I."
       },
       "23": {
-        "text": "They are the ministers of Christ (I speak as one less wise). I am more; in many more labours, in prisons more frequently, in stripes above measure, in deaths often."
+        "text": "They are the ministers of Christ (I speak as one less wise). I am more; in many more labours, in prisons more frequently, in stripes above measure, in deaths often.",
+        "paragraph_start": true
       },
       "24": {
         "text": "Of the Jews five times did I receive forty stripes, save one."
@@ -735,7 +763,8 @@
     },
     "12": {
       "1": {
-        "text": "If I must glory (it is not expedient indeed), but I will come to visions and revelations of the Lord."
+        "text": "If I must glory (it is not expedient indeed), but I will come to visions and revelations of the Lord.",
+        "paragraph_start": true
       },
       "2": {
         "text": "I know a man in Christ above fourteen years ago (whether in the body, I know not, or out of the body, I know not; God knoweth), such a one caught up to the third heaven."
@@ -768,7 +797,8 @@
         "text": "For which cause I please myself in my infirmities, in reproaches, in necessities, in persecutions, in distresses, for Christ. For when I am weak, then am I powerful."
       },
       "11": {
-        "text": "I am become foolish: you have compelled me. For I ought to have been commended by you: for I have no way come short of them that are above measure apostles, although I be nothing."
+        "text": "I am become foolish: you have compelled me. For I ought to have been commended by you: for I have no way come short of them that are above measure apostles, although I be nothing.",
+        "paragraph_start": true
       },
       "12": {
         "text": "Yet the signs of my apostleship have been wrought on you, in all patience, in signs, and wonders, and mighty deeds."
@@ -803,7 +833,8 @@
     },
     "13": {
       "1": {
-        "text": "Behold, this is the third time I am coming to you: In the mouth of two or three witnesses shall every word stand."
+        "text": "Behold, this is the third time I am coming to you: In the mouth of two or three witnesses shall every word stand.",
+        "paragraph_start": true
       },
       "2": {
         "text": "I have told before, and foretell, as present, and now absent, to them that sinned before, and to all the rest, that if I come again, I will not spare."
@@ -836,10 +867,12 @@
         "text": "Therefore I write these things, being absent, that, being present, I may not deal more severely, according to the power which the Lord hath given me unto edification, and not unto destruction."
       },
       "11": {
-        "text": "For the rest, brethren, rejoice, be perfect, take exhortation, be of one mind, have peace; and the God of peace and of love shall be with you."
+        "text": "For the rest, brethren, rejoice, be perfect, take exhortation, be of one mind, have peace; and the God of peace and of love shall be with you.",
+        "paragraph_start": true
       },
       "12": {
-        "text": "Salute one another with a holy kiss. All the saints salute you."
+        "text": "Salute one another with a holy kiss. All the saints salute you.",
+        "paragraph_start": true
       },
       "13": {
         "text": "The grace of our Lord Jesus Christ, and the charity of God, and the communication of the Holy Ghost be with you all. Amen."

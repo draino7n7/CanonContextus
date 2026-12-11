@@ -18,6 +18,7 @@
     "1": {
       "1": {
         "text": "The ancient to the lady Elect, and her children, whom I love in the truth, and not I only, but also all they that have known the truth,",
+        "paragraph_start": true,
         "footnotes": [
           "The ancient.... That is, the ancient bishop St. John, being the only one of the twelve apostles then living. To the lady Elect.... Some conjecture that Electa might be the name of a family, or of a particular church; but the general opinion is, that it is the proper name of a lady, so eminent for her piety and great charity, as to merit this Epistle from St. John."
         ]
@@ -29,7 +30,8 @@
         "text": "Grace be with you, mercy, and peace from God the Father, and from Christ Jesus the Son of the Father; in truth and charity."
       },
       "4": {
-        "text": "I was exceeding glad, that I found of thy children walking in truth, as we have received a commandment from the Father."
+        "text": "I was exceeding glad, that I found of thy children walking in truth, as we have received a commandment from the Father.",
+        "paragraph_start": true
       },
       "5": {
         "text": "And now I beseech thee, lady, not as writing a new commandment to thee, but that which we have had from the beginning, that we love one another."
@@ -56,7 +58,8 @@
         "text": "For he that saith unto him, God speed you, communicateth with his wicked works."
       },
       "12": {
-        "text": "Having more things to write unto you, I would not by paper and ink: for I hope that I shall be with you, and speak face to face: that your joy may be full."
+        "text": "Having more things to write unto you, I would not by paper and ink: for I hope that I shall be with you, and speak face to face: that your joy may be full.",
+        "paragraph_start": true
       },
       "13": {
         "text": "The children of thy sister Elect salute thee."

@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "Adam, Seth, Enos,"
+        "text": "Adam, Seth, Enos,",
+        "paragraph_start": true
       },
       "2": {
         "text": "Cainan, Malaleel, Jared,"
@@ -29,7 +30,8 @@
         "text": "Noe, Sem, Cham, and Japheth."
       },
       "5": {
-        "text": "The sons of Japheth: Gomer, and Magog, and Madai, and Javan, Thubal, Mosoch, Thiras."
+        "text": "The sons of Japheth: Gomer, and Magog, and Madai, and Javan, Thubal, Mosoch, Thiras.",
+        "paragraph_start": true
       },
       "6": {
         "text": "And the sons of Gomer: Ascenez, and Riphath, and Thogorma."
@@ -38,7 +40,8 @@
         "text": "And the sons of Javan: Elisa and Tharsis, Cethim and Dodanim."
       },
       "8": {
-        "text": "The sons of Cham: Chus, and Mesrai, and Phut, and Chaanan."
+        "text": "The sons of Cham: Chus, and Mesrai, and Phut, and Chaanan.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And the sons of Chus: Saba, and Hevila, Sabatha, and Regma, and Sabathaca. And the sons of Regma: Saba, and Dadan."
@@ -65,7 +68,8 @@
         "text": "And the Aradian, and the Samarite, and the Hamathite."
       },
       "17": {
-        "text": "The sons of Sem: Elam and Asur, and Arphaxad, and Lud, and Aram, and Hus, and Hul, and Gether, and Mosoch."
+        "text": "The sons of Sem: Elam and Asur, and Arphaxad, and Lud, and Aram, and Hus, and Hul, and Gether, and Mosoch.",
+        "paragraph_start": true
       },
       "18": {
         "text": "And Arphaxad beget Sale, and Sale beget Heber."
@@ -86,7 +90,8 @@
         "text": "And Ophir, and Hevila, and Jobab. All these are the sons of Jectan."
       },
       "24": {
-        "text": "Sem, Arphaxad, Sale,"
+        "text": "Sem, Arphaxad, Sale,",
+        "paragraph_start": true
       },
       "25": {
         "text": "Heber, Phaleg, Ragau,"
@@ -98,10 +103,12 @@
         "text": "Abram, this is Abraham."
       },
       "28": {
-        "text": "And the sons of Abraham, Isaac and Ismahel."
+        "text": "And the sons of Abraham, Isaac and Ismahel.",
+        "paragraph_start": true
       },
       "29": {
-        "text": "And these are the generations of them. The firstborn of Ismahel, Nabajoth, then Cedar, and Adbeel, and Mabsam,"
+        "text": "And these are the generations of them. The firstborn of Ismahel, Nabajoth, then Cedar, and Adbeel, and Mabsam,",
+        "paragraph_start": true
       },
       "30": {
         "text": "And Masma, and Duma, Massa, Hadad, and Thema,"
@@ -111,6 +118,7 @@
       },
       "32": {
         "text": "And the sons of Cetura, Abraham’s concubine, whom she bore: Zamran, Jecsan, Madan, Madian, Jesboc, and Sue. And the sons of Jecsan, Saba, and Dadan. And the sons of Dadan: Assurim, and Latussim, and Laomin.",
+        "paragraph_start": true,
         "footnotes": [
           "Concubine.... She was his lawful wife, but of an inferior degree."
         ]
@@ -122,7 +130,8 @@
         "text": "And Abraham beget Isaac: and his sons were Esau and Israel."
       },
       "35": {
-        "text": "The sons of Esau: Eliphaz, Rahuel, Jehus, Ihelom, and Core."
+        "text": "The sons of Esau: Eliphaz, Rahuel, Jehus, Ihelom, and Core.",
+        "paragraph_start": true
       },
       "36": {
         "text": "The sons of Eliphaz: Theman, Omar, Sephi, Gathan, Cenez, and by Thamna, Amalec."
@@ -146,7 +155,8 @@
         "text": "The sons of Eser: Balaan, and Zavan, and Jacan. The sons of Disan: Hus and Aran."
       },
       "43": {
-        "text": "Now these are the kings that reigned in the land of Edom, before there was a king over the children of Israel: Bale the son of Beer: and the name of his city was Denaba."
+        "text": "Now these are the kings that reigned in the land of Edom, before there was a king over the children of Israel: Bale the son of Beer: and the name of his city was Denaba.",
+        "paragraph_start": true
       },
       "44": {
         "text": "And Bale died, and Jobab the son of Zare of Bosra, reigned in his stead."
@@ -170,7 +180,8 @@
         "text": "He also died, and Adad reigned in his stead: and the name of his city was Phau, and his wife was called Meetabel the daughter of Matred, the daughter of Mezaab."
       },
       "51": {
-        "text": "And after the death of Adad, there began to be dukes in Edom instead of kings: duke Thamna, duke Alva, duke Jetheth,"
+        "text": "And after the death of Adad, there began to be dukes in Edom instead of kings: duke Thamna, duke Alva, duke Jetheth,",
+        "paragraph_start": true
       },
       "52": {
         "text": "Duke Oolibama, duke Ela, duke Phinon,"
@@ -184,13 +195,15 @@
     },
     "2": {
       "1": {
-        "text": "And these are the sons of Israel: Ruben, Simeon, Levi, Juda, Issachar, and Zabulon,"
+        "text": "And these are the sons of Israel: Ruben, Simeon, Levi, Juda, Issachar, and Zabulon,",
+        "paragraph_start": true
       },
       "2": {
         "text": "Dan, Joseph, Benjamin, Nephtali, Gad, and Aser."
       },
       "3": {
-        "text": "The sons of Juda: Her, Onan and Sela. These three were born to him of the Chanaanitess the daughter of Sue. And Her the firstborn of Juda, was wicked in the sight of the Lord, and he slew him."
+        "text": "The sons of Juda: Her, Onan and Sela. These three were born to him of the Chanaanitess the daughter of Sue. And Her the firstborn of Juda, was wicked in the sight of the Lord, and he slew him.",
+        "paragraph_start": true
       },
       "4": {
         "text": "And Thamar his daughter in law bore him Phares and Zara. So all the sons of Juda were five."
@@ -252,7 +265,8 @@
         "text": "And Boot beget Obed, and Obed beget Isai."
       },
       "13": {
-        "text": "And Isai beget Eliab his firstborn, the second Abinadab, the third Simmaa,"
+        "text": "And Isai beget Eliab his firstborn, the second Abinadab, the third Simmaa,",
+        "paragraph_start": true
       },
       "14": {
         "text": "The fourth, Nathanael, the fifth Raddai,"
@@ -268,6 +282,7 @@
       },
       "18": {
         "text": "And Caleb the son of Hesron took a wife named Azuba, of whom he had Jerioth: and her sons were Jaser, and Sobab, and Ardon.",
+        "paragraph_start": true,
         "footnotes": [
           "Caleb.... Alias Calubi, ver. 9."
         ],
@@ -293,7 +308,8 @@
         "text": "And Hur beget Uri: and Uri beget Bezeleel."
       },
       "21": {
-        "text": "And afterwards Hesron went in to the daughter of Machir the father of Galaad, and took her to wife when he was threescore years old: and she bore him Segub."
+        "text": "And afterwards Hesron went in to the daughter of Machir the father of Galaad, and took her to wife when he was threescore years old: and she bore him Segub.",
+        "paragraph_start": true
       },
       "22": {
         "text": "And Segub beget Jair, and he had three and twenty cities in the land of Galaad."
@@ -305,7 +321,8 @@
         "text": "And when Hesron was dead, Caleb went in to Ephrata. Hesron also had to wife Abia who bore him Ashur the father of Thecua."
       },
       "25": {
-        "text": "And the sons of Jerameel the firstborn of Hesron, were Ram his firstborn, and Buna, and Aram, and Asom, and Achia."
+        "text": "And the sons of Jerameel the firstborn of Hesron, were Ram his firstborn, and Buna, and Aram, and Asom, and Achia.",
+        "paragraph_start": true
       },
       "26": {
         "text": "And Jerameel married another wife, named Atara, who was the mother of Onam."
@@ -332,7 +349,8 @@
         "text": "But Jonathan beget Phaleth, and Ziza, These were the sons of Jerameel."
       },
       "34": {
-        "text": "And Sesan had no sons, but daughters and a servant an Egyptian, named Jeraa."
+        "text": "And Sesan had no sons, but daughters and a servant an Egyptian, named Jeraa.",
+        "paragraph_start": true
       },
       "35": {
         "text": "And he gave him his daughter to wife: and she bore him Ethei."
@@ -356,7 +374,8 @@
         "text": "Sellum beget Icamia, and Icamia begot Elisama."
       },
       "42": {
-        "text": "Now the sons of Caleb the brother of Jerameel were Mesa his firstborn, who was the father of Siph: and the sons of Maresa father of Hebron."
+        "text": "Now the sons of Caleb the brother of Jerameel were Mesa his firstborn, who was the father of Siph: and the sons of Maresa father of Hebron.",
+        "paragraph_start": true
       },
       "43": {
         "text": "And the sons of Hebron, Core, and Thaphua, and Recem, and Samma."
@@ -380,7 +399,8 @@
         "text": "And Saaph the father of Madmena beget Sue the father of Machbena, and the father of Gabaa. And the daughter of Caleb was Achsa."
       },
       "50": {
-        "text": "These were the sons of Caleb, the son of Hur the firstborn of Ephrata, Sobal the father of Cariathiarim."
+        "text": "These were the sons of Caleb, the son of Hur the firstborn of Ephrata, Sobal the father of Cariathiarim.",
+        "paragraph_start": true
       },
       "51": {
         "text": "Salma the father of Bethlehem, Hariph the father of Bethgader."
@@ -417,7 +437,8 @@
     },
     "3": {
       "1": {
-        "text": "Now these were the sons of David that were born to him in Hebron: the firstborn Amnon of Achinoam the Jezrahelitess, the second Daniel of Abigail the Carmelitess."
+        "text": "Now these were the sons of David that were born to him in Hebron: the firstborn Amnon of Achinoam the Jezrahelitess, the second Daniel of Abigail the Carmelitess.",
+        "paragraph_start": true
       },
       "2": {
         "text": "The third Absalom the son of Maacha the daughter of Tolmai king of Gessur, the fourth Adonias the son of Aggith,"
@@ -447,7 +468,8 @@
         ]
       },
       "10": {
-        "text": "And Solomon’s son was Roboam: whose son Abia beget Asa. And his son was Josaphat,"
+        "text": "And Solomon’s son was Roboam: whose son Abia beget Asa. And his son was Josaphat,",
+        "paragraph_start": true
       },
       "11": {
         "text": "The father of Joram: and Joram begot Ochozias, of whom was born Joas:"
@@ -468,7 +490,8 @@
         "text": "Of Joakim was born Jechonias, and Sedecias."
       },
       "17": {
-        "text": "The sons of Jechonias were Asir, Salathiel,"
+        "text": "The sons of Jechonias were Asir, Salathiel,",
+        "paragraph_start": true
       },
       "18": {
         "text": "Melchiram, Phadaia, Senneser and Jecemia, Sama, and Nadabia."
@@ -497,7 +520,8 @@
     },
     "4": {
       "1": {
-        "text": "The sons of Juda: Phares, Hesron, and Charmi, and Hur, and Sobal."
+        "text": "The sons of Juda: Phares, Hesron, and Charmi, and Hur, and Sobal.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And Raia the son of Sobal beget Jahath, of whom were born Ahumai, and Laad. These are the families of Sarathi."
@@ -509,7 +533,8 @@
         "text": "And Phanuel the father of Gedor, and Ezar the father of Hosa, these are the sons of Hur the firstborn of Ephratha the father of Bethlehem."
       },
       "5": {
-        "text": "And Assur the father of Thecua had two wives, Halaa and Naara:"
+        "text": "And Assur the father of Thecua had two wives, Halaa and Naara:",
+        "paragraph_start": true
       },
       "6": {
         "text": "And Naara bore him Ozam, and Hepher, and Themani, and Ahasthari: these are the sons of Naara."
@@ -522,6 +547,7 @@
       },
       "9": {
         "text": "And Jabes was more honourable than any of his brethren, and his mother called his name Jabes, saying: Because I bore him with sorrow.",
+        "paragraph_start": true,
         "footnotes": [
           "Jabes.... That is, sorrowful."
         ]
@@ -530,7 +556,8 @@
         "text": "And Jabes called upon the God of Israel, saying: If blessing thou wilt bless me, and wilt enlarge my borders, and thy hand be with me, and thou save me from being oppressed by evil. And God granted him the things he prayed for."
       },
       "11": {
-        "text": "And Caleb the brother of Sua beget Mahir, who was the father of Esthon."
+        "text": "And Caleb the brother of Sua beget Mahir, who was the father of Esthon.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And Esthon beget Bethrapha, and Phesse, and Tehinna father of the city of Naas: these are the men of Recha."
@@ -560,7 +587,8 @@
         "text": "The sons also of Simon, Amnon, and Rinna the son of Hanan, and Thilon. And the sons of Jesi Zoheth, and Benzoheth."
       },
       "21": {
-        "text": "The sons of Sela the son of Juda: Her the father of Lecha, and Laada the father of Maresa, and the families of the house of them that wrought fine linen in the House of oath."
+        "text": "The sons of Sela the son of Juda: Her the father of Lecha, and Laada the father of Maresa, and the families of the house of them that wrought fine linen in the House of oath.",
+        "paragraph_start": true
       },
       "22": {
         "text": "And he that made the sun to stand, and the men of Lying, and Secure, and Burning, who were princes in Moab, and who returned into Lahem. Now these are things of old.",
@@ -575,7 +603,8 @@
         ]
       },
       "24": {
-        "text": "The sons of Simeon: Namuel, and Jamin, Jarib, Zara, Saul:"
+        "text": "The sons of Simeon: Namuel, and Jamin, Jarib, Zara, Saul:",
+        "paragraph_start": true
       },
       "25": {
         "text": "Sellum his son, Mapsam his son, Masma his son."
@@ -599,7 +628,8 @@
         "text": "And in Bethmarchaboth, and in Hasarsusim, and in Bethberai, and in Saarim. These were their cities unto the reign of David."
       },
       "32": {
-        "text": "Their towns also were Etam, and Aen, Remmon, and Thochen, and Asan, five cities."
+        "text": "Their towns also were Etam, and Aen, Remmon, and Thochen, and Asan, five cities.",
+        "paragraph_start": true
       },
       "33": {
         "text": "And all their villages round about these cities as far as Baal. This was their habitation, and the distribution of their dwellings."
@@ -620,7 +650,8 @@
         "text": "These were named princes in their kindreds, and in the houses of their families were multiplied exceedingly."
       },
       "39": {
-        "text": "And they went forth to enter into Gador as far as to the east side of the valley, to seek pastures for their flocks."
+        "text": "And they went forth to enter into Gador as far as to the east side of the valley, to seek pastures for their flocks.",
+        "paragraph_start": true
       },
       "40": {
         "text": "And they found fat pastures, and very good, and a country spacious, and quiet, and fruitful, in which some of the race of Cham had dwelt before."
@@ -637,7 +668,8 @@
     },
     "5": {
       "1": {
-        "text": "Now the sons of Ruben the firstborn of Israel, (for he was his firstborn: but forasmuch as he defiled his father’s bed, his first birthright was given to the sons of Joseph the son of Israel, and he was not accounted for the firstborn."
+        "text": "Now the sons of Ruben the firstborn of Israel, (for he was his firstborn: but forasmuch as he defiled his father’s bed, his first birthright was given to the sons of Joseph the son of Israel, and he was not accounted for the firstborn.",
+        "paragraph_start": true
       },
       "2": {
         "text": "But of the race of Juda, who was the strongest among his brethren, came the princes: but the first birthright was accounted to Joseph.)",
@@ -670,7 +702,8 @@
         "text": "And in the days of Saul they fought against the Agarites, and slew them, and dwelt in their tents in their stead, in all the country, that looketh to the east of Galaad."
       },
       "11": {
-        "text": "And the children of Gad dwelt over against them in the land of Basan, as far as Selcha:"
+        "text": "And the children of Gad dwelt over against them in the land of Basan, as far as Selcha:",
+        "paragraph_start": true
       },
       "12": {
         "text": "Johel the chief, and Saphan the second: and Janai, and Saphat in Basan."
@@ -691,7 +724,8 @@
         "text": "All these were numbered in the days of Joathan king of Juda, and in the days of Jeroboam king of Israel."
       },
       "18": {
-        "text": "The sons of Ruben, and of Gad, and of the half tribe of Manasses, fighting men, bearing shields, and swords, and bending the bow, and trained up to battles, four and forty thousand seven hundred and threescore that went out to war."
+        "text": "The sons of Ruben, and of Gad, and of the half tribe of Manasses, fighting men, bearing shields, and swords, and bending the bow, and trained up to battles, four and forty thousand seven hundred and threescore that went out to war.",
+        "paragraph_start": true
       },
       "19": {
         "text": "They fought against the Agarites: but the Itureans, and Naphis, and Nodab,"
@@ -706,13 +740,15 @@
         "text": "And many fell down slain: for it was the battle of the Lord. And they dwelt in their stead till the captivity."
       },
       "23": {
-        "text": "And the children of the half tribe of Manasses possessed the land, from the borders of Basan unto Baal, Hermon, and Sanir, and mount Hermon, for their number was great."
+        "text": "And the children of the half tribe of Manasses possessed the land, from the borders of Basan unto Baal, Hermon, and Sanir, and mount Hermon, for their number was great.",
+        "paragraph_start": true
       },
       "24": {
         "text": "And these were the heads of the house of their kindred, Epher, and Jesi, and Eliel, and Esriel, and Jeremia, and Odoia, and Jediel, most valiant and powerful men, and famous chiefs in their families."
       },
       "25": {
-        "text": "But they forsook the God of their fathers, and went astray after the gods of the people of the land, whom God destroyed before them."
+        "text": "But they forsook the God of their fathers, and went astray after the gods of the people of the land, whom God destroyed before them.",
+        "paragraph_start": true
       },
       "26": {
         "text": "And the God of Israel stirred up the spirit of Phul king of the Assyrians, and the spirit of Thelgathphalnasar king of Assur: and he carried away Ruben, and Gad, and the half tribe of Manasses, and brought them to Lahela, and to Habor, and to Ara, and to the river of Gozan, unto this day."
@@ -720,7 +756,8 @@
     },
     "6": {
       "1": {
-        "text": "The sons of Levi were Gerson, Caath, and Merari."
+        "text": "The sons of Levi were Gerson, Caath, and Merari.",
+        "paragraph_start": true
       },
       "2": {
         "text": "The sons of Caath: Amram, Isaar, Hebron, and Oziel."
@@ -729,7 +766,8 @@
         "text": "The children of Amram: Aaron, Moses, and Mary. The sons of Aaron: Nadab and Abiu, Eleazar and Ithamar."
       },
       "4": {
-        "text": "Eleazar beget Phinees, and Phinees beget Abisue,"
+        "text": "Eleazar beget Phinees, and Phinees beget Abisue,",
+        "paragraph_start": true
       },
       "5": {
         "text": "And Abisue beget Bocci, and Bocci begot Ozi."
@@ -765,7 +803,8 @@
         "text": "Now Josedec went out, when the Lord carried away Juda, and Jerusalem, by the hands of Nabuchodonosor."
       },
       "16": {
-        "text": "So the sons of Levi were Gerson, Caath, and Merari."
+        "text": "So the sons of Levi were Gerson, Caath, and Merari.",
+        "paragraph_start": true
       },
       "17": {
         "text": "And these are the names of the sons of Gerson: Lobni and Semei."
@@ -783,7 +822,8 @@
         "text": "Joah his son, Addo his son, Zara his son, Jethrai his son."
       },
       "22": {
-        "text": "The sons of Caath, Aminadab his son, Core his son, Asir his son,"
+        "text": "The sons of Caath, Aminadab his son, Core his son, Asir his son,",
+        "paragraph_start": true
       },
       "23": {
         "text": "Elcana his son, Abiasaph his son, Asir his son,"
@@ -810,7 +850,8 @@
         "text": "Sammaa his son, Haggia his son, Asaia his son."
       },
       "31": {
-        "text": "These are they, whom David set over the singing men of the house of the Lord, after that the ark was placed:"
+        "text": "These are they, whom David set over the singing men of the house of the Lord, after that the ark was placed:",
+        "paragraph_start": true
       },
       "32": {
         "text": "And they ministered before the tabernacle of the testimony, with singing, until Solomon built the house of the Lord in Jerusalem, and they stood according to their order in the ministry."
@@ -834,7 +875,8 @@
         "text": "The son of Isaar, the son of Caath, the son of Levi, the son of Israel."
       },
       "39": {
-        "text": "And his brother Asaph, who stood on his right hand, Asaph the son of Barachias, the son of Samaa."
+        "text": "And his brother Asaph, who stood on his right hand, Asaph the son of Barachias, the son of Samaa.",
+        "paragraph_start": true
       },
       "40": {
         "text": "The son of Michael, the son of Basaia, the son of Melchia."
@@ -864,7 +906,8 @@
         "text": "Their brethren also the Levites, who were appointed for all the ministry of the tabernacle of the house of the Lord."
       },
       "49": {
-        "text": "But Aaron and his sons offered burnt offerings upon the altar of holocausts, and upon the altar of incense, for very work of the holy of holies: and to pray for Israel according to all that Moses the servant of God had commanded."
+        "text": "But Aaron and his sons offered burnt offerings upon the altar of holocausts, and upon the altar of incense, for very work of the holy of holies: and to pray for Israel according to all that Moses the servant of God had commanded.",
+        "paragraph_start": true
       },
       "50": {
         "text": "And these are the sons of Aaron: Eleazar his son, Phinees his son, Abisue his son,"
@@ -879,7 +922,8 @@
         "text": "Sadoc his son, Achimaas his son."
       },
       "54": {
-        "text": "And these are their dwelling places by the towns and confines, to wit, of the sons of Aaron, of the families of the Caathites: for they fell to them by lot."
+        "text": "And these are their dwelling places by the towns and confines, to wit, of the sons of Aaron, of the families of the Caathites: for they fell to them by lot.",
+        "paragraph_start": true
       },
       "55": {
         "text": "And they gave them Hebron in the land of Juda, and the suburbs thereof round about:"
@@ -900,7 +944,8 @@
         "text": "And out of the tribe of Benjamin: Gabee and its suburbs, Almath with its suburbs, Anathoth also with its suburbs: all their cities throughout their families were thirteen."
       },
       "61": {
-        "text": "And to the sons of Caath that remained of their kindred they gave out of the half tribe of Manasses ten cities in possession."
+        "text": "And to the sons of Caath that remained of their kindred they gave out of the half tribe of Manasses ten cities in possession.",
+        "paragraph_start": true
       },
       "62": {
         "text": "And to the sons of Gerson by their families out of the tribe of Issachar, and out of the tribe of Aser, and out of the tribe of Nephtali, and out of the tribe of Manasses in Basan, thirteen cities."
@@ -918,7 +963,8 @@
         "text": "And to them that were of the kindred of the sons of Caath, and the cities in their borders were of the tribe of Ephraim."
       },
       "67": {
-        "text": "And they gave the cities of refuge Sichem with its suburbs in mount Ephraim, and Gazer with its suburbs,"
+        "text": "And they gave the cities of refuge Sichem with its suburbs in mount Ephraim, and Gazer with its suburbs,",
+        "paragraph_start": true
       },
       "68": {
         "text": "Jecmaan also with its suburbs, and Beth-horon in like manner,"
@@ -939,7 +985,8 @@
         "text": "Ramoth also and its suburbs, and Anem with its suburbs."
       },
       "74": {
-        "text": "And out of the tribe of Aser: Masal with its suburbs, and Abdon in like manner;"
+        "text": "And out of the tribe of Aser: Masal with its suburbs, and Abdon in like manner;",
+        "paragraph_start": true
       },
       "75": {
         "text": "Hucac also and its suburbs, and Rohol with its suburbs."
@@ -965,7 +1012,8 @@
     },
     "7": {
       "1": {
-        "text": "Now the sons of Issachar were Thola, and Phua, Jasub and Simeron, four."
+        "text": "Now the sons of Issachar were Thola, and Phua, Jasub and Simeron, four.",
+        "paragraph_start": true
       },
       "2": {
         "text": "The sons of Thola: Ozi and Raphaia, and Jeriel, and Jemai, and Jebsem, and Samuel, chiefs of the houses of their kindreds. Of the posterity of Thola were numbered in the days of David, two and twenty thousand six hundred most valiant men."
@@ -980,7 +1028,8 @@
         "text": "Their brethren also throughout all the house of Issachar, were numbered fourscore and seven thousand most valiant men for war."
       },
       "6": {
-        "text": "The sons of Benjamin were Bela, and Bechor, and Jadihel, three."
+        "text": "The sons of Benjamin were Bela, and Bechor, and Jadihel, three.",
+        "paragraph_start": true
       },
       "7": {
         "text": "The sons of Bela: Esbon, and Ozi, and Ozial, and Jerimoth and Urai, five chiefs of their families, and most valiant warriors, and their number was twenty-two thousand and thirty-four."
@@ -1001,10 +1050,12 @@
         "text": "Sepham also and Hapham the sons of Hir: and Hasim the sons of Aher."
       },
       "13": {
-        "text": "And the sons of Nephtali were Jasiel, and Guni, and Jezer, and Sellum, sons of Bala."
+        "text": "And the sons of Nephtali were Jasiel, and Guni, and Jezer, and Sellum, sons of Bala.",
+        "paragraph_start": true
       },
       "14": {
-        "text": "And the son of Manasses, Ezriel: and his concubine the Syrian bore Machir the father of Galaad."
+        "text": "And the son of Manasses, Ezriel: and his concubine the Syrian bore Machir the father of Galaad.",
+        "paragraph_start": true
       },
       "15": {
         "text": "And Machir took wives for his sons Happhim, and Saphan: and he had a sister named Maacha: the name of the second was Salphaad, and Salphaad had daughters."
@@ -1022,16 +1073,19 @@
         "text": "And the sons of Semida were Ahiu, and Sechem, and Leci and Aniam."
       },
       "20": {
-        "text": "And the sons of Ephraim were Suthala, Bared his son, Thahath his son, Elada his son, Thahath his son, and his son Zabad,"
+        "text": "And the sons of Ephraim were Suthala, Bared his son, Thahath his son, Elada his son, Thahath his son, and his son Zabad,",
+        "paragraph_start": true
       },
       "21": {
         "text": "And his son Suthala, and his son Ezer, and Elad: and the men of Geth born in the land slew them, because they came down to invade their possessions."
       },
       "22": {
-        "text": "And Ephraim their father mourned many days, and his brethren came to comfort him."
+        "text": "And Ephraim their father mourned many days, and his brethren came to comfort him.",
+        "paragraph_start": true
       },
       "23": {
         "text": "And he went in to his wife: and she conceived and bore a son, and he called his name Beria, because he was born when it went evil with his house:",
+        "paragraph_start": true,
         "footnotes": [
           "Beria.... This name signifies in evil, or in affliction."
         ]
@@ -1049,13 +1103,15 @@
         "text": "Of whom was born Nun, who had Josue for his son."
       },
       "28": {
-        "text": "And their possessions and habitations were Bethel with her daughters, and eastward Noran, and westward Gazer and her daughters, Sichem also with her daughters, as far as Ass with her daughters."
+        "text": "And their possessions and habitations were Bethel with her daughters, and eastward Noran, and westward Gazer and her daughters, Sichem also with her daughters, as far as Ass with her daughters.",
+        "paragraph_start": true
       },
       "29": {
         "text": "And by the borders of the sons of Manasses Bethsan and her daughters, Thanach and her daughters, Mageddo and her daughters: Dor and her daughters: in these dwelt the children of Joseph, the son of Israel."
       },
       "30": {
-        "text": "The children of Aser were Jemna, and Jesua, and Jessui, and Baria, and Sara their sister."
+        "text": "The children of Aser were Jemna, and Jesua, and Jessui, and Baria, and Sara their sister.",
+        "paragraph_start": true
       },
       "31": {
         "text": "And the sons of Baria: Haber, and Melchiel: he is the father of Barsaith."
@@ -1090,7 +1146,8 @@
     },
     "8": {
       "1": {
-        "text": "Now Benjamin beget Bale his firstborn, Asbel the second, Ahara the third,"
+        "text": "Now Benjamin beget Bale his firstborn, Asbel the second, Ahara the third,",
+        "paragraph_start": true
       },
       "2": {
         "text": "Nohaa the fourth, and Rapha the fifth."
@@ -1111,7 +1168,8 @@
         "text": "And Naaman, and Achia, and Gera he removed them, and beget Oza, and Ahiud."
       },
       "8": {
-        "text": "And Saharim begot in the land of Moab, after he sent away Husim and Bara his wives."
+        "text": "And Saharim begot in the land of Moab, after he sent away Husim and Bara his wives.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And he beget of Hodes his wife Jobab, and Sebia, and Mesa, and Molchom,"
@@ -1129,7 +1187,8 @@
         "text": "And Baria, and Sama were heads of their kindreds that dwelt in Aialon: these drove away the inhabitants of Geth."
       },
       "14": {
-        "text": "And Ahio, and Sesac, and Jerimoth,"
+        "text": "And Ahio, and Sesac, and Jerimoth,",
+        "paragraph_start": true
       },
       "15": {
         "text": "And Zabadia, and Arod, and Heder,"
@@ -1153,7 +1212,8 @@
         "text": "And Adaia, and Baraia, and Samareth, the sons of Semei."
       },
       "22": {
-        "text": "And Jespham, and Heber, and Eliel,"
+        "text": "And Jespham, and Heber, and Eliel,",
+        "paragraph_start": true
       },
       "23": {
         "text": "And Abdon, and Zechri, and Hanan,"
@@ -1187,6 +1247,7 @@
       },
       "33": {
         "text": "And Ner beget Cia, and Cia beget Saul. And Saul begot Jonathan and Melchisua, and Abinadab, and Esbaal.",
+        "paragraph_start": true,
         "footnotes": [
           "Esbaal.... Alias Isboseth."
         ]
@@ -1232,10 +1293,12 @@
     },
     "9": {
       "1": {
-        "text": "And all Israel was numbered: and the sum of them was written in the book of the kings of Israel, and Juda: and they were carried away to Babylon for their transgression."
+        "text": "And all Israel was numbered: and the sum of them was written in the book of the kings of Israel, and Juda: and they were carried away to Babylon for their transgression.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Now the first that dwelt in their possessions, and in their cities, were the Israelites, and the priests, and the Levites, and the Nathineans.",
+        "paragraph_start": true,
         "footnotes": [
           "Nathineans.... These were the posterity of the Gabaonites, whose office was to bring wood, water, etc., for the service of the temple."
         ]
@@ -1262,7 +1325,8 @@
         "text": "And their brethren by their families, nine hundred and fifty-six. All these were heads of their families, by the houses of their fathers."
       },
       "10": {
-        "text": "And of the priests: Jedaia, Joiarib, and Jachin:"
+        "text": "And of the priests: Jedaia, Joiarib, and Jachin:",
+        "paragraph_start": true
       },
       "11": {
         "text": "And Azarias the son of Helcias, the son of Mosollam, the son of Sadoc, the son of Maraioth, the son of Achitob, high priest of the house of God."
@@ -1274,7 +1338,8 @@
         "text": "And their brethren heads in their families a thousand seven hundred and threescore, very strong and able men for the work of the ministry in the house of God."
       },
       "14": {
-        "text": "And of the Levites: Semeia the son of Hassub the son of Ezricam, the son of Hasebia of the sons of Merari."
+        "text": "And of the Levites: Semeia the son of Hassub the son of Ezricam, the son of Hasebia of the sons of Merari.",
+        "paragraph_start": true
       },
       "15": {
         "text": "And Bacbacar the carpenter, and Galal, and Mathania the son of Micha, the son of Zechri the son of Asaph:"
@@ -1292,7 +1357,8 @@
         "text": "But Sellum the son of Core, the son of Abiasaph, the son of Core, with his brethren and his father’s house, the Corites were over the works of the service, keepers of the gates of the tabernacle: and their families in turns were keepers of the entrance of the camp of the Lord."
       },
       "20": {
-        "text": "And Phinees the son of Eleazar, was their prince before the Lord,"
+        "text": "And Phinees the son of Eleazar, was their prince before the Lord,",
+        "paragraph_start": true
       },
       "21": {
         "text": "And Zacharias the son of Mosollamia, was porter of the gate of the tabernacle of the testimony:"
@@ -1313,7 +1379,8 @@
         "text": "To these four Levites were committed the whole number of the porters, and they were over the chambers, and treasures, of the house of the Lord."
       },
       "27": {
-        "text": "And they abode in their watches round about the temple of the Lord: that when it was time, they might open the gates in the morning."
+        "text": "And they abode in their watches round about the temple of the Lord: that when it was time, they might open the gates in the morning.",
+        "paragraph_start": true
       },
       "28": {
         "text": "And some of their stock had the charge of the vessels for the ministry: for the vessels were both brought in and carried out by number."
@@ -1337,7 +1404,8 @@
         "text": "The heads of the Levites, princes in their families, abode in Jerusalem."
       },
       "35": {
-        "text": "And in Gabaon dwelt Jehiel the father of Gabaon, and the name of hill wife was Maacha:"
+        "text": "And in Gabaon dwelt Jehiel the father of Gabaon, and the name of hill wife was Maacha:",
+        "paragraph_start": true
       },
       "36": {
         "text": "His firstborn son Abdon, and Sur, and Cis, and Baal, and Ner, and Nadab,"
@@ -1369,7 +1437,8 @@
     },
     "10": {
       "1": {
-        "text": "Now the Philistines fought against Israel, and the men of Israel fled from before the Philistines, and fell down wounded in mount Gelboe."
+        "text": "Now the Philistines fought against Israel, and the men of Israel fled from before the Philistines, and fell down wounded in mount Gelboe.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the Philistines drew near pursuing after Saul, and his sons, and they killed Jonathan, and Abinadab, and Melchisua the sons of Saul."
@@ -1390,7 +1459,8 @@
         "text": "And when the men of Israel, that dwelt in the plains, saw this, they fled: and Saul and his sons being dead, they forsook their cities, and were scattered up and down: and the Philistines came, and dwelt in them."
       },
       "8": {
-        "text": "And the next day the Philistines taking away the spoils of them that were slain, found Saul and his sons lying on mount Gelboe."
+        "text": "And the next day the Philistines taking away the spoils of them that were slain, found Saul and his sons lying on mount Gelboe.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And when they had stripped him, and cut off his head, and taken away his armour, they sent it into their land, to be carried about, and shewn in the temples of the idols and to the people."
@@ -1399,13 +1469,15 @@
         "text": "And his armour they dedicated in the temple of their god, and his head they fastened up in the temple of Dagon."
       },
       "11": {
-        "text": "And when the men of Jabes Galaad had heard this, to wit, all that the Philistines had done to Saul,"
+        "text": "And when the men of Jabes Galaad had heard this, to wit, all that the Philistines had done to Saul,",
+        "paragraph_start": true
       },
       "12": {
         "text": "All the valiant men of them arose, and took the bodies of Saul and of his sons, and brought them to Jabes, and buried their bones under the oak that was in Jabes, and they fasted seven days."
       },
       "13": {
-        "text": "So Saul died for his iniquities, because he transgressed the commandment of the Lord, which he had commanded, and kept it not: and moreover consulted also a witch,"
+        "text": "So Saul died for his iniquities, because he transgressed the commandment of the Lord, which he had commanded, and kept it not: and moreover consulted also a witch,",
+        "paragraph_start": true
       },
       "14": {
         "text": "And trusted not is the Lord: therefore he slew him, and transferred his kingdom to David the son of Isai."
@@ -1413,7 +1485,8 @@
     },
     "11": {
       "1": {
-        "text": "Then all Israel gathered themselves to David in Hebron, saying: We are thy bone, and thy flesh."
+        "text": "Then all Israel gathered themselves to David in Hebron, saying: We are thy bone, and thy flesh.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Yesterday also, and the day before when Saul was king, thou wast he that leddest out and broughtest in Israel: for the Lord thy God said to thee: Thou shalt feed my people Israel, and thou shalt; be ruler over them."
@@ -1422,7 +1495,8 @@
         "text": "So all the ancients of Israel came to the king to Hebron, and David made a covenant with them before the Lord: and they anointed him king over Israel, according to the word of the Lord which he spoke in the hand of Samuel."
       },
       "4": {
-        "text": "And David and all Israel went to Jerusalem, which is Jebus, where the Jebusites were the inhabitants of the land."
+        "text": "And David and all Israel went to Jerusalem, which is Jebus, where the Jebusites were the inhabitants of the land.",
+        "paragraph_start": true
       },
       "5": {
         "text": "And the inhabitants of Jebus said to David: Thou shalt not come in here. But David took the castle of Sion, which is the city of David."
@@ -1440,7 +1514,8 @@
         "text": "And David went on growing and increasing, and the Lord of hosts was with him."
       },
       "10": {
-        "text": "These are the chief of the valiant men of David, who helped him to be made king over all Israel, according to the word of the Lord, which he spoke to Israel."
+        "text": "These are the chief of the valiant men of David, who helped him to be made king over all Israel, according to the word of the Lord, which he spoke to Israel.",
+        "paragraph_start": true
       },
       "11": {
         "text": "And this is the number of the heroes of David: Jesbaam the son of Hachamoni the chief among the thirty: he lifted up his spear against three hundred wounded by him at one time."
@@ -1455,7 +1530,8 @@
         "text": "But these men stood in the midst of the field, and defended it: and they slew the Philistines, and the Lord gave a great deliverance to his people."
       },
       "15": {
-        "text": "And three of the thirty captains went down to the rock, wherein David was, to the cave of Odollam, when the Philistines encamped in the valley of Raphaim."
+        "text": "And three of the thirty captains went down to the rock, wherein David was, to the cave of Odollam, when the Philistines encamped in the valley of Raphaim.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And David was in a hold, and the garrison of the Philistines in Bethlehem."
@@ -1470,7 +1546,8 @@
         "text": "Saying: God forbid that I should do this in the sight of my God, and should drink the blood of these men: for with the danger of their lives they have brought me the water. And therefore he would not drink. These things did the three most valiant."
       },
       "20": {
-        "text": "And Abisai the brother of Joab, he was chief of three, and he lifted up his spear against three hundred whom he slew, and he was renowned among the three,"
+        "text": "And Abisai the brother of Joab, he was chief of three, and he lifted up his spear against three hundred whom he slew, and he was renowned among the three,",
+        "paragraph_start": true
       },
       "21": {
         "text": "And illustrious among the second three, and their captain: but yet he attained not to the first three."
@@ -1491,7 +1568,8 @@
         "text": "And the first among the thirty, but yet to the three he attained not: and David made him of his council."
       },
       "26": {
-        "text": "Moreover the most valiant men of the army, were Asahel brother of Joab, and Elchanan the son of his uncle of Bethlehem,"
+        "text": "Moreover the most valiant men of the army, were Asahel brother of Joab, and Elchanan the son of his uncle of Bethlehem,",
+        "paragraph_start": true
       },
       "27": {
         "text": "Sammoth an Arorite, Helles a Phalonite,"
@@ -1530,7 +1608,8 @@
         "text": "Joel the brother of Nathan, Mibahar the son of Agarai."
       },
       "39": {
-        "text": "Selec an Ammonite, Naharai a Berothite, the armourbearer of Joab the son of Sarvia."
+        "text": "Selec an Ammonite, Naharai a Berothite, the armourbearer of Joab the son of Sarvia.",
+        "paragraph_start": true
       },
       "40": {
         "text": "Ira a Jethrite, Gareb a Jethrite,"
@@ -1556,7 +1635,8 @@
     },
     "12": {
       "1": {
-        "text": "Now these are they that came to David to Siceleg, while he yet fled from Saul the son of Cia, and they were most valiant and excellent warriors,"
+        "text": "Now these are they that came to David to Siceleg, while he yet fled from Saul the son of Cia, and they were most valiant and excellent warriors,",
+        "paragraph_start": true
       },
       "2": {
         "text": "Bending the bow, and using either hand in hurling stones with slings, and shooting arrows: of the brethren of Saul of Benjamin."
@@ -1577,7 +1657,8 @@
         "text": "And Joela, and Zabadia the sons of Jeroham of Gedor."
       },
       "8": {
-        "text": "From Gaddi also there went over to David, when he lay hid in the wilderness most valiant men, and excellent warriors, holding shield and spear: whose faces were like the faces of a lion, and they were swift like the roebucks on the mountains."
+        "text": "From Gaddi also there went over to David, when he lay hid in the wilderness most valiant men, and excellent warriors, holding shield and spear: whose faces were like the faces of a lion, and they were swift like the roebucks on the mountains.",
+        "paragraph_start": true
       },
       "9": {
         "text": "Ezer the chief, Obdias the second, Eliab the third,"
@@ -1598,7 +1679,8 @@
         "text": "These were of the sons of Gad, captains of the army: the least of them was captain over a hundred soldiers, and the greatest over a thousand."
       },
       "15": {
-        "text": "These are they who passed over the Jordan in the first month, when it is used to how over its banks: and they put to flight all that dwelt in the valleys both toward the east and toward the west."
+        "text": "These are they who passed over the Jordan in the first month, when it is used to how over its banks: and they put to flight all that dwelt in the valleys both toward the east and toward the west.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And there came also of the men of Benjamin, and of Juda to the hold, in which David abode."
@@ -1622,7 +1704,8 @@
         "text": "Moreover day by day there came some to David to help him till they became a great number, like the army of God."
       },
       "23": {
-        "text": "And this is the number of the chiefs of the army who came to David, when he was in Hebron, to transfer to him the kingdom of Saul, according to the word of the Lord."
+        "text": "And this is the number of the chiefs of the army who came to David, when he was in Hebron, to transfer to him the kingdom of Saul, according to the word of the Lord.",
+        "paragraph_start": true
       },
       "24": {
         "text": "The sons of Juda bearing shield and spear, six thousand eight hundred well appointed to war."
@@ -1643,7 +1726,8 @@
         "text": "And of the sons of Benjamin the brethren of Saul, three thousand: for hitherto a great part of them followed the house of Saul."
       },
       "30": {
-        "text": "And of the sons of Ephraim twenty thousand eight hundred, men of great valour renowned in their kindreds."
+        "text": "And of the sons of Ephraim twenty thousand eight hundred, men of great valour renowned in their kindreds.",
+        "paragraph_start": true
       },
       "31": {
         "text": "And of the half tribe of Manasses, eighteen thousand, every one by their names, came to make David king."
@@ -1678,7 +1762,8 @@
     },
     "13": {
       "1": {
-        "text": "And David consulted with the captains of thousands, and of hundreds, and with all the commanders."
+        "text": "And David consulted with the captains of thousands, and of hundreds, and with all the commanders.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he said to all the assembly of Israel: If it please you; and if the words which I speak come from the Lord our God, let us send to the rest of our brethren into all the countries of Israel, and to the priests, and the Levites, that dwell in the suburbs of the cities, to gather themselves to us,"
@@ -1705,7 +1790,8 @@
         "text": "And when they came to the floor of Chidon, Oza put forth his hand, to hold up the ark: for the ox being wanton had made it lean a little on one side."
       },
       "10": {
-        "text": "And the Lord was angry with Oza, and struck him, because he had touched the ark; and he died there before the Lord."
+        "text": "And the Lord was angry with Oza, and struck him, because he had touched the ark; and he died there before the Lord.",
+        "paragraph_start": true
       },
       "11": {
         "text": "And David was troubled because the Lord had divided Oza: and he called that place the Breach of Oza to this day."
@@ -1722,13 +1808,15 @@
     },
     "14": {
       "1": {
-        "text": "And Hiram king of Tyre sent messengers to David, and cedar trees, and masons, and carpenters, to build him a house."
+        "text": "And Hiram king of Tyre sent messengers to David, and cedar trees, and masons, and carpenters, to build him a house.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And David perceived that the Lord had confirmed him king over Israel, and that his kingdom was exalted over his people Israel."
       },
       "3": {
-        "text": "And David took other wives in Jerusalem: and he beget sons, and daughters."
+        "text": "And David took other wives in Jerusalem: and he beget sons, and daughters.",
+        "paragraph_start": true
       },
       "4": {
         "text": "Now these are the names of them that were born to him in Jerusalem: Samua, and Sobad, Nathan, and Solomon,"
@@ -1743,7 +1831,8 @@
         "text": "Elisama. and Baaliada, and Eliphalet."
       },
       "8": {
-        "text": "And the Philistines hearing that David was anointed king over all Israel, went all up to seek him: and David heard of it, and went out against them."
+        "text": "And the Philistines hearing that David was anointed king over all Israel, went all up to seek him: and David heard of it, and went out against them.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And the Philistines came and spread themselves in the vale of Raphaim."
@@ -1775,7 +1864,8 @@
     },
     "15": {
       "1": {
-        "text": "He made also houses for himself in the city of David: and built a place for the ark of God, and pitched a tabernacle for it."
+        "text": "He made also houses for himself in the city of David: and built a place for the ark of God, and pitched a tabernacle for it.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Then David said: No one ought to carry the ark of God, but the Levites, whom the Lord hath chosen to carry it, and to minister unto himself for ever."
@@ -1796,7 +1886,8 @@
         "text": "Of the sons of Gersom, Joel the chief, and his brethren a hundred and thirty."
       },
       "8": {
-        "text": "Of the sons of Elisaphan, Semeias the chief: and his brethren two hundred."
+        "text": "Of the sons of Elisaphan, Semeias the chief: and his brethren two hundred.",
+        "paragraph_start": true
       },
       "9": {
         "text": "Of the sons of Hebron, Eliel the chief: and his brethren eighty."
@@ -1829,7 +1920,8 @@
         "text": "And with them their brethren: in the second rank, Zacharias, and Ben, and Jaziel, and Semiramoth, and Jahiel, and Ani, and Eliab, and Banaias, and Maasias, and Mathathias, and Eliphalu, and Macenias, and Obededom, and Jehiel, the porters."
       },
       "19": {
-        "text": "Now the singers, Heman, Asaph, and Ethan, sounded with cymbals of brass."
+        "text": "Now the singers, Heman, Asaph, and Ethan, sounded with cymbals of brass.",
+        "paragraph_start": true
       },
       "20": {
         "text": "And Zacharias, and Oziel, and Semiramoth, and Jehiel, and Ani, and Eliab, and Maasias, and Banaias, sung mysteries upon psalteries."
@@ -1850,7 +1942,8 @@
         "text": "And Sebenias, and Josaphat, and Nathanael, and Amasai, and Zacharias, and Banaias, and Eliezer the priests, sounded with trumpets, before the ark of God: and Obededom and Jehias were porters of the ark."
       },
       "25": {
-        "text": "So David and all the ancients of Israel, and the captains over thousands, went to bring the ark of the covenant of the Lord out of the house of Obededom with joy."
+        "text": "So David and all the ancients of Israel, and the captains over thousands, went to bring the ark of the covenant of the Lord out of the house of Obededom with joy.",
+        "paragraph_start": true
       },
       "26": {
         "text": "And when God had helped the Levites who carried the ark of the covenant of the Lord, they offered in sacrifice seven oxen, and seven rams."
@@ -1862,12 +1955,14 @@
         "text": "And all Israel brought the ark of the covenant of the Lord with joyful shouting, and sounding with the sound of the comet, and with trumpets, and cymbals, and psalteries, and harps."
       },
       "29": {
-        "text": "And when the ark of the covenant of the Lord was come to the city of David, Michol the daughter of Saul looking out at a window, saw king David dancing and playing, and she despised him in her heart."
+        "text": "And when the ark of the covenant of the Lord was come to the city of David, Michol the daughter of Saul looking out at a window, saw king David dancing and playing, and she despised him in her heart.",
+        "paragraph_start": true
       }
     },
     "16": {
       "1": {
-        "text": "So they brought the ark of God, and set it in the midst of the tent, which David had pitched for it: and they offered holocausts, and peace offerings before God."
+        "text": "So they brought the ark of God, and set it in the midst of the tent, which David had pitched for it: and they offered holocausts, and peace offerings before God.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And when David had made an end of offering holocausts, and peace offerings, he blessed the people in the name of the Lord."
@@ -1876,7 +1971,8 @@
         "text": "And he divided to all and every one, both men and women, a loaf of bread, and a piece of roasted beef, and flour fried with oil."
       },
       "4": {
-        "text": "And he appointed Levites to minister before the ark of the Lord, and to remember his works, and to glorify, and praise the Lord God of Israel."
+        "text": "And he appointed Levites to minister before the ark of the Lord, and to remember his works, and to glorify, and praise the Lord God of Israel.",
+        "paragraph_start": true
       },
       "5": {
         "text": "Asaph the chief, and next after him Zacharias: moreover Jahiel, and Semiramoth, and Jehiel, and Mathathias, and Eliab, and Banaias, and Obededom: and Jehiel over the instruments of psaltery, and harps: and Asaph sounded with cymbals:"
@@ -1885,7 +1981,8 @@
         "text": "But Banaias, and Jaziel the priests, to sound the trumpet continually before the ark of the covenant of the Lord."
       },
       "7": {
-        "text": "In that day David made Asaph the chief to give praise to the Lord with his brethren."
+        "text": "In that day David made Asaph the chief to give praise to the Lord with his brethren.",
+        "paragraph_start": true
       },
       "8": {
         "text": "Praise ye the Lord, and call upon his name: make known his doings among the nations."
@@ -1906,7 +2003,8 @@
         "text": "O ye seed of Israel his servants, ye children of Jacob his chosen."
       },
       "14": {
-        "text": "He is the Lord our God: his judgments are in all the earth."
+        "text": "He is the Lord our God: his judgments are in all the earth.",
+        "paragraph_start": true
       },
       "15": {
         "text": "Remember for ever his covenant: the word, which he commanded to a thousand generations."
@@ -1927,7 +2025,8 @@
         "text": "And they passed from nation to nation: and from a kingdom to another people."
       },
       "21": {
-        "text": "He suffered no man to do them wrong: and reproved kings for their sake."
+        "text": "He suffered no man to do them wrong: and reproved kings for their sake.",
+        "paragraph_start": true
       },
       "22": {
         "text": "Touch not my anointed: and do no evil to my prophets."
@@ -1963,7 +2062,8 @@
         "text": "Let the sea roar, and the fulness thereof: let the fields rejoice, and all things that are in them."
       },
       "33": {
-        "text": "Then shall the trees of the wood give praise before the Lord: because he is come to judge the earth."
+        "text": "Then shall the trees of the wood give praise before the Lord: because he is come to judge the earth.",
+        "paragraph_start": true
       },
       "34": {
         "text": "Give ye glory to the Lord, for he is good: for his mercy endureth for ever."
@@ -1975,7 +2075,8 @@
         "text": "Blessed be the Lord the God of Israel from eternity to eternity: and let all the people say Amen, and a hymn to God."
       },
       "37": {
-        "text": "So he left there before the ark of the covenant of the Lord, Asaph and his brethren to minister in the presence of the ark continually day by day, and in their courses."
+        "text": "So he left there before the ark of the covenant of the Lord, Asaph and his brethren to minister in the presence of the ark continually day by day, and in their courses.",
+        "paragraph_start": true
       },
       "38": {
         "text": "And Obededom, with his brethren sixty-eight: and Obededom the son of Idithun, and Hosa he appointed to be porters."
@@ -1998,13 +2099,15 @@
     },
     "17": {
       "1": {
-        "text": "Now when David was dwelling in his house, he said to Nathan the prophet: Behold I dwell in a house of cedar: and the ark of the covenant of the Lord is under skins."
+        "text": "Now when David was dwelling in his house, he said to Nathan the prophet: Behold I dwell in a house of cedar: and the ark of the covenant of the Lord is under skins.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And Nathan said to David: Do all that is in thy heart: for God is with thee."
       },
       "3": {
-        "text": "Now that night the word of God came to Nathan, saying:"
+        "text": "Now that night the word of God came to Nathan, saying:",
+        "paragraph_start": true
       },
       "4": {
         "text": "Go, and speak to David my servant: Thus saith the Lord: Thou shalt not build me a house to dwell in."
@@ -2028,7 +2131,8 @@
         "text": "Since the days that I gave judges to my people Israel, and have humbled all thy enemies. And I declare to thee, that the Lord will build thee a house."
       },
       "11": {
-        "text": "And when thou shalt have ended thy days to go to thy fathers, I will raise up thy seed after thee, which shall be of thy sons: and I will establish his kingdom."
+        "text": "And when thou shalt have ended thy days to go to thy fathers, I will raise up thy seed after thee, which shall be of thy sons: and I will establish his kingdom.",
+        "paragraph_start": true
       },
       "12": {
         "text": "He shall build me a house, and I will establish his throne for ever."
@@ -2043,7 +2147,8 @@
         "text": "According to all these words, and according to all this vision, so did Nathan speak to David."
       },
       "16": {
-        "text": "And king David came and sat before the Lord, and said: Who am I, O Lord God, and what is my house, that thou shouldst give such things to me?"
+        "text": "And king David came and sat before the Lord, and said: Who am I, O Lord God, and what is my house, that thou shouldst give such things to me?",
+        "paragraph_start": true
       },
       "17": {
         "text": "But even this hath seemed little in thy sight, and therefore thou hast also spoken concerning the house of thy servant for the time to come: and best made me remarkable above all men, O Lord God."
@@ -2081,13 +2186,15 @@
     },
     "18": {
       "1": {
-        "text": "And it came to pass after this, that David defeated the Philistines, and humbled them, and took away Geth, and her daughters out of the hands of the Philistines,"
+        "text": "And it came to pass after this, that David defeated the Philistines, and humbled them, and took away Geth, and her daughters out of the hands of the Philistines,",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he defeated Moab, and the Moabites were made David’s servants, and brought him gifts."
       },
       "3": {
-        "text": "At that time David defeated also Adarezer king of Soba of the land of Hemath, when he went to extend his dominions as far as the river Euphrates."
+        "text": "At that time David defeated also Adarezer king of Soba of the land of Hemath, when he went to extend his dominions as far as the river Euphrates.",
+        "paragraph_start": true
       },
       "4": {
         "text": "And David took from him a thousand chariots, and seven thousand horsemen, and twenty thousand footmen, and he houghed all the chariot horses, only a hundred chariots, which he reserved for himself."
@@ -2105,22 +2212,26 @@
         "text": "Likewise out of Thebath and Chun, cities of Adarezer, he brought very much brass, of which Solomon made the brazen sea, and the pillars, and the vessels of brass."
       },
       "9": {
-        "text": "Now when Thou king of Hemath heard that David had defeated all the army of Adarezer king of Soba,"
+        "text": "Now when Thou king of Hemath heard that David had defeated all the army of Adarezer king of Soba,",
+        "paragraph_start": true
       },
       "10": {
         "text": "He sent Adoram his son to king David, to desire peace of him, and to congratulate him that he had defeated and overthrown Adarezer: for Thou was an enemy to Adarezer."
       },
       "11": {
-        "text": "And all the vessels of gold, and silver, and brass king David consecrated to the Lord, with the silver and gold which he had taken from all the nations, as well from Edom, and from Moab, and from the sons of Ammon, as from the Philistines, and from Amalec."
+        "text": "And all the vessels of gold, and silver, and brass king David consecrated to the Lord, with the silver and gold which he had taken from all the nations, as well from Edom, and from Moab, and from the sons of Ammon, as from the Philistines, and from Amalec.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And Abisai the son of Sarvia slew of the Edomites in the vale of the saltpits, eighteen thousand:"
       },
       "13": {
-        "text": "And he put a garrison in Edom, that Edom should serve David: and the Lord preserved David in all things to which he went."
+        "text": "And he put a garrison in Edom, that Edom should serve David: and the Lord preserved David in all things to which he went.",
+        "paragraph_start": true
       },
       "14": {
-        "text": "So David reigned over all Israel, and executed judgment and justice among all his people."
+        "text": "So David reigned over all Israel, and executed judgment and justice among all his people.",
+        "paragraph_start": true
       },
       "15": {
         "text": "And Joab the son of Sarvia was over the army, and Josaphat the son of Ahilud recorder."
@@ -2134,7 +2245,8 @@
     },
     "19": {
       "1": {
-        "text": "Now it came to pass that Naas the king of the children of Ammon died, and his son reigned is his stead."
+        "text": "Now it came to pass that Naas the king of the children of Ammon died, and his son reigned is his stead.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And David said: I will shew kindness to Hanon the son of Naas: for his father did a favour to me. And David sent messengers to comfort him upon the death of his father. But when they were come into the land of the children of Ammon, to comfort Hanon,"
@@ -2149,7 +2261,8 @@
         "text": "And when they were gone, they sent word to David, who sent to meet them (for they had suffered a great affront) and ordered them to stay at Jericho till their beards grew and then to return."
       },
       "6": {
-        "text": "And when the children of Ammon saw that they had done an injury to David, Hanon and the rest of the people sent a thousand talents of silver, to hire them chariots and horsemen out of Mesopotamia, and out of Syria Maacha, and out of Soba."
+        "text": "And when the children of Ammon saw that they had done an injury to David, Hanon and the rest of the people sent a thousand talents of silver, to hire them chariots and horsemen out of Mesopotamia, and out of Syria Maacha, and out of Soba.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And they hired two and thirty thousand chariots, and the king of Maacha, with his people. And they came and camped over against Medaba. And the children of Ammon gathered themselves together out of their cities, and came to battle."
@@ -2179,7 +2292,8 @@
         "text": "And the children of Ammon seeing that the Syrians were fled, they likewise fled from Abisai his brother, and went into the city: and Joab also returned to Jerusalem."
       },
       "16": {
-        "text": "But the Syrians seeing that they had fallen before Israel, sent messengers, and brought to them the Syrians that were beyond the river: and Sophach, general of the army of Adarezer, was their leader."
+        "text": "But the Syrians seeing that they had fallen before Israel, sent messengers, and brought to them the Syrians that were beyond the river: and Sophach, general of the army of Adarezer, was their leader.",
+        "paragraph_start": true
       },
       "17": {
         "text": "And it was told David, and he gathered together all Israel, and passed the Jordan, and came upon them, and put his army in array against them, and they fought with him."
@@ -2196,7 +2310,8 @@
     },
     "20": {
       "1": {
-        "text": "And it came to pass after the course of a year, at the time that kings go out to battle, Joab gathered together an army and the strength of the troops, and wasted the land of the children of Ammon: and went and besieged Rabba. But David stayed at Jerusalem, when Joab smote Rabba, and destroyed it."
+        "text": "And it came to pass after the course of a year, at the time that kings go out to battle, Joab gathered together an army and the strength of the troops, and wasted the land of the children of Ammon: and went and besieged Rabba. But David stayed at Jerusalem, when Joab smote Rabba, and destroyed it.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And David took the crown of Melchom from his head, and found in it a talent weight of gold, and most precious stones, and he made himself a diadem of it: he took also the spoils of the city which were very great."
@@ -2205,7 +2320,8 @@
         "text": "And the people that were therein he brought out: and made harrows, and sleds, and chariots of iron to go over them, so that they were cut and bruised to pieces: in this manner David dealt with all the cities of the children of Ammon: and he returned with alibis people to Jerusalem."
       },
       "4": {
-        "text": "After this there arose a war at Gazer against the Philistines: in which Sabachai the Husathite slew Saphai of the race of Raphaim, and humbled them."
+        "text": "After this there arose a war at Gazer against the Philistines: in which Sabachai the Husathite slew Saphai of the race of Raphaim, and humbled them.",
+        "paragraph_start": true
       },
       "5": {
         "text": "Another battle also was fought against the Philistines, in which Adeodatus the son of Saltus a Bethlehemite slew the brother of Goliath the Gethite, the staff of whose spear was like a weaver’s beam."
@@ -2219,7 +2335,8 @@
     },
     "21": {
       "1": {
-        "text": "And Satan rose up against Israel: and moved David to number Israel."
+        "text": "And Satan rose up against Israel: and moved David to number Israel.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And David said to Joab, and to the rulers of the people: Go, and number Israel from Bersabee even to Dan, and bring me the number of them that I may know it."
@@ -2232,6 +2349,7 @@
       },
       "5": {
         "text": "And he gave David the number of them, whom he had surveyed: and all the number of Israel was found to be eleven hundred thousand men that drew the sword: and of Juda four hundred and seventy thousand fighting men.",
+        "paragraph_start": true,
         "footnotes": [
           "The number, etc.... The difference of the numbers here and 2 Kings 24. is to be accounted for, by supposing the greater number to be that which was really found, and the lesser to be that which Joab gave in."
         ]
@@ -2240,13 +2358,15 @@
         "text": "But Levi and Benjamin he did not number: for Joab unwillingly executed the king’s orders."
       },
       "7": {
-        "text": "And God was displeased with this thing that was commanded: and he struck Israel."
+        "text": "And God was displeased with this thing that was commanded: and he struck Israel.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And David said to God: I have sinned exceedingly in doing this: I beseech thee take away the iniquity of thy servant, for I have done foolishly."
       },
       "9": {
-        "text": "And the Lord spoke to Gad the seer of David, saying:"
+        "text": "And the Lord spoke to Gad the seer of David, saying:",
+        "paragraph_start": true
       },
       "10": {
         "text": "Go, and speak to David, and tell him: Thus saith the Lord: I give thee the choice of three things: choose one which thou wilt, and I will do it to thee."
@@ -2278,7 +2398,8 @@
         "text": "And David said to Gad: I am on every side in a great strait: but it is better for me to fall into the hands of the Lord, for his mercies are many, than into the hands of men."
       },
       "14": {
-        "text": "So the Lord sent a pestilence upon Israel. And there fell of Israel seventy thousand men."
+        "text": "So the Lord sent a pestilence upon Israel. And there fell of Israel seventy thousand men.",
+        "paragraph_start": true
       },
       "15": {
         "text": "And he sent an angel to Jerusalem, to strike it: and as he was striking it, the Lord beheld, and took pity for the greatness of the evil: and said to the angel that destroyed: It is enough, now stop thy hand. And the angel of the Lord stood by the thrashing floor of Ornan the Jebusite.",
@@ -2293,7 +2414,8 @@
         "text": "And David said to God: Am not I he that commanded the people to be numbered? It is I that have sinned: it is I that have done the evil: but as for this flock, what hath it deserved? O Lord my God, let thy hand be turned, I beseech thee, upon me, and upon my father’s house: and let not thy people be destroyed."
       },
       "18": {
-        "text": "And the angel of the Lord commanded Gad to tell David, to go up, and build an altar to the Lord God in the thrashingfloor of Ornan the Jebusite."
+        "text": "And the angel of the Lord commanded Gad to tell David, to go up, and build an altar to the Lord God in the thrashingfloor of Ornan the Jebusite.",
+        "paragraph_start": true
       },
       "19": {
         "text": "And David went up, according to the word of Gad, which he spoke to him in the name of the Lord."
@@ -2340,7 +2462,8 @@
         "text": "And the Lord commanded the angel: and he put up his sword again into the sheath."
       },
       "28": {
-        "text": "And David seeing that the Lord had heard him in the thrashingfloor of Oman the Jebusite, forthwith offered victims there."
+        "text": "And David seeing that the Lord had heard him in the thrashingfloor of Oman the Jebusite, forthwith offered victims there.",
+        "paragraph_start": true
       },
       "29": {
         "text": "But the tabernacle of the Lord, which Moses made in the desert, and the altar of holocausts, was at that time in the high place of Gabaon."
@@ -2351,7 +2474,8 @@
     },
     "22": {
       "1": {
-        "text": "Then David said: This is the house of God, and this is the altar for the holocaust of Israel."
+        "text": "Then David said: This is the house of God, and this is the altar for the holocaust of Israel.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he commanded to gather together all the proselytes of the land of Israel, and out of them he appointed stonecutters to hew stones and polish them, to build the house of God."
@@ -2366,7 +2490,8 @@
         "text": "And David said: Solomon my son is very young and tender, and the house which I would have to be built to the Lord, must be such as to be renowned in all countries: therefore I will prepare him necessaries. And therefore before his death he prepared all the charges."
       },
       "6": {
-        "text": "And he called for Solomon his son: and commanded him to build a house to the Lord the God of Israel."
+        "text": "And he called for Solomon his son: and commanded him to build a house to the Lord the God of Israel.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And David said to Solomon: My son, it was my desire to have built a house to the name of the Lord my God."
@@ -2399,7 +2524,8 @@
         "text": "In gold, and in silver, and in brass, and in iron, whereof there is no number. Arise then, and be doing, and the Lord will be with thee."
       },
       "17": {
-        "text": "David also charged all the princes of Israel, to help Solomon his son,"
+        "text": "David also charged all the princes of Israel, to help Solomon his son,",
+        "paragraph_start": true
       },
       "18": {
         "text": "Saying: You see, that the Lord your God is with you, and hath given you rest round about, and hath delivered all your enemies into your hands, and the land is subdued before the Lord, and before his people."
@@ -2410,10 +2536,12 @@
     },
     "23": {
       "1": {
-        "text": "And David being old and full of days, made Solomon his son king over Israel."
+        "text": "And David being old and full of days, made Solomon his son king over Israel.",
+        "paragraph_start": true
       },
       "2": {
-        "text": "And he gathered together all the princes of Israel, and the priests and Levites."
+        "text": "And he gathered together all the princes of Israel, and the priests and Levites.",
+        "paragraph_start": true
       },
       "3": {
         "text": "And the Levites were numbered from the age of thirty years, and upwards: and there were found of them thirty-eight thousand men."
@@ -2428,7 +2556,8 @@
         "text": "And David distributed them into courses by the families of the sons of Levi, to wit, of Gerson, and of Caath, and of Merari."
       },
       "7": {
-        "text": "The sons of Gerson were Leedan and Semei."
+        "text": "The sons of Gerson were Leedan and Semei.",
+        "paragraph_start": true
       },
       "8": {
         "text": "The sons of Leedan: the chief Jahiel, and Zethan, and Joel, three."
@@ -2443,7 +2572,8 @@
         "text": "And Leheth was the first, Ziza the second: but Jaus and Baria had not many children, and therefore they were counted in one family, and in one house."
       },
       "12": {
-        "text": "The sons of Caath were Amram, and Isaar, Hebron, and Oziel, four."
+        "text": "The sons of Caath were Amram, and Isaar, Hebron, and Oziel, four.",
+        "paragraph_start": true
       },
       "13": {
         "text": "The sons of Amram, Aaron, and Moses. And Aaron was separated to minister in the holy of holies, he and his sons for ever, and to burn incense before the Lord, according to his ceremonies, and to bless his name for ever."
@@ -2470,7 +2600,8 @@
         "text": "The sons of Oziel: Micha the first, Jesia the second."
       },
       "21": {
-        "text": "The sons of Merari: Moholi, and Musi. The sons of Moholi: Eleazar and Cia."
+        "text": "The sons of Merari: Moholi, and Musi. The sons of Moholi: Eleazar and Cia.",
+        "paragraph_start": true
       },
       "22": {
         "text": "And Eleazar died, and had no sons but daughters: and the sons of Cis their brethren took them."
@@ -2479,7 +2610,8 @@
         "text": "The sons of Musi: Moholi, and Eder, and Jerimoth, three."
       },
       "24": {
-        "text": "These are the sons of Levi in their kindreds and families, princes by their courses, and the number of every head that did the works of the ministry of the house of the Lord from twenty years old and upward."
+        "text": "These are the sons of Levi in their kindreds and families, princes by their courses, and the number of every head that did the works of the ministry of the house of the Lord from twenty years old and upward.",
+        "paragraph_start": true
       },
       "25": {
         "text": "For David said: The Lord the God of Israel hath given rest to his people, and a habitation in Jerusalem for ever."
@@ -2508,7 +2640,8 @@
     },
     "24": {
       "1": {
-        "text": "Now these were the divisions of the sons of Aaron: The sons of Aaron: Nadab, and Abiu, and Eleazar, and Ithamar."
+        "text": "Now these were the divisions of the sons of Aaron: The sons of Aaron: Nadab, and Abiu, and Eleazar, and Ithamar.",
+        "paragraph_start": true
       },
       "2": {
         "text": "But Nadab and Abiu died before their father, and had no children: so Eleazar, and Ithamar did the office of the priesthood."
@@ -2526,7 +2659,8 @@
         "text": "And Semeias the son of Nathanael the scribe a Levite, wrote them down before the king and the princes, and Sadoc the priest, and Ahimelech the son of Abiathar, and the princes also of the priestly and Levitical families: one house, which was over the rest, of Eleazar: and another house, which had the rest under it, of Ithamar."
       },
       "7": {
-        "text": "Now the first lot came forth to Joiarib, the second to Jedei,"
+        "text": "Now the first lot came forth to Joiarib, the second to Jedei,",
+        "paragraph_start": true
       },
       "8": {
         "text": "The third to Harim, the fourth to Seorim,"
@@ -2565,7 +2699,8 @@
         "text": "These are their courses according to their ministries, to come into the house of the Lord, and according to their manner under the hand of Aaron their father: as the Lord the God of Israel had commanded."
       },
       "20": {
-        "text": "Now of the rest of the sons of Levi, there was of the sons of Amram, Subael: and of the sons of Subael, Jehedeia."
+        "text": "Now of the rest of the sons of Levi, there was of the sons of Amram, Subael: and of the sons of Subael, Jehedeia.",
+        "paragraph_start": true
       },
       "21": {
         "text": "Also of the sons of Rohobia the chief Jesias."
@@ -2586,7 +2721,8 @@
         "text": "The sons of Merari: Moholi and Musi: the son of Oziau: Benno."
       },
       "27": {
-        "text": "The son also of Merari: Oziau, and Seam, and Zacchur, and Hebri."
+        "text": "The son also of Merari: Oziau, and Seam, and Zacchur, and Hebri.",
+        "paragraph_start": true
       },
       "28": {
         "text": "And the son of Moholi: Eleazar, who had no sons."
@@ -2603,7 +2739,8 @@
     },
     "25": {
       "1": {
-        "text": "Moreover David and the chief. officers of the army separated for the ministry the sons of Asaph, and of Heman, and of Idithun: to prophesy with harps, and with psalteries, and with cymbals according to their number serving in their appointed office."
+        "text": "Moreover David and the chief. officers of the army separated for the ministry the sons of Asaph, and of Heman, and of Idithun: to prophesy with harps, and with psalteries, and with cymbals according to their number serving in their appointed office.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Of the sons of Asaph: Zacchur, and Joseph, and Nathania, and Asarela, sons of Asaph: under the hand of Asaph prophesying near the king."
@@ -2627,7 +2764,8 @@
         "text": "And they cast lots by their courses, the elder equally with the younger, the learned and the unlearned together."
       },
       "9": {
-        "text": "And the first lot came forth to Joseph, who was of Asaph. The second to Godolias, to him and his sons, and his brethren twelve."
+        "text": "And the first lot came forth to Joseph, who was of Asaph. The second to Godolias, to him and his sons, and his brethren twelve.",
+        "paragraph_start": true
       },
       "10": {
         "text": "The third to Zachur, to his sons and his brethren twelve."
@@ -2648,7 +2786,8 @@
         "text": "The eighth to Jesaia, to his sons and his brethren twelve."
       },
       "16": {
-        "text": "The ninth to Mathanaias, to his sons and his brethren twelve."
+        "text": "The ninth to Mathanaias, to his sons and his brethren twelve.",
+        "paragraph_start": true
       },
       "17": {
         "text": "The tenth to Semeias, to his sons and his brethren twelve."
@@ -2669,7 +2808,8 @@
         "text": "The fifteenth to Jerimoth, to his sons and his brethren twelve."
       },
       "23": {
-        "text": "The sixteenth to Hananias, to his sons and his brethren twelve."
+        "text": "The sixteenth to Hananias, to his sons and his brethren twelve.",
+        "paragraph_start": true
       },
       "24": {
         "text": "The seventeenth to Jesbacassa, to his sons and his brethren twelve."
@@ -2698,7 +2838,8 @@
     },
     "26": {
       "1": {
-        "text": "And the divisions of the porters: of the Corites Meselemia, the son of Core, of the sons of Asaph."
+        "text": "And the divisions of the porters: of the Corites Meselemia, the son of Core, of the sons of Asaph.",
+        "paragraph_start": true
       },
       "2": {
         "text": "The sons of Meselemia: Zacharias the firstborn, Jadihel the second, Zabadias the third, Jathanael the fourth,"
@@ -2737,7 +2878,8 @@
         "text": "Among these were the divisions of the porters, so that the chiefs of the wards, as well as their brethren, always ministered in the house of the Lord."
       },
       "13": {
-        "text": "And they cast lots equally, both little and great, by their families for every one of the gates."
+        "text": "And they cast lots equally, both little and great, by their families for every one of the gates.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And the lot of the east fell to Selemias. But to his son Zacharias, a very wise and learned man, the north gate fell by lot."
@@ -2759,6 +2901,7 @@
       },
       "20": {
         "text": "Now Achias was over the treasures of the house of God, and the holy vessels.",
+        "paragraph_start": true,
         "footnotes": [
           "Holy vessels.... Or vessels of the holy places, or of things holy. Vasa sanctorum."
         ]
@@ -2788,7 +2931,8 @@
         "text": "And all these things that Samuel the seer and Saul the son of Cis, and Abner the son of Ner, and Joab the son of Sarvia had sanctified: and whosoever had sanctified those things, they were under the hand of Selemith and his brethren."
       },
       "29": {
-        "text": "But Chonenias and his sons were over the Isaarites, for the business abroad over Israel to teach them and judge them."
+        "text": "But Chonenias and his sons were over the Isaarites, for the business abroad over Israel to teach them and judge them.",
+        "paragraph_start": true
       },
       "30": {
         "text": "And of the Hebronites Hasabias, and his brethren most able men, a thousand seven hundred had the charge over Israel beyond the Jordan westward, in all the works of the Lord, and for the service of the king."
@@ -2802,7 +2946,8 @@
     },
     "27": {
       "1": {
-        "text": "Now the children of Israel according to their number, the heads of families, captains of thousands and of hundreds, and officers, that served the king according to their companies, who came in and went out every month in the year, under every chief were four and twenty thousand."
+        "text": "Now the children of Israel according to their number, the heads of families, captains of thousands and of hundreds, and officers, that served the king according to their companies, who came in and went out every month in the year, under every chief were four and twenty thousand.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Over the first company the first month Jesboam, the son of Zabdiel was chief, and under him were four and twenty thousand."
@@ -2823,7 +2968,8 @@
         "text": "The fourth, for the fourth month, was Asahel the brother of Joab, and Zabadias his son after him: and in his company were four and twenty thousand."
       },
       "8": {
-        "text": "The fifth captain for the fifth month, was Samaoth a Jezerite: and his company were four and twenty thousand."
+        "text": "The fifth captain for the fifth month, was Samaoth a Jezerite: and his company were four and twenty thousand.",
+        "paragraph_start": true
       },
       "9": {
         "text": "The sixth, for the sixth month, was Hira the son of Acces a Thecuite: and in his company were four and twenty thousand."
@@ -2847,7 +2993,8 @@
         "text": "The twelfth, for the twelfth month, was Holdai a Netophathite, of the race of Gothoniel: and in his company were four and twenty thousand."
       },
       "16": {
-        "text": "Now the chiefs over the tribes of Israel were these: over the Rubenites, Eliezer the son of Zechri was ruler: over the Simeonites, Saphatias the son of Maacha:"
+        "text": "Now the chiefs over the tribes of Israel were these: over the Rubenites, Eliezer the son of Zechri was ruler: over the Simeonites, Saphatias the son of Maacha:",
+        "paragraph_start": true
       },
       "17": {
         "text": "Over the Levites, Hasabias the son of Camuel: over the Aaronites, Sadoc:"
@@ -2868,13 +3015,15 @@
         "text": "And over Dan, Ezrihel the son of Jeroham: these were the princes of the children of Israel."
       },
       "23": {
-        "text": "But David would not number them from twenty years old and under: because the Lord had said that he would multiply Israel like the stars of heaven."
+        "text": "But David would not number them from twenty years old and under: because the Lord had said that he would multiply Israel like the stars of heaven.",
+        "paragraph_start": true
       },
       "24": {
         "text": "Joab the son of Sarvia began to number, but he finished not: because upon this there fell wrath upon Israel: and therefore the number of them that were numbered, was not registered in the chronicles of king David."
       },
       "25": {
-        "text": "And over the king’s treasures was Azmoth the son of Adiel: and over those stores which were in the cities, and is the villages, and in the castles, was Jonathan the son of Ozias."
+        "text": "And over the king’s treasures was Azmoth the son of Adiel: and over those stores which were in the cities, and is the villages, and in the castles, was Jonathan the son of Ozias.",
+        "paragraph_start": true
       },
       "26": {
         "text": "And over the tillage, and the husbandmen, who tilled the ground, was Ezri the son of Chelub:"
@@ -2906,7 +3055,8 @@
     },
     "28": {
       "1": {
-        "text": "And David assembled all the chief men of Israel, the princes of the tribes, and the captains of the companies, who waited on the king: and the captains over thousands, and over hundreds, and them who had the charge over the substance and possessions of the king, and his sons with the officers of the court, and the men of power, and all the bravest of the army at Jerusalem."
+        "text": "And David assembled all the chief men of Israel, the princes of the tribes, and the captains of the companies, who waited on the king: and the captains over thousands, and over hundreds, and them who had the charge over the substance and possessions of the king, and his sons with the officers of the court, and the men of power, and all the bravest of the army at Jerusalem.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the king rising up, and standing said: Hear me, my brethren and my people: I had a thought to have built a house, in which the ark of the Lord, and the footstool of our God might rest: and I prepared all things for the building."
@@ -2930,13 +3080,15 @@
         "text": "Now then before all the assembly of Israel, in the hearing of our God, keep ye, and seek all the commandments of the Lord our God: that you may possess the good land, and may leave it to your children after you for ever."
       },
       "9": {
-        "text": "And thou my son Solomon, know the God of thy father, and serve him with a perfect heart, and a willing mind: for the Lord searcheth all hearts, and understandeth all the thoughts of minds. If thou seek him, thou shalt find him: but if thou forsake him, he will cast thee off for ever."
+        "text": "And thou my son Solomon, know the God of thy father, and serve him with a perfect heart, and a willing mind: for the Lord searcheth all hearts, and understandeth all the thoughts of minds. If thou seek him, thou shalt find him: but if thou forsake him, he will cast thee off for ever.",
+        "paragraph_start": true
       },
       "10": {
         "text": "Now therefore seeing the Lord hath chosen thee to build the house of the sanctuary, take courage, and do it."
       },
       "11": {
-        "text": "And David gave to Solomon his son a description of the porch, and of the temple, and of the treasures, and of the upper floor, and of the inner chambers, and of the house for the mercy seat,"
+        "text": "And David gave to Solomon his son a description of the porch, and of the temple, and of the treasures, and of the upper floor, and of the inner chambers, and of the house for the mercy seat,",
+        "paragraph_start": true
       },
       "12": {
         "text": "As also of all the courts, which he had in his thought, and of the chambers round about, for the treasures of the house of the Lord, and for the treasures of the consecrated things,"
@@ -2971,7 +3123,8 @@
     },
     "29": {
       "1": {
-        "text": "And king David said to all the assembly: Solomon my son, whom alone God hath chosen, is as yet young and tender: and the work is great, for a house is prepared not for man, but for God."
+        "text": "And king David said to all the assembly: Solomon my son, whom alone God hath chosen, is as yet young and tender: and the work is great, for a house is prepared not for man, but for God.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And I with all my ability have prepared the expenses for the house of my God. Gold for vessels of gold, and silver for vessels of silver, brass for things of brass, iron for things of iron, wood for things of wood: and onyx stones, and stones like alabaster, and of divers colours, and all manner of precious stones, and marble of Paros in great abundance."
@@ -2986,7 +3139,8 @@
         "text": "And gold for wheresoever there is need of gold: and silver for wheresoever there is need of silver, for the works to be made by the hands of the artificers: now if any man is willing to offer, let him fill his hand today, and offer what he pleaseth to the Lord."
       },
       "6": {
-        "text": "Then the heads of the families, and the princes of the tribes of Israel, and the captains of thousands, and of hundreds, and the overseers of the king’s possessions promised,"
+        "text": "Then the heads of the families, and the princes of the tribes of Israel, and the captains of thousands, and of hundreds, and the overseers of the king’s possessions promised,",
+        "paragraph_start": true
       },
       "7": {
         "text": "And they gave for the works of the house of the Lord, of gold, five thousand talents, and ten thousand solids: of silver ten thousand talents: and of brass eighteen thousand talents: and of iron a hundred thousand talents."
@@ -2998,7 +3152,8 @@
         "text": "And the people rejoiced, when they promised their offerings willingly: because they offered them to the Lord with all their heart: and David the king rejoiced also with a great joy."
       },
       "10": {
-        "text": "And he blessed the Lord before all the multitude, and he said: Blessed art thou, O Lord the God of Israel, our father from eternity to eternity."
+        "text": "And he blessed the Lord before all the multitude, and he said: Blessed art thou, O Lord the God of Israel, our father from eternity to eternity.",
+        "paragraph_start": true
       },
       "11": {
         "text": "Thine, O Lord, is magnificence, and power, and glory, and victory: and to thee is praise: for all that is in heaven, and in earth, is thine: thine is the kingdom, O Lord, and thou art above all princes."
@@ -3028,7 +3183,8 @@
         "text": "And give to Solomon my son a perfect heart, that he may keep thy commandments, thy testimonies, and thy ceremonies, and do all things: and build the house, for which I have provided the charges."
       },
       "20": {
-        "text": "And David commanded all the assembly: Bless ye the Lord our God. And all the assembly blessed the Lord the God of their fathers: and they bowed themselves and worshipped God, and then the king."
+        "text": "And David commanded all the assembly: Bless ye the Lord our God. And all the assembly blessed the Lord the God of their fathers: and they bowed themselves and worshipped God, and then the king.",
+        "paragraph_start": true
       },
       "21": {
         "text": "And they sacrificed victims to the Lord: and they offered holocausts the next day, a thousand bullocks, a thousand rams, a thousand lambs, with their libations, and with every thing prescribed most abundantly for all Israel."
@@ -3037,7 +3193,8 @@
         "text": "And they ate, and drank before the Lord that day with great joy. And they anointed the second time Solomon the son of David. And they anointed him to the Lord to be prince, and Sadoc to be high priest."
       },
       "23": {
-        "text": "And Solomon sat on the throne of the Lord as king instead of David his father, and he pleased all: and all Israel obeyed him."
+        "text": "And Solomon sat on the throne of the Lord as king instead of David his father, and he pleased all: and all Israel obeyed him.",
+        "paragraph_start": true
       },
       "24": {
         "text": "And all the princes, and men of power, and all the sons of king David gave their hand, and were subject to Solomon the king."
@@ -3046,7 +3203,8 @@
         "text": "And the Lord magnified Solomon over all Israel: and gave him the glory of a reign, such as no king of Israel had before him."
       },
       "26": {
-        "text": "So David the son of Isai reigned over all Israel."
+        "text": "So David the son of Isai reigned over all Israel.",
+        "paragraph_start": true
       },
       "27": {
         "text": "And the days that he reigned over Israel, were forty years: in Hebron he reigned seven years, and in Jerusalem three and thirty years."

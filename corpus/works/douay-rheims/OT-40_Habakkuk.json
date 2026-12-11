@@ -18,6 +18,7 @@
     "1": {
       "1": {
         "text": "The burden that Habacuc the prophet saw.",
+        "paragraph_start": true,
         "footnotes": [
           "Burden.... Such prophecies more especially are called burdens, as threaten grievous evils and punishments."
         ]
@@ -32,7 +33,8 @@
         "text": "Therefore the law is torn in pieces, and judgment cometh not to the end: because the wicked prevaileth against the just, therefore wrong judgment goeth forth."
       },
       "5": {
-        "text": "Behold ye among the nations, and see: wonder, and be astonished: for a work is done in your days, which no man will believe when it shall be told."
+        "text": "Behold ye among the nations, and see: wonder, and be astonished: for a work is done in your days, which no man will believe when it shall be told.",
+        "paragraph_start": true
       },
       "6": {
         "text": "For behold, I will raise up the Chaldeans, a bitter and swift nation, marching upon the breadth of the earth, to possess the dwelling places that are not their own."
@@ -70,7 +72,8 @@
         ]
       },
       "12": {
-        "text": "Wast thou not from the beginning, O Lord my God, my holy one, and we shall not die? Lord, thou hast appointed him for judgment: and made him strong for correction."
+        "text": "Wast thou not from the beginning, O Lord my God, my holy one, and we shall not die? Lord, thou hast appointed him for judgment: and made him strong for correction.",
+        "paragraph_start": true
       },
       "13": {
         "text": "Thy eyes are too pure to behold evil, and thou canst not look on iniquity. Why lookest thou upon them that do unjust things, and holdest thy peace when the wicked devoureth the man that is more just than himself?"
@@ -91,6 +94,7 @@
     "2": {
       "1": {
         "text": "I will stand upon my watch, and fix my foot upon the tower: and I will watch, to see what will be said to me, and what I may answer to him that reproveth me.",
+        "paragraph_start": true,
         "footnotes": [
           "Will stand, etc.... Waiting to see what the Lord will answer to my complaint, viz., that the Chaldeans, who are worse than the Jews, and who attribute all their success to their own strength, or to their idols, should nevertheless prevail over the people of the Lord. The Lord’s answer is, that the prophet must wait with patience and faith: that all should be set right in due time; and the enemies of God and his people punished according to their deserts."
         ]
@@ -106,6 +110,7 @@
       },
       "5": {
         "text": "And as wine deceiveth him that drinketh it: so shall the proud man be, and he shall not be honoured: who hath enlarged his desire like hell: and is himself like death, and he is never satisfied: but will gather together unto him all nations, and heap together unto him all people.",
+        "paragraph_start": true,
         "footnotes": [
           "As wine deceiveth, etc.... Viz., by affording only a short passing pleasure; followed by the evils and disgrace that are the usual consequences of drunkenness; so shall it be with the proud enemies of the people of God; whose success affordeth them only a momentary pleasure, followed by innumerable and everlasting evils."
         ]
@@ -123,7 +128,8 @@
         "text": "Because thou hast spoiled many nations, all that shall be left of the people shall spoil thee: because of men’s blood, and for the iniquity of the land, of the city, and of all that dwell therein."
       },
       "9": {
-        "text": "Woe to him that gathereth together an evil covetousness to his house, that his nest may be on high, and thinketh he may be delivered out of the hand of evil."
+        "text": "Woe to him that gathereth together an evil covetousness to his house, that his nest may be on high, and thinketh he may be delivered out of the hand of evil.",
+        "paragraph_start": true
       },
       "10": {
         "text": "Thou hast devised confusion to thy house, thou hast cut off many people, and thy soul hath sinned."
@@ -132,7 +138,8 @@
         "text": "For the stone shall cry out of the wall: and the timber that is between the joints of the building, shall answer."
       },
       "12": {
-        "text": "Woe to him that buildeth a town with blood, and prepareth a city by iniquity."
+        "text": "Woe to him that buildeth a town with blood, and prepareth a city by iniquity.",
+        "paragraph_start": true
       },
       "13": {
         "text": "Are not these things from the Lord of hosts? for the people shall labour in a great fire: and the nations in vain, and they shall faint.",
@@ -144,7 +151,8 @@
         "text": "For the earth shall be filled, that men may know the glory of the Lord, as waters covering the sea."
       },
       "15": {
-        "text": "Woe to him that giveth drink to his friend, and presenteth his gall, and maketh him drunk, that he may behold his nakedness."
+        "text": "Woe to him that giveth drink to his friend, and presenteth his gall, and maketh him drunk, that he may behold his nakedness.",
+        "paragraph_start": true
       },
       "16": {
         "text": "Thou art filled with shame instead of glory: drink thou also, and fall fast asleep: the cup of the right hand of the Lord shall compass thee, and shameful vomiting shall be on thy glory."
@@ -156,7 +164,8 @@
         ]
       },
       "18": {
-        "text": "What doth the graven thing avail, because the maker thereof hath graven it, a molten, and a false image? because the forger thereof hath trusted in a thing of his own forging, to make dumb idols."
+        "text": "What doth the graven thing avail, because the maker thereof hath graven it, a molten, and a false image? because the forger thereof hath trusted in a thing of his own forging, to make dumb idols.",
+        "paragraph_start": true
       },
       "19": {
         "text": "Woe to him that saith to wood: Awake: to the dumb stone: Arise: can it teach? Behold, it is laid over with gold, and silver, and there is no spirit in the bowels thereof."
@@ -168,6 +177,7 @@
     "3": {
       "1": {
         "text": "A PRAYER OF HABACUC THE PROPHET FOR IGNORANCES.",
+        "paragraph_start": true,
         "footnotes": [
           "For ignorances.... That is, for the sins of his people. In the Hebrew, it is Sigionoth: which some take to signify a musical instrument, or tune; with which this sublime prayer and canticle was to be sung."
         ]
@@ -180,6 +190,7 @@
       },
       "3": {
         "text": "God will come from the south, and the holy one from mount Pharan: His glory covered the heavens, and the earth is full of his praise.",
+        "paragraph_start": true,
         "footnotes": [
           "God will come from the south, etc.... God himself will come to give us his law, and to conduct us into the true land of promise: as heretofore he came from the South (in the Hebrew Theman) and from mount Pharan to give his law to his people in the desert. See Deut. 33.2."
         ],
@@ -258,7 +269,8 @@
         "text": "Thou wilt surely take up thy bow: according to the oaths which thou hast spoken to the tribes. Thou wilt divide the rivers of the earth."
       },
       "10": {
-        "text": "The mountains saw thee, and were grieved: the great body of waters passed away. The deep put forth its voice: the deep lifted up its hands."
+        "text": "The mountains saw thee, and were grieved: the great body of waters passed away. The deep put forth its voice: the deep lifted up its hands.",
+        "paragraph_start": true
       },
       "11": {
         "text": "The sun and the moon stood still in their habitation, in the light of thy arrows, they shall go in the brightness of thy glittering spear."
@@ -283,6 +295,7 @@
       },
       "16": {
         "text": "I have heard and my bowels were troubled: my lips trembled at the voice. Let rottenness enter into my bones, and swarm under me. That I may rest in the day of tribulation: that I may go up to our people that are girded.",
+        "paragraph_start": true,
         "footnotes": [
           "I have heard, etc.... Viz., the evils that are now coming upon the Israelites for their sins; and that shall come hereafter upon all impenitent sinners; and the foresight that I have of these miseries makes me willing to die, that I may be at rest, before this general tribulation comes, in which all good things shall be withdrawn from the wicked.—Ibid. That I may go up to our people, etc.... That I may join the happy company in the bosom of Abraham, that are girded, that is, prepared for their journey, by which they shall attend their Lord, when he shall ascend into heaven. To which high and happy place, my Jesus, that is, my Saviour, the great conqueror of death and hell, shall one day conduct me rejoicing and singing psalms of praise, ver. 18 and 19."
         ],
@@ -314,7 +327,8 @@
         ]
       },
       "17": {
-        "text": "For the fig tree shall not blossom: and there shall be no spring in the vines. The labour of the olive tree shall fail: and the fields shall yield no food: the flock shall be cut off from the fold, and there shall be no herd in the stalls."
+        "text": "For the fig tree shall not blossom: and there shall be no spring in the vines. The labour of the olive tree shall fail: and the fields shall yield no food: the flock shall be cut off from the fold, and there shall be no herd in the stalls.",
+        "paragraph_start": true
       },
       "18": {
         "text": "But I will rejoice in the Lord: and I will joy in God my Jesus."

@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "Paul, a prisoner of Christ Jesus, and Timothy, a brother: to Philemon, our beloved and fellow labourer;"
+        "text": "Paul, a prisoner of Christ Jesus, and Timothy, a brother: to Philemon, our beloved and fellow labourer;",
+        "paragraph_start": true
       },
       "2": {
         "text": "And to Appia, our dearest sister, and to Archippus, our fellow soldier, and to the church which is in thy house:"
@@ -26,7 +27,8 @@
         "text": "Grace to you and peace from God our Father, and from the Lord Jesus Christ."
       },
       "4": {
-        "text": "I give thanks to my God, always making a remembrance of thee in my prayers."
+        "text": "I give thanks to my God, always making a remembrance of thee in my prayers.",
+        "paragraph_start": true
       },
       "5": {
         "text": "Hearing of thy charity and faith, which thou hast in the Lord Jesus, and towards all the saints:"
@@ -38,7 +40,8 @@
         "text": "For I have had great joy and consolation in thy charity, because the bowels of the saints have been refreshed by thee, brother."
       },
       "8": {
-        "text": "Wherefore though I have much confidence in Christ Jesus, to command thee that which is to the purpose:"
+        "text": "Wherefore though I have much confidence in Christ Jesus, to command thee that which is to the purpose:",
+        "paragraph_start": true
       },
       "9": {
         "text": "For charity sake I rather beseech, whereas thou art such a one, as Paul an old man, and now a prisoner also of Jesus Christ."
@@ -53,7 +56,8 @@
         "text": "Whom I have sent back to thee. And do thou receive him as my own bowels."
       },
       "13": {
-        "text": "Whom I would have retained with me, that in thy stead he might have ministered to me in the bands of the gospel:"
+        "text": "Whom I would have retained with me, that in thy stead he might have ministered to me in the bands of the gospel:",
+        "paragraph_start": true
       },
       "14": {
         "text": "But without thy counsel I would do nothing: that thy good deed might not be as it were of necessity, but voluntary."
@@ -77,13 +81,15 @@
         "text": "Yea, brother. May I enjoy thee in the Lord. Refresh my bowels in the Lord."
       },
       "21": {
-        "text": "Trusting in thy obedience, I have written to thee: knowing that thou wilt also do more than I say."
+        "text": "Trusting in thy obedience, I have written to thee: knowing that thou wilt also do more than I say.",
+        "paragraph_start": true
       },
       "22": {
         "text": "But withal prepare me also a lodging. For I hope that through your prayers I shall be given unto you."
       },
       "23": {
-        "text": "There salute thee Epaphras, my fellow prisoner in Christ Jesus;"
+        "text": "There salute thee Epaphras, my fellow prisoner in Christ Jesus;",
+        "paragraph_start": true
       },
       "24": {
         "text": "Mark, Aristarchus, Demas, and Luke my fellow labourers."

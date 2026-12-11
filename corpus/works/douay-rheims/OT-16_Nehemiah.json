@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "The words of Nehemias the son of Helchias. And it came to pass in the month of Casleu, in the twentieth year, as I was in the castle of Susa,"
+        "text": "The words of Nehemias the son of Helchias. And it came to pass in the month of Casleu, in the twentieth year, as I was in the castle of Susa,",
+        "paragraph_start": true
       },
       "2": {
         "text": "That Hanani one of my brethren came, he and some men of Juda; and I asked them concerning the Jews, that remained and were left of the captivity, and concerning Jerusalem."
@@ -26,10 +27,12 @@
         "text": "And they said to me: They that have remained, and are left of the captivity there in the province, are in great affliction, and reproach: and the wall of Jerusalem is broken down, and the gates thereof are burnt with fire."
       },
       "4": {
-        "text": "And when I had heard these words, I sat down, and wept, and mourned for many days: and I fasted, and prayed before the face of the God of heaven."
+        "text": "And when I had heard these words, I sat down, and wept, and mourned for many days: and I fasted, and prayed before the face of the God of heaven.",
+        "paragraph_start": true
       },
       "5": {
-        "text": "And I said: I beseech thee, O Lord God of heaven, strong, great, and terrible, who keepest covenant and mercy with those that love thee, and keep thy commandments:"
+        "text": "And I said: I beseech thee, O Lord God of heaven, strong, great, and terrible, who keepest covenant and mercy with those that love thee, and keep thy commandments:",
+        "paragraph_start": true
       },
       "6": {
         "text": "Let thy ears be attentive, and thy eyes open, to hear the prayer of thy servant, which I pray before thee now, night and day, for the children of Israel thy servants: and I confess the sins of the children of Israel, by which they have sinned against thee: I and my father’s house have sinned."
@@ -52,7 +55,8 @@
     },
     "2": {
       "1": {
-        "text": "And it came to pass in the month of Nisan, in the twentieth year of Artaxerxes the king: that wine was before him, and I took up the wine, and gave it to the king: and I was as one languishing away before his face."
+        "text": "And it came to pass in the month of Nisan, in the twentieth year of Artaxerxes the king: that wine was before him, and I took up the wine, and gave it to the king: and I was as one languishing away before his face.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the king said to me: Why is thy countenance sad, seeing thou dost not appear to be sick? this is not without cause, but some evil, I know not what, is in thy heart. And I was seized with an exceeding great fear:"
@@ -76,7 +80,8 @@
         "text": "And a letter to Asaph the keeper of the king’s forest, to give me timber that I may cover the gates of the tower of the house, and the walls of the city, and the house that I shall enter into. And the king gave me according to the good hand of my God with me."
       },
       "9": {
-        "text": "And I came to the governors of the country beyond the river, and gave them the king’s letters. And the king had sent with me captains of soldiers, and horsemen."
+        "text": "And I came to the governors of the country beyond the river, and gave them the king’s letters. And the king had sent with me captains of soldiers, and horsemen.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And Sanaballat the Horonite, and Tobias the servant, the Ammonite, heard it, and it grieved them exceedingly, that a man was come, who sought the prosperity of the children of Israel."
@@ -85,7 +90,8 @@
         "text": "And I came to Jerusalem, and was there three days."
       },
       "12": {
-        "text": "And I arose in the night, I and some few men with me, and I told not any man what God had put in my heart to do in Jerusalem, and there was no beast with me, but the beast that I rode upon."
+        "text": "And I arose in the night, I and some few men with me, and I told not any man what God had put in my heart to do in Jerusalem, and there was no beast with me, but the beast that I rode upon.",
+        "paragraph_start": true
       },
       "13": {
         "text": "And I went out by night by the gate of the valley, and before the dragon fountain, and to the dung gate, and I viewed the wall of Jerusalem which was broken down, and the gates thereof which were consumed with fire."
@@ -100,7 +106,8 @@
         "text": "But the magistrates knew not whither I went, or what I did: neither had I as yet told any thing to the Jews, or to the priests, or to the nobles, or to the magistrates, or to the rest that did the work."
       },
       "17": {
-        "text": "Then I said to them: You know the affliction wherein we are, because Jerusalem is desolate, and the gates thereof are consumed with fire: come, and let us build up the walls of Jerusalem, and let us be no longer a reproach."
+        "text": "Then I said to them: You know the affliction wherein we are, because Jerusalem is desolate, and the gates thereof are consumed with fire: come, and let us build up the walls of Jerusalem, and let us be no longer a reproach.",
+        "paragraph_start": true
       },
       "18": {
         "text": "And I shewed them how the hand of my God was good with me, and the king’s words, which he had spoken to me, and I said: Let us rise up, and build. And their hands were strengthened in good."
@@ -114,7 +121,8 @@
     },
     "3": {
       "1": {
-        "text": "Then Eliasib the high priest arose, and his brethren the priests, and they built the flock gate: they sanctified it, and set up the doors thereof, even unto the tower of a hundred cubits they sanctified it unto the tower of Hananeel."
+        "text": "Then Eliasib the high priest arose, and his brethren the priests, and they built the flock gate: they sanctified it, and set up the doors thereof, even unto the tower of a hundred cubits they sanctified it unto the tower of Hananeel.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And next to him the men of Jericho built: and next to them built Zachur the son of Amri."
@@ -135,7 +143,8 @@
         "text": "And next to them built Meltias the Gabaonite, and Jadon the Meronathite, the men of Gabaon and Maspha, for the governor that was in the country beyond the river."
       },
       "8": {
-        "text": "And next to him built Eziel the son of Araia the goldsmith: and next to him built Ananias the son of the perfumer: and they left Jerusalem unto the wall of the broad street."
+        "text": "And next to him built Eziel the son of Araia the goldsmith: and next to him built Ananias the son of the perfumer: and they left Jerusalem unto the wall of the broad street.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And next to him built Raphaia the son of Hur, lord of the street of Jerusalem."
@@ -156,7 +165,8 @@
         "text": "And the gate of the dunghill Melchias the son of Rechab built, lord of the street of Bethacharam: he built it, and set up the doors thereof, and the locks, and the bars."
       },
       "15": {
-        "text": "And the gate of the fountain Sellum the son of Cholhoza built, lord of the street of Maspha: he built it, and covered it, and set up the doors thereof, and the locks, and the bare, and the walls of the pool of Siloe unto the king’s guard, and unto the steps that go down from the city of David."
+        "text": "And the gate of the fountain Sellum the son of Cholhoza built, lord of the street of Maspha: he built it, and covered it, and set up the doors thereof, and the locks, and the bare, and the walls of the pool of Siloe unto the king’s guard, and unto the steps that go down from the city of David.",
+        "paragraph_start": true
       },
       "16": {
         "text": "After him built Nehemias the son of Azboc, lord of half the street of Bethsur, as far as over against the sepulchre of David, and to the pool, that was built with great labour, and to the house of the mighty."
@@ -177,7 +187,8 @@
         "text": "After him Merimuth the son of Urias the son of Haccus, built another measure, from the door of the house of Eliasib, to the end of the house of Eliasib."
       },
       "22": {
-        "text": "And after him built the priests, the men of the plains of the Jordan."
+        "text": "And after him built the priests, the men of the plains of the Jordan.",
+        "paragraph_start": true
       },
       "23": {
         "text": "After him built Benjamin and Hasub, over against their own house: and after him built Azarias the son of Maasias the son of Ananias over against his house."
@@ -209,7 +220,8 @@
     },
     "4": {
       "1": {
-        "text": "And it came to pass, that when Sanaballat heard that we were building the wall he was angry: and being moved exceedingly he scoffed at the Jews."
+        "text": "And it came to pass, that when Sanaballat heard that we were building the wall he was angry: and being moved exceedingly he scoffed at the Jews.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And said before his brethren, and the multitude of the Samaritans: What are the silly Jews doing? Will the Gentiles let them alone? will they sacrifice and make an end in a day? are they able to raise stones out of the heaps of the rubbish, which are burnt?"
@@ -227,7 +239,8 @@
         "text": "So we built the wall, and joined it all together unto the half thereof: and the heart of the people was excited to work."
       },
       "7": {
-        "text": "And it came to pass, when Sanaballat, and Tobias, and the Arabians, and the Ammonites, and the Azotians heard that the walls of Jerusalem were made up, and the breaches began to be closed, that they were exceedingly angry."
+        "text": "And it came to pass, when Sanaballat, and Tobias, and the Arabians, and the Ammonites, and the Azotians heard that the walls of Jerusalem were made up, and the breaches began to be closed, that they were exceedingly angry.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And they all assembled themselves together, to come, and to fight against Jerusalem, and to prepare ambushes."
@@ -248,13 +261,15 @@
         "text": "I set the people in the place behind the wall round about in order, with their swords, and spears, and bows."
       },
       "14": {
-        "text": "And I looked and rose up: and I said to the chief men and the magistrates, and to the rest of the common people: be not afraid of them. Remember the Lord who is great and terrible, and fight for your brethren, your sons, and your daughters, and your wives, and your houses."
+        "text": "And I looked and rose up: and I said to the chief men and the magistrates, and to the rest of the common people: be not afraid of them. Remember the Lord who is great and terrible, and fight for your brethren, your sons, and your daughters, and your wives, and your houses.",
+        "paragraph_start": true
       },
       "15": {
         "text": "And it came to pass, when our enemies heard that the thing had been told us, that God defeated their counsel. And we returned all of us to the walls, every man to his work."
       },
       "16": {
-        "text": "And it came to pass from that day forward, that half of their young men did the work, and half were ready for to fight, with spears, and shields, and bows, and coats of mail, and the rulers were behind them in all the house of Juda."
+        "text": "And it came to pass from that day forward, that half of their young men did the work, and half were ready for to fight, with spears, and shields, and bows, and coats of mail, and the rulers were behind them in all the house of Juda.",
+        "paragraph_start": true
       },
       "17": {
         "text": "Of them that built on the wall and that carried burdens, and that laded: with one of his hands he did the work, and with the other he held a sword."
@@ -263,7 +278,8 @@
         "text": "For every one of the builders was girded with a sword about his reins. And they built, and sounded with a trumpet by me."
       },
       "19": {
-        "text": "And I said to the nobles, and to the magistrates, and to the rest of the common people: The work is great and wide, and we are separated on the wall one far from another:"
+        "text": "And I said to the nobles, and to the magistrates, and to the rest of the common people: The work is great and wide, and we are separated on the wall one far from another:",
+        "paragraph_start": true
       },
       "20": {
         "text": "In what place soever you shall hear the sound of the trumpet, run all thither unto us: our God will fight for us."
@@ -280,7 +296,8 @@
     },
     "5": {
       "1": {
-        "text": "Now there was a great cry of the people, and of their wives against their brethren the Jews."
+        "text": "Now there was a great cry of the people, and of their wives against their brethren the Jews.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And there were some that said: Our sons and our daughters are very many: Yet us take up corn for the price of them, and let us eat and live."
@@ -295,7 +312,8 @@
         "text": "And now our flesh is as the flesh of our brethren: and our children as their children. Behold we bring into bondage our sons and our daughters, and some of our daughters are bondwomen already, neither have we wherewith to redeem them, and our fields and our vineyards other men possess."
       },
       "6": {
-        "text": "And I was exceedingly angry when I heard their cry according to these words."
+        "text": "And I was exceedingly angry when I heard their cry according to these words.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And my heart thought with myself: and I rebuked the nobles and magistrates, and said to them: Do you every one exact usury of your brethren? And I gathered together a great assembly against them,"
@@ -319,7 +337,8 @@
         "text": "Moreover I shook my lap, and said: So may God shake every man that shall not accomplish this word, out of his house, and out of his labours, thus may he be shaken out, and become empty. And all the multitude said: Amen. And they praised God. And the people did according to what was said."
       },
       "14": {
-        "text": "And from the day, in which the king commanded me to be governor in the land of Juda, from the twentieth year even to the two and thirtieth year of Artaxerxes the king, for twelve years, I and my brethren did not eat the yearly allowance that was due to the governors."
+        "text": "And from the day, in which the king commanded me to be governor in the land of Juda, from the twentieth year even to the two and thirtieth year of Artaxerxes the king, for twelve years, I and my brethren did not eat the yearly allowance that was due to the governors.",
+        "paragraph_start": true
       },
       "15": {
         "text": "But the former governors that had been before me, were chargeable to the people, and took of them in bread, and wine, and in money every day forty sides: and their officers also oppressed the people. But I did not so for the fear of God."
@@ -339,7 +358,8 @@
     },
     "6": {
       "1": {
-        "text": "And it came to pass, when Sanaballat, and Tobias, and Gossem the Arabian, and the rest of our enemies, heard that I had built the wall, and that there was no breach left in it, (though at that time I had not set up the doors in the gates,)"
+        "text": "And it came to pass, when Sanaballat, and Tobias, and Gossem the Arabian, and the rest of our enemies, heard that I had built the wall, and that there was no breach left in it, (though at that time I had not set up the doors in the gates,)",
+        "paragraph_start": true
       },
       "2": {
         "text": "Sanaballat and Gossem Rent to me, saying: Come, and let us make a league together in the villages, in the plain of Ono. But they thought to do me mischief."
@@ -366,7 +386,8 @@
         "text": "For all these men thought to frighten us, thinking that our hands would cease from the work, and that we would leave off. Wherefore I strengthened my hands the more:"
       },
       "10": {
-        "text": "And I went into the house of Samaia the son of Delaia, the son of Metabeel privately. And he said: Let us consult together in the house of God in the midst of the temple: and let us shut the doors of the temple, for they will come to kill thee, and in the night they will come to slay thee."
+        "text": "And I went into the house of Samaia the son of Delaia, the son of Metabeel privately. And he said: Let us consult together in the house of God in the midst of the temple: and let us shut the doors of the temple, for they will come to kill thee, and in the night they will come to slay thee.",
+        "paragraph_start": true
       },
       "11": {
         "text": "And I said: Should such a man as I Bee? and who is there that being as I am, would go into the temple, to save his life? I will not go in."
@@ -381,13 +402,15 @@
         "text": "Remember me, O Lord, for Tobias and Sanaballat, according to their works of this kind: and Noadias the prophet, and the rest of the prophets that would have put me in fear."
       },
       "15": {
-        "text": "But the wall was finished the five and twentieth day of the month of Elul, in two and fifty days."
+        "text": "But the wall was finished the five and twentieth day of the month of Elul, in two and fifty days.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And it came to pass when all our enemies heard of it, that all nations which were round about us, were afraid, and were cast down within themselves, for they perceived that this work was the work of God."
       },
       "17": {
-        "text": "Moreover in those days many letters were sent by the principal men of the Jews to Tobias, and from Tobias there came letters to them."
+        "text": "Moreover in those days many letters were sent by the principal men of the Jews to Tobias, and from Tobias there came letters to them.",
+        "paragraph_start": true
       },
       "18": {
         "text": "For there were many in Judea sworn to him, because he was the son in law of Sechenias the son of Area, and Johanan his son had taken to wife the daughter of Mosollam the son of Barachias."
@@ -398,7 +421,8 @@
     },
     "7": {
       "1": {
-        "text": "Now after the wall was built, and I had set up the doors, and numbered the porters and singing men, and Levites:"
+        "text": "Now after the wall was built, and I had set up the doors, and numbered the porters and singing men, and Levites:",
+        "paragraph_start": true
       },
       "2": {
         "text": "I commanded Hanani my brother, and Hananias ruler of the house of Jerusalem, (for he seemed as a sincere man, and one that feared God above the rest,)"
@@ -410,7 +434,8 @@
         "text": "And the city was very wide and great, and the people few in the midst thereof, and the houses were not built."
       },
       "5": {
-        "text": "But God had put in my heart, and I assembled the princes and magistrates, and common people, to number them: and I found a book of the number of them who came up at first, and therein it was found written:"
+        "text": "But God had put in my heart, and I assembled the princes and magistrates, and common people, to number them: and I found a book of the number of them who came up at first, and therein it was found written:",
+        "paragraph_start": true
       },
       "6": {
         "text": "These are the children of the province, who came up from the captivity of them that had been carried away, whom Nabuchodonosor the king of Babylon had carried away, and who returned into Judea, every one into his own city."
@@ -431,7 +456,8 @@
         "text": "The children of Phahath Moab of the children of Josue and Joab, two thousand eight hundred eighteen."
       },
       "12": {
-        "text": "The children of Elam, one thousand two hundred fifty-four."
+        "text": "The children of Elam, one thousand two hundred fifty-four.",
+        "paragraph_start": true
       },
       "13": {
         "text": "The children of Zethua, eight hundred forty-five."
@@ -452,7 +478,8 @@
         "text": "The children of Adonicam, six hundred sixty-seven."
       },
       "19": {
-        "text": "The children of Beguai, two thousand sixty-seven."
+        "text": "The children of Beguai, two thousand sixty-seven.",
+        "paragraph_start": true
       },
       "20": {
         "text": "The children of Adin, six hundred fifty-five."
@@ -473,7 +500,8 @@
         "text": "The children of Gabaon, ninety-five."
       },
       "26": {
-        "text": "The children of Bethlehem, and Netupha, a hundred eighty-eight."
+        "text": "The children of Bethlehem, and Netupha, a hundred eighty-eight.",
+        "paragraph_start": true
       },
       "27": {
         "text": "The men of Anathoth, a hundred twenty-eight."
@@ -494,7 +522,8 @@
         "text": "The men of Bethel and Hai, a hundred twenty-three."
       },
       "33": {
-        "text": "The men of the other Nebo, fifty-two."
+        "text": "The men of the other Nebo, fifty-two.",
+        "paragraph_start": true
       },
       "34": {
         "text": "The men of the other Elam, one thousand two hundred fifty-four."
@@ -512,7 +541,8 @@
         "text": "The children of Senaa, three thousand nine hundred thirty."
       },
       "39": {
-        "text": "The priests: the children of Idaia in the house of Josue, nine hundred and seventy-three."
+        "text": "The priests: the children of Idaia in the house of Josue, nine hundred and seventy-three.",
+        "paragraph_start": true
       },
       "40": {
         "text": "The children of Emmer, one thousand fifty-two."
@@ -524,16 +554,19 @@
         "text": "The children of Arem, one thousand and seventeen. The Levites:"
       },
       "43": {
-        "text": "The children of Josue and Cedmihel, the sons"
+        "text": "The children of Josue and Cedmihel, the sons",
+        "paragraph_start": true
       },
       "44": {
         "text": "Of Oduia, seventy-four. The singing men:"
       },
       "45": {
-        "text": "The children of Asaph, a hundred forty-eight."
+        "text": "The children of Asaph, a hundred forty-eight.",
+        "paragraph_start": true
       },
       "46": {
-        "text": "The porters: the children of Sellum, the children of Ater, the children of Telmon, the children of Accub, the children of Hatita, the children of Sobai: a hundred thirty-eight."
+        "text": "The porters: the children of Sellum, the children of Ater, the children of Telmon, the children of Accub, the children of Hatita, the children of Sobai: a hundred thirty-eight.",
+        "paragraph_start": true
       },
       "47": {
         "text": "The Nathinites: the children of Soha, the children of Hasupha, the children of Tebbaoth,"
@@ -575,7 +608,8 @@
         "text": "The children of Saphatia, the children of Hatil, the children of Phochereth, who was born of Sabaim, the son of Amon."
       },
       "60": {
-        "text": "All the Nathinites, and the children of the servants of Solomon, three hundred ninety-two."
+        "text": "All the Nathinites, and the children of the servants of Solomon, three hundred ninety-two.",
+        "paragraph_start": true
       },
       "61": {
         "text": "And these are they that came up from Telmela, Thelharsa, Cherub, Addon, and Emmer: and could not shew the house of their fathers, nor their seed, whether they were of Israel."
@@ -584,7 +618,8 @@
         "text": "The children of Dalaia, the children of Tobia, the children of Necoda, six hundred forty-two."
       },
       "63": {
-        "text": "And of the priests, the children of Habia, the children of Accos, the children of Berzellai, who took a wife of the daughters of Berzellai the Galaadite, and he was called by their name."
+        "text": "And of the priests, the children of Habia, the children of Accos, the children of Berzellai, who took a wife of the daughters of Berzellai the Galaadite, and he was called by their name.",
+        "paragraph_start": true
       },
       "64": {
         "text": "These sought their writing in the record, and found it not: and they were cast out of the priesthood."
@@ -593,7 +628,8 @@
         "text": "And Athersatha said to them, that they should not eat of the holies of holies, until there stood up a priest learned and skillful."
       },
       "66": {
-        "text": "All the multitude as it were one man, forty-two thousand three hundred sixty,"
+        "text": "All the multitude as it were one man, forty-two thousand three hundred sixty,",
+        "paragraph_start": true
       },
       "67": {
         "text": "Beside their menservants and womenservants, who were seven thousand three hundred thirty-seven: and among them singing men, and singing women, two hundred forty-five."
@@ -606,6 +642,7 @@
       },
       "70": {
         "text": "And some of the heads of the families gave unto the work. Athersatha gave into the treasure a thousand drama of gold, fifty bowls, and five hundred and thirty garments for priests.",
+        "paragraph_start": true,
         "footnotes": [
           "Athersatha.... That is, Nehemias; as appears from chap. 12. Either that he was so called at the court of the king of Persia, where he was cupbearer: or that, as some think, this name signifies governor; and he was at that time governor of Judea."
         ],
@@ -636,7 +673,8 @@
     },
     "8": {
       "1": {
-        "text": "And the seventh month came: and the children of Israel were in their cities. And all the people were gathered together as one mall to the street which is before the water gate, and they spoke to Esdras the scribe, to bring the book of the law of Moses, which the Lord had commanded to Israel."
+        "text": "And the seventh month came: and the children of Israel were in their cities. And all the people were gathered together as one mall to the street which is before the water gate, and they spoke to Esdras the scribe, to bring the book of the law of Moses, which the Lord had commanded to Israel.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Then Esdras the priest brought the law before the multitude of men and women, and all those that could understand, in the first day of the seventh month."
@@ -660,7 +698,8 @@
         "text": "And they read in the book of the law of God distinctly and plainly to be understood: and they understood when it was read."
       },
       "9": {
-        "text": "And Nehemias (he is Athersatha) and Esdras the priest and scribe, and the Levites who interpreted to all the people, said: This is a holy day to the Lord our God: do not mourn, nor weep: for all the people wept, when they heard the words of the law."
+        "text": "And Nehemias (he is Athersatha) and Esdras the priest and scribe, and the Levites who interpreted to all the people, said: This is a holy day to the Lord our God: do not mourn, nor weep: for all the people wept, when they heard the words of the law.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And he said to them: Go, eat fat meats, and drink sweet wine, and send portions to them that have not prepared for themselves: because it is the holy day of the Lord, and be not sad: for the joy of the Lord is our strength."
@@ -672,7 +711,8 @@
         "text": "So all the people went to eat and drink, and to send portions, and to make great mirth: because they understood the words that he had taught them."
       },
       "13": {
-        "text": "And on the second day the chiefs of the families of all the people, the priests, and the Levites were gathered together to Esdras the scribe, that he should interpret to them the words of the law."
+        "text": "And on the second day the chiefs of the families of all the people, the priests, and the Levites were gathered together to Esdras the scribe, that he should interpret to them the words of the law.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And they found written in the law, that the Lord had commanded by the hand of Moses, that the children of Israel should dwell in tabernacles, on the feast, in the seventh month:"
@@ -681,7 +721,8 @@
         "text": "And that they should proclaim and publish the word in all their cities, and in Jerusalem, saying: Go forth to the mount, and fetch branches of olive, and branches of beautiful wood, branches of myrtle, and branches of palm, and branches of thick trees, to make tabernacles, as it is written."
       },
       "16": {
-        "text": "And the people went forth, and brought. And they made themselves tabernacles every man on the top of his house, and in their courts, and in the courts of the house of God, and in the street of the water gate, and in the street of the gate of Ephraim."
+        "text": "And the people went forth, and brought. And they made themselves tabernacles every man on the top of his house, and in their courts, and in the courts of the house of God, and in the street of the water gate, and in the street of the gate of Ephraim.",
+        "paragraph_start": true
       },
       "17": {
         "text": "And all the assembly of them that were returned from the captivity, made tabernacles, and dwelt in tabernacles: for since the days of Josue the son of Nun the children of Israel had not done so, until that day: and there was exceeding great joy."
@@ -692,7 +733,8 @@
     },
     "9": {
       "1": {
-        "text": "And in the four and twentieth day of the month the children of Israel came together with fasting and with sackcloth, and earth upon them."
+        "text": "And in the four and twentieth day of the month the children of Israel came together with fasting and with sackcloth, and earth upon them.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the seed of the children of Israel separated themselves from every stranger: and they stood, and confessed their sins, and the iniquities of their fathers."
@@ -701,7 +743,8 @@
         "text": "And they rose up to stand: and they read in the book of the law of the Lord their God, four times in the day, and four times they confessed, and adored the Lord their God."
       },
       "4": {
-        "text": "And there stood up upon the seep of the Levites, Josue, and Bani, and Cedmihel, Sabania, Bonni, Sarebias, Bani, and Chanani: and they cried with a loud voice to the Lord their God."
+        "text": "And there stood up upon the seep of the Levites, Josue, and Bani, and Cedmihel, Sabania, Bonni, Sarebias, Bani, and Chanani: and they cried with a loud voice to the Lord their God.",
+        "paragraph_start": true
       },
       "5": {
         "text": "And the Levites Josue and Cedmihel, Bonni, Hasebnia, Serebia, Oduia, Sebnia, and Phathahia, said: Arise, bless the Lord your God from eternity to eternity: and blessed be the high name of thy glory with all blessing and praise."
@@ -725,7 +768,8 @@
         "text": "And thou shewedst signs and wonders upon Pharao, and upon all his servants, and upon the people of his land: for thou knewest that they dealt proudly against them: and thou madest thyself a name, as it is at this day."
       },
       "11": {
-        "text": "And thou didst divide the sea before them, and they passed through the midst of the sea on dry land: but their persecutors thou threwest into the depth, as a stone into mighty waters."
+        "text": "And thou didst divide the sea before them, and they passed through the midst of the sea on dry land: but their persecutors thou threwest into the depth, as a stone into mighty waters.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And in a pillar of a cloud thou wast their leader by day, and in a pillar of Are by night, that they might see the way by which they went."
@@ -749,7 +793,8 @@
         ]
       },
       "18": {
-        "text": "Yea when they had made also to themselves a molten calf, and had said: This is thy God, that brought thee out of Egypt: and hail committed great blasphemies:"
+        "text": "Yea when they had made also to themselves a molten calf, and had said: This is thy God, that brought thee out of Egypt: and hail committed great blasphemies:",
+        "paragraph_start": true
       },
       "19": {
         "text": "Yet thou, in thy many mercies, didst not leave them in the desert: the pillar of the cloud departed not from them by day to lead them in the way, and the pillar of fire by night to shew them the way by which they should go."
@@ -770,7 +815,8 @@
         "text": "And the children came and possessed the land, and thou didst humble before them the inhabitants of the land, the Chanaanites, and gavest them into their hands, with their kings, and the people of the land, that they might do with them as it pleased them."
       },
       "25": {
-        "text": "And they took strong cities and a fat land, and possessed houses full of all goods: cisterns made by others, vineyards, and oliveyards, and fruit trees in abundance: and they ate, and were filled, and became fat, and abounded with delight in thy great goodness."
+        "text": "And they took strong cities and a fat land, and possessed houses full of all goods: cisterns made by others, vineyards, and oliveyards, and fruit trees in abundance: and they ate, and were filled, and became fat, and abounded with delight in thy great goodness.",
+        "paragraph_start": true
       },
       "26": {
         "text": "But they provoked thee to wrath, and departed from thee, and threw thy law behind their backs: and they killed thy prophets, who admonished them earnestly to return to thee: and they were guilty of great blasphemies."
@@ -791,7 +837,8 @@
         "text": "Yet in thy very many mercies thou didst not utterly consume them, nor forsake them: because thou art a merciful and gracious God."
       },
       "32": {
-        "text": "Now therefore our God, great, strong and terrible, who keepest covenant and mercy, turn not away from thy face all the labour which hath come upon us, upon our kings, and our princes, and our priests, and our prophets, and our fathers, and all the people from the days of the king of Assur, until this day."
+        "text": "Now therefore our God, great, strong and terrible, who keepest covenant and mercy, turn not away from thy face all the labour which hath come upon us, upon our kings, and our princes, and our priests, and our prophets, and our fathers, and all the people from the days of the king of Assur, until this day.",
+        "paragraph_start": true
       },
       "33": {
         "text": "And thou art just in all things that have come upon us: because thou hast done truth, but we have done wickedly."
@@ -814,7 +861,8 @@
     },
     "10": {
       "1": {
-        "text": "And the subscribers were Nehemias, Athersatha the son of Hachelai, and Sedecias,"
+        "text": "And the subscribers were Nehemias, Athersatha the son of Hachelai, and Sedecias,",
+        "paragraph_start": true
       },
       "2": {
         "text": "Saraias, Azarias, Jeremias,"
@@ -838,7 +886,8 @@
         "text": "Maazia, Belgia, Semeia: these were priests."
       },
       "9": {
-        "text": "And the Levites, Josue the son of Azanias, Bennui of the sons of Henadad. Cedmihel,"
+        "text": "And the Levites, Josue the son of Azanias, Bennui of the sons of Henadad. Cedmihel,",
+        "paragraph_start": true
       },
       "10": {
         "text": "And their brethren, Sebenia, Oduia, Celita, Phalaia, Hanan,"
@@ -853,7 +902,8 @@
         "text": "Odaia, Bani, Baninu."
       },
       "14": {
-        "text": "The heads of the people, Pharos, Phahath Moab, Elam, Zethu, Bani,"
+        "text": "The heads of the people, Pharos, Phahath Moab, Elam, Zethu, Bani,",
+        "paragraph_start": true
       },
       "15": {
         "text": "Bonni, Azgad, Bebai,"
@@ -895,7 +945,8 @@
         "text": "Melluch, Haran, Baana:"
       },
       "28": {
-        "text": "And the rest of the people, priests, Levites, porters, and singing men, Nathinites, and all that had separated themselves from the people of the lands to the law of God, their wives, their sons, and their daughters."
+        "text": "And the rest of the people, priests, Levites, porters, and singing men, Nathinites, and all that had separated themselves from the people of the lands to the law of God, their wives, their sons, and their daughters.",
+        "paragraph_start": true
       },
       "29": {
         "text": "All that could understand promising for their brethren, with their chief men, and they came to promise, and swear that they would walk in the law of God, which he gave in the hand of Moses the servant of God, that they would do and keep all the commandments of the Lord our God, and his judgments and his ceremonies."
@@ -907,7 +958,8 @@
         "text": "And if the people of the land bring in things to sell, or any things for use, to sell them on the sabbath day, that we would not buy them of them on the sabbath, or on the holy day. And that we would leave the seventh year, and the exaction of every hand."
       },
       "32": {
-        "text": "And we made ordinances for ourselves, to give the third part of a side every year for the work of the house of our God,"
+        "text": "And we made ordinances for ourselves, to give the third part of a side every year for the work of the house of our God,",
+        "paragraph_start": true
       },
       "33": {
         "text": "For the leaves of proposition, and for the continual sacrifice, and for a continual holocaust on the sabbaths, on the new moons, on the set feasts, and for the holy things, and for the sin offering: that atonement might be made for Israel, and for every use of the house of our God."
@@ -933,13 +985,15 @@
     },
     "11": {
       "1": {
-        "text": "And the princes of the people dwelt at Jerusalem: but the rest of the people cast lots, to take one part in ten to dwell in Jerusalem the holy city, and nine parts in the other cities."
+        "text": "And the princes of the people dwelt at Jerusalem: but the rest of the people cast lots, to take one part in ten to dwell in Jerusalem the holy city, and nine parts in the other cities.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the people blessed all the men that willingly offered themselves to dwell in Jerusalem."
       },
       "3": {
-        "text": "These therefore are the chief men of the province, who dwelt in Jerusalem, and in the cities of Juda. And every one dwelt in his possession, in their cities: Israel, the priests, the Levites, the Nathinites, and the children of the servants of Solomon."
+        "text": "These therefore are the chief men of the province, who dwelt in Jerusalem, and in the cities of Juda. And every one dwelt in his possession, in their cities: Israel, the priests, the Levites, the Nathinites, and the children of the servants of Solomon.",
+        "paragraph_start": true
       },
       "4": {
         "text": "And in Jerusalem there dwelt some of the children of Juda, and some of the children of Benjamin: of the children of Juda, Athaias the son of Aziam, the son of Zacharias, the son of Amarias, the son of Saphatias, the son of Malaleel: of the sons of Phares,"
@@ -960,7 +1014,8 @@
         "text": "And Joel the son of Zechri their ruler, and Judas the son of Senua was second over the city."
       },
       "10": {
-        "text": "And of the priests Idaia the son of Joarib, Jachin,"
+        "text": "And of the priests Idaia the son of Joarib, Jachin,",
+        "paragraph_start": true
       },
       "11": {
         "text": "Saraia the son of Helcias, the son of Mosollam, the son of Sadoc, the son of Meraioth, the son of Achitob the prince of the house of God,"
@@ -990,7 +1045,8 @@
         "text": "And the porters, Accub, Telmon, and their brethren, who kept the doors: a hundred seventy-two."
       },
       "20": {
-        "text": "And the rest of Israel, the priests and the Levites were in all the cities of Juda, every man in his possession."
+        "text": "And the rest of Israel, the priests and the Levites were in all the cities of Juda, every man in his possession.",
+        "paragraph_start": true
       },
       "21": {
         "text": "And the Nathinites, that dwelt in Ophel, and Siaha, and Gaspha of the Nathinites."
@@ -1008,7 +1064,8 @@
         "text": "And in the houses through all their countries. Of the children of Juda so dwelt at Cariath-Arbe, and in the villages thereof: and at Dibon, and in the villages thereof: and at Cabseel, and in the villages thereof."
       },
       "26": {
-        "text": "And at Jesue, and at Molada, and Bethphaleth,"
+        "text": "And at Jesue, and at Molada, and Bethphaleth,",
+        "paragraph_start": true
       },
       "27": {
         "text": "And at Hasersual, and at Bersabee, and in the villages thereof,"
@@ -1043,7 +1100,8 @@
     },
     "12": {
       "1": {
-        "text": "Now these are the priests and the Levites, that went up with Zorobabel the son of Salathiel, and Josue: Saraia, Jeremias, Esdras,"
+        "text": "Now these are the priests and the Levites, that went up with Zorobabel the son of Salathiel, and Josue: Saraia, Jeremias, Esdras,",
+        "paragraph_start": true
       },
       "2": {
         "text": "Amaria, Melluch, Hattus,"
@@ -1070,7 +1128,8 @@
         "text": "And Becbecia, and Hanni, and their brethren every one in his office."
       },
       "10": {
-        "text": "And Josue beget Joacim, and Joacim beget Eliasib, and Eliasib beget Joiada,"
+        "text": "And Josue beget Joacim, and Joacim beget Eliasib, and Eliasib beget Joiada,",
+        "paragraph_start": true
       },
       "11": {
         "text": "And Joiada beget Jonathan, and Jonathan beget Jeddoa."
@@ -1106,7 +1165,8 @@
         "text": "Of Helcias, Hasebia: of Idaia, Nathanael."
       },
       "22": {
-        "text": "The Levites the chiefs of the families in the days of Eliasib, and Joiada, and Johanan, and Jeddoa, were recorded, and the priests in the reign of Darius the Persian."
+        "text": "The Levites the chiefs of the families in the days of Eliasib, and Joiada, and Johanan, and Jeddoa, were recorded, and the priests in the reign of Darius the Persian.",
+        "paragraph_start": true
       },
       "23": {
         "text": "The sons of Levi, heads of the families were written in the book of Chronicles, even unto the days of Jonathan the son of Eliasib."
@@ -1121,7 +1181,8 @@
         "text": "These were in the days of Joacim the son of Josue, the son of Josedec, and in the days of Nehemias the governor, and of Esdras the priest and scribe."
       },
       "27": {
-        "text": "And at the dedication of the wall of Jerusalem they sought the Levites out of all their places, to bring them to Jerusalem, and to keep the dedication, and to rejoice with thanksgiving, and with singing, and with cymbals, and psalteries and harps."
+        "text": "And at the dedication of the wall of Jerusalem they sought the Levites out of all their places, to bring them to Jerusalem, and to keep the dedication, and to rejoice with thanksgiving, and with singing, and with cymbals, and psalteries and harps.",
+        "paragraph_start": true
       },
       "28": {
         "text": "And the sons of the singing men were gathered together out of the plain country about Jerusalem, and out of the villages of Nethuphati,"
@@ -1142,7 +1203,8 @@
         "text": "And Azarias, Esdras, and Mosollam, Judas, and Benjamin, and Semeia, and Jeremias."
       },
       "34": {
-        "text": "And of the sons of the priests with trumpets, Zacharias the son of Jonathan. the son of Semeia, the son of Mathania; the son of Michaia, the son of Zechur, the son of Asaph,"
+        "text": "And of the sons of the priests with trumpets, Zacharias the son of Jonathan. the son of Semeia, the son of Mathania; the son of Michaia, the son of Zechur, the son of Asaph,",
+        "paragraph_start": true
       },
       "35": {
         "text": "And his brethren Semeia, and Azareel Malalai, Galalai, Maai, Nathanael, and Judas, and Hanani, with the musical instruments of David the man of God: and Esdras the scribe before them at the fountain gate."
@@ -1172,7 +1234,8 @@
         "text": "They appointed also in that day men over the storehouses of the treasure, for the libations, and for the firstfruits, and for the tithes, that the rulers of the city might bring them in by them in honour of thanksgiving, for the priests and Levites: for Juda was joyful in the priests and Levites that assisted."
       },
       "44": {
-        "text": "And they kept the watch of their God, and the observance of expiation, and the singing men, and the porters, according to the commandment of David, and of Solomon his son."
+        "text": "And they kept the watch of their God, and the observance of expiation, and the singing men, and the porters, according to the commandment of David, and of Solomon his son.",
+        "paragraph_start": true
       },
       "45": {
         "text": "For in the days of David and Asaph from the beginning there were chief singers appointed, to praise with canticles, and give thanks to God."
@@ -1186,7 +1249,8 @@
     },
     "13": {
       "1": {
-        "text": "And on that day they read in the book of Moses in the hearing of the people: and therein was found written, that the Ammonites and the Moabites should not come in to the church of God for ever:"
+        "text": "And on that day they read in the book of Moses in the hearing of the people: and therein was found written, that the Ammonites and the Moabites should not come in to the church of God for ever:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Because they met not the children of Israel with bread and water: and they hired against them Balaam, to curse them, and our God turned the curse into blessing."
@@ -1196,6 +1260,7 @@
       },
       "4": {
         "text": "And over this thing was Eliasib the priest, who was set over the treasury of the house of our God, and was near akin to Tobias.",
+        "paragraph_start": true,
         "footnotes": [
           "Over this thing, etc.... Or, he was faulty in this thing, or in this kind."
         ]
@@ -1216,7 +1281,8 @@
         "text": "And I commanded and they cleansed the storehouses: and I brought thither again the vessels of the house of God, the sacrifice, and the frankincense."
       },
       "10": {
-        "text": "And I perceived that the portions of the Levites had not been given them: and that the Levites, and the singing men, and they that ministered were fled away every man to his own country:"
+        "text": "And I perceived that the portions of the Levites had not been given them: and that the Levites, and the singing men, and they that ministered were fled away every man to his own country:",
+        "paragraph_start": true
       },
       "11": {
         "text": "And I pleaded the matter against the magistrates, and said: Why have we forsaken the house of God? And I gathered them together, and I made them to stand in their places."
@@ -1231,7 +1297,8 @@
         "text": "Remember me, O my God, for this thing, and wipe not out my kindnesses, which I have done relating to the house of my God and his ceremonies."
       },
       "15": {
-        "text": "In those days I saw in Juda some treading the presses on the sabbath, and carrying sheaves, and lading asses with wine, and grapes, and figs, and all manner of burthens, and bringing them into Jerusalem on the sabbath day. And I charged them that they should sell on a day on which it was lawful to sell."
+        "text": "In those days I saw in Juda some treading the presses on the sabbath, and carrying sheaves, and lading asses with wine, and grapes, and figs, and all manner of burthens, and bringing them into Jerusalem on the sabbath day. And I charged them that they should sell on a day on which it was lawful to sell.",
+        "paragraph_start": true
       },
       "16": {
         "text": "Some Tyrians also dwelt there, who brought fish, and all manner of wares: and they sold them on the sabbaths to the children of Juda in Jerusalem."
@@ -1255,7 +1322,8 @@
         "text": "I spoke also to the Levites that they should be purified, and should come to keep the gates, and to sanctify the sabbath day: for this also remember me, O my God, and spare me according to the multitude of thy tender mercies."
       },
       "23": {
-        "text": "In those days also I saw Jews that married wives, women of Azotus, and of Ammon, and of Moab."
+        "text": "In those days also I saw Jews that married wives, women of Azotus, and of Ammon, and of Moab.",
+        "paragraph_start": true
       },
       "24": {
         "text": "And their children spoke half in the speech of Azotus, and could not speak the Jews’ language, but they spoke according to the language of this and that people."

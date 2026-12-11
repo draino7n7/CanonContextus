@@ -698,6 +698,41 @@ class TestBuildIndexUnit(unittest.TestCase):
             build_index(repo_root=root, output_dir=root / "out")
         self.assertIn("Copyright guardrail violation", str(ctx.exception))
 
+    def test_forwards_optional_douay_rheims_flow_flags_into_chunks(self) -> None:
+        root = self._make_temp_repo()
+        ps_path = root / "corpus" / "works" / "douay-rheims" / "OT-21_Psalms.json"
+        ps_payload = json.loads(ps_path.read_text(encoding="utf-8"))
+        ps_payload["chapters"]["22"]["1"]["poetry"] = True
+        ps_payload["chapters"]["22"]["1"]["stanza_start"] = True
+        ps_payload["chapters"]["22"]["2"] = {
+            "text": "He hath set me in a place of pasture.",
+            "poetry": True,
+        }
+        _write_json(ps_path, ps_payload)
+
+        john_path = root / "corpus" / "works" / "douay-rheims" / "NT-04_John.json"
+        john_payload = json.loads(john_path.read_text(encoding="utf-8"))
+        john_payload["chapters"]["6"]["54"]["paragraph_start"] = True
+        _write_json(john_path, john_payload)
+
+        out = root / "out"
+        build_index(repo_root=root, output_dir=out)
+
+        ps22_chunk = json.loads(
+            (out / "chunks" / "douay-rheims" / "Ps.22.json").read_text(encoding="utf-8")
+        )
+        self.assertIs(ps22_chunk["nodes"][0]["poetry"], True)
+        self.assertIs(ps22_chunk["nodes"][0]["stanza_start"], True)
+        self.assertNotIn("paragraph_start", ps22_chunk["nodes"][0])
+        self.assertIs(ps22_chunk["nodes"][1]["poetry"], True)
+        self.assertNotIn("stanza_start", ps22_chunk["nodes"][1])
+
+        j6_chunk = json.loads(
+            (out / "chunks" / "douay-rheims" / "John.6.json").read_text(encoding="utf-8")
+        )
+        self.assertIs(j6_chunk["nodes"][0]["paragraph_start"], True)
+        self.assertNotIn("poetry", j6_chunk["nodes"][0])
+
 
 class TestBuildIndexWave1Integration(unittest.TestCase):
     """Full Wave 1 corpus compilation & verification test suite."""
@@ -872,6 +907,43 @@ class TestBuildIndexWave1Integration(unittest.TestCase):
             self.assertNotIn(b"\r\n", raw)
             c_obj = json.loads(raw.decode("utf-8"))
             self.assertTrue((self._out_dir / c_obj["links_path"]).exists())
+
+    def test_wave1_douay_rheims_chunks_preserve_flow_metadata(self) -> None:
+        dr_chunks = self._out_dir / "chunks" / "douay-rheims"
+
+        ps22 = json.loads((dr_chunks / "Ps.22.json").read_text(encoding="utf-8"))
+        self.assertTrue(all(n.get("poetry") is True for n in ps22["nodes"]))
+        self.assertIs(ps22["nodes"][0].get("stanza_start"), True)
+        self.assertNotIn("stanza_start", ps22["nodes"][1])
+        self.assertNotIn("paragraph_start", ps22["nodes"][0])
+
+        ps118 = json.loads((dr_chunks / "Ps.118.json").read_text(encoding="utf-8"))
+        self.assertEqual(
+            [n["verse_number"] for n in ps118["nodes"] if n.get("stanza_start") is True],
+            [1 + 8 * i for i in range(22)],
+        )
+
+        job42 = json.loads((dr_chunks / "Job.42.json").read_text(encoding="utf-8"))
+        for idx in range(6):
+            self.assertIs(job42["nodes"][idx].get("poetry"), True)
+            self.assertNotIn("paragraph_start", job42["nodes"][idx])
+        self.assertIs(job42["nodes"][0].get("stanza_start"), True)
+        self.assertIs(job42["nodes"][6].get("paragraph_start"), True)
+        for idx in range(6, len(job42["nodes"])):
+            self.assertNotIn("poetry", job42["nodes"][idx])
+
+        sir_p = json.loads((dr_chunks / "Sir.P.json").read_text(encoding="utf-8"))
+        self.assertIs(sir_p["nodes"][0].get("paragraph_start"), True)
+        self.assertNotIn("poetry", sir_p["nodes"][0])
+
+        for cid in ("Gen.1", "John.6", "Tob.1", "1Macc.1"):
+            chunk = json.loads((dr_chunks / f"{cid}.json").read_text(encoding="utf-8"))
+            self.assertIs(chunk["nodes"][0].get("paragraph_start"), True)
+            self.assertGreaterEqual(
+                sum(1 for n in chunk["nodes"] if n.get("paragraph_start") is True),
+                3,
+                f"Expected multiple paragraphs in compiled chunk {cid}",
+            )
 
 
 if __name__ == "__main__":

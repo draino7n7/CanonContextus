@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "Paul, a servant of God, and an apostle of Jesus Christ, according to the faith of the elect of God and the acknowledging of the truth, which is according to godliness:"
+        "text": "Paul, a servant of God, and an apostle of Jesus Christ, according to the faith of the elect of God and the acknowledging of the truth, which is according to godliness:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Unto the hope of life everlasting, which God, who lieth not, hath promised before the times of the world:"
@@ -29,7 +30,8 @@
         "text": "To Titus my beloved son, according to the common faith, grace and peace from God the Father, and from Christ Jesus our Saviour."
       },
       "5": {
-        "text": "For this cause I left thee in Crete, that thou shouldest set in order the things that are wanting, and shouldest ordain priests in every city, as I also appointed thee:"
+        "text": "For this cause I left thee in Crete, that thou shouldest set in order the things that are wanting, and shouldest ordain priests in every city, as I also appointed thee:",
+        "paragraph_start": true
       },
       "6": {
         "text": "If any be without crime, the husband of one wife, having faithful children, not accused of riot, or unruly."
@@ -67,7 +69,8 @@
     },
     "2": {
       "1": {
-        "text": "But speak thou the things that become sound doctrine:"
+        "text": "But speak thou the things that become sound doctrine:",
+        "paragraph_start": true
       },
       "2": {
         "text": "That the aged men be sober, chaste, prudent, sound in faith, in love, in patience."
@@ -85,7 +88,8 @@
         "text": "Young men, in like manner, exhort that they be sober."
       },
       "7": {
-        "text": "In all things shew thyself an example of good works, in doctrine, in integrity, in gravity,"
+        "text": "In all things shew thyself an example of good works, in doctrine, in integrity, in gravity,",
+        "paragraph_start": true
       },
       "8": {
         "text": "The sound word that can not be blamed: that he, who is on the contrary part, may be afraid, having no evil to say of us."
@@ -114,7 +118,8 @@
     },
     "3": {
       "1": {
-        "text": "Admonish them to be subject to princes and powers, to obey at a word, to be ready to every good work."
+        "text": "Admonish them to be subject to princes and powers, to obey at a word, to be ready to every good work.",
+        "paragraph_start": true
       },
       "2": {
         "text": "To speak evil of no man, not to be litigious, but gentle: shewing all mildness towards all men."
@@ -150,7 +155,8 @@
         ]
       },
       "12": {
-        "text": "When I shall send to thee Artemas or Tychicus, make haste to come unto me to Nicopolis. For there I have determined to winter."
+        "text": "When I shall send to thee Artemas or Tychicus, make haste to come unto me to Nicopolis. For there I have determined to winter.",
+        "paragraph_start": true
       },
       "13": {
         "text": "Send forward Zenas, the lawyer, and Apollo, with care, that nothing be wanting to them."

@@ -17,10 +17,12 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "The word of the Lord, that came to Osee the son of Beeri, in the days of Ozias, Joathan, Achaz, and Ezechias kings of Juda, and in the days of Jeroboam the son of Joas king of Israel."
+        "text": "The word of the Lord, that came to Osee the son of Beeri, in the days of Ozias, Joathan, Achaz, and Ezechias kings of Juda, and in the days of Jeroboam the son of Joas king of Israel.",
+        "paragraph_start": true
       },
       "2": {
         "text": "The beginning of the Lord’s speaking by Osse: and the Lord said to Osee: Go, take thee a wife of fornications, and have of her children of fornications: for the land by fornication shall depart from the Lord.",
+        "paragraph_start": true,
         "footnotes": [
           "A wife of fornications.... That is, a wife that has been given to fornication. This was to represent the Lord’s proceedings with his people Israel, who, by spiritual fornication, were continually offending him.—Ibid. Children of fornications.... So called from the character of their mother, if not also from their own wicked dispositions."
         ]
@@ -36,6 +38,7 @@
       },
       "6": {
         "text": "And she conceived again, and bore a daughter, and he said to him: Call her name, Without mercy: for I will not add any more to have mercy on the house of Israel, but I will utterly forget them.",
+        "paragraph_start": true,
         "footnotes": [
           "Without mercy.... Lo-Ruhamah."
         ]
@@ -44,7 +47,8 @@
         "text": "And I will have mercy on the house of Juda, and I will save them by the Lord their God: and I will not save them by bow, nor by sword, nor by battle, nor by horses, nor by horsemen."
       },
       "8": {
-        "text": "And she weaned her that was called Without mercy. And she conceived, and bore a son."
+        "text": "And she weaned her that was called Without mercy. And she conceived, and bore a son.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And he said: Call his name, Not my people: for you are not my people, and I will not be yours.",
@@ -54,6 +58,7 @@
       },
       "10": {
         "text": "And the number of the children of Israel shall be as the sand of the sea, that is without measure, and shall not be numbered. And it shall be in the place where it shall be said to them: You are not my people: it shall be said to them: Ye are the sons of the living God.",
+        "paragraph_start": true,
         "footnotes": [
           "The number, etc.... Viz., of the true Israelites, the children of the church of Christ."
         ]
@@ -68,6 +73,7 @@
     "2": {
       "1": {
         "text": "Say ye to your brethren: You are my people, and to your sister: Thou hast obtained mercy.",
+        "paragraph_start": true,
         "footnotes": [
           "Say to your brethren, etc.... or, Call your brethren, My people: and your sister, Her that hath obtained mercy. This is connected with the latter end of the foregoing chapter, and relates to the converts of Israel."
         ]
@@ -88,7 +94,8 @@
         "text": "For their mother hath committed fornication, she that conceived them is covered with shame: for she said: I will go after my lovers, that give me my bread, and my water, my wool, and my flax, my oil, and my drink."
       },
       "6": {
-        "text": "Wherefore behold I will hedge up thy way with thorns, and I will stop it up with a wall, and she shall not find her paths."
+        "text": "Wherefore behold I will hedge up thy way with thorns, and I will stop it up with a wall, and she shall not find her paths.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And she shall follow after her lovers, and shall not overtake them: and she shall seek them, and shall not find, and she shall say: I will go, and return to my first husband, because it was better with me then, than now."
@@ -113,6 +120,7 @@
       },
       "14": {
         "text": "Therefore, behold I will allure her, and will lead her into the wilderness: and I will speak to her heart.",
+        "paragraph_start": true,
         "footnotes": [
           "I will allure her, etc.... After all her disloyalties, I will still allure her by my grace etc., and send her vinedressers, viz., the apostles: originally her own children, who shall open to her the gates of hope; as heretofore at her coming into the land of promise, she had all good success after she had satisfied the divine justice by the execution of Achan in the valley of Achor. Jos. 7."
         ],
@@ -179,7 +187,8 @@
     },
     "3": {
       "1": {
-        "text": "And the Lord said to me: Go yet again, and love a woman beloved of her friend, and an adulteress: as the Lord loveth the children of Israel, and they look to strange gods, and love the husks of the grapes."
+        "text": "And the Lord said to me: Go yet again, and love a woman beloved of her friend, and an adulteress: as the Lord loveth the children of Israel, and they look to strange gods, and love the husks of the grapes.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And I bought her to me for fifteen pieces of silver, and for a core of barley, and for half a core of barley."
@@ -202,7 +211,8 @@
     },
     "4": {
       "1": {
-        "text": "Hear the word of the Lord, ye children of Israel, for the Lord shall enter into judgment with the inhabitants of the land: for there is no truth, and there is no mercy, and there is no knowledge of God in the land."
+        "text": "Hear the word of the Lord, ye children of Israel, for the Lord shall enter into judgment with the inhabitants of the land: for there is no truth, and there is no mercy, and there is no knowledge of God in the land.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Cursing, and lying, and killing, and theft, and adultery have overflowed, and blood hath touched blood."
@@ -220,7 +230,8 @@
         "text": "And thou shalt fall today, and the prophet also shall fall with thee: in the night I have made thy mother to be silent."
       },
       "6": {
-        "text": "My people have been silent, because they had no knowledge: because thou hast rejected knowledge, I will reject thee, that thou shalt not do the office of priesthood to me: and thou hast forgotten the law of thy God, I also will forget thy children."
+        "text": "My people have been silent, because they had no knowledge: because thou hast rejected knowledge, I will reject thee, that thou shalt not do the office of priesthood to me: and thou hast forgotten the law of thy God, I also will forget thy children.",
+        "paragraph_start": true
       },
       "7": {
         "text": "According to the multitude of them so have they sinned against me: I will change their glory into shame."
@@ -238,7 +249,8 @@
         "text": "Fornication, and wine, and drunkenness take away the understanding."
       },
       "12": {
-        "text": "My people have consulted their stocks, and their staff hath declared unto them: for the spirit of fornication hath deceived them, and they have committed fornication against their God."
+        "text": "My people have consulted their stocks, and their staff hath declared unto them: for the spirit of fornication hath deceived them, and they have committed fornication against their God.",
+        "paragraph_start": true
       },
       "13": {
         "text": "They offered sacrifice upon the tops of the mountains, and burnt incense upon the hills: under the oak, and the poplar, and the turpentine tree, because the shadow thereof was good: therefore shall your daughters commit fornication, and your spouses shall be adulteresses."
@@ -248,6 +260,7 @@
       },
       "15": {
         "text": "If thou play the harlot, O Israel, at least let not Juda offend: and go ye not into Galgal, and come not up into Bethaven, and do not swear: The Lord liveth.",
+        "paragraph_start": true,
         "footnotes": [
           "Galgal and Bethaven.... Places where idols were worshipped. Bethel, which signifies the house of God, is called by the prophet, Bethaven, that is, the house of vanity, from Jeroboam’s golden calf that was worshipped there."
         ]
@@ -268,6 +281,7 @@
     "5": {
       "1": {
         "text": "Hear ye this, O priests, and hearken, O ye house of Israel, and give ear, O house of the king: for there is a judgment against you, because you have been a snare to them whom you should have watched over, and a net spread upon Thabor.",
+        "paragraph_start": true,
         "footnotes": [
           "O priests.... What is said of priests in this prophecy is chiefly understood of the priests of the kingdom of Israel; who were not true priests of the race of Aaron; but served the calves at Bethel and Dan."
         ]
@@ -294,7 +308,8 @@
         ]
       },
       "8": {
-        "text": "Blow ye the cornet in Gabaa, the trumpet in Rama: howl ye in Bethaven, behind thy back, O Benjamin."
+        "text": "Blow ye the cornet in Gabaa, the trumpet in Rama: howl ye in Bethaven, behind thy back, O Benjamin.",
+        "paragraph_start": true
       },
       "9": {
         "text": "Ephraim shall be in desolation in the day of rebuke: among the tribes of Israel I have shewn that which shall surely be."
@@ -318,12 +333,14 @@
         "text": "For I will be like a lioness to Ephraim, and like a lion’s whelp to the house of Juda: I, I will catch, and go: I will take away, and there is none that can rescue."
       },
       "15": {
-        "text": "I will go and return to my place: until you are consumed, and seek my face."
+        "text": "I will go and return to my place: until you are consumed, and seek my face.",
+        "paragraph_start": true
       }
     },
     "6": {
       "1": {
-        "text": "In their affliction they will rise early to me: Come, and let us return to the Lord:"
+        "text": "In their affliction they will rise early to me: Come, and let us return to the Lord:",
+        "paragraph_start": true
       },
       "2": {
         "text": "For he hath taken us, and he will heal us: he will strike, and he will cure us."
@@ -332,7 +349,8 @@
         "text": "He will revive us after two days: on the third day he will raise us up, and we shall live in his sight. We shall know, and we shall follow on, that we may know the Lord. His going forth is prepared as the morning light, and he will come to us as the early and the latter rain to the earth."
       },
       "4": {
-        "text": "What shall I do to thee, O Ephraim? what shall I do to thee, O Juda? your mercy is as a morning cloud, and as the dew that goeth away in the morning."
+        "text": "What shall I do to thee, O Ephraim? what shall I do to thee, O Juda? your mercy is as a morning cloud, and as the dew that goeth away in the morning.",
+        "paragraph_start": true
       },
       "5": {
         "text": "For this reason have I hewed them by the prophets, I have slain them by the words of my mouth: and thy judgments shall go forth as the light."
@@ -361,7 +379,8 @@
     },
     "7": {
       "1": {
-        "text": "When I would have healed Israel, the iniquity of Ephraim was discovered, and the wickedness of Samaria, for they have committed falsehood, and the thief is come in to steal, the robber is without."
+        "text": "When I would have healed Israel, the iniquity of Ephraim was discovered, and the wickedness of Samaria, for they have committed falsehood, and the thief is come in to steal, the robber is without.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And lest they may say in their hearts, that I remember all their wickedness: their own devices now have beset them about, they have been done before my face."
@@ -385,7 +404,8 @@
         "text": "They were all heated like an oven, and have devoured their judges: all their kings have fallen: there is none amongst them that calleth unto me."
       },
       "8": {
-        "text": "Ephraim himself is mixed among the nations: Ephraim is become as bread baked under the ashes, that is not turned."
+        "text": "Ephraim himself is mixed among the nations: Ephraim is become as bread baked under the ashes, that is not turned.",
+        "paragraph_start": true
       },
       "9": {
         "text": "Strangers have devoured his strength, and he knew it not: yea, grey hairs also are spread about upon him, and he is ignorant of it."
@@ -394,7 +414,8 @@
         "text": "And the pride of Israel shall be humbled before his face: and they have not returned to the Lord their God, nor have they sought him in all these."
       },
       "11": {
-        "text": "And Ephraim is become as a dove that is decoyed, not having a heart: they called upon Egypt, they went to the Assyrians."
+        "text": "And Ephraim is become as a dove that is decoyed, not having a heart: they called upon Egypt, they went to the Assyrians.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And when they shall go, I will spread my net upon them: I will bring them down as the fowl of the air, I will strike them as their congregation hath heard."
@@ -414,7 +435,8 @@
     },
     "8": {
       "1": {
-        "text": "Let there be a trumpet in thy throat like an eagle upon the house of the Lord: because they have transgressed my covenant, and have violated my law."
+        "text": "Let there be a trumpet in thy throat like an eagle upon the house of the Lord: because they have transgressed my covenant, and have violated my law.",
+        "paragraph_start": true
       },
       "2": {
         "text": "They shall call upon me: O my God, we, Israel, know thee."
@@ -426,7 +448,8 @@
         "text": "They have reigned, but not by me: they have been princes, and I knew not: of their silver, and their gold they have made idols to themselves, that they might perish."
       },
       "5": {
-        "text": "Thy calf, O Samaria, is cast off, my wrath is kindled against them. How long will they be incapable of being cleansed?"
+        "text": "Thy calf, O Samaria, is cast off, my wrath is kindled against them. How long will they be incapable of being cleansed?",
+        "paragraph_start": true
       },
       "6": {
         "text": "For itself also is the invention of Israel: a workman made it, and it is no god: for the calf of Samaria shall be turned to spiders’ webs."
@@ -435,7 +458,8 @@
         "text": "For they shall sow wind, and reap a whirlwind, there is no standing stalk in it, the bud shall yield no meal; and if it should yield, strangers shall eat it."
       },
       "8": {
-        "text": "Israel is swallowed up: now is he become among the nations like an unclean vessel."
+        "text": "Israel is swallowed up: now is he become among the nations like an unclean vessel.",
+        "paragraph_start": true
       },
       "9": {
         "text": "For they are gone up to Assyria, a wild ass alone by himself: Ephraim hath given gifts to his lovers."
@@ -458,7 +482,8 @@
     },
     "9": {
       "1": {
-        "text": "Rejoice not, O Israel: rejoice not as the nations do: for thou hast committed fornication against thy God, thou hast loved a reward upon every cornfloor."
+        "text": "Rejoice not, O Israel: rejoice not as the nations do: for thou hast committed fornication against thy God, thou hast loved a reward upon every cornfloor.",
+        "paragraph_start": true
       },
       "2": {
         "text": "The floor and the winepress shall not feed them, and the wine shall deceive them."
@@ -476,7 +501,8 @@
         "text": "For behold they are gone because of destruction: Egypt shall gather them together, Memphis shall bury them: nettles shall inherit their beloved silver, the bur shall be in their tabernacles."
       },
       "7": {
-        "text": "The days of visitation are come, the days of repaying are come: know ye, O Israel, that the prophet was foolish, the spiritual man was mad, for the multitude of thy iniquity, and the multitude of thy madness."
+        "text": "The days of visitation are come, the days of repaying are come: know ye, O Israel, that the prophet was foolish, the spiritual man was mad, for the multitude of thy iniquity, and the multitude of thy madness.",
+        "paragraph_start": true
       },
       "8": {
         "text": "The watchman of Ephraim was with my God: the prophet is become a snare of ruin upon all his ways, madness is in the house of his God."
@@ -488,7 +514,8 @@
         "text": "I found Israel like grapes in the desert, I saw their fathers like the firstfruits of the fig tree in the top thereof: but they went in to Beelphegor, and alienated themselves to that confusion, and became abominable, as those things were, which they loved."
       },
       "11": {
-        "text": "As for Ephraim, their glory hath flown away like a bird from the birth, and from the womb, and from the conception."
+        "text": "As for Ephraim, their glory hath flown away like a bird from the birth, and from the womb, and from the conception.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And though they should bring up their children, I will make them without children among men: yea, and woe to them, when I shall depart from them."
@@ -511,7 +538,8 @@
     },
     "10": {
       "1": {
-        "text": "Israel a vine full of branches, the fruit is agreeable to it: according to the multitude of his fruit he hath multiplied altars, according to the plenty of his land he hath abounded with idols."
+        "text": "Israel a vine full of branches, the fruit is agreeable to it: according to the multitude of his fruit he hath multiplied altars, according to the plenty of his land he hath abounded with idols.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Their heart is divided: now they shall perish: he shall break down their idols, he shall destroy their altars."
@@ -541,7 +569,8 @@
         "text": "And the high places of the idol, the sin of Israel shall be destroyed: the bur and the thistle shall grow up over their altars: and they shall say to the mountains: Cover us; and to the hills: Fall upon us."
       },
       "9": {
-        "text": "From the days of Gabaa, Israel hath sinned, there they stood: the battle in Gabaa against the children of iniquity shall not overtake them."
+        "text": "From the days of Gabaa, Israel hath sinned, there they stood: the battle in Gabaa against the children of iniquity shall not overtake them.",
+        "paragraph_start": true
       },
       "10": {
         "text": "According to my desire I will chastise them: and the nations shall be gathered together against them, when they shall be chastised for their two iniquities.",
@@ -597,6 +626,7 @@
     "11": {
       "1": {
         "text": "As the morning passeth, so hath the king of Israel Israel was a child, and I loved him: and I called my son out of Egypt.",
+        "paragraph_start": true,
         "footnotes": [
           "I called my son.... Viz., Israel. But as the calling of Israel out of Egypt, was a figure of the calling of Christ from thence; therefore this text is also applicable to Christ, as we learn from Matthew 2.15."
         ],
@@ -628,7 +658,8 @@
         "text": "I will draw them with the cords of Adam, with the bands of love: and I will be to them as one that taketh off the yoke on their jaws: and I put his meat to him that he might eat."
       },
       "5": {
-        "text": "He shall not return into the land of Egypt, but the Assyrian shall be his king: because they would not be converted."
+        "text": "He shall not return into the land of Egypt, but the Assyrian shall be his king: because they would not be converted.",
+        "paragraph_start": true
       },
       "6": {
         "text": "The sword hath begun in his cities, and it shall consume his chosen men, and shall devour their heads."
@@ -638,6 +669,7 @@
       },
       "8": {
         "text": "How shall I deal with thee, O Ephraim, shall I protect thee, O Israel? how shall I make thee as Adama, shall I set thee as Seboim? my heart is turned within me, my repentance is stirred up.",
+        "paragraph_start": true,
         "footnotes": [
           "Adama, etc.... Adama and Seboim were two cities in the neighborhood of Sodom: and underwent the like destruction."
         ]
@@ -657,13 +689,15 @@
     },
     "12": {
       "1": {
-        "text": "Ephraim feedeth on the wind, and followeth the burning heat: all the day long he multiplied lies and desolation: and he hath made a covenant with the Assyrians, and carried oil into Egypt."
+        "text": "Ephraim feedeth on the wind, and followeth the burning heat: all the day long he multiplied lies and desolation: and he hath made a covenant with the Assyrians, and carried oil into Egypt.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Therefore there is a judgment of the Lord with Juda, and a visitation for Jacob: he will render to him according to his ways, and according to his devices."
       },
       "3": {
-        "text": "In the womb he supplanted his brother: and by his strength he had success with an angel."
+        "text": "In the womb he supplanted his brother: and by his strength he had success with an angel.",
+        "paragraph_start": true
       },
       "4": {
         "text": "And he prevailed over the angel, and was strengthened: he wept, and made supplication to him: he found him in Bethel, and there he spoke with us."
@@ -675,7 +709,8 @@
         "text": "Therefore turn thou to thy God: keep mercy and judgment, and hope in thy God always."
       },
       "7": {
-        "text": "He is like Chanaan, there is a deceitful balance in his hand, he hath loved oppression."
+        "text": "He is like Chanaan, there is a deceitful balance in his hand, he hath loved oppression.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And Ephraim said: But yet I am become rich, I have found me an idol: all my labours shall not find me the iniquity that I have committed."
@@ -704,7 +739,8 @@
     },
     "13": {
       "1": {
-        "text": "When Ephraim spoke, a horror seized Israel: and he sinned in Baal and died."
+        "text": "When Ephraim spoke, a horror seized Israel: and he sinned in Baal and died.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And now they have sinned more and more: and they have made to themselves a molten thing of their silver as the likeness of idols: the whole is the work of craftsmen: to these that say: Sacrifice men, ye that adore calves."
@@ -716,7 +752,8 @@
         "text": "But I am the Lord thy God from the land of Egypt: and thou shalt know no God but me, and there is no saviour beside me."
       },
       "5": {
-        "text": "I knew thee in the desert, in the land of the wilderness."
+        "text": "I knew thee in the desert, in the land of the wilderness.",
+        "paragraph_start": true
       },
       "6": {
         "text": "According to their pastures they were filled, and were made full: and they lifted up their heart, and have forgotten me."
@@ -728,7 +765,8 @@
         "text": "I will meet them as a bear that is robbed of her whelps, and I will rend the inner parts of their liver: and I will devour them there as a lion, the beast of the field shall tear them."
       },
       "9": {
-        "text": "Destruction is thy own, O Israel: thy help is only in me."
+        "text": "Destruction is thy own, O Israel: thy help is only in me.",
+        "paragraph_start": true
       },
       "10": {
         "text": "Where is thy king? now especially let him save thee in all thy cities: and thy judges, of whom thou saidst: Give me kings and princes."
@@ -746,18 +784,21 @@
         "text": "I will deliver them out of the hand of death. I will redeem them from death: O death, I will be thy death; O hell, I will be thy bite: comfort is hidden from my eyes."
       },
       "15": {
-        "text": "Because he shall make a separation between brothers: the Lord will bring a burning wind that shall rise from the desert, and it shall dry up his springs, and shall make his fountain desolate, and he shall carry off the treasure of every desirable vessel."
+        "text": "Because he shall make a separation between brothers: the Lord will bring a burning wind that shall rise from the desert, and it shall dry up his springs, and shall make his fountain desolate, and he shall carry off the treasure of every desirable vessel.",
+        "paragraph_start": true
       }
     },
     "14": {
       "1": {
         "text": "Let Samaria perish, because she hath stirred up her God to bitterness: let them perish by the sword, let their little ones be dashed, and let the women with child be ripped up.",
+        "paragraph_start": true,
         "footnotes": [
           "Perish, because she hath stirred up her God to bitterness.... It is not a curse or imprecation, but a prophecy of what should come to pass."
         ]
       },
       "2": {
-        "text": "Return, O Israel, to the Lord thy God: for thou hast fallen down by thy iniquity."
+        "text": "Return, O Israel, to the Lord thy God: for thou hast fallen down by thy iniquity.",
+        "paragraph_start": true
       },
       "3": {
         "text": "Take with you words, and return to the Lord, and say to him: Take away all iniquity, and receive the good: and we will render the calves of our lips."
@@ -766,7 +807,8 @@
         "text": "Assyria shall not save us, we will not ride upon horses, neither will we say any more: The works of our hands are our gods, for thou wilt have mercy on the fatherless that is in thee."
       },
       "5": {
-        "text": "I will heal their breaches, I will love them freely: for my wrath is turned away from them."
+        "text": "I will heal their breaches, I will love them freely: for my wrath is turned away from them.",
+        "paragraph_start": true
       },
       "6": {
         "text": "I will be as the dew, Israel shall spring as the lily, and his root shall shoot forth as that of Libanus."
@@ -778,7 +820,8 @@
         "text": "They shall be converted that sit under his shadow: they shall live upon wheat, and they shall blossom as a vine: his memorial shall be as the wine of Libanus."
       },
       "9": {
-        "text": "Ephraim shall say, What have I to do any more with idols? I will hear him, and I will make him flourish like a green fir tree: from me is thy fruit found."
+        "text": "Ephraim shall say, What have I to do any more with idols? I will hear him, and I will make him flourish like a green fir tree: from me is thy fruit found.",
+        "paragraph_start": true
       },
       "10": {
         "text": "Who is wise, and he shall understand these things? prudent, and he shall know these things? for the ways of the Lord are right, and the just shall walk in them: but the transgressors shall fall in them."

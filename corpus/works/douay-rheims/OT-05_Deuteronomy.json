@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "These are the words, which Moses spoke to all Israel beyond the Jordan, in the plain wilderness, over against the Red Sea, between Pharan and Thophel and Laban and Haseroth, where there is very much gold:"
+        "text": "These are the words, which Moses spoke to all Israel beyond the Jordan, in the plain wilderness, over against the Red Sea, between Pharan and Thophel and Laban and Haseroth, where there is very much gold:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Eleven days’ journey from Horeb by the way of Mount Seir to Cadesbarne."
@@ -41,7 +42,8 @@
         "text": "Behold, said he, I have delivered it to you: go in and possess it, concerning which the Lord swore to your fathers Abraham, Isaac, and Jacob, that he would give it to them, and to their seed after them."
       },
       "9": {
-        "text": "And I said to you at that time:"
+        "text": "And I said to you at that time:",
+        "paragraph_start": true
       },
       "10": {
         "text": "I alone am not able to bear you: for the Lord your God hath multiplied you, and you are this day as the stars of heaven, for multitude."
@@ -71,7 +73,8 @@
         "text": "And I commanded you all things that you were to do."
       },
       "19": {
-        "text": "And departing from Horeb, we passed through the terrible and vast wilderness, which you saw, by the way of the mountain of the Amorrhite, as the Lord our God had commanded us. And when we were come into Cadesbarne,"
+        "text": "And departing from Horeb, we passed through the terrible and vast wilderness, which you saw, by the way of the mountain of the Amorrhite, as the Lord our God had commanded us. And when we were come into Cadesbarne,",
+        "paragraph_start": true
       },
       "20": {
         "text": "I said to you: You are come to the mountain of the Amorrhite, which the Lord our God will give to us."
@@ -80,7 +83,8 @@
         "text": "See the land which the Lord thy God giveth thee: go up and possess it, as the Lord our God hath spoken to thy fathers: fear not, nor be any way discouraged."
       },
       "22": {
-        "text": "And you came all to me, and said: Let us send men who may view the land, and bring us word what way we shall go up, and to what cities we shall go."
+        "text": "And you came all to me, and said: Let us send men who may view the land, and bring us word what way we shall go up, and to what cities we shall go.",
+        "paragraph_start": true
       },
       "23": {
         "text": "And because the saying pleased me, I sent of you twelve men, one of every tribe:"
@@ -119,7 +123,8 @@
         "text": "Who went before you in the way, and marked out the place, wherein you should pitch your tents, in the night shewing you the way by fire, and in the day by the pillar of a cloud."
       },
       "34": {
-        "text": "And when the Lord had heard the voice of your words, he was angry and swore, and said:"
+        "text": "And when the Lord had heard the voice of your words, he was angry and swore, and said:",
+        "paragraph_start": true
       },
       "35": {
         "text": "Not one of the men of this wicked generation shall see the good land, which I promised with an oath to your fathers:"
@@ -140,7 +145,8 @@
         "text": "But return you and go into the wilderness by the way of the Red Sea."
       },
       "41": {
-        "text": "And you answered me: We have sinned against the Lord: we will go up and fight, as the Lord our God hath commanded. And when you went ready armed unto the mountain,"
+        "text": "And you answered me: We have sinned against the Lord: we will go up and fight, as the Lord our God hath commanded. And when you went ready armed unto the mountain,",
+        "paragraph_start": true
       },
       "42": {
         "text": "The Lord said to me: Say to them: Go not up, and fight not, for I am not with you: lest you fall before your enemies."
@@ -160,7 +166,8 @@
     },
     "2": {
       "1": {
-        "text": "And departing from thence we came into the wilderness that leadeth to the Red Sea, as the Lord had spoken to me: and we compassed mount Seir a long time."
+        "text": "And departing from thence we came into the wilderness that leadeth to the Red Sea, as the Lord had spoken to me: and we compassed mount Seir a long time.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the Lord said to me:"
@@ -181,7 +188,8 @@
         "text": "The Lord thy God hath blessed thee in every work of thy hands: the Lord thy God dwelling with thee, knoweth thy journey, how thou hast passed through this great wilderness, for forty years, and thou hast wanted nothing."
       },
       "8": {
-        "text": "And when we had passed by our brethren the children of Esau, that dwelt in Seir, by the way of the plain from Elath and from Asiongaber, we came to the way that leadeth to the desert of Moab."
+        "text": "And when we had passed by our brethren the children of Esau, that dwelt in Seir, by the way of the plain from Elath and from Asiongaber, we came to the way that leadeth to the desert of Moab.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And the Lord said to me: Fight not against the Moabites, neither go to battle against them: for I will not give thee any of their land, because I have given Ar to the children of Lot in possession."
@@ -205,7 +213,8 @@
         "text": "For his hand was against them, that they should perish from the midst of the camp."
       },
       "16": {
-        "text": "And after all the fighting men were dead,"
+        "text": "And after all the fighting men were dead,",
+        "paragraph_start": true
       },
       "17": {
         "text": "The Lord spoke to me, saying:"
@@ -229,13 +238,15 @@
         "text": "The Hevites also, that dwelt in Haserim as far as Gaza, were expelled by the Cappadocians: who came out of Cappadocia, and destroyed them, and dwelt in their stead."
       },
       "24": {
-        "text": "Arise ye, and pass the torrent Arnon: Behold I have delivered into thy hand Sehon king of Hesebon the Amorrhite, and begin thou to possess his land and make war against him."
+        "text": "Arise ye, and pass the torrent Arnon: Behold I have delivered into thy hand Sehon king of Hesebon the Amorrhite, and begin thou to possess his land and make war against him.",
+        "paragraph_start": true
       },
       "25": {
         "text": "This day will I begin to send the dread and fear of thee upon the nations that dwell under the whole heaven: that when they hear thy name they may fear and tremble, and be in pain like women in travail."
       },
       "26": {
-        "text": "So I sent messengers from the wilderness of Cademoth to Sehon the king of Hesebon with peaceable words, saying:"
+        "text": "So I sent messengers from the wilderness of Cademoth to Sehon the king of Hesebon with peaceable words, saying:",
+        "paragraph_start": true
       },
       "27": {
         "text": "We will pass through thy land, we will go along by the highway: we will not turn aside neither to the right hand nor to the left."
@@ -290,7 +301,8 @@
     },
     "3": {
       "1": {
-        "text": "Then we turned and went by the way of Basan: and Og the king of Basan came out to meet us with his people to fight in Edrai."
+        "text": "Then we turned and went by the way of Basan: and Og the king of Basan came out to meet us with his people to fight in Edrai.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the Lord said to me: Fear him not: because he is delivered into thy hand, with all his people and his land: and thou shalt do to him as thou hast done to Sehon king of the Amorrhites, that dwelt in Hesebon."
@@ -323,7 +335,8 @@
         "text": "For only Og king of Basan remained of the race of the giants. His bed of iron is shewn, which is in Rabbath of the children of Ammon, being nine cubits long, and four broad after the measure of the cubit of a man’s hand."
       },
       "12": {
-        "text": "And we possessed the land at that time from Aroer, which is upon the bank of the torrent Amen, unto the half of mount Galaad: and I gave the cities thereof to Ruben and Gad."
+        "text": "And we possessed the land at that time from Aroer, which is upon the bank of the torrent Amen, unto the half of mount Galaad: and I gave the cities thereof to Ruben and Gad.",
+        "paragraph_start": true
       },
       "13": {
         "text": "And I delivered the other part of Galaad, and all Basan the kingdom of Og to the half tribe of Manasses, all the country of Argob: and all Basan is called the Land of giants."
@@ -341,7 +354,8 @@
         "text": "And the plain of the wilderness, and the Jordan, and the borders of Cenereth unto the sea of the desert, which is the most salt sea, to the foot of mount Phasga eastward."
       },
       "18": {
-        "text": "And I commanded you at that time, saying: The Lord your God giveth you this land for an inheritance, go ye well appointed before your brethren the children of Israel, all the strong men of you,"
+        "text": "And I commanded you at that time, saying: The Lord your God giveth you this land for an inheritance, go ye well appointed before your brethren the children of Israel, all the strong men of you,",
+        "paragraph_start": true
       },
       "19": {
         "text": "Leaving your wives and children and cattle. For I know you have much cattle, and they must remain in the cities, which I have delivered to you."
@@ -350,7 +364,8 @@
         "text": "Until the Lord give rest to your brethren, as he hath given to you: and they also possess the land, which he will give them beyond the Jordan: then shall every man return to his possession, which I have given you."
       },
       "21": {
-        "text": "I commanded Josue also at that time, saying: Thy eyes have seen what the Lord your God hath done to these two kings: so will he do to all the kingdoms to which thou shalt pass."
+        "text": "I commanded Josue also at that time, saying: Thy eyes have seen what the Lord your God hath done to these two kings: so will he do to all the kingdoms to which thou shalt pass.",
+        "paragraph_start": true
       },
       "22": {
         "text": "Fear them not: for the Lord your God will fight for you."
@@ -379,7 +394,8 @@
     },
     "4": {
       "1": {
-        "text": "And now, O Israel, hear the commandments and judgments which I teach thee: that doing them, thou mayst live, and entering in mayst possess the land which the Lord the God of your fathers will give you."
+        "text": "And now, O Israel, hear the commandments and judgments which I teach thee: that doing them, thou mayst live, and entering in mayst possess the land which the Lord the God of your fathers will give you.",
+        "paragraph_start": true
       },
       "2": {
         "text": "You shall not add to the word that I speak to you, neither shall you take away from it: keep the commandments of the Lord your God which I command you."
@@ -397,7 +413,8 @@
         "text": "And you shall observe, and fulfill them in practice. For this is your wisdom, and understanding in the sight of nations, that hearing all these precepts, they may say: Behold a wise and understanding people, a great nation."
       },
       "7": {
-        "text": "Neither is there any other nation so great, that hath gods so nigh them, as our God is present to all our petitions."
+        "text": "Neither is there any other nation so great, that hath gods so nigh them, as our God is present to all our petitions.",
+        "paragraph_start": true
       },
       "8": {
         "text": "For what other nation is there so renowned that hath ceremonies, and just judgments, and all the law, which I will set forth this day before your eyes?"
@@ -418,7 +435,8 @@
         "text": "And he shewed you his covenant, which he commanded you to do, and the ten words that he wrote in two tables of stone."
       },
       "14": {
-        "text": "And he commanded me at that time that I should teach you the ceremonies and judgments which you shall do in the land, that you shall possess."
+        "text": "And he commanded me at that time that I should teach you the ceremonies and judgments which you shall do in the land, that you shall possess.",
+        "paragraph_start": true
       },
       "15": {
         "text": "Keep therefore your souls carefully. You saw not any similitude in the day that the Lord God spoke to you in Horeb from the midst of the fire:"
@@ -451,7 +469,8 @@
         "text": "Because the Lord thy God is a consuming fire, a jealous God."
       },
       "25": {
-        "text": "If you shall beget sons and grandsons, and abide in the land, and being deceived, make to yourselves any similitude, committing evil before the Lord your God, to provoke him to wrath:"
+        "text": "If you shall beget sons and grandsons, and abide in the land, and being deceived, make to yourselves any similitude, committing evil before the Lord your God, to provoke him to wrath:",
+        "paragraph_start": true
       },
       "26": {
         "text": "I call this day heaven and earth to witness, that you shall quickly perish out of the land, which, when you have passed over the Jordan, you shall possess. You shall not dwell therein long, but the Lord will destroy you,"
@@ -463,7 +482,8 @@
         "text": "And there you shall serve gods, that were framed with men’s hands: wood and stone, that neither see, nor hear, nor eat, nor smell."
       },
       "29": {
-        "text": "And when thou shalt seek there the Lord thy God, thou shalt find him: yet so, if thou seek him with all thy heart, and all the affliction of thy soul."
+        "text": "And when thou shalt seek there the Lord thy God, thou shalt find him: yet so, if thou seek him with all thy heart, and all the affliction of thy soul.",
+        "paragraph_start": true
       },
       "30": {
         "text": "After all the things aforesaid shall and thee, in the latter time thou shalt return to the Lord thy God, and shalt hear his voice."
@@ -499,7 +519,8 @@
         "text": "Keep his precepts and commandments, which I command thee: that it may be well with thee, and thy children after thee, and thou mayst remain a long time upon the land, which the Lord thy God will give thee."
       },
       "41": {
-        "text": "Then Moses set aside three cities beyond the Jordan at the east side,"
+        "text": "Then Moses set aside three cities beyond the Jordan at the east side,",
+        "paragraph_start": true
       },
       "42": {
         "text": "That any one might flee to them who should kill his neighbour unwillingly, and was not his enemy a day or two before, and that he might escape to some one of these cities:"
@@ -508,7 +529,8 @@
         "text": "Bosor in the wilderness, which is situate in the plains of the tribe of Ruben: and Ramoth in Galaad, which is in the tribe of Gad: and Golan in Basan, which is in the tribe of Manasses."
       },
       "44": {
-        "text": "This is the law, that Moses set before the children of Israel,"
+        "text": "This is the law, that Moses set before the children of Israel,",
+        "paragraph_start": true
       },
       "45": {
         "text": "And these are the testimonies and ceremonies and judgments, which he spoke to the children of Israel, when they came out of Egypt,"
@@ -528,7 +550,8 @@
     },
     "5": {
       "1": {
-        "text": "And Moses called all Israel, and said to them: Hear, O Israel, the ceremonies and judgments, which I speak in your ears this day: learn them, and fulfill them in work."
+        "text": "And Moses called all Israel, and said to them: Hear, O Israel, the ceremonies and judgments, which I speak in your ears this day: learn them, and fulfill them in work.",
+        "paragraph_start": true
       },
       "2": {
         "text": "The Lord our God made a covenant with us in Horeb."
@@ -543,7 +566,8 @@
         "text": "I was the mediator and stood between the Lord and you at that time, to shew you his words, for you feared the fire, and went not up into the mountain, and he said:"
       },
       "6": {
-        "text": "I am the Lord thy God, who brought thee out of the land of Egypt, out of the house of bondage."
+        "text": "I am the Lord thy God, who brought thee out of the land of Egypt, out of the house of bondage.",
+        "paragraph_start": true
       },
       "7": {
         "text": "Thou shalt not have strange gods in my sight."
@@ -573,7 +597,8 @@
         "text": "Remember that thou also didst serve in Egypt, and the Lord thy God brought thee out from thence with a strong hand, and a stretched out arm. Therefore hath he commanded thee that thou shouldst observe the sabbath day."
       },
       "16": {
-        "text": "Honour thy father and mother, as the Lord thy God hath commanded thee, that thou mayst live a long time, and it may be well with thee in the land, which the Lord thy God will give thee."
+        "text": "Honour thy father and mother, as the Lord thy God hath commanded thee, that thou mayst live a long time, and it may be well with thee in the land, which the Lord thy God will give thee.",
+        "paragraph_start": true
       },
       "17": {
         "text": "Thou shalt not kill."
@@ -591,10 +616,12 @@
         "text": "Thou shalt not covet thy neighbour’s wife: nor his house, nor his field, nor his manservant, nor his maidservant, nor his ox, nor his ass, nor any thing that is his."
       },
       "22": {
-        "text": "These words the Lord spoke to all the multitude of you in the mountain, out of the midst of the fire and the cloud, and the darkness, with a loud voice, adding nothing more: and he wrote them in two tables of stone, which he delivered unto me."
+        "text": "These words the Lord spoke to all the multitude of you in the mountain, out of the midst of the fire and the cloud, and the darkness, with a loud voice, adding nothing more: and he wrote them in two tables of stone, which he delivered unto me.",
+        "paragraph_start": true
       },
       "23": {
-        "text": "But you, after you heard the voice out of the midst of the darkness, and saw the mountain burn, came to me, all the princes of the tribes and the elders, and you said:"
+        "text": "But you, after you heard the voice out of the midst of the darkness, and saw the mountain burn, came to me, all the princes of the tribes and the elders, and you said:",
+        "paragraph_start": true
       },
       "24": {
         "text": "Behold the Lord our God hath shewn us his majesty and his greatness, we have heard his voice out of the midst of the fire, and have proved this day that God speaking with man, man hath lived."
@@ -629,16 +656,19 @@
     },
     "6": {
       "1": {
-        "text": "These are the precepts, and ceremonies, and judgments, which the Lord your God commanded that I should teach you, and that you should do them in the land into which you pass over to possess it:"
+        "text": "These are the precepts, and ceremonies, and judgments, which the Lord your God commanded that I should teach you, and that you should do them in the land into which you pass over to possess it:",
+        "paragraph_start": true
       },
       "2": {
         "text": "That thou mayst fear the Lord thy God, and keep all his commandments and precepts, which I command thee, and thy sons, and thy grandsons, all the days of thy life, that thy days may be prolonged."
       },
       "3": {
-        "text": "Hear, O Israel, and observe to do the things which the Lord hath commanded thee, that it may be well with thee, and thou mayst be greatly multiplied, as the Lord the God of thy fathers hath promised thee a land flowing with milk and honey."
+        "text": "Hear, O Israel, and observe to do the things which the Lord hath commanded thee, that it may be well with thee, and thou mayst be greatly multiplied, as the Lord the God of thy fathers hath promised thee a land flowing with milk and honey.",
+        "paragraph_start": true
       },
       "4": {
-        "text": "Hear, O Israel, the Lord our God is one Lord."
+        "text": "Hear, O Israel, the Lord our God is one Lord.",
+        "paragraph_start": true
       },
       "5": {
         "text": "Thou shalt love the Lord thy God with thy whole heart, and with thy whole soul, and with thy whole strength."
@@ -674,10 +704,12 @@
         "text": "Because the Lord thy God is a jealous God in the midst of thee: lest at any time the wrath of the Lord thy God be kindled against thee, and take thee away from the face of the earth."
       },
       "16": {
-        "text": "Thou shalt not tempt the Lord thy God, as thou temptedst him in the place of temptation."
+        "text": "Thou shalt not tempt the Lord thy God, as thou temptedst him in the place of temptation.",
+        "paragraph_start": true
       },
       "17": {
-        "text": "Keep the precepts of the Lord thy God, and the testimonies and ceremonies which he hath commanded thee."
+        "text": "Keep the precepts of the Lord thy God, and the testimonies and ceremonies which he hath commanded thee.",
+        "paragraph_start": true
       },
       "18": {
         "text": "And do that which is pleasing and good in the sight of the Lord, that it may be well with thee: and going in thou mayst possess the goodly land, concerning which the Lord swore to thy fathers,"
@@ -706,7 +738,8 @@
     },
     "7": {
       "1": {
-        "text": "When the Lord thy God shall have brought thee into the land, which thou art going in to possess, and shall have destroyed many nations before thee, the Hethite, and the Gergezite, and the Amorrhite, and the Chanaanite, and the Pherezite, and the Hevite, and the Jebusite, seven nations much more numerous than thou art, and stronger than thou:"
+        "text": "When the Lord thy God shall have brought thee into the land, which thou art going in to possess, and shall have destroyed many nations before thee, the Hethite, and the Gergezite, and the Amorrhite, and the Chanaanite, and the Pherezite, and the Hevite, and the Jebusite, seven nations much more numerous than thou art, and stronger than thou:",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the Lord thy God shall have delivered them to thee, thou shalt utterly destroy them. Thou shalt make no league with them, nor shew mercy to them:"
@@ -739,7 +772,8 @@
         "text": "Keep therefore the precepts and ceremonies and judgments, which I command thee this day to do."
       },
       "12": {
-        "text": "If after thou hast heard these judgments, thou keep and do them, the Lord thy God will also keep his covenant to thee, and the mercy which he swore to thy fathers:"
+        "text": "If after thou hast heard these judgments, thou keep and do them, the Lord thy God will also keep his covenant to thee, and the mercy which he swore to thy fathers:",
+        "paragraph_start": true
       },
       "13": {
         "text": "And he will love thee and multiply thee, and will bless the fruit of thy womb, and the fruit of thy land, thy corn, and thy vintage, thy oil, and thy herds, and the flocks of thy sheep upon the land, for which he swore to thy fathers that he would give it thee."
@@ -763,7 +797,8 @@
         "text": "The exceeding great plagues, which thy eyes saw, and the signs and wonders, and the strong hand, and the stretched out arm, with which the Lord thy God brought thee out: so will he do to all the people, whom thou fearest."
       },
       "20": {
-        "text": "Moreover the Lord thy God will send also hornets among them, until he destroy and consume all that have escaped thee, and could hide themselves."
+        "text": "Moreover the Lord thy God will send also hornets among them, until he destroy and consume all that have escaped thee, and could hide themselves.",
+        "paragraph_start": true
       },
       "21": {
         "text": "Thou shalt not fear them, because the Lord thy God is in the midst of thee, a God mighty and terrible:"
@@ -789,7 +824,8 @@
     },
     "8": {
       "1": {
-        "text": "All the commandments, that I command thee this day, take great care to observe: that you may live, and be multiplied, and going in may possess the land, for which the Lord swore to your fathers."
+        "text": "All the commandments, that I command thee this day, take great care to observe: that you may live, and be multiplied, and going in may possess the land, for which the Lord swore to your fathers.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And thou shalt remember all the way through which the Lord thy God hath brought thee for forty years through the desert, to afflict thee and to prove thee, and that the things that were in thy heart might be made known, whether thou wouldst keep his commandments or no."
@@ -822,7 +858,8 @@
         "text": "That when thou hast eaten, and art full, thou mayst bless the Lord thy God for the excellent land which he hath given thee."
       },
       "11": {
-        "text": "Take heed, and beware lest at any time thou forget the Lord thy God, and neglect his commandments and judgments and ceremonies, which I command thee this day:"
+        "text": "Take heed, and beware lest at any time thou forget the Lord thy God, and neglect his commandments and judgments and ceremonies, which I command thee this day:",
+        "paragraph_start": true
       },
       "12": {
         "text": "Lest after thou hast eaten and art filled, hast built goodly houses, and dwelt in them,"
@@ -857,7 +894,8 @@
     },
     "9": {
       "1": {
-        "text": "Hear, O Israel: Thou shalt go over the Jordan this day; to possess nations very great, and stronger than thyself, cities great, and walled up to the sky,"
+        "text": "Hear, O Israel: Thou shalt go over the Jordan this day; to possess nations very great, and stronger than thyself, cities great, and walled up to the sky,",
+        "paragraph_start": true
       },
       "2": {
         "text": "A People great and tall, the sons of the Enacims, whom thou hast seen, and heard of, against whom no man is able to stand."
@@ -875,7 +913,8 @@
         "text": "Know therefore that the Lord thy God giveth thee not this excellent land in possession for thy justices, for thou art a very stiffnecked people."
       },
       "7": {
-        "text": "Remember, and forget not how then provokedst the Lord thy God to wrath in the wilderness. From the day that thou camest out of Egypt unto this place, thou hast always strove against the Lord."
+        "text": "Remember, and forget not how then provokedst the Lord thy God to wrath in the wilderness. From the day that thou camest out of Egypt unto this place, thou hast always strove against the Lord.",
+        "paragraph_start": true
       },
       "8": {
         "text": "For in Horeb also thou didst provoke him, and he was angry, and would have destroyed thee,"
@@ -899,7 +938,8 @@
         "text": "Let me alone that I may destroy them, and abolish their name from under heaven, and set thee over a nation, that is greater and stronger than this."
       },
       "15": {
-        "text": "And when I came down from the burning mount, and held the two tables of the covenant with both hands,"
+        "text": "And when I came down from the burning mount, and held the two tables of the covenant with both hands,",
+        "paragraph_start": true
       },
       "16": {
         "text": "And saw that you had sinned against the Lord your God, and had made to yourselves a molten calf, and had quickly forsaken his way, which he had shewn you:"
@@ -920,7 +960,8 @@
         "text": "And your sin that you had committed, that is, the calf, I took, and burned it with fire, and breaking it into pieces, until it was as small as dust, I threw it into the torrent, which cometh down from the mountain."
       },
       "22": {
-        "text": "At the burning also, and at the place of temptation, and at the graves of lust you provoked the Lord:"
+        "text": "At the burning also, and at the place of temptation, and at the graves of lust you provoked the Lord:",
+        "paragraph_start": true
       },
       "23": {
         "text": "And when he sent you from Cadesbarne, saying: Go up, and possess the land that I have given you, and you slighted the commandment of the Lord your God, and did not believe him, neither would you hearken to his voice:"
@@ -946,7 +987,8 @@
     },
     "10": {
       "1": {
-        "text": "At that time the Lord said to me: Hew thee two tables of stone like the former, and come up to me into the mount: and thou shalt make an ark of mood,"
+        "text": "At that time the Lord said to me: Hew thee two tables of stone like the former, and come up to me into the mount: and thou shalt make an ark of mood,",
+        "paragraph_start": true
       },
       "2": {
         "text": "And I will write on the tables the words that were in them, which thou brokest before, and thou shalt put them in the ark."
@@ -962,6 +1004,7 @@
       },
       "6": {
         "text": "And the children of Israel removed their camp from Beroth of the children of Jacan into Mosera, where Aaron died and was buried, and Eleazar his son succeeded him in the priestly office.",
+        "paragraph_start": true,
         "footnotes": [
           "Mosera.... By mount Hor, for there Aaron died, Num. 20. This and the following verses seem to be inserted by way of parenthesis."
         ],
@@ -984,7 +1027,8 @@
         "text": "From thence they came to Gadgad, from which place they departed, and camped in Jetebatha, in a land of waters and torrents."
       },
       "8": {
-        "text": "At that time he separated the tribe of Levi, to carry the ark of the covenant of the Lord, and to stand before him in the ministry, and to bless in his name until this present day."
+        "text": "At that time he separated the tribe of Levi, to carry the ark of the covenant of the Lord, and to stand before him in the ministry, and to bless in his name until this present day.",
+        "paragraph_start": true
       },
       "9": {
         "text": "Wherefore Levi hath no part nor possession with his brethren: because the Lord himself is his possession, as the Lord thy God promised him."
@@ -996,7 +1040,8 @@
         "text": "And he said to me: Go, and walk before the people, that they may enter, and possess the land, which I swore to their fathers that I would give them."
       },
       "12": {
-        "text": "And now, Israel, what doth the Lord thy God require of thee, but that thou fear the Lord thy God, and walk in his ways, and love him, and serve the Lord thy God, with all thy heart, and with all thy soul:"
+        "text": "And now, Israel, what doth the Lord thy God require of thee, but that thou fear the Lord thy God, and walk in his ways, and love him, and serve the Lord thy God, with all thy heart, and with all thy soul:",
+        "paragraph_start": true
       },
       "13": {
         "text": "And keep the commandments of the Lord, and his ceremonies, which I command thee this day, that it may be well with thee?"
@@ -1031,7 +1076,8 @@
     },
     "11": {
       "1": {
-        "text": "Therefore love the Lord thy God and observe his precepts and ceremonies, his judgments and commandments at all times."
+        "text": "Therefore love the Lord thy God and observe his precepts and ceremonies, his judgments and commandments at all times.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Know this day the things that your children know not, who saw not the chastisements of the Lord your God. his great doings and strong hand, and stretched out arm,"
@@ -1058,7 +1104,8 @@
         "text": "And may live in it a long time: which the Lord promised by oath to your fathers, and to their seed, a land which floweth with milk and honey."
       },
       "10": {
-        "text": "For the land, which thou goest to possess, is not like the land of Egypt, from whence thou camest out, where, when the seed is sown, waters are brought in to water it after the manner of gardens."
+        "text": "For the land, which thou goest to possess, is not like the land of Egypt, from whence thou camest out, where, when the seed is sown, waters are brought in to water it after the manner of gardens.",
+        "paragraph_start": true
       },
       "11": {
         "text": "But it is a land of hills and plains, expecting rain from heaven."
@@ -1067,7 +1114,8 @@
         "text": "And the Lord thy God doth always visit it, and his eyes are on it from the beginning of the year unto the end thereof."
       },
       "13": {
-        "text": "If then you obey my commandments, which I command you this day, that you love the Lord your God, and serve him with all your heart, and with all your soul:"
+        "text": "If then you obey my commandments, which I command you this day, that you love the Lord your God, and serve him with all your heart, and with all your soul:",
+        "paragraph_start": true
       },
       "14": {
         "text": "He will give to your land the early rain and the latter rain, that you may gather in your corn, and your wine, and your oil,"
@@ -1082,7 +1130,8 @@
         "text": "And the Lord being angry shut up heaven, that the rain come not down, nor the earth yield her fruit, and you perish quickly from the excellent land, which the Lord will give you."
       },
       "18": {
-        "text": "Lay up these my words in your hearts and minds, and hang them for a sign on your hands, and place them between your eyes."
+        "text": "Lay up these my words in your hearts and minds, and hang them for a sign on your hands, and place them between your eyes.",
+        "paragraph_start": true
       },
       "19": {
         "text": "Teach your children that they meditate on them, when thou sittest in thy house, and when thou walkest on the way, and when thou liest down and risest up."
@@ -1094,7 +1143,8 @@
         "text": "That thy days may be multiplied, and the days of thy children in the land which the Lord swore to thy fathers, that he would give them as long as the heaven hangeth over the earth."
       },
       "22": {
-        "text": "For if you keep the commandments which I command you, and do them, to love the Lord your God, and walk in all his ways, cleaving unto him,"
+        "text": "For if you keep the commandments which I command you, and do them, to love the Lord your God, and walk in all his ways, cleaving unto him,",
+        "paragraph_start": true
       },
       "23": {
         "text": "The Lord will destroy all these nations before your face, and you shall possess them, which are greater and stronger than you."
@@ -1106,7 +1156,8 @@
         "text": "None shall stand against you: the Lord your God shall lay the dread and fear of you upon all the land that you shall tread upon, as he hath spoken to you."
       },
       "26": {
-        "text": "Behold I set forth in your sight this day a blessing and a curse:"
+        "text": "Behold I set forth in your sight this day a blessing and a curse:",
+        "paragraph_start": true
       },
       "27": {
         "text": "A blessing, if you obey the commandments of the Lord your God, which I command you this day:"
@@ -1158,7 +1209,8 @@
     },
     "12": {
       "1": {
-        "text": "These are the precepts and judgments, that you must do in the land, which the Lord the God of thy fathers will give thee, to possess it all the days that thou shalt walk upon the earth."
+        "text": "These are the precepts and judgments, that you must do in the land, which the Lord the God of thy fathers will give thee, to possess it all the days that thou shalt walk upon the earth.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Destroy all the places in which the nations, that you shall possess, worshipped their gods upon high mountains, and hills, and under every shady tree:"
@@ -1170,7 +1222,8 @@
         "text": "You shall not do so to the Lord your God:"
       },
       "5": {
-        "text": "But you shall come to the place, which the Lord your God shall choose out of all your tribes, to put his name there, and to dwell in it:"
+        "text": "But you shall come to the place, which the Lord your God shall choose out of all your tribes, to put his name there, and to dwell in it:",
+        "paragraph_start": true
       },
       "6": {
         "text": "And you shall offer in that place your holocausts and victims, the tithes and firstfruits of your hands and your vows and gifts, the firstborn of your herds and your sheep."
@@ -1206,7 +1259,8 @@
         "text": "Only the blood thou shalt not eat, but thou shalt pour it out upon the earth as water."
       },
       "17": {
-        "text": "Thou mayst not eat in thy towns the tithes of thy corn, and thy wine, and thy oil, the firstborn of thy herds and thy cattle, nor any thing that thou vowest, and that thou wilt offer voluntarily, and the firstfruits of thy hands:"
+        "text": "Thou mayst not eat in thy towns the tithes of thy corn, and thy wine, and thy oil, the firstborn of thy herds and thy cattle, nor any thing that thou vowest, and that thou wilt offer voluntarily, and the firstfruits of thy hands:",
+        "paragraph_start": true
       },
       "18": {
         "text": "But thou shalt eat them before the Lord thy God in the place which the Lord thy God shall choose, thou and thy son and thy daughter, and thy manservant, and maidservant, and the Levite that dwelleth in thy cities: and thou shalt rejoice and be refreshed before the Lord thy God in all things, whereunto thou shalt put thy hand."
@@ -1215,7 +1269,8 @@
         "text": "Take heed thou forsake not the Levite all the time that thou livest in the land."
       },
       "20": {
-        "text": "When the Lord thy God shall have enlarged thy borders, as he hath spoken to thee, and thou wilt eat the flesh that thy soul desireth:"
+        "text": "When the Lord thy God shall have enlarged thy borders, as he hath spoken to thee, and thou wilt eat the flesh that thy soul desireth:",
+        "paragraph_start": true
       },
       "21": {
         "text": "And if the place which the Lord thy God shall choose, that his name should be there, be far off, thou shalt kill of thy herds and of thy flocks, as I have commanded thee, and shalt eat in thy towns, as it pleaseth thee."
@@ -1242,7 +1297,8 @@
         "text": "Observe and hear all the things that I command thee, that it may be well with thee and thy children after thee for ever, when thou shalt do what is good and pleasing in the sight of the Lord thy God."
       },
       "29": {
-        "text": "When the Lord thy God shall have destroyed before thy face the nations, which then shalt go in to possess, and when thou shalt possess them, and dwell in their land:"
+        "text": "When the Lord thy God shall have destroyed before thy face the nations, which then shalt go in to possess, and when thou shalt possess them, and dwell in their land:",
+        "paragraph_start": true
       },
       "30": {
         "text": "Beware lest thou imitate them, after they are destroyed at thy coming in, and lest thou seek after their ceremonies, saying: As these nations have worshipped their gods, so will I also worship."
@@ -1259,7 +1315,8 @@
     },
     "13": {
       "1": {
-        "text": "If there rise in the midst of thee a prophet or one that saith he hath dreamed a dream, and he foretell a sign and a wonder,"
+        "text": "If there rise in the midst of thee a prophet or one that saith he hath dreamed a dream, and he foretell a sign and a wonder,",
+        "paragraph_start": true
       },
       "2": {
         "text": "And that come to pass which he spoke, and he say to thee: Let us go and follow strange gods, which thou knowest not, and let us serve them:"
@@ -1274,7 +1331,8 @@
         "text": "And that prophet or forger of dreams shall be slain: because he spoke to draw you away from the Lord your God, who brought you out of the land of Egypt, and redeemed you from the house of bondage: to make thee go out of the way, which the Lord thy God commanded thee: and thou shalt take away the evil out of the midst of thee."
       },
       "6": {
-        "text": "If thy brother the son of thy mother, or thy son, or daughter, or thy wife that is in thy bosom, or thy friend, whom thou lovest as thy own soul, would persuade thee secretly, saying: Let us go, and serve strange gods, which thou knowest not, nor thy fathers,"
+        "text": "If thy brother the son of thy mother, or thy son, or daughter, or thy wife that is in thy bosom, or thy friend, whom thou lovest as thy own soul, would persuade thee secretly, saying: Let us go, and serve strange gods, which thou knowest not, nor thy fathers,",
+        "paragraph_start": true
       },
       "7": {
         "text": "Of all the nations round about, that are near or afar off, from one end of the earth to the other,"
@@ -1295,7 +1353,8 @@
         "text": "That all Israel hearing may fear, and may do no more any thing like this."
       },
       "12": {
-        "text": "If in one of thy cities, which the Lord thy God shall give thee to dwell in, thou hear some say:"
+        "text": "If in one of thy cities, which the Lord thy God shall give thee to dwell in, thou hear some say:",
+        "paragraph_start": true
       },
       "13": {
         "text": "Children of Belial are gone out of the midst of thee, and have withdrawn the inhabitants of their city, and have said: Let us go, and serve strange gods which you know not:",
@@ -1321,13 +1380,15 @@
     },
     "14": {
       "1": {
-        "text": "Be ye children of the Lord your God: you shall not cut yourselves, no, make any baldness for the dead;"
+        "text": "Be ye children of the Lord your God: you shall not cut yourselves, no, make any baldness for the dead;",
+        "paragraph_start": true
       },
       "2": {
         "text": "Because thou art a holy people to the Lord thy God: and he chose thee to be his peculiar people of all nations that are upon the earth."
       },
       "3": {
         "text": "Eat not the things that are unclean.",
+        "paragraph_start": true,
         "footnotes": [
           "Unclean.... See the annotations on Lev. 11."
         ],
@@ -1362,13 +1423,15 @@
         "text": "The swine also, because it divideth the hoof, but cheweth not the cud, shall be unclean, their flesh you shall not eat, and their carcasses you shall not touch."
       },
       "9": {
-        "text": "These shall you eat of all that abide in the waters: All that have fins and scales, you shall eat."
+        "text": "These shall you eat of all that abide in the waters: All that have fins and scales, you shall eat.",
+        "paragraph_start": true
       },
       "10": {
         "text": "Such as are without fins and scales, you shall not eat, because they are unclean."
       },
       "11": {
-        "text": "All birds that are clean you shall eat."
+        "text": "All birds that are clean you shall eat.",
+        "paragraph_start": true
       },
       "12": {
         "text": "The unclean eat not: to wit, the eagle, and the grype, and the osprey,"
@@ -1398,10 +1461,12 @@
         "text": "All that is clean, you shall eat."
       },
       "21": {
-        "text": "But whatsoever is dead of itself, eat not thereof. Give it to the stranger, that is within thy gates, to eat, or sell it to him: because thou art the holy people of the Lord thy God. Thou shalt not boil a kid in the milk of his dam."
+        "text": "But whatsoever is dead of itself, eat not thereof. Give it to the stranger, that is within thy gates, to eat, or sell it to him: because thou art the holy people of the Lord thy God. Thou shalt not boil a kid in the milk of his dam.",
+        "paragraph_start": true
       },
       "22": {
-        "text": "Every year thou shalt set aside the tithes of all thy fruits that the earth bringeth forth,"
+        "text": "Every year thou shalt set aside the tithes of all thy fruits that the earth bringeth forth,",
+        "paragraph_start": true
       },
       "23": {
         "text": "And thou shalt eat before the Lord thy God in the place which he shall choose, that his name may be called upon therein, the tithe of thy corn, and thy wine, and thy oil, and the firstborn of thy herds and thy sheep: that thou mayst learn to fear the Lord thy God at all times."
@@ -1419,7 +1484,8 @@
         "text": "And the Levite that is within thy gates, beware thou forsake him not, because he hath no other part in thy possession."
       },
       "28": {
-        "text": "The third year thou shalt separate another tithe of all things that grow to thee at that time, and shalt lay it up within thy gates."
+        "text": "The third year thou shalt separate another tithe of all things that grow to thee at that time, and shalt lay it up within thy gates.",
+        "paragraph_start": true
       },
       "29": {
         "text": "And the Levite that hath no other part nor possession with thee, and the stranger and the fatherless and the widow, that are within thy gates, shall come and shall eat and be filled: that the Lord thy God may bless thee in all the works of thy hands that thou shalt do."
@@ -1427,7 +1493,8 @@
     },
     "15": {
       "1": {
-        "text": "In the seventh year thou shalt make a remission,"
+        "text": "In the seventh year thou shalt make a remission,",
+        "paragraph_start": true
       },
       "2": {
         "text": "Which shall be celebrated in this order. He to whom any thing is owing from his friend or neighbour or brother, cannot demand it again, because it is the year of remission of the Lord,"
@@ -1462,7 +1529,8 @@
         "text": "Thou shalt lend to many nations, and thou shalt borrow of no man. Thou shalt have dominion over very many nations, and no one shall have dominion over thee."
       },
       "7": {
-        "text": "If one of thy brethren that dwelleth within the gates of thy city in the land which the Lord thy God will give thee, come to poverty: thou shalt not harden thy heart, nor close thy hand,"
+        "text": "If one of thy brethren that dwelleth within the gates of thy city in the land which the Lord thy God will give thee, come to poverty: thou shalt not harden thy heart, nor close thy hand,",
+        "paragraph_start": true
       },
       "8": {
         "text": "But shalt open it to the poor man, thou shalt lend him, that which thou perceivest he hath need of."
@@ -1477,7 +1545,8 @@
         "text": "There will not be wanting poor in the land of thy habitation: therefore I command thee to open thy hand to thy needy and poor brother, that liveth in the land."
       },
       "12": {
-        "text": "When thy brother a Hebrew man, or Hebrew woman is sold to thee, and hath served thee six years, in the seventh year thou shalt let him go free:"
+        "text": "When thy brother a Hebrew man, or Hebrew woman is sold to thee, and hath served thee six years, in the seventh year thou shalt let him go free:",
+        "paragraph_start": true
       },
       "13": {
         "text": "And when thou sendest him out free, thou shalt not let him go away empty:"
@@ -1498,7 +1567,8 @@
         "text": "Turn not away thy eyes from them when thou makest them tree: because he hath served thee six years according to the wages of a hireling: that the Lord thy God may bless thee in all the works that thou dost."
       },
       "19": {
-        "text": "Of the firstlings, that come of thy herds and thy sheep, thou shalt sanctify to the Lord thy God whatsoever is of the male sex. Thou shalt not work with the firstling of a bullock, and thou shalt not shear the firstlings of thy sheep."
+        "text": "Of the firstlings, that come of thy herds and thy sheep, thou shalt sanctify to the Lord thy God whatsoever is of the male sex. Thou shalt not work with the firstling of a bullock, and thou shalt not shear the firstlings of thy sheep.",
+        "paragraph_start": true
       },
       "20": {
         "text": "In the sight of the Lord thy God shalt thou eat them every year, in the place that the Lord shall choose, thou and thy house."
@@ -1515,7 +1585,8 @@
     },
     "16": {
       "1": {
-        "text": "Observe the month of new corn, which is the first of the spring, that thou mayst celebrate the phase to the Lord thy God: because in this month the Lord thy God brought thee out of Egypt by night."
+        "text": "Observe the month of new corn, which is the first of the spring, that thou mayst celebrate the phase to the Lord thy God: because in this month the Lord thy God brought thee out of Egypt by night.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And thou shalt sacrifice the phase to the Lord thy God, of sheep, and of oxen, in the place which the Lord thy God shall choose, that his name may dwell there."
@@ -1539,7 +1610,8 @@
         "text": "Six days shalt thou eat unleavened bread: and on the seventh day, because it is the assembly of the Lord thy God, thou shalt do no work."
       },
       "9": {
-        "text": "Thou shalt number unto thee seven weeks from that day, wherein thou didst put the sickle to the corn."
+        "text": "Thou shalt number unto thee seven weeks from that day, wherein thou didst put the sickle to the corn.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And thou shalt celebrate the festival of weeks to the Lord thy God, a voluntary oblation of thy hand, which thou shalt offer according to the blessing of the Lord thy God."
@@ -1551,7 +1623,8 @@
         "text": "And thou shalt remember that thou wast a servant in Egypt: and thou shalt keep and do the things that are commanded."
       },
       "13": {
-        "text": "Thou shalt celebrate the solemnity also of tabernacles seven days, when thou hast gathered in thy fruit of the barnfloor and of the winepress."
+        "text": "Thou shalt celebrate the solemnity also of tabernacles seven days, when thou hast gathered in thy fruit of the barnfloor and of the winepress.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And thou shalt make merry in thy festival time, thou, thy son, and thy daughter, thy manservant, and thy maidservant, the Levite also and the stranger, and the fatherless and the widow that are within thy gates."
@@ -1560,13 +1633,15 @@
         "text": "Seven days shalt thou celebrate feasts to the Lord thy God in the place which the Lord shall choose: and the Lord thy God will bless thee in all thy fruits, and in every work of thy hands, and thou shalt be in joy."
       },
       "16": {
-        "text": "Three times in a year shall all thy males appear before the Lord thy God in the place which he shall choose: in the feast of unleavened bread, in the feast of weeks, and in the feast of tabernacles. No one shall appear with his hands empty before the Lord:"
+        "text": "Three times in a year shall all thy males appear before the Lord thy God in the place which he shall choose: in the feast of unleavened bread, in the feast of weeks, and in the feast of tabernacles. No one shall appear with his hands empty before the Lord:",
+        "paragraph_start": true
       },
       "17": {
         "text": "But every one shall offer according to what he hath, according to the blessing of the Lord his God, which he shall give him."
       },
       "18": {
-        "text": "Thou shalt appoint judges and magistrates in all thy gates, which the Lord thy God shall give thee, in all thy tribes: that they may judge the people with just judgment,"
+        "text": "Thou shalt appoint judges and magistrates in all thy gates, which the Lord thy God shall give thee, in all thy tribes: that they may judge the people with just judgment,",
+        "paragraph_start": true
       },
       "19": {
         "text": "And not go aside to either part. Thou shalt not accept person nor gifts: for gifts blind the eyes of the wise, and change the words of the just."
@@ -1575,7 +1650,8 @@
         "text": "Thou shalt follow justly after that which is just: that thou mayst live and possess the land, which the Lord thy God shall give thee."
       },
       "21": {
-        "text": "Thou shalt plant no grove, nor any tree near the altar of the Lord thy God:"
+        "text": "Thou shalt plant no grove, nor any tree near the altar of the Lord thy God:",
+        "paragraph_start": true
       },
       "22": {
         "text": "Neither shalt thou make nor set up to thyself a statue: which things the Lord thy God hateth."
@@ -1583,10 +1659,12 @@
     },
     "17": {
       "1": {
-        "text": "Thou shalt not sacrifice to the Lord thy God a sheep, or an ox, wherein there is blemish, or any fault: for that is an abomination to the Lord thy God."
+        "text": "Thou shalt not sacrifice to the Lord thy God a sheep, or an ox, wherein there is blemish, or any fault: for that is an abomination to the Lord thy God.",
+        "paragraph_start": true
       },
       "2": {
-        "text": "When there shall be found among you within any of thy gates, which the Lord thy God shall give thee, man or woman that do evil in the sight of the Lord thy God, and transgress his covenant,"
+        "text": "When there shall be found among you within any of thy gates, which the Lord thy God shall give thee, man or woman that do evil in the sight of the Lord thy God, and transgress his covenant,",
+        "paragraph_start": true
       },
       "3": {
         "text": "So as to go and serve strange gods, and adore them, the sun and the moon. and all the host of heaven, which I have not commanded:",
@@ -1608,6 +1686,7 @@
       },
       "8": {
         "text": "If thou perceive that there be among you a hard and doubtful matter in judgment between blood and blood, cause and cause, leprosy and leprosy: and thou see that the words of the judges within thy gates do vary: arise, and go up to the place, which the Lord thy God shall choose.",
+        "paragraph_start": true,
         "footnotes": [
           "If thou perceive, etc.... Here we see what authority God was pleased to give to the church guides of the Old Testament, in deciding, without appeal, all controversies relating to the law; promising that they should not err therein; and surely he has not done less for the church guides of the New Testament."
         ]
@@ -1628,7 +1707,8 @@
         "text": "And all the people hearing it shall fear, that no one afterwards swell with pride."
       },
       "14": {
-        "text": "When thou art come into the land, which the Lord thy God will give thee, and possessest it, and shalt say: I will set a king over me, as all nations have that are round about:"
+        "text": "When thou art come into the land, which the Lord thy God will give thee, and possessest it, and shalt say: I will set a king over me, as all nations have that are round about:",
+        "paragraph_start": true
       },
       "15": {
         "text": "Thou shalt set him whom the Lord thy God shall choose out of the number of thy brethren. Thou mayst not make a man of another nation king, that is not thy brother."
@@ -1651,13 +1731,15 @@
     },
     "18": {
       "1": {
-        "text": "The priests and Levites, and all that are of the same tribe, shall have no part nor inheritance with the rest of Israel, because they shall eat the sacrifices of the Lord, and his oblations,"
+        "text": "The priests and Levites, and all that are of the same tribe, shall have no part nor inheritance with the rest of Israel, because they shall eat the sacrifices of the Lord, and his oblations,",
+        "paragraph_start": true
       },
       "2": {
         "text": "And they shall receive nothing else. of the possession of their brethren: for the Lord himself is their inheritance, as he hath said to them."
       },
       "3": {
-        "text": "This shall be the priest’s due from the people, and from them that offer victims: whether they sacrifice an ox, or a sheep, they shall give to the priest the shoulder and the breast:"
+        "text": "This shall be the priest’s due from the people, and from them that offer victims: whether they sacrifice an ox, or a sheep, they shall give to the priest the shoulder and the breast:",
+        "paragraph_start": true
       },
       "4": {
         "text": "The firstfruits also of corn, of wine, and of oil, and a part of the wool from the shearing of their sheep."
@@ -1666,7 +1748,8 @@
         "text": "For the Lord thy God hath chosen him of all thy tribes, to stand and to minister to the name of the Lord, him and his sons for ever."
       },
       "6": {
-        "text": "If a Levite go out of any one of the cities throughout all Israel, in which he dwelleth, and have a longing mind to come to the place which the Lord shall choose,"
+        "text": "If a Levite go out of any one of the cities throughout all Israel, in which he dwelleth, and have a longing mind to come to the place which the Lord shall choose,",
+        "paragraph_start": true
       },
       "7": {
         "text": "He shall minister in the name of the Lord his God, as all his brethren the Levites do, that shall stand at that time before the Lord."
@@ -1675,7 +1758,8 @@
         "text": "He shall receive the same portion of food that the rest do: besides that which is due to him in his own city, by succession from his fathers."
       },
       "9": {
-        "text": "When thou art come into the land which the Lord thy God shall give thee, beware lest thou have a mind to imitate the abominations of those nations."
+        "text": "When thou art come into the land which the Lord thy God shall give thee, beware lest thou have a mind to imitate the abominations of those nations.",
+        "paragraph_start": true
       },
       "10": {
         "text": "Neither let there be found among you any one that shall expiate his son or daughter, making them to pass through the fire: or that consulteth soothsayers, or observeth dreams and omens, neither let there be any wizard,"
@@ -1693,7 +1777,8 @@
         "text": "These nations, whose land thou shalt possess, hearken to soothsayers and diviners: but thou art otherwise instructed by the Lord thy God."
       },
       "15": {
-        "text": "The Lord thy God will raise up to thee a PROPHET of thy nation and of thy brethren like unto me: him thou shalt hear:"
+        "text": "The Lord thy God will raise up to thee a PROPHET of thy nation and of thy brethren like unto me: him thou shalt hear:",
+        "paragraph_start": true
       },
       "16": {
         "text": "As thou desiredst of the Lord thy God in Horeb, when the assembly was gathered together, and saidst: Let me not hear any more the voice of the Lord my God, neither let me see any more this exceeding great fire, lest I die."
@@ -1719,7 +1804,8 @@
     },
     "19": {
       "1": {
-        "text": "When the Lord thy God hath destroyed the nations, whose land he will deliver to thee, and thou shalt possess it, and shalt dwell in the cities and houses thereof:"
+        "text": "When the Lord thy God hath destroyed the nations, whose land he will deliver to thee, and thou shalt possess it, and shalt dwell in the cities and houses thereof:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Thou shalt separate to thee three cities in the midst of the land, which the Lord will give thee in possession,"
@@ -1728,7 +1814,8 @@
         "text": "Paving diligently the way: and thou shalt divide the whole province of thy land equally into three parts: that he who is forced to flee for manslaughter, may have near at hand whither to escape."
       },
       "4": {
-        "text": "This shall be the law of the slayer that fleeth, whose life is to be saved: He that killeth his neighbour ignorantly, and who is proved to have had no hatred against him yesterday and the day before:"
+        "text": "This shall be the law of the slayer that fleeth, whose life is to be saved: He that killeth his neighbour ignorantly, and who is proved to have had no hatred against him yesterday and the day before:",
+        "paragraph_start": true
       },
       "5": {
         "text": "But to have gone with him to the wood to hew wood, and in cutting down the tree the axe slipped out of his hand, and the iron slipping from the handle struck his friend, and killed him: he shall flee to one of the cities aforesaid, and live:"
@@ -1749,7 +1836,8 @@
         "text": "That innocent blood may not be shed in the midst of the land which the Lord thy God will give thee to possess, lest thou be guilty of blood."
       },
       "11": {
-        "text": "But if any man hating his neighbour, lie in wait for his life, and rise and strike him, and he die, and he flee to one of the cities aforesaid,"
+        "text": "But if any man hating his neighbour, lie in wait for his life, and rise and strike him, and he die, and he flee to one of the cities aforesaid,",
+        "paragraph_start": true
       },
       "12": {
         "text": "The ancients of his city shall send, and take him out of the place of refuge, and shall deliver him into the hand of the kinsman of him whose blood was shed, and he shall die."
@@ -1758,13 +1846,16 @@
         "text": "Thou shalt not pity him, and thou shalt take away the guilt of innocent blood out of Israel, that it may be well with thee."
       },
       "14": {
-        "text": "Thou shalt not take nor remove thy neighbour’s landmark, which thy predecessors have set in thy possession. which the Lord thy God will give thee in the land that thou shalt receive to possess."
+        "text": "Thou shalt not take nor remove thy neighbour’s landmark, which thy predecessors have set in thy possession. which the Lord thy God will give thee in the land that thou shalt receive to possess.",
+        "paragraph_start": true
       },
       "15": {
-        "text": "One witness shall not rise up against any man, whatsoever the sin or wickedness be: but in the mouth of two or three witnesses every word shall stand."
+        "text": "One witness shall not rise up against any man, whatsoever the sin or wickedness be: but in the mouth of two or three witnesses every word shall stand.",
+        "paragraph_start": true
       },
       "16": {
-        "text": "If a lying witness stand against a man, accusing him of transgression,"
+        "text": "If a lying witness stand against a man, accusing him of transgression,",
+        "paragraph_start": true
       },
       "17": {
         "text": "Both of them, between whom the controversy is, shall stand before the Lord in the sight of the priests and the judges that shall be in those days."
@@ -1784,7 +1875,8 @@
     },
     "20": {
       "1": {
-        "text": "If thou go out to war against thy enemies, and see horsemen and chariots, and the numbers of the enemy’s army greater than thine, thou shalt not fear them: because the Lord thy God is with thee, who brought thee out of the land of Egypt."
+        "text": "If thou go out to war against thy enemies, and see horsemen and chariots, and the numbers of the enemy’s army greater than thine, thou shalt not fear them: because the Lord thy God is with thee, who brought thee out of the land of Egypt.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And when the battle is now at hand, the priest shall stand before the army, and shall speak to the people in this manner:"
@@ -1796,7 +1888,8 @@
         "text": "Because the Lord your God is in the midst of you, and will fight for you against your enemies, to deliver you from danger."
       },
       "5": {
-        "text": "And the captains shall proclaim through every band in the hearing of the army: What man is there, that hath built a new house, and hath not dedicated it? let him go and return to his house, lest he die in the battle, and another man dedicate it."
+        "text": "And the captains shall proclaim through every band in the hearing of the army: What man is there, that hath built a new house, and hath not dedicated it? let him go and return to his house, lest he die in the battle, and another man dedicate it.",
+        "paragraph_start": true
       },
       "6": {
         "text": "What man is there, that hath planted a vineyard, and hath not as yet made it to be common, whereof all men may eat? let him go, and return to his house, lest he die in the battle, and another man execute his office."
@@ -1811,7 +1904,8 @@
         "text": "And when the captains of the army shall hold their peace, and have made an end of speaking, every man shall prepare their bands to fight."
       },
       "10": {
-        "text": "If at any time thou come to fight against a city, thou shalt first offer it peace."
+        "text": "If at any time thou come to fight against a city, thou shalt first offer it peace.",
+        "paragraph_start": true
       },
       "11": {
         "text": "If they receive it, and open the gates to thee, all the people that are therein, shall be saved, and shall serve thee paying tribute."
@@ -1838,7 +1932,8 @@
         "text": "Lest they teach you to do all the abominations which they have done to their gods: and you should sin against the Lord your God."
       },
       "19": {
-        "text": "When thou hast besieged a city a long time, and hath compassed it with bulwarks to take it, thou shalt not cut down the trees that may be eaten of, neither shalt thou spoil the country round about with axes: for it is a tree, and not a man, neither can it increase the number of them that fight against thee."
+        "text": "When thou hast besieged a city a long time, and hath compassed it with bulwarks to take it, thou shalt not cut down the trees that may be eaten of, neither shalt thou spoil the country round about with axes: for it is a tree, and not a man, neither can it increase the number of them that fight against thee.",
+        "paragraph_start": true
       },
       "20": {
         "text": "But if there be any trees that are not fruitful, but wild, and fit for other uses, cut them down, and make engines, until thou take the city, which fighteth against thee."
@@ -1846,7 +1941,8 @@
     },
     "21": {
       "1": {
-        "text": "Then there shall be found in the land, which the Lord thy God will give thee, the corpse of a man slain, and it is not known who is guilty of the murder,"
+        "text": "Then there shall be found in the land, which the Lord thy God will give thee, the corpse of a man slain, and it is not known who is guilty of the murder,",
+        "paragraph_start": true
       },
       "2": {
         "text": "Thy ancients and judges shall go out, and shall measure from the place where the body lieth the distance of every city round about:"
@@ -1873,7 +1969,8 @@
         "text": "And thou shalt be free from the innocent’s blood, that was shed, when thou shalt have done what the Lord hath commanded thee."
       },
       "10": {
-        "text": "If thou go out to fight against thy enemies, and the Lord thy God deliver them into thy hand, and thou lead them away captives,"
+        "text": "If thou go out to fight against thy enemies, and the Lord thy God deliver them into thy hand, and thou lead them away captives,",
+        "paragraph_start": true
       },
       "11": {
         "text": "And seest in the number of the captives a beautiful woman, and lovest her, and wilt have her to wife,"
@@ -1888,7 +1985,8 @@
         "text": "Rut if afterwards she please thee not, thou shalt let her go free, but thou mayst not sell her for money nor oppress her by might because thou hast humbled her."
       },
       "15": {
-        "text": "If a man have two wives, one beloved, and the other hated, and they have had children by him, and the son of the hated be the firstborn,"
+        "text": "If a man have two wives, one beloved, and the other hated, and they have had children by him, and the son of the hated be the firstborn,",
+        "paragraph_start": true
       },
       "16": {
         "text": "And he meaneth to divide his substance among his sons: he may not make the son of the beloved the firstborn, and prefer him before the son of the hated."
@@ -1897,7 +1995,8 @@
         "text": "But he shall acknowledge the son of the hated for the firstborn, and shall give him a double portion of all he hath: for this is the first of his children, and to him are due the first birthrights."
       },
       "18": {
-        "text": "If a man have a stubborn and unruly son, who will not hear the commandments of his father or mother, and being corrected, slighteth obedience:"
+        "text": "If a man have a stubborn and unruly son, who will not hear the commandments of his father or mother, and being corrected, slighteth obedience:",
+        "paragraph_start": true
       },
       "19": {
         "text": "They shall take him and bring him to the ancients of his city, and to the gate of judgment,"
@@ -1909,7 +2008,8 @@
         "text": "The people of the city shall stone him: and he shall die, that you may take away the evil out of the midst of you, and all Israel hearing it may be afraid."
       },
       "22": {
-        "text": "When a man hath committed a crime for which he is to be punished with death, and being condemned to die is hanged on a gibbet:"
+        "text": "When a man hath committed a crime for which he is to be punished with death, and being condemned to die is hanged on a gibbet:",
+        "paragraph_start": true
       },
       "23": {
         "text": "His body shall not remain upon the tree, but shall be buried the same day: for he is accursed of God that hangeth on a tree: and thou shalt not defile thy land, which the Lord thy God shall give thee in possession."
@@ -1917,7 +2017,8 @@
     },
     "22": {
       "1": {
-        "text": "Thou shalt not pass by if thou seest thy brother’s ox, or his sheep go astray: but thou shalt bring them back to thy brother."
+        "text": "Thou shalt not pass by if thou seest thy brother’s ox, or his sheep go astray: but thou shalt bring them back to thy brother.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And if thy brother be not nigh, or thou know him not: thou shalt bring them to thy house, and they shall be with thee until thy brother seek them, and receive them."
@@ -1926,13 +2027,16 @@
         "text": "Thou shalt do in like manner with his ass, and with his raiment, and with every thing that is thy brother’s, which is lost: if thou find it, neglect it not as pertaining to another."
       },
       "4": {
-        "text": "If thou see thy brother’s ass or his ox to be fallen down in the way, thou shalt not slight it, but shalt lift it up with him."
+        "text": "If thou see thy brother’s ass or his ox to be fallen down in the way, thou shalt not slight it, but shalt lift it up with him.",
+        "paragraph_start": true
       },
       "5": {
-        "text": "A woman shall not be clothed with man’s apparel, neither shall a man use woman’s apparel: for he that doeth these things is abominable before God."
+        "text": "A woman shall not be clothed with man’s apparel, neither shall a man use woman’s apparel: for he that doeth these things is abominable before God.",
+        "paragraph_start": true
       },
       "6": {
         "text": "If thou find as thou walkest by the way, a bird’s nest in a tree, or on the ground, and the dam sitting upon the young or upon the eggs: thou shalt not take her with her young:",
+        "paragraph_start": true,
         "footnotes": [
           "Thou shalt not take, etc. This was to shew them to exercise a certain mercy even to irrational creatures; and by that means to train them up to a horror of cruelty; and to the exercise of humanity and mutual charity one to another."
         ]
@@ -1942,24 +2046,30 @@
       },
       "8": {
         "text": "When thou buildest a new house, thou shalt make a battlement to the roof round about: lest blood be shed in thy house, and thou be guilty, if any one slip, and fall down headlong.",
+        "paragraph_start": true,
         "footnotes": [
           "Battlement.... This precaution was necessary, because all their houses had flat tops, and it was usual to walk and to converse together upon them."
         ]
       },
       "9": {
-        "text": "Thou shalt not sow thy vineyard with divers seeds: lest both the seed which thou hast sown, and the fruit of the vineyard, be sanctified together."
+        "text": "Thou shalt not sow thy vineyard with divers seeds: lest both the seed which thou hast sown, and the fruit of the vineyard, be sanctified together.",
+        "paragraph_start": true
       },
       "10": {
-        "text": "Thou shalt not plough with an ox and an ass together."
+        "text": "Thou shalt not plough with an ox and an ass together.",
+        "paragraph_start": true
       },
       "11": {
-        "text": "Thou shalt not wear a garment that is woven of woollen and linen together."
+        "text": "Thou shalt not wear a garment that is woven of woollen and linen together.",
+        "paragraph_start": true
       },
       "12": {
-        "text": "Thou shalt make strings in the hem at the four corners of thy cloak, wherewith thou shalt be covered."
+        "text": "Thou shalt make strings in the hem at the four corners of thy cloak, wherewith thou shalt be covered.",
+        "paragraph_start": true
       },
       "13": {
-        "text": "If a man marry a wife, and afterwards hate her,"
+        "text": "If a man marry a wife, and afterwards hate her,",
+        "paragraph_start": true
       },
       "14": {
         "text": "And seek occasions to put her away, laying to her charge a very ill name, and say: I took this woman to wife, and going in to her, I found her not a virgin:"
@@ -1986,16 +2096,19 @@
         "text": "They shall cast her out of the doors of her father’s house, and the men of the city shall stone her to death, and she shall die: because she hath done a wicked thing in Israel, to play the whore in her father’s house: and thou shalt take away the evil out of the midst of thee."
       },
       "22": {
-        "text": "If a man lie with another man’s wife, they shall both die, that is to say, the adulterer and the adulteress: and thou shalt take away the evil out of Israel."
+        "text": "If a man lie with another man’s wife, they shall both die, that is to say, the adulterer and the adulteress: and thou shalt take away the evil out of Israel.",
+        "paragraph_start": true
       },
       "23": {
-        "text": "If a man have espoused a damsel that is a virgin, and some one find her in the city, and lie with her,"
+        "text": "If a man have espoused a damsel that is a virgin, and some one find her in the city, and lie with her,",
+        "paragraph_start": true
       },
       "24": {
         "text": "Thou shalt bring them both out to the gate of that city, and they shall be stoned: the damsel, because she cried not out, being in the city: the man, because he hath humbled his neighbour’s wife. And thou shalt take away the evil from the midst of thee."
       },
       "25": {
-        "text": "But if a man find a damsel that is betrothed, in the field, and taking hold of her, lie with her, he alone shall die:"
+        "text": "But if a man find a damsel that is betrothed, in the field, and taking hold of her, lie with her, he alone shall die:",
+        "paragraph_start": true
       },
       "26": {
         "text": "The damsel shall suffer nothing, neither is she guilty of death: for as a robber riseth against his brother, and taketh away his life, so also did the damsel suffer:"
@@ -2004,18 +2117,21 @@
         "text": "She was alone in the field: she cried, and there was no man to help her."
       },
       "28": {
-        "text": "If a man find a damsel that is a virgin, who is not espoused, and taking her, lie with her, and the matter come to judgment:"
+        "text": "If a man find a damsel that is a virgin, who is not espoused, and taking her, lie with her, and the matter come to judgment:",
+        "paragraph_start": true
       },
       "29": {
         "text": "He that lay with her shall give to the father of the maid fifty sides of silver, and shall have her to wife, because he hath humbled her: he may not put her away all the days of his life."
       },
       "30": {
-        "text": "No man shall take his father’s wife, nor remove his covering."
+        "text": "No man shall take his father’s wife, nor remove his covering.",
+        "paragraph_start": true
       }
     },
     "23": {
       "1": {
         "text": "An eunuch, whose testicles are broken or cut away, or yard cut off, shall not enter into the church of the Lord.",
+        "paragraph_start": true,
         "footnotes": [
           "Eunuch.... By these are meant, in the spiritual sense, such as are barren in good works. Ibid. Into the church.... That is, into the assembly or congregation of Israel, so as to have the privilege of an Israelite, or to be capable of any place or office among the people of God."
         ]
@@ -2036,22 +2152,26 @@
         "text": "Thou shalt not make peace with them, neither shalt thou seek their prosperity all the days of thy life for ever."
       },
       "7": {
-        "text": "Thou shalt not abhor the Edomite, because he is thy brother: nor the Egyptian, because thou wast a stranger in his land."
+        "text": "Thou shalt not abhor the Edomite, because he is thy brother: nor the Egyptian, because thou wast a stranger in his land.",
+        "paragraph_start": true
       },
       "8": {
         "text": "They that are born of them, in the third generation shall enter into the church of the Lord."
       },
       "9": {
-        "text": "When thou goest out to war against thy enemies, thou shalt keep thyself from every evil thing."
+        "text": "When thou goest out to war against thy enemies, thou shalt keep thyself from every evil thing.",
+        "paragraph_start": true
       },
       "10": {
-        "text": "If there be among you any man, that is defiled in a dream by night, he shall go forth out of the camp."
+        "text": "If there be among you any man, that is defiled in a dream by night, he shall go forth out of the camp.",
+        "paragraph_start": true
       },
       "11": {
         "text": "And shall not return, before he be washed with water in the evening: and after sunset he shall return into the camp."
       },
       "12": {
-        "text": "Thou shalt have a place without the camp, to which thou mayst go for the necessities of nature,"
+        "text": "Thou shalt have a place without the camp, to which thou mayst go for the necessities of nature,",
+        "paragraph_start": true
       },
       "13": {
         "text": "Carrying a paddle at thy girdle. And when thou sittest down, thou shalt dig round about, and with the earth that is dug up thou shalt cover"
@@ -2063,19 +2183,22 @@
         ]
       },
       "15": {
-        "text": "Thou shalt not deliver to his master the servant that is fled to thee."
+        "text": "Thou shalt not deliver to his master the servant that is fled to thee.",
+        "paragraph_start": true
       },
       "16": {
         "text": "He shall dwell with thee ill the place that shall please him, and shall rest, in one of thy cities: give him no trouble."
       },
       "17": {
-        "text": "There shall be no whore among the daughters of Israel, nor whoremonger among the sons of Israel."
+        "text": "There shall be no whore among the daughters of Israel, nor whoremonger among the sons of Israel.",
+        "paragraph_start": true
       },
       "18": {
         "text": "Thou shalt not offer the hire of a strumpet, nor the price of a dog, in the house of the Lord thy God, whatsoever it be that thou hast vowed: because both these are an abomination to the Lord thy God."
       },
       "19": {
-        "text": "Thou shalt not lend to thy brother money to usury, nor corn, nor any other thing:"
+        "text": "Thou shalt not lend to thy brother money to usury, nor corn, nor any other thing:",
+        "paragraph_start": true
       },
       "20": {
         "text": "But to the stranger. To thy brother thou shalt lend that which he wanteth, without usury: that the Lord thy God may bless thee in all thy works in the land, which thou shalt go in to possess.",
@@ -2170,7 +2293,8 @@
         ]
       },
       "21": {
-        "text": "When thou hast made a vow to the Lord thy God, thou shalt not delay to pay it: because the Lord thy God will require it. And if thou delay, it shall be imputed to thee for a sin."
+        "text": "When thou hast made a vow to the Lord thy God, thou shalt not delay to pay it: because the Lord thy God will require it. And if thou delay, it shall be imputed to thee for a sin.",
+        "paragraph_start": true
       },
       "22": {
         "text": "If thou wilt not promise, thou shalt be without sin."
@@ -2179,7 +2303,8 @@
         "text": "But that which is once gone out of thy lips, thou shalt observe, and shalt do as thou hast promised to the Lord thy God, and hast spoken with thy own will and with thy own mouth."
       },
       "24": {
-        "text": "Going into thy neighbour’s vineyard, thou mayst eat as many grapes as thou pleasest: but must carry none out with thee:"
+        "text": "Going into thy neighbour’s vineyard, thou mayst eat as many grapes as thou pleasest: but must carry none out with thee:",
+        "paragraph_start": true
       },
       "25": {
         "text": "If thou go into thy friend’s corn, thou mayst break the ears, and rub them in thy hand: but not reap them with a sickle."
@@ -2187,7 +2312,8 @@
     },
     "24": {
       "1": {
-        "text": "If a man take a wife, and have her, and she find not favour in his eyes, for some uncleanness: he shall write a bill of divorce, and shall give it in her hand, and send her out of his house."
+        "text": "If a man take a wife, and have her, and she find not favour in his eyes, for some uncleanness: he shall write a bill of divorce, and shall give it in her hand, and send her out of his house.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And when she is departed, and marrieth another husband,"
@@ -2199,22 +2325,27 @@
         "text": "The former husband cannot take her again to wife: because she is defiled, and is become abominable before the Lord: lest thou cause thy land to sin, which the Lord thy God shall give thee to possess."
       },
       "5": {
-        "text": "When a man hath lately taken a wife, he shall not go out to war, neither shall any public business be enjoined him, but he shall be free at home without fault, that for one year he may rejoice with his wife."
+        "text": "When a man hath lately taken a wife, he shall not go out to war, neither shall any public business be enjoined him, but he shall be free at home without fault, that for one year he may rejoice with his wife.",
+        "paragraph_start": true
       },
       "6": {
-        "text": "Thou shalt not take the nether, nor the upper millstone to pledge: for he hath pledged his life to thee."
+        "text": "Thou shalt not take the nether, nor the upper millstone to pledge: for he hath pledged his life to thee.",
+        "paragraph_start": true
       },
       "7": {
-        "text": "If any man be found soliciting his brother of the children of Israel, and selling him shall take a price, he shall be put to death, and thou shalt take away the evil from the midst of thee."
+        "text": "If any man be found soliciting his brother of the children of Israel, and selling him shall take a price, he shall be put to death, and thou shalt take away the evil from the midst of thee.",
+        "paragraph_start": true
       },
       "8": {
-        "text": "Observe diligently that thou incur not the stroke of the leprosy, but thou shalt do whatsoever the priests of the Levitical race shall teach thee, according to what I have commanded them, and fulfill thou it carefully."
+        "text": "Observe diligently that thou incur not the stroke of the leprosy, but thou shalt do whatsoever the priests of the Levitical race shall teach thee, according to what I have commanded them, and fulfill thou it carefully.",
+        "paragraph_start": true
       },
       "9": {
         "text": "Remember what the Lord your God did to Mary, in the way when you came out of Egypt."
       },
       "10": {
-        "text": "When thou shalt demand of thy neighbour any thing that he oweth thee, thou shalt not go into his house to take away a pledge:"
+        "text": "When thou shalt demand of thy neighbour any thing that he oweth thee, thou shalt not go into his house to take away a pledge:",
+        "paragraph_start": true
       },
       "11": {
         "text": "But then shalt stand without, and he shall bring out to thee what he hath."
@@ -2226,7 +2357,8 @@
         "text": "But thou shalt restore it to him presently before the going down of the sun: that he may sleep in his own raiment and bless thee, and thou mayst have justice before the Lord thy God."
       },
       "14": {
-        "text": "Thou shalt not refuse the hire of the needy, and the poor, whether he be thy brother, or a stranger that dwelleth with thee in the land, and is within thy gates:"
+        "text": "Thou shalt not refuse the hire of the needy, and the poor, whether he be thy brother, or a stranger that dwelleth with thee in the land, and is within thy gates:",
+        "paragraph_start": true
       },
       "15": {
         "text": "But thou shalt pay him the price of his labour the same day, before the going down of the sun, because he is poor, and with it maintaineth his life: lest he cry against thee to the Lord, and it be reputed to thee for a sin."
@@ -2235,13 +2367,15 @@
         "text": "The fathers shall not be put to death for the children, nor the children for the fathers, but every one shall die for his own sin."
       },
       "17": {
-        "text": "Thou shalt not pervert the judgment of the stranger nor of the fatherless, neither shalt thou take away the widow’s raiment for a pledge."
+        "text": "Thou shalt not pervert the judgment of the stranger nor of the fatherless, neither shalt thou take away the widow’s raiment for a pledge.",
+        "paragraph_start": true
       },
       "18": {
         "text": "Remember that thou wast a slave in Egypt, and the Lord thy God delivered thee from thence. Therefore I command thee to do this thing."
       },
       "19": {
-        "text": "When thou hast reaped the corn in thy field, and hast forgot and left a sheaf, thou shalt not return to take it away: but thou shalt suffer the stranger, and the fatherless and the widow to tabs it away: that the Lord thy God may bless thee in all the works of thy hands."
+        "text": "When thou hast reaped the corn in thy field, and hast forgot and left a sheaf, thou shalt not return to take it away: but thou shalt suffer the stranger, and the fatherless and the widow to tabs it away: that the Lord thy God may bless thee in all the works of thy hands.",
+        "paragraph_start": true
       },
       "20": {
         "text": "If thou have gathered the fruit of thy olive trees, thou shalt not return to gather whatsoever remaineth on the trees: but shalt leave it for the stranger, for the fatherless, and the widow."
@@ -2255,7 +2389,8 @@
     },
     "25": {
       "1": {
-        "text": "If there be a controversy between men, and they call upon the judges: they shall give the prize of justice to him whom they perceive to be just: and him whom they find to be wicked, they shall condemn of wickedness."
+        "text": "If there be a controversy between men, and they call upon the judges: they shall give the prize of justice to him whom they perceive to be just: and him whom they find to be wicked, they shall condemn of wickedness.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And if they see that the offender be worthy of stripes: they shall lay him down, and shall cause him to be beaten before them. According to the measure of the sin shall the measure also of the stripes be:"
@@ -2265,6 +2400,7 @@
       },
       "4": {
         "text": "Thou shalt not muzzle the ox that treadeth out thy corn on the floor.",
+        "paragraph_start": true,
         "footnotes": [
           "Not muzzle, etc.... St. Paul understands this of the spiritual labourer in the church of God, who is not to be denied his maintenance. 1 Cor. 9.8, 9, 10."
         ],
@@ -2308,7 +2444,8 @@
         ]
       },
       "5": {
-        "text": "When brethren dwell together, and one of them dieth without children, the wife of the deceased shall not marry to another: but his brother shall take her, and raise up seed for his brother:"
+        "text": "When brethren dwell together, and one of them dieth without children, the wife of the deceased shall not marry to another: but his brother shall take her, and raise up seed for his brother:",
+        "paragraph_start": true
       },
       "6": {
         "text": "And the first son he shall have of her he shall call by his name, that his name be not abolished out of Israel."
@@ -2326,13 +2463,15 @@
         "text": "And his name shall be called in Israel, the house of the unshod."
       },
       "11": {
-        "text": "If two men have words together, and one begin to fight against the other, and the other’s wife willing to deliver her husband out of the hand of the stronger, shall put forth her hand, and take him by the secrets,"
+        "text": "If two men have words together, and one begin to fight against the other, and the other’s wife willing to deliver her husband out of the hand of the stronger, shall put forth her hand, and take him by the secrets,",
+        "paragraph_start": true
       },
       "12": {
         "text": "Thou shalt cut off her hand, neither shalt thou be moved with any pity in her regard."
       },
       "13": {
-        "text": "Thou shalt not have divers weights in thy bag, a greater and a less:"
+        "text": "Thou shalt not have divers weights in thy bag, a greater and a less:",
+        "paragraph_start": true
       },
       "14": {
         "text": "Neither shall there be in thy house a greater bushel and a less."
@@ -2345,6 +2484,7 @@
       },
       "17": {
         "text": "Remember what Amalec did to thee in the way when thou camest out of Egypt:",
+        "paragraph_start": true,
         "footnotes": [
           "Amalec.... This order for destroying the Amalecites, in the mystical sense, sheweth how hateful they are to God, and what punishments they are to look for from his justice, who attack and discourage his servants when they are but just come out, as it were, of the Egypt of this wicked world and being yet weak and fainthearted, are but beginning their journey to the land of promise."
         ]
@@ -2358,7 +2498,8 @@
     },
     "26": {
       "1": {
-        "text": "And when thou art come into the land which the Lord thy God will give thee to possess, and hast conquered it, and dwellest in it:"
+        "text": "And when thou art come into the land which the Lord thy God will give thee to possess, and hast conquered it, and dwellest in it:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Thou shalt take the first of all thy fruits, and put then? in a basket, and shalt go to the place which the Lord thy God shall choose, that his name may be invocated there:"
@@ -2408,7 +2549,8 @@
         "text": "And thou shalt feast in all the good things which the Lord thy God hath given thee, and thy house, thou and the Levite, and the stranger that is with thee."
       },
       "12": {
-        "text": "When thou hast made an end of tithing all thy fruits, in the third year of tithes thou shalt give it to the Levite, and to the stranger, and to the fatherless, and to the widow, that they may eat within thy gates, and be filled:"
+        "text": "When thou hast made an end of tithing all thy fruits, in the third year of tithes thou shalt give it to the Levite, and to the stranger, and to the fatherless, and to the widow, that they may eat within thy gates, and be filled:",
+        "paragraph_start": true
       },
       "13": {
         "text": "And thou shalt speak thus in the sight of the Lord thy God: I have taken that which was sanctified out of my house, and I have given it to the Levite, and to the stranger, and to the fatherless, and to the widow, as thou hast commanded me: I have not transgressed thy commandments nor forgotten thy precepts."
@@ -2420,7 +2562,8 @@
         "text": "Look from thy sanctuary, and thy high habitation of heaven, and bless thy people Israel, and the land which thou hast given us, as thou didst swear to our fathers, a land flowing with milk and honey."
       },
       "16": {
-        "text": "This day the Lord thy God hath commanded thee to do these commandments and judgments: and to keep and fulfill them with all thy heart, and with all thy soul."
+        "text": "This day the Lord thy God hath commanded thee to do these commandments and judgments: and to keep and fulfill them with all thy heart, and with all thy soul.",
+        "paragraph_start": true
       },
       "17": {
         "text": "Thou hast chosen the Lord this day to be thy God, and to walk in his ways and keep his ceremonies, and precepts, and judgments, and obey his command."
@@ -2434,7 +2577,8 @@
     },
     "27": {
       "1": {
-        "text": "And Moses with the ancients of Israel commanded the people, saying: Keep every commandment that I command you this day."
+        "text": "And Moses with the ancients of Israel commanded the people, saying: Keep every commandment that I command you this day.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And when you are passed over the Jordan into the land which the Lord thy God will give thee, thou shalt set up great stones, and shalt plaster them over with plaster,"
@@ -2461,10 +2605,12 @@
         "text": "And Moses and the priests of the race of Levi said to all Israel: Attend, and hear, O Israel: This day thou art made the people of the Lord thy God."
       },
       "10": {
-        "text": "Thou shalt hear his voice, and do the commandments and justices which I command thee."
+        "text": "Thou shalt hear his voice, and do the commandments and justices which I command thee.",
+        "paragraph_start": true
       },
       "11": {
-        "text": "And Moses commanded the people in that day, saying:"
+        "text": "And Moses commanded the people in that day, saying:",
+        "paragraph_start": true
       },
       "12": {
         "text": "These shall stand upon mount Garizim to bless the people, when you are passed the Jordan: Simeon, Levi, Juda, Issachar, Joseph, and Benjamin."
@@ -2473,7 +2619,8 @@
         "text": "And over against them shall stand on mount Hebal to curse: Ruben, Gad, and Aser, and Zabulon, Dan, and Nephtali."
       },
       "14": {
-        "text": "And the Levites shall pronounce, and say to all the men of Israel with a loud voice:"
+        "text": "And the Levites shall pronounce, and say to all the men of Israel with a loud voice:",
+        "paragraph_start": true
       },
       "15": {
         "text": "Cursed be the man that maketh a graven and molten thing, the abomination of the Lord, the work of the hands of artificers, and shall put it in a secret place: and all the people shall answer and say: Amen."
@@ -2494,7 +2641,8 @@
         "text": "Cursed be he that lieth with his father’s wife, and uncovereth his bed: and all the people shall say: Amen."
       },
       "21": {
-        "text": "Cursed be he that lieth with any beast: and all the people shall say: Amen."
+        "text": "Cursed be he that lieth with any beast: and all the people shall say: Amen.",
+        "paragraph_start": true
       },
       "22": {
         "text": "Cursed be he that lieth with his sister, the daughter of his father, or of his mother: and all the people shall say: Amen."
@@ -2514,7 +2662,8 @@
     },
     "28": {
       "1": {
-        "text": "Now if thou wilt hear the voice of the Lord thy God, to do and keep all his commandments, which I command thee this day, the Lord thy God will make thee higher than all the nations that are on the earth."
+        "text": "Now if thou wilt hear the voice of the Lord thy God, to do and keep all his commandments, which I command thee this day, the Lord thy God will make thee higher than all the nations that are on the earth.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And all these blessings shall come upon thee and overtake thee: yet so if thou hear his precepts,",
@@ -2538,7 +2687,8 @@
         "text": "The Lord shall cause thy enemies, that rise up against thee, to fall down before thy face: one way shall they come out against thee, and seven ways shall they flee before thee."
       },
       "8": {
-        "text": "The Lord will send forth a blessing upon thy storehouses, and upon all the works of thy hands: and will bless thee in the land that thou shalt receive."
+        "text": "The Lord will send forth a blessing upon thy storehouses, and upon all the works of thy hands: and will bless thee in the land that thou shalt receive.",
+        "paragraph_start": true
       },
       "9": {
         "text": "The Lord will raise thee up to be a holy people to himself, as he swore to thee: if thou keep the commandments of the Lord thy God, and walk in his ways."
@@ -2560,6 +2710,7 @@
       },
       "15": {
         "text": "But if thou wilt not hear the voice of the Lord thy God, to keep and to do all his commandments and ceremonies, which I command thee this day, all these curses shall come upon thee, and overtake thee.",
+        "paragraph_start": true,
         "footnotes": [
           "All these curses, etc.... Thus God dealt with the transgressors of his law in the Old Testament: but now he often suffers sinners to prosper in this world, rewarding them for some little good they have done, and reserving their punishment for the other world."
         ]
@@ -2583,7 +2734,8 @@
         "text": "May the Lord set the pestilence upon thee, until he consume thee out of the land, which thou shalt go in to possess."
       },
       "22": {
-        "text": "May the Lord afflict thee with miserable want, with the fever and with cold, with burning and with heat, and with corrupted air and with blasting, and pursue thee till thou perish."
+        "text": "May the Lord afflict thee with miserable want, with the fever and with cold, with burning and with heat, and with corrupted air and with blasting, and pursue thee till thou perish.",
+        "paragraph_start": true
       },
       "23": {
         "text": "Be the heaven, that is over thee, of brass: and the ground thou treadest on, of iron."
@@ -2604,7 +2756,8 @@
         "text": "The Lord strike thee with madness and blindness and fury of mind."
       },
       "29": {
-        "text": "And mayst thou grope at midday as the blind is wont to grope in the dark, and not make straight thy ways. And mayst thou at all times suffer wrong, and be oppressed with violence, and mayst thou have no one to deliver thee."
+        "text": "And mayst thou grope at midday as the blind is wont to grope in the dark, and not make straight thy ways. And mayst thou at all times suffer wrong, and be oppressed with violence, and mayst thou have no one to deliver thee.",
+        "paragraph_start": true
       },
       "30": {
         "text": "Mayst thou take a wife, and another sleep with her. Mayst thou build a house, and not dwell therein. Mayest thou plant a vineyard and not gather the vintage thereof."
@@ -2625,7 +2778,8 @@
         "text": "May the Lord strike thee with a very sore ulcer in the knees and in the legs, and be thou incurable from the sole of the foot to the top of the head."
       },
       "36": {
-        "text": "The Lord shall bring thee, and thy king, whom thou shalt have appointed over thee, into a nation which thou and thy fathers know not: and there thou shalt serve strange gods, wood and stone."
+        "text": "The Lord shall bring thee, and thy king, whom thou shalt have appointed over thee, into a nation which thou and thy fathers know not: and there thou shalt serve strange gods, wood and stone.",
+        "paragraph_start": true
       },
       "37": {
         "text": "And thou shalt be lost, as a proverb and a byword to all people, among whom the Lord shall bring thee in."
@@ -2652,7 +2806,8 @@
         "text": "He shall lend to thee, and thou shalt not lend to him. He shall be as the head, and thou shalt be the tail."
       },
       "45": {
-        "text": "And all these curses shall come upon thee, and shall pursue and overtake thee, till thou perish: because thou heardst not the voice of the Lord thy God, and didst not keep his commandments and ceremonies which he commanded thee."
+        "text": "And all these curses shall come upon thee, and shall pursue and overtake thee, till thou perish: because thou heardst not the voice of the Lord thy God, and didst not keep his commandments and ceremonies which he commanded thee.",
+        "paragraph_start": true
       },
       "46": {
         "text": "And they shall be as signs and wonders on thee, and on thy seed for ever."
@@ -2673,7 +2828,8 @@
         "text": "And will devour the fruit of thy cattle, and the fruits of thy land: until thou be destroyed, and will leave thee no wheat, nor wine, nor oil, nor herds of oxen, nor flocks of sheep: until he destroy thee."
       },
       "52": {
-        "text": "And consume thee in all thy cities, and thy strong and high walls be brought down, wherein thou trustedst in all thy land. Thou shalt be besieged within thy gates in all thy land which the Lord thy God will give thee:"
+        "text": "And consume thee in all thy cities, and thy strong and high walls be brought down, wherein thou trustedst in all thy land. Thou shalt be besieged within thy gates in all thy land which the Lord thy God will give thee:",
+        "paragraph_start": true
       },
       "53": {
         "text": "And thou shalt eat the fruit of thy womb, and the flesh of thy sons and of thy daughters, which the Lord thy God shall give thee, in the distress and extremity wherewith thy enemy shall oppress thee."
@@ -2700,7 +2856,8 @@
         "text": "And he shall bring back on thee all the afflictions of Egypt, which thou wast afraid of, and they shall stick fast to thee."
       },
       "61": {
-        "text": "Moreover the Lord will bring upon thee all the diseases, and plagues, that are not written in the volume of this law till he consume thee:"
+        "text": "Moreover the Lord will bring upon thee all the diseases, and plagues, that are not written in the volume of this law till he consume thee:",
+        "paragraph_start": true
       },
       "62": {
         "text": "And you shall remain few in number, who before were as the stars of heaven for multitude, because thou heardst not the voice of the Lord thy God."
@@ -2726,10 +2883,12 @@
     },
     "29": {
       "1": {
-        "text": "These are the words of the covenant which the Lord commanded Moses to make with the children of Israel in the land of Moab: beside that covenant which he made with them in Horeb."
+        "text": "These are the words of the covenant which the Lord commanded Moses to make with the children of Israel in the land of Moab: beside that covenant which he made with them in Horeb.",
+        "paragraph_start": true
       },
       "2": {
-        "text": "And Moses called all Israel, and said to them: You have seen all the things that the Lord did before you in the land of Egypt to Pharao, and to all his servants, and to his whole land."
+        "text": "And Moses called all Israel, and said to them: You have seen all the things that the Lord did before you in the land of Egypt to Pharao, and to all his servants, and to his whole land.",
+        "paragraph_start": true
       },
       "3": {
         "text": "The great temptations, which thy eyes have seen, those mighty signs and wonders,"
@@ -2756,7 +2915,8 @@
         "text": "Keep therefore the words of this covenant, and fulfill them: that you may understand all that you do."
       },
       "10": {
-        "text": "You all stand this day before the Lord your God, your princes, and tribes, and ancients, and doctors, all the people of Israel,"
+        "text": "You all stand this day before the Lord your God, your princes, and tribes, and ancients, and doctors, all the people of Israel,",
+        "paragraph_start": true
       },
       "11": {
         "text": "Your children and your wives, and the stranger that abideth with thee in the camp, besides the hewers of wood, and them that bring water:"
@@ -2784,6 +2944,7 @@
       },
       "19": {
         "text": "And when he shall hear the words of this oath, he should bless himself in his heart saying: I shall have peace, and will walk on in the naughtiness of my heart: and the drunken may consume the thirsty,",
+        "paragraph_start": true,
         "footnotes": [
           "The drunken, etc., absumat ebria sitientem.... It is a proverbial expression, which may either be understood, as spoken by the sinner, blessing, that is, flattering himself in his sins with the imagination of peace, and so great an abundance as may satisfy, and as it were, consume all thirst and want: or it may be referred to the root of bitterness, spoken of before, which being drunken with sin may attract, and by that means consume, such as thirst after the like evils."
         ]
@@ -2824,7 +2985,8 @@
     },
     "30": {
       "1": {
-        "text": "Now when all these things shall be come upon thee, the blessing or the curse, which I have set forth before thee, and thou shalt be touched with repentance of thy heart among all the nations, into which the Lord thy God shall have scattered thee,"
+        "text": "Now when all these things shall be come upon thee, the blessing or the curse, which I have set forth before thee, and thou shalt be touched with repentance of thy heart among all the nations, into which the Lord thy God shall have scattered thee,",
+        "paragraph_start": true
       },
       "2": {
         "text": "And shalt return to him, and obey his commandments, as I command thee this day, thou and thy children, with all thy heart, and with all thy soul:"
@@ -2854,7 +3016,8 @@
         "text": "Yet so if thou hear the voice of the Lord thy God, and keep his precepts and ceremonies, which are written in this law: and return to the Lord thy God with all thy heart, and with all thy soul."
       },
       "11": {
-        "text": "This commandment, that I command thee this day is not above thee, nor far off from thee:"
+        "text": "This commandment, that I command thee this day is not above thee, nor far off from thee:",
+        "paragraph_start": true
       },
       "12": {
         "text": "Nor is it in heaven, that thou shouldst say: Which of us can go up to heaven to bring it unto us, and we may hear and fulfill it in work?"
@@ -2866,7 +3029,8 @@
         "text": "But the word is very nigh unto thee, in thy mouth and in thy heart, that thou mayst do it."
       },
       "15": {
-        "text": "Consider that I have set before thee this day life and good, and on the other hand death and evil:"
+        "text": "Consider that I have set before thee this day life and good, and on the other hand death and evil:",
+        "paragraph_start": true
       },
       "16": {
         "text": "That thou mayst love the Lord thy God, and walk in his ways, and keep his commandments and ceremonies and judgments, and thou mayst live, and he may multiply thee, and bless thee in the land, which thou shalt go in to possess."
@@ -2886,7 +3050,8 @@
     },
     "31": {
       "1": {
-        "text": "And Moses went, and spoke all these words to all Israel,"
+        "text": "And Moses went, and spoke all these words to all Israel,",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he said to them: I am this day a hundred and twenty years old, I can no longer go out and come in, especially as the Lord also hath said to me: O Thou shalt not pass over this Jordan."
@@ -2904,13 +3069,15 @@
         "text": "Do manfully and be of good heart: fear not, nor be ye dismayed at their sight: for the Lord thy God he himself is thy leader, and will not leave thee nor forsake thee."
       },
       "7": {
-        "text": "And Moses called Josue, and said to him before all Israel: Take courage, and be valiant: for thou shalt bring this people into the land which the Lord swore he would give to their fathers, and thou shalt divide it by lot."
+        "text": "And Moses called Josue, and said to him before all Israel: Take courage, and be valiant: for thou shalt bring this people into the land which the Lord swore he would give to their fathers, and thou shalt divide it by lot.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And the Lord who is your leader, he himself will be with thee: he will not leave thee, nor forsake thee: fear not, neither be dismayed."
       },
       "9": {
-        "text": "And Moses wrote this law, and delivered it to the priests the sons of Levi, who carried the ark of the covenant of the Lord, and to all the ancients of Israel."
+        "text": "And Moses wrote this law, and delivered it to the priests the sons of Levi, who carried the ark of the covenant of the Lord, and to all the ancients of Israel.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And he commanded them, saying: After seven years, in the year of remission, in the feast of tabernacles,"
@@ -2925,13 +3092,15 @@
         "text": "That their children also, who now are ignorant, may hear, and fear the Lord their God, all the days that they lire in the land whither you are going over the Jordan to possess it."
       },
       "14": {
-        "text": "And the Lord said to Moses: Behold the days of thy death are nigh: call Josue, and stand ye in the tabernacle of the testimony, that I may give him a charge. So Moses and Josue went and stood in the tabernacle of the testimony:"
+        "text": "And the Lord said to Moses: Behold the days of thy death are nigh: call Josue, and stand ye in the tabernacle of the testimony, that I may give him a charge. So Moses and Josue went and stood in the tabernacle of the testimony:",
+        "paragraph_start": true
       },
       "15": {
         "text": "And the Lord appeared there in the pillar of a cloud, which stood in the entry of the tabernacle."
       },
       "16": {
-        "text": "And the Lord said to Moses: Behold thou shalt sleep with thy fathers, and this people rising up will go a fornicating after strange gods in the land, to which it goeth in to dwell: there will they forsake me, and will make void the covenant, which I have made with them,"
+        "text": "And the Lord said to Moses: Behold thou shalt sleep with thy fathers, and this people rising up will go a fornicating after strange gods in the land, to which it goeth in to dwell: there will they forsake me, and will make void the covenant, which I have made with them,",
+        "paragraph_start": true
       },
       "17": {
         "text": "And my wrath shall be kindled against them in that day: and I will forsake them, and will hide my face from them, and they shall be devoured: all evils and afflictions shall find them, so that they shall say in that day: In truth it is because God is not with me, that these evils have found me."
@@ -2949,13 +3118,15 @@
         "text": "And after many evils and afflictions shall have come upon them, this canticle shall answer them for a testimony, which no oblivion shall take away out of the mouth of their seed. For I know their thoughts, and what they are about to do this day, before that I bring them into the land which I have promised them."
       },
       "22": {
-        "text": "Moses therefore wrote the canticle and taught it to the children of Israel."
+        "text": "Moses therefore wrote the canticle and taught it to the children of Israel.",
+        "paragraph_start": true
       },
       "23": {
         "text": "And the Lord commanded Josue the son of Nun, and said: Take courage, and be valiant: for thou shalt bring the children of Israel into the land which I have promised, and I will be with thee."
       },
       "24": {
-        "text": "Therefore after Moses had wrote the words of this law in a volume, and finished it:"
+        "text": "Therefore after Moses had wrote the words of this law in a volume, and finished it:",
+        "paragraph_start": true
       },
       "25": {
         "text": "He commanded the Levites, who carried the ark of the covenant of the Lord. saying:"
@@ -2967,7 +3138,8 @@
         "text": "For I know thy obstinacy, and thy most stiff neck, While I am yet living, and going in with you, you have always been rebellious against the Lord: how much more when I shall be dead?"
       },
       "28": {
-        "text": "Gather unto me all the ancients of your tribes, and your doctors, and I will speak these words in their hearing, and will call heaven and earth to witness against them."
+        "text": "Gather unto me all the ancients of your tribes, and your doctors, and I will speak these words in their hearing, and will call heaven and earth to witness against them.",
+        "paragraph_start": true
       },
       "29": {
         "text": "For I know that, after my death, you will do wickedly, and will quickly turn aside from the way that I have commanded you: and evils shall come upon you in the latter times, when you shall do evil in the sight of the Lord, to provoke him by the works of your hands."
@@ -2978,7 +3150,8 @@
     },
     "32": {
       "1": {
-        "text": "Hear, O ye heavens, the things I speak, let the earth give ear to the words of my mouth."
+        "text": "Hear, O ye heavens, the things I speak, let the earth give ear to the words of my mouth.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Let my doctrine gather as the rain, let my speech distil as the dew, as a shower upon the herb, and as drops upon the grass."
@@ -2996,7 +3169,8 @@
         "text": "Is this the return thou makest to the Lord, O foolish and senseless people? Is not he thy father, that hath possessed thee, and made thee, and created thee?"
       },
       "7": {
-        "text": "Remember the days of old, think upon every generation: ask thy father, and he will declare to thee: thy elders and they will tell thee."
+        "text": "Remember the days of old, think upon every generation: ask thy father, and he will declare to thee: thy elders and they will tell thee.",
+        "paragraph_start": true
       },
       "8": {
         "text": "When the Most High divided the nations: when he separated the sons of Adam, he appointed the bounds of people according to the number of the children of Israel."
@@ -3020,7 +3194,8 @@
         "text": "Butter of the herd, and milk of the sheep with the fat of lambs, and of the rams of the breed of Basan: and goats with the marrow of wheat, and might drink the purest blood of the grape."
       },
       "15": {
-        "text": "The beloved grew fat, and kicked: he grew fat, and thick and gross, he forsook God who made him, and departed from God his saviour."
+        "text": "The beloved grew fat, and kicked: he grew fat, and thick and gross, he forsook God who made him, and departed from God his saviour.",
+        "paragraph_start": true
       },
       "16": {
         "text": "They provoked him by strange gods, and stirred him up to anger, with their abominations."
@@ -3032,7 +3207,8 @@
         "text": "Thou hast forsaken the God that beget thee, and hast forgotten the Lord that created thee."
       },
       "19": {
-        "text": "The Lord saw, and was moved to wrath: because his own sons and daughters provoked him."
+        "text": "The Lord saw, and was moved to wrath: because his own sons and daughters provoked him.",
+        "paragraph_start": true
       },
       "20": {
         "text": "And he said: I will hide my face from them, and will consider what their last end shall be: for it is a perverse generation, and unfaithful children."
@@ -3053,7 +3229,8 @@
         "text": "Without, the sword shall lay them waste, and terror within, both the young man and the virgin, the sucking child with the man in years."
       },
       "26": {
-        "text": "I said: Where are they? I will make the memory of them to cease from among men."
+        "text": "I said: Where are they? I will make the memory of them to cease from among men.",
+        "paragraph_start": true
       },
       "27": {
         "text": "But for the wrath of the enemies I have deferred it: lest perhaps their enemies might be proud, and should say: Our mighty hand, and not the Lord, hath done all these things."
@@ -3074,7 +3251,8 @@
         "text": "Their vines are of the vineyard of Sodom, and of the suburbs of Gomorrha: their grapes are grapes of gall, and their clusters most bitter."
       },
       "33": {
-        "text": "Their wine is the gall of dragons, and the venom of asps, which is incurable."
+        "text": "Their wine is the gall of dragons, and the venom of asps, which is incurable.",
+        "paragraph_start": true
       },
       "34": {
         "text": "Are not these things stored up with me, and sealed up in my treasures?"
@@ -3092,7 +3270,8 @@
         "text": "Of whose victims they ate the fat, and drank the wine of their drink offerings: let them arise and help you, and protect you in your distress."
       },
       "39": {
-        "text": "See ye that I alone am, and there is no other God besides me: I will kill and I will make to live: I will strike, and I will heal, and there is none that can deliver out of my hand."
+        "text": "See ye that I alone am, and there is no other God besides me: I will kill and I will make to live: I will strike, and I will heal, and there is none that can deliver out of my hand.",
+        "paragraph_start": true
       },
       "40": {
         "text": "I will lift up my hand to heaven, and I will say: I live for ever."
@@ -3107,7 +3286,8 @@
         "text": "Praise his people, ye nations, for he will revenge the blood of his servants: and will render vengeance to their enemies, and he will be merciful to the land of his people."
       },
       "44": {
-        "text": "So Moses came and spoke all the words of this canticle in the ears of the people, and Josue the son of Nun."
+        "text": "So Moses came and spoke all the words of this canticle in the ears of the people, and Josue the son of Nun.",
+        "paragraph_start": true
       },
       "45": {
         "text": "And he ended all these words, speaking to all Israel."
@@ -3136,7 +3316,8 @@
     },
     "33": {
       "1": {
-        "text": "This is the blessing, wherewith the man of God Moses blessed the children of Israel, before his death."
+        "text": "This is the blessing, wherewith the man of God Moses blessed the children of Israel, before his death.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he said: The Lord came from Sinai, and from Seir he rose up to us: he hath appeared from mount Pharan, and with him thousands of saints. In his right hand a fiery law."
@@ -3151,13 +3332,16 @@
         "text": "He shall be king with the most right, the princes of the people being assembled with the tribes of Israel."
       },
       "6": {
-        "text": "Let Ruben live, and not die, and be he small in number."
+        "text": "Let Ruben live, and not die, and be he small in number.",
+        "paragraph_start": true
       },
       "7": {
-        "text": "This is the blessing of Juda. Hear, O Lord, the voice of Juda, and bring him in unto his people: his hands shall fight for him, and he shall be his helper against his enemies."
+        "text": "This is the blessing of Juda. Hear, O Lord, the voice of Juda, and bring him in unto his people: his hands shall fight for him, and he shall be his helper against his enemies.",
+        "paragraph_start": true
       },
       "8": {
         "text": "To Levi also he said: Thy perfection, and thy doctrine be to thy holy man, whom thou hast proved in the temptation, and judged at the waters of contradiction:",
+        "paragraph_start": true,
         "footnotes": [
           "Holy man.... Aaron and his successors in the priesthood."
         ]
@@ -3176,12 +3360,14 @@
       },
       "12": {
         "text": "And to Benjamin he said: The best beloved of the Lord shall dwell confidently in him: as in a bride chamber shall he abide all the day long, and between his shoulders shall be rest.",
+        "paragraph_start": true,
         "footnotes": [
           "Shall dwell, etc.... This seems to allude to the temple being built in the confines of the tribe of Benjamin."
         ]
       },
       "13": {
-        "text": "To Joseph also he said: Of the blessing of the Lord be his land, of the fruits of heaven, and of the dew, and of the deep that lieth beneath."
+        "text": "To Joseph also he said: Of the blessing of the Lord be his land, of the fruits of heaven, and of the dew, and of the deep that lieth beneath.",
+        "paragraph_start": true
       },
       "14": {
         "text": "Of the fruits brought forth by the sun and by the moon."
@@ -3213,13 +3399,15 @@
         "text": "His beauty as of the firstling of a bullock, his horns as the horns of a rhinoceros: with them shall he push the nations even to the ends of the earth These are the multitudes of Ephraim and these the thousands of Manasses."
       },
       "18": {
-        "text": "And to Zabulon he said: Rejoice, O Zabulon, in thy going out; and Issachar in thy tabernacles."
+        "text": "And to Zabulon he said: Rejoice, O Zabulon, in thy going out; and Issachar in thy tabernacles.",
+        "paragraph_start": true
       },
       "19": {
         "text": "They shall call the people to the mountain: there shall they sacrifice the victims of justice. Who shall suck as milk the abundance of the sea, and the hidden treasures of the sands."
       },
       "20": {
-        "text": "And to Gad he said: Blessed be Gad in his breadth: he hath rested as a lion, and hath seized upon the arm and the top of the head."
+        "text": "And to Gad he said: Blessed be Gad in his breadth: he hath rested as a lion, and hath seized upon the arm and the top of the head.",
+        "paragraph_start": true
       },
       "21": {
         "text": "And he saw his pre-eminence, that in his portion the teacher was laid up: who was with the princes of the people, and did the justices of the Lord, and his judgment with Israel.",
@@ -3228,22 +3416,26 @@
         ]
       },
       "22": {
-        "text": "To Dan also he said: Dan is a young lion, he shall flow plentifully from Basan."
+        "text": "To Dan also he said: Dan is a young lion, he shall flow plentifully from Basan.",
+        "paragraph_start": true
       },
       "23": {
         "text": "And to Nephtali he said: Nephtali shall enjoy abundance, and shall be full of the blessings of the Lord: he shall possess the sea and the south.",
+        "paragraph_start": true,
         "footnotes": [
           "The sea.... The lake of Genesareth."
         ]
       },
       "24": {
-        "text": "To Aser also he said: Let Aser be blessed with children, let him be acceptable to his brethren, and let him dip his foot in oil."
+        "text": "To Aser also he said: Let Aser be blessed with children, let him be acceptable to his brethren, and let him dip his foot in oil.",
+        "paragraph_start": true
       },
       "25": {
         "text": "His shoe shall be iron and brass. As the days of thy youth, so also shall thy old age be."
       },
       "26": {
-        "text": "There is no other God like the God of the rightest: he that is mounted upon the heaven is thy helper. By his magnificence the clouds run hither and thither."
+        "text": "There is no other God like the God of the rightest: he that is mounted upon the heaven is thy helper. By his magnificence the clouds run hither and thither.",
+        "paragraph_start": true
       },
       "27": {
         "text": "His dwelling is above, and underneath are the everlasting arms: he shall cast out the enemy from before thee, and shall say: Be thou brought to nought.",
@@ -3260,7 +3452,8 @@
     },
     "34": {
       "1": {
-        "text": "Then Moses went up from the plains of Moab upon mount Nebo, to the top of Phasga over against Jericho: and the Lord shewed him all the land of Galaad as far as Dan."
+        "text": "Then Moses went up from the plains of Moab upon mount Nebo, to the top of Phasga over against Jericho: and the Lord shewed him all the land of Galaad as far as Dan.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And all Nephtali, and the land of Ephraim and Manasses, and all the land of Juda unto the furthermost sea,"
@@ -3273,6 +3466,7 @@
       },
       "5": {
         "text": "And Moses the servant of the Lord died there, in the land of Moab, by the commandment of the Lord:",
+        "paragraph_start": true,
         "footnotes": [
           "Died there.... This last chapter of Deuteronomy, in which the death of Moses is related, was written by Josue, or by some of the prophets."
         ]
@@ -3284,16 +3478,20 @@
         ]
       },
       "7": {
-        "text": "Moses was a hundred and twenty years old when he died: his eye was not dim, neither were his teeth moved."
+        "text": "Moses was a hundred and twenty years old when he died: his eye was not dim, neither were his teeth moved.",
+        "paragraph_start": true
       },
       "8": {
-        "text": "And the children of Israel mourned for him in the plains of Moab thirty days: and the days of their mourning in which they mourned for Moses were ended."
+        "text": "And the children of Israel mourned for him in the plains of Moab thirty days: and the days of their mourning in which they mourned for Moses were ended.",
+        "paragraph_start": true
       },
       "9": {
-        "text": "And Josue the son of Nun was filled with the spirit of wisdom, because Moses had laid his hands upon him. And the children of Israel obeyed him, and did as the Lord commanded Moses."
+        "text": "And Josue the son of Nun was filled with the spirit of wisdom, because Moses had laid his hands upon him. And the children of Israel obeyed him, and did as the Lord commanded Moses.",
+        "paragraph_start": true
       },
       "10": {
-        "text": "And there arose no more a prophet in Israel like unto Moses, whom the Lord knew face to face,"
+        "text": "And there arose no more a prophet in Israel like unto Moses, whom the Lord knew face to face,",
+        "paragraph_start": true
       },
       "11": {
         "text": "In all the signs and wonders, which he sent by him, to do in the land of Egypt to Pharao, and to all his servants, and to his whole land,"

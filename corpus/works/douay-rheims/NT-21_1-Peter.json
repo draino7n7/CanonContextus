@@ -17,13 +17,15 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "Peter, an apostle of Jesus Christ, to the strangers dispersed through Pontus, Galatia, Cappadocia, Asia, and Bithynia, elect,"
+        "text": "Peter, an apostle of Jesus Christ, to the strangers dispersed through Pontus, Galatia, Cappadocia, Asia, and Bithynia, elect,",
+        "paragraph_start": true
       },
       "2": {
         "text": "According to the foreknowledge of God the Father, unto the sanctification of the Spirit, unto obedience and sprinkling of the blood of Jesus Christ: Grace unto you and peace be multiplied."
       },
       "3": {
-        "text": "Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy hath regenerated us unto a lively hope, by the resurrection of Jesus Christ from the dead,"
+        "text": "Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy hath regenerated us unto a lively hope, by the resurrection of Jesus Christ from the dead,",
+        "paragraph_start": true
       },
       "4": {
         "text": "Unto an inheritance incorruptible, and undefiled, and that can not fade, reserved in heaven for you,"
@@ -53,7 +55,8 @@
         "text": "To whom it was revealed, that not to themselves, but to you they ministered those things which are now declared to you by them that have preached the gospel to you, the Holy Ghost being sent down from heaven, on whom the angels desire to look."
       },
       "13": {
-        "text": "Wherefore having the loins of your mind girt up, being sober, trust perfectly in the grace which is offered you in the revelation of Jesus Christ,"
+        "text": "Wherefore having the loins of your mind girt up, being sober, trust perfectly in the grace which is offered you in the revelation of Jesus Christ,",
+        "paragraph_start": true
       },
       "14": {
         "text": "As children of obedience, not fashioned according to the former desires of your ignorance:"
@@ -68,7 +71,8 @@
         "text": "And if you invoke as Father him who, without respect of persons, judgeth according to every one’s work: converse in fear during the time of your sojourning here."
       },
       "18": {
-        "text": "Knowing that you were not redeemed with corruptible things as gold or silver, from your vain conversation of the tradition of your fathers:"
+        "text": "Knowing that you were not redeemed with corruptible things as gold or silver, from your vain conversation of the tradition of your fathers:",
+        "paragraph_start": true
       },
       "19": {
         "text": "But with the precious blood of Christ, as of a lamb unspotted and undefiled,"
@@ -94,7 +98,8 @@
     },
     "2": {
       "1": {
-        "text": "Wherefore laying away all malice, and all guile, and dissimulations, and envies, and all detractions,"
+        "text": "Wherefore laying away all malice, and all guile, and dissimulations, and envies, and all detractions,",
+        "paragraph_start": true
       },
       "2": {
         "text": "As newborn babes, desire the rational milk without guile, that thereby you may grow unto salvation:"
@@ -124,13 +129,15 @@
         "text": "Who in time past were not a people: but are now the people of God. Who had not obtained mercy; but now have obtained mercy."
       },
       "11": {
-        "text": "Dearly beloved, I beseech you as strangers and pilgrims, to refrain yourselves from carnal desires which war against the soul,"
+        "text": "Dearly beloved, I beseech you as strangers and pilgrims, to refrain yourselves from carnal desires which war against the soul,",
+        "paragraph_start": true
       },
       "12": {
         "text": "Having your conversation good among the Gentiles: that whereas they speak against you as evildoers, they may, by the good works, which they shall behold in you, glorify God in the day of visitation."
       },
       "13": {
-        "text": "Be ye subject therefore to every human creature for God’s sake: whether it be to the king as excelling;"
+        "text": "Be ye subject therefore to every human creature for God’s sake: whether it be to the king as excelling;",
+        "paragraph_start": true
       },
       "14": {
         "text": "Or to governors as sent by him for the punishment of evildoers, and for the praise of the good:"
@@ -145,7 +152,8 @@
         "text": "Honour all men. Love the brotherhood. Fear God. Honour the king."
       },
       "18": {
-        "text": "Servants, be subject to your masters with all fear, not only to the good and gentle, but also to the froward."
+        "text": "Servants, be subject to your masters with all fear, not only to the good and gentle, but also to the froward.",
+        "paragraph_start": true
       },
       "19": {
         "text": "For this is thankworthy, if for conscience towards God, a man endure sorrows, suffering wrongfully."
@@ -171,7 +179,8 @@
     },
     "3": {
       "1": {
-        "text": "In like manner also let wives be subject to their husbands: that if any believe not the word, they may be won without the word, by the conversation of the wives."
+        "text": "In like manner also let wives be subject to their husbands: that if any believe not the word, they may be won without the word, by the conversation of the wives.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Considering your chaste conversation with fear."
@@ -207,7 +216,8 @@
         "text": "Because the eyes of the Lord are upon the just, and his ears unto their prayers: but the countenance of the Lord upon them that do evil things."
       },
       "13": {
-        "text": "And who is he that can hurt you, if you be zealous of good?"
+        "text": "And who is he that can hurt you, if you be zealous of good?",
+        "paragraph_start": true
       },
       "14": {
         "text": "But if also you suffer any thing for justice’ sake, blessed are ye. And be not afraid of their fear, and be not troubled."
@@ -245,7 +255,8 @@
     },
     "4": {
       "1": {
-        "text": "Christ therefore having suffered in the flesh, be you also armed with the same thought: for he that hath suffered in the flesh, hath ceased from sins:"
+        "text": "Christ therefore having suffered in the flesh, be you also armed with the same thought: for he that hath suffered in the flesh, hath ceased from sins:",
+        "paragraph_start": true
       },
       "2": {
         "text": "That now he may live the rest of his time in the flesh, not after the desires of men, but according to the will of God."
@@ -263,7 +274,8 @@
         "text": "For, for this cause was the gospel preached also to the dead: that they might be judged indeed according to men, in the flesh; but may live according to God, in the Spirit."
       },
       "7": {
-        "text": "But the end of all is at hand. Be prudent therefore, and watch in prayers."
+        "text": "But the end of all is at hand. Be prudent therefore, and watch in prayers.",
+        "paragraph_start": true
       },
       "8": {
         "text": "But before all things have a constant mutual charity among yourselves: for charity covereth a multitude of sins."
@@ -278,7 +290,8 @@
         "text": "If any man speak, let him speak, as the words of God. If any man minister, let him do it, as of the power, which God administereth: that in all things God may be honoured through Jesus Christ: to whom is glory and empire for ever and ever. Amen."
       },
       "12": {
-        "text": "Dearly beloved, think not strange the burning heat which is to try you, as if some new thing happened to you;"
+        "text": "Dearly beloved, think not strange the burning heat which is to try you, as if some new thing happened to you;",
+        "paragraph_start": true
       },
       "13": {
         "text": "But if you partake of the sufferings of Christ, rejoice that when his glory shall be revealed, you may also be glad with exceeding joy."
@@ -307,7 +320,8 @@
     },
     "5": {
       "1": {
-        "text": "The ancients therefore that are among you, I beseech, who am myself also an ancient, and a witness of the sufferings of Christ: as also a partaker of that glory which is to be revealed in time to come:"
+        "text": "The ancients therefore that are among you, I beseech, who am myself also an ancient, and a witness of the sufferings of Christ: as also a partaker of that glory which is to be revealed in time to come:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Feed the flock of God which is among you, taking care of it, not by constraint, but willingly, according to God: not for filthy lucre’s sake, but voluntarily:"
@@ -322,7 +336,8 @@
         "text": "In like manner, ye young men, be subject to the ancients. And do you all insinuate humility one to another, for God resisteth the proud, but to the humble he giveth grace."
       },
       "6": {
-        "text": "Be you humbled therefore under the mighty hand of God, that he may exalt you in the time of visitation:"
+        "text": "Be you humbled therefore under the mighty hand of God, that he may exalt you in the time of visitation:",
+        "paragraph_start": true
       },
       "7": {
         "text": "Casting all your care upon him, for he hath care of you."
@@ -340,7 +355,8 @@
         "text": "To him be glory and empire for ever and ever. Amen."
       },
       "12": {
-        "text": "By Sylvanus, a faithful brother unto you, as I think, I have written briefly: beseeching and testifying that this is the true grace of God, wherein you stand."
+        "text": "By Sylvanus, a faithful brother unto you, as I think, I have written briefly: beseeching and testifying that this is the true grace of God, wherein you stand.",
+        "paragraph_start": true
       },
       "13": {
         "text": "The church that is in Babylon, elected together with you, saluteth you: and so doth my son Mark."

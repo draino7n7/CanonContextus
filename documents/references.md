@@ -22,7 +22,8 @@ This document serves as the authoritative provenance and copyright verification 
 - **Ecclesiastical Approval (*Imprimatur*):** James Cardinal Gibbons, Archbishop of Baltimore, September 1, 1899.
 - **Primary Digital Sources:**
   - Canonical 1899 verse prose (73 books, Vulgate versification): [eBible.org Douay-Rheims American 1899 (`engDRA`)](https://ebible.org/find/details.php?id=engDRA) and [USFM Archive](https://ebible.org/Scriptures/engDRA_usfm.zip) (Public Domain).
-  - Bishop Richard Challoner's annotations and the Prologues to Ecclesiasticus and Lamentations: [Project Gutenberg eBook #1581](https://www.gutenberg.org/ebooks/1581) and [Plain-Text Edition](https://www.gutenberg.org/cache/epub/1581/pg1581.txt) (Public Domain).
+  - Bishop Richard Challoner's annotations, Psalm 118 (`ALEPH` through `THAU`) acrostic headings, and the Prologues to Ecclesiasticus and Lamentations: [Project Gutenberg eBook #1581](https://www.gutenberg.org/ebooks/1581) and [Plain-Text Edition](https://www.gutenberg.org/cache/epub/1581/pg1581.txt) (Public Domain).
+  - Prose paragraph (`\p`) and poetic stanza (`\b`) structural break alignment (zero text imported; mapped via `pipeline/versification.py`): [eBible.org King James Version (`eng-kjv2006`)](https://ebible.org/find/details.php?id=eng-kjv2006) and [KJV USFM Archive](https://ebible.org/Scriptures/eng-kjv2006_usfm.zip) (Public Domain).
 
 ### B. Baltimore Catechism No. 3 (1885 Edition)
 - **Work Slug:** `baltimore-catechism`

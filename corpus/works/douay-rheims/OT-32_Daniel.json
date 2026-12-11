@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "In the third year of the reign of Joakim king of Juda, Nabuchodonosor king of Babylon came to Jerusalem, and besieged it."
+        "text": "In the third year of the reign of Joakim king of Juda, Nabuchodonosor king of Babylon came to Jerusalem, and besieged it.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the Lord delivered into his hands Joakim the king of Juda, and part of the vessels of the house of God: and he carried them away into the land of Sennaar, to the house of his god, and the vessels he brought into the treasure house of his god.",
@@ -26,7 +27,8 @@
         ]
       },
       "3": {
-        "text": "And the king spoke to Asphenez the master of the eunuchs, that he should bring in some of the children of Israel, and of the king’s seed and of the princes,"
+        "text": "And the king spoke to Asphenez the master of the eunuchs, that he should bring in some of the children of Israel, and of the king’s seed and of the princes,",
+        "paragraph_start": true
       },
       "4": {
         "text": "Children in whom there was no blemish, well favoured, and skillful in all wisdom, acute in knowledge, and instructed in science, and such as might stand in the king’s palace, that he might teach them the learning, and the tongue of the Chaldeans."
@@ -42,6 +44,7 @@
       },
       "8": {
         "text": "But Daniel purposed in his heart that he would not be defiled with the king’s table, nor with the wine which he drank: and he requested the master of the eunuchs that he might not be defiled.",
+        "paragraph_start": true,
         "footnotes": [
           "Be defiled, etc.... Viz., either by eating meat forbidden by the law, or which had before been offered to idols."
         ]
@@ -74,7 +77,8 @@
         "text": "So Malasar took their portions, and the wine that they should drink: and he gave them pulse."
       },
       "17": {
-        "text": "And to these children God gave knowledge, and understanding in every book, and wisdom: but to Daniel the understanding also of all visions and dreams."
+        "text": "And to these children God gave knowledge, and understanding in every book, and wisdom: but to Daniel the understanding also of all visions and dreams.",
+        "paragraph_start": true
       },
       "18": {
         "text": "And when the days were ended, after which the king had ordered they should be brought in: the prince of the eunuchs brought them in before Nabuchodonosor."
@@ -92,6 +96,7 @@
     "2": {
       "1": {
         "text": "In the second year of the reign of Nabuchodonosor, Nabuchodonosor had a dream, and his spirit was terrified, and his dream went out of his mind.",
+        "paragraph_start": true,
         "footnotes": [
           "The second year.... Viz., from the death of his father Nabopolassar; for he had reigned before as partner with his father in the empire."
         ]
@@ -124,7 +129,8 @@
         "text": "If therefore you tell me not the dream, there is one sentence concerning you, that you have also framed a lying interpretation, and full of deceit, to speak before me till the time pass away. Tell me therefore the dream, that I may know that you also give a true interpretation thereof."
       },
       "10": {
-        "text": "Then the Chaldeains answered before the king, and said: There is no man upon earth, that can accomplish thy word, O king, neither doth any king, though great and mighty, ask such a thing of any diviner, or wise man, or Chaldean."
+        "text": "Then the Chaldeains answered before the king, and said: There is no man upon earth, that can accomplish thy word, O king, neither doth any king, though great and mighty, ask such a thing of any diviner, or wise man, or Chaldean.",
+        "paragraph_start": true
       },
       "11": {
         "text": "For the thing that thou askest, O king, is difficult; nor can any one be found that can shew it before the king, except the gods, whose conversation is not with men."
@@ -136,7 +142,8 @@
         "text": "And the decree being gone forth, the wise men were slain: and Daniel and his companions were sought for, to be put to death."
       },
       "14": {
-        "text": "Then Daniel inquired concerning the law and the sentence, of Arioch the general of the king’s army, who was gone forth to kill the wise men of Babylon."
+        "text": "Then Daniel inquired concerning the law and the sentence, of Arioch the general of the king’s army, who was gone forth to kill the wise men of Babylon.",
+        "paragraph_start": true
       },
       "15": {
         "text": "And he asked him that had received the orders of the king, why so cruel a sentence was gone forth from the face of the king. And when Arioch had told the matter to Daniel,"
@@ -151,7 +158,8 @@
         "text": "To the end that they should ask mercy at the face of the God of heaven concerning this secret, and that Daniel and his companions might not perish with the rest of the wise men of Babylon."
       },
       "19": {
-        "text": "Then was the mystery revealed to Daniel by a vision in the night: and Daniel blessed the God of heaven,"
+        "text": "Then was the mystery revealed to Daniel by a vision in the night: and Daniel blessed the God of heaven,",
+        "paragraph_start": true
       },
       "20": {
         "text": "And speaking he said: Blessed be the name of the Lord from eternity and for evermore: for wisdom and fortitude are his."
@@ -166,7 +174,8 @@
         "text": "To thee, O God of our fathers, I give thanks, and I praise thee: because thou hast given me wisdom and strength: and now thou hast shewn me what we desired of thee, for thou hast made known to us, the king’s discourse."
       },
       "24": {
-        "text": "After this Daniel went in to Arioch, to whom the king had given orders to destroy the wise men of Babylon, and he spoke thus to him: Destroy not the wise men of Babylon: bring me in before the king, and I will tell the solution to the king."
+        "text": "After this Daniel went in to Arioch, to whom the king had given orders to destroy the wise men of Babylon, and he spoke thus to him: Destroy not the wise men of Babylon: bring me in before the king, and I will tell the solution to the king.",
+        "paragraph_start": true
       },
       "25": {
         "text": "Then Arioch in haste brought in Daniel to the king, and said to him: I have found a man of the children of the captivity of Juda, that will resolve the question to the king."
@@ -187,7 +196,8 @@
         "text": "To me also this secret is revealed, not by any wisdom that I have more than all men alive: but that the interpretation might be made manifest to the king, and thou mightest know the thoughts of thy mind."
       },
       "31": {
-        "text": "Thou, O king, sawest, and behold there was as it were a great statue: this statue, which was great and high, tall of stature, stood before thee, and the look thereof was terrible."
+        "text": "Thou, O king, sawest, and behold there was as it were a great statue: this statue, which was great and high, tall of stature, stood before thee, and the look thereof was terrible.",
+        "paragraph_start": true
       },
       "32": {
         "text": "The head of this statue was of fine gold, but the breast and the arms of silver, and the belly and the thighs of brass:"
@@ -202,7 +212,8 @@
         "text": "Then was the iron, the clay, the brass, the silver, and the gold broken to pieces together, and became like the chaff of a summer’s thrashingfloor, and they were carried away by the wind: and there was no place found for them: but the stone that struck the statue, became a great mountain, and filled the whole earth."
       },
       "36": {
-        "text": "This is the dream: we will also tell the interpretation thereof before thee, O king."
+        "text": "This is the dream: we will also tell the interpretation thereof before thee, O king.",
+        "paragraph_start": true
       },
       "37": {
         "text": "Thou art a king of kings: and the God of heaven hath given thee a kingdom, and strength, and power, and glory:"
@@ -241,7 +252,8 @@
         "text": "According as thou sawest that the stone was cut out of the mountain without hands, and broke in pieces, the clay, and the iron, and the brass, and the silver, and the gold, the great God hath shewn the king what shall come to pass hereafter, and the dream is true, and the interpretation thereof is faithful."
       },
       "46": {
-        "text": "Then king Nabuchodonosor fell on his face, and worshipped Daniel, and commanded that they should offer in sacrifice to him victims and incense."
+        "text": "Then king Nabuchodonosor fell on his face, and worshipped Daniel, and commanded that they should offer in sacrifice to him victims and incense.",
+        "paragraph_start": true
       },
       "47": {
         "text": "And the king spoke to Daniel, and said: Verily your God is the God of gods, and Lord of kings, and a revealer of hidden things: seeing thou couldst discover this secret."
@@ -255,7 +267,8 @@
     },
     "3": {
       "1": {
-        "text": "King Nabuchodonosor made a statue of gold, of sixty cubits high, and six cubits broad, and he set it up in the plain of Dura of the province of Babylon."
+        "text": "King Nabuchodonosor made a statue of gold, of sixty cubits high, and six cubits broad, and he set it up in the plain of Dura of the province of Babylon.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Then Nabuchodonosor the king sent to call together the nobles, the magistrates, and the judges, the captains, the rulers, and governors, and all the chief men of the provinces, to come to the dedication of the statue which king Nabuchodonosor had set up."
@@ -276,7 +289,8 @@
         "text": "Upon this therefore, at the time when all the people heard the sound of the trumpet, the flute, and the harp, of the sackbut, and the psaltery, of the symphony, and of all kind of music: all the nations, tribes, and languages fell down and adored the golden statue which king Nabuchodonosor had set up."
       },
       "8": {
-        "text": "And presently at that very time some Chaldeans came and accused the Jews,"
+        "text": "And presently at that very time some Chaldeans came and accused the Jews,",
+        "paragraph_start": true
       },
       "9": {
         "text": "And said to king Nabuchodonosor: O king, live for ever:"
@@ -291,7 +305,8 @@
         "text": "Now there are certain Jews whom thou hast set over the works of the province of Babylon, Sidrach, Misach, and Abdenago: these men, O king, have slighted thy decree: they worship not thy gods, nor do they adore the golden statue which thou hast set up."
       },
       "13": {
-        "text": "Then Nabuchodonosor in fury, and in wrath, commanded that Sidrach, Misach, and Abdenago should be brought: who immediately were brought before the king."
+        "text": "Then Nabuchodonosor in fury, and in wrath, commanded that Sidrach, Misach, and Abdenago should be brought: who immediately were brought before the king.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And Nabuchodonosor the king spoke to them, and said: Is it true, O Sidrach, Misach, and Abdenago, that you do not worship my gods, nor adore the golden statue that I have set up?"
@@ -309,7 +324,8 @@
         "text": "But if he will not, be it known to thee, O king, that we will not worship thy gods, nor adore the golden statue which thou hast set up."
       },
       "19": {
-        "text": "Then was Nabuchodonosor filled with fury: and the countenance of his face was changed against Sidrach, Misach, and Abdenago, and he commanded that the furnace should be heated seven times more than it had been accustomed to be heated."
+        "text": "Then was Nabuchodonosor filled with fury: and the countenance of his face was changed against Sidrach, Misach, and Abdenago, and he commanded that the furnace should be heated seven times more than it had been accustomed to be heated.",
+        "paragraph_start": true
       },
       "20": {
         "text": "And he commanded the strongest men that were in his army, to bind the feet of Sidrach, Misach, and Abdenago, and to cast them into the furnace of burning fire."
@@ -330,7 +346,8 @@
         ]
       },
       "25": {
-        "text": "Then Azarias standing up prayed in this manner, and opening his mouth in the midst of the fire, he said:"
+        "text": "Then Azarias standing up prayed in this manner, and opening his mouth in the midst of the fire, he said:",
+        "paragraph_start": true
       },
       "26": {
         "text": "Blessed art thou, O Lord, the God of our fathers, and thy name is worthy of praise, and glorious for ever:"
@@ -348,7 +365,8 @@
         "text": "And we have not hearkened to thy commandments, nor have we observed nor done as thou hadst commanded us, that it might go well with us."
       },
       "31": {
-        "text": "Wherefore all that thou hast brought upon us, and every thing that thou hast done to us, thou hast done in true judgment:"
+        "text": "Wherefore all that thou hast brought upon us, and every thing that thou hast done to us, thou hast done in true judgment:",
+        "paragraph_start": true
       },
       "32": {
         "text": "And thou hast delivered us into the hands of our enemies that are unjust, and most wicked, and prevaricators, and to a king unjust, and most wicked beyond all that axe upon the earth."
@@ -369,7 +387,8 @@
         "text": "For we, O Lord, are diminished more than any nation, and are brought low in all the earth this day for our sins."
       },
       "38": {
-        "text": "Neither is there at this time prince, or leader, or prophet, or holocaust, or sacrifice, or oblation, or incense, or place of firstfruits before thee,"
+        "text": "Neither is there at this time prince, or leader, or prophet, or holocaust, or sacrifice, or oblation, or incense, or place of firstfruits before thee,",
+        "paragraph_start": true
       },
       "39": {
         "text": "That we may find thy mercy: nevertheless in a contrite heart and humble spirit let us be accepted."
@@ -393,7 +412,8 @@
         "text": "And let them know that thou art the Lord, the only God, and glorious over all the world."
       },
       "46": {
-        "text": "Now the king’s servants that had cast them in, ceased not to heat the furnace with brimstone, and tow, and pitch, and dry sticks,"
+        "text": "Now the king’s servants that had cast them in, ceased not to heat the furnace with brimstone, and tow, and pitch, and dry sticks,",
+        "paragraph_start": true
       },
       "47": {
         "text": "And the flame mounted up above the furnace nine and forty cubits:"
@@ -408,7 +428,8 @@
         "text": "And made the midst of the furnace like the blowing of a wind bringing dew, and the fire touched them not at all, nor troubled them, nor did them any harm."
       },
       "51": {
-        "text": "Then these three as with one mouth praised, and glorified, and blessed God in the furnace, saying:"
+        "text": "Then these three as with one mouth praised, and glorified, and blessed God in the furnace, saying:",
+        "paragraph_start": true
       },
       "52": {
         "text": "Blessed art thou, O Lord the God of our fathers: and worthy to be praised, and glorified, and exalted above all for ever: and blessed is the holy name of thy glory: and worthy to be praised, and exalted above all in all ages."
@@ -429,7 +450,8 @@
         "text": "All ye works of the Lord, bless the Lord: praise and exalt him above all for ever."
       },
       "58": {
-        "text": "O ye angels of the Lord, bless the Lord: praise and exalt him above all for ever."
+        "text": "O ye angels of the Lord, bless the Lord: praise and exalt him above all for ever.",
+        "paragraph_start": true
       },
       "59": {
         "text": "O ye heavens, bless the Lord: praise and exalt him above all for ever."
@@ -450,7 +472,8 @@
         "text": "O every shower and dew, bless ye the Lord: praise and exalt him above all for ever."
       },
       "65": {
-        "text": "O all ye spirits of God, bless the Lord: praise and exalt him above all for ever."
+        "text": "O all ye spirits of God, bless the Lord: praise and exalt him above all for ever.",
+        "paragraph_start": true
       },
       "66": {
         "text": "O ye fire and heat, bless the Lord: praise and exalt him above all for ever."
@@ -471,7 +494,8 @@
         "text": "O ye nights and days, bless the Lord: praise and exalt him above all for ever."
       },
       "72": {
-        "text": "O ye light and darkness, bless the Lord: praise and exalt him above all for ever."
+        "text": "O ye light and darkness, bless the Lord: praise and exalt him above all for ever.",
+        "paragraph_start": true
       },
       "73": {
         "text": "O ye lightnings and clouds, bless the Lord: praise and exalt him above all for ever."
@@ -492,7 +516,8 @@
         "text": "O ye seas and rivers, bless the Lord: praise and exalt him above all for ever."
       },
       "79": {
-        "text": "O ye whales, and all that move in the waters, bless the Lord: praise and exalt him above all for ever."
+        "text": "O ye whales, and all that move in the waters, bless the Lord: praise and exalt him above all for ever.",
+        "paragraph_start": true
       },
       "80": {
         "text": "O all ye fowls of the air, bless the Lord: praise and exalt him above all for ever."
@@ -528,19 +553,22 @@
         "text": "O all ye religious, bless the Lord the God of gods: praise him and give him thanks, because his mercy endureth for ever and ever."
       },
       "91": {
-        "text": "Then Nabuchodonosor the king was astonished, and rose up in haste, and said to his nobles: Did we not cast three men bound into the midst of the fire? They answered the king, and said: True, O king."
+        "text": "Then Nabuchodonosor the king was astonished, and rose up in haste, and said to his nobles: Did we not cast three men bound into the midst of the fire? They answered the king, and said: True, O king.",
+        "paragraph_start": true
       },
       "92": {
         "text": "He answered, and said: Behold I see four men loose, and walking in the midst of the fire, and there is no hurt in them, and the form of the fourth is like the Son of God."
       },
       "93": {
-        "text": "Then Nabuchodonosor came to the door of the burning fiery furnace, and said: Sidrach, Misach, and Abdenago, ye servants of the most high God, go ye forth, and come. And immediately Sidrach, Misach, and Abdenago went out from the midst of the fire."
+        "text": "Then Nabuchodonosor came to the door of the burning fiery furnace, and said: Sidrach, Misach, and Abdenago, ye servants of the most high God, go ye forth, and come. And immediately Sidrach, Misach, and Abdenago went out from the midst of the fire.",
+        "paragraph_start": true
       },
       "94": {
         "text": "And the nobles, and the magistrates, and the judges, and the great men of the king being gathered together, considered these men, that the fire had no power on their bodies, and that not a hair of their head had been singed, nor their garments altered, nor the smell of the fire had passed on them."
       },
       "95": {
-        "text": "Then Nabuchodonosor breaking forth, said: Blessed be the God of them, to wit, of Sidrach, Misach, and Abdenago, who hath sent his angel, and delivered his servants that believed in him: and they changed the king’s word, and delivered up their bodies that they might not serve, nor adore any god, except their own God."
+        "text": "Then Nabuchodonosor breaking forth, said: Blessed be the God of them, to wit, of Sidrach, Misach, and Abdenago, who hath sent his angel, and delivered his servants that believed in him: and they changed the king’s word, and delivered up their bodies that they might not serve, nor adore any god, except their own God.",
+        "paragraph_start": true
       },
       "96": {
         "text": "By me therefore this decree is made, that every people, tribe, and tongue, which shall speak blasphemy against the God of Sidrach, Misach, and Abdenago, shall be destroyed, and their houses laid waste: for there is no other God that can save in this manner."
@@ -550,6 +578,7 @@
       },
       "98": {
         "text": "Nabuchodonosor the king, to all peoples, nations, and tongues, that dwell in all the earth, peace be multiplied unto you.",
+        "paragraph_start": true,
         "footnotes": [
           "Nabuchodonosor, etc.... These last three verses are a kind of preface to the following chapter, which is written in the style of an epistle from the king."
         ]
@@ -563,7 +592,8 @@
     },
     "4": {
       "1": {
-        "text": "I, Nabuchodonosor, was at rest in my house, and flourishing in my palace:"
+        "text": "I, Nabuchodonosor, was at rest in my house, and flourishing in my palace:",
+        "paragraph_start": true
       },
       "2": {
         "text": "I saw a dream that affrighted me: and my thoughts in my bed, and the visions of my head troubled me."
@@ -581,7 +611,8 @@
         ]
       },
       "6": {
-        "text": "Baltassar, prince of the diviners, because I know that thou hast in thee the spirit of the holy gods, and that no secret is impossible to thee: tell me the visions of my dreams that I have seen, and the interpretation of them."
+        "text": "Baltassar, prince of the diviners, because I know that thou hast in thee the spirit of the holy gods, and that no secret is impossible to thee: tell me the visions of my dreams that I have seen, and the interpretation of them.",
+        "paragraph_start": true
       },
       "7": {
         "text": "This was the vision of my head in my bed: I saw, and behold a tree in the midst of the earth, and the height thereof was exceeding great."
@@ -617,7 +648,8 @@
         "text": "I king Nabuchodonosor saw this dream: thou, therefore, O Baltassar, tell me quickly the interpretation: for all the wise men of my kingdom axe not able to declare the meaning of it to me: but thou art able, because the spirit of the holy gods is in thee."
       },
       "16": {
-        "text": "Then Daniel, whose name was Baltassar, began silently to think within himself for about one hour: and his thoughts troubled him. But the king answering, said: Baltassar, let not the dream and the interpretation thereof trouble thee. Baltassar answered, and said: My lord, the dream be to them that hate thee, and the interpretation thereof to thy enemies."
+        "text": "Then Daniel, whose name was Baltassar, began silently to think within himself for about one hour: and his thoughts troubled him. But the king answering, said: Baltassar, let not the dream and the interpretation thereof trouble thee. Baltassar answered, and said: My lord, the dream be to them that hate thee, and the interpretation thereof to thy enemies.",
+        "paragraph_start": true
       },
       "17": {
         "text": "The tree which thou sawest which was high and strong, whose height reached to the skies, and the sight thereof into all tire earth:"
@@ -644,7 +676,8 @@
         "text": "Wherefore, O king, let my counsel be acceptable to thee, and redeem thou thy sins with alms, and thy iniquities with works of mercy to the poor: perhaps he will forgive thy offences."
       },
       "25": {
-        "text": "All these things came upon king Nabuchodonosor."
+        "text": "All these things came upon king Nabuchodonosor.",
+        "paragraph_start": true
       },
       "26": {
         "text": "At the end of twelve months he was walking in the palace of Babylon."
@@ -662,7 +695,8 @@
         "text": "The same hour the word was fulfilled upon Nabuchodonosor, and he was driven away from among men, and did eat grass like an ox, and his body was wet with the dew of heaven: till his hairs grew like the feathers of eagles, and his nails like birds’ claws."
       },
       "31": {
-        "text": "Now at the end of the days, I Nabuchodonosor lifted up my eyes to heaven, and my sense was restored to me: and I blessed the most High, and I praised and glorified him that liveth for ever: for his power is an everlasting power, and his kingdom is to all generations."
+        "text": "Now at the end of the days, I Nabuchodonosor lifted up my eyes to heaven, and my sense was restored to me: and I blessed the most High, and I praised and glorified him that liveth for ever: for his power is an everlasting power, and his kingdom is to all generations.",
+        "paragraph_start": true
       },
       "32": {
         "text": "And all the inhabitants of the earth are reputed as nothing before him: for he doth according to his will, I as well with the powers of heaven, as among the inhabitants of the earth: and there is none that can resist his hand, and say to him: Why hast thou done it?"
@@ -680,6 +714,7 @@
     "5": {
       "1": {
         "text": "Baltasar the king made a great feast for a thousand of his nobles: and every one drank according to his age.",
+        "paragraph_start": true,
         "footnotes": [
           "Baltasar.... He is believed to be the same as Nabonydus, the last of the Chaldean kings, grandson to Nabuchodonosor. He is called his son, ver. 2, 11, etc., according to the style of the scriptures, because he was a descendant from him."
         ],
@@ -720,7 +755,8 @@
         "text": "They drank wine, and praised their gods of gold, and of silver, of brass, of iron, and of wood, and of stone."
       },
       "5": {
-        "text": "In the same hour there appeared fingers, as it were of the hand of a man, writing over against the candlestick upon the surface of the wall of the king’s palace: and the king beheld the joints of the hand that wrote."
+        "text": "In the same hour there appeared fingers, as it were of the hand of a man, writing over against the candlestick upon the surface of the wall of the king’s palace: and the king beheld the joints of the hand that wrote.",
+        "paragraph_start": true
       },
       "6": {
         "text": "Then was the king’s countenance changed, and his thoughts troubled him: and the joints of his loins were loosed, and his knees struck one against the other."
@@ -736,6 +772,7 @@
       },
       "10": {
         "text": "Then the queen, on occasion of what had happened to the king, and his nobles, came into the banquet house: and she spoke and said: O king, live for ever: let not thy thoughts trouble thee, neither let thy countenance be changed.",
+        "paragraph_start": true,
         "footnotes": [
           "The queen.... Not the wife, but the mother of the king."
         ]
@@ -759,7 +796,8 @@
         "text": "But I have heard of thee, that thou canst interpret obscure things, and resolve difficult things: now if thou art able to read the writing, and to shew me the interpretation thereof, thou shalt be clothed with purple, and shalt have a chain of gold about thy neck, and shalt be the third prince in my kingdom."
       },
       "17": {
-        "text": "To which Daniel made answer, and said before the king: Thy rewards be to thyself, and the gifts of thy house give to another: but the writing I will read to thee, O king, and shew thee the interpretation thereof."
+        "text": "To which Daniel made answer, and said before the king: Thy rewards be to thyself, and the gifts of thy house give to another: but the writing I will read to thee, O king, and shew thee the interpretation thereof.",
+        "paragraph_start": true
       },
       "18": {
         "text": "O king, the most high God gave to Nabuchodonosor thy father a kingdom, and greatness, and glory, and honour."
@@ -783,7 +821,8 @@
         "text": "Wherefore he hath sent the part of the hand which hath written this that is set down."
       },
       "25": {
-        "text": "And this is the writing that is written: MANE, THECEL, PHARES."
+        "text": "And this is the writing that is written: MANE, THECEL, PHARES.",
+        "paragraph_start": true
       },
       "26": {
         "text": "And this is the interpretation of the word. MANE: God hath numbered thy kingdom, and hath finished it."
@@ -798,10 +837,12 @@
         "text": "Then by the king’s command Daniel was clothed with purple, and a chain of gold was put about his neck: and it was proclaimed of him that he had power as the third man in the kingdom."
       },
       "30": {
-        "text": "The same night Baltasar the Chaldean king was slain."
+        "text": "The same night Baltasar the Chaldean king was slain.",
+        "paragraph_start": true
       },
       "31": {
         "text": "And Darius the Mede succeeded to the kingdom, being threescore and two years old.",
+        "paragraph_start": true,
         "footnotes": [
           "Darius.... He is called Cyaxares by the historians; and was the son of Astyages, and uncle to Cyrus."
         ]
@@ -809,19 +850,22 @@
     },
     "6": {
       "1": {
-        "text": "It seemed good to Darius, and he appointed over the kingdom a hundred and twenty governors to be over his whole kingdom."
+        "text": "It seemed good to Darius, and he appointed over the kingdom a hundred and twenty governors to be over his whole kingdom.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And three princes over them, of whom Daniel was one: that the governors might give an account to them, and the king might have no trouble."
       },
       "3": {
-        "text": "And Daniel excelled all the princes, and governors: because a greater spirit of God was in him."
+        "text": "And Daniel excelled all the princes, and governors: because a greater spirit of God was in him.",
+        "paragraph_start": true
       },
       "4": {
         "text": "And the king thought to set him over all the kingdom: whereupon the princes, and the governors sought to find occasion against Daniel with regard to the king: and they could find no cause, nor suspicion, because he was faithful, and no fault, nor suspicion was found in him."
       },
       "5": {
-        "text": "Then these men said: We shall not find any occasion against this Daniel, unless perhaps concerning the law of his God."
+        "text": "Then these men said: We shall not find any occasion against this Daniel, unless perhaps concerning the law of his God.",
+        "paragraph_start": true
       },
       "6": {
         "text": "Then the princes, and the governors craftily suggested to the king, and spoke thus unto him: King Darius, live for ever:"
@@ -833,10 +877,12 @@
         "text": "Now, therefore, O king, confirm the sentence, and sign the decree: that what is decreed by the Medes and Persians may not be altered, nor any man be allowed to transgress it."
       },
       "9": {
-        "text": "So king Darius set forth the decree, and established it."
+        "text": "So king Darius set forth the decree, and established it.",
+        "paragraph_start": true
       },
       "10": {
-        "text": "Now when Daniel knew this, that is to say, that the law was made, he went into his house: and opening the windows in his upper chamber towards Jerusalem, he knelt down three times a day, and adored, and gave thanks before his God, as he had been accustomed to do before."
+        "text": "Now when Daniel knew this, that is to say, that the law was made, he went into his house: and opening the windows in his upper chamber towards Jerusalem, he knelt down three times a day, and adored, and gave thanks before his God, as he had been accustomed to do before.",
+        "paragraph_start": true
       },
       "11": {
         "text": "Wherefore those men carefully watching him, found Daniel praying and making supplication to his God."
@@ -857,7 +903,8 @@
         "text": "Then the king commanded, and they brought Daniel, and cast him into the den of the lions. And the king said to Daniel: Thy God, whom thou always servest, he will deliver thee."
       },
       "17": {
-        "text": "And a stone was brought, and laid upon the mouth of the den: which the king sealed with his own ring, and with the ring of his nobles, that nothing should be done against Daniel."
+        "text": "And a stone was brought, and laid upon the mouth of the den: which the king sealed with his own ring, and with the ring of his nobles, that nothing should be done against Daniel.",
+        "paragraph_start": true
       },
       "18": {
         "text": "And the king went away to his house and laid himself down without taking supper, and meat was not set before him, and even sleep departed from him."
@@ -875,10 +922,12 @@
         "text": "My God hath sent his angel, and hath shut up the mouths of the lions, and they have not hurt me: forasmuch as before him justice hath been found in me: yea and before thee, O king, I have done no offence."
       },
       "23": {
-        "text": "Then was the king exceeding glad for him, and he commanded that Daniel should be taken out of the den: and Daniel was taken out of the den, and no hurt was found in him, because he believed in his God."
+        "text": "Then was the king exceeding glad for him, and he commanded that Daniel should be taken out of the den: and Daniel was taken out of the den, and no hurt was found in him, because he believed in his God.",
+        "paragraph_start": true
       },
       "24": {
-        "text": "And by the king’s commandment, those men were brought that bad accused Daniel: and they were cast into the lions’ den, they and their children, and their wives: and they did not reach the bottom of the den, before the lions caught them, and broke all their bones in pieces."
+        "text": "And by the king’s commandment, those men were brought that bad accused Daniel: and they were cast into the lions’ den, they and their children, and their wives: and they did not reach the bottom of the den, before the lions caught them, and broke all their bones in pieces.",
+        "paragraph_start": true
       },
       "25": {
         "text": "Then king Darius wrote to all people, tribes, and languages, dwelling in the whole earth: PEACE be multiplied unto you."
@@ -895,7 +944,8 @@
     },
     "7": {
       "1": {
-        "text": "In the first year of Baltasar king of Babylon, Daniel saw a dream: and the vision of his head was upon his bed: and writing the dream, he comprehended it in few words: and relating the sum of it in short, he said:"
+        "text": "In the first year of Baltasar king of Babylon, Daniel saw a dream: and the vision of his head was upon his bed: and writing the dream, he comprehended it in few words: and relating the sum of it in short, he said:",
+        "paragraph_start": true
       },
       "2": {
         "text": "I saw in my vision by night, and behold the four winds of the heaven strove upon the great sea."
@@ -942,7 +992,8 @@
         ]
       },
       "9": {
-        "text": "I beheld till thrones were placed, and the Ancient of days sat: his garment was white as snow, and the hair of his head like clean wool: his throne like flames of fire: the wheels of it like a burning fire."
+        "text": "I beheld till thrones were placed, and the Ancient of days sat: his garment was white as snow, and the hair of his head like clean wool: his throne like flames of fire: the wheels of it like a burning fire.",
+        "paragraph_start": true
       },
       "10": {
         "text": "A swift stream of fire issued forth from before him: thousands of thousands ministered to him, and ten thousand times a hundred thousand stood before him: the judgment sat, and the books were opened."
@@ -960,7 +1011,8 @@
         "text": "And he gave him power, and glory, and a kingdom: and all peoples, tribes and tongues shall serve him: his power is an everlasting power that shall not be taken away: and his kingdom that shall not be destroyed."
       },
       "15": {
-        "text": "My spirit trembled, I Daniel was affrighted at these things, and the visions of my head troubled me."
+        "text": "My spirit trembled, I Daniel was affrighted at these things, and the visions of my head troubled me.",
+        "paragraph_start": true
       },
       "16": {
         "text": "I went near to one of them that stood by, and asked the truth of him concerning all these things, and he told me the interpretation of the words, and instructed me:"
@@ -972,7 +1024,8 @@
         "text": "But the saints of the most high God shall take the kingdom: and they shall possess the kingdom for ever and ever."
       },
       "19": {
-        "text": "After this I would diligently learn concerning the fourth beast. which was very different from all, and exceeding terrible: his teeth and claws were of iron: he devoured and broke in pieces, and the rest he stamped upon with his feet:"
+        "text": "After this I would diligently learn concerning the fourth beast. which was very different from all, and exceeding terrible: his teeth and claws were of iron: he devoured and broke in pieces, and the rest he stamped upon with his feet:",
+        "paragraph_start": true
       },
       "20": {
         "text": "And concerning the ten horns that he had on his head: and concerning the other that came up, before which three horns fell: and of that horn that had eyes, and a mouth speaking great things, and was greater than the rest."
@@ -1007,7 +1060,8 @@
     },
     "8": {
       "1": {
-        "text": "In the third year of the reign of king Baltasar, a vision appeared to me. I Daniel, after what I had seen in the beginning,"
+        "text": "In the third year of the reign of king Baltasar, a vision appeared to me. I Daniel, after what I had seen in the beginning,",
+        "paragraph_start": true
       },
       "2": {
         "text": "Saw in my vision when I was in the castle of Susa, which is in the province of Elam: and I saw in the vision that I was over the gate of Ulai."
@@ -1058,7 +1112,8 @@
         "text": "And strength was given him against the continual sacrifice, because of sins: and truth shall be cast down on the ground, and he shall do and shall prosper."
       },
       "13": {
-        "text": "And I heard one of the saints speaking, and one saint said to another, I know not to whom that was speaking: How long shall be the vision, concerning the continual sacrifice, and the sin of the desolation that is made: and the sanctuary, and the strength be trodden under foot?"
+        "text": "And I heard one of the saints speaking, and one saint said to another, I know not to whom that was speaking: How long shall be the vision, concerning the continual sacrifice, and the sin of the desolation that is made: and the sanctuary, and the strength be trodden under foot?",
+        "paragraph_start": true
       },
       "14": {
         "text": "And he said to him: Unto evening and morning two thousand three hundred days: and the sanctuary shall be cleansed.",
@@ -1067,7 +1122,8 @@
         ]
       },
       "15": {
-        "text": "And it came to pass when I Daniel saw the vision, and sought the meaning, that behold there stood before me as it were the appearance of a man."
+        "text": "And it came to pass when I Daniel saw the vision, and sought the meaning, that behold there stood before me as it were the appearance of a man.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And I heard the voice of a man between Ulai: and he called, and said: Gabriel, make this man to understand the vision."
@@ -1088,7 +1144,8 @@
         "text": "And the he goat, is the king of the Greeks, and the great horn that was between his eyes, the same is the first king."
       },
       "22": {
-        "text": "But whereas when that was broken, there arose up four for it: four kings shall rise up of his nation, but not with his strength."
+        "text": "But whereas when that was broken, there arose up four for it: four kings shall rise up of his nation, but not with his strength.",
+        "paragraph_start": true
       },
       "23": {
         "text": "And after their reign, when iniquities shall be grown up, there shall arise a king of a shameless face, and understanding dark sentences."
@@ -1108,16 +1165,19 @@
     },
     "9": {
       "1": {
-        "text": "In the first year of Darius the son of Assuerus of the seed of the Medes, who reigned over the kingdom of the Chaldeans:"
+        "text": "In the first year of Darius the son of Assuerus of the seed of the Medes, who reigned over the kingdom of the Chaldeans:",
+        "paragraph_start": true
       },
       "2": {
         "text": "The first year of his reign, I Daniel understood by books the number of the years, concerning which the word of the Lord came to Jeremias the prophet, that seventy years should be accomplished of the desolation of Jerusalem."
       },
       "3": {
-        "text": "And I set my face to the Lord my God, to pray and make supplication with fasting, and sackcloth, and ashes."
+        "text": "And I set my face to the Lord my God, to pray and make supplication with fasting, and sackcloth, and ashes.",
+        "paragraph_start": true
       },
       "4": {
-        "text": "And I prayed to the Lord my God, and I made my confession, and said: I beseech thee, O Lord God, great and terrible, who keepest the covenant, and mercy to them that love thee, and keep thy commandments."
+        "text": "And I prayed to the Lord my God, and I made my confession, and said: I beseech thee, O Lord God, great and terrible, who keepest the covenant, and mercy to them that love thee, and keep thy commandments.",
+        "paragraph_start": true
       },
       "5": {
         "text": "We have sinned, we have committed iniquity, we have done wickedly, and have revolted: and we have gone aside from thy commandments, and thy judgments."
@@ -1138,7 +1198,8 @@
         "text": "And we have not hearkened to the voice of the Lord our God, to walk in his law, which he set before us by his servants the prophets."
       },
       "11": {
-        "text": "And all Israel have transgressed thy law, and have turned away from hearing thy voice, and the malediction, and the curse, which is written in the book of Moses the servant of God, is fallen upon us, because we have sinned against him."
+        "text": "And all Israel have transgressed thy law, and have turned away from hearing thy voice, and the malediction, and the curse, which is written in the book of Moses the servant of God, is fallen upon us, because we have sinned against him.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And he hath confirmed his words which he spoke against us, and against our princes that judged us, that he would bring in upon us a great evil, such as never was under all the heaven, according to that which hath been done in Jerusalem."
@@ -1156,7 +1217,8 @@
         "text": "O Lord, against all thy justice: let thy wrath and thy indignation be turned away, I beseech thee, from thy city Jerusalem, and from thy holy mountain. For by reason of our sins, and the iniquities of our fathers, Jerusalem, and thy people are a reproach to all that are round about us."
       },
       "17": {
-        "text": "Now therefore, O our God, hear the supplication of thy servant, and his prayers: and shew thy face upon thy sanctuary which is desolate, for thy own sake."
+        "text": "Now therefore, O our God, hear the supplication of thy servant, and his prayers: and shew thy face upon thy sanctuary which is desolate, for thy own sake.",
+        "paragraph_start": true
       },
       "18": {
         "text": "Incline, O my God, thy ear, and hear: open thy eyes, and see our desolation, and the city upon which thy name is called: for it is not for our justifications that we present our prayers before thy face, but for the multitude of thy tender mercies."
@@ -1165,7 +1227,8 @@
         "text": "O Lord, hear: O Lord, be appeased: hearken and do: delay not for thy own sake, O my God: because thy name is invocated upon thy city, and upon thy people."
       },
       "20": {
-        "text": "Now while I was yet speaking, and praying, and confessing my sins, and the sins of my people of Israel, and presenting my supplications in the sight of my God, for the holy mountain of my God:"
+        "text": "Now while I was yet speaking, and praying, and confessing my sins, and the sins of my people of Israel, and presenting my supplications in the sight of my God, for the holy mountain of my God:",
+        "paragraph_start": true
       },
       "21": {
         "text": "As I was yet speaking in prayer, behold the man Gabriel, whom I had seen in the vision at the beginning, flying swiftly touched me at the time of the evening sacrifice.",
@@ -1235,7 +1298,8 @@
     },
     "10": {
       "1": {
-        "text": "In the third year of Cyrus king of the Persians, a word was revealed to Daniel surnamed Baltassar, and a true word, and great strength: and he understood the word: for there is need of understanding in a vision."
+        "text": "In the third year of Cyrus king of the Persians, a word was revealed to Daniel surnamed Baltassar, and a true word, and great strength: and he understood the word: for there is need of understanding in a vision.",
+        "paragraph_start": true
       },
       "2": {
         "text": "In those days I Daniel mourned the days of three weeks."
@@ -1262,7 +1326,8 @@
         "text": "And I heard the voice of his words: and when I heard, I lay in a consternation, upon my face, and my face was close to the ground."
       },
       "10": {
-        "text": "And behold a hand touched me, and lifted me up upon my knees, and upon the joints of my hands."
+        "text": "And behold a hand touched me, and lifted me up upon my knees, and upon the joints of my hands.",
+        "paragraph_start": true
       },
       "11": {
         "text": "And he said to me: Daniel, thou man of desires, understand the words that I speak to thee, and stand upright: for I am sent now to thee. And when he had said this word to me, I stood trembling."
@@ -1306,7 +1371,8 @@
     },
     "11": {
       "1": {
-        "text": "And from the first year of Darius the Mede I stood up that he might be strengthened and confirmed."
+        "text": "And from the first year of Darius the Mede I stood up that he might be strengthened and confirmed.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And now I will shew thee the truth. Behold there shall stand yet three kings in Persia, and the fourth shall be enriched exceedingly above them all: and when he shall be grown mighty by his riches, he shall stir up all against the kingdom of Greece.",
@@ -1325,6 +1391,7 @@
       },
       "5": {
         "text": "And the king of the south shall be strengthened, and one of his princes shall prevail over him, and he shall rule with great power: for his dominion shall be great.",
+        "paragraph_start": true,
         "footnotes": [
           "The king of the south.... Ptolemeus the son of Lagus, king of Egypt, which lies south of Jerusalem.—Ibid. One of his princes.... that is, one of Alexander’s princes, shall prevail over him: that is, shall be stronger than the king of Egypt. He speaks of Seleucus Nicator, king of Asia and Syria, whose successors are here called the kings of the north, because their dominions lay to the north in respect to Jerusalem."
         ]
@@ -1363,7 +1430,8 @@
         ]
       },
       "12": {
-        "text": "And he shall take a multitude, and his heart shall be lifted up, and he shall cast down many thousands: but he shall not prevail."
+        "text": "And he shall take a multitude, and his heart shall be lifted up, and he shall cast down many thousands: but he shall not prevail.",
+        "paragraph_start": true
       },
       "13": {
         "text": "For the king of the north shall return and shall prepare a multitude much greater than before: and in the end of times and years, be shall come in haste with a great army, and much riches."
@@ -1403,6 +1471,7 @@
       },
       "21": {
         "text": "And there shall stand up in his place one despised, and the kingly honour shall not be given him: and he shall come privately, and shall obtain the kingdom by fraud.",
+        "paragraph_start": true,
         "footnotes": [
           "One despised.... Viz., Antiochus Epiphanes, who at first was despised and not received for king. What is here said of this prince, is accommodated by St. Jerome and others to Antichrist; of whom this Antiochus was a figure."
         ]
@@ -1439,6 +1508,7 @@
       },
       "30": {
         "text": "And the galleys and the Romans shall come upon him, and he shall be struck, and shall return, and shall have indignation against the covenant of the sanctuary, and he shall succeed: and he shall return and shall devise against them that have forsaken the covenant of the sanctuary.",
+        "paragraph_start": true,
         "footnotes": [
           "The galleys and the Romans.... Popilius, and the other Roman ambassadors, who came in galleys, and obliged him to depart from Egypt."
         ]
@@ -1456,7 +1526,8 @@
         "text": "And they that are learned among the people shall teach many: and they shall fall by the sword, and by fire, and by captivity, and by spoil for many days."
       },
       "34": {
-        "text": "And when they shall have fallen they shall be relieved with a small help: and many shall be joined to them deceitfully."
+        "text": "And when they shall have fallen they shall be relieved with a small help: and many shall be joined to them deceitfully.",
+        "paragraph_start": true
       },
       "35": {
         "text": "And some of the learned shall fall, that they may be tried, and may be chosen, and made white even to the appointed time, because yet there shall be another time."
@@ -1503,7 +1574,8 @@
     },
     "12": {
       "1": {
-        "text": "But at that time shall Michael rise up, the great prince, who standeth for the children of thy people: and a time shall come such as never was from the time that nations began even until that time. And at that time shall thy people be saved, every one that shall be found written in the book."
+        "text": "But at that time shall Michael rise up, the great prince, who standeth for the children of thy people: and a time shall come such as never was from the time that nations began even until that time. And at that time shall thy people be saved, every one that shall be found written in the book.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And many of those that sleep in the dust of the earth, shall awake: some unto life everlasting, and others unto reproach, to see it always."
@@ -1518,7 +1590,8 @@
         "text": "But thou, O Daniel, shut up the words, and seal the book, even to the time appointed: many shall pass over, and knowledge shall be manifold."
       },
       "5": {
-        "text": "And I Daniel looked, and behold as it were two others stood: one on this side upon the bank of the river, and another on that side, on the other bank of the river."
+        "text": "And I Daniel looked, and behold as it were two others stood: one on this side upon the bank of the river, and another on that side, on the other bank of the river.",
+        "paragraph_start": true
       },
       "6": {
         "text": "And I said to the man that was clothed In linen, that stood upon the waters of the river: How long shall it be to the end of these wonders?"
@@ -1547,7 +1620,8 @@
     },
     "13": {
       "1": {
-        "text": "Now there was a man that dwelt in Babylon, and his name was Joakim:"
+        "text": "Now there was a man that dwelt in Babylon, and his name was Joakim:",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he took a wife whose name was Susanna, the daughter of Helcias, a very beautiful woman, and one that feared God."
@@ -1565,7 +1639,8 @@
         "text": "These men frequented the house of Joakim, and all that had any matters of judgment came to them."
       },
       "7": {
-        "text": "And when the people departed away at noon, Susanna went in, and walked in her husband’s orchard."
+        "text": "And when the people departed away at noon, Susanna went in, and walked in her husband’s orchard.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And the old men saw her going in every day, and walking: and they were inflamed with lust towards her:"
@@ -1601,7 +1676,8 @@
         "text": "And they did as she bade them: and they shut the doors of the orchard, and went out by a back door to fetch what she had commanded them, and they knew not that the elders were hid within."
       },
       "19": {
-        "text": "Now when the maids were gone forth, the two elders arose, and ran to her, and said:"
+        "text": "Now when the maids were gone forth, the two elders arose, and ran to her, and said:",
+        "paragraph_start": true
       },
       "20": {
         "text": "Behold the doors of the orchard are shut, and nobody seeth us, and we are in love with thee: wherefore consent to us, and lie with us."
@@ -1631,7 +1707,8 @@
         "text": "When the people were come to Joakim her husband, the two elders also came full of wicked device against Susanna, to put her to death."
       },
       "29": {
-        "text": "And they said before the people: Send to Susanna daughter of Helcias the wife of Joakim. And presently they sent."
+        "text": "And they said before the people: Send to Susanna daughter of Helcias the wife of Joakim. And presently they sent.",
+        "paragraph_start": true
       },
       "30": {
         "text": "And she came with her parents, and children, and all her kindred."
@@ -1655,7 +1732,8 @@
         "text": "And the elders said: As we walked in the orchard alone, this woman came in with two maids, and shut the doors of the orchard, and sent away the maids from her."
       },
       "37": {
-        "text": "Then a young man that was there hid came to her, and lay with her."
+        "text": "Then a young man that was there hid came to her, and lay with her.",
+        "paragraph_start": true
       },
       "38": {
         "text": "But we that were in a corner of the orchard, seeing this wickedness, ran up to them, and we saw them lie together."
@@ -1676,7 +1754,8 @@
         "text": "Thou knowest that they have borne false witness against me: and behold I must die, whereas I have done none of these things, which these men have maliciously forged against me."
       },
       "44": {
-        "text": "And the Lord heard her voice."
+        "text": "And the Lord heard her voice.",
+        "paragraph_start": true
       },
       "45": {
         "text": "And when she was led to be put to death, the Lord raised up the holy spirit of a young boy, whose name was Daniel."
@@ -1706,7 +1785,8 @@
         "text": "In judging unjust judgments, oppressing the innocent, and letting the guilty to go free, whereas the Lord saith: I The innocent and the just thou shalt not kill."
       },
       "54": {
-        "text": "Now then, if thou sawest her, tell me under what tree thou sawest them conversing together. He said: Under a mastic tree."
+        "text": "Now then, if thou sawest her, tell me under what tree thou sawest them conversing together. He said: Under a mastic tree.",
+        "paragraph_start": true
       },
       "55": {
         "text": "And Daniel said: Well hast thou lied against thy own head: for behold the angel of God having received the sentence of him, shall cut thee in two."
@@ -1745,6 +1825,7 @@
     "14": {
       "1": {
         "text": "And Daniel was the king’s guest, and was honoured above all his friends.",
+        "paragraph_start": true,
         "footnotes": [
           "The king’s guest.... It seems most probable, that the king here spoken of was Evilmerodach, the son and successor of Nabuchodonosor, and a great favourer of the Jews."
         ]
@@ -1771,7 +1852,8 @@
         "text": "But if you can shew that Bel eateth these things, Daniel shall die, because he hath blasphemed against Bel. And Daniel said to the king: Be it done according to thy word."
       },
       "9": {
-        "text": "Now the priests of Bel were seventy, besides their wives, and little ones, and children. And the king went with Daniel into the temple of Bel."
+        "text": "Now the priests of Bel were seventy, besides their wives, and little ones, and children. And the king went with Daniel into the temple of Bel.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And the priests of Bel said: Behold we go out: and do thou, O king, set on the meats, and make ready the wine, and shut the door fast, and seal it with thy own ring:"
@@ -1804,7 +1886,8 @@
         "text": "And the king said: I see the footsteps of men, and women, and children. And the king was angry."
       },
       "20": {
-        "text": "Then he took the priests, and their wives, and their children: and they shewed him the private doors by which they came in, and consumed the things that were on the table."
+        "text": "Then he took the priests, and their wives, and their children: and they shewed him the private doors by which they came in, and consumed the things that were on the table.",
+        "paragraph_start": true
       },
       "21": {
         "text": "The king therefore put them to death, and delivered Bel into the power of Daniel: who destroyed him, and his temple."
@@ -1825,7 +1908,8 @@
         "text": "Then Daniel took pitch, and fat, and hair, and boiled them together: and he made lumps, and put them into the dragon’s mouth, and the dragon burst asunder. And he said: Behold him whom you worshipped."
       },
       "27": {
-        "text": "And when the Babylonians had heard this, they took great indignation: and being gathered together against the king, they said: The king is become a Jew. He hath destroyed Bel, he hath killed the dragon, and he hath put the priests to death."
+        "text": "And when the Babylonians had heard this, they took great indignation: and being gathered together against the king, they said: The king is become a Jew. He hath destroyed Bel, he hath killed the dragon, and he hath put the priests to death.",
+        "paragraph_start": true
       },
       "28": {
         "text": "And they came to the king, and said: Deliver us Daniel, or else we will destroy thee and thy house."
@@ -1844,6 +1928,7 @@
       },
       "32": {
         "text": "Now there was in Judea a prophet called Habacuc, and he had boiled pottage, and had broken bread in a bowl: and was going into the field, to carry it to the reapers.",
+        "paragraph_start": true,
         "footnotes": [
           "Habacuc.... The same, as some think whose prophecy is found among the lesser prophets but others believe him to be different."
         ]

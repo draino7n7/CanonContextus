@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "The book of the generation of Jesus Christ, the son of David, the son of Abraham:"
+        "text": "The book of the generation of Jesus Christ, the son of David, the son of Abraham:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Abraham begot Isaac. And Isaac begot Jacob. And Jacob begot Judas and his brethren."
@@ -38,7 +39,8 @@
         "text": "And Solomon begot Roboam. And Roboam begot Abia. And Abia begot Asa."
       },
       "8": {
-        "text": "And Asa begot Josaphat. And Josaphat begot Joram. And Joram begot Ozias."
+        "text": "And Asa begot Josaphat. And Josaphat begot Joram. And Joram begot Ozias.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And Ozias begot Joatham. And Joatham begot Achaz. And Achaz begot Ezechias."
@@ -71,7 +73,8 @@
         "text": "So all the generations, from Abraham to David, are fourteen generations. And from David to the transmigration of Babylon, are fourteen generations: and from the transmigration of Babylon to Christ are fourteen generations."
       },
       "18": {
-        "text": "Now the generation of Christ was in this wise. When as his mother Mary was espoused to Joseph, before they came together, she was found with child, of the Holy Ghost."
+        "text": "Now the generation of Christ was in this wise. When as his mother Mary was espoused to Joseph, before they came together, she was found with child, of the Holy Ghost.",
+        "paragraph_start": true
       },
       "19": {
         "text": "Whereupon Joseph her husband, being a just man, and not willing publicly to expose her, was minded to put her away privately."
@@ -150,7 +153,8 @@
     },
     "2": {
       "1": {
-        "text": "When Jesus therefore was born in Bethlehem of Juda, in the days of king Herod, behold, there came wise men from the east to Jerusalem."
+        "text": "When Jesus therefore was born in Bethlehem of Juda, in the days of king Herod, behold, there came wise men from the east to Jerusalem.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Saying, Where is he that is born king of the Jews? For we have seen his star in the east, and are come to adore him."
@@ -180,7 +184,8 @@
         "text": "And seeing the star they rejoiced with exceeding great joy."
       },
       "11": {
-        "text": "And entering into the house, they found the child with Mary his mother, and falling down they adored him; and opening their treasures, they offered him gifts; gold, frankincense, and myrrh."
+        "text": "And entering into the house, they found the child with Mary his mother, and falling down they adored him; and opening their treasures, they offered him gifts; gold, frankincense, and myrrh.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And having received an answer in sleep that they should not return to Herod, they went back another way into their country."
@@ -195,7 +200,8 @@
         "text": "That it might be fulfilled which the Lord spoke by the prophet, saying: Out of Egypt have I called my son."
       },
       "16": {
-        "text": "Then Herod perceiving that he was deluded by the wise men, was exceeding angry; and sending killed all the men children that were in Bethlehem, and in all the borders thereof, from two years old and under, according to the time which he had diligently inquired of the wise men."
+        "text": "Then Herod perceiving that he was deluded by the wise men, was exceeding angry; and sending killed all the men children that were in Bethlehem, and in all the borders thereof, from two years old and under, according to the time which he had diligently inquired of the wise men.",
+        "paragraph_start": true
       },
       "17": {
         "text": "Then was fulfilled that which was spoken by Jeremias the prophet, saying:"
@@ -204,7 +210,8 @@
         "text": "A voice in Rama was heard, lamentation and great mourning; Rachel bewailing her children, and would not be comforted, because they are not."
       },
       "19": {
-        "text": "But when Herod was dead, behold an angel of the Lord appeared in sleep to Joseph in Egypt,"
+        "text": "But when Herod was dead, behold an angel of the Lord appeared in sleep to Joseph in Egypt,",
+        "paragraph_start": true
       },
       "20": {
         "text": "Saying: Arise, and take the child and his mother, and go into the land of Israel. For they are dead that sought the life of the child."
@@ -221,7 +228,8 @@
     },
     "3": {
       "1": {
-        "text": "And in those days cometh John the Baptist preaching in the desert of Judea."
+        "text": "And in those days cometh John the Baptist preaching in the desert of Judea.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And saying: Do penance: for the kingdom of heaven is at hand.",
@@ -243,6 +251,7 @@
       },
       "7": {
         "text": "And seeing many of the Pharisees and Sadducees coming to his baptism, he said to them: Ye brood of vipers, who hath shewed you to flee from the wrath to come?",
+        "paragraph_start": true,
         "footnotes": [
           "Pharisees and Sadducees.... These were two sects among the Jews: of which the former were for the most part notorious hypocrites; the latter, a kind of freethinkers in matters of religion."
         ]
@@ -263,7 +272,8 @@
         "text": "Whose fan is in his hand, and he will thoroughly cleanse his floor and gather his wheat into the barn; but the chaff he will burn with unquenchable fire."
       },
       "13": {
-        "text": "Then cometh Jesus from Galilee to the Jordan, unto John, to be baptized by him."
+        "text": "Then cometh Jesus from Galilee to the Jordan, unto John, to be baptized by him.",
+        "paragraph_start": true
       },
       "14": {
         "text": "But John stayed him, saying: I ought to be baptized by thee, and comest thou to me?"
@@ -280,7 +290,8 @@
     },
     "4": {
       "1": {
-        "text": "Then Jesus was led by the spirit into the desert, to be tempted by the devil."
+        "text": "Then Jesus was led by the spirit into the desert, to be tempted by the devil.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And when he had fasted forty days and forty nights, afterwards he was hungry."
@@ -316,7 +327,8 @@
         "text": "Then the devil left him; and behold angels came and ministered to him."
       },
       "12": {
-        "text": "And when Jesus had heard that John was delivered up, he retired into Galilee:"
+        "text": "And when Jesus had heard that John was delivered up, he retired into Galilee:",
+        "paragraph_start": true
       },
       "13": {
         "text": "And leaving the city Nazareth, he came and dwelt in Capharnaum on the sea coast, in the borders of Zabulon and Nephthalim;"
@@ -331,10 +343,12 @@
         "text": "The people that sat in darkness, hath seen great light: and to them that sat in the region of the shadow of death, light is sprung up."
       },
       "17": {
-        "text": "From that time Jesus began to preach, and to say: Do penance, for the kingdom of heaven is at hand."
+        "text": "From that time Jesus began to preach, and to say: Do penance, for the kingdom of heaven is at hand.",
+        "paragraph_start": true
       },
       "18": {
-        "text": "And Jesus walking by the sea of Galilee, saw two brethren, Simon who is called Peter, and Andrew his brother, casting a net into the sea (for they were fishers)."
+        "text": "And Jesus walking by the sea of Galilee, saw two brethren, Simon who is called Peter, and Andrew his brother, casting a net into the sea (for they were fishers).",
+        "paragraph_start": true
       },
       "19": {
         "text": "And he saith to them: Come ye after me, and I will make you to be fishers of men."
@@ -349,7 +363,8 @@
         "text": "And they forthwith left their nets and father, and followed him."
       },
       "23": {
-        "text": "And Jesus went about all Galilee, teaching in their synagogues, and preaching the gospel of the kingdom: and healing all manner of sickness and every infirmity, among the people."
+        "text": "And Jesus went about all Galilee, teaching in their synagogues, and preaching the gospel of the kingdom: and healing all manner of sickness and every infirmity, among the people.",
+        "paragraph_start": true
       },
       "24": {
         "text": "And his fame went throughout all Syria, and they presented to him all sick people that were taken with divers diseases and torments, and such as were possessed by devils, and lunatics, and those that had palsy, and he cured them:"
@@ -360,7 +375,8 @@
     },
     "5": {
       "1": {
-        "text": "And seeing the multitudes, he went up into a mountain, and when he was set down, his disciples came unto him."
+        "text": "And seeing the multitudes, he went up into a mountain, and when he was set down, his disciples came unto him.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And opening his mouth, he taught them, saying:"
@@ -399,7 +415,8 @@
         "text": "Be glad and rejoice, for your reward is very great in heaven. For so they persecuted the prophets that were before you."
       },
       "13": {
-        "text": "You are the salt of the earth. But if the salt lose its savour, wherewith shall it be salted? It is good for nothing any more but to be cast out, and to be trodden on by men."
+        "text": "You are the salt of the earth. But if the salt lose its savour, wherewith shall it be salted? It is good for nothing any more but to be cast out, and to be trodden on by men.",
+        "paragraph_start": true
       },
       "14": {
         "text": "You are the light of the world. A city seated on a mountain cannot be hid."
@@ -412,6 +429,7 @@
       },
       "17": {
         "text": "Do not think that I am come to destroy the law, or the prophets. I am not come to destroy, but to fulfill.",
+        "paragraph_start": true,
         "footnotes": [
           "To fulfil.... By accomplishing all the figures and prophecies; and perfecting all that was imperfect."
         ]
@@ -433,6 +451,7 @@
       },
       "21": {
         "text": "You have heard that it was said to them of old: Thou shalt not kill. And whosoever shall kill shall be in danger of the judgment.",
+        "paragraph_start": true,
         "footnotes": [
           "Shall be in danger of the judgment.... That is, shall deserve to be punished by that lesser tribunal among the Jews, called the Judgment, which took cognizance of such crimes."
         ]
@@ -456,7 +475,8 @@
         "text": "Amen I say to thee, thou shalt not go out from thence till thou repay the last farthing."
       },
       "27": {
-        "text": "You have heard that it was said to them of old: Thou shalt not commit adultery."
+        "text": "You have heard that it was said to them of old: Thou shalt not commit adultery.",
+        "paragraph_start": true
       },
       "28": {
         "text": "But I say to you, that whosoever shall look on a woman to lust after her, hath already committed adultery with her in his heart."
@@ -477,7 +497,8 @@
         "text": "But I say to you, that whosoever shall put away his wife, excepting for the cause of fornication, maketh her to commit adultery: and he that shall marry her that is put away, committeth adultery."
       },
       "33": {
-        "text": "Again you have heard that it was said to them of old, Thou shalt not forswear thyself: but thou shalt perform thy oaths to the Lord."
+        "text": "Again you have heard that it was said to them of old, Thou shalt not forswear thyself: but thou shalt perform thy oaths to the Lord.",
+        "paragraph_start": true
       },
       "34": {
         "text": "But I say to you not to swear at all, neither by heaven, for it is the throne of God:",
@@ -495,7 +516,8 @@
         "text": "But let your speech be yea, yea: no, no: and that which is over and above these, is of evil."
       },
       "38": {
-        "text": "You have heard that it hath been said, An eye for an eye, and a tooth for a tooth."
+        "text": "You have heard that it hath been said, An eye for an eye, and a tooth for a tooth.",
+        "paragraph_start": true
       },
       "39": {
         "text": "But I say to you not to resist evil: but if one strike thee on thy right cheek, turn to him also the other:",
@@ -513,7 +535,8 @@
         "text": "Give to him that asketh of thee and from him that would borrow of thee turn not away."
       },
       "43": {
-        "text": "You have heard that it hath been said, Thou shalt love thy neighbor, and hate thy enemy."
+        "text": "You have heard that it hath been said, Thou shalt love thy neighbor, and hate thy enemy.",
+        "paragraph_start": true
       },
       "44": {
         "text": "But I say to you, Love your enemies: do good to them that hate you: and pray for them that persecute and calumniate you:"
@@ -537,6 +560,7 @@
     "6": {
       "1": {
         "text": "Take heed that you do not your justice before men, to be seen by them: otherwise you shall not have a reward of your Father who is in heaven.",
+        "paragraph_start": true,
         "footnotes": [
           "Your justice.... that is, works of justice; viz., fasting, prayer, and almsdeeds; which ought to be performed not out of ostentation, or a view to please men, but solely to please God."
         ]
@@ -551,7 +575,8 @@
         "text": "That thy alms may be in secret, and thy Father who seeth in secret will repay thee."
       },
       "5": {
-        "text": "And when ye pray, you shall not be as the hypocrites, that love to stand and pray in the synagogues and corners of the streets, that they may be seen by men: Amen I say to you, they have received their reward."
+        "text": "And when ye pray, you shall not be as the hypocrites, that love to stand and pray in the synagogues and corners of the streets, that they may be seen by men: Amen I say to you, they have received their reward.",
+        "paragraph_start": true
       },
       "6": {
         "text": "But thou when thou shalt pray, enter into thy chamber, and having shut the door, pray to thy Father in secret: and thy Father who seeth in secret will repay thee."
@@ -590,7 +615,8 @@
         "text": "But if you will not forgive men, neither will your Father forgive you your offences."
       },
       "16": {
-        "text": "And when you fast, be not as the hypocrites, sad. For they disfigure their faces, that they may appear unto men to fast. Amen I say to you, they have received their reward."
+        "text": "And when you fast, be not as the hypocrites, sad. For they disfigure their faces, that they may appear unto men to fast. Amen I say to you, they have received their reward.",
+        "paragraph_start": true
       },
       "17": {
         "text": "But thou, when thou fastest anoint thy head, and wash thy face;"
@@ -599,7 +625,8 @@
         "text": "That thou appear not to men to fast, but to thy Father who is in secret: and thy Father who seeth in secret, will repay thee."
       },
       "19": {
-        "text": "Lay not up to yourselves treasures on earth: where the rust, and moth consume, and where thieves break through and steal."
+        "text": "Lay not up to yourselves treasures on earth: where the rust, and moth consume, and where thieves break through and steal.",
+        "paragraph_start": true
       },
       "20": {
         "text": "But lay up to yourselves treasures in heaven: where neither the rust nor moth doth consume, and where thieves do not break through, nor steal."
@@ -615,6 +642,7 @@
       },
       "24": {
         "text": "No man can serve two masters. For either he will hate the one, and love the other: or he will sustain the one, and despise the other. You cannot serve God and mammon.",
+        "paragraph_start": true,
         "footnotes": [
           "Mammon.... That is, riches, worldly interest."
         ]
@@ -652,7 +680,8 @@
     },
     "7": {
       "1": {
-        "text": "Judge not, that you may not be judged,"
+        "text": "Judge not, that you may not be judged,",
+        "paragraph_start": true
       },
       "2": {
         "text": "For with what judgment you judge, you shall be judged: and with what measure you mete, it shall be measured to you again."
@@ -667,10 +696,12 @@
         "text": "Thou hypocrite, cast out first the beam in thy own eye, and then shalt thou see to cast out the mote out of thy brother’s eye."
       },
       "6": {
-        "text": "Give not that which is holy to dogs; neither cast ye your pearls before swine, lest perhaps they trample them under their feet, and turning upon you, they tear you."
+        "text": "Give not that which is holy to dogs; neither cast ye your pearls before swine, lest perhaps they trample them under their feet, and turning upon you, they tear you.",
+        "paragraph_start": true
       },
       "7": {
-        "text": "Ask, and it shall be given you: seek, and you shall find: knock, and it shall be opened to you."
+        "text": "Ask, and it shall be given you: seek, and you shall find: knock, and it shall be opened to you.",
+        "paragraph_start": true
       },
       "8": {
         "text": "For every one that asketh, receiveth: and he that seeketh, findeth: and to him that knocketh, it shall be opened."
@@ -688,13 +719,15 @@
         "text": "All things therefore whatsoever you would that men should do to you, do you also to them. For this is the law and the prophets."
       },
       "13": {
-        "text": "Enter ye in at the narrow gate: for wide is the gate, and broad is the way that leadeth to destruction, and many there are who go in thereat."
+        "text": "Enter ye in at the narrow gate: for wide is the gate, and broad is the way that leadeth to destruction, and many there are who go in thereat.",
+        "paragraph_start": true
       },
       "14": {
         "text": "How narrow is the gate, and strait is the way that leadeth to life: and few there are that find it!"
       },
       "15": {
-        "text": "Beware of false prophets, who come to you in the clothing of sheep, but inwardly they are ravening wolves."
+        "text": "Beware of false prophets, who come to you in the clothing of sheep, but inwardly they are ravening wolves.",
+        "paragraph_start": true
       },
       "16": {
         "text": "By their fruits you shall know them. Do men gather grapes of thorns, or figs of thistles?"
@@ -712,7 +745,8 @@
         "text": "Wherefore by their fruits you shall know them."
       },
       "21": {
-        "text": "Not every one that saith to me, Lord, Lord, shall enter into the kingdom of heaven: but he that doth the will of my Father who is in heaven, he shall enter into the kingdom of heaven."
+        "text": "Not every one that saith to me, Lord, Lord, shall enter into the kingdom of heaven: but he that doth the will of my Father who is in heaven, he shall enter into the kingdom of heaven.",
+        "paragraph_start": true
       },
       "22": {
         "text": "Many will say to me in that day: Lord, Lord, have not we prophesied in thy name, and cast out devils in thy name, and done many miracles in thy name?"
@@ -721,7 +755,8 @@
         "text": "And then will I profess unto them, I never knew you: depart from me, you that work iniquity."
       },
       "24": {
-        "text": "Every one therefore that heareth these my words, and doth them, shall be likened to a wise man that built his house upon a rock,"
+        "text": "Every one therefore that heareth these my words, and doth them, shall be likened to a wise man that built his house upon a rock,",
+        "paragraph_start": true
       },
       "25": {
         "text": "And the rain fell, and the floods came, and the winds blew, and they beat upon that house, and it fell not, for it was founded on a rock."
@@ -741,7 +776,8 @@
     },
     "8": {
       "1": {
-        "text": "And when he was come down from the mountain, great multitudes followed him:"
+        "text": "And when he was come down from the mountain, great multitudes followed him:",
+        "paragraph_start": true
       },
       "2": {
         "text": "And behold a leper came and adored him, saying: Lord, if thou wilt, thou canst make me clean."
@@ -753,7 +789,8 @@
         "text": "And Jesus saith to him: See thou tell no man: but go, shew thyself to the priest, and offer the gift which Moses commanded for a testimony unto them."
       },
       "5": {
-        "text": "And when he had entered into Capharnaum, there came to him a centurion, beseeching him,"
+        "text": "And when he had entered into Capharnaum, there came to him a centurion, beseeching him,",
+        "paragraph_start": true
       },
       "6": {
         "text": "And saying, Lord, my servant lieth at home sick of the palsy, and is grieviously tormented."
@@ -780,19 +817,22 @@
         "text": "And Jesus said to the centurion: Go, and as thou hast believed, so be it done to thee. And the servant was healed at the same hour."
       },
       "14": {
-        "text": "And when Jesus was come into Peter’s house, he saw his wife’s mother lying, and sick of a fever:"
+        "text": "And when Jesus was come into Peter’s house, he saw his wife’s mother lying, and sick of a fever:",
+        "paragraph_start": true
       },
       "15": {
         "text": "And he touched her hand, and the fever left her, and she arose and ministered to them."
       },
       "16": {
-        "text": "And when evening was come, they brought to him many that were possessed with devils: and he cast out the spirits with his word: and all that were sick he healed:"
+        "text": "And when evening was come, they brought to him many that were possessed with devils: and he cast out the spirits with his word: and all that were sick he healed:",
+        "paragraph_start": true
       },
       "17": {
         "text": "That it might be fulfilled, which was spoken by the prophet Isaias, saying: He took our infirmities, and bore our diseases."
       },
       "18": {
-        "text": "And Jesus seeing great multitudes about him, gave orders to pass over the water."
+        "text": "And Jesus seeing great multitudes about him, gave orders to pass over the water.",
+        "paragraph_start": true
       },
       "19": {
         "text": "And a certain scribe came and said to him: Master, I will follow thee whithersoever thou shalt go."
@@ -807,7 +847,8 @@
         "text": "But Jesus said to him: Follow me, and let the dead bury their dead."
       },
       "23": {
-        "text": "And when he entered into the boat, his disciples followed him:"
+        "text": "And when he entered into the boat, his disciples followed him:",
+        "paragraph_start": true
       },
       "24": {
         "text": "And behold a great tempest arose in the sea, so that the boat was covered with waves, but he was asleep."
@@ -822,7 +863,8 @@
         "text": "But the men wondered, saying: What manner of man is this, for the winds and the sea obey him?"
       },
       "28": {
-        "text": "And when he was come on the other side of the water, into the country of the Gerasens, there met him two that were possessed with devils, coming out of the sepulchres, exceeding fierce, so that none could pass by that way."
+        "text": "And when he was come on the other side of the water, into the country of the Gerasens, there met him two that were possessed with devils, coming out of the sepulchres, exceeding fierce, so that none could pass by that way.",
+        "paragraph_start": true
       },
       "29": {
         "text": "And behold they cried out, saying: What have we to do with thee, Jesus Son of God? art thou come hither to torment us before the time?"
@@ -845,7 +887,8 @@
     },
     "9": {
       "1": {
-        "text": "And entering into a boat, he passed over the water and came into his own city."
+        "text": "And entering into a boat, he passed over the water and came into his own city.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And behold they brought to him one sick of the palsy lying in a bed. And Jesus, seeing their faith, said to the man sick of the palsy: Be of good heart, son, thy sins are forgiven thee."
@@ -869,10 +912,12 @@
         "text": "And the multitude seeing it, feared, and glorified God that gave such power to men."
       },
       "9": {
-        "text": "And when Jesus passed on from hence, he saw a man sitting in the custom house, named Matthew; and he saith to him: Follow me. And he rose up and followed him."
+        "text": "And when Jesus passed on from hence, he saw a man sitting in the custom house, named Matthew; and he saith to him: Follow me. And he rose up and followed him.",
+        "paragraph_start": true
       },
       "10": {
-        "text": "And it came to pass as he was sitting at meat in the house, behold many publicans and sinners came, and sat down with Jesus and his disciples."
+        "text": "And it came to pass as he was sitting at meat in the house, behold many publicans and sinners came, and sat down with Jesus and his disciples.",
+        "paragraph_start": true
       },
       "11": {
         "text": "And the Pharisees seeing it, said to his disciples: Why doth your master eat with publicans and sinners?"
@@ -884,7 +929,8 @@
         "text": "Go then and learn what this meaneth, I will have mercy and not sacrifice. For I am not come to call the just, but sinners."
       },
       "14": {
-        "text": "Then came to him the disciples of John, saying: Why do we and the Pharisees fast often, but thy disciples do not fast?"
+        "text": "Then came to him the disciples of John, saying: Why do we and the Pharisees fast often, but thy disciples do not fast?",
+        "paragraph_start": true
       },
       "15": {
         "text": "And Jesus said to them: Can the children of the bridegroom mourn, as long as the bridegroom is with them? But the days will come, when the bridegroom shall be taken away from them, and then they shall fast.",
@@ -899,13 +945,15 @@
         "text": "Neither do they put new wine into old bottles. Otherwise the bottles break, and the wine runneth out, and the bottles perish. But new wine they put into new bottles: and both are preserved."
       },
       "18": {
-        "text": "And he was speaking these things unto them, behold a certain ruler came up, and adored him, saying: Lord, my daughter is even now dead; but come, lay thy hand upon her, and she shall live."
+        "text": "And he was speaking these things unto them, behold a certain ruler came up, and adored him, saying: Lord, my daughter is even now dead; but come, lay thy hand upon her, and she shall live.",
+        "paragraph_start": true
       },
       "19": {
         "text": "And Jesus rising up followed him, with his disciples."
       },
       "20": {
-        "text": "And behold a woman who was troubled with an issue of blood twelve years, came behind him, and touched the hem of his garment."
+        "text": "And behold a woman who was troubled with an issue of blood twelve years, came behind him, and touched the hem of his garment.",
+        "paragraph_start": true
       },
       "21": {
         "text": "For she said within herself: If I shall touch only his garment, I shall be healed."
@@ -926,7 +974,8 @@
         "text": "And the fame hereof went abroad into all that country."
       },
       "27": {
-        "text": "And as Jesus passed from thence, there followed him two blind men crying out and saying, Have mercy on us, O Son of David."
+        "text": "And as Jesus passed from thence, there followed him two blind men crying out and saying, Have mercy on us, O Son of David.",
+        "paragraph_start": true
       },
       "28": {
         "text": "And when he was come to the house, the blind men came to him. And Jesus saith to them, Do you believe, that I can do this unto you? They say to him, Yea, Lord."
@@ -941,7 +990,8 @@
         "text": "But they going out, spread his fame abroad in all that country."
       },
       "32": {
-        "text": "And when they were gone out, behold they brought him a dumb man, possessed with a devil."
+        "text": "And when they were gone out, behold they brought him a dumb man, possessed with a devil.",
+        "paragraph_start": true
       },
       "33": {
         "text": "And after the devil was cast out, the dumb man spoke, and the multitudes wondered, saying, Never was the like seen in Israel."
@@ -953,7 +1003,8 @@
         "text": "And Jesus went about all the cities, and towns, teaching in their synagogues, and preaching the gospel of the kingdom, and healing every disease, and every infirmity."
       },
       "36": {
-        "text": "And seeing the multitudes, he had compassion on them: because they were distressed, and lying like sheep that have no shepherd."
+        "text": "And seeing the multitudes, he had compassion on them: because they were distressed, and lying like sheep that have no shepherd.",
+        "paragraph_start": true
       },
       "37": {
         "text": "Then he saith to his disciples, The harvest indeed is great, but the labourers are few."
@@ -964,7 +1015,8 @@
     },
     "10": {
       "1": {
-        "text": "And having called his twelve disciples together, he gave them power over unclean spirits, to cast them out, and to heal all manner of diseases, and all manner of infirmities."
+        "text": "And having called his twelve disciples together, he gave them power over unclean spirits, to cast them out, and to heal all manner of diseases, and all manner of infirmities.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the names of the twelve apostles are these: The first, Simon who is called Peter, and Andrew his brother,"
@@ -997,7 +1049,8 @@
         "text": "And into whatsoever city or town you shall enter, inquire who in it is worthy, and there abide till you go thence."
       },
       "12": {
-        "text": "And when you come into the house, salute it, saying: Peace be to this house."
+        "text": "And when you come into the house, salute it, saying: Peace be to this house.",
+        "paragraph_start": true
       },
       "13": {
         "text": "And if that house be worthy, your peace shall come upon it; but if it be not worthy, your peace shall return to you."
@@ -1010,6 +1063,7 @@
       },
       "16": {
         "text": "Behold I send you as sheep in the midst of wolves. Be ye therefore wise as serpents and simple as doves.",
+        "paragraph_start": true,
         "footnotes": [
           "Simple.... That is, harmless, plain, sincere, and without guile."
         ]
@@ -1033,7 +1087,8 @@
         "text": "And you shall be hated by all men for my name’s sake: but he that shall persevere unto the end, he shall be saved."
       },
       "23": {
-        "text": "And when they shall persecute you in this city, flee into another. Amen I say to you, you shall not finish all the cities of Israel, till the Son of man come."
+        "text": "And when they shall persecute you in this city, flee into another. Amen I say to you, you shall not finish all the cities of Israel, till the Son of man come.",
+        "paragraph_start": true
       },
       "24": {
         "text": "The disciple is not above the master, nor the servant above his lord."
@@ -1054,7 +1109,8 @@
         "text": "Are not two sparrows sold for a farthing? and not one of them shall fall on the ground without your Father."
       },
       "30": {
-        "text": "But the very hairs of your head are all numbered."
+        "text": "But the very hairs of your head are all numbered.",
+        "paragraph_start": true
       },
       "31": {
         "text": "Fear not therefore: better are you than many sparrows."
@@ -1087,7 +1143,8 @@
         "text": "He that findeth his life, shall lose it: and he that shall lose his life for me, shall find it."
       },
       "40": {
-        "text": "He that receiveth you, receiveth me: and he that receiveth me, receiveth him that sent me."
+        "text": "He that receiveth you, receiveth me: and he that receiveth me, receiveth him that sent me.",
+        "paragraph_start": true
       },
       "41": {
         "text": "He that receiveth a prophet in the name of a prophet, shall receive the reward of a prophet: and he that receiveth a just man in the name of a just man, shall receive the reward of a just man."
@@ -1098,7 +1155,8 @@
     },
     "11": {
       "1": {
-        "text": "And it came to pass, when Jesus had made an end of commanding his twelve disciples, he passed from thence, to teach and preach in their cities."
+        "text": "And it came to pass, when Jesus had made an end of commanding his twelve disciples, he passed from thence, to teach and preach in their cities.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Now when John had heard in prison the works of Christ: sending two of his disciples he said to him:"
@@ -1119,7 +1177,8 @@
         ]
       },
       "7": {
-        "text": "And when they went their way, Jesus began to say to the multitudes concerning John: What went you out into the desert to see? a reed shaken with the wind?"
+        "text": "And when they went their way, Jesus began to say to the multitudes concerning John: What went you out into the desert to see? a reed shaken with the wind?",
+        "paragraph_start": true
       },
       "8": {
         "text": "But what went you out to see? a man clothed in soft garments? Behold they that are clothed in soft garments, are in the houses of kings."
@@ -1166,7 +1225,8 @@
         "text": "He that hath ears to hear, let him hear."
       },
       "16": {
-        "text": "But whereunto shall I esteem this generation to be like? It is like to children sitting in the market place."
+        "text": "But whereunto shall I esteem this generation to be like? It is like to children sitting in the market place.",
+        "paragraph_start": true
       },
       "17": {
         "text": "Who crying to their companions say: We have piped to you, and you have not danced: we have lamented, and you have not mourned."
@@ -1178,7 +1238,8 @@
         "text": "The Son of man came eating and drinking, and they say: Behold a man that is a glutton and a wine drinker, a friend of publicans and sinners. And wisdom is justified by her children."
       },
       "20": {
-        "text": "Then began he to upbraid the cities wherein were done the most of his miracles, for that they had not done penance."
+        "text": "Then began he to upbraid the cities wherein were done the most of his miracles, for that they had not done penance.",
+        "paragraph_start": true
       },
       "21": {
         "text": "Woe to thee, Corozain, woe to thee, Bethsaida: for if in Tyre and Sidon had been wrought the miracles that have been wrought in you, they had long ago done penance in sackcloth and ashes."
@@ -1193,7 +1254,8 @@
         "text": "But I say unto you, that it shall be more tolerable for the land of Sodom in the day of judgment, than for thee."
       },
       "25": {
-        "text": "At that time Jesus answered and said: I confess to thee, O Father, Lord of heaven and earth, because thou hast hid these things from the wise and prudent, and hast revealed them to the little ones."
+        "text": "At that time Jesus answered and said: I confess to thee, O Father, Lord of heaven and earth, because thou hast hid these things from the wise and prudent, and hast revealed them to the little ones.",
+        "paragraph_start": true
       },
       "26": {
         "text": "Yea, Father; for so hath it seemed good in thy sight."
@@ -1202,7 +1264,8 @@
         "text": "All things are delivered to me by my Father. And no one knoweth the Son, but the Father: neither doth any one know the Father, but the Son, and he to whom it shall please the Son to reveal him."
       },
       "28": {
-        "text": "Come to me, all you that labour, and are burdened, and I will refresh you."
+        "text": "Come to me, all you that labour, and are burdened, and I will refresh you.",
+        "paragraph_start": true
       },
       "29": {
         "text": "Take up my yoke upon you, and learn of me, because I am meek, and humble of heart: and you shall find rest to your souls."
@@ -1213,7 +1276,8 @@
     },
     "12": {
       "1": {
-        "text": "At that time Jesus went through the corn on the sabbath: and his disciples being hungry, began to pluck the ears, and to eat."
+        "text": "At that time Jesus went through the corn on the sabbath: and his disciples being hungry, began to pluck the ears, and to eat.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the Pharisees seeing them, said to him: Behold thy disciples do that which is not lawful to do on the sabbath days."
@@ -1243,7 +1307,8 @@
         "text": "And when he has passed from thence, he came into their synagogues."
       },
       "10": {
-        "text": "And behold there was a man who had a withered hand, and they asked him, saying: Is it lawful to heal on the sabbath days? that they might accuse him."
+        "text": "And behold there was a man who had a withered hand, and they asked him, saying: Is it lawful to heal on the sabbath days? that they might accuse him.",
+        "paragraph_start": true
       },
       "11": {
         "text": "But he said to them: What man shall there be among you, that hath one sheep: and if the same fall into a pit on the sabbath day, will he not take hold on it and lift it up?"
@@ -1255,7 +1320,8 @@
         "text": "Then he saith to the man: Stretch forth thy hand; and he stretched it forth, and it was restored to health even as the other."
       },
       "14": {
-        "text": "And the Pharisees going out made a consultation against him, how they might destroy him."
+        "text": "And the Pharisees going out made a consultation against him, how they might destroy him.",
+        "paragraph_start": true
       },
       "15": {
         "text": "But Jesus knowing it, retired from thence: and many followed him, and he healed them all."
@@ -1279,7 +1345,8 @@
         "text": "And in his name the Gentiles shall hope."
       },
       "22": {
-        "text": "Then was offered to him one possessed with a devil, blind and dumb: and he healed him, so that he spoke and saw."
+        "text": "Then was offered to him one possessed with a devil, blind and dumb: and he healed him, so that he spoke and saw.",
+        "paragraph_start": true
       },
       "23": {
         "text": "And all the multitudes were amazed, and said: Is not this the son of David?"
@@ -1307,6 +1374,7 @@
       },
       "31": {
         "text": "Therefore I say to you: Every sin and blasphemy shall be forgiven men, but the blasphemy of the Spirit shall not be forgiven.",
+        "paragraph_start": true,
         "footnotes": [
           "The blasphemy of the Spirit.... The sin here spoken of is that blasphemy, by which the Pharisees attributed the miracles of Christ, wrought by the Spirit of God, to Beelzebub the prince of devils. Now this kind of sin is usually accompanied with so much obstinacy, and such wilful opposing the Spirit of God, and the known truth, that men who are guilty of it, are seldom or never converted: and therefore are never forgiven, because they will not repent. Otherwise there is no sin, which God cannot or will not forgive to such as sincerely repent, and have recourse to the keys of the church."
         ]
@@ -1337,6 +1405,7 @@
       },
       "38": {
         "text": "Then some of the scribes and Pharisees answered him, saying: Master we would see a sign from thee.",
+        "paragraph_start": true,
         "footnotes": [
           "A sign.... That is, a miracle from heaven. St. Luke 11. 16."
         ],
@@ -1380,7 +1449,8 @@
         "text": "Then he goeth, and taketh with him seven other spirits more wicked than himself, and they enter in and dwell there: and the last state of that man is made worse than the first. So shall it be also to this wicked generation."
       },
       "46": {
-        "text": "As he was yet speaking to the multitudes, behold his mother and his brethren stood without, seeking to speak to him."
+        "text": "As he was yet speaking to the multitudes, behold his mother and his brethren stood without, seeking to speak to him.",
+        "paragraph_start": true
       },
       "47": {
         "text": "And one said unto him: Behold thy mother and thy brethren stand without, seeking thee."
@@ -1400,7 +1470,8 @@
     },
     "13": {
       "1": {
-        "text": "The same day Jesus going out of the house, sat by the sea side."
+        "text": "The same day Jesus going out of the house, sat by the sea side.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And great multitudes were gathered unto him, so that he went up into a boat and sat: and all the multitude stood on the shore."
@@ -1415,7 +1486,8 @@
         "text": "And other some fell upon stony ground, where they had not much earth: and they sprung up immediately, because they had no deepness of earth."
       },
       "6": {
-        "text": "And when the sun was up they were scorched: and because they had not root, they withered away."
+        "text": "And when the sun was up they were scorched: and because they had not root, they withered away.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And others fell among thorns: and the thorns grew up and choked them."
@@ -1451,7 +1523,8 @@
         "text": "For, amen, I say to you, many prophets and just men have desired to see the things that you see, and have not seen them, and to hear the things that you hear and have not heard them."
       },
       "18": {
-        "text": "Hear you therefore the parable of the sower."
+        "text": "Hear you therefore the parable of the sower.",
+        "paragraph_start": true
       },
       "19": {
         "text": "When any one heareth the word of the kingdom, and understandeth it not, there cometh the wicked one, and catcheth away that which was sown in his heart: this is he that received the seed by the way side."
@@ -1469,7 +1542,8 @@
         "text": "But he that received the seed upon good ground, is he that heareth the word, and understandeth, and beareth fruit, and yieldeth the one an hundredfold, and another sixty, and another thirty."
       },
       "24": {
-        "text": "Another parable he proposed to them, saying: The kingdom of heaven is likened to a man that sowed good seeds in his field."
+        "text": "Another parable he proposed to them, saying: The kingdom of heaven is likened to a man that sowed good seeds in his field.",
+        "paragraph_start": true
       },
       "25": {
         "text": "But while men were asleep, his enemy came and oversowed cockle among the wheat and went his way."
@@ -1490,13 +1564,15 @@
         "text": "Suffer both to grow until the harvest, and in the time of the harvest I will say to the reapers: Gather up first the cockle, and bind it into bundles to burn, but the wheat gather ye into my barn."
       },
       "31": {
-        "text": "Another parable he proposed unto them, saying: The kingdom of heaven is like to a grain of mustard seed, which a man took and sowed in his field."
+        "text": "Another parable he proposed unto them, saying: The kingdom of heaven is like to a grain of mustard seed, which a man took and sowed in his field.",
+        "paragraph_start": true
       },
       "32": {
         "text": "Which is the least indeed of all seeds; but when it is grown up, it is greater than all herbs, and becometh a tree, so that the birds of the air come, and dwell in the branches thereof."
       },
       "33": {
-        "text": "Another parable he spoke to them: The kingdom of heaven is like to leaven, which a woman took and hid in three measures of meal, until the whole was leavened."
+        "text": "Another parable he spoke to them: The kingdom of heaven is like to leaven, which a woman took and hid in three measures of meal, until the whole was leavened.",
+        "paragraph_start": true
       },
       "34": {
         "text": "All these things Jesus spoke in parables to the multitudes: and without parables he did not speak to them."
@@ -1529,16 +1605,19 @@
         "text": "Then shall the just shine as the sun, in the kingdom of their Father. He that hath ears to hear, let him hear."
       },
       "44": {
-        "text": "The kingdom of heaven is like unto a treasure hidden in a field. Which a man having found, hid it, and for joy thereof goeth, and selleth all that he hath, and buyeth that field."
+        "text": "The kingdom of heaven is like unto a treasure hidden in a field. Which a man having found, hid it, and for joy thereof goeth, and selleth all that he hath, and buyeth that field.",
+        "paragraph_start": true
       },
       "45": {
-        "text": "Again the kingdom of heaven is like to a merchant seeking good pearls."
+        "text": "Again the kingdom of heaven is like to a merchant seeking good pearls.",
+        "paragraph_start": true
       },
       "46": {
         "text": "Who when he had found one pearl of great price, went his way, and sold all that he had, and bought it."
       },
       "47": {
-        "text": "Again the kingdom of heaven is like to a net cast into the sea, and gathering together of all kind of fishes."
+        "text": "Again the kingdom of heaven is like to a net cast into the sea, and gathering together of all kind of fishes.",
+        "paragraph_start": true
       },
       "48": {
         "text": "Which, when it was filled, they drew out, and sitting by the shore, they chose out the good into vessels, but the bad they cast forth."
@@ -1556,7 +1635,8 @@
         "text": "He said unto them: Therefore every scribe instructed in the kingdom of heaven, is like to a man that is a householder, who bringeth forth out of his treasure new things and old."
       },
       "53": {
-        "text": "And it came to pass: when Jesus had finished these parables, he passed from thence."
+        "text": "And it came to pass: when Jesus had finished these parables, he passed from thence.",
+        "paragraph_start": true
       },
       "54": {
         "text": "And coming into his own country, he taught them in their synagogues, so that they wondered and said: How came this man by this wisdom and miracles?"
@@ -1606,6 +1686,7 @@
     "14": {
       "1": {
         "text": "At the time Herod the Tetrarch heard the fame of Jesus.",
+        "paragraph_start": true,
         "footnotes": [
           "Tetrarch.... This word, derived from the Greek, signifies one that rules over the fourth part of a kingdom: as Herod then ruled over Galilee, which was but the fourth part of the kingdom of his father."
         ]
@@ -1614,7 +1695,8 @@
         "text": "And he said to his servants: This is John the Baptist: he is risen from the dead, and therefore mighty works shew forth themselves in him."
       },
       "3": {
-        "text": "For Herod had apprehended John and bound him, and put him into prison, because of Herodias, his brother’s wife."
+        "text": "For Herod had apprehended John and bound him, and put him into prison, because of Herodias, his brother’s wife.",
+        "paragraph_start": true
       },
       "4": {
         "text": "For John said to him: It is not lawful for thee to have her."
@@ -1644,13 +1726,15 @@
         "text": "And his disciples came and took the body, and buried it, and came and told Jesus."
       },
       "13": {
-        "text": "Which when Jesus had heard, he retired from thence by boat, into a desert place apart, and the multitudes having heard of it, followed him on foot out of the cities."
+        "text": "Which when Jesus had heard, he retired from thence by boat, into a desert place apart, and the multitudes having heard of it, followed him on foot out of the cities.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And he coming forth saw a great multitude, and had compassion on them, and healed their sick."
       },
       "15": {
-        "text": "And when it was evening, his disciples came to him, saying: This is a desert place, and the hour is now past: send away the multitudes, that going into the towns, they may buy themselves victuals."
+        "text": "And when it was evening, his disciples came to him, saying: This is a desert place, and the hour is now past: send away the multitudes, that going into the towns, they may buy themselves victuals.",
+        "paragraph_start": true
       },
       "16": {
         "text": "But Jesus said to them, They have no need to go: give you them to eat."
@@ -1671,7 +1755,8 @@
         "text": "And the number of them that did eat, was five thousand men, besides women and children."
       },
       "22": {
-        "text": "And forthwith Jesus obliged his disciples to go up into the boat, and to go before him over the water, till he dismissed the people."
+        "text": "And forthwith Jesus obliged his disciples to go up into the boat, and to go before him over the water, till he dismissed the people.",
+        "paragraph_start": true
       },
       "23": {
         "text": "And having dismissed the multitude, he went into a mountain alone to pray. And when it was evening, he was there alone."
@@ -1707,7 +1792,8 @@
         "text": "And they that were in the boat came and adored him, saying: Indeed thou art the Son of God."
       },
       "34": {
-        "text": "And having passed the water, they came into the country of Genesar."
+        "text": "And having passed the water, they came into the country of Genesar.",
+        "paragraph_start": true
       },
       "35": {
         "text": "And when the men of that place had knowledge of him, they sent into all that country, and brought to him all that were diseased."
@@ -1718,7 +1804,8 @@
     },
     "15": {
       "1": {
-        "text": "Then came to him from Jerusalem scribes and Pharisees, saying:"
+        "text": "Then came to him from Jerusalem scribes and Pharisees, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Why do thy disciples transgress the tradition of the ancients? For they wash not their hands when they eat bread."
@@ -1777,7 +1864,8 @@
         ]
       },
       "10": {
-        "text": "And having called together the multitudes unto him, he said to them: Hear ye and understand."
+        "text": "And having called together the multitudes unto him, he said to them: Hear ye and understand.",
+        "paragraph_start": true
       },
       "11": {
         "text": "Not that which goeth into the mouth defileth a man: but what cometh out of the mouth, this defileth a man.",
@@ -1813,7 +1901,8 @@
         "text": "These are the things that defile a man. But to eat with unwashed hands doth not defile a man."
       },
       "21": {
-        "text": "And Jesus went from thence, and retired into the coasts of Tyre and Sidon."
+        "text": "And Jesus went from thence, and retired into the coasts of Tyre and Sidon.",
+        "paragraph_start": true
       },
       "22": {
         "text": "And behold a woman of Canaan who came out of those coasts, crying out, said to him: Have mercy on me, O Lord, thou son of David: my daughter is grieviously troubled by the devil."
@@ -1846,7 +1935,8 @@
         "text": "So that the multitudes marvelled seeing the dumb speak, the lame walk, and the blind see: and they glorified the God of Israel."
       },
       "32": {
-        "text": "And Jesus called together his disciples, and said: I have compassion on the multitudes, because they continue with me now three days, and have not what to eat, and I will not send them away fasting, lest they faint in the way."
+        "text": "And Jesus called together his disciples, and said: I have compassion on the multitudes, because they continue with me now three days, and have not what to eat, and I will not send them away fasting, lest they faint in the way.",
+        "paragraph_start": true
       },
       "33": {
         "text": "And the disciples say unto him: Whence then should we have so many loaves in the desert, as to fill so great a multitude?"
@@ -1872,7 +1962,8 @@
     },
     "16": {
       "1": {
-        "text": "And there came to him the Pharisees and Sadduccees tempting: and they asked him to shew them a sign from heaven."
+        "text": "And there came to him the Pharisees and Sadduccees tempting: and they asked him to shew them a sign from heaven.",
+        "paragraph_start": true
       },
       "2": {
         "text": "But he answered and said to them: When it is evening, you say, It will be fair weather, for the sky is red."
@@ -1887,7 +1978,8 @@
         "text": "And when his disciples were come over the water, they had forgotten to take bread."
       },
       "6": {
-        "text": "Who said to them: Take heed and beware of the leaven of the Pharisees and Sadducees."
+        "text": "Who said to them: Take heed and beware of the leaven of the Pharisees and Sadducees.",
+        "paragraph_start": true
       },
       "7": {
         "text": "But they thought within themselves, saying: Because we have taken no bread."
@@ -1908,7 +2000,8 @@
         "text": "Then they understood that he said not that they should beware of the leaven of bread, but of the doctrine of the Pharisees and Sadducees."
       },
       "13": {
-        "text": "And Jesus came into the quarters of Cesarea Philippi: and he asked his disciples, saying: Whom do men say that the Son of man is?"
+        "text": "And Jesus came into the quarters of Cesarea Philippi: and he asked his disciples, saying: Whom do men say that the Son of man is?",
+        "paragraph_start": true
       },
       "14": {
         "text": "But they said: Some John the Baptist, and other some Elias, and others Jeremias, or one of the prophets."
@@ -1976,7 +2069,8 @@
         "text": "Then he commanded his disciples, that they should tell no one that he was Jesus the Christ."
       },
       "21": {
-        "text": "From that time Jesus began to shew to his disciples, that he must go to Jerusalem, and suffer many things from the ancients and scribes and chief priests, and be put to death, and the third day rise again."
+        "text": "From that time Jesus began to shew to his disciples, that he must go to Jerusalem, and suffer many things from the ancients and scribes and chief priests, and be put to death, and the third day rise again.",
+        "paragraph_start": true
       },
       "22": {
         "text": "And Peter taking him, began to rebuke him, saying: Lord, be it far from thee, this shall not be unto thee.",
@@ -2002,7 +2096,8 @@
         "text": "Who turning, said to Peter: Go behind me, Satan, thou art a scandal unto me: because thou savourest not the things that are of God, but the things that are of men."
       },
       "24": {
-        "text": "Then Jesus said to his disciples: If any man will come after me, let him deny himself, and take up his cross, and follow me."
+        "text": "Then Jesus said to his disciples: If any man will come after me, let him deny himself, and take up his cross, and follow me.",
+        "paragraph_start": true
       },
       "25": {
         "text": "For he that will save his life, shall lose it: and he that shall lose his life for my sake, shall find it."
@@ -2019,7 +2114,8 @@
     },
     "17": {
       "1": {
-        "text": "And after six days Jesus taketh unto him Peter and James, and John his brother, and bringeth them up into a high mountain apart:"
+        "text": "And after six days Jesus taketh unto him Peter and James, and John his brother, and bringeth them up into a high mountain apart:",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he was transfigured before them. And his face did shine as the sun: and his garments became white as snow."
@@ -2037,7 +2133,8 @@
         "text": "And the disciples hearing, fell upon their face, and were very much afraid."
       },
       "7": {
-        "text": "And Jesus came and touched them: and said to them, Arise, and fear not."
+        "text": "And Jesus came and touched them: and said to them, Arise, and fear not.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And they lifting up their eyes saw no one but only Jesus."
@@ -2058,7 +2155,8 @@
         "text": "Then the disciples understood, that he had spoken to them of John the Baptist."
       },
       "14": {
-        "text": "And when he was come to the multitude, there came to him a man falling down on his knees before him, saying: Lord, have pity on my son, for he is a lunatic, and suffereth much: for he falleth often into the fire, and often into the water."
+        "text": "And when he was come to the multitude, there came to him a man falling down on his knees before him, saying: Lord, have pity on my son, for he is a lunatic, and suffereth much: for he falleth often into the fire, and often into the water.",
+        "paragraph_start": true
       },
       "15": {
         "text": "And I brought him to thy disciples, and they could not cure him."
@@ -2096,13 +2194,15 @@
         "text": "But this kind is not cast out but by prayer and fasting."
       },
       "21": {
-        "text": "And when they abode together in Galilee, Jesus said to them: The Son of man shall be betrayed into the hands of men:"
+        "text": "And when they abode together in Galilee, Jesus said to them: The Son of man shall be betrayed into the hands of men:",
+        "paragraph_start": true
       },
       "22": {
         "text": "And they shall kill him, and the third day he shall rise again. And they were troubled exceedingly."
       },
       "23": {
         "text": "And when they were come to Capharnaum, they that received the didrachmas, came to Peter and said to him: Doth not your master pay the didrachmas?",
+        "paragraph_start": true,
         "footnotes": [
           "The didrachmas.... A didrachma was half a sicle, or half a stater; that is, about 15d. English: which was a tax laid upon every head for the service of the temple."
         ]
@@ -2119,7 +2219,8 @@
     },
     "18": {
       "1": {
-        "text": "At that hour the disciples came to Jesus, saying: Who thinkest thou is the greater in the kingdom of heaven?"
+        "text": "At that hour the disciples came to Jesus, saying: Who thinkest thou is the greater in the kingdom of heaven?",
+        "paragraph_start": true
       },
       "2": {
         "text": "And Jesus calling unto him a little child, set him in the midst of them,"
@@ -2141,6 +2242,7 @@
       },
       "7": {
         "text": "Woe to the world because of scandals. For it must needs be that scandals come: but nevertheless woe to that man by whom the scandal cometh.",
+        "paragraph_start": true,
         "footnotes": [
           "It must needs be, etc.... Viz., considering the wickedness and corruption of the world."
         ]
@@ -2170,7 +2272,8 @@
         "text": "Even so it is not the will of your Father, who is in heaven, that one of these little ones should perish."
       },
       "15": {
-        "text": "But if thy brother shall offend against thee, go, and rebuke him between thee and him alone. If he shall hear thee, thou shalt gain thy brother."
+        "text": "But if thy brother shall offend against thee, go, and rebuke him between thee and him alone. If he shall hear thee, thou shalt gain thy brother.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And if he will not hear thee, take with thee one or two more: that in the mouth of two or three witnesses every word may stand."
@@ -2191,13 +2294,15 @@
         ]
       },
       "21": {
-        "text": "Then came Peter unto him and said: Lord, how often shall my brother offend against me, and I forgive him? till seven times?"
+        "text": "Then came Peter unto him and said: Lord, how often shall my brother offend against me, and I forgive him? till seven times?",
+        "paragraph_start": true
       },
       "22": {
         "text": "Jesus saith to him: I say not to thee, till seven times; but till seventy times seven times."
       },
       "23": {
-        "text": "Therefore is the kingdom of heaven likened to a king, who would take an account of his servants."
+        "text": "Therefore is the kingdom of heaven likened to a king, who would take an account of his servants.",
+        "paragraph_start": true
       },
       "24": {
         "text": "And when he had begun to take the account, one was brought to him, that owed him ten thousand talents.",
@@ -2227,7 +2332,8 @@
         "text": "And he would not: but went and cast him into prison, till he paid the debt."
       },
       "31": {
-        "text": "Now his fellow servants seeing what was done, were very much grieved, and they came and told their lord all that was done."
+        "text": "Now his fellow servants seeing what was done, were very much grieved, and they came and told their lord all that was done.",
+        "paragraph_start": true
       },
       "32": {
         "text": "Then his lord called him; and said to him: Thou wicked servant, I forgave thee all the debt, because thou besoughtest me:"
@@ -2244,13 +2350,15 @@
     },
     "19": {
       "1": {
-        "text": "And it came to pass when Jesus had ended these words, he departed from Galilee, and came into the coasts of Judea, beyond Jordan."
+        "text": "And it came to pass when Jesus had ended these words, he departed from Galilee, and came into the coasts of Judea, beyond Jordan.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And great multitudes followed him: and he healed them there."
       },
       "3": {
-        "text": "And there came to him the Pharisees tempting him, and saying: Is it lawful for a man to put away his wife for every cause?"
+        "text": "And there came to him the Pharisees tempting him, and saying: Is it lawful for a man to put away his wife for every cause?",
+        "paragraph_start": true
       },
       "4": {
         "text": "Who answering, said to them: Have ye not read, that he who made man from the beginning, Made them male and female? And he said:"
@@ -2274,7 +2382,8 @@
         ]
       },
       "10": {
-        "text": "His disciples say unto him: If the case of a man with his wife be so, it is not expedient to marry."
+        "text": "His disciples say unto him: If the case of a man with his wife be so, it is not expedient to marry.",
+        "paragraph_start": true
       },
       "11": {
         "text": "Who said to them: All men take not this word, but they to whom it is given.",
@@ -2315,7 +2424,8 @@
         ]
       },
       "13": {
-        "text": "Then were little children presented to him, that he should impose hands upon them and pray. And the disciples rebuked them."
+        "text": "Then were little children presented to him, that he should impose hands upon them and pray. And the disciples rebuked them.",
+        "paragraph_start": true
       },
       "14": {
         "text": "But Jesus said to them: Suffer the little children, and forbid them not to come to me: for the kingdom of heaven is for such."
@@ -2324,7 +2434,8 @@
         "text": "And when he had imposed hands upon them, he departed from thence."
       },
       "16": {
-        "text": "And behold one came and said to him: Good master, what good shall I do that I may have life everlasting?"
+        "text": "And behold one came and said to him: Good master, what good shall I do that I may have life everlasting?",
+        "paragraph_start": true
       },
       "17": {
         "text": "Who said to him: Why asketh thou me concerning good? One is good, God. But if thou wilt enter into life, keep the commandments."
@@ -2345,7 +2456,8 @@
         "text": "And when the young man had heard this word, he went away sad: for he had great possessions."
       },
       "23": {
-        "text": "Then Jesus said to his disciples: Amen, I say to you, that a rich man shall hardly enter into the kingdom of heaven."
+        "text": "Then Jesus said to his disciples: Amen, I say to you, that a rich man shall hardly enter into the kingdom of heaven.",
+        "paragraph_start": true
       },
       "24": {
         "text": "And again I say to you: It is easier for a camel to pass through the eye of a needle, than for a rich man to enter into the kingdom of heaven."
@@ -2357,7 +2469,8 @@
         "text": "And Jesus beholding, said to them: With men this is impossible: but with God all things are possible."
       },
       "27": {
-        "text": "Then Peter answering, said to him: Behold we have left all things, and have followed thee: what therefore shall we have?"
+        "text": "Then Peter answering, said to him: Behold we have left all things, and have followed thee: what therefore shall we have?",
+        "paragraph_start": true
       },
       "28": {
         "text": "And Jesus said to them: Amen, I say to you, that you, who have followed me, in the regeneration, when the Son of man shall sit on the seat of his majesty, you also shall sit on twelve seats judging the twelve tribes of Israel."
@@ -2371,7 +2484,8 @@
     },
     "20": {
       "1": {
-        "text": "The kingdom of heaven is like to an householder, who went out early in the morning to hire labourers into his vineyard."
+        "text": "The kingdom of heaven is like to an householder, who went out early in the morning to hire labourers into his vineyard.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And having agreed with the labourers for a penny a day, he sent them into his vineyard."
@@ -2392,7 +2506,8 @@
         "text": "They say to him: Because no man hath hired us. He saith to them: Go you also into my vineyard."
       },
       "8": {
-        "text": "And when evening was come, the lord of the vineyard saith to his steward: Call the labourers and pay them their hire, beginning from the last even to the first."
+        "text": "And when evening was come, the lord of the vineyard saith to his steward: Call the labourers and pay them their hire, beginning from the last even to the first.",
+        "paragraph_start": true
       },
       "9": {
         "text": "When therefore they were come, that came about the eleventh hour, they received every man a penny."
@@ -2422,7 +2537,8 @@
         "text": "So shall the last be first, and the first last. For many are called, but few chosen."
       },
       "17": {
-        "text": "And Jesus going up to Jerusalem, took the twelve disciples apart, and said to them:"
+        "text": "And Jesus going up to Jerusalem, took the twelve disciples apart, and said to them:",
+        "paragraph_start": true
       },
       "18": {
         "text": "Behold we go up to Jerusalem, and the Son of man shall be betrayed to the chief priests and the scribes, and they shall condemn him to death."
@@ -2431,7 +2547,8 @@
         "text": "And shall deliver him to the Gentiles to be mocked, and scourged, and crucified, and the third day he shall rise again."
       },
       "20": {
-        "text": "Then came to him the mother of the sons of Zebedee with her sons, adoring and asking something of him."
+        "text": "Then came to him the mother of the sons of Zebedee with her sons, adoring and asking something of him.",
+        "paragraph_start": true
       },
       "21": {
         "text": "Who said to her: What wilt thou? She saith to him: Say that these my two sons may sit, the one on thy right hand, and the other on thy left, in thy kingdom."
@@ -2461,7 +2578,8 @@
         "text": "And when they went out from Jericho, a great multitude followed him."
       },
       "30": {
-        "text": "And behold two blind men sitting by the way side, heard that Jesus passed by, and they cried out, saying: O Lord, thou son of David, have mercy on us."
+        "text": "And behold two blind men sitting by the way side, heard that Jesus passed by, and they cried out, saying: O Lord, thou son of David, have mercy on us.",
+        "paragraph_start": true
       },
       "31": {
         "text": "And the multitude rebuked them that they should hold their peace. But they cried out the more, saying: O Lord, thou son of David, have mercy on us."
@@ -2478,7 +2596,8 @@
     },
     "21": {
       "1": {
-        "text": "And when they drew nigh to Jerusalem, and were come to Bethphage, unto mount Olivet, then Jesus sent two disciples,"
+        "text": "And when they drew nigh to Jerusalem, and were come to Bethphage, unto mount Olivet, then Jesus sent two disciples,",
+        "paragraph_start": true
       },
       "2": {
         "text": "Saying to them: Go ye into the village that is over against you, and immediately you shall find an ass tied, and a colt with her: loose them and bring them to me."
@@ -2511,7 +2630,8 @@
         "text": "And the people said: This is Jesus the prophet, from Nazareth of Galilee."
       },
       "12": {
-        "text": "And Jesus went into the temple of God, and cast out all them that sold and bought in the temple, and overthrew the tables of the money changers, and the chairs of them that sold doves:"
+        "text": "And Jesus went into the temple of God, and cast out all them that sold and bought in the temple, and overthrew the tables of the money changers, and the chairs of them that sold doves:",
+        "paragraph_start": true
       },
       "13": {
         "text": "And he saith to them: It is written, My house shall be called the house of prayer; but you have made it a den of thieves."
@@ -2526,7 +2646,8 @@
         "text": "And said to him: Hearest thou what these say? And Jesus said to them: Yea, have you never read: Out of the mouth of infants and of sucklings thou hast perfected praise?"
       },
       "17": {
-        "text": "And leaving them, he went out of the city into Bethania, and remained there."
+        "text": "And leaving them, he went out of the city into Bethania, and remained there.",
+        "paragraph_start": true
       },
       "18": {
         "text": "And in the morning, returning into the city, he was hungry."
@@ -2544,7 +2665,8 @@
         "text": "And in all things whatsoever you shall ask in prayer, believing, you shall receive."
       },
       "23": {
-        "text": "And when he was come into the temple, there came to him, as he was teaching, the chief priests and ancients of the people, saying: By what authority dost thou these things? and who hath given thee this authority?"
+        "text": "And when he was come into the temple, there came to him, as he was teaching, the chief priests and ancients of the people, saying: By what authority dost thou these things? and who hath given thee this authority?",
+        "paragraph_start": true
       },
       "24": {
         "text": "Jesus answering, said to them: I also will ask you one word, which if you shall tell me, I will also tell you by what authority I do these things."
@@ -2559,7 +2681,8 @@
         "text": "And answering Jesus, they said: We know not. He also said to them: Neither do I tell you by what authority I do these things."
       },
       "28": {
-        "text": "But what think you? A certain man had two sons; and coming to the first, he said: Son, go work today in my vineyard."
+        "text": "But what think you? A certain man had two sons; and coming to the first, he said: Son, go work today in my vineyard.",
+        "paragraph_start": true
       },
       "29": {
         "text": "And he answering, said: I will not. But afterwards, being moved with repentance, he went."
@@ -2574,7 +2697,8 @@
         "text": "For John came to you in the way of justice, and you did not believe him. But the publicans and the harlots believed him: but you, seeing it, did not even afterwards repent, that you might believe him."
       },
       "33": {
-        "text": "Hear ye another parable. There was a man an householder, who planted a vineyard, and made a hedge round about it, and dug in it a press, and built a tower, and let it out to husbandmen; and went into a strange country."
+        "text": "Hear ye another parable. There was a man an householder, who planted a vineyard, and made a hedge round about it, and dug in it a press, and built a tower, and let it out to husbandmen; and went into a strange country.",
+        "paragraph_start": true
       },
       "34": {
         "text": "And when the time of the fruits drew nigh, he sent his servants to the husbandmen that they might receive the fruits thereof."
@@ -2595,7 +2719,8 @@
         "text": "And taking him, they cast him forth out of the vineyard, and killed him."
       },
       "40": {
-        "text": "When therefore the lord of the vineyard shall come, what will he do to those husbandmen?"
+        "text": "When therefore the lord of the vineyard shall come, what will he do to those husbandmen?",
+        "paragraph_start": true
       },
       "41": {
         "text": "They say to him: He will bring those evil men to an evil end; and will let out his vineyard to other husbandmen, that shall render him the fruit in due season."
@@ -2618,7 +2743,8 @@
     },
     "22": {
       "1": {
-        "text": "And Jesus answering, spoke again in parables to them, saying:"
+        "text": "And Jesus answering, spoke again in parables to them, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "The kingdom of heaven is likened to a king, who made a marriage for his son."
@@ -2648,7 +2774,8 @@
         "text": "And his servants going forth into the ways, gathered together all that they found, both bad and good: and the marriage was filled with guests."
       },
       "11": {
-        "text": "And the king went in to see the guests: and he saw there a man who had not on a wedding garment."
+        "text": "And the king went in to see the guests: and he saw there a man who had not on a wedding garment.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And he saith to him: Friend, how camest thou in hither not having a wedding garment? But he was silent."
@@ -2660,7 +2787,8 @@
         "text": "For many are called, but few are chosen."
       },
       "15": {
-        "text": "Then the Pharisees going, consulted among themselves how to insnare him in his speech."
+        "text": "Then the Pharisees going, consulted among themselves how to insnare him in his speech.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And they sent to him their disciples with the Herodians, saying: Master, we know that thou art a true speaker, and teachest the way of God in truth, neither carest thou for any man: for thou dost not regard the person of men.",
@@ -2687,7 +2815,8 @@
         "text": "And hearing this they wondered, and leaving him, went their ways."
       },
       "23": {
-        "text": "That day there came to him the Sadducees, who say there is no resurrection; and asked him,"
+        "text": "That day there came to him the Sadducees, who say there is no resurrection; and asked him,",
+        "paragraph_start": true
       },
       "24": {
         "text": "Saying: Master, Moses said: If a man die having no son, his brother shall marry his wife, and raise up issue to his brother."
@@ -2720,7 +2849,8 @@
         "text": "And the multitudes hearing it, were in admiration at his doctrine."
       },
       "34": {
-        "text": "But the Pharisees hearing that he had silenced the Sadducees, came together:"
+        "text": "But the Pharisees hearing that he had silenced the Sadducees, came together:",
+        "paragraph_start": true
       },
       "35": {
         "text": "And one of them, a doctor of the law, asking him, tempting him:"
@@ -2741,7 +2871,8 @@
         "text": "On these two commandments dependeth the whole law and the prophets."
       },
       "41": {
-        "text": "And the Pharisees being gathered together, Jesus asked them,"
+        "text": "And the Pharisees being gathered together, Jesus asked them,",
+        "paragraph_start": true
       },
       "42": {
         "text": "Saying: What think you of Christ? whose son is he? They say to him: David’s."
@@ -2761,7 +2892,8 @@
     },
     "23": {
       "1": {
-        "text": "Then Jesus spoke to the multitudes and to his disciples,"
+        "text": "Then Jesus spoke to the multitudes and to his disciples,",
+        "paragraph_start": true
       },
       "2": {
         "text": "Saying: The scribes and the Pharisees have sitten on the chair of Moses."
@@ -2803,7 +2935,8 @@
         "text": "And whosoever shall exalt himself shall be humbled: and he that shall humble himself shall be exalted."
       },
       "13": {
-        "text": "But woe to you scribes and Pharisees, hypocrites; because you shut the kingdom of heaven against men, for you yourselves do not enter in; and those that are going in, you suffer not to enter."
+        "text": "But woe to you scribes and Pharisees, hypocrites; because you shut the kingdom of heaven against men, for you yourselves do not enter in; and those that are going in, you suffer not to enter.",
+        "paragraph_start": true
       },
       "14": {
         "text": "Woe to you scribes and Pharisees, hypocrites: because you devour the houses of widows, praying long prayers. For this you shall receive the greater judgment."
@@ -2824,7 +2957,8 @@
         "text": "Ye blind: for whether is greater, the gift, or the altar that sanctifieth the gift?"
       },
       "20": {
-        "text": "He therefore that sweareth by the altar, sweareth by it, and by all things that are upon it:"
+        "text": "He therefore that sweareth by the altar, sweareth by it, and by all things that are upon it:",
+        "paragraph_start": true
       },
       "21": {
         "text": "And whosoever shall swear by temple, sweareth by it, and by him that dwelleth in it:"
@@ -2845,7 +2979,8 @@
         "text": "Thou blind Pharisee, first make clean the inside of the cup and of the dish, that the outside may become clean."
       },
       "27": {
-        "text": "Woe to you scribes and Pharisees, hypocrites; because you are like to whited sepulchres, which outwardly appear to men beautiful, but within are full of dead men’s bones, and of all filthiness."
+        "text": "Woe to you scribes and Pharisees, hypocrites; because you are like to whited sepulchres, which outwardly appear to men beautiful, but within are full of dead men’s bones, and of all filthiness.",
+        "paragraph_start": true
       },
       "28": {
         "text": "So you also outwardly indeed appear to men just; but inwardly you are full of hypocrisy and iniquity."
@@ -2869,7 +3004,8 @@
         "text": "You serpents, generation of vipers, how will you flee from the judgment of hell?"
       },
       "34": {
-        "text": "Therefore behold I send to you prophets, and wise men, and scribes: and some of them you will put to death and crucify, and some you will scourge in your synagogues, and persecute from city to city:"
+        "text": "Therefore behold I send to you prophets, and wise men, and scribes: and some of them you will put to death and crucify, and some you will scourge in your synagogues, and persecute from city to city:",
+        "paragraph_start": true
       },
       "35": {
         "text": "That upon you may come all the just blood that hath been shed upon the earth, from the blood of Abel the just, even unto the blood of Zacharias the son of Barachias, whom you killed between the temple and the altar.",
@@ -2892,13 +3028,15 @@
     },
     "24": {
       "1": {
-        "text": "And Jesus being come out of the temple, went away. And his disciples came to shew him the buildings of the temple."
+        "text": "And Jesus being come out of the temple, went away. And his disciples came to shew him the buildings of the temple.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he answering, said to them: Do you see all these things? Amen I say to you there shall not be left here a stone upon a stone that shall not be destroyed."
       },
       "3": {
-        "text": "And when he was sitting on mount Olivet, the disciples came to him privately, saying: Tell us when shall these things be? and what shall be the sign of thy coming, and of the consummation of the world?"
+        "text": "And when he was sitting on mount Olivet, the disciples came to him privately, saying: Tell us when shall these things be? and what shall be the sign of thy coming, and of the consummation of the world?",
+        "paragraph_start": true
       },
       "4": {
         "text": "And Jesus answering, said to them: Take heed that no man seduce you:"
@@ -2916,7 +3054,8 @@
         "text": "Now all these are the beginnings of sorrows."
       },
       "9": {
-        "text": "Then shall they deliver you up to be afflicted, and shall put you to death: and you shall be hated by all nations for my name’s sake."
+        "text": "Then shall they deliver you up to be afflicted, and shall put you to death: and you shall be hated by all nations for my name’s sake.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And then shall many be scandalized: and shall betray one another: and shall hate one another."
@@ -2937,7 +3076,8 @@
         "text": "When therefore you shall see the abomination of desolation, which was spoken of by Daniel the prophet, standing in the holy place: he that readeth let him understand."
       },
       "16": {
-        "text": "Then they that are in Judea, let them flee to the mountains:"
+        "text": "Then they that are in Judea, let them flee to the mountains:",
+        "paragraph_start": true
       },
       "17": {
         "text": "And he that is on the housetop, let him not come down to take any thing out of his house:"
@@ -2958,7 +3098,8 @@
         "text": "And unless those days had been shortened, no flesh should be saved: but for the sake of the elect those days shall be shortened."
       },
       "23": {
-        "text": "Then if any man shall say to you: Lo here is Christ, or there, do not believe him."
+        "text": "Then if any man shall say to you: Lo here is Christ, or there, do not believe him.",
+        "paragraph_start": true
       },
       "24": {
         "text": "For there shall arise false Christs and false prophets, and shall show great signs and wonders, insomuch as to deceive (if possible) even the elect."
@@ -2980,6 +3121,7 @@
       },
       "29": {
         "text": "And immediately after the tribulation of those days, the sun shall be darkened and the moon shall not give her light, and the stars shall fall from heaven, and the powers of heaven shall be moved:",
+        "paragraph_start": true,
         "footnotes": [
           "The stars.... Or flaming meteors resembling stars."
         ]
@@ -3009,7 +3151,8 @@
         ]
       },
       "36": {
-        "text": "But of that day and hour no one knoweth, not the angels of heaven, but the Father alone."
+        "text": "But of that day and hour no one knoweth, not the angels of heaven, but the Father alone.",
+        "paragraph_start": true
       },
       "37": {
         "text": "And as in the days of Noe, so shall also the coming of the Son of man be."
@@ -3027,7 +3170,8 @@
         "text": "Two women shall be grinding at the mill: one shall be taken, and one shall be left."
       },
       "42": {
-        "text": "Watch ye therefore, because ye know not what hour your Lord will come."
+        "text": "Watch ye therefore, because ye know not what hour your Lord will come.",
+        "paragraph_start": true
       },
       "43": {
         "text": "But know this ye, that if the goodman of the house knew at what hour the thief would come, he would certainly watch, and would not suffer his house to be broken open."
@@ -3059,7 +3203,8 @@
     },
     "25": {
       "1": {
-        "text": "Then shall the kingdom of heaven be like to ten virgins, who taking their lamps went out to meet the bridegroom and the bride."
+        "text": "Then shall the kingdom of heaven be like to ten virgins, who taking their lamps went out to meet the bridegroom and the bride.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And five of them were foolish, and five wise."
@@ -3077,7 +3222,8 @@
         "text": "And at midnight there was a cry made: Behold the bridegroom cometh, go ye forth to meet him."
       },
       "7": {
-        "text": "Then all those virgins arose and trimmed their lamps."
+        "text": "Then all those virgins arose and trimmed their lamps.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And the foolish said to the wise: Give us of your oil, for our lamps are gone out."
@@ -3098,7 +3244,8 @@
         "text": "Watch ye therefore, because you know not the day nor the hour."
       },
       "14": {
-        "text": "For even as a man going into a far country, called his servants, and delivered to them his goods;"
+        "text": "For even as a man going into a far country, called his servants, and delivered to them his goods;",
+        "paragraph_start": true
       },
       "15": {
         "text": "And to one he gave five talents, and to another two, and to another one, to every one according to his proper ability: and immediately he took his journey."
@@ -3119,7 +3266,8 @@
         "text": "And he that had received the five talents coming, brought other five talents, saying: Lord, thou didst deliver to me five talents, behold I have gained other five over and above."
       },
       "21": {
-        "text": "His lord said to him: Well done, good and faithful servant, because thou hast been faithful over a few things, I will place thee over many things: enter thou into the joy of thy lord."
+        "text": "His lord said to him: Well done, good and faithful servant, because thou hast been faithful over a few things, I will place thee over many things: enter thou into the joy of thy lord.",
+        "paragraph_start": true
       },
       "22": {
         "text": "And he also that had received the two talents came and said: Lord, thou deliveredst two talents to me: behold I have gained other two."
@@ -3149,7 +3297,8 @@
         "text": "And the unprofitable servant cast ye out into the exterior darkness. There shall be weeping and gnashing of teeth."
       },
       "31": {
-        "text": "And when the Son of man shall come in his majesty, and all the angels with him, then shall he sit upon the seat of his majesty."
+        "text": "And when the Son of man shall come in his majesty, and all the angels with him, then shall he sit upon the seat of his majesty.",
+        "paragraph_start": true
       },
       "32": {
         "text": "And all nations shall be gathered together before him, and he shall separate them one from another, as the shepherd separateth the sheep from the goats:"
@@ -3170,7 +3319,8 @@
         "text": "Then shall the just answer him, saying: Lord, when did we see thee hungry, and fed thee; thirsty, and gave thee drink?"
       },
       "38": {
-        "text": "And when did we see thee a stranger, and took thee in? or naked, and covered thee?"
+        "text": "And when did we see thee a stranger, and took thee in? or naked, and covered thee?",
+        "paragraph_start": true
       },
       "39": {
         "text": "Or when did we see thee sick or in prison, and came to thee?"
@@ -3199,7 +3349,8 @@
     },
     "26": {
       "1": {
-        "text": "And it came to pass, when Jesus had ended all these words, he said to his disciples:"
+        "text": "And it came to pass, when Jesus had ended all these words, he said to his disciples:",
+        "paragraph_start": true
       },
       "2": {
         "text": "You know that after two days shall be the pasch, and the son of man shall be delivered up to be crucified:"
@@ -3214,7 +3365,8 @@
         "text": "But they said: Not on the festival day, lest perhaps there should be a tumult among the people."
       },
       "6": {
-        "text": "And when Jesus was in Bethania, in the house of Simon the leper,"
+        "text": "And when Jesus was in Bethania, in the house of Simon the leper,",
+        "paragraph_start": true
       },
       "7": {
         "text": "There came to him a woman having an alabaster box of precious ointment, and poured it on his head as he was at table."
@@ -3241,7 +3393,8 @@
         "text": "Amen I say to you, wheresoever this gospel shall be preached in the whole world, that also which she hath done, shall be told for a memory of her."
       },
       "14": {
-        "text": "Then went one of the twelve, who was called Judas Iscariot, to the chief priests,"
+        "text": "Then went one of the twelve, who was called Judas Iscariot, to the chief priests,",
+        "paragraph_start": true
       },
       "15": {
         "text": "And said to them: What will you give me, and I will deliver him unto you? But they appointed him thirty pieces of silver."
@@ -3251,6 +3404,7 @@
       },
       "17": {
         "text": "And on the first day of the Azymes, the disciples came to Jesus, saying: Where wilt thou that we prepare for thee to eat the pasch?",
+        "paragraph_start": true,
         "footnotes": [
           "Azymes.... Feast of the unleavened bread. Pasch.... The paschal lamb."
         ]
@@ -3281,6 +3435,7 @@
       },
       "26": {
         "text": "And whilst they were at supper, Jesus took bread, and blessed, and broke: and gave to his disciples, and said: Take ye, and eat. This is my body.",
+        "paragraph_start": true,
         "footnotes": [
           "This is my body.... He does not say, This is the figure of my body—but This is my body. (2 Council of Nice, Act. 6.) Neither does he say in this, or with this is my body; but absolutely, This is my body: which plainly implies transubstantiation."
         ],
@@ -3379,7 +3534,8 @@
         "text": "Peter saith to him: Yea, though I should die with thee, I will not deny thee. And in like manner said all the disciples."
       },
       "36": {
-        "text": "Then Jesus came with them into a country place which is called Gethsemani; and he said to his disciples: Sit you here, till I go yonder and pray."
+        "text": "Then Jesus came with them into a country place which is called Gethsemani; and he said to his disciples: Sit you here, till I go yonder and pray.",
+        "paragraph_start": true
       },
       "37": {
         "text": "And taking with him Peter and the two sons of Zebedee, he began to grow sorrowful and to be sad."
@@ -3412,7 +3568,8 @@
         "text": "Rise, let us go: behold he is at hand that will betray me."
       },
       "47": {
-        "text": "As he yet spoke, behold Judas, one of the twelve, came, and with him a great multitude with swords and clubs, sent from the chief priests and the ancients of the people."
+        "text": "As he yet spoke, behold Judas, one of the twelve, came, and with him a great multitude with swords and clubs, sent from the chief priests and the ancients of the people.",
+        "paragraph_start": true
       },
       "48": {
         "text": "And he that betrayed him, gave them a sign, saying: Whomsoever I shall kiss, that is he, hold him fast."
@@ -3442,7 +3599,8 @@
         "text": "Now all this was done, that the scriptures of the prophets might be fulfilled. Then the disciples all leaving him, fled."
       },
       "57": {
-        "text": "But they holding Jesus led him to Caiphas the high priest, where the scribes and the ancients were assembled."
+        "text": "But they holding Jesus led him to Caiphas the high priest, where the scribes and the ancients were assembled.",
+        "paragraph_start": true
       },
       "58": {
         "text": "And Peter followed him afar off, even to the court of the high priest. And going in, he sat with the servants, that he might see the end."
@@ -3478,7 +3636,8 @@
         "text": "Saying: Prophesy unto us, O Christ, who is he that struck thee?"
       },
       "69": {
-        "text": "But Peter sat without in the court: and there came to him a servant maid, saying: Thou also wast with Jesus the Galilean."
+        "text": "But Peter sat without in the court: and there came to him a servant maid, saying: Thou also wast with Jesus the Galilean.",
+        "paragraph_start": true
       },
       "70": {
         "text": "But he denied before them all, saying: I know not what thou sayest."
@@ -3501,13 +3660,15 @@
     },
     "27": {
       "1": {
-        "text": "And when morning was come, all the chief priests and ancients of the people took counsel against Jesus, that they might put him to death."
+        "text": "And when morning was come, all the chief priests and ancients of the people took counsel against Jesus, that they might put him to death.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And they brought him bound, and delivered him to Pontius Pilate the governor."
       },
       "3": {
-        "text": "Then Judas, who betrayed him, seeing that he was condemned, repenting himself, brought back the thirty pieces of silver to the chief priests and ancients,"
+        "text": "Then Judas, who betrayed him, seeing that he was condemned, repenting himself, brought back the thirty pieces of silver to the chief priests and ancients,",
+        "paragraph_start": true
       },
       "4": {
         "text": "Saying: I have sinned in betraying innocent blood. But they said: What is that to us? look thou to it."
@@ -3528,7 +3689,8 @@
         "text": "For this cause the field was called Haceldama, that is, The field of blood, even to this day."
       },
       "9": {
-        "text": "Then was fulfilled that which was spoken by Jeremias the prophet, saying: And they took the thirty pieces of silver, the price of him that was prized, whom they prized of the children of Israel."
+        "text": "Then was fulfilled that which was spoken by Jeremias the prophet, saying: And they took the thirty pieces of silver, the price of him that was prized, whom they prized of the children of Israel.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And they gave them unto the potter’s field, as the Lord appointed to me."
@@ -3558,7 +3720,8 @@
         "text": "For he knew that for envy they had delivered him."
       },
       "19": {
-        "text": "And as he was sitting in the place of judgment, his wife sent to him, saying: Have thou nothing to do with that just man; for I have suffered many things this day in a dream because of him."
+        "text": "And as he was sitting in the place of judgment, his wife sent to him, saying: Have thou nothing to do with that just man; for I have suffered many things this day in a dream because of him.",
+        "paragraph_start": true
       },
       "20": {
         "text": "But the chief priests and ancients persuaded the people, that they should ask Barabbas, and make Jesus away."
@@ -3573,13 +3736,15 @@
         "text": "The governor said to them: Why, what evil hath he done? But they cried out the more, saying: Let him be crucified."
       },
       "24": {
-        "text": "And Pilate seeing that he prevailed nothing, but that rather a tumult was made; taking water washed his hands before the people, saying: I am innocent of the blood of this just man; look you to it."
+        "text": "And Pilate seeing that he prevailed nothing, but that rather a tumult was made; taking water washed his hands before the people, saying: I am innocent of the blood of this just man; look you to it.",
+        "paragraph_start": true
       },
       "25": {
         "text": "And the whole people answering, said: His blood be upon us and our children."
       },
       "26": {
-        "text": "Then he released to them Barabbas, and having scourged Jesus, delivered him unto them to be crucified."
+        "text": "Then he released to them Barabbas, and having scourged Jesus, delivered him unto them to be crucified.",
+        "paragraph_start": true
       },
       "27": {
         "text": "Then the soldiers of the governor taking Jesus into the hall, gathered together unto him the whole band;"
@@ -3588,7 +3753,8 @@
         "text": "And stripping him, they put a scarlet cloak about him."
       },
       "29": {
-        "text": "And platting a crown of thorns, they put it upon his head, and a reed in his right hand. And bowing the knee before him, they mocked him, saying: Hail, king of the Jews."
+        "text": "And platting a crown of thorns, they put it upon his head, and a reed in his right hand. And bowing the knee before him, they mocked him, saying: Hail, king of the Jews.",
+        "paragraph_start": true
       },
       "30": {
         "text": "And spitting upon him, they took the reed, and struck his head."
@@ -3603,7 +3769,8 @@
         "text": "And they came to the place that is called Golgotha, which is the place of Calvary."
       },
       "34": {
-        "text": "And they gave him wine to drink mingled with gall. And when he had tasted, he would not drink."
+        "text": "And they gave him wine to drink mingled with gall. And when he had tasted, he would not drink.",
+        "paragraph_start": true
       },
       "35": {
         "text": "And after they had crucified him, they divided his garments, casting lots; that it might be fulfilled which was spoken by the prophet, saying: They divided my garments among them; and upon my vesture they cast lots."
@@ -3618,7 +3785,8 @@
         "text": "Then were crucified with him two thieves: one on the right hand, and one on the left."
       },
       "39": {
-        "text": "And they that passed by, blasphemed him, wagging their heads,"
+        "text": "And they that passed by, blasphemed him, wagging their heads,",
+        "paragraph_start": true
       },
       "40": {
         "text": "And saying: Vah, thou that destroyest the temple of God, and in three days dost rebuild it: save thy own self: if thou be the Son of God, come down from the cross."
@@ -3651,7 +3819,8 @@
         "text": "And the others said: Let be, let us see whether Elias will come to deliver him."
       },
       "50": {
-        "text": "And Jesus again crying with a loud voice, yielded up the ghost."
+        "text": "And Jesus again crying with a loud voice, yielded up the ghost.",
+        "paragraph_start": true
       },
       "51": {
         "text": "And behold the veil of the temple was rent in two from the top even to the bottom, and the earth quaked, and the rocks were rent."
@@ -3688,6 +3857,7 @@
       },
       "62": {
         "text": "And the next day, which followed the day of preparation, the chief priests and the Pharisees came together to Pilate,",
+        "paragraph_start": true,
         "footnotes": [
           "The day of preparation.... The eve of the sabbath; so called, because on that day they prepared all things necessary; not being allowed so much as to dress their meat on the sabbath day."
         ]
@@ -3707,7 +3877,8 @@
     },
     "28": {
       "1": {
-        "text": "And in the end of the sabbath, when it began to dawn towards the first day of the week, came Mary Magdalen and the other Mary, to see the sepulchre."
+        "text": "And in the end of the sabbath, when it began to dawn towards the first day of the week, came Mary Magdalen and the other Mary, to see the sepulchre.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And behold there was a great earthquake. For an angel of the Lord descended from heaven, and coming, rolled back the stone, and sat upon it."
@@ -3731,13 +3902,15 @@
         "text": "And they went out quickly from the sepulchre with fear and great joy, running to tell his disciples."
       },
       "9": {
-        "text": "And behold Jesus met them, saying: All hail. But they came up and took hold of his feet, and adored him."
+        "text": "And behold Jesus met them, saying: All hail. But they came up and took hold of his feet, and adored him.",
+        "paragraph_start": true
       },
       "10": {
         "text": "Then Jesus said to them: Fear not. Go, tell my brethren that they go into Galilee, there they shall see me."
       },
       "11": {
-        "text": "Who when they were departed, behold some of the guards came into the city, and told the chief priests all things that had been done."
+        "text": "Who when they were departed, behold some of the guards came into the city, and told the chief priests all things that had been done.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And they being assembled together with the ancients, taking counsel, gave a great sum of money to the soldiers,"
@@ -3752,7 +3925,8 @@
         "text": "So they taking the money, did as they were taught: and this word was spread abroad among the Jews even unto this day."
       },
       "16": {
-        "text": "And the eleven disciples went into Galilee, unto the mountain where Jesus had appointed them."
+        "text": "And the eleven disciples went into Galilee, unto the mountain where Jesus had appointed them.",
+        "paragraph_start": true
       },
       "17": {
         "text": "And seeing them they adored: but some doubted."
@@ -3778,7 +3952,8 @@
         ]
       },
       "19": {
-        "text": "Going therefore, teach ye all nations; baptizing them in the name of the Father, and of the Son, and of the Holy Ghost."
+        "text": "Going therefore, teach ye all nations; baptizing them in the name of the Father, and of the Son, and of the Holy Ghost.",
+        "paragraph_start": true
       },
       "20": {
         "text": "Teaching them to observe all things whatsoever I have commanded you: and behold I am with you all days, even to the consummation of the world."

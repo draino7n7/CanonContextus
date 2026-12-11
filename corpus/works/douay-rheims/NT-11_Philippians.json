@@ -17,7 +17,8 @@
   "chapters": {
     "1": {
       "1": {
-        "text": "Paul and Timothy, the servants of Jesus Christ; to all the saints in Christ Jesus, who are at Philippi, with the bishops and deacons."
+        "text": "Paul and Timothy, the servants of Jesus Christ; to all the saints in Christ Jesus, who are at Philippi, with the bishops and deacons.",
+        "paragraph_start": true
       },
       "2": {
         "text": "Grace be unto you, and peace from God our Father, and from the Lord Jesus Christ."
@@ -50,7 +51,8 @@
         "text": "Filled with the fruit of justice, through Jesus Christ, unto the glory and praise of God."
       },
       "12": {
-        "text": "Now, brethren, I desire you should know, that the things which have happened to me, have fallen out rather to the furtherance of the gospel:"
+        "text": "Now, brethren, I desire you should know, that the things which have happened to me, have fallen out rather to the furtherance of the gospel:",
+        "paragraph_start": true
       },
       "13": {
         "text": "So that my bands are made manifest in Christ, in all the court, and in all other places;"
@@ -68,7 +70,8 @@
         "text": "And some out of contention preach Christ not sincerely: supposing that they raise affliction to my bands."
       },
       "18": {
-        "text": "But what then? So that by all means, whether by occasion, or by truth, Christ be preached: in this also I rejoice, yea, and will rejoice."
+        "text": "But what then? So that by all means, whether by occasion, or by truth, Christ be preached: in this also I rejoice, yea, and will rejoice.",
+        "paragraph_start": true
       },
       "19": {
         "text": "For I know that this shall fall out to me unto salvation, through your prayer, and the supply of the Spirit of Jesus Christ,"
@@ -92,7 +95,8 @@
         "text": "But to abide still in the flesh, is needful for you."
       },
       "25": {
-        "text": "And having this confidence, I know that I shall abide, and continue with you all, for your furtherance and joy of faith:"
+        "text": "And having this confidence, I know that I shall abide, and continue with you all, for your furtherance and joy of faith:",
+        "paragraph_start": true
       },
       "26": {
         "text": "That your rejoicing may abound in Christ Jesus for me, by my coming to you again."
@@ -112,7 +116,8 @@
     },
     "2": {
       "1": {
-        "text": "If there be therefore any consolation in Christ, if any comfort of charity, if any society of the spirit, if any bowels of commiseration:"
+        "text": "If there be therefore any consolation in Christ, if any comfort of charity, if any society of the spirit, if any bowels of commiseration:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Fulfill ye my joy, that you may be of one mind, having the same charity, being of one accord, agreeing in sentiment."
@@ -149,6 +154,7 @@
       },
       "12": {
         "text": "Wherefore, my dearly beloved, (as you have always obeyed, not as in my presence only, but much more now in my absence,) with fear and trembling work out your salvation.",
+        "paragraph_start": true,
         "footnotes": [
           "With fear, etc.... This is against the false faith, and presumptuous security of modern sectaries."
         ]
@@ -172,7 +178,8 @@
         "text": "And for the selfsame thing do you also rejoice, and congratulate with me."
       },
       "19": {
-        "text": "And I hope in the Lord Jesus to send Timothy unto you shortly, that I also may be of good comfort, when I know the things concerning you."
+        "text": "And I hope in the Lord Jesus to send Timothy unto you shortly, that I also may be of good comfort, when I know the things concerning you.",
+        "paragraph_start": true
       },
       "20": {
         "text": "For I have no man so of the same mind, who with sincere affection is solicitous for you."
@@ -210,10 +217,12 @@
     },
     "3": {
       "1": {
-        "text": "As to the rest, my brethren, rejoice in the Lord. To write the same things to you, to me indeed is not wearisome, but to you it is necessary."
+        "text": "As to the rest, my brethren, rejoice in the Lord. To write the same things to you, to me indeed is not wearisome, but to you it is necessary.",
+        "paragraph_start": true
       },
       "2": {
-        "text": "Beware of dogs, beware of evil workers, beware of the concision."
+        "text": "Beware of dogs, beware of evil workers, beware of the concision.",
+        "paragraph_start": true
       },
       "3": {
         "text": "For we are the circumcision, who in spirit serve God; and glory in Christ Jesus, not having confidence in the flesh."
@@ -231,7 +240,8 @@
         "text": "But the things that were gain to me, the same I have counted loss for Christ."
       },
       "8": {
-        "text": "Furthermore I count all things to be but loss for the excellent knowledge of Jesus Christ my Lord; for whom I have suffered the loss of all things, and count them but as dung, that I may gain Christ:"
+        "text": "Furthermore I count all things to be but loss for the excellent knowledge of Jesus Christ my Lord; for whom I have suffered the loss of all things, and count them but as dung, that I may gain Christ:",
+        "paragraph_start": true
       },
       "9": {
         "text": "And may be found in him, not having my justice, which is of the law, but that which is of the faith of Christ Jesus, which is of God, justice in faith:"
@@ -255,7 +265,8 @@
         "text": "Let us therefore, as many as are perfect, be thus minded; and if in any thing you be otherwise minded, this also God will reveal to you."
       },
       "16": {
-        "text": "Nevertheless whereunto we are come, that we be of the same mind, let us also continue in the same rule."
+        "text": "Nevertheless whereunto we are come, that we be of the same mind, let us also continue in the same rule.",
+        "paragraph_start": true
       },
       "17": {
         "text": "Be ye followers of me, brethren, and observe them who walk so as you have our model."
@@ -275,7 +286,8 @@
     },
     "4": {
       "1": {
-        "text": "Therefore, my dearly beloved brethren, and most desired, my joy and my crown; so stand fast in the Lord, my dearly beloved."
+        "text": "Therefore, my dearly beloved brethren, and most desired, my joy and my crown; so stand fast in the Lord, my dearly beloved.",
+        "paragraph_start": true
       },
       "2": {
         "text": "I beg of Evodia, and I beseech Syntyche, to be of one mind in the Lord."
@@ -305,7 +317,8 @@
         "text": "The things which you have both learned, and received, and heard, and seen in me, these do ye, and the God of peace shall be with you."
       },
       "10": {
-        "text": "Now I rejoice in the Lord exceedingly, that now at length your thought for me hath flourished again, as you did also think; but you were busied."
+        "text": "Now I rejoice in the Lord exceedingly, that now at length your thought for me hath flourished again, as you did also think; but you were busied.",
+        "paragraph_start": true
       },
       "11": {
         "text": "I speak not as it were for want. For I have learned, in whatsoever state I am, to be content therewith."
@@ -338,7 +351,8 @@
         "text": "Now to God and our Father be glory world without end. Amen."
       },
       "21": {
-        "text": "Salute ye every saint in Christ Jesus."
+        "text": "Salute ye every saint in Christ Jesus.",
+        "paragraph_start": true
       },
       "22": {
         "text": "The brethren who are with me, salute you. All the saints salute you; especially they that are of Caesar’s household."

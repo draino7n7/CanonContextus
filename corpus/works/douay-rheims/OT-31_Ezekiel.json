@@ -18,6 +18,7 @@
     "1": {
       "1": {
         "text": "Now it came to pass in the thirtieth year, in the fourth month, on the fifth day of the month, when I was in the midst of the captives by the river Chobar, the heavens were opened, and I saw the visions of God.",
+        "paragraph_start": true,
         "footnotes": [
           "The thirtieth year.... Either of the age of Ezechiel; or, as others will have it, from the solemn covenant made in the eighteenth year of the reign of Josias. 4 Kings 23."
         ]
@@ -29,7 +30,8 @@
         "text": "The word of the Lord came to Ezechiel the priest the son of Bud in the land of the Chaldeans, by the river Chobar: and the hand of the Lord was there upon him."
       },
       "4": {
-        "text": "And I saw, and behold a whirlwind came out of the north: and a great cloud, and a fire infolding it, and brightness was about it: and out of the midst thereof, that is, out of the midst of the fire, as it were the resemblance of amber:"
+        "text": "And I saw, and behold a whirlwind came out of the north: and a great cloud, and a fire infolding it, and brightness was about it: and out of the midst thereof, that is, out of the midst of the fire, as it were the resemblance of amber:",
+        "paragraph_start": true
       },
       "5": {
         "text": "And in the midst thereof the likeness of four living creatures: and this was their appearance: there was the likeness of a man in them.",
@@ -79,7 +81,8 @@
         "text": "And the living creatures ran and returned like flashes of lightning."
       },
       "15": {
-        "text": "Now as I beheld the living creatures, there appeared upon the earth by the living creatures one wheel with four faces."
+        "text": "Now as I beheld the living creatures, there appeared upon the earth by the living creatures one wheel with four faces.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And the appearance of the wheels, and the work of them was like the appearance of the sea: and the four had all one likeness: and their appearance and their work was as it were a wheel in the midst of a wheel."
@@ -115,7 +118,8 @@
         "text": "For when a voice came from above the firmament, that was over their heads, they stood, and let down their wings."
       },
       "26": {
-        "text": "And above the firmament that was over their heads, was the likeness of a throne, as the appearance of the sapphire stone, and upon the likeness of the throne, was a likeness as of the appearance of a man above upon it."
+        "text": "And above the firmament that was over their heads, was the likeness of a throne, as the appearance of the sapphire stone, and upon the likeness of the throne, was a likeness as of the appearance of a man above upon it.",
+        "paragraph_start": true
       },
       "27": {
         "text": "And I saw as it were the resemblance of amber as the appearance of fire within it round about: from his loins and upward, and from his loins downward, I saw as it were the resemblance of fire shining round about."
@@ -126,7 +130,8 @@
     },
     "2": {
       "1": {
-        "text": "This was the vision of the likeness of the glory of the Lord. And I saw, and I fell upon my face, and I heard the voice of one that spoke. And he said to me: Son of man, stand upon thy feet, and I will speak to thee."
+        "text": "This was the vision of the likeness of the glory of the Lord. And I saw, and I fell upon my face, and I heard the voice of one that spoke. And he said to me: Son of man, stand upon thy feet, and I will speak to thee.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the spirit entered into me after that he spoke to me, and he set me upon my feet: and I heard him speaking to me,"
@@ -141,7 +146,8 @@
         "text": "If so be they at least will hear, and if so be they will forbear, for they are a provoking house: and they shall know that there hath been a prophet in the midst of them."
       },
       "6": {
-        "text": "And thou, O son of man, fear not, neither be thou afraid of their words: for thou art among unbelievers and destroyers, and thou dwellest with scorpions. Fear not their words, neither be thou dismayed at their looks: for they are a provoking house."
+        "text": "And thou, O son of man, fear not, neither be thou afraid of their words: for thou art among unbelievers and destroyers, and thou dwellest with scorpions. Fear not their words, neither be thou dismayed at their looks: for they are a provoking house.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And thou shalt speak my words to them, if perhaps they will hear, and forbear: for they provoke me to anger."
@@ -150,12 +156,14 @@
         "text": "But thou, O son of man, hear all that I say to thee: and do not thou provoke me, as that house provoketh me: open thy mouth, and eat what I give thee."
       },
       "9": {
-        "text": "And I looked, and behold, a hand was sent to me, wherein was a book rolled up: and he spread it before me, and it was written within and without: and there were written in it lamentations, and canticles, and woe."
+        "text": "And I looked, and behold, a hand was sent to me, wherein was a book rolled up: and he spread it before me, and it was written within and without: and there were written in it lamentations, and canticles, and woe.",
+        "paragraph_start": true
       }
     },
     "3": {
       "1": {
         "text": "And he said to me: Son of man, eat all that thou shalt find: eat this book, and go speak to the children of Israel.",
+        "paragraph_start": true,
         "footnotes": [
           "Eat this book, and go speak to the children of Israel.... By this eating of the book was signified the diligent attention and affection with which we are to receive, and embrace the word of God; and to let it, as it were, sink into our interior by devout meditation."
         ]
@@ -167,7 +175,8 @@
         "text": "And he said to me: Son of man, thy belly shall eat, and thy bowels shall be filled with this book, which I give thee. And I did eat it: and it was sweet as honey in my mouth."
       },
       "4": {
-        "text": "And he said to me: Son of man, go to the house of Israel, and thou shalt speak my words to them."
+        "text": "And he said to me: Son of man, go to the house of Israel, and thou shalt speak my words to them.",
+        "paragraph_start": true
       },
       "5": {
         "text": "For thou art not sent to a people of a profound speech, and of an unknown tongue, but to the house of Israel:"
@@ -201,12 +210,14 @@
       },
       "15": {
         "text": "And I came to them of the captivity, to the heap of new corn, to them that dwelt by the river Chobar, and I sat where they sat: and I remained there seven days mourning in the midst of them.",
+        "paragraph_start": true,
         "footnotes": [
           "The heap of new corn.... It was the name of a place: in Hebrew, tel abib."
         ]
       },
       "16": {
-        "text": "And at the end of seven days the word of the Lord came to me, saying:"
+        "text": "And at the end of seven days the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "17": {
         "text": "Son of man, I have made thee a watchman to the house of Israel: and thou shalt hear the word out of my mouth, and shalt tell it them from me."
@@ -224,7 +235,8 @@
         "text": "But if thou warn the just man, that the just may not sin, and he doth not sin: living he shall live, because thou hast warned him, and thou hast delivered thy soul."
       },
       "22": {
-        "text": "And the hand of the Lord was upon me, and he said to me: Rise and go forth into the plain, and there I will speak to thee."
+        "text": "And the hand of the Lord was upon me, and he said to me: Rise and go forth into the plain, and there I will speak to thee.",
+        "paragraph_start": true
       },
       "23": {
         "text": "And I rose up, and went forth into the plain: and behold the glory of the Lord stood there, like the glory which I saw by the river Chobar: and I fell upon my face."
@@ -244,7 +256,8 @@
     },
     "4": {
       "1": {
-        "text": "And thou, O son of man, take thee a tile, and lay it before thee: and draw upon it the plan of the city of Jerusalem."
+        "text": "And thou, O son of man, take thee a tile, and lay it before thee: and draw upon it the plan of the city of Jerusalem.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And lay siege against it, and build forts, and cast up a mount, and set a camp against it, and place battering rams round about it."
@@ -268,7 +281,8 @@
         "text": "Behold I have encompassed thee with bands: and thou shalt not turn thyself from one side to the other, till thou hast ended the days of thy siege."
       },
       "9": {
-        "text": "And take to thee wheat and barley, and beans, and lentils, and millet, and fitches, and put them in one vessel, and make thee bread thereof according to the number of the days that thou shalt lie upon thy side: three hundred and ninety days shalt thou eat thereof."
+        "text": "And take to thee wheat and barley, and beans, and lentils, and millet, and fitches, and put them in one vessel, and make thee bread thereof according to the number of the days that thou shalt lie upon thy side: three hundred and ninety days shalt thou eat thereof.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And thy meat that thou shalt eat, shall be in weight twenty staters a day: from time to time thou shalt eat it."
@@ -300,7 +314,8 @@
     },
     "5": {
       "1": {
-        "text": "And thou, son of man, take thee a sharp knife that shaveth the hair: and cause it to pass over thy head, and over thy beard: and take thee a balance to weigh in, and divide the hair."
+        "text": "And thou, son of man, take thee a sharp knife that shaveth the hair: and cause it to pass over thy head, and over thy beard: and take thee a balance to weigh in, and divide the hair.",
+        "paragraph_start": true
       },
       "2": {
         "text": "A third part thou shalt burn with fire in the midst of the city, according to the fulfilling of the days of the siege: and thou shalt take a third part, and cut it in pieces with the knife all round about: and the other third part thou shalt scatter in the wind, and I will draw out the sword after them."
@@ -312,7 +327,8 @@
         "text": "And thou shalt take of them again, and shalt cast them in the midst of the fire, and shalt burn them with fire: and out of it shall come forth a fire into all the house of Israel."
       },
       "5": {
-        "text": "Thus saith the Lord God: This is Jerusalem, I have set her in the midst of the nations, and the countries round about her."
+        "text": "Thus saith the Lord God: This is Jerusalem, I have set her in the midst of the nations, and the countries round about her.",
+        "paragraph_start": true
       },
       "6": {
         "text": "And she hath despised my judgments, so as to be more wicked than the Gentiles; and my commandments, more than the countries that are round about her: for they have cast off my judgments, and have not walked in my commandments."
@@ -333,7 +349,8 @@
         "text": "Therefore as I live, saith the Lord God: Because thou hast violated my sanctuary with all thy offences, and with ail thy abominations: I will also break thee in pieces, and my eye shall not spare, and I will not have any pity."
       },
       "12": {
-        "text": "A third part of thee shall die with the pestilence, and shall be consumed with famine in the midst of thee: and a third part of thee shall fall by the sword round about thee: and a third part of thee will I scatter into every wind, and I will draw out a sword after them."
+        "text": "A third part of thee shall die with the pestilence, and shall be consumed with famine in the midst of thee: and a third part of thee shall fall by the sword round about thee: and a third part of thee will I scatter into every wind, and I will draw out a sword after them.",
+        "paragraph_start": true
       },
       "13": {
         "text": "And I will accomplish my fury, and will cause my indignation to rest upon them, and I will be comforted: and they shall know that I the Lord have spoken it in my zeal, when I shall have accomplished my indignation in them."
@@ -353,7 +370,8 @@
     },
     "6": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, set thy face towards the mountains of Israel, and prophesy against them."
@@ -374,7 +392,8 @@
         "text": "And the slain shall fall in the midst of you: and you shall know that I am the Lord."
       },
       "8": {
-        "text": "And I will leave in you some that shall escape the sword among the nations, when I shall have scattered you, through the countries."
+        "text": "And I will leave in you some that shall escape the sword among the nations, when I shall have scattered you, through the countries.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And they that are saved of you shall remember me amongst the nations to which they are carried captives: because I have broken their heart that was faithless, and revolted from me: and their eyes that went a fornicating after their idols: and they shall be displeased with themselves because of the evils which they have committed in all their abominations."
@@ -383,7 +402,8 @@
         "text": "And they shall know that I the Lord have not spoken in vain that I would do this evil to them."
       },
       "11": {
-        "text": "Thus saith the Lord God: Strike with thy hand, and stamp with thy foot, and say: Alas, for all the abominations of the evils of the house of Israel: for they shall fall by the sword, by the famine and by the pestilence."
+        "text": "Thus saith the Lord God: Strike with thy hand, and stamp with thy foot, and say: Alas, for all the abominations of the evils of the house of Israel: for they shall fall by the sword, by the famine and by the pestilence.",
+        "paragraph_start": true
       },
       "12": {
         "text": "He that is far off shall die of the pestilence: and he that is near, shall fall by the sword: and he that remaineth, and is besieged, shall die by the famine: and I will accomplish my indignation upon them."
@@ -397,7 +417,8 @@
     },
     "7": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "And thou son of man, thus saith the Lord God to the land of Israel: The end is come, the end is come upon the four quarters of the land."
@@ -418,7 +439,8 @@
         "text": "Destruction is come upon thee that dwellest in the land: the time is come, the day of slaughter is near, and not of the joy of mountains."
       },
       "8": {
-        "text": "Now very shortly I will pour out my wrath upon thee, and I will accomplish my anger in thee: and I will judge thee according to thy ways, and I will lay upon thee all thy crimes."
+        "text": "Now very shortly I will pour out my wrath upon thee, and I will accomplish my anger in thee: and I will judge thee according to thy ways, and I will lay upon thee all thy crimes.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And my eye shall not spare, neither will I shew mercy: but I will lay thy ways upon thee, and thy abominations shall be in the midst of thee: and you shall know that I am the Lord that strike."
@@ -442,7 +464,8 @@
         "text": "The sword without: and the pestilence, and the famine within: he that is in the field shall die by the sword: and they that are in the city, shall be devoured by the pestilence, and the famine."
       },
       "16": {
-        "text": "And such of them as shall flee shall escape: and they shall be in the mountains like doves of the valleys, all of them trembling, every one for his iniquity."
+        "text": "And such of them as shall flee shall escape: and they shall be in the mountains like doves of the valleys, all of them trembling, every one for his iniquity.",
+        "paragraph_start": true
       },
       "17": {
         "text": "All hands shall be made feeble, and all knees shall run with water."
@@ -454,7 +477,8 @@
         "text": "Their silver shall be cast forth, and their gold shall become a dunghill. Their silver and their gold shall not be able to deliver them in the day of the wrath of the Lord. They shall not satisfy their soul, and their bellies shall not be filled: because it hath been the stumblingblock of their iniquity."
       },
       "20": {
-        "text": "And they have turned the ornament of their jewels into pride, and have made of it the images of their abominations, and idols: therefore I have made it an uncleanness to them."
+        "text": "And they have turned the ornament of their jewels into pride, and have made of it the images of their abominations, and idols: therefore I have made it an uncleanness to them.",
+        "paragraph_start": true
       },
       "21": {
         "text": "And I will give it into the hands of strangers for spoil, and to the wicked of the earth for a prey, and they shall defile it."
@@ -467,6 +491,7 @@
       },
       "23": {
         "text": "Make a shutting up: for the land is full of the judgment of blood, and the city is full of iniquity.",
+        "paragraph_start": true,
         "footnotes": [
           "Make a shutting up.... In Hebrew, a chain, viz., for imprisonment and captivity."
         ]
@@ -486,7 +511,8 @@
     },
     "8": {
       "1": {
-        "text": "And it came to pass in the sixth year, in the sixth month, in the fifth day of the month, as I sat in my house, and the ancients of Juda sat before me, that the hand of the Lord God fell there upon me."
+        "text": "And it came to pass in the sixth year, in the sixth month, in the fifth day of the month, as I sat in my house, and the ancients of Juda sat before me, that the hand of the Lord God fell there upon me.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And I saw, and behold a likeness as the appearance of fire: from the appearance of his loins, and downward, fire: and from his loins, and upward, as the appearance of brightness, as the appearance of amber."
@@ -498,13 +524,15 @@
         "text": "And behold the glory of the God of Israel was there, according to the vision which I had seen in the plain."
       },
       "5": {
-        "text": "And he said to me: Son of man, lift up thy eyes towards the way of the north. And I lifted up my eyes towards the way of the north: and behold on the north side of the gate of the altar the idol of jealousy in the very entry."
+        "text": "And he said to me: Son of man, lift up thy eyes towards the way of the north. And I lifted up my eyes towards the way of the north: and behold on the north side of the gate of the altar the idol of jealousy in the very entry.",
+        "paragraph_start": true
       },
       "6": {
         "text": "And he said to me: Son of man, dost thou see, thinkest thou, what these are doing, the great abominations that the house of Israel committeth here, that I should depart far off from my sanctuary? and turn thee yet again and thou shalt see greater abominations."
       },
       "7": {
-        "text": "And he brought me in to the door of the court: and I saw, and behold a hole in the wall."
+        "text": "And he brought me in to the door of the court: and I saw, and behold a hole in the wall.",
+        "paragraph_start": true
       },
       "8": {
         "text": "And he said to me: Son of man, dig in the wall. And when I had digged in the wall, behold a door."
@@ -522,7 +550,8 @@
         "text": "And he said to me: Surely thou seest. O son of man, what the ancients of the house of Israel do in the dark, every one in private in his chamber: for they say: The Lord seeth us not, the Lord hath forsaken the earth."
       },
       "13": {
-        "text": "And he said to me: If thou turn thee again, thou shalt see greater abominations which these commit."
+        "text": "And he said to me: If thou turn thee again, thou shalt see greater abominations which these commit.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And he brought me in by the door of the gate of the Lord’s house, which looked to the north: and behold women sat there mourning for Adonis.",
@@ -531,13 +560,15 @@
         ]
       },
       "15": {
-        "text": "And he said to me: Surely thou hast seen, O son of man: but turn thee again: and thou shalt see greater abominations than these."
+        "text": "And he said to me: Surely thou hast seen, O son of man: but turn thee again: and thou shalt see greater abominations than these.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And he brought me into the inner court of the house of the Lord: and behold at the door of the temple of the Lord, between the porch and the altar, were about five and twenty men having their backs towards the temple of the Lord, and their faces to the east: and they adored towards the rising of the sun."
       },
       "17": {
-        "text": "And he said to me: Surely thou hast seen, O son of man: is this a light thing to the house of Juda, that they should commit these abominations which they have committed here: because they have filled the land with iniquity, and have turned to provoke me to anger? and behold they put a branch to their nose."
+        "text": "And he said to me: Surely thou hast seen, O son of man: is this a light thing to the house of Juda, that they should commit these abominations which they have committed here: because they have filled the land with iniquity, and have turned to provoke me to anger? and behold they put a branch to their nose.",
+        "paragraph_start": true
       },
       "18": {
         "text": "Therefore I also will deal with them in my wrath: my eye shall not spare them, neither will I shew mercy: and when they shall cry to my ears with a loud voice, I will not hear them."
@@ -545,7 +576,8 @@
     },
     "9": {
       "1": {
-        "text": "And he cried in my ears with a loud voice, saying: The visitations of the city are at hand, and every one hath a destroying weapon in his hand."
+        "text": "And he cried in my ears with a loud voice, saying: The visitations of the city are at hand, and every one hath a destroying weapon in his hand.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And behold six men came from the way of the upper gate, which looketh to the north: and each one had his weapon of destruction in his hand: and there was one man in the midst of them clothed with linen, with a writer’s inkhorn at his reins: and they went in, and stood by the brazen altar."
@@ -560,7 +592,8 @@
         ]
       },
       "5": {
-        "text": "And to the others he said in my hearing: Go ye after him through the city, and strike: let not your eyes spare, nor be ye moved with pity."
+        "text": "And to the others he said in my hearing: Go ye after him through the city, and strike: let not your eyes spare, nor be ye moved with pity.",
+        "paragraph_start": true
       },
       "6": {
         "text": "Utterly destroy old and young, maidens, children and women: but upon whomsoever you shall see Thau, kill him not, and begin ye at my sanctuary. So they began at the ancient men who mere before the house."
@@ -569,7 +602,8 @@
         "text": "And he said to them: Defile the house, and ill the courts with the slain: go ye forth. And they went forth, and slew them that were in the city."
       },
       "8": {
-        "text": "And the slaughter being ended I was left: and I fell upon my face, and crying, I said: Alas, alas, alas, O Lord God, wilt thou then destroy all the remnant of Israel, by pouring out thy fury upon Jerusalem?"
+        "text": "And the slaughter being ended I was left: and I fell upon my face, and crying, I said: Alas, alas, alas, O Lord God, wilt thou then destroy all the remnant of Israel, by pouring out thy fury upon Jerusalem?",
+        "paragraph_start": true
       },
       "9": {
         "text": "And he said to me: The iniquity of the house of Israel, and of Juda, is exceeding great, and the land is filled with blood, and the city is filled with perverseness: for they have said: The Lord hath forsaken the earth, and the Lord seeth not."
@@ -583,7 +617,8 @@
     },
     "10": {
       "1": {
-        "text": "And saw and behold in the firmament that was over the heads of the cherubims, there appeared over them as it were the sapphire stone, as the appearance of the likeness of a throne."
+        "text": "And saw and behold in the firmament that was over the heads of the cherubims, there appeared over them as it were the sapphire stone, as the appearance of the likeness of a throne.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he spoke to the man, that was clothed with linen, and said: Go in between the wheels that are under the cherubims and fill thy hand with the coals of fire that are between the cherubims, and pour them out upon the city. And he went in, in my sight:"
@@ -604,7 +639,8 @@
         "text": "And one cherub stretched out his arm from the midst of the cherubims to the fire that was between the cherubims: and he took, and put it into the hands of him that was clothed with linen: who took it and went forth."
       },
       "8": {
-        "text": "And there appeared in the cherubims the likeness of a man’s hand under their wings."
+        "text": "And there appeared in the cherubims the likeness of a man’s hand under their wings.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And I saw, and behold there were four wheels by the cherubims: one wheel by one cherub, and another wheel by another cherub: and the appearance of the wheels was to the sight like the chrysolite stone:"
@@ -634,7 +670,8 @@
         "text": "And the cherubims were lifted up: this is the living creature that I had seen by the river Chobar."
       },
       "16": {
-        "text": "And when the cherubims went, the wheels also went by them: and when the cherubims lifted up their wings, to mount up from the earth, the wheels stayed not behind, but were by them."
+        "text": "And when the cherubims went, the wheels also went by them: and when the cherubims lifted up their wings, to mount up from the earth, the wheels stayed not behind, but were by them.",
+        "paragraph_start": true
       },
       "17": {
         "text": "When they stood, these stood: and when they were lifted up, these were lifted up: for the spirit of life was in them."
@@ -657,7 +694,8 @@
     },
     "11": {
       "1": {
-        "text": "And the spirit lifted me up, and brought me into the east gate of the house of the Lord, which looketh towards the rising of the sun: and behold in the entry of the gate five and twenty men: and I saw in the midst of them Jezonias the son of Azur, and Pheltias the son of Banaias, princes of the people."
+        "text": "And the spirit lifted me up, and brought me into the east gate of the house of the Lord, which looketh towards the rising of the sun: and behold in the entry of the gate five and twenty men: and I saw in the midst of them Jezonias the son of Azur, and Pheltias the son of Banaias, princes of the people.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he said to me: Son of man, these are the men that study iniquity, and frame a wicked counsel in this city,"
@@ -669,7 +707,8 @@
         ]
       },
       "4": {
-        "text": "Therefore prophesy against them, prophesy, thou son of man."
+        "text": "Therefore prophesy against them, prophesy, thou son of man.",
+        "paragraph_start": true
       },
       "5": {
         "text": "And the spirit of the Lord fell upon me, and said to me: Speak: Thus saith the Lord: Thus have you spoken, O house of Israel, for I know the thoughts of your heart."
@@ -725,10 +764,12 @@
         "text": "And you shall know that I am the Lord: because you have not walked in my commandments, and have not done my judgments, but you have done according to the judgments of the nations that; are round about you."
       },
       "13": {
-        "text": "And it came to pass, when I prophesied, that Pheltias the son of Banaias died: and I fell down upon my face, and cried with a loud voice: and said: Alas, alas, alas, O Lord God: wilt thou make an end of all the remnant of Israel?"
+        "text": "And it came to pass, when I prophesied, that Pheltias the son of Banaias died: and I fell down upon my face, and cried with a loud voice: and said: Alas, alas, alas, O Lord God: wilt thou make an end of all the remnant of Israel?",
+        "paragraph_start": true
       },
       "14": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "15": {
         "text": "Son of man, thy brethren, thy brethren, thy kinsmen, and all the house of Israel, all they to whom the inhabitants of Jerusalem have said: Get ye far from the Lord, the land is given in possession to us.",
@@ -755,13 +796,15 @@
         "text": "But as for them whose heart walketh after their scandals and abominations, I will lay their way upon their head, saith the Lord God."
       },
       "22": {
-        "text": "And the cherubims lifted up their wings, and the wheels with them: and the glory of the God of Israel was over them."
+        "text": "And the cherubims lifted up their wings, and the wheels with them: and the glory of the God of Israel was over them.",
+        "paragraph_start": true
       },
       "23": {
         "text": "And the glory of the Lord went up from the midst of the city, and stood over the mount that is on the east side of the city."
       },
       "24": {
-        "text": "And the spirit lifted me up, and brought me into Chaldea, to them of the captivity, in vision, by the spirit of God: and the vision which I had seen was taken up from me."
+        "text": "And the spirit lifted me up, and brought me into Chaldea, to them of the captivity, in vision, by the spirit of God: and the vision which I had seen was taken up from me.",
+        "paragraph_start": true
       },
       "25": {
         "text": "And I spoke to them of the captivity all the words of the Lord, which he had shewn me."
@@ -769,7 +812,8 @@
     },
     "12": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, thou dwellest in the midst of a provoking house: who have eyes to see, and see not: and ears to hear, and hear not: for they are a provoking house."
@@ -790,7 +834,8 @@
         "text": "I did therefore as he had commanded me: I brought forth my goods by day, as the goods of one that removeth: and in the evening I digged through the wall with my hand: and I went forth in the dark, and was carried on men’s shoulders in their sight."
       },
       "8": {
-        "text": "And the word of the Lord came to me in the morning, saying:"
+        "text": "And the word of the Lord came to me in the morning, saying:",
+        "paragraph_start": true
       },
       "9": {
         "text": "Son of man, hath not the house of Israel, the provoking house, said to thee: What art thou doing?"
@@ -820,7 +865,8 @@
         "text": "And I will leave a few men of them from the sword, and from the famine, and from the pestilence: that they may declare all their wicked deeds among the nations whither they shall go: and they shall know that I am the Lord."
       },
       "17": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "18": {
         "text": "Son of man, eat thy bread in trouble: and drink thy water in hurry and sorrow."
@@ -832,7 +878,8 @@
         "text": "And the cities that are now inhabited shall be laid waste, and the land shall be desolate: and you shall know that I am the Lord."
       },
       "21": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "22": {
         "text": "Son of man, what is this proverb that you have in the land of Israel? saying: The days shall be prolonged, and every vision shall fail."
@@ -847,7 +894,8 @@
         "text": "For I the Lord will speak: and what word soever I shall speak, it shall come to pass, and shall not be prolonged any more: but in your days, ye provoking house, I will speak the word, and will do it, saith the Lord God."
       },
       "26": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "27": {
         "text": "Son of man, behold the house of Israel, they that say: The vision that this man seeth, is for many days to come: and this men prophesieth of times afar off."
@@ -858,7 +906,8 @@
     },
     "13": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, prophesy thou against the prophets of Israel that prophesy: and thou shalt say to them that prophesy out of their own heart: Hear ye the word of the Lord:"
@@ -885,7 +934,8 @@
         "text": "And my hand shall be upon the prophets that see vain things, and that divine lies: they shall not be in the council of my people, nor shall they be written in the writing of the house of Israel, neither shall they enter into the land of Israel, and you shall know that I am the Lord God."
       },
       "10": {
-        "text": "Because they have deceived my people, saying: Peace, and there is no peace: and the people built up a wall, and they daubed it with dirt without straw."
+        "text": "Because they have deceived my people, saying: Peace, and there is no peace: and the people built up a wall, and they daubed it with dirt without straw.",
+        "paragraph_start": true
       },
       "11": {
         "text": "Say to them that daub without tempering, that it shall fall: for there shall be an overflowing shower, and I will cause great hailstones to fall violently from above, and a stormy wind to throw it down."
@@ -906,7 +956,8 @@
         "text": "Even the prophets of Israel that prophesy to Jerusalem, and that see visions of peace for her: and there is no peace, saith the Lord God."
       },
       "17": {
-        "text": "And thou, son of man, set thy face against the daughters of thy people that prophesy out of their own heart: and do thou prophesy against them,"
+        "text": "And thou, son of man, set thy face against the daughters of thy people that prophesy out of their own heart: and do thou prophesy against them,",
+        "paragraph_start": true
       },
       "18": {
         "text": "And say: Thus saith the Lord God: Woe to them that sew cushions under every elbow: and make pillows for the heads of persons of every age to catch souls: and when they caught the souls of my people, they gave life to their souls.",
@@ -935,7 +986,8 @@
     },
     "14": {
       "1": {
-        "text": "And some of the ancients of Israel came to me, and sat before me."
+        "text": "And some of the ancients of Israel came to me, and sat before me.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the word of the Lord came to me, saying:"
@@ -956,7 +1008,8 @@
         "text": "That the house of Israel may be caught in their own heart, with which they have departed from me through all their idols."
       },
       "6": {
-        "text": "Therefore say to the house of Israel: Thus saith the Lord God: Be converted, and depart from your idols, and turn away your faces from all your abominations."
+        "text": "Therefore say to the house of Israel: Thus saith the Lord God: Be converted, and depart from your idols, and turn away your faces from all your abominations.",
+        "paragraph_start": true
       },
       "7": {
         "text": "For every man of the house of Israel, and every stranger among the proselytes in Israel, if he separate himself from me, and place his idols in his heart, and set the stumblingblock of his iniquity before his face, and come to the prophet to inquire of me by him: I the Lord will answer him by myself."
@@ -991,7 +1044,8 @@
         "text": "That the house of Israel may go no more astray from me, nor be polluted with all their transgressions: but may be my people, and I may be their God, saith the Lord of hosts."
       },
       "12": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "13": {
         "text": "Son of man, when a land shall sin against me, so as to transgress grievously, I will stretch forth my hand upon it, and will break the staff of the bread thereof: and I will send famine upon it, and will destroy man and beast out of it."
@@ -1000,19 +1054,22 @@
         "text": "And if these three men, Noe, Daniel, and Job, shall be in it: they shall deliver their own souls by their justice, saith the Lord of hosts."
       },
       "15": {
-        "text": "And if I shall bring mischievous beasts also upon the land to waste it, and it be desolate, so that there is none that can pass because of the beasts:"
+        "text": "And if I shall bring mischievous beasts also upon the land to waste it, and it be desolate, so that there is none that can pass because of the beasts:",
+        "paragraph_start": true
       },
       "16": {
         "text": "If these three men shall be in it, as I live, saith the Lord, they shall deliver neither sons nor daughters: but they only shall be delivered, and the land shall be made desolate."
       },
       "17": {
-        "text": "Or if I bring the sword upon that land, and say to the sword: Pass through the land: and I destroy man and beast out of it:"
+        "text": "Or if I bring the sword upon that land, and say to the sword: Pass through the land: and I destroy man and beast out of it:",
+        "paragraph_start": true
       },
       "18": {
         "text": "And these three men be in the midst thereof: as I live, saith the Lord God, they shall deliver neither sons nor daughters, but they themselves alone shall be delivered."
       },
       "19": {
-        "text": "Or if I also send the pestilence upon that land, and pour out my indignation upon it in blood, to cut off from it man and beast:"
+        "text": "Or if I also send the pestilence upon that land, and pour out my indignation upon it in blood, to cut off from it man and beast:",
+        "paragraph_start": true
       },
       "20": {
         "text": "And Noe, and Daniel, and Job be in the midst thereof: as I live, saith the Lord God, they shall deliver neither son nor daughter: but they shall only deliver their own souls by their justice."
@@ -1024,12 +1081,14 @@
         "text": "Yet there shall be left in it some that shall be saved, who shall bring away their sons and daughters: behold they shall come among you, and you shall see their way, and their doings: and you shall be comforted concerning the evil that I have brought upon Jerusalem, in all things that I have brought upon it."
       },
       "23": {
-        "text": "And they shall comfort you, when you shall see their ways, and their doings: and you shall know that I have not done without cause all that I have done in it, saith the Lord God."
+        "text": "And they shall comfort you, when you shall see their ways, and their doings: and you shall know that I have not done without cause all that I have done in it, saith the Lord God.",
+        "paragraph_start": true
       }
     },
     "15": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, what shall be made of the wood of the vine, out of all the trees of the woods that are among the trees of the forests?"
@@ -1044,7 +1103,8 @@
         "text": "Even when it was whole it was not fit for work: how much less, when the fire hath devoured and consumed it, shall any work be made of it?"
       },
       "6": {
-        "text": "Therefore thus saith the Lord God: As the vine tree among the trees of the forests which I have given to the fire to be consumed, so will I deliver up the inhabitants of Jerusalem."
+        "text": "Therefore thus saith the Lord God: As the vine tree among the trees of the forests which I have given to the fire to be consumed, so will I deliver up the inhabitants of Jerusalem.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And I will set my face against them: they shall go out from fire, and fire shall consume them: and you shall know that I am the Lord, when I shall have set my face against them."
@@ -1055,7 +1115,8 @@
     },
     "16": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, make known to Jerusalem her abominations.",
@@ -1073,7 +1134,8 @@
         "text": "No eye had pity on thee to do any of these things for thee, out of compassion to thee: but thou wast cast out upon the face of the earth in the abjection of thy soul, in the day that thou wast born."
       },
       "6": {
-        "text": "And passing by thee, I saw that thou wast trodden under foot in thy own blood. and I said to thee when thou wast in thy blood: Live: I have said to thee: Live in thy blood."
+        "text": "And passing by thee, I saw that thou wast trodden under foot in thy own blood. and I said to thee when thou wast in thy blood: Live: I have said to thee: Live in thy blood.",
+        "paragraph_start": true
       },
       "7": {
         "text": "I caused thee to multiply as the bud of the field: and thou didst increase and grow great, and advancedst, and camest to woman’s ornament: thy breasts were fashioned, and thy hair grew: and thou wast naked, and full of confusion."
@@ -1103,7 +1165,8 @@
         "text": "And thy renown went forth among the nations for thy beauty: for thou wast perfect through my beauty, which I had put upon thee, saith the Lord God."
       },
       "15": {
-        "text": "But trusting in thy beauty, thou playedst the harlot because of thy renown, and thou hast prostituted thyself to every passenger, to be his."
+        "text": "But trusting in thy beauty, thou playedst the harlot because of thy renown, and thou hast prostituted thyself to every passenger, to be his.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And taking of thy garments thou hast made thee high places sewed together on each side: and hast played the harlot upon them, as hath not been done before, nor shall be hereafter."
@@ -1130,7 +1193,8 @@
         "text": "And after all thy abominations, and fornications, thou hast not remembered the days of thy youth, when thou wast naked, and full of confusion, trodden under foot in thy own blood."
       },
       "23": {
-        "text": "And it came to pass after all thy wickedness (woe, woe to thee, saith the Lord God)"
+        "text": "And it came to pass after all thy wickedness (woe, woe to thee, saith the Lord God)",
+        "paragraph_start": true
       },
       "24": {
         "text": "That thou didst also build thee a common stew, and madest thee a brothel house in every street."
@@ -1166,7 +1230,8 @@
         "text": "And it hath happened in thee contrary to the custom of women in thy fornications, and after thee there shall be no such fornication: for in that thou gavest rewards, and didst not take rewards, the contrary hath been done in thee."
       },
       "35": {
-        "text": "Therefore, O harlot, hear the word of the Lord."
+        "text": "Therefore, O harlot, hear the word of the Lord.",
+        "paragraph_start": true
       },
       "36": {
         "text": "Thus saith the Lord God: Because thy money hath been poured out, and thy shame discovered through thy fornications with thy lovers, and with the idols of thy abominations, by the blood of thy children whom thou gavest them:"
@@ -1193,7 +1258,8 @@
         "text": "Because thou hast not remembered the days of thy youth, but hast provoked me in all these things: wherefore I also have turned thy ways upon thy head, saith the Lord God, and I have not done according to thy wicked deeds in all thy abominations."
       },
       "44": {
-        "text": "Behold every one that useth a common proverb, shall use this against thee, saying: As the mother was, so also is her daughter."
+        "text": "Behold every one that useth a common proverb, shall use this against thee, saying: As the mother was, so also is her daughter.",
+        "paragraph_start": true
       },
       "45": {
         "text": "Thou art thy mother’s daughter, that cast off her husband, and her children: and thou art the sister of thy sisters, who cast off their husbands, and their children: your mother was a Cethite, and your father an Amorrhite."
@@ -1220,7 +1286,8 @@
         "text": "And Samaria committed not half thy sins: but thou hast surpassed them with thy crimes, and hast justified thy sisters by all thy abominations which thou hast done."
       },
       "52": {
-        "text": "Therefore do thou also bear thy confusion, thou that hast surpassed thy sisters with thy sins, doing more wickedly than they: for they are justified above thee, therefore be thou also confounded, and bear thy shame, thou that hast justified thy sisters."
+        "text": "Therefore do thou also bear thy confusion, thou that hast surpassed thy sisters with thy sins, doing more wickedly than they: for they are justified above thee, therefore be thou also confounded, and bear thy shame, thou that hast justified thy sisters.",
+        "paragraph_start": true
       },
       "53": {
         "text": "And I will bring back and restore them by bringing back Sodom, with her daughters, and by bringing back Samaria, and her daughters: and I will bring those that return of thee in the midst of them.",
@@ -1250,7 +1317,8 @@
         "text": "For thus saith the Lord God: I will deal with thee, as thou hast despised the oath, in breaking the covenant:"
       },
       "60": {
-        "text": "And I will remember my covenant with thee in the days of thy youth: and I will establish with thee an everlasting covenant."
+        "text": "And I will remember my covenant with thee in the days of thy youth: and I will establish with thee an everlasting covenant.",
+        "paragraph_start": true
       },
       "61": {
         "text": "And thou shalt remember thy ways, and be ashamed: when thou shalt receive thy sisters, thy elder and thy younger: and I will give them to thee for daughters, but not by thy covenant."
@@ -1264,7 +1332,8 @@
     },
     "17": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, put forth a riddle, and speak a parable to the house of Israel,"
@@ -1309,7 +1378,8 @@
         "text": "Behold, it is planted: shall it prosper then? shall it not be dried up when the burning wind shall touch it, and shall it not wither in the furrows where it grew?"
       },
       "11": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "12": {
         "text": "Say to the provoking house: Know you not what these things mean? Tell them: Behold the king of Babylon cometh to Jerusalem: and he shall take away the king and the princes thereof, and carry them with him to Babylon.",
@@ -1346,6 +1416,7 @@
       },
       "22": {
         "text": "Thus saith the Lord God: I myself will take of the marrow of the high cedar, and will set it: I will crop off a tender twig from the top of the branches thereof, and I will plant it on a mountain high and eminent.",
+        "paragraph_start": true,
         "footnotes": [
           "Of the marrow of the high cedar, etc.... Of the royal stock of David.—Ibid. A tender twig.... Viz., Jesus Christ, whom God hath planted in mount Sion, that is, the high mountain of his church, to which all nations flow."
         ]
@@ -1359,7 +1430,8 @@
     },
     "18": {
       "1": {
-        "text": "And the word of the Lord came to me, saying: What is the meaning?"
+        "text": "And the word of the Lord came to me, saying: What is the meaning?",
+        "paragraph_start": true
       },
       "2": {
         "text": "That you use among you this parable as a proverb in the land of Israel, saying: The fathers have eaten sour grapes, and the teeth of the children are set on edge."
@@ -1371,7 +1443,8 @@
         "text": "Behold all souls are mine: as the soul of the father, so also the soul of the son is mine: the soul that sinneth, the same shall die."
       },
       "5": {
-        "text": "And if a man be just, and do judgment and justice,"
+        "text": "And if a man be just, and do judgment and justice,",
+        "paragraph_start": true
       },
       "6": {
         "text": "And hath not eaten upon the mountains, nor lifted up his eyes to the idols of the house of Israel: and hath not defiled his neighbour’s wife, nor come near to a menstruous woman:",
@@ -1392,7 +1465,8 @@
         ]
       },
       "10": {
-        "text": "And if he beget a son that is a robber, a shedder of blood, and that hath done some one of these things:"
+        "text": "And if he beget a son that is a robber, a shedder of blood, and that hath done some one of these things:",
+        "paragraph_start": true
       },
       "11": {
         "text": "Though he doth not all these things, but that eateth upon the mountains, and that defileth his neighbour’s wife:"
@@ -1404,7 +1478,8 @@
         "text": "That giveth upon usury, and that taketh an increase: shall such a one live? he shall not live. Seeing he hath done all these detestable things, he shall surely die, his blood shall be upon him."
       },
       "14": {
-        "text": "But if he beget a son, who, seeing all his father’s sins, which he hath done, is afraid, and shall not do the like to them:"
+        "text": "But if he beget a son, who, seeing all his father’s sins, which he hath done, is afraid, and shall not do the like to them:",
+        "paragraph_start": true
       },
       "15": {
         "text": "That hath not eaten upon the mountains, nor lifted up his eyes to the idols of the house of Israel, and hath not defiled his neighbour’s wife:"
@@ -1419,13 +1494,15 @@
         "text": "As for his father, because he oppressed and offered violence to his brother, and wrought evil in the midst of his people, behold he is dead in his own iniquity."
       },
       "19": {
-        "text": "And you say: Why hath not the son borne the iniquity of his father? Verily, because the son hath wrought judgment and justice, hath kept all my commandments, and done them, living, he shall live."
+        "text": "And you say: Why hath not the son borne the iniquity of his father? Verily, because the son hath wrought judgment and justice, hath kept all my commandments, and done them, living, he shall live.",
+        "paragraph_start": true
       },
       "20": {
         "text": "The soul that sinneth, the same shall die: the son shall not bear the iniquity of the father, and the father shall not bear the iniquity of the son: the justice of the just shall be upon him, and the wickedness of the wicked shall be upon him."
       },
       "21": {
-        "text": "But if the wicked do penance for all his sins which he hath committed, and keep all my commandments, and do judgment, and justice, living he shall live, and shall not die."
+        "text": "But if the wicked do penance for all his sins which he hath committed, and keep all my commandments, and do judgment, and justice, living he shall live, and shall not die.",
+        "paragraph_start": true
       },
       "22": {
         "text": "I will not remember all his iniquities that he hath done: in his justice which he hath wrought, he shall live."
@@ -1434,10 +1511,12 @@
         "text": "Is it my will that a sinner should die, saith the Lord God, and not that he should be converted from his ways, and live?"
       },
       "24": {
-        "text": "But if the just man turn himself away from his justice, and do iniquity according to all the abominations which the wicked man useth to work, shall he live? all his justices which he hath done, shall not be remembered: in the prevarication, by which he hath prevaricated, and in his sin, which he hath committed, in them he shall die."
+        "text": "But if the just man turn himself away from his justice, and do iniquity according to all the abominations which the wicked man useth to work, shall he live? all his justices which he hath done, shall not be remembered: in the prevarication, by which he hath prevaricated, and in his sin, which he hath committed, in them he shall die.",
+        "paragraph_start": true
       },
       "25": {
-        "text": "And you have said: The way of the Lord is not right. Hear ye, therefore, O house of Israel: Is it my way that is not right, and are not rather your ways perverse?"
+        "text": "And you have said: The way of the Lord is not right. Hear ye, therefore, O house of Israel: Is it my way that is not right, and are not rather your ways perverse?",
+        "paragraph_start": true
       },
       "26": {
         "text": "For when the just turneth himself away from his justice, and committeth iniquity, he shall die therein: in the injustice that he hath wrought he shall die."
@@ -1452,10 +1531,12 @@
         "text": "And the children of Israel say: The way of the Lord is not right. Are not my ways right, O house of Israel, and are not rather your ways perverse?"
       },
       "30": {
-        "text": "Therefore will I judge every man according to his ways, O house of Israel, saith the Lord God. Be converted, and do penance for all your iniquities: and iniquity shall not be your ruin."
+        "text": "Therefore will I judge every man according to his ways, O house of Israel, saith the Lord God. Be converted, and do penance for all your iniquities: and iniquity shall not be your ruin.",
+        "paragraph_start": true
       },
       "31": {
-        "text": "Cast away from you all your transgressions, by which you have transgressed, and make to yourselves a new heart, and a new spirit: and why will you die, O house of Israel?"
+        "text": "Cast away from you all your transgressions, by which you have transgressed, and make to yourselves a new heart, and a new spirit: and why will you die, O house of Israel?",
+        "paragraph_start": true
       },
       "32": {
         "text": "For I desire not the death of him that dieth, saith the Lord God, return ye and live."
@@ -1463,7 +1544,8 @@
     },
     "19": {
       "1": {
-        "text": "Moreover take thou up a lamentation for the princes of Israel,"
+        "text": "Moreover take thou up a lamentation for the princes of Israel,",
+        "paragraph_start": true
       },
       "2": {
         "text": "And say: Why did thy mother the lioness lie down among the lions, and bring up her whelps in the midst of young lions?",
@@ -1499,7 +1581,8 @@
         "text": "And they put him into a cage, they brought him in chains to the king of Babylon: and they cast him into prison, that his voice should no more be heard upon the mountains of Israel."
       },
       "10": {
-        "text": "Thy mother is like a vine in thy blood planted by the water: her fruit and her branches have grown out of many waters."
+        "text": "Thy mother is like a vine in thy blood planted by the water: her fruit and her branches have grown out of many waters.",
+        "paragraph_start": true
       },
       "11": {
         "text": "And she hath strong rods to make sceptres for them that bear rule, and her stature was exalted among the branches: and she saw her height in the multitude of her branches."
@@ -1516,7 +1599,8 @@
     },
     "20": {
       "1": {
-        "text": "And it came to pass in the seventh year, in the fifth month, the tenth day of the month: there came men of the ancients of Israel to inquire of the Lord, and they sat before me."
+        "text": "And it came to pass in the seventh year, in the fifth month, the tenth day of the month: there came men of the ancients of Israel to inquire of the Lord, and they sat before me.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the word of the Lord came to me, saying:"
@@ -1531,7 +1615,8 @@
         ]
       },
       "5": {
-        "text": "And say to them: Thus saith the Lord God: In the day when I chose Israel, and lifted up my hand for the race of the house of Jacob: and appeared to them in the land of Egypt, and lifted up my hand for them, saying: I am the Lord your God:"
+        "text": "And say to them: Thus saith the Lord God: In the day when I chose Israel, and lifted up my hand for the race of the house of Jacob: and appeared to them in the land of Egypt, and lifted up my hand for them, saying: I am the Lord your God:",
+        "paragraph_start": true
       },
       "6": {
         "text": "In that day I lifted up my hand for them, to bring them out of the land of Egypt, into a land which I had provided for them, flowing with milk and honey, which excelleth amongst all lands."
@@ -1549,7 +1634,8 @@
         "text": "But I did otherwise for my name’s sake, that it might not be violated before the nations, in the midst of whom they were, and among whom I made myself known to them, to bring them out of the land of Egypt."
       },
       "10": {
-        "text": "Therefore I brought them out from the land of Egypt, and brought them into the desert."
+        "text": "Therefore I brought them out from the land of Egypt, and brought them into the desert.",
+        "paragraph_start": true
       },
       "11": {
         "text": "And I gave them my statutes, and I shewed them my judgments, which if a man do, he shall live in them."
@@ -1570,7 +1656,8 @@
         "text": "Because they cast off my judgments, and walked not in my statutes, and violated my sabbaths: for their heart went after idols."
       },
       "17": {
-        "text": "Yet my eye spared them, so that I destroyed them not: neither did I consume them in the desert."
+        "text": "Yet my eye spared them, so that I destroyed them not: neither did I consume them in the desert.",
+        "paragraph_start": true
       },
       "18": {
         "text": "And I said to their children in the wilderness: Walk not in the statutes of your fathers, and observe not their judgments, nor be ye defiled with their idols:"
@@ -1606,7 +1693,8 @@
         ]
       },
       "27": {
-        "text": "Wherefore speak to the house of Israel, O son of man, and say to them: Thus saith the Lord God: Moreover in this also your fathers blasphemed me, when they had despised and contemned me;"
+        "text": "Wherefore speak to the house of Israel, O son of man, and say to them: Thus saith the Lord God: Moreover in this also your fathers blasphemed me, when they had despised and contemned me;",
+        "paragraph_start": true
       },
       "28": {
         "text": "And I had brought them into the land, for which I lifted up my hand to give it them: they saw every high hill, and every shady tree, and there they sacrificed their victims: and there they presented the provocation of their offerings, and there they set their sweet odours, and poured forth their libations."
@@ -1624,7 +1712,8 @@
         "text": "Neither shall the thought of your mind come to pass, by which you say: We will be as the Gentiles, and as the families of the earth, to worship stocks and stones."
       },
       "33": {
-        "text": "As I live, saith the Lord God, I will reign over you with a strong hand, and with a stretched out arm, and with fury poured out."
+        "text": "As I live, saith the Lord God, I will reign over you with a strong hand, and with a stretched out arm, and with fury poured out.",
+        "paragraph_start": true
       },
       "34": {
         "text": "And I will bring you out from the people, and I will gather you out of the countries, in which you are scattered, I will reign over you with a strong hand, and with a stretched out arm, and with fury poured out."
@@ -1669,7 +1758,8 @@
         "text": "And you shall know that I am the Lord, when I shall have done well by you for my own name’s sake, and not according to your evil ways, nor according to your wicked deeds, O house of Israel, saith the Lord God."
       },
       "45": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "46": {
         "text": "Son of man, set thy face against the way of the south, and drop towards the south, and prophesy against the forest of the south field.",
@@ -1689,7 +1779,8 @@
     },
     "21": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, set thy face toward Jerusalem, and let thy speech flow towards the holy places, and prophesy against the land of Israel:"
@@ -1710,7 +1801,8 @@
         "text": "And when they shall say to thee: Why mournest thou? thou shalt say: For that which I hear: because it cometh, and every heart shall melt, and all hands shall be made feeble, and every spirit shall faint, and water shall run down every knee: behold it cometh, and it shall be done, saith the Lord God."
       },
       "8": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "9": {
         "text": "Son of man, prophesy, and say: Thus saith the Lord God: Say: The sword, the sword is sharpened, and furbished."
@@ -1743,7 +1835,8 @@
         "text": "And I will clap my hands together, and will satisfy my indignation: I the Lord have spoken."
       },
       "18": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "19": {
         "text": "And thou son of man, set thee two ways, for the sword of the king of Babylon to come: both shall come forth out of one land: and with his hand he shall draw lots, he shall consult at the head of the way of the city."
@@ -1765,6 +1858,7 @@
       },
       "25": {
         "text": "But thou profane wicked prince of Israel, whose day is come that hath been appointed in the time of iniquity:",
+        "paragraph_start": true,
         "footnotes": [
           "Thou profane, etc.... He speaks to king Sedecias, who had broken his oath, and was otherwise a wicked prince."
         ]
@@ -1783,6 +1877,7 @@
       },
       "28": {
         "text": "And thou son of man, prophesy, and say: Thus saith the Lord God concerning the children of Ammon, and concerning their reproach, and thou shalt say: sword, O sword, come out of the scabbard to kill, be furbished to destroy, and to glitter,",
+        "paragraph_start": true,
         "footnotes": [
           "Concerning their reproach.... By which they had reproached and insulted over the Jews, at the time of the destruction of Jerusalem."
         ]
@@ -1805,7 +1900,8 @@
     },
     "22": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "And thou son of man, dost thou not judge, dost thou not judge the city of blood?"
@@ -1841,7 +1937,8 @@
         "text": "They have taken gifts in thee to shed blood: thou hast taken usury and increase, and hast covetously oppressed thy neighbours: and then hast forgotten me, saith the Lord God."
       },
       "13": {
-        "text": "Behold, I have clapped my hands at thy covetousness, which thou hast exercised and at the blood that hath been shed: In the midst of thee."
+        "text": "Behold, I have clapped my hands at thy covetousness, which thou hast exercised and at the blood that hath been shed: In the midst of thee.",
+        "paragraph_start": true
       },
       "14": {
         "text": "Shall thy heart endure, or shall thy hands prevail ill the days which I will bring upon thee: I the Lord have spoken, and will do it."
@@ -1853,7 +1950,8 @@
         "text": "And I will possess thee in the sight of the Gentiles, and thou shalt know that I am the Lord."
       },
       "17": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "18": {
         "text": "Son of man, the house of Israel is become dress to me: all these are brass, and tin, and iron, and lead, in the midst of the furnace: they are become the dress of silver."
@@ -1871,7 +1969,8 @@
         "text": "As silver is melted in the midst of the furnace, so shall you be in the midst thereof: and you shall know that I am the Lord, when I have poured out my indignation upon you."
       },
       "23": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "24": {
         "text": "Son of man, say to her: Thou art a land that is unclean, and not rained upon in the day of wrath."
@@ -1900,7 +1999,8 @@
     },
     "23": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, there were two women, daughters of one mother."
@@ -1939,7 +2039,8 @@
         "text": "They discovered her disgrace, took away her sons and daughters, and slew her with the sword: and they became infamous women, and they executed judgments in her."
       },
       "11": {
-        "text": "And when her sister Ooliba saw this, she was mad with lust more than she: and she carried her fornication beyond the fornication of her sister."
+        "text": "And when her sister Ooliba saw this, she was mad with lust more than she: and she carried her fornication beyond the fornication of her sister.",
+        "paragraph_start": true
       },
       "12": {
         "text": "Impudently prostituting herself to the children of the Assyrians, the princes, and rulers that came to her, clothed with divers colours, to the horsemen that rode upon horses, and to young men all of great beauty."
@@ -1972,7 +2073,8 @@
         "text": "And thou hast renewed the wickedness of thy youth, when thy breasts were pressed in Egypt, and the papa of thy virginity broken."
       },
       "22": {
-        "text": "Therefore, Ooliba, thus saith the Lord God: Behold I will raise up against thee all thy lovers with whom thy soul hath been glutted: and I will gather them together against thee round about."
+        "text": "Therefore, Ooliba, thus saith the Lord God: Behold I will raise up against thee all thy lovers with whom thy soul hath been glutted: and I will gather them together against thee round about.",
+        "paragraph_start": true
       },
       "23": {
         "text": "The children of Babylon, and all the Chaldeans, the nobles, and the kings, and princes, all the sons of the Assyrians, beautiful young men, all the captains, and rulers, the princes of princes, and the renowned horsemen."
@@ -2002,7 +2104,8 @@
         "text": "Thou hast walked in the way of thy sister, and I will give her cup into thy hand."
       },
       "32": {
-        "text": "Thus saith the Lord God: Thou shalt drink thy sister’s cup, deep, and wide: thou shalt be had in derision and scorn, which containeth very much."
+        "text": "Thus saith the Lord God: Thou shalt drink thy sister’s cup, deep, and wide: thou shalt be had in derision and scorn, which containeth very much.",
+        "paragraph_start": true
       },
       "33": {
         "text": "Thou shalt be filled with drunkenness, and sorrow: with the cup of grief, and sadness, with the cup of thy sister Samaria."
@@ -2014,7 +2117,8 @@
         "text": "Therefore thus saith the Lord God: Because thou hast forgotten me, and hast cast me off behind thy back, bear thou also thy wickedness, and thy fornications."
       },
       "36": {
-        "text": "And the Lord spoke to me, saying: Son of man, dost thou judge Oolla, and Ooliba, and dost thou declare to them their wicked deeds?"
+        "text": "And the Lord spoke to me, saying: Son of man, dost thou judge Oolla, and Ooliba, and dost thou declare to them their wicked deeds?",
+        "paragraph_start": true
       },
       "37": {
         "text": "Because they have committed adultery, and blood is in their hands, and they have committed fornication with their idols: moreover also their children, whom they bore to me, they have offered to them to be devoured."
@@ -2041,7 +2145,8 @@
         "text": "And they went in to her, as to a harlot: so went they in unto Oolla, and Ooliba, wicked women."
       },
       "45": {
-        "text": "They therefore are just men: these shall judge them as adulteresses are judged, and as shedders of blood are judged: because they are adulteresses, and blood is in their hands."
+        "text": "They therefore are just men: these shall judge them as adulteresses are judged, and as shedders of blood are judged: because they are adulteresses, and blood is in their hands.",
+        "paragraph_start": true
       },
       "46": {
         "text": "For thus saith the Lord God: Bring a multitude upon them, and deliver them over to tumult and rapine:"
@@ -2058,7 +2163,8 @@
     },
     "24": {
       "1": {
-        "text": "And the word of the Lord came to me in the ninth year, in the tenth month, the tenth day of the month, saying:"
+        "text": "And the word of the Lord came to me in the ninth year, in the tenth month, the tenth day of the month, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, write thee the name of this day, on which the king of Babylon hath set himself against Jerusalem today."
@@ -2073,7 +2179,8 @@
         "text": "Take the fattest of the flock, and lay together piles of bones under it: the seething thereof is boiling hot, and the bones thereof are thoroughly sodden in the midst of it."
       },
       "6": {
-        "text": "Therefore thus saith the Lord God: Woe to the bloody city, to the pot whose rust is in it, and its rust is not gone out of it: cast it out piece by piece, there hath no lot fallen upon it."
+        "text": "Therefore thus saith the Lord God: Woe to the bloody city, to the pot whose rust is in it, and its rust is not gone out of it: cast it out piece by piece, there hath no lot fallen upon it.",
+        "paragraph_start": true
       },
       "7": {
         "text": "For her blood is in the midst of her, she hath shed it upon the smooth rock: she hath not shed it upon the ground, that it might be covered with dust."
@@ -2100,7 +2207,8 @@
         "text": "I the Lord have spoken: it shall come to pass, and I will do it: I will not pass by, nor spare, nor be pacified: I will judge thee according to thy ways, and according to thy doings, saith the Lord."
       },
       "15": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "16": {
         "text": "Son of man, behold I take from thee the desire of thy eyes with a stroke: and thou shalt not lament, nor weep: neither shall thy tears run down."
@@ -2112,7 +2220,8 @@
         "text": "So I spoke to the people in the morning, and my wife died in the evening: and I did in the morning as he had commanded me."
       },
       "19": {
-        "text": "And the people said to me: Why dost thou not tell us what these things mean that thou doest?"
+        "text": "And the people said to me: Why dost thou not tell us what these things mean that thou doest?",
+        "paragraph_start": true
       },
       "20": {
         "text": "And I said to them: The word of the Lord came to me, saying:"
@@ -2141,7 +2250,8 @@
     },
     "25": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, set thy face against the children of Ammon, and thou shalt prophesy of them."
@@ -2165,7 +2275,8 @@
         "text": "Therefore behold I: will stretch forth my hand upon thee, and will deliver thee to be the spoil of nations, and will cut thee off from among the people, and destroy thee out of the lands, and break thee in pieces: and thou shalt know that I am the Lord."
       },
       "8": {
-        "text": "Thus saith the Lord God: Because Moab and Seir have said: Behold the house of Juda is like all other nations:"
+        "text": "Thus saith the Lord God: Because Moab and Seir have said: Behold the house of Juda is like all other nations:",
+        "paragraph_start": true
       },
       "9": {
         "text": "Therefore behold I will open the shoulder of Moab from the cities, from his cities, I say, and his borders, the noble cities of the land of Bethiesimoth, and Beelmeon, and Cariathaim,"
@@ -2177,7 +2288,8 @@
         "text": "And I will execute judgments in Moab: and they shall know that I am the Lord."
       },
       "12": {
-        "text": "Thus saith the Lord God: Because Edom hath taken vengeance to revenge herself of the children of Juda, and hath greatly offended, and hath sought revenge of them:"
+        "text": "Thus saith the Lord God: Because Edom hath taken vengeance to revenge herself of the children of Juda, and hath greatly offended, and hath sought revenge of them:",
+        "paragraph_start": true
       },
       "13": {
         "text": "Therefore thus saith the Lord God: I will stretch forth my hand upon Edom, and will take away out of it man and beast, and will make it desolate from the south: and they that are in Dedan shall fall by the sword."
@@ -2186,7 +2298,8 @@
         "text": "And I will lay my vengeance upon Edom by the hand of my people Israel: and they shall do in Edom according to my wrath, and my fury: and they shall know my vengeance, saith the Lord God."
       },
       "15": {
-        "text": "Thus saith the Lord God: Because the Philistines have taken vengeance, and have revenged themselves with all their mind, destroying and satisfying old enmities:"
+        "text": "Thus saith the Lord God: Because the Philistines have taken vengeance, and have revenged themselves with all their mind, destroying and satisfying old enmities:",
+        "paragraph_start": true
       },
       "16": {
         "text": "Therefore thus saith the Lord God: Behold I will stretch forth my hand upon the Philistines, and will kill the killers, and will destroy the remnant of the sea coast."
@@ -2197,7 +2310,8 @@
     },
     "26": {
       "1": {
-        "text": "And it came to pass in the eleventh year, the first day of the month, that the word of the Lord came to me, saying:"
+        "text": "And it came to pass in the eleventh year, the first day of the month, that the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, because Tyre hath said of Jerusalem: Aha, the gates of the people are broken, she is turned to me: I shall be filled, now she is laid waste."
@@ -2215,7 +2329,8 @@
         "text": "Her daughters also that are in the field, shall be slain by the sword: and they shall know that I am the Lord."
       },
       "7": {
-        "text": "For thus saith the Lord God: Behold I will bring against Tyre Nabuchodonosor king of Babylon, the king of kings, from the north, with horses, and chariots, and horsemen, and companies, and much people."
+        "text": "For thus saith the Lord God: Behold I will bring against Tyre Nabuchodonosor king of Babylon, the king of kings, from the north, with horses, and chariots, and horsemen, and companies, and much people.",
+        "paragraph_start": true
       },
       "8": {
         "text": "Thy daughters that are in the field, he shall kill with the sword: and he shall compass thee with forts, and shall cast up a mount round about: and he shall lift up the buckler against thee."
@@ -2239,7 +2354,8 @@
         "text": "And I will make thee like a naked rock, then shalt be a drying place for nets, neither shalt thou be built any more: for I have spoken it, saith. the Lord God."
       },
       "15": {
-        "text": "Thus saith the Lord God to Tyre: Shall not the islands shake at the sound of thy fall, and the groans of thy slain when they shall be killed in the midst of thee?"
+        "text": "Thus saith the Lord God to Tyre: Shall not the islands shake at the sound of thy fall, and the groans of thy slain when they shall be killed in the midst of thee?",
+        "paragraph_start": true
       },
       "16": {
         "text": "Then all the princes of the sea shall come down from their thrones: and take off their robes, and cast away their broidered garments, and be clothed with astonishment: they shall sit on the ground, and with amazement shall wonder at thy sudden fall."
@@ -2262,7 +2378,8 @@
     },
     "27": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Thou therefore, O son of man, take up a lamentation for Tyre:"
@@ -2286,7 +2403,8 @@
         "text": "Fine broidered linen from Egypt was woven for thy sail, to be spread on thy mast: blue and purple from the islands of Elisa, were made thy covering."
       },
       "8": {
-        "text": "The inhabitants of Sidon, and the Arabians were thy rowers: thy wise men, O Tyre, were thy pilots."
+        "text": "The inhabitants of Sidon, and the Arabians were thy rowers: thy wise men, O Tyre, were thy pilots.",
+        "paragraph_start": true
       },
       "9": {
         "text": "The ancients of Gebal, and the wise men thereof furnished mariners for the service of thy various furniture: all the ships of the sea, and their mariners were thy factors."
@@ -2310,7 +2428,8 @@
         "text": "From the house of Thogorma they brought horses, and horsemen, and mules to thy market."
       },
       "15": {
-        "text": "The men of Dedan were thy merchants: many islands were the traffic of thy hand, they exchanged for thy price teeth of ivory and ebony."
+        "text": "The men of Dedan were thy merchants: many islands were the traffic of thy hand, they exchanged for thy price teeth of ivory and ebony.",
+        "paragraph_start": true
       },
       "16": {
         "text": "The Syrian was thy merchant: by reason of the multitude of thy works, they set forth precious stones, and purple, and broidered works, and fine linen, and silk, and chodchod in thy market.",
@@ -2346,7 +2465,8 @@
         "text": "The ships of the sea, were thy chief in thy merchandise: and thou wast replenished, and glorified exceedingly in the heart of the sea."
       },
       "26": {
-        "text": "Thy rowers have brought thee into great waters: the south wind hath broken thee in the heart of the sea."
+        "text": "Thy rowers have brought thee into great waters: the south wind hath broken thee in the heart of the sea.",
+        "paragraph_start": true
       },
       "27": {
         "text": "Thy riches, and thy treasures, and thy manifold furniture, thy mariners, and thy pilots, who kept thy goods, and were chief over thy people: thy men of war also, that were in thee, with all thy multitude that is in the midst of thee: shall fall in the heart of the sea in the day of thy ruin."
@@ -2381,7 +2501,8 @@
     },
     "28": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, say to the prince of Tyre: Thus saith the Lord God: Because thy heart is lifted up, and thou hast said: I am God, and I sit in the chair of God in the heart of the sea: whereas thou art a man, and not God: and hast set thy heart as if it were the heart of God."
@@ -2414,7 +2535,8 @@
         "text": "Thou shalt die the death of the uncircumcised by the hand of strangers: for I have spoken it, saith the Lord God."
       },
       "11": {
-        "text": "And the word of the Lord came to me, saying: Son of man, take up a lamentation upon the king of Tyre:"
+        "text": "And the word of the Lord came to me, saying: Son of man, take up a lamentation upon the king of Tyre:",
+        "paragraph_start": true
       },
       "12": {
         "text": "And say to him: Thus saith the Lord God: Thou wast the seal of resemblance, full of wisdom, and perfect in beauty.",
@@ -2447,7 +2569,8 @@
         "text": "All that shall see thee among the nations, shall be astonished at thee: thou art brought to nothing, and thou shalt never be any more."
       },
       "20": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "21": {
         "text": "Son of man, set thy face against Sidon: and thou shalt prophesy of it,"
@@ -2459,7 +2582,8 @@
         "text": "And I will send into her pestilence, and blood in her streets: and they shall fall being slain by the sword on all sides in the midst thereof: and they shall know that I am the Lord."
       },
       "24": {
-        "text": "And the house of Israel shall have no more a stumblingblock of bitterness, nor a thorn causing pain on every side round about them, of them that are against them: and they shall know that I am the Lord God."
+        "text": "And the house of Israel shall have no more a stumblingblock of bitterness, nor a thorn causing pain on every side round about them, of them that are against them: and they shall know that I am the Lord God.",
+        "paragraph_start": true
       },
       "25": {
         "text": "Thus saith the Lord God: When I shall have gathered together the house of Israel out of the people among whom they are scattered: I will be sanctified in them before the Gentiles: and they shall dwell in their own land, which I gave to my servant Jacob."
@@ -2470,7 +2594,8 @@
     },
     "29": {
       "1": {
-        "text": "In the tenth year, the tenth month, the eleventh day of the month, the word of the Lord came to me, saying:"
+        "text": "In the tenth year, the tenth month, the eleventh day of the month, the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, set thy face against Pharao king of Egypt: and thou shalt prophesy of him, and of all Egypt:"
@@ -2491,7 +2616,8 @@
         "text": "When they took hold of thee with the hand thou didst break, and rent all their shoulder: and when they leaned upon thee, thou brokest, and weakenest all their loins."
       },
       "8": {
-        "text": "Therefore thus saith the Lord God: Behold, I will bring the sword upon thee: and cut off man and beast out of thee."
+        "text": "Therefore thus saith the Lord God: Behold, I will bring the sword upon thee: and cut off man and beast out of thee.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And the land of Egypt shall become a desert, and a wilderness: and they shall know that I am the Lord: because thou hast said: The river is mine, and I made it."
@@ -2506,7 +2632,8 @@
         "text": "And I will make the land of Egypt desolate in the midst of the lands that are desolate, and the cities thereof in the midst of the cities that are destroyed, and they shall be desolate for forty years: and I will scatter the Egyptians among the nations, and will disperse them through the countries."
       },
       "13": {
-        "text": "For thus saith the Lord God: At the end of forty years I will gather the Egyptians from the people among whom they had been scattered."
+        "text": "For thus saith the Lord God: At the end of forty years I will gather the Egyptians from the people among whom they had been scattered.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And I will bring back the captivity of Egypt, and will place them in the land of Phatures, in the land of their nativity, and they shall be there a low kingdom:"
@@ -2518,7 +2645,8 @@
         "text": "And they shall be no more a confidence to the house of Israel, teaching iniquity, that they may flee, and follow them: and they shall know that I am the Lord God."
       },
       "17": {
-        "text": "And it came to pass in the seven and twentieth year, in the first month, in the first of the month: that the word of the Lord came to me, saying:"
+        "text": "And it came to pass in the seven and twentieth year, in the first month, in the first of the month: that the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "18": {
         "text": "Son of man, Nabuchodonosor king of Babylon hath made his army to undergo hard service against Tyre: every head was made bald, and every shoulder was peeled: and there hath been no reward given him, nor his army for Tyre, for the service that he rendered me against it."
@@ -2530,12 +2658,14 @@
         "text": "And for the service that he hath done me against it: I have given him the land of Egypt, because he hath laboured for me, saith the Lord God."
       },
       "21": {
-        "text": "In that day a horn shall bud forth to the house of Israel, and I will give thee an open mouth in the midst of them: and they shall know that I am the Lord."
+        "text": "In that day a horn shall bud forth to the house of Israel, and I will give thee an open mouth in the midst of them: and they shall know that I am the Lord.",
+        "paragraph_start": true
       }
     },
     "30": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man prophesy, and say: Thus saith the Lord God: Howl ye, Woe, woe to the day:"
@@ -2550,7 +2680,8 @@
         "text": "Ethiopia, and Libya, and Lydia, and all the rest of the crowd, and Chub, and the children of the land of the covenant, shall fall with them by the sword."
       },
       "6": {
-        "text": "Thus saith the Lord God: They also that uphold Egypt shall fall, and the pride of her empire shall be brought down: from the tower of Syene shall they fall in it by the sword, saith the Lord the God of hosts."
+        "text": "Thus saith the Lord God: They also that uphold Egypt shall fall, and the pride of her empire shall be brought down: from the tower of Syene shall they fall in it by the sword, saith the Lord the God of hosts.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And they shall be desolate in the midst of the lands that are desolate, and the cities thereof shall be in the midst of the cities that are wasted."
@@ -2571,7 +2702,8 @@
         "text": "And I will make the channels of the rivers dry, and will deliver the land into the hand of the wicked: and will lay waste the land and all that is therein by the hands of strangers, I the Lord have spoken it."
       },
       "13": {
-        "text": "Thus saith the Lord God: I will also destroy the idols, and I will make an end of the idols of Memphis: and there shall be no more a prince of the land of Egypt: and I will cause a terror in the land of Egypt."
+        "text": "Thus saith the Lord God: I will also destroy the idols, and I will make an end of the idols of Memphis: and there shall be no more a prince of the land of Egypt: and I will cause a terror in the land of Egypt.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And I will destroy the land of Phatures, and will make a fire in Taphnis, and will execute judgments in Alexandria.",
@@ -2595,7 +2727,8 @@
         "text": "And I will execute judgments in Egypt: and they shall know that I am the Lord."
       },
       "20": {
-        "text": "And it came to pass in the eleventh year, in the first month, in the seventh day of the month, that the word of the Lord came to me, saying:"
+        "text": "And it came to pass in the eleventh year, in the first month, in the seventh day of the month, that the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "21": {
         "text": "Son of man, I have broken the arm of Pharao king of Egypt: and behold it is not bound up, to be healed, to be tied up with clothes, and swathed with linen, that it might recover strength, and hold the sword."
@@ -2618,13 +2751,15 @@
     },
     "31": {
       "1": {
-        "text": "And it came to pass in the eleventh year, the third month, the first day of the month, that the word of the Lord came to me, saying:"
+        "text": "And it came to pass in the eleventh year, the third month, the first day of the month, that the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, speak to Pharao king of Egypt, and to his people: To whom art thou like in thy greatness?"
       },
       "3": {
-        "text": "Behold, the Assyrian was like a cedar in Libanus, with fair branches, and full of leaves, of a high stature, and his top was elevated among the thick boughs."
+        "text": "Behold, the Assyrian was like a cedar in Libanus, with fair branches, and full of leaves, of a high stature, and his top was elevated among the thick boughs.",
+        "paragraph_start": true
       },
       "4": {
         "text": "The waters nourished him, the deep set him up on high, the streams thereof ran round about his roots, and it sent forth its rivulets to all the trees of the country."
@@ -2645,7 +2780,8 @@
         "text": "For I made him beautiful and thick set with many branches: and all the trees of pleasure, that were in the paradise of God, envied him."
       },
       "10": {
-        "text": "Therefore thus saith the Lord God Because he was exalted in height, and shot up his top green and thick, and his heart was lifted up in his height:"
+        "text": "Therefore thus saith the Lord God Because he was exalted in height, and shot up his top green and thick, and his heart was lifted up in his height:",
+        "paragraph_start": true
       },
       "11": {
         "text": "I have delivered him into the hands of the mighty one of the nations, he shall deal with him: I have cast him out according to his wickedness.",
@@ -2672,12 +2808,14 @@
         "text": "For they also shall go down with him to hell to them that are slain by the sword: and the arm of every one shall sit down under his shadow in the midst of the nations."
       },
       "18": {
-        "text": "To whom art thou like, O thou that art famous and lofty among the trees of pleasure? Behold, thou art brought down with the trees of pleasure to the lowest parts of the earth: thou shalt sleep in the midst of the uncircumcised, with them that are slain by the sword: this is Pharao, and all his multitude, saith the Lord God."
+        "text": "To whom art thou like, O thou that art famous and lofty among the trees of pleasure? Behold, thou art brought down with the trees of pleasure to the lowest parts of the earth: thou shalt sleep in the midst of the uncircumcised, with them that are slain by the sword: this is Pharao, and all his multitude, saith the Lord God.",
+        "paragraph_start": true
       }
     },
     "32": {
       "1": {
-        "text": "And it came to pass in the twelfth year, in the twelfth month, in the first day of the month, that the word of the Lord came to me, saying:"
+        "text": "And it came to pass in the twelfth year, in the twelfth month, in the first day of the month, that the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, take up a lamentation for Pharao the king of Egypt, and say to him: Thou art like the lion of the nations, and the dragon that is in the sea: and thou didst push with the horn in thy rivers, and didst trouble the waters with thy feet, and didst trample upon their streams."
@@ -2707,7 +2845,8 @@
         "text": "And I will make many people to be amazed at thee, and their kings shell be horribly afraid for thee, when my sword shall begin to fly upon their faces: and they shall be astonished on a sudden, every one for his own life, in the day of their ruin."
       },
       "11": {
-        "text": "For thus saith the Lord God: The sword of the king of Babylon shall come upon thee,"
+        "text": "For thus saith the Lord God: The sword of the king of Babylon shall come upon thee,",
+        "paragraph_start": true
       },
       "12": {
         "text": "By the swords of the mighty I will overthrow thy multitude: all these nations are invincible: and they shall waste the pride of Egypt, and the multitude thereof shall be destroyed."
@@ -2725,7 +2864,8 @@
         "text": "This is the lamentation, and they shall lament therewith: the daughters of the nations shall lament therewith: for Egypt, and for the multitude thereof they shall lament therewith, saith the Lord God."
       },
       "17": {
-        "text": "And it came to pass in the twelfth year, in the fifteenth day of the month that the word of the Lord came to me, saying:"
+        "text": "And it came to pass in the twelfth year, in the fifteenth day of the month that the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "18": {
         "text": "Son of man, sing a mournful song for the multitude of Egypt: and cast her down, both her, and the daughters of the mighty nations to the lowest part of the earth, with them that go down into the pit."
@@ -2746,7 +2886,8 @@
         "text": "Whose graves are set in the lowest parts of the pit: and his multitude lay round about his grave: all of them slain, and fallen by the sword, they that heretofore spread terror in the land of the living."
       },
       "24": {
-        "text": "There is Elam and all his multitude round about his grave, all of them slain, and fallen by the sword; that went down uncircumcised to the lowest parts of the earth: that caused their terror in the land of the living, and they have borne their shame with them that go down into the pit."
+        "text": "There is Elam and all his multitude round about his grave, all of them slain, and fallen by the sword; that went down uncircumcised to the lowest parts of the earth: that caused their terror in the land of the living, and they have borne their shame with them that go down into the pit.",
+        "paragraph_start": true
       },
       "25": {
         "text": "In the midst of the slain they have set him a bed among all his people: their graves are round about him: all these are uncircumcised, and slain by the sword: for they spread their terror in the land of the living, and have borne their shame with them that descend into the pit: they are laid in the midst of the slain."
@@ -2775,7 +2916,8 @@
     },
     "33": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, speak to the children of thy people, and say to them: When I bring the sword upon a land, if the people of the land take a man, one of their meanest, and make him a watchman over them:"
@@ -2793,7 +2935,8 @@
         "text": "And if the watchman see the sword coming, and sound not the trumpet: and the people look not to themselves, and the sword come, and cut off a soul from among them: he indeed is taken away in his iniquity, but I will require his blood at the hand of the watchman."
       },
       "7": {
-        "text": "So thou, O son of man, I have made thee a watchman to the house of Israel: therefore thou shalt hear the word from my mouth, and shalt tell it them from me."
+        "text": "So thou, O son of man, I have made thee a watchman to the house of Israel: therefore thou shalt hear the word from my mouth, and shalt tell it them from me.",
+        "paragraph_start": true
       },
       "8": {
         "text": "When I say to the wicked: O wicked man, thou shalt surely die: if thou dost not speak to warn the wicked man from his way: that wicked man shall die in his iniquity, but I will require his blood at thy hand."
@@ -2802,7 +2945,8 @@
         "text": "But if thou tell the wicked man, that he may be converted from his ways, and he be not converted from his way: he shall die in his iniquity: but thou hast delivered thy soul."
       },
       "10": {
-        "text": "Thou therefore, O son of man, say to the house of Israel: Thus you have spoken, saying: Our iniquities, and our sins are upon us, and we pine away in them: how then can we live?"
+        "text": "Thou therefore, O son of man, say to the house of Israel: Thus you have spoken, saying: Our iniquities, and our sins are upon us, and we pine away in them: how then can we live?",
+        "paragraph_start": true
       },
       "11": {
         "text": "Say to them: As I live, saith the Lord God, I desire not the death of the wicked, but that the wicked turn from his way, and live. Turn ye, turn ye from your evil ways: and why will you die, O house of Israel?"
@@ -2823,7 +2967,8 @@
         "text": "None of his sins, which he hath committed, shall be imputed to him: he hath done judgment and justice, he shall surely live."
       },
       "17": {
-        "text": "And the children of thy people have said: The way of the Lord is not equitable: whereas their own way is unjust."
+        "text": "And the children of thy people have said: The way of the Lord is not equitable: whereas their own way is unjust.",
+        "paragraph_start": true
       },
       "18": {
         "text": "For when the just shall depart from his justice, and commit iniquities, he shall die in them."
@@ -2832,10 +2977,12 @@
         "text": "And when the wicked shall depart from his wickedness, and shall do judgments, and justice: be shall live in them."
       },
       "20": {
-        "text": "And you say: The way of the Lord is not right, I will judge every one of you according to his ways, O house of Israel."
+        "text": "And you say: The way of the Lord is not right, I will judge every one of you according to his ways, O house of Israel.",
+        "paragraph_start": true
       },
       "21": {
-        "text": "And it came to pass in the twelfth year of our captivity, in the tenth month, in the fifth day of the month, that there came to me one that was fled from Jerusalem, saying: The city is laid waste."
+        "text": "And it came to pass in the twelfth year of our captivity, in the tenth month, in the fifth day of the month, that there came to me one that was fled from Jerusalem, saying: The city is laid waste.",
+        "paragraph_start": true
       },
       "22": {
         "text": "And the hand of the Lord had been upon me in the evening, before he that was fled came: and he opened my mouth till he came to me in the morning, and my mouth being opened, I was silent no more."
@@ -2862,7 +3009,8 @@
         "text": "And they shall know that I am the Lord, when I shall have made their land waste and desolate, for all their abominations which they have committed."
       },
       "30": {
-        "text": "And thou son of man: the children of thy people, that talk of thee by the walls, and in the doors of the houses, and speak one to another each men to his neighbour, saying: Come, and let us hear what is the word that cometh forth from the Lord."
+        "text": "And thou son of man: the children of thy people, that talk of thee by the walls, and in the doors of the houses, and speak one to another each men to his neighbour, saying: Come, and let us hear what is the word that cometh forth from the Lord.",
+        "paragraph_start": true
       },
       "31": {
         "text": "And they come to thee, as if a people were coming in, and my people sit before thee: and hear thy words, and do them not: for they turn them into a song of their mouth, and their heart goeth after their covetousness."
@@ -2876,7 +3024,8 @@
     },
     "34": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, prophesy concerning the shepherds of Israel: prophesy, and say to the shepherds: Thus saith the Lord God: Woe to the shepherds of Israel, that fed themselves: should not the hocks be fed by the shepherds?",
@@ -2897,7 +3046,8 @@
         "text": "My sheep have wandered in every mountain, and in every high hill: and my flocks mere scattered upon the face of the earth, and there was none that sought them, there was none, I say, that sought them."
       },
       "7": {
-        "text": "Therefore, ye shepherds, hear the word of the Lord:"
+        "text": "Therefore, ye shepherds, hear the word of the Lord:",
+        "paragraph_start": true
       },
       "8": {
         "text": "As I live, saith the Lord God, forasmuch as my flocks have been made a spoil, and my sheep are become a prey to all the beasts of the field, because there was no shepherd: for my shepherds did not seek after my flock, but the shepherds fed themselves, and fed not my flocks:"
@@ -2909,7 +3059,8 @@
         "text": "Thus saith the Lord God: Behold I myself come upon the shepherds, I will require my hock at their hand, and I will cause them to cease from feeding the flock any more, neither shall the shepherds feed themselves any more: and I will deliver my flock from their mouth, and it shall no more be meat for them."
       },
       "11": {
-        "text": "For thus saith the Lord God: Behold I myself will seek my sheep, and will visit them."
+        "text": "For thus saith the Lord God: Behold I myself will seek my sheep, and will visit them.",
+        "paragraph_start": true
       },
       "12": {
         "text": "As the shepherd visiteth his hock in the day when he shall be in the midst of his sheep that were scattered, so will I visit my sheep, and will deliver them out of all the places where they have been scattered in the cloudy and dark day."
@@ -2927,7 +3078,8 @@
         "text": "I will seek that which was lost: and that which was driven away, I will bring again: and I will bind up that which was broken, and I will strengthen that which was weak, and that which was fat and strong I will preserve: and I will feed them in judgment."
       },
       "17": {
-        "text": "And as for you, O my flocks, thus saith the Lord God: Behold I judge between cattle and cattle, of rams and of he goats."
+        "text": "And as for you, O my flocks, thus saith the Lord God: Behold I judge between cattle and cattle, of rams and of he goats.",
+        "paragraph_start": true
       },
       "18": {
         "text": "Was it not enough for you to feed upon good pastures? but you must also tread down with your feet the residue of your pastures: and when you drank the dearest water, you troubled the rest with your feet."
@@ -2936,7 +3088,8 @@
         "text": "And my sheep were fed with that which you had trodden with your feet: and they drank what your feet had troubled."
       },
       "20": {
-        "text": "Therefore thus saith the Lord God to you: Behold, I myself will judge between the fat cattle and the lean."
+        "text": "Therefore thus saith the Lord God to you: Behold, I myself will judge between the fat cattle and the lean.",
+        "paragraph_start": true
       },
       "21": {
         "text": "Because you thrusted with sides and shoulders, and struck all the weak cattle with your horns, till they were scattered abroad:"
@@ -2994,7 +3147,8 @@
     },
     "35": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, set thy face against mount Seir, and prophesy concerning it, and say to it:"
@@ -3021,7 +3175,8 @@
         "text": "I will make thee everlasting desolations, and thy cities shall not be inhabited: and thou shalt know that I am the Lord God."
       },
       "10": {
-        "text": "Because thou hast said: The two nations, and the two lands shall be mine, and I will possess them by inheritance: whereas the Lord was there."
+        "text": "Because thou hast said: The two nations, and the two lands shall be mine, and I will possess them by inheritance: whereas the Lord was there.",
+        "paragraph_start": true
       },
       "11": {
         "text": "Therefore as I live, saith the Lord God, I will do according to thy wrath, and according to thy envy, which thou hast exercised in hatred to them: and I will be made known by them, when I shall have judged thee."
@@ -3041,7 +3196,8 @@
     },
     "36": {
       "1": {
-        "text": "And thou son of man, prophesy to the mountains of Israel, and say: Ye mountains of Israel, hear the word of the Lord:"
+        "text": "And thou son of man, prophesy to the mountains of Israel, and say: Ye mountains of Israel, hear the word of the Lord:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Thus saith the Lord God: Because the enemy hath said of you: Aha, the everlasting heights are given to us for an inheritance."
@@ -3062,7 +3218,8 @@
         "text": "Therefore thus saith the Lord God: I have lifted up my hand, that the Gentiles who are round about you, shall themselves bear their shame."
       },
       "8": {
-        "text": "But as for you, O mountains of Israel, shoot ye forth your branches, and yield your fruit to my people of Israel: for they are at hand to come."
+        "text": "But as for you, O mountains of Israel, shoot ye forth your branches, and yield your fruit to my people of Israel: for they are at hand to come.",
+        "paragraph_start": true
       },
       "9": {
         "text": "For lo I am for you, and I will turn to you, and you shall be ploughed and sown."
@@ -3089,7 +3246,8 @@
         ]
       },
       "16": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "17": {
         "text": "Son of man, when the house of Israel dwelt in their own land, they defiled it with their ways, and with their doings: their way was before me like the uncleanness of a menstruous woman."
@@ -3104,7 +3262,8 @@
         "text": "And when they entered among the nations whither they went, they profaned my holy name, when it was said of them: This is the people of the Lord, and they are come forth out of his land."
       },
       "21": {
-        "text": "And I have regarded my own holy name, which the house of Israel hath profaned among the nations to which they went in."
+        "text": "And I have regarded my own holy name, which the house of Israel hath profaned among the nations to which they went in.",
+        "paragraph_start": true
       },
       "22": {
         "text": "Therefore thou shalt say to the house of Israel: Thus saith the Lord God: It is not for your sake that I will do this, O house of Israel, but for my holy name’s sake, which you have profaned among the nations whither you went."
@@ -3116,7 +3275,8 @@
         "text": "For I will take you from among the Gentiles, and will gather you together out of all the countries, and will bring you into your own land."
       },
       "25": {
-        "text": "And I will pour upon you clean water, and you shall be cleansed from all your filthiness, and I will cleanse you from all your idols."
+        "text": "And I will pour upon you clean water, and you shall be cleansed from all your filthiness, and I will cleanse you from all your idols.",
+        "paragraph_start": true
       },
       "26": {
         "text": "And I will give you a new heart, and put a new spirit within you: and I will take away the stony heart out of your flesh, and will give you a heart of flesh."
@@ -3140,7 +3300,8 @@
         "text": "It is not for your sakes that I will do this, saith the Lord God, be it known to you: be confounded, and ashamed at your own ways, O house of Israel."
       },
       "33": {
-        "text": "Thus saith the Lord God: In the day that I shall cleanse you from all your iniquities, and shall cause the cities to be inhabited, and shall repair the ruinous places,"
+        "text": "Thus saith the Lord God: In the day that I shall cleanse you from all your iniquities, and shall cause the cities to be inhabited, and shall repair the ruinous places,",
+        "paragraph_start": true
       },
       "34": {
         "text": "And the desolate land shall be tilled, which before was waste in the sight of all that passed by,"
@@ -3160,7 +3321,8 @@
     },
     "37": {
       "1": {
-        "text": "The hand of the Lord was upon me, and brought me forth in the spirit of the Lord: and set me down in the midst of a plain that was full of bones."
+        "text": "The hand of the Lord was upon me, and brought me forth in the spirit of the Lord: and set me down in the midst of a plain that was full of bones.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And he led me about through them on every side: now they were very many upon the face of the plain, and they were exceeding dry."
@@ -3193,7 +3355,8 @@
         "text": "And I prophesied as he had commanded me: and the spirit came into them, and they lived: and they stood up upon their feet, an exceeding great army."
       },
       "11": {
-        "text": "And he said to me: Son of man: All these bones are the house of Israel: they say: Our bones are dried up, and our hope is lost, and we are cut off."
+        "text": "And he said to me: Son of man: All these bones are the house of Israel: they say: Our bones are dried up, and our hope is lost, and we are cut off.",
+        "paragraph_start": true
       },
       "12": {
         "text": "Therefore prophesy, and say to them: Thus saith the Lord God: Behold I will open your graves, and will bring you out of your sepulchres, O my people: and will bring you into the land of Israel."
@@ -3205,7 +3368,8 @@
         "text": "And shall have put my spirit in you, and you shall live, and I shall make you rest upon your own land: and you shall know that I the Lord have spoken, and done it, saith the Lord God:"
       },
       "15": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "16": {
         "text": "And thou son of man, take thee a stick: and write upon it: Of Juda, and of the children of Israel his associates: and take another stick and write upon it: For Joseph the stick of Ephraim, and for all the house of Israel, and of his associates."
@@ -3214,13 +3378,15 @@
         "text": "And join them one to the other into one stick, and they shall become one in thy hand."
       },
       "18": {
-        "text": "And when the children of thy people shall speak to thee, saying: Wilt thou not tell us what thou meanest by this?"
+        "text": "And when the children of thy people shall speak to thee, saying: Wilt thou not tell us what thou meanest by this?",
+        "paragraph_start": true
       },
       "19": {
         "text": "Say to them: Thus saith the Lord God: Behold, I will take the stick of Joseph, which is in the hand of Ephraim, and the tribes of Israel that are associated with him, and I will put them together with the stick of Juda, and will make them one stick: and they shall be one in his hand."
       },
       "20": {
-        "text": "And the sticks whereon thou hast written, shall be in thy hand, before their eyes."
+        "text": "And the sticks whereon thou hast written, shall be in thy hand, before their eyes.",
+        "paragraph_start": true
       },
       "21": {
         "text": "And thou shalt say to them: Thus saith the Lord God: Behold, I will take the children of Israel from the midst of the nations whither they are gone: and I will gather them on every side, and will bring them to their own land."
@@ -3249,7 +3415,8 @@
     },
     "38": {
       "1": {
-        "text": "And the word of the Lord came to me, saying:"
+        "text": "And the word of the Lord came to me, saying:",
+        "paragraph_start": true
       },
       "2": {
         "text": "Son of man, set thy face against Gog, the land of Magog, the chief prince of Mosoch and Thubal: and prophesy of him,",
@@ -3299,7 +3466,8 @@
         "text": "Prepare and make thyself ready, and all thy multitude that is assembled about thee, and be thou commander over them."
       },
       "8": {
-        "text": "After many days thou shalt be visited: at the end of years thou shalt come to the land that is returned from the sword, and is gathered out of many nations, to the mountains of Israel which have been continually waste: but it hath been brought forth out of the nations, and they shall all of them dwell securely in it."
+        "text": "After many days thou shalt be visited: at the end of years thou shalt come to the land that is returned from the sword, and is gathered out of many nations, to the mountains of Israel which have been continually waste: but it hath been brought forth out of the nations, and they shall all of them dwell securely in it.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And thou shalt go up and come like a storm, and like a cloud to cover the land, thou and all thy bands and many people with thee."
@@ -3317,7 +3485,8 @@
         "text": "Saba, and Dedan, and the merchants of Tharsis, and all the lions thereof shall say to thee: Art thou come to take spoils? behold, thou hast gathered thy multitude to take a prey, to take silver, and gold, and to carry away goods and substance, and to take rich spoils."
       },
       "14": {
-        "text": "Therefore, thou son of man, prophesy and say to Cog: Thus saith the Lord God: Shalt thou not know, in that day, when my people of Israel shall dwell securely?"
+        "text": "Therefore, thou son of man, prophesy and say to Cog: Thus saith the Lord God: Shalt thou not know, in that day, when my people of Israel shall dwell securely?",
+        "paragraph_start": true
       },
       "15": {
         "text": "And then shalt come out of thy place from the northern parts, thou and many people with thee, all of them riding upon horses, a great company and a mighty army."
@@ -3349,7 +3518,8 @@
     },
     "39": {
       "1": {
-        "text": "And thou, son of man, prophesy against Cog, and say: Thus saith the Lord God: Behold, I come against thee, O Cog, the chief prince of Mosoch and Thubal."
+        "text": "And thou, son of man, prophesy against Cog, and say: Thus saith the Lord God: Behold, I come against thee, O Cog, the chief prince of Mosoch and Thubal.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And I will turn thee round, and I will lead thee out, and will make thee go up from the northern parts: and will bring thee upon the mountains of Israel."
@@ -3370,7 +3540,8 @@
         "text": "And I will make my holy name known in the midst of my people Israel, and my holy name shall be profaned no more: and the Gentiles shall know that I am the Lord, the Holy One of Israel."
       },
       "8": {
-        "text": "Behold it cometh, and it is done, saith the Lord God: this is the day whereof I have spoken."
+        "text": "Behold it cometh, and it is done, saith the Lord God: this is the day whereof I have spoken.",
+        "paragraph_start": true
       },
       "9": {
         "text": "And the inhabitants shall go forth of the cities of Israel, and shall set on fire and burn the weapons, the shields, and the spears, the bows and the arrows, and the handstaves and the pikes: and they shall burn them with fire seven years."
@@ -3379,7 +3550,8 @@
         "text": "And they shall not bring wood out of the countries, nor cut down out of the forests: for they shall burn the weapons with fire, and shall make a prey of them to whom they had been a prey, and they shall rob those that robbed them, saith the Lord God."
       },
       "11": {
-        "text": "And it shall come to pass in that day, that I will give Gog a noted place for a sepulchre in Israel: the valley of the passengers on the east of the sea, which shall cause astonishment in them that pass by: and there shall they bury Cog, and all his multitude, and it shall be called the valley of the multitude of Cog."
+        "text": "And it shall come to pass in that day, that I will give Gog a noted place for a sepulchre in Israel: the valley of the passengers on the east of the sea, which shall cause astonishment in them that pass by: and there shall they bury Cog, and all his multitude, and it shall be called the valley of the multitude of Cog.",
+        "paragraph_start": true
       },
       "12": {
         "text": "And the house of Israel shall bury them for seven months to cleanse the land."
@@ -3397,7 +3569,8 @@
         "text": "And the name of the city shall be Amona, and they shall cleanse the land."
       },
       "17": {
-        "text": "And thou, O son of man, saith the Lord God, say to every fowl, and to all the birds, and to all the beasts of the field: Assemble yourselves, make haste, come together from every side to my victim, which I slay for you, a great victim upon the mountains of Israel: to eat flesh, and drink blood."
+        "text": "And thou, O son of man, saith the Lord God, say to every fowl, and to all the birds, and to all the beasts of the field: Assemble yourselves, make haste, come together from every side to my victim, which I slay for you, a great victim upon the mountains of Israel: to eat flesh, and drink blood.",
+        "paragraph_start": true
       },
       "18": {
         "text": "You shall eat the flesh of the mighty, and you shall drink the blood of the princes of the earth, of rams, and of lambs, and of he goats, and bullocks, and of all that are well fed and fat."
@@ -3415,7 +3588,8 @@
         "text": "And the house of Israel shall know that I am the Lord their God from that day and forward."
       },
       "23": {
-        "text": "And the nations shall know that the house of Israel were made captives for their iniquity, because they forsook me, and I hid my face from them: and I delivered them into the hands of their enemies, and they fell all by the sword."
+        "text": "And the nations shall know that the house of Israel were made captives for their iniquity, because they forsook me, and I hid my face from them: and I delivered them into the hands of their enemies, and they fell all by the sword.",
+        "paragraph_start": true
       },
       "24": {
         "text": "I have dealt with them according to their uncleanness, and wickedness, and hid my face from them."
@@ -3438,7 +3612,8 @@
     },
     "40": {
       "1": {
-        "text": "In the five and twentieth year of our captivity, in the beginning of the year, the tenth day of the month, the fourteenth year after the city was destroyed: in the selfsame day the hand of the Lord was upon me, and he brought me thither."
+        "text": "In the five and twentieth year of our captivity, in the beginning of the year, the tenth day of the month, the fourteenth year after the city was destroyed: in the selfsame day the hand of the Lord was upon me, and he brought me thither.",
+        "paragraph_start": true
       },
       "2": {
         "text": "In the visions of God he brought me into the land of Israel, and set me upon a very high mountain: upon which there was as the building of a city, bending towards the south."
@@ -3450,10 +3625,12 @@
         "text": "And this man said to me: Son of man, see with thy eyes, and hear with thy ears, and set thy heart upon all that I shall shew thee: for thou art brought hither that they may be shewn to thee: declare all that thou seest, to the house of Israel."
       },
       "5": {
-        "text": "And behold there was a wall on the outside of the house round about, and in the man’s hand a measuring reed of six cubits and a handbreadth: and he measured the breadth of the building one reed, and the height one reed."
+        "text": "And behold there was a wall on the outside of the house round about, and in the man’s hand a measuring reed of six cubits and a handbreadth: and he measured the breadth of the building one reed, and the height one reed.",
+        "paragraph_start": true
       },
       "6": {
-        "text": "And he came to the gate that looked toward the east, and he went up the steps thereof: and he measured the breadth of the threshold of the gate one reed, that is, one threshold was one reed broad:"
+        "text": "And he came to the gate that looked toward the east, and he went up the steps thereof: and he measured the breadth of the threshold of the gate one reed, that is, one threshold was one reed broad:",
+        "paragraph_start": true
       },
       "7": {
         "text": "And every little chamber was one reed long, and one reed broad: and between the little chambers were five cubits:"
@@ -3474,7 +3651,8 @@
         "text": "And the border before the little chambers one cubit: and one cubit was the border on both sides: and the little chambers were six cubits on this side and that side."
       },
       "13": {
-        "text": "And he measured the gate from the roof of one little chamber to the roof of another, in breadth five and twenty cubits: door against door."
+        "text": "And he measured the gate from the roof of one little chamber to the roof of another, in breadth five and twenty cubits: door against door.",
+        "paragraph_start": true
       },
       "14": {
         "text": "He made also fronts of sixty cubits: and to the front the court of the gate on every side round about."
@@ -3498,7 +3676,8 @@
         "text": "And he measured the breadth from the face of the lower gate to the front of the inner court without, a hundred cubits to the east, and to the north."
       },
       "20": {
-        "text": "He measured also both the length and the breadth of the gate of the outward court, which looked northward."
+        "text": "He measured also both the length and the breadth of the gate of the outward court, which looked northward.",
+        "paragraph_start": true
       },
       "21": {
         "text": "And the little chambers thereof three on this side, and three on that side: and the front thereof, and the porch thereof according to the measure of the former gate, fifty cubits long, and five and twenty cubits broad."
@@ -3510,7 +3689,8 @@
         "text": "And the gate of the inner court was over against the gate of the north, and that of the ease: and he measured from gate to gate a hundred cubits."
       },
       "24": {
-        "text": "And he brought me out to the way of the south, and behold the gate that looked to the south: and he measured the front thereof, and the porch thereof according to the former measures."
+        "text": "And he brought me out to the way of the south, and behold the gate that looked to the south: and he measured the front thereof, and the porch thereof according to the former measures.",
+        "paragraph_start": true
       },
       "25": {
         "text": "And the windows thereof, and the porches round about, as the other windows: the length was fifty cubits, and the breadth five and twenty cubits."
@@ -3519,7 +3699,8 @@
         "text": "And there were seven steps to go up to it: and a porch before the doors thereof: and there were graven palm trees, one on this side, and another on that side in the front thereof."
       },
       "27": {
-        "text": "And there was a gate of the inner court towards the south: and he measured from gate to gate towards the south, a hundred cubits."
+        "text": "And there was a gate of the inner court towards the south: and he measured from gate to gate towards the south, a hundred cubits.",
+        "paragraph_start": true
       },
       "28": {
         "text": "And he brought me into the inner court at the south gate: and he measured the gate according to the former measures."
@@ -3534,7 +3715,8 @@
         "text": "And the porch thereof to the outward court, and the palm trees thereof in the front: and there were eight steps to go up to It."
       },
       "32": {
-        "text": "And he brought me into the inner court by the way of the east: and he measured the gate according to the former measures."
+        "text": "And he brought me into the inner court by the way of the east: and he measured the gate according to the former measures.",
+        "paragraph_start": true
       },
       "33": {
         "text": "The little chamber thereof, and the front thereof, and the porch thereof as before: and the windows thereof, and the porches thereof round about it was fifty cubits long, and five and twenty cubits broad."
@@ -3543,7 +3725,8 @@
         "text": "And the porch thereof, that is, of the outward court: and the graven palm trees in the front thereof on this side and on that side: and the going up thereof was by eight steps."
       },
       "35": {
-        "text": "And he brought me into the gate that looked to the north: and he measured according to the former measures."
+        "text": "And he brought me into the gate that looked to the north: and he measured according to the former measures.",
+        "paragraph_start": true
       },
       "36": {
         "text": "The little chamber thereof, and the front thereof, and the porch thereof, and the windows thereof round about it was fifty cubits long, and five and twenty cubits broad."
@@ -3555,7 +3738,8 @@
         "text": "And at every chamber was a door in the forefronts of the gates: there they washed the holocaust."
       },
       "39": {
-        "text": "And in the porch of the gate were two tables on this side, and two tables on that side: that the holocaust, and the sin offering, and the trespass offering might be slain thereon."
+        "text": "And in the porch of the gate were two tables on this side, and two tables on that side: that the holocaust, and the sin offering, and the trespass offering might be slain thereon.",
+        "paragraph_start": true
       },
       "40": {
         "text": "And on the outward side, which goeth up to the entry of the gate that looketh toward the north, were two tables. and at the other side before the porch of the gate were two tables."
@@ -3570,7 +3754,8 @@
         "text": "And the borders of them were of one handbreadth, turned inwards round about: and upon the tables was the flesh of the offering."
       },
       "44": {
-        "text": "And without the inner gate were the chambers of the singing men in the inner court, which was on the side of the gate that looketh to the north: and their prospect was towards the south, one at the side of the east gate, which looketh toward the north."
+        "text": "And without the inner gate were the chambers of the singing men in the inner court, which was on the side of the gate that looketh to the north: and their prospect was towards the south, one at the side of the east gate, which looketh toward the north.",
+        "paragraph_start": true
       },
       "45": {
         "text": "And he said to me: This chamber, which looketh toward the south shall be for the priests that watch in the wards of the temple."
@@ -3582,7 +3767,8 @@
         "text": "And he measured the court a hundred cubits long, and a hundred cubits broad foursquare: and the altar that was before the face of the temple."
       },
       "48": {
-        "text": "And he brought me into the porch of the temple: and he measured the porch five cubits on this side, and five cubits on that side: and the breadth of the gate three cubits on this side, and three cubits on that side."
+        "text": "And he brought me into the porch of the temple: and he measured the porch five cubits on this side, and five cubits on that side: and the breadth of the gate three cubits on this side, and three cubits on that side.",
+        "paragraph_start": true
       },
       "49": {
         "text": "And the length of the porch was twenty cubits, and the breadth eleven cubits, and there were eight, steps to go up to it. And there were pillars in the fronts: one on this side, and another on that side."
@@ -3591,6 +3777,7 @@
     "41": {
       "1": {
         "text": "And he brought me into the temple, and he measured the fronts six cubits broad on this side, and six cubits on that side, the breadth of the tabernacle.",
+        "paragraph_start": true,
         "footnotes": [
           "The temple.... This plan of a temple, which was here shewn to the prophet in a vision, partly had relation to the material temple, which was to be rebuilt: and partly, in a mystical sense, to the spiritual temple of God, the church of Christ."
         ]
@@ -3632,7 +3819,8 @@
         "text": "And the door of the side chambers was turned towards the place of prayer: one door was toward the north, and another door was toward the south: and the breadth of the place for prayer, was five cubits round about."
       },
       "12": {
-        "text": "And the building that was separate, and turned to the way that looked toward the sea, was seventy cubits broad: and the wall of the building, five cubits thick round about: and ninety cubits long."
+        "text": "And the building that was separate, and turned to the way that looked toward the sea, was seventy cubits broad: and the wall of the building, five cubits thick round about: and ninety cubits long.",
+        "paragraph_start": true
       },
       "13": {
         "text": "And he measured the length of the house, a hundred cubits: and the separate building, and the walls thereof, a hundred cubits in length."
@@ -3653,7 +3841,8 @@
         "text": "And there were cherubims and palm trees wrought, so that a palm tree was between a cherub and a cherub, and every cherub had two faces."
       },
       "19": {
-        "text": "The face of a man was toward the palm tree on one side, and the face of a lion was toward the palm tree on the other side: set forth through all the house round about."
+        "text": "The face of a man was toward the palm tree on one side, and the face of a lion was toward the palm tree on the other side: set forth through all the house round about.",
+        "paragraph_start": true
       },
       "20": {
         "text": "From the ground even to the upper parts of the gate, were cherubims and palm trees wrought in the wall of the temple."
@@ -3682,7 +3871,8 @@
     },
     "42": {
       "1": {
-        "text": "And he brought me forth into the outward court by the way that leadeth to the north, and he brought me into the chamber that was over against the separate building, and over against the house toward the north."
+        "text": "And he brought me forth into the outward court by the way that leadeth to the north, and he brought me into the chamber that was over against the separate building, and over against the house toward the north.",
+        "paragraph_start": true
       },
       "2": {
         "text": "In the face of the north door was the length of a hundred cubits, and the breadth of fifty cubits."
@@ -3718,13 +3908,15 @@
         "text": "According to the doors of the chambers that were towards the south: there was a door in the head of the way, which way was before the porch, separated towards the east as one entereth in."
       },
       "13": {
-        "text": "And he said to me: The chambers of the north, and the chambers of the south, which are before the separate building: they are holy chambers, in which the priests shall eat, that approach to the Lord into the holy of holies: there they shall lay the most holy things, and the offering for sin, and for trespass: for it is a holy place."
+        "text": "And he said to me: The chambers of the north, and the chambers of the south, which are before the separate building: they are holy chambers, in which the priests shall eat, that approach to the Lord into the holy of holies: there they shall lay the most holy things, and the offering for sin, and for trespass: for it is a holy place.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And when the priests shall have entered in, they shall not go out of the holy places into the outward court: but there they shall lay their vestments, wherein they minister, for they are holy: and they shall put on other garments, and so they shall go forth to the people."
       },
       "15": {
-        "text": "Now when he had made an end of measuring the inner house, he brought me out by the way of the gate that looked toward the east: and he measured it on every side round about."
+        "text": "Now when he had made an end of measuring the inner house, he brought me out by the way of the gate that looked toward the east: and he measured it on every side round about.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And he measured toward the east with the measuring reed, five hundred reeds with the measuring reed round about."
@@ -3736,7 +3928,8 @@
         "text": "And towards the south he measured five hundred reeds with the measuring reed round about."
       },
       "19": {
-        "text": "And toward the west he measured five hundred reeds, with the measuring reed."
+        "text": "And toward the west he measured five hundred reeds, with the measuring reed.",
+        "paragraph_start": true
       },
       "20": {
         "text": "By the four winds he measured the wall thereof on every side round about, five hundred cubits long and five hundred cubits broad, making a separation between the sanctuary and the place of the people."
@@ -3744,7 +3937,8 @@
     },
     "43": {
       "1": {
-        "text": "And he brought me to the gate that looked towards the east."
+        "text": "And he brought me to the gate that looked towards the east.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And behold the glory of the God of Israel came in by the way of the east: and his voice was like the noise of many waters, and the earth shone with his majesty."
@@ -3765,13 +3959,15 @@
         "text": "Said to me: Son of man, the place of my throne, and the place of the soles of my feet, where I dwell in the midst of the children of Israel for ever: and the house of Israel shall no more profane my holy name, they and their kings by their fornications, and by the carcasses of their kings, and by the high places."
       },
       "8": {
-        "text": "They who have set their threshold by my threshold, and their posts by my posts: and there was but a wall between me and them: and they profaned my holy name by the abominations which they committed: for which reason I consumed them in my wrath."
+        "text": "They who have set their threshold by my threshold, and their posts by my posts: and there was but a wall between me and them: and they profaned my holy name by the abominations which they committed: for which reason I consumed them in my wrath.",
+        "paragraph_start": true
       },
       "9": {
         "text": "Now therefore let them put away their fornications, and the carcasses of their kings far from me: and I will dwell in the midst of them for ever."
       },
       "10": {
-        "text": "But thou, son of man, shew to the house of Israel the temple, and let them be ashamed of their iniquities, and let them measure the building:"
+        "text": "But thou, son of man, shew to the house of Israel the temple, and let them be ashamed of their iniquities, and let them measure the building:",
+        "paragraph_start": true
       },
       "11": {
         "text": "And be ashamed of all that they have done. Shew them the form of the house, and of the fashion thereof, the goings out and the comings in, and the whole plan thereof, and all its ordinances, and all its order, and all its laws, and thou shalt write it in their sight: that they may keep the whole form thereof, and its ordinances, and do them."
@@ -3780,7 +3976,8 @@
         "text": "This is the law of the house upon the top of the mountain: All its border round about is most holy: this then is the law of the house."
       },
       "13": {
-        "text": "And these are the measures of the altar by the truest cubit, which is a cubit and a handbreadth: the bottom thereof was a cubit, and the breadth a cubit: and the border thereof unto its edge, and round about, one handbreadth: and this was the trench of the altar."
+        "text": "And these are the measures of the altar by the truest cubit, which is a cubit and a handbreadth: the bottom thereof was a cubit, and the breadth a cubit: and the border thereof unto its edge, and round about, one handbreadth: and this was the trench of the altar.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And from the bottom of the ground to the lowest brim two cubits, and the breadth of one cubit: and from the lesser brim to the greater brim four cubits, and the breadth of one cubit."
@@ -3798,7 +3995,8 @@
         "text": "And the brim was fourteen cubits long, and fourteen cubits broad in the four corners thereof: and the crown round about it was half a cubit, and the bottom of it one cubit round about: and its steps turned toward the east."
       },
       "18": {
-        "text": "And he said to me: Son of man, thus saith the Lord God: These are the ceremonies of the altar, in what day soever it shall be made: that holocausts may be offered upon it, and blood poured out."
+        "text": "And he said to me: Son of man, thus saith the Lord God: These are the ceremonies of the altar, in what day soever it shall be made: that holocausts may be offered upon it, and blood poured out.",
+        "paragraph_start": true
       },
       "19": {
         "text": "And thou shalt give to the priests, and the Levites, that are of the race of Sadoc, who approach to me, saith the Lord God, to offer to me a calf of the herd for sin."
@@ -3833,7 +4031,8 @@
     },
     "44": {
       "1": {
-        "text": "And he brought me back to the way of the gate of the outward sanctuary, which looked towards the east: and it was shut."
+        "text": "And he brought me back to the way of the gate of the outward sanctuary, which looked towards the east: and it was shut.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the Lord said to me: This gate shall be shut, it shall not be opened, and no man shall pass through it: because the Lord the God of Israel hath entered in by it, and it shall be shut"
@@ -3842,7 +4041,8 @@
         "text": "For the prince. The prince himself shall sit in it, to eat bread before the Lord: he shall enter in by the way of the porch of the gate, and shall go out by the same way."
       },
       "4": {
-        "text": "And he brought me by the way of the north gate, in the sight of the house: and I saw, and behold the glory of the Lord filled the house of the Lord: and I fell on my face."
+        "text": "And he brought me by the way of the north gate, in the sight of the house: and I saw, and behold the glory of the Lord filled the house of the Lord: and I fell on my face.",
+        "paragraph_start": true
       },
       "5": {
         "text": "And the Lord said to me: Son of man, attend with thy heart, and behold with thy eyes, and hear with thy ears, all that I say to thee concerning all the ceremonies of the house of the Lord, and concerning all the laws thereof: and mark well the ways of the temple, with all the goings out of the sanctuary."
@@ -3857,10 +4057,12 @@
         "text": "And you have not kept the ordinances of my sanctuary: but you have set keepers of my charge in my sanctuary for yourselves."
       },
       "9": {
-        "text": "Thus saith the Lord God: No stranger uncircumcised in heart, and uncircumcised in flesh, shall enter into my sanctuary, no stranger that is in the midst of the children of Israel."
+        "text": "Thus saith the Lord God: No stranger uncircumcised in heart, and uncircumcised in flesh, shall enter into my sanctuary, no stranger that is in the midst of the children of Israel.",
+        "paragraph_start": true
       },
       "10": {
-        "text": "Moreover the Levites that went away far from me, when the children of Israel went astray, and have wandered from me after their idols, and have borne their iniquity:"
+        "text": "Moreover the Levites that went away far from me, when the children of Israel went astray, and have wandered from me after their idols, and have borne their iniquity:",
+        "paragraph_start": true
       },
       "11": {
         "text": "They shall be officers in my sanctuary, and doorkeepers of the gates of the house, and ministers to the house: they shall slay the holocausts, and the victims of the people: and they shall stand in their sight, to minister to them."
@@ -3875,13 +4077,15 @@
         "text": "And I will make them doorkeepers of the house, for all the service thereof, and for all that shall be done therein."
       },
       "15": {
-        "text": "But the priests, and Levites, the sons of Sadoc, who kept the ceremonies or my sanctuary, when the children of Israel went astray from me, they shall come near to me, to minister to me: and they shall stand before me, to offer me the fat, and the blood, saith the Lord God."
+        "text": "But the priests, and Levites, the sons of Sadoc, who kept the ceremonies or my sanctuary, when the children of Israel went astray from me, they shall come near to me, to minister to me: and they shall stand before me, to offer me the fat, and the blood, saith the Lord God.",
+        "paragraph_start": true
       },
       "16": {
         "text": "They shall enter into my sanctuary, and they shall come near to my table, to minister unto me, and to keep my ceremonies."
       },
       "17": {
-        "text": "And when they shall enter in at the gates of the inner court, they shall be clothed with linen garments: neither shall any woollen come upon them, when they minister in the gates of the inner court and within."
+        "text": "And when they shall enter in at the gates of the inner court, they shall be clothed with linen garments: neither shall any woollen come upon them, when they minister in the gates of the inner court and within.",
+        "paragraph_start": true
       },
       "18": {
         "text": "They shall have linen mitres on their heads, and linen breeches on their loins, and they shall not be girded with any thing that causeth sweat."
@@ -3905,7 +4109,8 @@
         "text": "And they shall teach my people the difference between holy and profane, and shew them how to discern between clean and unclean."
       },
       "24": {
-        "text": "And when there shall be a controversy, they shall stand in my judgments, and shall judge: they shall keep my laws, and my ordinances in all my solemnities, and sanctify my sabbaths."
+        "text": "And when there shall be a controversy, they shall stand in my judgments, and shall judge: they shall keep my laws, and my ordinances in all my solemnities, and sanctify my sabbaths.",
+        "paragraph_start": true
       },
       "25": {
         "text": "And they shall come near no dead person, lest they be defiled, only their father and mother, and son and daughter, and brother and sister, that hath not had another husband: for whom they may become unclean."
@@ -3932,6 +4137,7 @@
     "45": {
       "1": {
         "text": "And when you shall begin to divide the land by lot, separate ye firstfruits to the Lord, a portion of the land to be holy, in length twenty-five thousand and in breadth ten thousand: it shall be holy in all the borders thereof round about.",
+        "paragraph_start": true,
         "footnotes": [
           "Twenty-five thousand.... Viz., reeds or cubits."
         ]
@@ -3949,16 +4155,19 @@
         "text": "And five and twenty thousand of length, and ten thousand of breadth shall be for the Levites, that minister in the house: they shall possess twenty store chambers."
       },
       "6": {
-        "text": "And you shall appoint the possession of the city five thousand broad, and five and twenty thousand long, according to the separation of the sanctuary, for the whole house of Israel."
+        "text": "And you shall appoint the possession of the city five thousand broad, and five and twenty thousand long, according to the separation of the sanctuary, for the whole house of Israel.",
+        "paragraph_start": true
       },
       "7": {
-        "text": "For the prince also on the one side and on the other side, according to the separation of the sanctuary, and according to the possession of the city, over against the separation of the sanctuary, and over against the possession of the city: from the side of the sea even to the sea, and from the side of the east; even to the east. And the length according to every part from the west border to the east border."
+        "text": "For the prince also on the one side and on the other side, according to the separation of the sanctuary, and according to the possession of the city, over against the separation of the sanctuary, and over against the possession of the city: from the side of the sea even to the sea, and from the side of the east; even to the east. And the length according to every part from the west border to the east border.",
+        "paragraph_start": true
       },
       "8": {
         "text": "He shall have a portion of the lead in Israel: and the princes shall no more rob my people: but they shall give the land to the house of Israel according to their tribes:"
       },
       "9": {
-        "text": "Thus saith the Lord God: Let it suffice you, O princes of Israel: cease from iniquity and robberies, and execute judgment and justice, separate your confines from my people, saith the Lord God."
+        "text": "Thus saith the Lord God: Let it suffice you, O princes of Israel: cease from iniquity and robberies, and execute judgment and justice, separate your confines from my people, saith the Lord God.",
+        "paragraph_start": true
       },
       "10": {
         "text": "You shall have just balances, and a just ephi, and a just bate."
@@ -3973,7 +4182,8 @@
         "text": "And the sicle hath twenty obols. Now twenty sides, and five and twenty sides, and fifteen sides make a mna."
       },
       "13": {
-        "text": "And these are the firstfruits, which you shall take: the sixth part of an ephi of a core of wheat, and the sixth part of an ephi of a core of barley."
+        "text": "And these are the firstfruits, which you shall take: the sixth part of an ephi of a core of wheat, and the sixth part of an ephi of a core of barley.",
+        "paragraph_start": true
       },
       "14": {
         "text": "The measure of oil also, a bate of oil is the tenth part of a core: and ten bates make a core: for ten bates fill a core."
@@ -3988,7 +4198,8 @@
         "text": "And the prince shall give the holocaust, and the sacrifice, and the libations on the feasts, and on the new moons, and on the sabbaths, and on all the solemnities of the house of Israel: he shall offer the sacrifice for sin, and the holocaust, and the peace offerings to make expiation for the house of Israel."
       },
       "18": {
-        "text": "Thus saith the Lord God: In the first month, the first of the month, thou shalt take a calf of the herd without blemish, and thou shalt expiate the sanctuary."
+        "text": "Thus saith the Lord God: In the first month, the first of the month, thou shalt take a calf of the herd without blemish, and thou shalt expiate the sanctuary.",
+        "paragraph_start": true
       },
       "19": {
         "text": "And the priest shall take of the blood of the sin offering: and he shall put it on the posts of the house, and on the four corners of the brim of the altar, and on the posts of the gate of the inner court."
@@ -4014,7 +4225,8 @@
     },
     "46": {
       "1": {
-        "text": "Thus saith the Lord God: The gate of the inner court that looketh toward the east, shall be shut the six days, on which work is done; but on the sabbath day it shall be opened, yea and on the day of the new moon it shall be opened."
+        "text": "Thus saith the Lord God: The gate of the inner court that looketh toward the east, shall be shut the six days, on which work is done; but on the sabbath day it shall be opened, yea and on the day of the new moon it shall be opened.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And the prince shall enter by the way of the porch of the gate from without, and he shall stand at the threshold of the gate: and the priests shall offer his holocaust, and his peace offerings: and he shall adore upon the threshold of the gate, and shall go out: but the gate shall not be shut till the evening."
@@ -4038,7 +4250,8 @@
         "text": "And when the prince is to go in, let him go in by the way of the porch of the gate, and let him go out the same way."
       },
       "9": {
-        "text": "But when the people of the land shall go in before the Lord in the solemn feasts, he that goeth in by the north gate to adore, shall go out by the way of the south gate: and he that; goeth in by the way of the south gate, shall go out by the way of the north gate: he shall not return by the way of the gate whereby he came in, but shall go out at that over against it."
+        "text": "But when the people of the land shall go in before the Lord in the solemn feasts, he that goeth in by the north gate to adore, shall go out by the way of the south gate: and he that; goeth in by the way of the south gate, shall go out by the way of the north gate: he shall not return by the way of the gate whereby he came in, but shall go out at that over against it.",
+        "paragraph_start": true
       },
       "10": {
         "text": "And the prince in the midst of them, shall go in when they go in, and go out when they go out."
@@ -4059,7 +4272,8 @@
         "text": "He shall offer the lamb, and the sacrifice, and the oil morning by morning: an everlasting holocaust."
       },
       "16": {
-        "text": "Thus saith the Lord God: If the prince give a gift to any of his sons: the inheritance of it shall go to his children, they shall possess it by inheritance."
+        "text": "Thus saith the Lord God: If the prince give a gift to any of his sons: the inheritance of it shall go to his children, they shall possess it by inheritance.",
+        "paragraph_start": true
       },
       "17": {
         "text": "But if he give a legacy out of his inheritance to one of his servants, it shall be his until the year of release, and it shall return to the prince: but his inheritance shall go to his sons."
@@ -4068,7 +4282,8 @@
         "text": "And the prince shall not take of the people’s inheritance by violence, nor of their possession: but out of his own possession he shall give an inheritance to his sons: that my people be not dispersed every man from his possession."
       },
       "19": {
-        "text": "And he brought me in by the entry that was at the side of the gate, into the chambers of the sanctuary that were for the priests, which looked toward the north. And there was a place bending to the west."
+        "text": "And he brought me in by the entry that was at the side of the gate, into the chambers of the sanctuary that were for the priests, which looked toward the north. And there was a place bending to the west.",
+        "paragraph_start": true
       },
       "20": {
         "text": "And he said to me: This is the place where the priests shall boil the sin offering, and the trespass offering: where they shall dress the sacrifice, that they may not bring it out into the outward court, and the people be sanctified."
@@ -4089,6 +4304,7 @@
     "47": {
       "1": {
         "text": "And he brought me again to the gate of the house, and behold waters issued out from under the threshold of the house toward the east: for the forefront, of the house looked toward the east: but the waters came down to the right side of the temple to the south part of the altar.",
+        "paragraph_start": true,
         "footnotes": [
           "Waters.... These waters are not to be understood literally (for there were none such that flowed from the temple); but mystically, of the baptism of Christ, and of his doctrine and his grace: the trees that grow on the banks are Christian virtues: the fishes are Christians, that spiritually live in and by these holy waters, the fishermen are the apostles, and apostolic preachers: the fenny places, where there is no health, are such as by being out of the church are separated from these waters of life."
         ]
@@ -4106,7 +4322,8 @@
         "text": "And he measured a thousand. and he brought me through the water up to the loins. And he measured a thousand, and it was a torrent, which I could not pass over: for the waters were risen so as to make a deep torrent, which could not be passed over."
       },
       "6": {
-        "text": "And he said to me: Surely thou hast seen, O son of man. And he brought me out, and he caused me to turn to the bank of the torrent."
+        "text": "And he said to me: Surely thou hast seen, O son of man. And he brought me out, and he caused me to turn to the bank of the torrent.",
+        "paragraph_start": true
       },
       "7": {
         "text": "And when I had turned myself, behold on the bank of the torrent were very many trees on both sides."
@@ -4127,7 +4344,8 @@
         "text": "And by the torrent on the banks thereof on both sides shall grow all trees that bear fruit: their leaf shall not fall off, and their fruit shall not fail: every month shall they bring forth firstfruits, because the waters thereof shall issue out of the sanctuary: and the fruits thereof shall be for food, and the leaves thereof for medicine."
       },
       "13": {
-        "text": "Thus saith the Lord God: This is the border, by which you shall possess the land according to the twelve tribes of Israel: for Joseph hath a double portion."
+        "text": "Thus saith the Lord God: This is the border, by which you shall possess the land according to the twelve tribes of Israel: for Joseph hath a double portion.",
+        "paragraph_start": true
       },
       "14": {
         "text": "And you shall possess it, every man in like manner as his brother: concerning which I lifted up my hand to give it to your fathers: and this land shall fall unto you for a possession."
@@ -4154,7 +4372,8 @@
         "text": "And you shall divide this land unto you by the tribes of Israel:"
       },
       "22": {
-        "text": "And you shall divide it by lot for an inheritance to you, and to the strangers that shall come over to you, that shall beget children among you: and they shall be unto you as men of the same country born among the children of Israel: they shall divide the possession with you in the midst of the tribes of Israel."
+        "text": "And you shall divide it by lot for an inheritance to you, and to the strangers that shall come over to you, that shall beget children among you: and they shall be unto you as men of the same country born among the children of Israel: they shall divide the possession with you in the midst of the tribes of Israel.",
+        "paragraph_start": true
       },
       "23": {
         "text": "And in what tribe soever the stranger shall be, there shall you give him possession, saith the Lord God."
@@ -4162,7 +4381,8 @@
     },
     "48": {
       "1": {
-        "text": "And these are the names of the tribes from the borders of the north, by the way of Hethalon, as they go to Emath, the court of Enan the border of Damascus northward, by the way of Emath. And from the east side thereof to the sea, shall be one portion for Dan."
+        "text": "And these are the names of the tribes from the borders of the north, by the way of Hethalon, as they go to Emath, the court of Enan the border of Damascus northward, by the way of Emath. And from the east side thereof to the sea, shall be one portion for Dan.",
+        "paragraph_start": true
       },
       "2": {
         "text": "And by the border of Dan, from the east side even to the side of the sea, one portion for Aser:"
@@ -4183,7 +4403,8 @@
         "text": "And by the border of Ruben, from the east side even to the side of the sea, one portion for Juda."
       },
       "8": {
-        "text": "And by the border of Juda, from the east side even to the side of the sea, shall be the firstfruits which you shall set apart, five and twenty thousand in breadth, and in length, as every one of the portions from the east side to the side of the sea: and the sanctuary shall be in the midst thereof."
+        "text": "And by the border of Juda, from the east side even to the side of the sea, shall be the firstfruits which you shall set apart, five and twenty thousand in breadth, and in length, as every one of the portions from the east side to the side of the sea: and the sanctuary shall be in the midst thereof.",
+        "paragraph_start": true
       },
       "9": {
         "text": "The firstfruits which you shall set apart for the Lord: shall be the length of five and twenty thousand, and the breadth of ten thousand."
@@ -4204,7 +4425,8 @@
         "text": "And they shall not sell thereof, nor exchange, neither shall the firstfruits of the land be alienated, because they are sanctified to the Lord."
       },
       "15": {
-        "text": "But the five thousand that remain in the breadth over against the five and twenty thousand, shall be a profane place for the city for dwelling, and for suburbs: and the city shall be in the midst thereof."
+        "text": "But the five thousand that remain in the breadth over against the five and twenty thousand, shall be a profane place for the city for dwelling, and for suburbs: and the city shall be in the midst thereof.",
+        "paragraph_start": true
       },
       "16": {
         "text": "And these are the measures thereof: on the north side four thousand and five hundred: and on the south side four thousand and five hundred: and on the east side four thousand and five hundred: and on the west side four thousand and five hundred."
@@ -4222,7 +4444,8 @@
         "text": "All the firstfruits, of five and twenty thousand, by five and twenty thousand foursquare, shall be set apart for the firstfruits of the sanctuary, and for the possession of the city."
       },
       "21": {
-        "text": "And the residue shall be for the prince on every side of the firstfruits of the sanctuary, and of the possession of the city over against the five and twenty thousand of the firstfruits unto the east border: toward the sea also over against the five and twenty thousand, unto the border of the sea, shall likewise be the portion of the prince: and the firstfruits of the sanctuary, and the sanctuary of the temple shall be in the midst thereof."
+        "text": "And the residue shall be for the prince on every side of the firstfruits of the sanctuary, and of the possession of the city over against the five and twenty thousand of the firstfruits unto the east border: toward the sea also over against the five and twenty thousand, unto the border of the sea, shall likewise be the portion of the prince: and the firstfruits of the sanctuary, and the sanctuary of the temple shall be in the midst thereof.",
+        "paragraph_start": true
       },
       "22": {
         "text": "And from the possession of the Levites, and from the possession of the city which ale in the midst of the prince’s portions: what shall be to the border of Juda, and to the border of Benjamin, shall also belong to the prince."
@@ -4249,10 +4472,12 @@
         "text": "This is the land which you shall divide by lot to the tribes of Israel: and these are the portions of them, saith the Lord God."
       },
       "30": {
-        "text": "And these are the goings out of the city: on the north side thou shalt measure four thousand and five hundred."
+        "text": "And these are the goings out of the city: on the north side thou shalt measure four thousand and five hundred.",
+        "paragraph_start": true
       },
       "31": {
-        "text": "And the gates of the city according to the names of the tribes of Israel, three gates on the north side, the gate of Ruben one, the gate of Juda one, the gate of Levi one."
+        "text": "And the gates of the city according to the names of the tribes of Israel, three gates on the north side, the gate of Ruben one, the gate of Juda one, the gate of Levi one.",
+        "paragraph_start": true
       },
       "32": {
         "text": "And at the east side, four thousand and five hundred: and three gates, the gate of Joseph one, the gate of Benjamin one, the gate of Dan one."
