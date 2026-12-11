@@ -20,13 +20,17 @@ This skill defines the orchestrator workflow for taking a bug, corpus ingestion 
 ## Pipeline Steps
 
 ### Phase 1: Issue Creation
-When the user asks to log one or more bugs, corpus ingestion tasks, or feature requests:
-1. Define and invoke `issue_creator` (`Model: 'flash'`) for **EXACTLY ONE** issue.
-2. Schedule a 10-minute (600s) liveness timer (`TimerCondition: 'any'`).
-3. Wait for `issue_creator` to create that single issue and report the new GitHub Issue number.
-4. Kill `issue_creator`.
-5. If the user requested multiple issues, repeat Steps 1 to 4 sequentially (one fresh `issue_creator` subagent per issue, passing newly created upstream issue numbers for any `Depends on #<N>` links) until all requested issues are logged.
-6. **CRITICAL GATE 1:** Do NOT automatically proceed to resolve the newly created issue(s). Stop and ask the user: *"Would you like to log another issue, or should we begin resolving the open issues?"* Ask this question every time new issues are logged, even if the user previously authorized resolving an earlier batch.
+When the user describes a bug, corpus ingestion task, or feature request to log:
+1. **CRITICAL GATE 0 (Pre-Creation Specification & Alignment):** Do **NOT** immediately invoke `issue_creator` on a raw user prompt. First:
+   - Inspect any relevant codebase files needed to ground the issue accurately.
+   - Present a robust, expanded version of the proposed issue to the user (proposed title with standard prefix, problem & context, technical scope & affected files, key acceptance criteria, and any clarifying questions needed to confirm intent or resolve ambiguity).
+   - Stop and wait for explicit user agreement confirming alignment before starting `issue_creator`.
+2. Once the user confirms agreement, define and invoke `issue_creator` (`Model: 'flash'`) for **EXACTLY ONE** issue.
+3. Schedule a 10-minute (600s) liveness timer (`TimerCondition: 'any'`).
+4. Wait for `issue_creator` to create that single issue and report the new GitHub Issue number.
+5. Kill `issue_creator`.
+6. If the user confirmed multiple agreed issues, repeat Steps 2 to 5 sequentially (one fresh `issue_creator` subagent per issue, passing newly created upstream issue numbers for any `Depends on #<N>` links) until all agreed issues are logged.
+7. **CRITICAL GATE 1 (After Issue Creation):** Do NOT automatically proceed to resolve the newly created issue(s). Stop and wait for the user to provide the next issue or authorize resolution: *"Would you like to log another issue, or should we begin resolving the open issues?"* Ask this question every time new issues are logged, even if the user previously authorized resolving an earlier batch.
 
 ### Phase 2: Resolution & Review (Dynamic Queueing)
 **CRITICAL GATE 2:** Never autonomously invoke `issue_resolver` merely because open issues exist. Always wait for explicit user authorization in the current turn (e.g., "go ahead and resolve those", "resolve issue #3", "start the resolver").

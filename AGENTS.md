@@ -118,6 +118,7 @@ npm --prefix web run build
 This repository uses structured multi-agent workflows defined under [`.agents/skills/`](.agents/skills/):
 
 - **[`issue-orchestration`](.agents/skills/issue-orchestration/SKILL.md):** Orchestrates `issue_creator`, `issue_resolver`, and `pr_reviewer` subagents sequentially (one subagent at a time, strictly one single issue or PR per subagent invocation, including `issue_creator`).
+  - **Gate 0 (Before Issue Creation):** Never invoke `issue_creator` immediately on a raw user prompt. First present a robust, expanded version of the proposed issue (plus any clarifying questions) and obtain explicit user agreement before starting `issue_creator`.
   - **Gate 1 (After Issue Creation):** Never automatically resolve a newly created issue. Stop and ask the user whether to log another issue or begin resolving open issues.
   - **Gate 2 (Before Issue Resolution):** Never invoke `issue_resolver` without explicit user authorization in the current turn.
   - **Role Separation:** `issue_resolver` works in an isolated worktree (`.worktrees/issue-<number>`), updates `documents/references.md` when corpus sources change, runs all verification and unit tests, opens the PR with handoff notes, and stops without modifying `documents/requirements.md`, `documents/manual_testing.md`, or `README.md`, and without merging. `pr_reviewer` verifies tests and provenance compliance, updates `documents/requirements.md`, `documents/manual_testing.md`, and `README.md`, removes the worktree, and merges via `gh pr merge <id> --merge --delete-branch`.

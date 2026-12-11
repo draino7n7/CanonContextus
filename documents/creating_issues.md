@@ -12,6 +12,7 @@ This document defines the structure, naming conventions, and `gh` CLI workflow f
 4. **No Duplicates:** Always run `gh issue list --state all --json number,title,state` before filing a new issue.
 5. **Writing Style:** Never use em-dashes or parenthetical en-dashes in issue titles or bodies.
 6. **One Issue Per Subagent Invocation:** Each `issue_creator` subagent invocation must create **exactly one** GitHub issue so the subagent only needs to focus on a single self-contained specification.
+7. **Pre-Creation Specification & User Alignment (Gate 0):** Never invoke `issue_creator` immediately on a raw user prompt. First inspect relevant files, draft a robust expanded version of the proposed issue (title, problem & context, affected files, acceptance criteria, and any clarifying questions), and get explicit user agreement before creating the GitHub issue.
 
 ---
 
