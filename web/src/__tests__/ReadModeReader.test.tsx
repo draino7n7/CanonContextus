@@ -5,6 +5,7 @@ import App from "../App";
 import { createDataClient } from "../data/client";
 import { READER_MODE_STORAGE_KEY } from "../lib/readerMode";
 import { READER_SETTINGS_STORAGE_KEY } from "../lib/readerSettings";
+import globalCss from "../styles/global.css?raw";
 import {
   createExtendedFixtureMap,
   createMockFetch,
@@ -848,5 +849,141 @@ describe("Distraction-Free Read Mode E-Reader", () => {
       await screen.findByText("Scripture Citations:"),
     ).toBeInTheDocument();
     expect(screen.getByText("CCC Cross-References:")).toBeInTheDocument();
+  });
+
+  it("indents all Douay-Rheims prose paragraphs including chapter lead and post-poetry paragraphs while keeping Trent prose and poetry lines unaffected", async () => {
+    const extractRuleBody = (selector: string): string => {
+      const normalized = globalCss.replace(/\r\n/g, "\n");
+      const escaped = selector.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const match = new RegExp(`^${escaped}\\s*\\{([\\s\\S]*?)^\\}`, "m").exec(
+        normalized,
+      );
+      expect(match, `Missing CSS rule for "${selector}"`).not.toBeNull();
+      return match![1];
+    };
+
+    const drParaRule = extractRuleBody(".read-dr-prose .read-prose__para");
+    expect(drParaRule).toMatch(/text-indent:\s*1\.25em\s*;/);
+    expect(drParaRule).not.toMatch(/margin-top\s*:/);
+
+    const drSiblingRule = extractRuleBody(
+      ".read-dr-prose .read-prose__para + .read-prose__para",
+    );
+    expect(drSiblingRule).toMatch(/margin-top:\s*0\.55em\s*;/);
+    expect(drSiblingRule).not.toMatch(/text-indent\s*:/);
+
+    const trentSiblingRule = extractRuleBody(
+      ".read-trent-prose .read-prose__para + .read-prose__para",
+    );
+    expect(trentSiblingRule).toMatch(/margin-top:\s*0\.9em\s*;/);
+    expect(trentSiblingRule).not.toMatch(/text-indent\s*:/);
+    expect(globalCss).not.toMatch(/\.read-trent-prose[^{]*\{[^}]*text-indent:/);
+
+    const poetryLineRule = extractRuleBody(".read-poetry__line");
+    expect(poetryLineRule).toMatch(/text-indent:\s*-1\.5rem\s*;/);
+
+    const styleEl = document.createElement("style");
+    styleEl.textContent = globalCss;
+    document.head.appendChild(styleEl);
+
+    try {
+      const user = userEvent.setup();
+      Element.prototype.scrollIntoView = vi.fn();
+      window.location.hash = "#douay-rheims:John.6.1";
+
+      const client = createDataClient({
+        baseUrl: "/data/",
+        fetchFn: createMockFetch(createReadEreaderFixtureMap()),
+      });
+
+      const { container } = render(<App client={client} />);
+      await screen.findByText(/After these things Jesus went over/i);
+
+      const drParagraphs = container.querySelectorAll(
+        ".read-dr-prose .read-prose__para",
+      );
+      expect(drParagraphs).toHaveLength(3);
+      const firstIndent = window.getComputedStyle(drParagraphs[0]).textIndent;
+      expect(Number.parseFloat(firstIndent)).toBeGreaterThan(0);
+      for (const para of drParagraphs) {
+        expect(window.getComputedStyle(para).textIndent).toBe(firstIndent);
+      }
+      expect(
+        Number.parseFloat(window.getComputedStyle(drParagraphs[0]).marginTop),
+      ).toBe(0);
+      expect(
+        Number.parseFloat(window.getComputedStyle(drParagraphs[1]).marginTop),
+      ).toBeGreaterThan(0);
+      expect(
+        Number.parseFloat(window.getComputedStyle(drParagraphs[2]).marginTop),
+      ).toBeGreaterThan(0);
+
+      // Toggle verse numbers ON and verify leading prose paragraph retains its indent.
+      await user.click(
+        screen.getByRole("button", { name: "Aa Display Options" }),
+      );
+      await user.click(
+        screen.getByRole("checkbox", { name: /Verse & paragraph numbers/i }),
+      );
+      await user.keyboard("{Escape}");
+      expect(drParagraphs[0].querySelector("sup.read-verse-num")).not.toBeNull();
+      expect(window.getComputedStyle(drParagraphs[0]).textIndent).toBe(
+        firstIndent,
+      );
+
+      // Mixed poetry/prose chapter (Job 42): post-poetry paragraph starting on focused Job 42:7 is indented while poetry lines keep hanging indent.
+      window.location.hash = "#douay-rheims:Job.42.7";
+      window.dispatchEvent(new HashChangeEvent("hashchange"));
+      await screen.findByText(/And after the Lord had spoken these words/i);
+
+      const jobProsePara = container.querySelector(
+        ".read-dr-prose .read-prose__para",
+      );
+      expect(jobProsePara).not.toBeNull();
+      expect(window.getComputedStyle(jobProsePara!).textIndent).toBe(
+        firstIndent,
+      );
+      expect(
+        Number.parseFloat(window.getComputedStyle(jobProsePara!).marginTop),
+      ).toBe(0);
+      const focusedJobVerse = container.querySelector(
+        '[data-node-id="douay-rheims:Job.42.7"]',
+      );
+      expect(focusedJobVerse).toHaveClass("read-verse--focused");
+      expect(
+        focusedJobVerse?.querySelector("sup.read-verse-num")?.textContent,
+      ).toBe("7");
+
+      const poetryLines = container.querySelectorAll(".read-poetry__line");
+      expect(poetryLines.length).toBeGreaterThan(0);
+      for (const line of poetryLines) {
+        expect(
+          Number.parseFloat(window.getComputedStyle(line).textIndent),
+        ).toBeLessThan(0);
+      }
+
+      // Non-Scripture Read Mode (Catechism of Trent) remains unindented with 0.9em paragraph spacing.
+      window.location.hash = "#catechism-of-trent:1.2.1";
+      window.dispatchEvent(new HashChangeEvent("hashchange"));
+      await screen.findByText(/I believe with certainty in God/i);
+
+      const trentParagraphs = container.querySelectorAll(
+        ".read-trent-prose .read-prose__para",
+      );
+      expect(trentParagraphs.length).toBeGreaterThanOrEqual(2);
+      for (const para of trentParagraphs) {
+        expect(
+          Number.parseFloat(window.getComputedStyle(para).textIndent || "0"),
+        ).toBe(0);
+      }
+      expect(
+        Number.parseFloat(window.getComputedStyle(trentParagraphs[0]).marginTop),
+      ).toBe(0);
+      expect(
+        Number.parseFloat(window.getComputedStyle(trentParagraphs[1]).marginTop),
+      ).toBeGreaterThan(0);
+    } finally {
+      styleEl.remove();
+    }
   });
 });

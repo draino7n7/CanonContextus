@@ -1214,9 +1214,12 @@ input {
   color: var(--text-primary);
 }
 
+.read-dr-prose .read-prose__para {
+  text-indent: 1.25em;
+}
+
 .read-dr-prose .read-prose__para + .read-prose__para {
   margin-top: 0.55em;
-  text-indent: 1.25em;
 }
 
 .read-trent-prose .read-prose__para + .read-prose__para {
