@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Unit and integration tests for Roman Missal hOCR parser and Issue #38 ingestion."""
+"""Unit and integration tests for Roman Missal hOCR parser and ingestion (Issues #38, #39)."""
 
 from __future__ import annotations
 
 import gzip
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -18,6 +19,7 @@ if str(PIPELINE_DIR) not in sys.path:
 import ingest_roman_missal  # noqa: E402
 import missal_hocr  # noqa: E402
 import missal_repairs  # noqa: E402
+import missal_tempora_parser  # noqa: E402
 
 
 def _make_synthetic_hocr(body_inner: str, *, width: int = 1500, height: int = 2400) -> str:
@@ -274,6 +276,12 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         cls.manifest = json.loads((cls.work_dir / "manifest.json").read_text(encoding="utf-8"))
         cls.intro = json.loads((cls.work_dir / "00_Introductory-and-Calendar.json").read_text(encoding="utf-8"))
         cls.ordo = json.loads((cls.work_dir / "01_Ordinary-of-the-Mass.json").read_text(encoding="utf-8"))
+        cls.tempora_early = json.loads(
+            (cls.work_dir / "02_Proper-of-the-Season-Advent-to-Holy-Saturday.json").read_text(encoding="utf-8")
+        )
+        cls.tempora_late = json.loads(
+            (cls.work_dir / "03_Proper-of-the-Season-Easter-to-Pentecost-24.json").read_text(encoding="utf-8")
+        )
 
     def test_catalog_and_manifest_metadata(self) -> None:
         entries = [w for w in self.catalog["works"] if w["work"] == "roman-missal"]
@@ -285,12 +293,18 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         self.assertEqual(entry["citation_scheme"], "vulgate")
 
         self.assertEqual(self.manifest["work_title"], entry["work_title"])
-        self.assertEqual(self.manifest["division_count"], 2)
-        self.assertEqual(self.manifest["mass_count"], 12)
-        self.assertEqual(self.manifest["node_count"], 78)
+        self.assertEqual(self.manifest["division_count"], 4)
+        self.assertEqual(self.manifest["mass_count"], 158)
+        self.assertEqual(self.manifest["node_count"], 1609)
+        self.assertEqual(self.manifest["citation_count"], 664)
         self.assertEqual(
             self.manifest["files"],
-            ["00_Introductory-and-Calendar.json", "01_Ordinary-of-the-Mass.json"],
+            [
+                "00_Introductory-and-Calendar.json",
+                "01_Ordinary-of-the-Mass.json",
+                "02_Proper-of-the-Season-Advent-to-Holy-Saturday.json",
+                "03_Proper-of-the-Season-Easter-to-Pentecost-24.json",
+            ],
         )
 
     def test_intro_and_calendar_completeness(self) -> None:
@@ -379,8 +393,320 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         lastg_cits = {c["target"] for c in nodes_by_id["roman-missal:ordo.concluding.03_last_gospel"].get("citations", [])}
         self.assertTrue(any(t.startswith("douay-rheims:John.1.") for t in lastg_cits))
 
+    def test_proper_of_the_season_temporal_cycle_and_metadata(self) -> None:
+        self.assertEqual(self.tempora_early["division"], "tempora")
+        self.assertEqual(self.tempora_late["division"], "tempora")
+
+        early_masses = [m["id"] for m in self.tempora_early["mass_index"]]
+        late_masses = [m["id"] for m in self.tempora_late["mass_index"]]
+        self.assertEqual(len(early_masses), 90)
+        self.assertEqual(early_masses[0], "advent_1")
+        self.assertEqual(early_masses[-1], "holy_saturday")
+        self.assertEqual(len(late_masses), 56)
+        self.assertEqual(late_masses[0], "easter_sunday")
+        self.assertEqual(late_masses[-1], "pentecost_24")
+
+        self.assertEqual(len(self.tempora_early["nodes"]), 944)
+        self.assertEqual(len(self.tempora_late["nodes"]), 587)
+
+        all_nodes = {
+            n["id"]: n
+            for payload in (self.intro, self.ordo, self.tempora_early, self.tempora_late)
+            for n in payload["nodes"]
+        }
+
+        # Verify chant latin_incipit metadata across Advent, Passiontide, Easter, and Corpus Christi.
+        self.assertEqual(all_nodes["roman-missal:advent_1.introit"].get("latin_incipit"), "Ad te levavi animam")
+        self.assertEqual(
+            all_nodes["roman-missal:lent_4_sunday.introit"].get("latin_incipit"),
+            "LAETARE Jerusalem et conventum",
+        )
+        self.assertEqual(all_nodes["roman-missal:easter_sunday.introit"].get("latin_incipit"), "RESURREXI et adhuc tecum")
+        self.assertEqual(
+            all_nodes["roman-missal:corpus_christi.introit"].get("latin_incipit"),
+            "CIBAVIT eos ex adipe",
+        )
+
+        # Verify liturgical_rank and roman_station metadata on mass_index entries.
+        early_meta = {m["id"]: m for m in self.tempora_early["mass_index"]}
+        late_meta = {m["id"]: m for m in self.tempora_late["mass_index"]}
+        self.assertEqual(early_meta["advent_1"]["liturgical_rank"], "Semidouble Sunday of the 1st Class")
+        self.assertEqual(early_meta["advent_1"]["roman_station"], "St. Mary Major's")
+        self.assertEqual(late_meta["easter_sunday"]["liturgical_rank"], "Double of the 1st Class")
+        self.assertEqual(late_meta["easter_sunday"]["roman_station"], "St. Mary Major's")
+
+        # Verify bilingual Sequences and Passiontide hymns carry poetry=True and stanza_start=True.
+        for nid in (
+            "roman-missal:easter_sunday.sequence_01",
+            "roman-missal:pentecost.sequence_01",
+            "roman-missal:corpus_christi.sequence_01",
+            "roman-missal:good_friday.crux_fidelis_01",
+            "roman-missal:good_friday.adoration_hymn_02",
+        ):
+            nd = all_nodes[nid]
+            self.assertIs(nd.get("poetry"), True, nid)
+            self.assertIs(nd.get("stanza_start"), True, nid)
+            self.assertTrue(nd.get("latin_text", "").strip(), nid)
+            self.assertTrue(nd.get("text", "").strip(), nid)
+
+        # Verify every internal roman-missal citation target exists and covers seasonal Prefaces.
+        internal_targets = set()
+        for payload in (self.tempora_early, self.tempora_late):
+            for nd in payload["nodes"]:
+                for cit in nd.get("citations", []):
+                    tgt = cit["target"]
+                    if tgt.startswith("roman-missal:"):
+                        self.assertIn(tgt, all_nodes, f"Broken internal citation from {nd['id']}")
+                        internal_targets.add(tgt)
+        for preface_id in (
+            "roman-missal:ordo.prefaces.05_lent",
+            "roman-missal:ordo.prefaces.06_holy_cross",
+            "roman-missal:ordo.prefaces.07_easter",
+            "roman-missal:ordo.prefaces.08_ascension",
+            "roman-missal:ordo.prefaces.09_pentecost",
+        ):
+            self.assertIn(preface_id, internal_targets)
+
+        # Verify Vulgate Scripture citations resolve cleanly to Douay-Rheims targets.
+        adv1_gospel_targets = {
+            c["target"] for c in all_nodes["roman-missal:advent_1.gospel"].get("citations", [])
+        }
+        self.assertTrue(any(t.startswith("douay-rheims:Luke.21.") for t in adv1_gospel_targets))
+
+    def test_temporal_structural_completeness_and_no_embedded_headers(self) -> None:
+        short_rubric_stubs = {
+            "christmas_octave_mass",
+            "octave_st_stephen",
+            "octave_st_john",
+            "octave_holy_innocents",
+            "epiphany_vigil",
+            "lent_3_friday_five_wounds",
+            "lent_4_friday_precious_blood",
+            "passion_friday_seven_sorrows",
+            "ascension_vigil",
+            "corpus_christi_octave",
+        }
+        cross_ref_or_special_masses = {
+            "epiphany_octave",
+            "epiphany_4",
+            "epiphany_5",
+            "epiphany_6",
+            "ash_saturday",
+            "lent_1_friday_spear_and_nails",
+            "passion_saturday",
+            "pentecost_thursday",
+            "good_friday",
+            "christmastide_prayers",
+        }
+        nodes_by_mass: dict[str, list[dict]] = {}
+        parts_by_mass: dict[str, set[str]] = {}
+        for payload in (self.tempora_early, self.tempora_late):
+            for nd in payload["nodes"]:
+                mid = nd["mass_id"]
+                nodes_by_mass.setdefault(mid, []).append(nd)
+                pk = re.sub(r"_\d+$", "", nd["id"].split(".")[-1])
+                parts_by_mass.setdefault(mid, set()).add(pk)
+
+                # Zero duplicate citation targets on any node.
+                cits = nd.get("citations", [])
+                tgts = [c["target"] for c in cits]
+                self.assertEqual(len(tgts), len(set(tgts)), f"Duplicate citation targets on {nd['id']}: {tgts}")
+
+                # Zero real unsplit embedded liturgical headers mid-prose.
+                txt = (nd.get("text") or "").strip()
+                split_hit = missal_tempora_parser._detect_embedded_split(txt, source_id=nd["id"])
+                if split_hit:
+                    frag = txt[split_hit[0] : split_hit[0] + 100]
+                    self.assertRegex(
+                        frag,
+                        r"(?i)\b(?:as\s+on|as\s+in|page\s+\d+|p\.\s*\d+|always\s+taken\s+from|vary\s+each\s+Sunday)\b",
+                        f"Unsplit embedded header in {nd['id']}: {frag!r}",
+                    )
+
+                # Every non-poetry, non-intro Temporal node ends cleanly with terminal punctuation.
+                if txt and not nd.get("poetry") and pk != "intro":
+                    self.assertRegex(
+                        txt,
+                        r"[.!?:)\"'\u201d\u2019]$",
+                        f"Truncated ending in {nd['id']}: {txt[-60:]!r}",
+                    )
+
+        self.assertEqual(len(parts_by_mass), 146)
+        for mid, parts in parts_by_mass.items():
+            if mid in short_rubric_stubs:
+                self.assertLessEqual(len(nodes_by_mass[mid]), 2, f"{mid} expected <=2 stub nodes")
+                continue
+            if mid in cross_ref_or_special_masses:
+                continue
+            self.assertIn("introit", parts, f"{mid} missing introit")
+            self.assertTrue(parts & {"collect", "prayer"}, f"{mid} missing collect/prayer")
+            self.assertTrue(parts & {"epistle", "lesson", "prophecy"}, f"{mid} missing reading")
+            self.assertTrue(parts & {"gospel", "passion"}, f"{mid} missing gospel/passion")
+            if mid != "holy_saturday":
+                self.assertIn("offertory", parts, f"{mid} missing offertory")
+            self.assertIn("secret", parts, f"{mid} missing secret")
+            self.assertIn("communion", parts, f"{mid} missing communion")
+            self.assertIn("postcommunion", parts, f"{mid} missing postcommunion")
+
+        # Verify special-structure liturgies retain their full authentic parts.
+        self.assertTrue(
+            {"prophecy", "lesson", "passion", "solemn_prayers", "adoration_of_the_cross", "mass_of_the_presanctified"}
+            <= parts_by_mass["good_friday"]
+        )
+        self.assertTrue({"collect", "secret", "postcommunion"} <= parts_by_mass["christmastide_prayers"])
+
+    def test_issue_39_spot_check_masses_and_scripture_targets(self) -> None:
+        all_nodes = {
+            n["id"]: n
+            for payload in (self.tempora_early, self.tempora_late)
+            for n in payload["nodes"]
+        }
+
+        def dr_targets(local_id: str) -> set[str]:
+            return {
+                c["target"]
+                for c in all_nodes[f"roman-missal:{local_id}"].get("citations", [])
+                if c["target"].startswith("douay-rheims:")
+            }
+
+        core_parts = (
+            "introit",
+            "collect",
+            "gradual",
+            "gospel",
+            "offertory",
+            "secret",
+            "communion",
+            "postcommunion",
+        )
+        for mid in (
+            "advent_1",
+            "christmas_midnight",
+            "christmas_dawn",
+            "christmas_day",
+            "epiphany",
+            "passion_sunday",
+            "palm_sunday",
+            "easter_sunday",
+            "ascension",
+            "pentecost",
+            "trinity_sunday",
+            "corpus_christi",
+            "sacred_heart_of_jesus",
+            "pentecost_24",
+        ):
+            for part in core_parts:
+                if mid == "pentecost" and part == "gradual":
+                    continue
+                self.assertIn(f"roman-missal:{mid}.{part}", all_nodes, f"{mid}.{part} missing")
+
+        # Spot-check Douay-Rheims targets across Issue #39 key Masses and restored readings.
+        expected_dr = {
+            "advent_1.epistle": "douay-rheims:Rom.13.11",
+            "advent_1.gospel": "douay-rheims:Luke.21.25",
+            "christmas_midnight.epistle": "douay-rheims:Titus.2.11",
+            "christmas_midnight.gospel": "douay-rheims:Luke.2.1",
+            "christmas_day.epistle": "douay-rheims:Heb.1.1",
+            "christmas_day.gospel": "douay-rheims:John.1.1",
+            "holy_innocents.gospel": "douay-rheims:Matt.2.13",
+            "epiphany_6.gospel": "douay-rheims:Matt.13.31",
+            "lent_2_tuesday.lesson": "douay-rheims:1Kgs.17.8",
+            "lent_3_saturday.lesson": "douay-rheims:Dan.13.1",
+            "good_friday.prophecy_01": "douay-rheims:Hos.6.1",
+            "palm_sunday.epistle": "douay-rheims:Phil.2.5",
+            "palm_sunday.gospel": "douay-rheims:Matt.26.36",
+            "easter_sunday.epistle": "douay-rheims:1Cor.5.7",
+            "easter_sunday.gospel": "douay-rheims:Mark.16.1",
+            "pentecost.lesson": "douay-rheims:Acts.2.1",
+            "pentecost.gospel": "douay-rheims:John.14.23",
+            "trinity_sunday.epistle": "douay-rheims:Rom.11.33",
+            "trinity_sunday.gospel": "douay-rheims:Matt.28.18",
+            "corpus_christi.epistle": "douay-rheims:1Cor.11.23",
+            "corpus_christi.gospel": "douay-rheims:John.6.56",
+            "pentecost_19.gospel": "douay-rheims:Matt.22.2",
+            "pentecost_24.epistle": "douay-rheims:Col.1.9",
+            "pentecost_24.gospel": "douay-rheims:Matt.24.15",
+        }
+        for local_id, tgt in expected_dr.items():
+            self.assertIn(tgt, dr_targets(local_id), f"{local_id} missing expected target {tgt}")
+
+        # Verify complete Sequences on Easter, Pentecost, and Corpus Christi + split parts.
+        for i in range(1, 5):
+            self.assertIn(f"roman-missal:easter_sunday.sequence_{i:02d}", all_nodes)
+        self.assertIn("Victim", all_nodes["roman-missal:easter_sunday.sequence_01"]["text"])
+        for i in range(1, 6):
+            self.assertIn(f"roman-missal:pentecost.sequence_{i:02d}", all_nodes)
+        for i in range(1, 14):
+            self.assertIn(f"roman-missal:corpus_christi.sequence_{i:02d}", all_nodes)
+        self.assertIn("Lauda", all_nodes["roman-missal:corpus_christi.sequence_01"]["latin_text"])
+        self.assertEqual(all_nodes["roman-missal:pentecost_24.introit"]["latin_incipit"], "Dicit Dominus Ego cogito")
+
+    def test_internal_missal_cross_references_exact_page_mapping(self) -> None:
+        all_nodes = {
+            n["id"]: n
+            for payload in (self.tempora_early, self.tempora_late)
+            for n in payload["nodes"]
+        }
+        for preface_id in ("roman-missal:easter_sunday.preface", "roman-missal:pentecost.preface"):
+            tgts = {c["target"] for c in all_nodes[preface_id].get("citations", [])}
+            self.assertIn("roman-missal:ordo.canon.02_communicantes", tgts)
+            self.assertIn("roman-missal:ordo.canon.03_hanc_igitur_and_quam_oblationem", tgts)
+            self.assertFalse(any("supplement" in t.lower() for t in tgts), tgts)
+
+        p24_tgts = {c["target"] for c in all_nodes["roman-missal:pentecost_24.intro"].get("citations", [])}
+        self.assertIn("roman-missal:intro.movable_feasts.computation_and_archival_note", p24_tgts)
+        self.assertIn("roman-missal:pentecost_23.intro", p24_tgts)
+        self.assertIn("roman-missal:epiphany_6.intro", p24_tgts)
+        self.assertIn("roman-missal:epiphany_3.introit", p24_tgts)
+        self.assertFalse(any("supplement" in t.lower() for t in p24_tgts), p24_tgts)
+
+    def test_hardened_ocr_audit_zero_hits_and_negative_detection(self) -> None:
+        clean_hits = ingest_roman_missal.run_ocr_audit(
+            REPO_ROOT,
+            [self.intro, self.ordo, self.tempora_early, self.tempora_late],
+        )
+        self.assertEqual(clean_hits, [], f"Expected 0 OCR audit hits, got: {clean_hits[:10]}")
+
+        synthetic_bad = {
+            "division": "tempora",
+            "nodes": [
+                {
+                    "id": "roman-missal:synthetic.ocr_test",
+                    "title": "Synthetic Audit Check",
+                    "text": (
+                        "Sumrnarj HOD ore I'., Domine fallDuub O'er the Cross Giv'n to heav'n "
+                        "price $5 item#1 test & also 1 delivered bad,, punct.. end;. next:. "
+                        "word., in abjectio abluuntur absconderunt Collect. GOD grant no period"
+                    ),
+                    "latin_text": "0 Domine vobiscum",
+                    "rubrics": ["Eanivr-l )a y *bad"],
+                }
+            ],
+        }
+        bad_hits = ingest_roman_missal.run_ocr_audit(REPO_ROOT, [synthetic_bad])
+        joined = "\n".join(bad_hits)
+        self.assertIn("Sumrnarj", joined)
+        self.assertIn("HOD", joined)
+        self.assertIn("fallDuub", joined)
+        self.assertIn("apostrophe-punct", joined)
+        self.assertIn("Eanivr", joined)
+        self.assertIn("char-noise", joined)
+        self.assertIn("stray-ampersand", joined)
+        self.assertIn("stray-asterisk", joined)
+        self.assertIn("malformed-punct", joined)
+        self.assertIn("malformed-ellipsis", joined)
+        self.assertIn("bad-period-comma", joined)
+        self.assertIn("standalone-digit-letter", joined)
+        self.assertIn("latin-bleed", joined)
+        self.assertIn("embedded-part-header", joined)
+        self.assertIn("truncated-ending", joined)
+        # Victorian poetic elisions must not trigger false unknown-english warnings.
+        self.assertNotIn("'er'", joined)
+        self.assertNotIn("'Giv'", joined)
+        self.assertNotIn("'heav'", joined)
+
     def test_zero_em_dashes_or_unclean_ocr_characters_in_emitted_json(self) -> None:
-        for payload in (self.intro, self.ordo):
+        for payload in (self.intro, self.ordo, self.tempora_early, self.tempora_late):
             raw = json.dumps(payload, ensure_ascii=False)
             self.assertNotIn("\u2014", raw)
             self.assertNotIn("\u2013", raw)

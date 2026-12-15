@@ -26,7 +26,11 @@ if str(PIPELINE_DIR) not in sys.path:
 
 from citations import CitationContext, CitationParser, serialize_citations  # noqa: E402
 import missal_hocr  # noqa: E402
+import missal_lexicon  # noqa: E402
+import missal_node_repairs  # noqa: E402
 import missal_repairs  # noqa: E402
+import missal_tempora_parser  # noqa: E402
+import missal_tempora_spec  # noqa: E402
 from versification import VersificationCatalog  # noqa: E402
 
 WORK_SLUG = "roman-missal"
@@ -253,6 +257,12 @@ def _format_clashing_table_text(key_text: str) -> str:
     return "\n".join(rows_out)
 
 
+def _clean_multiline_preserve_lines(text: str) -> str:
+    """Clean each verse line individually while preserving explicit poetic line breaks."""
+    cleaned_lines = [missal_hocr.clean_missal_text(line) for line in text.split("\n")]
+    return "\n".join(line for line in cleaned_lines if line)
+
+
 def _build_node(
     *,
     local_id: str,
@@ -264,26 +274,51 @@ def _build_node(
     rubrics: Optional[Sequence[str]] = None,
     notes: Optional[Sequence[str]] = None,
     poetry: bool = False,
+    stanza_start: bool = False,
     citation_parser: Optional[CitationParser] = None,
     valid_dr_nodes: Optional[Set[str]] = None,
     citation_sources: Sequence[str] = (),
 ) -> Dict[str, Any]:
     """Construct a validated node dictionary adhering strictly to `verify_corpus.py` rules."""
+    title = missal_node_repairs.apply_node_repairs(local_id, title) or title
     node: Dict[str, Any] = {
         "id": f"{WORK_SLUG}:{local_id}",
         "mass_id": mass_id,
         "title": missal_hocr.clean_missal_text(title),
     }
     if latin_incipit and latin_incipit.strip():
-        node["latin_incipit"] = missal_hocr.clean_missal_text(latin_incipit)
-    clean_rubrics = [missal_hocr.clean_missal_text(r) for r in (rubrics or ()) if r and r.strip()]
+        repaired_inc = missal_node_repairs.apply_node_repairs(local_id, latin_incipit) or latin_incipit
+        node["latin_incipit"] = missal_hocr.clean_missal_text(repaired_inc)
+    clean_rubrics = [
+        missal_hocr.clean_missal_text(missal_node_repairs.apply_node_repairs(local_id, r) or r)
+        for r in (rubrics or ())
+        if r and r.strip()
+    ]
     if clean_rubrics:
         node["rubrics"] = clean_rubrics
     if latin_text and latin_text.strip():
-        node["latin_text"] = missal_hocr.clean_missal_text(latin_text)
-    node["text"] = missal_hocr.clean_missal_text(text) if "\n" not in text else text.strip()
+        repaired_la = missal_node_repairs.apply_node_repairs(local_id, latin_text) or latin_text
+        if poetry and "\n" in repaired_la:
+            node["latin_text"] = _clean_multiline_preserve_lines(repaired_la)
+        elif "\n" not in repaired_la:
+            node["latin_text"] = missal_hocr.clean_missal_text(repaired_la)
+        else:
+            node["latin_text"] = "\n\n".join(
+                missal_hocr.clean_missal_text(p) for p in repaired_la.split("\n\n") if p.strip()
+            )
+    repaired_text = missal_node_repairs.apply_node_repairs(local_id, text) or text
+    if poetry and "\n" in repaired_text:
+        node["text"] = _clean_multiline_preserve_lines(repaired_text)
+    elif "\n" not in repaired_text:
+        node["text"] = missal_hocr.clean_missal_text(repaired_text)
+    else:
+        node["text"] = "\n\n".join(
+            missal_hocr.clean_missal_text(p) for p in repaired_text.split("\n\n") if p.strip()
+        )
     if poetry:
         node["poetry"] = True
+        if stanza_start:
+            node["stanza_start"] = True
     clean_notes = [missal_hocr.clean_missal_text(n) for n in (notes or ()) if n and n.strip()]
     if clean_notes:
         node["notes"] = clean_notes
@@ -291,7 +326,14 @@ def _build_node(
         sources = list(citation_sources) if citation_sources else [node["text"], *(clean_rubrics), *(clean_notes)]
         cits = extract_vulgate_citations(citation_parser, valid_dr_nodes or set(), sources)
         if cits:
-            node["citations"] = cits
+            deduped_cits: List[Dict[str, str]] = []
+            seen_cits: Set[str] = set()
+            for c in cits:
+                tgt = str(c.get("target") or "")
+                if tgt and tgt not in seen_cits:
+                    seen_cits.add(tgt)
+                    deduped_cits.append(c)
+            node["citations"] = deduped_cits
     return node
 
 
@@ -1042,6 +1084,119 @@ def ingest_ordinary_of_the_mass(
     }
 
 
+def ingest_tempora_advent_lent(
+    raw_pages: Sequence[str],
+    page_numbers: Dict[int, str],
+    citation_parser: CitationParser,
+    valid_dr_nodes: Set[str],
+) -> Dict[str, Any]:
+    """Ingest `02_Proper-of-the-Season-Advent-to-Holy-Saturday.json` (`division="tempora"`)."""
+    return missal_tempora_parser.build_temporal_division(
+        specs=missal_tempora_spec.TEMPORA_ADVENT_LENT_SPECS,
+        raw_pages=raw_pages,
+        citation_parser=citation_parser,
+        valid_dr_nodes=valid_dr_nodes,
+        work_slug=WORK_SLUG,
+        work_title=WORK_TITLE,
+        division_title="The Proper of the Season: Advent Sunday to Holy Saturday",
+        division_file_id="tempora_advent_lent",
+        build_node_fn=_build_node,
+    )
+
+
+def ingest_tempora_easter_pentecost(
+    raw_pages: Sequence[str],
+    page_numbers: Dict[int, str],
+    citation_parser: CitationParser,
+    valid_dr_nodes: Set[str],
+) -> Dict[str, Any]:
+    """Ingest `03_Proper-of-the-Season-Easter-to-Pentecost-24.json` (`division="tempora"`)."""
+    return missal_tempora_parser.build_temporal_division(
+        specs=missal_tempora_spec.TEMPORA_EASTER_PENTECOST_SPECS,
+        raw_pages=raw_pages,
+        citation_parser=citation_parser,
+        valid_dr_nodes=valid_dr_nodes,
+        work_slug=WORK_SLUG,
+        work_title=WORK_TITLE,
+        division_title="The Proper of the Season: Easter Sunday to the 24th Sunday after Pentecost",
+        division_file_id="tempora_easter_pentecost",
+        build_node_fn=_build_node,
+    )
+
+
+def resolve_internal_missal_citations(
+    work_dir: Path,
+    payloads: Sequence[Dict[str, Any]],
+) -> None:
+    """
+    Attach validated internal `roman-missal:<mass_id>.<part>` cross-references to Temporal
+    nodes (Ordinary Prefaces/Additional Prayers and intra-Temporal references), filtering
+    strictly against the set of all emitted canonical node IDs so broken edges cannot occur.
+    """
+    all_emitted_node_ids: Set[str] = set()
+    all_page_targets: Dict[str, str] = {}
+    for p in payloads:
+        for m in p.get("mass_index", []):
+            if m.get("id") and m.get("start_node"):
+                all_page_targets[m["id"]] = m["start_node"]
+        for n in p.get("nodes", []):
+            all_emitted_node_ids.add(n["id"])
+            all_page_targets[n["id"]] = n["id"]
+
+    # Also include existing division files on disk when running a subset via `--divisions`.
+    if work_dir.is_dir():
+        for jp in work_dir.glob("*.json"):
+            if jp.name == "manifest.json":
+                continue
+            try:
+                existing = json.loads(jp.read_text(encoding="utf-8"))
+            except json.JSONDecodeError:
+                continue
+            for m in existing.get("mass_index", []):
+                if m.get("id") and m.get("start_node"):
+                    all_page_targets.setdefault(m["id"], m["start_node"])
+            for n in existing.get("nodes", []):
+                if isinstance(n.get("id"), str):
+                    all_emitted_node_ids.add(n["id"])
+                    all_page_targets.setdefault(n["id"], n["id"])
+
+    spec_by_id: Dict[str, missal_tempora_spec.TemporalMassSpec] = {
+        s.mass_id: s
+        for s in (
+            *missal_tempora_spec.TEMPORA_ADVENT_LENT_SPECS,
+            *missal_tempora_spec.TEMPORA_EASTER_PENTECOST_SPECS,
+        )
+    }
+
+    for payload in payloads:
+        if payload.get("division") != "tempora":
+            continue
+        for node in payload.get("nodes", []):
+            spec = spec_by_id.get(node.get("mass_id", ""))
+            if spec is None:
+                continue
+            internal_refs = missal_tempora_parser._resolve_cross_references_for_node(
+                node=node,
+                spec=spec,
+                all_page_targets=all_page_targets,
+            )
+            valid_refs = [
+                r
+                for r in internal_refs
+                if r.get("target") in all_emitted_node_ids and r.get("target") != node["id"]
+            ]
+            if not valid_refs:
+                continue
+            existing_cits = list(node.get("citations", []))
+            existing_tgts = {c.get("target") for c in existing_cits}
+            for r in valid_refs:
+                if r["target"] not in existing_tgts:
+                    existing_cits.append(r)
+                    existing_tgts.add(r["target"])
+            if existing_cits:
+                node["citations"] = existing_cits
+
+
 DIVISION_INGESTERS: Dict[
     str,
     Tuple[
@@ -1054,6 +1209,8 @@ DIVISION_INGESTERS: Dict[
 ] = {
     "intro": ("00_Introductory-and-Calendar.json", ingest_intro_and_calendar),
     "ordo": ("01_Ordinary-of-the-Mass.json", ingest_ordinary_of_the_mass),
+    "tempora_advent_lent": ("02_Proper-of-the-Season-Advent-to-Holy-Saturday.json", ingest_tempora_advent_lent),
+    "tempora_easter_pentecost": ("03_Proper-of-the-Season-Easter-to-Pentecost-24.json", ingest_tempora_easter_pentecost),
 }
 
 
@@ -1099,10 +1256,11 @@ def update_catalog(repo_root: Path, manifest: Dict[str, Any]) -> None:
 
 def run_ocr_audit(repo_root: Path, division_payloads: Sequence[Dict[str, Any]]) -> List[str]:
     """
-    Audit emitted JSON nodes against the repo's clean public-domain Catholic lexicon
-    and strict character invariants to surface any residual ABBYY OCR noise.
+    Audit emitted JSON nodes against clean public-domain Catholic lexicons
+    (English + Ecclesiastical Latin) and strict character, spacing,
+    punctuation, mixed-case, and all-caps invariants.
     """
-    en_vocab: Set[str] = set()
+    en_vocab: Set[str] = set(missal_lexicon.MISSAL_ENGLISH_WORDS)
     for work_dir_name in ("douay-rheims", "catechism-of-trent", "baltimore-catechism"):
         wdir = repo_root / "corpus" / "works" / work_dir_name
         if not wdir.is_dir():
@@ -1111,7 +1269,7 @@ def run_ocr_audit(repo_root: Path, division_payloads: Sequence[Dict[str, Any]]) 
             if jp.name == "manifest.json":
                 continue
             raw_j = json.loads(jp.read_text(encoding="utf-8"))
-            items = raw_j.get("nodes", [])
+            items = list(raw_j.get("nodes", []))
             if isinstance(raw_j.get("chapters"), dict):
                 for ch in raw_j["chapters"].values():
                     if isinstance(ch, dict):
@@ -1125,39 +1283,265 @@ def run_ocr_audit(repo_root: Path, division_payloads: Sequence[Dict[str, Any]]) 
                         for tok in re.findall(r"[A-Za-z]+", val):
                             en_vocab.add(tok.lower())
 
+    la_vocab = missal_lexicon.MISSAL_LATIN_WORDS
+    ordo_la_vocab = la_vocab | missal_lexicon.ORDO_LATIN_EMBEDDED_ENGLISH_RUBRICS
+    temporal_en_latin_vocab = missal_lexicon.ENGLISH_EMBEDDED_LATIN_RUBRICS
+    allowed_caps = missal_lexicon.ALLOWED_UPPERCASE_WORDS
+    pure_la_vocab = (
+        la_vocab
+        - en_vocab
+        - temporal_en_latin_vocab
+        - {
+            "i", "a", "o", "in", "et", "ad", "de", "te", "me", "se", "ut", "si", "ex", "per", "pro",
+            "non", "cum", "est", "qui", "quae", "quod", "nos", "vos", "tu", "mi", "ne", "ac", "an",
+            "ab", "at", "id", "os", "sub", "quo", "qua", "cor", "rex", "pax", "lux", "via", "lex",
+        }
+    )
+    allowed_period_comma_abbrevs = {
+        "st", "ss", "ps", "v", "r", "p", "pp", "c", "ch", "chap", "vv", "etc", "viz", "sq", "ff",
+        "no", "nos", "jan", "feb", "mar", "apr", "aug", "sept", "oct", "nov", "dec",
+        "sun", "mon", "tue", "wed", "thu", "fri", "sat", "nat", "epiph", "pent",
+        "ap", "ev", "evang", "ep", "epist", "introit", "grad", "offert", "secr", "comm", "com",
+        "coll", "allel", "suppl", "adv", "advent", "concept", "coms", "exclus",
+        "mm", "mart", "conf", "virg", "archang", "arch", "ab", "bapt", "assumpt", "oct",
+        "e", "g", "b", "bl", "s", "m", "n", "k", "j", "d", "l",
+    }
+
     issues: List[str] = []
-    suspicious_chars = re.compile(r"[\u2014\u2013<>\\|^~•»«]")
+    suspicious_chars = re.compile(r"[\u2014\u2013<>\\|^~•»«_\ufffd#$£]")
     digit_noise = re.compile(
-        r"\b(?!(?:\d+(?:st|nd|rd|th)?|1[56789]\d\d|n\d+|628a|d[12]o?|romanmissaladapt00unknuoft))\w*\d\w*\b",
+        r"\b(?!(?:[1-9]\d*(?:st|nd|rd|th)|[12]d|d[12][ao]?|d2a|n\d+|628a|192a|romanmissaladapt00unknuoft))\w*\d\w*\b",
         re.IGNORECASE,
     )
-    allowed_abbr = {"pmf"}
+    roman_page_ref_re = re.compile(
+        r"^(?:x{0,3}(?:i{1,3}|iv|vi{0,3}|ix)|i{1,3}|xvi{1,2})[a-h]$",
+        re.IGNORECASE,
+    )
+    page_ref_ctx_re = re.compile(r"(?:p\.|pp\.|pages?|Calendar:?)(?:[^.\n]{0,24})$", re.IGNORECASE)
+    punct_patterns: Tuple[Tuple[str, re.Pattern[str]], ...] = (
+        ("glued-paren", re.compile(r"\)[A-Za-z]|[A-Za-z]\(")),
+        ("broken-paren-space", re.compile(r"\(\s+\S|\S\s+\)")),
+        ("inner-colon", re.compile(r"[A-Za-z]:[A-Za-z]")),
+        ("apostrophe-punct", re.compile(r"[A-Za-z]['’][.,/][A-Za-z]|(?:^|\s)[A-Za-z]['’][.,/]")),
+        ("mid-word-symbol", re.compile(r"[A-Za-z][?/][A-Za-z]")),
+        ("double-space", re.compile(r" {2,}")),
+        ("malformed-punct", re.compile(r",,|;\.|:\.")),
+    )
+    latin_bad_clusters = re.compile(r"\b\w*w\w*\b|\b[A-Za-z]*fl[bcdfghjklmnpqrstvwxz][A-Za-z]*\b", re.IGNORECASE)
+    contracted_english_re = re.compile(
+        r"\b(?:o['’]er|e['’]en|wond['’]ring|giv['’]n|diff['’]rence|heav['’]n|e['’]er|ne['’]er|ta['’]en|ev['’]ry)\b",
+        re.IGNORECASE,
+    )
+    allowed_latin_single = {"a", "e", "o"}
+
     for payload in division_payloads:
+        is_temporal_div = payload.get("division") == "tempora"
         for node in payload.get("nodes", []):
             nid = node["id"]
-            if nid.startswith("roman-missal:intro.calendar."):
-                continue
-            for fld in ("title", "text", "latin_text", "rubrics", "notes"):
+            is_ordo_node = nid.startswith("roman-missal:ordo.")
+            is_intro_div = nid.startswith("roman-missal:intro.")
+            active_la_vocab = ordo_la_vocab if is_ordo_node else la_vocab
+            for fld in ("title", "text", "latin_text", "latin_incipit", "rubrics", "notes"):
                 val = node.get(fld)
                 strs = val if isinstance(val, list) else ([val] if isinstance(val, str) else [])
+                is_latin_field = fld in ("latin_text", "latin_incipit")
                 for s in strs:
+                    contracted_spans = [cm.span() for cm in contracted_english_re.finditer(s)] if not is_latin_field else []
                     for m in suspicious_chars.finditer(s):
                         issues.append(f"{nid} [{fld}] char-noise: {s[max(0, m.start() - 12):m.end() + 12]!r}")
+                    for m in re.finditer(r"&", s):
+                        ctx = s[max(0, m.start() - 10):m.end() + 14]
+                        is_etc = bool(re.match(r"&c\.?\b", s[m.start():]) or re.search(r"&\s*c\.", ctx))
+                        is_title_amp = bool(
+                            re.search(r"Ap\.\s*&\s*Ev\.|Peter\s*&\s*Paul|BLAKE\s*&\s*SON", ctx)
+                            or (is_intro_div and re.search(r"[A-Za-z.,]\s+&\s+[A-Za-z]", ctx))
+                        )
+                        if not (is_etc or is_title_amp):
+                            issues.append(f"{nid} [{fld}] stray-ampersand: {ctx!r}")
+                    for m in re.finditer(r"\*", s):
+                        ctx = s[max(0, m.start() - 6):m.end() + 6]
+                        if is_temporal_div or re.search(
+                            r"[a-z]\*[a-z]|[A-Za-z]\*\d|\d\*[A-Za-z]|\*[a-z]{1,2}\*",
+                            ctx,
+                        ):
+                            issues.append(f"{nid} [{fld}] stray-asterisk: {ctx!r}")
+                    if s.count("(") != s.count(")") or s.count("[") != s.count("]"):
+                        issues.append(f"{nid} [{fld}] unbalanced-delimiter: {s[:100]!r}")
                     for m in digit_noise.finditer(s):
                         tok = m.group(0)
                         if any(ch.isalpha() for ch in tok):
                             issues.append(f"{nid} [{fld}] digit-noise: {tok!r}")
-                    if fld in ("title", "text", "rubrics") and en_vocab:
-                        unknown = [
-                            t
-                            for t in re.findall(r"\b[A-Za-z]{3,}\b", s)
-                            if t.lower() not in en_vocab
-                            and t.lower() not in missal_hocr.LATIN_FUNCTION_TOKENS
-                            and t.lower() not in allowed_abbr
-                        ]
-                        for u in unknown:
-                            if not u.isupper() and re.search(r"(?:[A-Z][a-z]*[A-Z]|^[b-df-hj-np-tv-z]{3}$)", u):
-                                issues.append(f"{nid} [{fld}] suspicious-token: {u!r}")
+                    if not (is_intro_div and nid == "roman-missal:intro.front_matter.table_of_contents"):
+                        for m in re.finditer(r"(?<!\.)\.\.(?!\.)|\.{4,}", s):
+                            issues.append(
+                                f"{nid} [{fld}] malformed-ellipsis: {s[max(0, m.start() - 12):m.end() + 12]!r}"
+                            )
+                    for m in re.finditer(r"\b([A-Za-z]+)\.,", s):
+                        stem = m.group(1).lower()
+                        prefix_before = s[max(0, m.start() - 4):m.start()]
+                        if (
+                            stem not in allowed_period_comma_abbrevs
+                            and not missal_lexicon.is_valid_roman_numeral(stem)
+                            and not re.match(r"^(?:i\.e|e\.g)\.,", s[max(0, m.start() - 2):m.end() + 2], re.IGNORECASE)
+                            and not (stem == "a" and is_intro_div and "Mass of A.," in s)
+                            and not prefix_before.endswith(".")
+                        ):
+                            issues.append(
+                                f"{nid} [{fld}] bad-period-comma: {m.group(0)!r} in {s[max(0, m.start() - 12):m.end() + 12]!r}"
+                            )
+                    if fld != "notes":
+                        for m in re.finditer(r"(?<![(\d.,/:-])\b0\s+[A-Za-z]{2,}\b", s):
+                            pref = s[max(0, m.start() - 10):m.start()]
+                            if not re.search(r"(?:p\.|No\.|from)\s*$", pref, re.IGNORECASE):
+                                issues.append(
+                                    f"{nid} [{fld}] standalone-digit-letter: {s[max(0, m.start() - 10):m.end() + 12]!r}"
+                                )
+                        for m in re.finditer(r"(?<![(\d.,/:-])\b1\s+[a-z]{2,}\b", s):
+                            pref = s[max(0, m.start() - 22):m.start()]
+                            tail_after = s[m.start() + 2:].lstrip()
+                            if (
+                                not re.search(
+                                    r"(?:No\.?|Nos\.?|p\.|pp\.|pages?|Jan\.|January|May|Table|Lesson|"
+                                    r"Post-Communion|c\.|chap\.|ch\.|v\.|vv\.|Sunday|Class|in|than|at|"
+                                    r"from|only|Rule|Note|Ps\.?|between)\s*$",
+                                    pref,
+                                    re.IGNORECASE,
+                                )
+                                and not re.match(r"^(?:and\s+2|or\s+2|to\s+\d|st\b)", tail_after, re.IGNORECASE)
+                            ):
+                                issues.append(
+                                    f"{nid} [{fld}] standalone-digit-letter: {s[max(0, m.start() - 12):m.end() + 12]!r}"
+                                )
+                    for pat_name, pat in punct_patterns:
+                        for m in pat.finditer(s):
+                            issues.append(
+                                f"{nid} [{fld}] {pat_name}: {s[max(0, m.start() - 14):m.end() + 14]!r}"
+                            )
+                    if is_temporal_div and fld == "text":
+                        la_run: List[str] = []
+                        for tk in re.findall(r"\b[A-Za-z]{2,}\b", s):
+                            if tk.lower() in pure_la_vocab:
+                                la_run.append(tk)
+                                if len(la_run) >= 3:
+                                    issues.append(f"{nid} [text] latin-bleed: {' '.join(la_run)!r}")
+                            else:
+                                la_run = []
+                        split_hit = missal_tempora_parser._detect_embedded_split(s, source_id=nid)
+                        if split_hit:
+                            pos, cpk, _ctitle, _cbody, _cch = split_hit
+                            frag = s[pos : pos + 100]
+                            if not re.search(
+                                r"\b(?:as\s+on|as\s+in|page\s+\d+|p\.\s*\d+|always\s+taken\s+from|vary\s+each\s+Sunday)\b",
+                                frag,
+                                re.IGNORECASE,
+                            ):
+                                issues.append(f"{nid} [text] embedded-part-header ({cpk}): {frag!r}")
+                        pk_base = re.sub(r"_\d+$", "", nid.split(".")[-1])
+                        stripped_s = s.strip()
+                        if (
+                            stripped_s
+                            and not node.get("poetry")
+                            and pk_base != "intro"
+                            and not re.search(r"[.!?:)\"'\u201d\u2019]$", stripped_s)
+                        ):
+                            issues.append(f"{nid} [text] truncated-ending: {stripped_s[-60:]!r}")
+                    if is_latin_field:
+                        for m in latin_bad_clusters.finditer(s):
+                            if not (
+                                is_ordo_node
+                                and m.group(0).lower()
+                                in (missal_lexicon.ORDO_LATIN_EMBEDDED_ENGLISH_RUBRICS | {"whom"})
+                            ):
+                                issues.append(f"{nid} [{fld}] latin-cluster: {m.group(0)!r}")
+
+                    for m in re.finditer(r"\b[A-Za-z]+\b", s):
+                        if any(cs <= m.start() and m.end() <= ce for cs, ce in contracted_spans):
+                            continue
+                        tok = m.group(0)
+                        low = tok.lower()
+                        # Check mixed-case OCR glitches like `fallDuub` or `THe`.
+                        if re.search(r"[a-z][A-Z]", tok) and not tok.startswith("Mc"):
+                            issues.append(
+                                f"{nid} [{fld}] mixed-case: {tok!r} in {s[max(0, m.start() - 10):m.end() + 10]!r}"
+                            )
+                            continue
+                        if re.fullmatch(r"[A-Z]{2,}[a-z]+", tok):
+                            stem_no_ord = re.sub(r"(?:st|nd|rd|th)$", "", tok)
+                            if not missal_lexicon.is_valid_roman_numeral(stem_no_ord):
+                                issues.append(
+                                    f"{nid} [{fld}] upper-lower-mix: {tok!r} in {s[max(0, m.start() - 10):m.end() + 10]!r}"
+                                )
+                                continue
+
+                        # Single-letter orphan check (ignoring period/paren-attached abbreviations like `V.`, `N.`, `(a)`).
+                        if len(tok) == 1:
+                            prev_ch = s[m.start() - 1] if m.start() > 0 else " "
+                            next_ch = s[m.end()] if m.end() < len(s) else " "
+                            if next_ch not in (".", ")", "'") and prev_ch not in ("(", "'"):
+                                if is_latin_field:
+                                    if low not in allowed_latin_single and not (tok in {"V", "R", "P", "C"}):
+                                        issues.append(
+                                            f"{nid} [{fld}] orphan-letter: {tok!r} in {s[max(0, m.start() - 12):m.end() + 12]!r}"
+                                        )
+                                else:
+                                    if tok == "X" or (
+                                        low == "x"
+                                        and page_ref_ctx_re.search(s[max(0, m.start() - 18):m.start()])
+                                    ):
+                                        continue
+                                    if nid.startswith("roman-missal:intro.calendar.") and tok in {"K", "M", "Q", "W"}:
+                                        continue
+                                    if low not in missal_lexicon.ALLOWED_ENGLISH_SINGLE_LETTERS and not (
+                                        tok in {"I", "O", "A", "V", "R", "P", "C"}
+                                    ):
+                                        issues.append(
+                                            f"{nid} [{fld}] orphan-letter: {tok!r} in {s[max(0, m.start() - 12):m.end() + 12]!r}"
+                                        )
+                            continue
+
+                        # All-caps audit.
+                        allow_both_langs = fld == "title"
+                        if tok.isupper() and len(tok) >= 2:
+                            if (
+                                missal_lexicon.is_valid_roman_numeral(tok)
+                                or tok in allowed_caps
+                                or (
+                                    low in active_la_vocab
+                                    if is_latin_field
+                                    else (
+                                        low in en_vocab
+                                        or (allow_both_langs and low in active_la_vocab)
+                                        or (nid.startswith("roman-missal:") and low in temporal_en_latin_vocab)
+                                    )
+                                )
+                            ):
+                                continue
+                            issues.append(
+                                f"{nid} [{fld}] all-caps-unknown: {tok!r} in {s[max(0, m.start() - 12):m.end() + 12]!r}"
+                            )
+                            continue
+
+                        # Lexicon pass.
+                        if missal_lexicon.is_valid_roman_numeral(tok):
+                            continue
+                        if not is_latin_field and roman_page_ref_re.fullmatch(tok):
+                            prefix = s[max(0, m.start() - 18):m.start()]
+                            if page_ref_ctx_re.search(prefix) or re.search(r"(?:and|to|-)\s*$", prefix):
+                                continue
+                        if is_latin_field:
+                            if low not in active_la_vocab:
+                                issues.append(
+                                    f"{nid} [{fld}] unknown-latin: {tok!r} in {s[max(0, m.start() - 12):m.end() + 12]!r}"
+                                )
+                        else:
+                            if (
+                                low not in en_vocab
+                                and not (allow_both_langs and low in active_la_vocab)
+                                and not (nid.startswith("roman-missal:") and low in temporal_en_latin_vocab)
+                            ):
+                                issues.append(
+                                    f"{nid} [{fld}] unknown-english: {tok!r} in {s[max(0, m.start() - 12):m.end() + 12]!r}"
+                                )
     return issues
 
 
@@ -1167,15 +1551,25 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser.add_argument("--source-dir", type=Path, default=None)
     parser.add_argument("--cache-dir", type=Path, default=None)
     parser.add_argument("--skip-download", action="store_true")
-    parser.add_argument("--divisions", default="intro,ordo")
+    parser.add_argument("--divisions", default="intro,ordo,tempora")
     parser.add_argument("--audit-ocr", action="store_true", help="Print any suspicious residual OCR tokens and exit.")
     args = parser.parse_args(argv)
 
     repo_root = args.repo_root.resolve()
-    requested = [d.strip().lower() for d in args.divisions.split(",") if d.strip()]
+    raw_requested = [d.strip().lower() for d in args.divisions.split(",") if d.strip()]
+    requested: List[str] = []
+    for item in raw_requested:
+        expanded = (
+            ["tempora_advent_lent", "tempora_easter_pentecost"]
+            if item == "tempora"
+            else [item]
+        )
+        for key in expanded:
+            if key not in requested:
+                requested.append(key)
     unknown = [d for d in requested if d not in DIVISION_INGESTERS]
     if unknown:
-        raise ValueError(f"Unsupported Roman Missal divisions: {unknown}. Supported: {sorted(DIVISION_INGESTERS)}")
+        raise ValueError(f"Unsupported Roman Missal divisions: {unknown}. Supported: {sorted(DIVISION_INGESTERS) + ['tempora']}")
 
     chocr_path, pn_path = resolve_or_download_source(
         repo_root,
@@ -1193,14 +1587,20 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
 
     work_dir = repo_root / "corpus" / "works" / WORK_SLUG
     payloads: List[Dict[str, Any]] = []
-    files_meta: List[Dict[str, Any]] = []
-    total_nodes = 0
-    total_citations = 0
+    filenames: List[str] = []
 
     for div_key in requested:
         filename, ingester = DIVISION_INGESTERS[div_key]
         payload = ingester(raw_pages, page_numbers, citation_parser, valid_dr_nodes)
         payloads.append(payload)
+        filenames.append(filename)
+
+    resolve_internal_missal_citations(work_dir, payloads)
+
+    files_meta: List[Dict[str, Any]] = []
+    total_nodes = 0
+    total_citations = 0
+    for filename, payload in zip(filenames, payloads):
         out_path = work_dir / filename
         write_deterministic_json(out_path, payload)
         div_nodes = len(payload["nodes"])
