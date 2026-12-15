@@ -15,7 +15,8 @@ Defines ordered `TemporalMassSpec` entries for:
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Dict, Optional, Tuple
+import re
+from typing import Dict, List, Optional, Tuple
 
 
 @dataclass(frozen=True)
@@ -1566,17 +1567,44 @@ PAGE_TO_LEAF: Dict[str, int] = {
 }
 
 
-def resolve_book_page_to_mass(page_key: str) -> Optional[str]:
+_ORDINALS_FOR_CONTEXT: Tuple[Tuple[re.Pattern[str], str], ...] = (
+    (re.compile(r"\b(?:1st|First)\s+Sunday", re.IGNORECASE), "First Sunday"),
+    (re.compile(r"\b(?:2nd|Second)\s+Sunday", re.IGNORECASE), "Second Sunday"),
+    (re.compile(r"\b(?:3rd|Third)\s+Sunday", re.IGNORECASE), "Third Sunday"),
+    (re.compile(r"\b(?:4th|Fourth)\s+Sunday", re.IGNORECASE), "Fourth Sunday"),
+    (re.compile(r"\b(?:5th|Fifth)\s+Sunday", re.IGNORECASE), "Fifth Sunday"),
+    (re.compile(r"\b(?:6th|Sixth)\s+Sunday", re.IGNORECASE), "Sixth Sunday"),
+    (re.compile(r"\bTrinity\b", re.IGNORECASE), "Trinity"),
+    (re.compile(r"\bCorpus\s+Christi\b", re.IGNORECASE), "Corpus Christi"),
+    (re.compile(r"\bEpiphany\b", re.IGNORECASE), "Epiphany"),
+    (re.compile(r"\bEaster\b", re.IGNORECASE), "Easter"),
+    (re.compile(r"\bPentecost\b", re.IGNORECASE), "Pentecost"),
+    (re.compile(r"\bAdvent\b", re.IGNORECASE), "Advent"),
+)
+
+
+def resolve_book_page_to_mass(page_key: str, context: str = "") -> Optional[str]:
     """Return the primary `mass_id` located on a normalized Temporal book page key (e.g. '281' or 's63')."""
     norm = page_key.lower().replace(".", "").replace(" ", "")
     leaf = PAGE_TO_LEAF.get(norm)
     if leaf is None:
         return None
+    candidates: List[Tuple[int, TemporalMassSpec, LeafSlice]] = []
     for spec in (*TEMPORA_ADVENT_LENT_SPECS, *TEMPORA_EASTER_PENTECOST_SPECS):
         for sl in spec.slices:
-            if sl.leaf == leaf and sl.y_min == 0:
-                return spec.mass_id
-    for spec in (*TEMPORA_ADVENT_LENT_SPECS, *TEMPORA_EASTER_PENTECOST_SPECS):
-        if any(sl.leaf == leaf for sl in spec.slices):
-            return spec.mass_id
-    return None
+            if sl.leaf == leaf:
+                y_hi = sl.y_max if sl.y_max is not None else 2404
+                span = max(0, y_hi - sl.y_min)
+                candidates.append((span, spec, sl))
+    if not candidates:
+        return None
+    if context:
+        for pat, title_frag in _ORDINALS_FOR_CONTEXT:
+            if pat.search(context):
+                for span, spec, _ in sorted(candidates, key=lambda item: item[0], reverse=True):
+                    if title_frag.lower() in spec.title.lower():
+                        return spec.mass_id
+    # Default: pick the Mass occupying the greatest vertical span on this leaf
+    # (so trailing 2-5 line ends from the previous Mass do not shadow the new Mass starting on the page).
+    best_span, best_spec, _ = max(candidates, key=lambda item: item[0])
+    return best_spec.mass_id

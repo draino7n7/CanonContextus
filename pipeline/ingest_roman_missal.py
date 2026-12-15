@@ -326,7 +326,14 @@ def _build_node(
         sources = list(citation_sources) if citation_sources else [node["text"], *(clean_rubrics), *(clean_notes)]
         cits = extract_vulgate_citations(citation_parser, valid_dr_nodes or set(), sources)
         if cits:
-            node["citations"] = cits
+            deduped_cits: List[Dict[str, str]] = []
+            seen_cits: Set[str] = set()
+            for c in cits:
+                tgt = str(c.get("target") or "")
+                if tgt and tgt not in seen_cits:
+                    seen_cits.add(tgt)
+                    deduped_cits.append(c)
+            node["citations"] = deduped_cits
     return node
 
 
@@ -1280,9 +1287,28 @@ def run_ocr_audit(repo_root: Path, division_payloads: Sequence[Dict[str, Any]]) 
     ordo_la_vocab = la_vocab | missal_lexicon.ORDO_LATIN_EMBEDDED_ENGLISH_RUBRICS
     temporal_en_latin_vocab = missal_lexicon.ENGLISH_EMBEDDED_LATIN_RUBRICS
     allowed_caps = missal_lexicon.ALLOWED_UPPERCASE_WORDS
+    pure_la_vocab = (
+        la_vocab
+        - en_vocab
+        - temporal_en_latin_vocab
+        - {
+            "i", "a", "o", "in", "et", "ad", "de", "te", "me", "se", "ut", "si", "ex", "per", "pro",
+            "non", "cum", "est", "qui", "quae", "quod", "nos", "vos", "tu", "mi", "ne", "ac", "an",
+            "ab", "at", "id", "os", "sub", "quo", "qua", "cor", "rex", "pax", "lux", "via", "lex",
+        }
+    )
+    allowed_period_comma_abbrevs = {
+        "st", "ss", "ps", "v", "r", "p", "pp", "c", "ch", "chap", "vv", "etc", "viz", "sq", "ff",
+        "no", "nos", "jan", "feb", "mar", "apr", "aug", "sept", "oct", "nov", "dec",
+        "sun", "mon", "tue", "wed", "thu", "fri", "sat", "nat", "epiph", "pent",
+        "ap", "ev", "evang", "ep", "epist", "introit", "grad", "offert", "secr", "comm", "com",
+        "coll", "allel", "suppl", "adv", "advent", "concept", "coms", "exclus",
+        "mm", "mart", "conf", "virg", "archang", "arch", "ab", "bapt", "assumpt", "oct",
+        "e", "g", "b", "bl", "s", "m", "n", "k", "j", "d", "l",
+    }
 
     issues: List[str] = []
-    suspicious_chars = re.compile(r"[\u2014\u2013<>\\|^~•»«_\ufffd]")
+    suspicious_chars = re.compile(r"[\u2014\u2013<>\\|^~•»«_\ufffd#$£]")
     digit_noise = re.compile(
         r"\b(?!(?:[1-9]\d*(?:st|nd|rd|th)|[12]d|d[12][ao]?|d2a|n\d+|628a|192a|romanmissaladapt00unknuoft))\w*\d\w*\b",
         re.IGNORECASE,
@@ -1299,6 +1325,7 @@ def run_ocr_audit(repo_root: Path, division_payloads: Sequence[Dict[str, Any]]) 
         ("apostrophe-punct", re.compile(r"[A-Za-z]['’][.,/][A-Za-z]|(?:^|\s)[A-Za-z]['’][.,/]")),
         ("mid-word-symbol", re.compile(r"[A-Za-z][?/][A-Za-z]")),
         ("double-space", re.compile(r" {2,}")),
+        ("malformed-punct", re.compile(r",,|;\.|:\.")),
     )
     latin_bad_clusters = re.compile(r"\b\w*w\w*\b|\b[A-Za-z]*fl[bcdfghjklmnpqrstvwxz][A-Za-z]*\b", re.IGNORECASE)
     contracted_english_re = re.compile(
@@ -1308,9 +1335,11 @@ def run_ocr_audit(repo_root: Path, division_payloads: Sequence[Dict[str, Any]]) 
     allowed_latin_single = {"a", "e", "o"}
 
     for payload in division_payloads:
+        is_temporal_div = payload.get("division") == "tempora"
         for node in payload.get("nodes", []):
             nid = node["id"]
             is_ordo_node = nid.startswith("roman-missal:ordo.")
+            is_intro_div = nid.startswith("roman-missal:intro.")
             active_la_vocab = ordo_la_vocab if is_ordo_node else la_vocab
             for fld in ("title", "text", "latin_text", "latin_incipit", "rubrics", "notes"):
                 val = node.get(fld)
@@ -1320,17 +1349,102 @@ def run_ocr_audit(repo_root: Path, division_payloads: Sequence[Dict[str, Any]]) 
                     contracted_spans = [cm.span() for cm in contracted_english_re.finditer(s)] if not is_latin_field else []
                     for m in suspicious_chars.finditer(s):
                         issues.append(f"{nid} [{fld}] char-noise: {s[max(0, m.start() - 12):m.end() + 12]!r}")
+                    for m in re.finditer(r"&", s):
+                        ctx = s[max(0, m.start() - 10):m.end() + 14]
+                        is_etc = bool(re.match(r"&c\.?\b", s[m.start():]) or re.search(r"&\s*c\.", ctx))
+                        is_title_amp = bool(
+                            re.search(r"Ap\.\s*&\s*Ev\.|Peter\s*&\s*Paul|BLAKE\s*&\s*SON", ctx)
+                            or (is_intro_div and re.search(r"[A-Za-z.,]\s+&\s+[A-Za-z]", ctx))
+                        )
+                        if not (is_etc or is_title_amp):
+                            issues.append(f"{nid} [{fld}] stray-ampersand: {ctx!r}")
+                    for m in re.finditer(r"\*", s):
+                        ctx = s[max(0, m.start() - 6):m.end() + 6]
+                        if is_temporal_div or re.search(
+                            r"[a-z]\*[a-z]|[A-Za-z]\*\d|\d\*[A-Za-z]|\*[a-z]{1,2}\*",
+                            ctx,
+                        ):
+                            issues.append(f"{nid} [{fld}] stray-asterisk: {ctx!r}")
                     if s.count("(") != s.count(")") or s.count("[") != s.count("]"):
                         issues.append(f"{nid} [{fld}] unbalanced-delimiter: {s[:100]!r}")
                     for m in digit_noise.finditer(s):
                         tok = m.group(0)
                         if any(ch.isalpha() for ch in tok):
                             issues.append(f"{nid} [{fld}] digit-noise: {tok!r}")
+                    if not (is_intro_div and nid == "roman-missal:intro.front_matter.table_of_contents"):
+                        for m in re.finditer(r"(?<!\.)\.\.(?!\.)|\.{4,}", s):
+                            issues.append(
+                                f"{nid} [{fld}] malformed-ellipsis: {s[max(0, m.start() - 12):m.end() + 12]!r}"
+                            )
+                    for m in re.finditer(r"\b([A-Za-z]+)\.,", s):
+                        stem = m.group(1).lower()
+                        prefix_before = s[max(0, m.start() - 4):m.start()]
+                        if (
+                            stem not in allowed_period_comma_abbrevs
+                            and not missal_lexicon.is_valid_roman_numeral(stem)
+                            and not re.match(r"^(?:i\.e|e\.g)\.,", s[max(0, m.start() - 2):m.end() + 2], re.IGNORECASE)
+                            and not (stem == "a" and is_intro_div and "Mass of A.," in s)
+                            and not prefix_before.endswith(".")
+                        ):
+                            issues.append(
+                                f"{nid} [{fld}] bad-period-comma: {m.group(0)!r} in {s[max(0, m.start() - 12):m.end() + 12]!r}"
+                            )
+                    if fld != "notes":
+                        for m in re.finditer(r"(?<![(\d.,/:-])\b0\s+[A-Za-z]{2,}\b", s):
+                            pref = s[max(0, m.start() - 10):m.start()]
+                            if not re.search(r"(?:p\.|No\.|from)\s*$", pref, re.IGNORECASE):
+                                issues.append(
+                                    f"{nid} [{fld}] standalone-digit-letter: {s[max(0, m.start() - 10):m.end() + 12]!r}"
+                                )
+                        for m in re.finditer(r"(?<![(\d.,/:-])\b1\s+[a-z]{2,}\b", s):
+                            pref = s[max(0, m.start() - 22):m.start()]
+                            tail_after = s[m.start() + 2:].lstrip()
+                            if (
+                                not re.search(
+                                    r"(?:No\.?|Nos\.?|p\.|pp\.|pages?|Jan\.|January|May|Table|Lesson|"
+                                    r"Post-Communion|c\.|chap\.|ch\.|v\.|vv\.|Sunday|Class|in|than|at|"
+                                    r"from|only|Rule|Note|Ps\.?|between)\s*$",
+                                    pref,
+                                    re.IGNORECASE,
+                                )
+                                and not re.match(r"^(?:and\s+2|or\s+2|to\s+\d|st\b)", tail_after, re.IGNORECASE)
+                            ):
+                                issues.append(
+                                    f"{nid} [{fld}] standalone-digit-letter: {s[max(0, m.start() - 12):m.end() + 12]!r}"
+                                )
                     for pat_name, pat in punct_patterns:
                         for m in pat.finditer(s):
                             issues.append(
                                 f"{nid} [{fld}] {pat_name}: {s[max(0, m.start() - 14):m.end() + 14]!r}"
                             )
+                    if is_temporal_div and fld == "text":
+                        la_run: List[str] = []
+                        for tk in re.findall(r"\b[A-Za-z]{2,}\b", s):
+                            if tk.lower() in pure_la_vocab:
+                                la_run.append(tk)
+                                if len(la_run) >= 3:
+                                    issues.append(f"{nid} [text] latin-bleed: {' '.join(la_run)!r}")
+                            else:
+                                la_run = []
+                        split_hit = missal_tempora_parser._detect_embedded_split(s, source_id=nid)
+                        if split_hit:
+                            pos, cpk, _ctitle, _cbody, _cch = split_hit
+                            frag = s[pos : pos + 100]
+                            if not re.search(
+                                r"\b(?:as\s+on|as\s+in|page\s+\d+|p\.\s*\d+|always\s+taken\s+from|vary\s+each\s+Sunday)\b",
+                                frag,
+                                re.IGNORECASE,
+                            ):
+                                issues.append(f"{nid} [text] embedded-part-header ({cpk}): {frag!r}")
+                        pk_base = re.sub(r"_\d+$", "", nid.split(".")[-1])
+                        stripped_s = s.strip()
+                        if (
+                            stripped_s
+                            and not node.get("poetry")
+                            and pk_base != "intro"
+                            and not re.search(r"[.!?:)\"'\u201d\u2019]$", stripped_s)
+                        ):
+                            issues.append(f"{nid} [text] truncated-ending: {stripped_s[-60:]!r}")
                     if is_latin_field:
                         for m in latin_bad_clusters.finditer(s):
                             if not (

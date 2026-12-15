@@ -173,6 +173,42 @@ LATIN_FUNCTION_TOKENS: frozenset[str] = frozenset(
         "kyrie",
         "eleison",
         "praesta",
+        "ave",
+        "maria",
+        "gratia",
+        "plena",
+        "tecum",
+        "benedicta",
+        "mulieribus",
+        "fructus",
+        "ventris",
+        "illumina",
+        "oculos",
+        "obdormiam",
+        "morte",
+        "dicat",
+        "sacerdotes",
+        "panes",
+        "incensum",
+        "erunt",
+        "quoniam",
+        "alleluia",
+        "allel",
+        "psalmus",
+        "introitus",
+        "graduale",
+        "offertorium",
+        "communio",
+        "magnificat",
+        "quicumque",
+        "orantes",
+        "petitis",
+        "credite",
+        "oculi",
+        "omnium",
+        "sperant",
+        "panis",
+        "angelorum",
         "digneris",
         "aeterne",
         "aeternam",
@@ -580,10 +616,15 @@ def strip_running_headers_and_footers(
     lines: Sequence[HocrLine],
     page_width: int,
     page_height: int,
+    *,
+    preserve_bottom_words: bool = False,
 ) -> List[HocrLine]:
     """
     Filter top running titles/folio numbers and bottom sheet signature marks while
     preserving body prose on pages where top body lines sit unusually high (`y0 ~ 0.049*ph`).
+    When `preserve_bottom_words=True`, short trailing prose words at the bottom of a page
+    (such as `"Thee."`, `"luia."`, `"world."`, `"Lord!"`, `"Amen."`) are never discarded as
+    printer signature marks.
     """
     header_y = int(page_height * 0.062)
     top_edge_y = int(page_height * 0.044)
@@ -604,12 +645,23 @@ def strip_running_headers_and_footers(
             if lowercase_words < 2:
                 continue
         if line.y0 > footer_y and line.width < max_sig_w:
+            if preserve_bottom_words:
+                txt = line.text.strip()
+                # Strip only printer sheet signature marks / numeric folios / glyph noise,
+                # preserving trailing prose lines like `Thee.`, `luia.`, `world.`, `me.`, `A mm.`.
+                is_prose_tail = bool(
+                    re.match(r"^[.'\"]?[A-Za-z]{2,}(?:\s+[A-Za-z]{2,})*[.!?,;]$", txt)
+                    and not (line.x0 > page_width * 0.65 and re.fullmatch(r"[A-Za-z]{1,2}\d*[*.,']?", txt))
+                )
+                if is_prose_tail:
+                    kept.append(line)
+                    continue
             continue
         kept.append(line)
     return kept
 
 
-_AMBIGUOUS_LANG_TOKENS: frozenset[str] = frozenset({"in", "me"})
+_AMBIGUOUS_LANG_TOKENS: frozenset[str] = frozenset({"in", "me", "a", "o", "te", "ad", "an", "si"})
 
 
 def classify_language_hints(text: str, *, neutral_homographs: bool = False) -> Tuple[int, int]:
@@ -676,6 +728,7 @@ def extract_page_lines(
     *,
     strip_headers: bool = True,
     merge_fragments: bool = True,
+    preserve_bottom_words: bool = False,
 ) -> Tuple[int, int, List[HocrLine]]:
     """Parse word-level tight bounding boxes and `HocrLine`s from one `ocr_page` HTML chunk."""
     page_m = _BBOX_RE.search(page_html[:500])
@@ -713,7 +766,9 @@ def extract_page_lines(
             )
 
     if strip_headers:
-        lines = strip_running_headers_and_footers(lines, pw, ph)
+        lines = strip_running_headers_and_footers(
+            lines, pw, ph, preserve_bottom_words=preserve_bottom_words
+        )
     if merge_fragments and lines:
         lines = _merge_same_baseline_fragments(lines)
     return pw, ph, lines
@@ -1339,36 +1394,36 @@ class TemporalRow:
 
 _READING_MARGIN_PREFIX_RE = re.compile(
     r"^(?:[BEKR]?[Pp][iuo]?[st][tl]+|Epist\w*|Epitt\w*|Bpist\w*|Kpist\w*|Epiet\w*|Bput\w*|Spitt\w*|Spist\w*|A>xf|"
-    r"Ep|Bp|Sp|B/?\.\.V|Eiri\*?t|Kpiit\w*|KIHH|•?pur|Up|Uu|Bf|"
-    r"G[o0a9][sx*»]?[pP]\w*|Got[p}]\w*|Gu[sx]p\w*|Qo\*p\w*|Qotp\w*|Cos|0osp|0«tp\w*|Ootp\w*|Giu,?p\w*|Gap|Bospel\w*|Oospel\w*|"
-    r"Gotjxt\w*|Q\*\*f\*l|Gasp|GO\*P|Go\*pft|\(rotpei|\(?kup|\(?imp|\(?h\xbb!|<\?\xbbT|&MP|&\*p|\xab\xab\*/>|iotp|ueip|\u2022?Go\*\??-?|\xab\xab/\*/|"
+    r"Ep|Bp|Sp|B/?\.\.V|Eiri\*?t|Kpiit\w*|KIHH|•?pur|Up|Uu|Bf|B\?»t|"
+    r"G[o0a9ni][sx*»]?[pP]\w*|Gnsp\w*|Goap|Gusp|G0sp|G08p|G0xp|Gotp|Got[p}]\w*|Gu[sx]p\w*|Qo\*p\w*|Qotp\w*|Cos|0osp|0«tp\w*|Ootp\w*|Giu,?p\w*|Gap|Bospel\w*|Oospel\w*|"
+    r"Gotjxt\w*|Q\*\*f\*l|Gasp|GO\*P|Go\*pft|9otp\w*|tto\*p\w*|v<wjW|Oov-?|fop|finsprl|\(toy|vw\.?l|\(rotpei|\(?kup|\(?imp|\(?h\xbb!>?|<\?\xbbT|&MP|&\*p|\xab\xab\*/>|iotp|ueip|\u2022?Go\*\??-?|\xab\xab/\*/|"
     r"Less\w*|Lect\w*|Lest\w*|Ltnon|Lesa|Luon|Lmon|Lta|Laton|Srutu|Proph\w*|Propk\w*|Prop\*|froph\w*|fnypk|Pnph\w*)$",
     re.IGNORECASE,
 )
 _BOOK_ONLY_MARGIN_RE = re.compile(
-    r"^(?:Rom|Kom|Bom|Itom|-Bow|Kings|Kii<i|Cor|Co|Qor|Oor|o>r|Ow|#r|or|Gal|0o/|Qaiat|Eph|Phil|PkU|Col|Thess|Heb|Tim|Acts|Actt\*?|A<:t\*|"
-    r"Pet|Peters|ftt|Jas|Matt|Mdt|dfatt|3lau|Halt|Mark|ark|Luke|Lute|John|Jofm|Joi,,i|Jni|Uohn|y«A»»|"
+    r"^(?:Rom|Kom|Bom|Itom|-Bow|RM»|Kings|Kii<i|Cor|Co|Qor|Oor|o>r|Ow|#r|or|<>r|Gal|0o/|Qaiat|Eph|Phil|PkU|Col|Thess|Heb|Tim|Acts|Actt\*?|A<:t\*|"
+    r"Pet|Peters|ftt|Jas|Matt|9latt|Mdt|dfatt|\^iatt|3lau|Halt|Mark|ark|Luke|Lute|John|Jofm|Joi,,i|Jni|Uohn|y«A»»|"
     r"Isa|Is|ha|Jer|J\*r|Ezek|Ezech|Dan|Exod|Ex|Ejco|Gen|0«H|Deut|Dwt|Joel|Jotl|Jon|Jonas|Jonns|Wis|Prov|Cant|Bar|Baruch)\.?$",
     re.IGNORECASE,
 )
 _CHAPTER_LINE1_RE = re.compile(
-    r"^(?:[cer<][.,;:]|[ce]\s+\d|chap\.?|cimp\.?|v\.|\d{1,3}(?:[.,:;]|$)|"
-    r"[ilbs»y]{1,2}[.,]|['*]?\d{1,2}[-~]\d{1,2}|-\*'\*|"
-    r"(?:Matt|Mark|Luke|John|Jofm|Jukn|Rom|Cor|Gal|Eph|Phil|Col|Thess|r/<c«|Heb|Tim|Acts|Pet|Peters|Jas|"
+    r"^(?:[cer<«][.,;:\s]*|[ce]\s*\d|chap\.?|cimp\.?|v\.|\d{1,3}(?:[.,:;»-]|$)|"
+    r"[ilbs»y*'\u2022]{1,3}[.,]|['*]?\d{1,2}[-~]\d{1,2}|-\*'\*|b\d\b|A\s+iw|"
+    r"(?:Matt|9latt|Mark|Luke|John|Jofm|Jukn|Rom|Cor|Gal|Eph|Phil|Col|Thess|r/<c«|Heb|Tim|Acts|Pet|Peters|Jas|"
     r"Is|Isa|It|Jer|J\*r|Ex|Exod|Ez|Gen|Otn|Deut|Dwt|Dan|Joel|Jotl|Jon|Wis|Prov|Cant|Ezech|Bar|3\s*Kii|Kings)\b)",
     re.IGNORECASE,
 )
 _DROP_CAP_TAIL_TOKEN_RE = re.compile(
-    r"^(?:[\\/_|\[\]{}()~^*]{1,5}|[\\/_|'\^£]?[A-Za-z0-9]{1,2}[\\/_|\)\]\^]+|[\\/_|£][A-Za-z0-9]{1,2}|"
-    r"vJ|vj|ll|l|j|J|V|U|D|A|O|1|11|111|IT|JT|VJ|IJ|IV|jj|Jj|jl|J_\)|J_|£\)|j\\|\\j|\]J|\.\^)$",
+    r"^(?:[\\/_|\[\]{}()~^*\u2022.'\",`]+|[\\/_|'\^£]?[A-Za-z0-9]{1,2}[\\/_|\)\]\^]+|[\\/_|£][A-Za-z0-9]{1,2}|"
+    r"7~u|vJ|vj|ll|l|j|J|V|U|D|A|O|1|11|111|IT|JT|VJ|IJ|IV|jj|Jj|jl|J_\)|J_|£\)|j\\|\\j|\]J|\.\^|y)$",
 )
 _DROP_CAP_BODY_OPENER_RE = re.compile(
-    r"^(?:BRETHREN|RETHREN|DRETHKEX|DEAKLY|EARLY|TvEAKLY|DEARLY|BELOVED|"
-    r"THUS|mHTTS|PAUL|\"HAUL|GOD|pOD|AND|THE|eurpHE|HEAR|ISRAEL|"
+    r"^(?:BRETHREN|RETHREN|THIKTHKEN|DRETHKEX|DEAKLY|EARLY|TvEAKLY|DEARLY|BELOVED|"
+    r"THUS|mHTTS|PAUL|\"HAUL|GOD|pOD|AND|THE|eurpHE|HEAR|ISRAEL|WHEN|"
     r"AT|IN|TN|JN|JX|THAT)\b",
 )
 _GLUED_MARGIN_DROP_CAP_RE = re.compile(
-    r"^(.{2,14}?[.,/\\]+)(p?RETHREN\w*|DRETHREN\w*|BRETHREN\w*|EARLY\w*|AT\b|IN\b|J\\|\\J|j\\)$",
+    r"^(.{2,14}?[.,/\\]+)(p?RETHREN\w*|DRETHREN\w*|BRETHREN\w*|EARLY\w*|WHEN\b|AT\b|IN\b|J\\|\\J|j\\)$",
 )
 _STATION_LINE_RE = re.compile(
     r"^(?:In\s+R[o0]me\s*,?\s+)?(?:The|Tht|Thf|Tfif|Tlif|7\s*\*|Tkt|Tltt|Tit'|7\s*\*\s*\.)\s+S(?:tation|tat[iu]o[mn]|l[ae]t[iu]m|tntion|latimi|t\.?t\.?on)\b",
@@ -1480,7 +1535,9 @@ def extract_temporal_rows(page_html: str) -> List[TemporalRow]:
     Readings/Prophecies while cleaning woodcut drop-cap ornament artifacts, and identifies
     centered headings and Roman station lines.
     """
-    pw, ph, lines = extract_page_lines(page_html, strip_headers=True, merge_fragments=True)
+    pw, ph, lines = extract_page_lines(
+        page_html, strip_headers=True, merge_fragments=True, preserve_bottom_words=True
+    )
     if not lines:
         return []
     bands = pair_same_band_lines(lines)
@@ -1489,11 +1546,89 @@ def extract_temporal_rows(page_html: str) -> List[TemporalRow]:
 
     band_words: List[List[HocrWord]] = [_words_for_band(b) for b in bands]
     margin_consumed: Dict[int, List[HocrWord]] = {}
+    synthetic_margin_cue: Dict[int, str] = {}
     clean_words_by_idx: Dict[int, List[HocrWord]] = {}
 
     for i, words in enumerate(band_words):
         if not words or i in clean_words_by_idx:
             continue
+        nxt = band_words[i + 1] if i + 1 < len(band_words) else []
+        dy_nxt = (nxt[0].y0 - bands[i][0].y0) if nxt else 999
+
+        # Handle the rare red-ink Reading opener cases where ABBYY dropped the left-margin cue + drop-cap word.
+        if words[0].x0 >= int(pw * 0.35) and 0 < dy_nxt <= 75 and len(words) >= 3:
+            line0_join = " ".join(w.text for w in words[:5])
+            nxt_join = " ".join(w.text for w in nxt) if nxt else ""
+            if line0_join.startswith("beloved, Be") and "prayer" in nxt_join.lower():
+                synthetic_margin_cue[i] = "Epistle, 1 Pet. c. 4, 7-11."
+                clean_words_by_idx[i] = [
+                    HocrWord(x0=words[0].x0 - 120, y0=words[0].y0, x1=words[0].x0 - 10, y1=words[0].y1, text="DEARLY"),
+                    *words,
+                ]
+                in_idx = next((idx_w for idx_w, ww in enumerate(nxt) if ww.text.lower() == "in" and ww.x0 >= 380), 0)
+                if in_idx > 0:
+                    clean_words_by_idx[i + 1] = list(nxt[in_idx:])
+                continue
+            if line0_join.startswith("the days of Pentecost") and "plished," in nxt_join:
+                synthetic_margin_cue[i] = "Lesson, Acts c. 2, 1-11."
+                clean_words_by_idx[i] = [
+                    HocrWord(x0=words[0].x0 - 120, y0=words[0].y0, x1=words[0].x0 - 10, y1=words[0].y1, text="WHEN"),
+                    *words,
+                ]
+                pl_idx = next((idx_w for idx_w, ww in enumerate(nxt) if "plished" in ww.text), 0)
+                if pl_idx > 0:
+                    clean_words_by_idx[i + 1] = list(nxt[pl_idx:])
+                continue
+            if line0_join.startswith("EN, ") and "tribulations" in nxt_join:
+                synthetic_margin_cue[i] = "Epistle, Eph. c. 3, 13-21."
+                clean_words_by_idx[i] = [
+                    HocrWord(x0=words[0].x0 - 120, y0=words[0].y0, x1=words[0].x0 - 2, y1=words[0].y1, text="BRETHREN,"),
+                    *words[1:],
+                ]
+                tr_idx = next((idx_w for idx_w, ww in enumerate(nxt) if "tribulations" in ww.text), 0)
+                if tr_idx > 0:
+                    clean_words_by_idx[i + 1] = list(nxt[tr_idx:])
+                continue
+            if line0_join.startswith("See how you") and nxt and nxt[0].x0 >= int(pw * 0.35):
+                synthetic_margin_cue[i] = "Epistle, Eph. c. 5, 15-21."
+                clean_words_by_idx[i] = [
+                    HocrWord(x0=words[0].x0 - 150, y0=words[0].y0, x1=words[0].x0 - 10, y1=words[0].y1, text="BRETHREN,"),
+                    *words,
+                ]
+                continue
+
+        # Handle reversed 2-line margin cue (`4 T tlmt time,...` on Line 0, `9latt. 2S._^\_ the Bon` on Line 1).
+        if (
+            int(pw * 0.14) <= words[0].x0 <= int(pw * 0.25)
+            and 0 < dy_nxt <= 75
+            and nxt
+            and nxt[0].x0 <= int(pw * 0.12)
+            and len(words) >= 3
+        ):
+            head3 = " ".join(w.text for w in words[:4])
+            if re.match(r"^(?:[4AI1l*{£]\s+T|AT)\s+t[lh][a-z]{2,3}\s+time\b", head3, re.I):
+                split1 = 0
+                while split1 < len(nxt) and nxt[split1].x1 < words[0].x0 + 60:
+                    tok = nxt[split1].text
+                    if split1 > 0 and re.match(r"^(?:the|a|an|and|in|of|to|his|jesus)$", tok, re.I):
+                        break
+                    split1 += 1
+                if split1 >= 1:
+                    margin_consumed[i] = [
+                        HocrWord(x0=nxt[0].x0, y0=words[0].y0, x1=nxt[0].x1, y1=words[0].y1, text="Gosp."),
+                        *nxt[:split1],
+                    ]
+                    if words[0].text in {"4", "I", "1", "l", "*", "{", "£"} and words[1].text == "T":
+                        clean_words_by_idx[i] = [
+                            HocrWord(x0=words[0].x0, y0=words[0].y0, x1=words[1].x1, y1=words[1].y1, text="AT"),
+                            *words[2:],
+                        ]
+                    else:
+                        clean_words_by_idx[i] = list(words)
+                    if split1 < len(nxt):
+                        clean_words_by_idx[i + 1] = list(nxt[split1:])
+                    continue
+
         # Detect 2-line left-margin Scripture cue: Line 0 `[Epist., Rom.] [DROP_CAP + text]`,
         # Line 1 `[c. 13, 11-14.] [optional drop-cap tail] [indented text]`.
         first_t = words[0].text
@@ -1502,7 +1637,7 @@ def extract_temporal_rows(page_html: str) -> List[TemporalRow]:
         head_clean = re.sub(r"[^A-Za-z0-9]", "", first_head)
         second_clean = re.sub(r"[^A-Za-z0-9]", "", words[1].text) if len(words) >= 2 else ""
         _NON_READING_PREFIX_RE = re.compile(
-            r"^(?:Col+[eu]|C[o0][\"']|MUct|OMt|Int[re]|lnt[.,-]|Mfait|Grad|Or[rw]|Tract|Offert|0/f|Secr|Sxrett|P\.?\s*C|r\.?\s*Com|Post|\d+[.,]|I\.|[VR]\.|[a-z]{4,}$|Through\b|Others?\b)",
+            r"^(?:Col+[eu]|C[o0][\"']|MUct|OMt|Int[re]|lnt[.,-]|Mfait|Grad|Or[rw]|Tract|Offert|0/f|Otf|Secr|Sxrett|S[ec]cr|P\.?\s*C|r\.?\s*Com|C/iNtn|Post|\d+[.,]|I\.|[VR]\.|[a-z]{4,}$|Through\b|Others?\b)",
             re.IGNORECASE,
         )
         has_reading_label = not _NON_READING_PREFIX_RE.match(first_t) and bool(
@@ -1511,30 +1646,42 @@ def extract_temporal_rows(page_html: str) -> List[TemporalRow]:
             or _READING_MARGIN_PREFIX_RE.match(first_clean)
             or _READING_MARGIN_PREFIX_RE.match(head_clean)
             or _BOOK_ONLY_MARGIN_RE.match(first_clean)
-            or (re.fullmatch(r"[1-4]|12?", first_clean) and _BOOK_ONLY_MARGIN_RE.match(second_clean))
+            or (re.fullmatch(r"[1-4lI]|12?", first_clean) and _BOOK_ONLY_MARGIN_RE.match(second_clean))
             or (
                 i + 1 < len(band_words)
-                and bool(_CHAPTER_LINE1_RE.match(band_words[i + 1][0].text))
-                and bool(re.match(r"^[(\[*•&'\d\"0-9A-Za-z]{2,12}[.,:;*»!?~'\"]*$", first_t))
-                and any(
-                    _DROP_CAP_BODY_OPENER_RE.match(re.sub(r"[^A-Za-z]", "", w.text))
-                    for w in words[1:4]
+                and 0 < dy_nxt <= 74
+                and (
+                    bool(_CHAPTER_LINE1_RE.match(nxt[0].text))
+                    or (len(nxt[0].text) <= 8 and nxt[0].x0 < int(pw * 0.20) and nxt[0].x1 < int(pw * 0.25))
+                )
+                and bool(re.match(r"^[(\[*•&'\"0-9A-Za-z<v]{1,12}[.,:;*»!?~'\"]*$", first_t))
+                and (
+                    any(
+                        _DROP_CAP_BODY_OPENER_RE.match(re.sub(r"[^A-Za-z]", "", w.text))
+                        for w in words[1:5]
+                    )
+                    or bool(
+                        re.search(
+                            r"\b(?:[4AI1l*{£]\s+T|AT)\s+t[lh][a-z]{2,3}\s+time\b",
+                            " ".join(w.text for w in words[:6]),
+                            re.I,
+                        )
+                    )
                 )
             )
         )
-        nxt = band_words[i + 1] if i + 1 < len(band_words) else []
-        dy_nxt = (nxt[0].y0 - bands[i][0].y0) if nxt else 999
         # Locate start of Reading body/drop-cap on Line 0 (`cap_idx` at `x >= ~180` or glued margin+drop-cap).
         cap_idx0: Optional[int] = None
         if words[0].x0 <= int(pw * 0.22) and has_reading_label and len(words) >= 2 and 0 < dy_nxt <= 74:
             for j in range(1, min(len(words), 6)):
                 wj = words[j]
-                if wj.x0 > int(pw * 0.36):
+                if wj.x0 > int(pw * 0.38):
                     break
                 wt = wj.text
                 wt_alpha = re.sub(r"[^A-Za-z]", "", wt)
                 next_wt = words[j + 1].text if j + 1 < len(words) else ""
                 next_alpha = re.sub(r"[^A-Za-z]", "", next_wt)
+                next2_alpha = re.sub(r"[^A-Za-z]", "", words[j + 2].text) if j + 2 < len(words) else ""
                 prev_alpha = re.sub(r"[^A-Za-z]", "", words[j - 1].text)
                 if (
                     _DROP_CAP_BODY_OPENER_RE.match(wt_alpha)
@@ -1547,13 +1694,17 @@ def extract_temporal_rows(page_html: str) -> List[TemporalRow]:
                     )
                     or (
                         len(wt_alpha) <= 1
-                        and (j > 1 or bool(_READING_MARGIN_PREFIX_RE.match(first_head)))
-                        and not (wt in {"1", "2", "3", "4"} and _BOOK_ONLY_MARGIN_RE.match(next_alpha))
-                        and wj.x0 >= int(pw * 0.14)
+                        and (j > 1 or bool(_READING_MARGIN_PREFIX_RE.match(first_head)) or bool(_BOOK_ONLY_MARGIN_RE.match(second_clean)))
+                        and not (wt in {"1", "2", "3", "4", "i"} and _BOOK_ONLY_MARGIN_RE.match(next_alpha))
+                        and wj.x0 >= int(pw * 0.15)
                         and (
                             next_wt.lower() in {"that", "those", "will"}
                             or (len(next_alpha) >= 2 and next_alpha[:2].isupper())
-                            or (len(next_alpha) == 1 and j + 2 < len(words))
+                            or (
+                                next_alpha.upper() == "T"
+                                and bool(re.match(r"^(?:th[aei]t|thit|tlmt|tliat|tlnit)$", next2_alpha, re.I))
+                            )
+                            or (len(next_alpha) == 1 and next_alpha.isupper() and j + 2 < len(words))
                         )
                     )
                     or (
@@ -1570,10 +1721,15 @@ def extract_temporal_rows(page_html: str) -> List[TemporalRow]:
             cap_idx0 is not None
             and (
                 abs(nxt[0].x0 - words[0].x0) <= 68
+                or nxt[0].x0 < words[cap_idx0].x0 - 15
                 or (bool(_CHAPTER_LINE1_RE.match(nxt[0].text)) and nxt[0].x0 < words[cap_idx0].x0)
                 or (
-                    bool(_READING_MARGIN_PREFIX_RE.match(head_clean) or _READING_MARGIN_PREFIX_RE.match(first_t.rstrip(".,;:")))
-                    and nxt[0].x0 <= words[cap_idx0].x0 + 20
+                    bool(
+                        _READING_MARGIN_PREFIX_RE.match(head_clean)
+                        or _READING_MARGIN_PREFIX_RE.match(first_t.rstrip(".,;:"))
+                        or _BOOK_ONLY_MARGIN_RE.match(second_clean)
+                    )
+                    and nxt[0].x0 <= words[cap_idx0].x0 + 25
                 )
             )
         )
@@ -1592,12 +1748,45 @@ def extract_temporal_rows(page_html: str) -> List[TemporalRow]:
                     clean_bp = b_part if b_part != "pRETHREN" and not b_part.startswith("pRETHREN") else "BRETHREN" + b_part[8:]
                     raw_b0_words[0] = HocrWord(x0=cut_x + 2, y0=w0_old.y0, x1=w0_old.x1, y1=w0_old.y1, text=clean_bp)
 
+            # Reconstruct broken 2-token `A` + `T` drop cap (`4 T tlmt` / `I T that` -> `AT tlmt` / `AT that`).
+            if (
+                len(raw_b0_words) >= 3
+                and raw_b0_words[0].text in {"4", "I", "1", "l", "*", "{", "£"}
+                and raw_b0_words[1].text.upper() == "T"
+                and re.match(r"^(?:th[aei]t|tlmt|tliat|tlnit)$", re.sub(r"[^A-Za-z]", "", raw_b0_words[2].text), re.I)
+            ):
+                raw_b0_words = [
+                    HocrWord(
+                        x0=raw_b0_words[0].x0,
+                        y0=raw_b0_words[0].y0,
+                        x1=raw_b0_words[1].x1,
+                        y1=raw_b0_words[1].y1,
+                        text="AT",
+                    ),
+                    *raw_b0_words[2:],
+                ]
+
             cap_x0 = raw_b0_words[0].x0 if raw_b0_words else words[cap_idx0].x0
             # Collect Line 1 margin tokens ending strictly before `cap_x0` (or drop-cap tail).
             split1 = 0
-            if nxt and (
-                nxt[0].x0 <= words[0].x0 + 68 or (bool(_CHAPTER_LINE1_RE.match(nxt[0].text)) and nxt[0].x0 < cap_x0)
-            ) and bool(_CHAPTER_LINE1_RE.match(nxt[0].text)):
+            line1_in_margin = bool(
+                nxt
+                and (
+                    nxt[0].x0 <= words[0].x0 + 68
+                    or (nxt[0].x0 < cap_x0 - 15 and len(nxt[0].text) <= 10)
+                    or (bool(_CHAPTER_LINE1_RE.match(nxt[0].text)) and nxt[0].x0 < cap_x0)
+                )
+                and (
+                    bool(_CHAPTER_LINE1_RE.match(nxt[0].text))
+                    or (
+                        nxt[0].x0 < cap_x0 - 15
+                        and nxt[0].x1 < cap_x0 - 5
+                        and len(nxt[0].text) <= 9
+                        and not re.match(r"^[a-z]{4,}$", nxt[0].text)
+                    )
+                )
+            )
+            if line1_in_margin:
                 while split1 < len(nxt) and nxt[split1].x1 <= max(int(pw * 0.28), cap_x0 - 4):
                     tok = nxt[split1].text
                     if split1 > 0:
@@ -1608,14 +1797,23 @@ def extract_temporal_rows(page_html: str) -> List[TemporalRow]:
                             break
                         if _DROP_CAP_TAIL_TOKEN_RE.match(tok) and not re.match(r"^[cevi0-9][.,;:-]*$", tok, re.I):
                             break
-                        if re.match(r"^[a-z]{3,}$", tok) and tok.lower() not in {"to", "chap", "and", "ark"}:
+                        if re.match(r"^[a-z]{3,}$", tok) and tok.lower() not in {"to", "chap", "and", "ark", "iw"}:
                             break
                     split1 += 1
 
             left_m0 = " ".join(w.text for w in raw_m0_words)
             lat_m0, _ = classify_temporal_language_hints(left_m0)
-            has_margin_evidence = bool(split1 > 0 or _READING_MARGIN_PREFIX_RE.match(head_clean) or _READING_MARGIN_PREFIX_RE.match(first_t.rstrip(".,;:")))
-            if lat_m0 == 0 and has_margin_evidence and cap_x0 >= words[0].x0 + 70 and raw_b0_words:
+            has_margin_evidence = bool(
+                split1 > 0
+                or _READING_MARGIN_PREFIX_RE.match(head_clean)
+                or _READING_MARGIN_PREFIX_RE.match(first_t.rstrip(".,;:"))
+                or _BOOK_ONLY_MARGIN_RE.match(second_clean)
+                or (
+                    cap_x0 >= words[0].x0 + 80
+                    and any(_DROP_CAP_BODY_OPENER_RE.match(re.sub(r"[^A-Za-z]", "", w.text)) for w in raw_b0_words[:2])
+                )
+            )
+            if lat_m0 == 0 and has_margin_evidence and cap_x0 >= words[0].x0 + 65 and raw_b0_words:
                 margin_consumed[i] = list(raw_m0_words) + list(nxt[:split1])
                 clean_words_by_idx[i] = raw_b0_words
                 if split1 < len(nxt):
@@ -1673,7 +1871,7 @@ def extract_temporal_rows(page_html: str) -> List[TemporalRow]:
             x_size=max(ln.x_size for ln in band),
             words=words,
         )
-        margin_cue = ""
+        margin_cue = synthetic_margin_cue.get(i, "")
         if i in margin_consumed:
             margin_cue = clean_missal_text(" ".join(w.text for w in margin_consumed[i]))
 
@@ -1704,7 +1902,7 @@ def extract_temporal_rows(page_html: str) -> List[TemporalRow]:
                 )
                 row_words.append(words)
                 continue
-            if max_gap < 60 and not is_bilingual_pair:
+            if max_gap < 85 and not is_bilingual_pair:
                 alpha = [c for c in synth_line.text if c.isalpha()]
                 upper_ratio = (sum(1 for c in alpha if c.isupper()) / len(alpha)) if alpha else 0.0
                 prev_close_full = bool(rows and rows[-1].kind == "full" and (y0 - rows[-1].y1) <= 62)
@@ -1718,7 +1916,7 @@ def extract_temporal_rows(page_html: str) -> List[TemporalRow]:
                         re.IGNORECASE,
                     )
                 )
-                if upper_ratio >= 0.55 or (is_named_subhead and not prev_close_full):
+                if upper_ratio >= 0.65 or (max_gap < 60 and upper_ratio >= 0.55) or (max_gap < 60 and is_named_subhead and not prev_close_full):
                     rows.append(
                         TemporalRow(
                             kind="heading",
@@ -1815,8 +2013,7 @@ def extract_temporal_rows(page_html: str) -> List[TemporalRow]:
                     gutter_x=cur.gutter_x,
                 )
 
-    # Collapse 1-row English `2col` blips caused by wide word-spacing after drop-caps
-    # when surrounded closely by `full` prose lines.
+    # Collapse 1-row English `2col` blips caused by wide word-spacing inside `full` prose lines.
     for k in range(1, len(rows) - 1):
         cur = rows[k]
         if cur.kind != "2col":
@@ -1830,7 +2027,16 @@ def extract_temporal_rows(page_html: str) -> List[TemporalRow]:
         ):
             lat_l, eng_l = classify_temporal_language_hints(cur.left_text)
             lat_r, eng_r = classify_temporal_language_hints(cur.right_text)
-            if (lat_l == 0 and (prev_r.margin_cue or (eng_l + eng_r >= 1 and lat_r == 0))):
+            if (
+                lat_l <= 1
+                and lat_r == 0
+                and (prev_r.margin_cue or eng_l + eng_r >= 4)
+                and not re.search(
+                    r"\b(?:domine|deus|alleluia|tuam|tuum|meam|meum|suam|suum|ejus)\b",
+                    cur.left_text,
+                    re.IGNORECASE,
+                )
+            ):
                 rows[k] = TemporalRow(
                     kind="full",
                     y0=cur.y0,
@@ -1844,7 +2050,8 @@ def extract_temporal_rows(page_html: str) -> List[TemporalRow]:
                 )
 
     # Collapse any multi-row justified English prose block falsely split into `2col`
-    # when its left column has clear English tokens and zero Latin function hints.
+    # when its left column has strong English hints and zero adjacent bilingual chant context.
+    # Also isolate single genuine English prayer/dropcap opener rows sitting inside `2col` blocks.
     idx = 0
     while idx < len(rows):
         if rows[idx].kind != "2col":
@@ -1854,6 +2061,44 @@ def extract_temporal_rows(page_html: str) -> List[TemporalRow]:
         while end < len(rows) and rows[end].kind == "2col" and rows[end].y0 - rows[end - 1].y1 <= 68:
             end += 1
         block = rows[idx:end]
+        for edge_k in (end - 1, idx):
+            if idx < end and edge_k < len(rows) and rows[edge_k].kind == "2col":
+                cur_e = rows[edge_k]
+                lat_el, eng_el = classify_temporal_language_hints(cur_e.left_text)
+                lat_er, eng_er = classify_temporal_language_hints(cur_e.right_text)
+                is_explicit_english_opener = bool(
+                    re.match(
+                        r"^(?:P\.?\s*C[ao]m|P\.?\s*Cot|Col+e|Sec[ri]|Otf|Pr[ae]y|Over\s+the|[\\/*\"£]{0,2}[A-Z]{3,}[,.;:\s]|[\\/*\"£A-Z]\s+[A-Z]{2,}|[a-z]{1,4}[\\/*\"]\s+[A-Z]{2,})",
+                        cur_e.left_text.strip(),
+                    )
+                )
+                is_english_dropcap_row = (
+                    lat_el == 0
+                    and lat_er == 0
+                    and (eng_er >= 1 or eng_el >= 1)
+                    and not re.match(r"^(?:[VR]\.|Anth\.|Ps\.|Introit|Grad|Tract|Offert|Comm)", cur_e.left_text.strip(), re.I)
+                    and is_explicit_english_opener
+                )
+                if is_english_dropcap_row and len(block) > 1:
+                    rows[edge_k] = TemporalRow(
+                        kind="full",
+                        y0=cur_e.y0,
+                        y1=cur_e.y1,
+                        x0=cur_e.x0,
+                        x1=cur_e.x1,
+                        page_width=cur_e.page_width,
+                        page_height=cur_e.page_height,
+                        full_text=f"{cur_e.left_text} {cur_e.right_text}".strip(),
+                        gutter_x=cur_e.gutter_x,
+                    )
+                    if edge_k == end - 1:
+                        end -= 1
+                    else:
+                        idx += 1
+                    block = rows[idx:end]
+        if not block:
+            idx = max(idx + 1, end)
+            continue
         tot_lat_l = sum(classify_temporal_language_hints(r.left_text)[0] for r in block)
         tot_eng_l = sum(classify_temporal_language_hints(r.left_text)[1] for r in block)
         tot_lat_r = sum(classify_temporal_language_hints(r.right_text)[0] for r in block)
@@ -1862,16 +2107,26 @@ def extract_temporal_rows(page_html: str) -> List[TemporalRow]:
             re.match(r"^(?:[VR]\.|Anth\.|Ps\.|Introit|Grad|Tract|Offert|Comm)", r.left_text.strip(), re.I)
             for r in block
         )
+        adj_bilingual = (
+            (idx > 0 and rows[idx - 1].kind == "2col" and rows[idx].y0 - rows[idx - 1].y1 <= 85 and classify_temporal_language_hints(rows[idx - 1].left_text)[0] >= 1)
+            or (end < len(rows) and rows[end].kind == "2col" and rows[end].y0 - rows[end - 1].y1 <= 85 and classify_temporal_language_hints(rows[end].left_text)[0] >= 1)
+        )
         all_caps_eng = (
-            tot_lat_l == 0
+            not adj_bilingual
+            and tot_lat_l == 0
             and tot_lat_r == 0
             and len(block) <= 2
             and sum(1 for ch in " ".join(r.left_text + r.right_text for r in block) if ch.isupper()) >= 8
             and (tot_eng_r >= 1 or tot_eng_l >= 1)
         )
         if not looks_bilingual_vr and (
-            (tot_lat_l <= 1 and tot_lat_r <= 1 and tot_eng_l > tot_lat_l and (tot_eng_l >= max(1, len(block) // 2) or tot_eng_r >= 2))
-            or (tot_lat_l == 0 and tot_lat_r == 0 and tot_eng_r >= 2 and tot_eng_l >= 0 and len(block) <= 4)
+            (
+                not adj_bilingual
+                and tot_lat_l == 0
+                and tot_lat_r == 0
+                and tot_eng_l >= max(2, len(block))
+                and (tot_eng_r >= 1 or len(block) >= 2)
+            )
             or all_caps_eng
         ):
             for k in range(idx, end):
@@ -1887,7 +2142,7 @@ def extract_temporal_rows(page_html: str) -> List[TemporalRow]:
                     full_text=f"{cur.left_text} {cur.right_text}".strip(),
                     gutter_x=cur.gutter_x,
                 )
-        idx = end
+        idx = max(idx + 1, end)
     return rows
 
 

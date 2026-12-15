@@ -26,6 +26,7 @@ NODE_TEXT_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ("Prayers for Varions Purposes..", "Prayers for Various Purposes: 374."),
         ("Prayers for Varions Purposes", "Prayers for Various Purposes"),
         ("The Proper of Saints ( Iivlrjr., page ii)., 878", "The Proper of Saints (Index, page ii): 378."),
+        ("Roman Clergy.. 767;", "Roman Clergy: 767;"),
     ),
     "intro.front_matter.calendar_changes_1913_1914": (
         ("being com memorated on", "being commemorated on"),
@@ -236,6 +237,9 @@ NODE_TEXT_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ("in the normal coarse have been", "in the normal course have been"),
         ("Patronal and 4. Octaves not Transferable. When Patronal and similar",
          "4. Octaves not Transferable. It sometimes happens that Patronal and similar"),
+        ("(a) 1st Order., Easter", "(a) 1st Order: Easter"),
+        ("(b) 2nd Order., Epiphany", "(b) 2nd Order: Epiphany"),
+        ("(c) 3rd Order., Christmas", "(c) 3rd Order: Christmas"),
     ),
     "intro.notes.note_10_masses_for_the_dead": (
         ("singing or Maying of Requiem", "singing or saying of Requiem"),
@@ -269,6 +273,8 @@ NODE_TEXT_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ("Patron; Other", "Patron. Other"),
         ("Find ing,", "Finding,"),
         ("feasts and dnyv of the Ecclesiastical Year.", "feasts and days of the Ecclesiastical Year."),
+        ("pages ix, x,, namely", "pages ix, x, namely"),
+        ("St. Joachim, St. Anne., The other", "St. Joachim, St. Anne. The other"),
     ),
     "intro.precedence.feast_groups": (
         ("Table, p. xvii/, grouped", "Table, p. xviif, grouped"),
@@ -291,6 +297,7 @@ NODE_TEXT_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
          "n. The middle days of a Common Octave, sd. Note IX., p. xvii."),
         ("Week-days in Ient, Ember-days, Rogation Monday, wj.",
          "Week-days in Lent, Ember-days, Rogation Monday, mf."),
+        ("m. Semi-doubles., Friday", "m. Semi-doubles. Friday"),
     ),
     "intro.precedence.clashing_table_and_key": (
         ("look in column A (or B) of the Table (for one of the feasts,", "look in column A (or B) of the Table for one of the feasts,"),
@@ -344,11 +351,13 @@ NODE_TEXT_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ("Vidi aqnam &c.", "Vidi aquam &c."),
         ("egredienti-m V de templo a latere duxtro, allvluiu; et omnes ad quos wjrvemt.-1111111 ista. salvi facti Hunt, et dicent, alleluia, alleluia. Ps.. Confitemim Domino, quoniam bonus: qaoniam in sseculum misericordia ejus. cUoria &c.,",
          "egredientem de templo a latere dextro, alleluia; et omnes ad quos pervenit aqua ista salvi facti sunt, et dicent, alleluia, alleluia. Ps. Confitemini Domino, quoniam bonus: quoniam in saeculum misericordia ejus. Gloria &c.,"),
+        ("for ever. Glory &c..", "for ever. Glory &c."),
     ),
     "ordo.preparatory.00_devotions_before_mass": (
         ("de votion;", "devotion;"),
         ("especially... Ma v these", "especially... May these"),
         ("Christ OUT Lord.", "Christ our Lord."),
+        ("through Christ our Lord. Amen,", "through Christ our Lord. Amen."),
     ),
     "ordo.preparatory.01_prayers_at_foot_of_altar": (
         ("makes the sign f the L'ruu, and, in an audible voice, says;",
@@ -462,6 +471,8 @@ NODE_TEXT_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ("Sunday or Semi-donbi,', mf, commemoration has bent made, t/ie 2nd of the Collects 'for the.V\"son ' is omitted;",
          "Sunday or Semi-double, one commemoration has been made, the 2nd of the Collects 'for the Season' is omitted;"),
         ("2nd, No. I of It V. Mary.", "2nd, No. 1 of B.V. Mary."),
+        ("tions have been made., both", "tions have been made, both"),
+        ("Passion Sunday exclus.. 2nd,", "Passion Sunday exclus., 2nd,"),
         ("Purification to Ath-Wedueflday exclus.", "Purification to Ash-Wednesday exclus."),
         ("3rd, at the I'riett't choice.", "3rd, at the Priest's choice."),
         ("From Passi ' n -H u n d:ty to Wednosday in Holy-Woek, '2nd, for Church, or Popf. A'o third.",
@@ -584,6 +595,8 @@ NODE_TEXT_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ("iniqui ties:", "iniquities:"),
         ("AHO inter innocentes manus niea.s: et circumdo altare tuuin, Domine: Ut audiam voccm laudis: et enarrem uni versa mirabilia tuo Domine, dilexi decorem domus tua?, et locum habitationis gloriae tuae. Ne pei-das cum impiis, Deus, animam meam; et cum viris saiiguinum",
          "LAVABO inter innocentes manus meas: et circumdo altare tuum, Domine: Ut audiam vocem laudis: et enarrem universa mirabilia tua. Domine, dilexi decorem domus tuae, et locum habitationis gloriae tuae. Ne perdas cum impiis, Deus, animam meam; et cum viris sanguinum"),
+        ("wicked, 0 God:", "wicked, O God:"),
+        ("to the Father &e.", "to the Father &c."),
     ),
     "ordo.offertory.05_suscipe_sancta_trinitas_and_orate_fratres": (
         ("Whan, returning to", "When, returning to"),
@@ -718,6 +731,7 @@ NODE_TEXT_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
          "10. On feasts of the B.V. Mary (the Purification excepted, when No. 3 is said) and during their Octaves. On the greater feasts, substitute the name of the feast, e.g. the Annunciation, for the words this festival."),
         ("'And that we should praise, Mess, and extol", "* And that we should praise, bless, and extol"),
         ("Our Lord., Through whom", "our Lord. Through whom"),
+        ("Jesus Christ our Lord., Through whom", "Jesus Christ our Lord. Through whom"),
         ("fear Thy Majesty ty; the Heavens", "fear Thy Majesty; the Heavens"),
         ("be ad mitted in", "be admitted in"),
         ("saying, Holy $c. (Dec. 27th, exc.), and their Octare$.", "saying, Holy &c."),

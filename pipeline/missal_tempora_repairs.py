@@ -221,6 +221,7 @@ _STANDALONE_BOOK_CHAPTER_RE = re.compile(
 def normalize_scripture_cue_for_parser(text: str) -> str:
     """Normalize Westminster Vulgate header/margin noise for `CitationParser`."""
     out = text
+    out = re.sub(r"\b(?:[il1]\s+)?Ep[.,]+\s*(?=(?:\d\s*)?[A-Z])", "Epistle, ", out)
     for _ in range(2):
         for pat, repl in SCRIPTURE_HEADER_REPLACEMENTS:
             out = pat.sub(repl, out)
@@ -1465,7 +1466,7 @@ _ENGLISH_TOKEN_REPAIRS: Dict[str, str] = {
     'Offfrt': 'Offert', 'Offtrt': 'Offert', 'Offtrtory': 'Offertory', 'Offvrt': 'Offert', 'Ohost': 'Ghost', 'Olivt': 'Olive',
     'Otheri': 'Others', 'Pabsion': 'Passion', 'Palmt': 'Palms', 'Panchal': 'Paschal', 'Patchal': 'Paschal', 'Pettr': 'Peter',
     'PkANT': 'Plant', 'Praine': 'Praise', 'Prayeri': 'Prayers', 'Prayrr': 'Prayer', 'Priect': 'Priest', 'Prients': 'Priests',
-    'Priestn': 'Priests', 'QALUS': 'SALUS', 'QPARE': 'SPARE', 'Renewer': 'Renewed', 'Sablath': 'Sabbath', 'Sacramtnt': 'Sacrament',
+    'Priestn': 'Priests', 'QALUS': 'SALUS', 'QPARE': 'SPARE', 'Sablath': 'Sabbath', 'Sacramtnt': 'Sacrament',
     'Saturdny': 'Saturday', 'Secrett': 'Secrets', 'Secrrt': 'Secret', 'Sirhem': 'Sichem', 'Sleek': 'Week', 'Snviour': 'Saviour',
     'Softer': 'Easter', 'Solomoa': 'Solomon', 'Spiit': 'Spilt', 'Statv': 'Station', 'Stcret': 'Secret', 'Strret': 'Secret',
     'Sundayi': 'Sundays', 'Suniay': 'Sunday', 'Surit': 'Secret', 'TRAISE': 'PRAISE', 'TYEING': 'BEING', 'Tablt': 'Table',
@@ -2310,7 +2311,7 @@ _ENGLISH_TOKEN_REPAIRS: Dict[str, str] = {
     'Orer': 'Over',
     'Orml': 'Grad',
     'Oteret': 'Offert',
-    'Otertt': 'Offert',
+    'Otertt': 'Secret',
     'otfencen': 'offences',
     'Otfitr': 'Others',
     'Otfur': 'Others',
@@ -6156,7 +6157,7 @@ TEMPORAL_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ('Allel,,ju. bem terrae, qui non coinino.-l-itur;', 'Allel. Orbem terrae, qui non commovebitur;'),
         ('ex tune, a sji-culo tu e. tuum.', 'ex tunc, a saeculo tu es.'),
         ("since it is HJK S'lcrnincnt", 'since it is His Sacrament'),
-        ('he world. T AV the uirth-d', 'the world. This is the birth-day'),
+        ('he world. T AV the uirth-d', 'the world. P. Com. MAY the birth-day'),
         ('praising f Jod, for', 'praising God, for'),
         ('aviour of tthe world.', 'aviour of the world.'),
     ),
@@ -6391,7 +6392,6 @@ TEMPORAL_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ('ye apsaka to', 'ye a psalm to'),
     ),
     'easter_5.offertory': (
-        ('No. 7, page 16.', ''),
         ('Bnedicite, Onte, Dominum Dcnm nostrum, t obaudite', 'Benedicite, gentes, Dominum Deum nostrum, et obaudite'),
         ('qui posuit nimam meam', 'qui posuit animam meam'),
         ('to b heard:', 'to be heard.'),
@@ -8640,7 +8640,7 @@ TEMPORAL_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
     ),
     'pentecost_10.offertory': (
         ('0 JTI Lord: a Sac', 'O Lord: a Sac'),
-        ('fc. Otturt, VMO *', '&c. Offert.'),
+        ('fc. Otturt, VMO *', '&c. Others, page 13.'),
         ('etenim univi-rsi qui', 'etenim universi, qui'),
     ),
     'pentecost_11.gospel': (
@@ -11020,7 +11020,7 @@ _PASS11A_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ('c. 12, 8-11. J) heathens, you', 'c. 12, 2-11. BRETHREN, when you were heathens, you'),
     ),
     'pentecost_10.offertory': (
-        ('&c. Otturt, VMO *', '&c. Offert. DOMINE'),
+        ('&c. Otturt, VMO *', '&c. Others, page 13.'),
     ),
     'pentecost_12.epistle': (
         ('8, 4-9. £) through Christ', '3, 4-9. BRETHREN, such confidence we have through Christ'),
@@ -11048,6 +11048,9 @@ _PASS11A_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
     ),
     'pentecost_22.gospel': (
         ('and super scription is', 'and inscription is'),
+    ),
+    'pentecost_1.collect': (
+        ('tp.. i DEARLY', 'Epistle, 1 John 4:8-21. DEARLY'),
     ),
     'pentecost_23.intro': (
         ('and (Ait Mmi it fiid on', 'and the Mass is said on'),
@@ -11475,8 +11478,8 @@ _PASS12A_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
     'lent_4_thursday.gospel': (
         ('(And they that carried it stood still', 'And they that carried it stood still'),
     ),
-    'lent_4_wednesday.secret': (
-        ('bodily helOver the peopl', 'bodily health govern the peopl'),
+    'lent_4_wednesday.postcommunion': (
+        ('bodily helOver the peopl', 'bodily help. Over the peopl'),
     ),
     'maundy_thursday.mandatum_anthem_07': (
         ('edicta it tancU Trinitas', 'Benedicta sit sancta Trinitas'),
@@ -11542,6 +11545,9 @@ _PASS12A_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
     ),
     'pentecost_20.introit': (
         ('lege DoChnat.', 'lege Domini.'),
+    ),
+    'pentecost_1.collect': (
+        ('tp.. i DEARLY', 'Epistle, 1 John 4:8-21. DEARLY'),
     ),
     'pentecost_23.intro': (
         ('instead, and (Ait Mmi it fiid on', 'instead, and the Mass is said on'),
@@ -11700,7 +11706,7 @@ _PASS12B_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ('Lent, m.s well as the', 'Lent, as well as the'),
     ),
     'christmas_dawn.collect': (
-        ('minds. OfS. AM- GRANT', 'minds. Offert. GRANT'),
+        ('minds. OfS. AM- GRANT', 'minds. Commem. of St. Anastasia. GRANT'),
     ),
     'christmas_dawn.gradual': (
         ('clothed with beauty}; the', 'clothed with beauty; the'),
@@ -11729,7 +11735,7 @@ _PASS12B_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ('the stains of our tius.', 'the stains of our sins.'),
         ('born on this day, is HIP author', 'born on this day, is the author'),
         ('may Himself abo oe to os', 'may Himself also be to us'),
-        ("At the end, Gospel of St. John.? ''-xl of St. John, f* T", 'At the end, Gospel of St. John, p. 30.'),
+        ("At the end, Gospel of St. John.? ''-xl of St. John, f* T", 'At the end of the Mass, instead of the Gospel of St. John, is read the Gospel of the Epiphany, p. 78.'),
     ),
     'christmas_midnight.epistle': (
         ('liveth ir.', 'liveth &c.'),
@@ -12380,6 +12386,9 @@ _PASS12B_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
     ),
     'pentecost_23.communion': (
         ('b* elite quU aooipietia. t net lieve that ye', 'credite quia accipietis: believe that ye'),
+    ),
+    'pentecost_1.collect': (
+        ('tp.. i DEARLY', 'Epistle, 1 John 4:8-21. DEARLY'),
     ),
     'pentecost_23.intro': (
         ('Sunday* after Pentecost', 'Sundays after Pentecost'),
@@ -13419,6 +13428,9 @@ _PASS13_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ('fratres in onom.,', 'fratres in unum.'),
         ('eum est. Al-', 'eorum est. Alleluia.'),
     ),
+    'pentecost_1.collect': (
+        ('tp.. i DEARLY', 'Epistle, 1 John 4:8-21. DEARLY'),
+    ),
     'pentecost_23.intro': (
         ('Should Vtii be the latt Sunday before Advent, hf Mass of the "24th.Su;ni\'i/ i. i\'nd instead, and (Ait Mmi it fiid on the preceding Saturday, ici\'icJi, is then privileged at a Minor Sunday (M. R., p. xiv).', 'Should this be the last Sunday before Advent, the Mass of the 24th Sunday is said instead, and this Mass is said on the preceding Saturday, which is then privileged as a Minor Sunday (Note V., 6, p. xiv).'),
     ),
@@ -14042,7 +14054,7 @@ _PASS13B_NODE_REPAIRS: dict[str, tuple[tuple[str, str], ...]] = {
         ('Nihil est lu homine,', 'Nihil est in homine,'),
     ),
     'pentecost_10.offertory': (
-        ('confundentur aentur. &c. Offert. DOMINE', 'confundentur. Offertorium. DOMINE'),
+        ('confundentur aentur. &c. Offert. DOMINE', 'confundentur.'),
     ),
     'pentecost_13.gradual': (
         ('opprobrii servovum tuorum.', 'opprobrii servorum tuorum.'),
@@ -14096,12 +14108,22 @@ _PASS13B_NODE_REPAIRS: dict[str, tuple[tuple[str, str], ...]] = {
         ('apud te propiti;itio est,', 'apud te propitiatio est,'),
         ('Ps.. De profundis', 'Ps. De profundis'),
     ),
+    'pentecost_1.collect': (
+        ('tp.. i DEARLY', 'Epistle, 1 John 4:8-21. DEARLY'),
+    ),
     'pentecost_23.intro': (
         ('The nwubfr of Sunday* after Pfnterott, which varift retry ytnr, will be luctrtained by reference to the Table of ifoutable FtasU, p. xriii. Should Vtii be the latt Sunday btfare Adrmt, \\hf J/U.M of the "24th.Su;ni\'i/ i.» i\'nd intttad, nnd (Ait Mmi it fiid on the prtctdiny Satur day, ici\'icJi, u llu~n ynvdeyed at a Minor Sunday (.\\t><« K., C, p. xiv).', 'The number of Sundays after Pentecost, which varies every year, will be ascertained by reference to the Table of Moveable Feasts, p. xviii. Should this be the last Sunday before Advent, the Mass of the 24th Sunday is said instead, and this Mass is said on the preceding Saturday, which is then privileged as a Minor Sunday (Note V., 6, p. xiv).'),
     ),
     'pentecost_24.communion': (
-        ('., Amen dloo Yobl* &c., et et tk* foot', 'Communio. Amen dico vobis &c.'),
-        ('of page 282.', 'Communion: Amen dico vobis &c., as at the foot of page 282.'),
+        ('Amen dloo Yobl* &c., at at tk* foot of page 282.', 'Amen dico vobis &c., as at the foot of page 282.'),
+        ('., Amen dloo Yobl* &c., et et tk* foot of page 282.', 'Amen, I say unto you &c., as at the foot of page 282.'),
+        ('., Amen dloo Yobl* &c., et et tk* foot', 'Amen, I say unto you &c., as at the foot'),
+    ),
+    'pentecost_24.introit': (
+        ('avay *ai2 ow IA but Sunday. ', ''),
+    ),
+    'pentecost_24.secret': (
+        ('13.., Amen dloo Yobl* &c., at at tk* foot of page 282.', '13. Comm. Amen dico vobis &c., as at the foot of page 282.'),
     ),
     'pentecost_3.gradual': (
         ('Deus Judex justu*. forti et paticn*. numquid', 'Deus Judex justus, fortis et patiens: numquid'),
@@ -14553,8 +14575,12 @@ _PASS15_NODE_REPAIRS_A: dict[str, tuple[tuple[str, str], ...]] = {
     "ash_wednesday.offertory": (
         ("Others, it*. /'/?, p. 13., P fiff for ls,t, o. 5, p. 16.", "Others, Nos. 6 and 7, p. 13. Preface for Lent, No. 5, p. 16."),
     ),
+    "christmas_dawn.epistle": (
+        ("£pistlc,j!t. Pv EARLY beloved, The goodness and kiiutc. 3, 4-. ness 0{ God our saviour", "Epistle, Tit. c. 3, 4-7. DEARLY beloved, The goodness and kindness of God our Saviour"),
+        ("£pistlc,j!t. Pv EARLY beloved, The goodness and kiiutc. 3, 4-.", "Epistle, Tit. c. 3, 4-7. DEARLY beloved, The goodness and kindness"),
+    ),
     "christmas_dawn.collect": (
-        ("patronage with Thee. £pistlc,j!t. Pv EARLY beloved, The goodness and kiiutc. 3, 4-. ness 0{ God our saviour", "patronage with Thee. Epistle, Tit. c. 3, 4-7. DEARLY beloved, The goodness and kindness of God our Saviour"),
+        ("patronage with Thee.", "patronage with Thee."),
     ),
     "christmas_dawn.gradual": (
         ("in oculis nosh-is. Allel vellons in our eyes. Allel. allel", "marvels in our eyes. Allel., allel."),
@@ -14567,14 +14593,18 @@ _PASS15_NODE_REPAIRS_A: dict[str, tuple[tuple[str, str], ...]] = {
     ),
     "christmas_day.gradual": (
         ("lavit just it iiini suaiu. Allel. in the sight of the Gentiles.", "in the sight of the Gentiles."),
-        ("lii-;l: III the beginning J-c. p. 31.", "Last Gospel: In the beginning &c., p. 31."),
-        ("descended mxni the earth. Allel. Thine are Uw heavens, and Thine in the earth:", "descended upon the earth. Allel. Thine are the heavens, and Thine is the earth:"),
+        ("lii-;l: III the beginning J-c. p. 31.", "Gospel: In the beginning &c., p. 31."),
+        ("descended mxni the earth.", "descended upon the earth."),
+        ("Thine are Uw heavens, and Thine in the earth:", "Thine are the heavens, and Thine is the earth:"),
     ),
     "christmas_midnight.gradual": (
         ("Thou art my Son, cms day have I begotten Thee. Allel., Gospel, AT", "Thou art my Son, this day have I begotten Thee. Allel., Gospel, Luke c. 2, 1-14. AT"),
+        ("Thou art my Son, cms day have I begotten Thee.", "Thou art my Son, this day have I begotten Thee."),
         ("decree from e. '.', i-i. 2 Caesar Augustus, that the vliol-- world", "decree from Caesar Augustus, that the whole world"),
         ("shone round alxnit them;", "shone round about them;"),
-        ("before the fac of the Lord, because He hath come. fof.-.t. MAY the Oblation of this day's festival be pleased in*.' to Thee, O Lord, that by Thy bountiful tfrwr, vt- may, through nih this sacred intercourse, be found ron formed to Him,", "before the face of the Lord, because He hath come. Secret. MAY the Oblation of this day's festival be pleasing to Thee, O Lord, that by Thy bountiful grace, we may, through this sacred intercourse, be found conformed to Him,"),
+        ("before the fac of the Lord, because He hath come.", "before the face of the Lord, because He hath come."),
+        ("fof.-.t. MAY the Oblation of this day's festival be pleased in*.' to Thee, O Lord, that by Thy bountiful tfrwr, vt- may, through nih this sacred intercourse, be found ron formed to Him,", "Secret. MAY the Oblation of this day's festival be pleasing to Thee, O Lord, that by Thy bountiful grace, we may, through this sacred intercourse, be found conformed to Him,"),
+        ("MAY the Oblation of this day's festival be pleased in*.' to Thee, O Lord, that by Thy bountiful tfrwr, vt- may, through nih this sacred intercourse, be found ron formed to Him,", "MAY the Oblation of this day's festival be pleasing to Thee, O Lord, that by Thy bountiful grace, we may, through this sacred intercourse, be found conformed to Him,"),
     ),
     "christmas_midnight.postcommunion": (
         ("GRANT, we beseech Thee, O Lora lod, that we Vjf who rejoice", "GRANT, we beseech Thee, O Lord, that we who rejoice"),
@@ -14620,6 +14650,9 @@ _PASS15_NODE_REPAIRS_A: dict[str, tuple[tuple[str, str], ...]] = {
     ),
     "corpus_christi.introit": (
         ("alleluia, alleluia alleluia. Pa. Rejoice unto God", "alleluia, alleluia, alleluia. Ps. Rejoice unto God"),
+    ),
+    "corpus_christi.secret": (
+        ("Preface No. 8, page 16", "Preface No. 3, page 16"),
     ),
     "corpus_christi.postcommunion": (
         ("to Thee, O Lordord, to be filled of with the everlasting", "to Thee, O Lord, to be filled with the everlasting"),
@@ -14868,6 +14901,16 @@ _PASS15_NODE_REPAIRS_A: dict[str, tuple[tuple[str, str], ...]] = {
     ),
     "epiphany_2.introit": (
         ("T ET all the earth adore Thee, J 1 O God, and sing unto Thee: let it. sing a psalm unto Thy Name, 0 Most High. Pa.", "LET all the earth adore Thee, O God, and sing unto Thee: let it sing a psalm unto Thy Name, O Most High. Ps."),
+    ),
+    "easter_wednesday.epistle": (
+        ("Peter opening his month, said,", "Peter opening his mouth, said,"),
+        ("that Eia Christ should suffer, He hath HO fulfilled. R*psot, therefore,", "that His Christ should suffer, He hath so fulfilled. Repent, therefore,"),
+    ),
+    "easter_wednesday.gospel": (
+        ("at the sea of Tiberius.", "at the sea of Tiberias."),
+        ("said to them. Children,", "said to them, Children,"),
+        ("durst a.sk Him. ho art Thou?", "durst ask Him: Who art Thou?"),
+        ("fish in like manner This is now", "fish in like manner. This is now"),
     ),
     "epiphany_2.postcommunion": (
         ("Through &c. inth regard to the Muss's, which follow, for the remaining Sundays after the Kpiphanv, if, in any years, through Septuagesima", "Through &c. With regard to the Masses which follow, for the remaining Sundays after the Epiphany, if, in any year, through Septuagesima"),
@@ -15277,6 +15320,9 @@ _PASS15_NODE_REPAIRS_A: dict[str, tuple[tuple[str, str], ...]] = {
     "lent_1_ember_wednesday.secret": (
         ("inconstant hearts, other*, p. 1:1. t'omm. Understand", "inconstant hearts. Others, p. 13. Comm. Understand"),
     ),
+    "lent_1_ember_saturday.introit": (
+        ("nor spent any thins; of them", "nor spent any thing of them"),
+    ),
     "lent_1_friday_spear_and_nails.collect": (
         ("mercifully {,'rant that we, who solemnly lii.ni.ur the some Spear and Nails", "mercifully grant that we, who solemnly honour the same Spear and Nails"),
         ("Gosp., and Off. from the Mass of the Passion, p. 92. Secret. MAY this holy and spotless Kvenuijf Sacrifice IT! sanctify us, we beseech Thee, O Lord, which, IJJHMI the Cross for the salvation of the world. Thine only-begotten Son did offer: Who with Thee &c.. of Isnt., I'lvfncf,.Vn. 6, p 16. Comtu. They shall look upon Him whom they pierced,", "Gosp., and Off. from the Mass of the Passion, p. 92. Secret. MAY this holy and spotless Evening Sacrifice sanctify us, we beseech Thee, O Lord, which, upon the Cross for the salvation of the world, Thine only-begotten Son did offer: Who with Thee &c. Then Commem. of Lent. Preface, No. 6, p. 16. Comm. They shall look upon Him whom they pierced,"),
@@ -15395,6 +15441,9 @@ _PASS15_NODE_REPAIRS_A: dict[str, tuple[tuple[str, str], ...]] = {
     ),
     "lent_2_monday.gospel": (
         ("multitudes of the John 8. J Jews, I go,", "multitudes of the Jews, John 8: I go,"),
+    ),
+    "lent_2_friday.gospel": (
+        ("Have you never rend in the Scriptures,", "Have you never read in the Scriptures,"),
     ),
     "lent_2_monday.introit": (
         ('pit ANT, we beseech Thee, Almighty God, that we Vj" Thy family, who, to punish our bodies, a 1 stain', "GRANT, we beseech Thee, Almighty God, that we Thy family, who, to punish our bodies, abstain"),
@@ -16086,6 +16135,7 @@ _PASS15_NODE_REPAIRS_B1: dict[str, tuple[tuple[str, str], ...]] = {
     ),
     "pentecost_10.epistle": (
         ("i Oor.BRETHREN, Ye know that, when you were c. 12,", "Ep., 1 Cor. c. 12. BRETHREN, Ye know that, when you were"),
+        ("c. 12. BRETHREN, Ye know that, when you were 2-11. BRETHREN, when you were", "c. 12, 2-11. BRETHREN, Ye know that, when you were"),
         ("every one according as He will Onuiual. Cnstodi me, Do- Keep me,", "every one according as He will. Gradual. Custodi me, Domine: Keep me,"),
     ),
     "pentecost_10.offertory": (
@@ -16846,8 +16896,9 @@ _PASS16_NODE_REPAIRS: dict[str, tuple[tuple[str, str], ...]] = {
         ("through God. Gradual. Speciosus forma prae", "through God."),
     ),
     "sunday_within_christmas_octave.gradual": (
+        ("U'jettti&ni nrt Thou n)>ove", "Thou art beautiful above"),
+        ("U'jettti&ni not Thou move", "Thou art beautiful above"),
         ("nimis hominum: diffusa est", "Speciosus forma prae filiis hominum: diffusa est"),
-        ("the sons of men: grace is poured forth in Thy lips.", "Gradual. Thou art beautiful above the sons of men: grace is poured forth in Thy lips."),
         ("a &sign,", "a sign,"),
     ),
     "st_silvester.introit": (
@@ -16951,6 +17002,7 @@ _PASS16_NODE_REPAIRS: dict[str, tuple[tuple[str, str], ...]] = {
     ),
     "pentecost_ember_friday.lesson": (
         ("Saying, Who is this that buoukfth blasphemies?", "saying, Who is this that speaketh blasphemies?"),
+        ("Buying, Who is this that buoukfth blasphemies?", "saying, Who is this that speaketh blasphemies?"),
     ),
     "pentecost_ember_saturday.prayer_03": (
         ("Through &c. N those days:", "Through &c. Lesson, Lev. 26. IN those days:"),
@@ -16976,9 +17028,6 @@ _PASS16_NODE_REPAIRS: dict[str, tuple[tuple[str, str], ...]] = {
     "easter_thursday.communion": (
         ("that thithis most holy communion", "that this most holy communion"),
     ),
-    "pentecost_ember_friday.lesson": (
-        ("Buying, Who is this that buoukfth blasphemies?", "saying, Who is this that speaketh blasphemies?"),
-    ),
     "corpus_christi.sequence_01": (
         ("NNec laudare", "Nec laudare"),
     ),
@@ -16994,8 +17043,71 @@ _PASS16_NODE_REPAIRS: dict[str, tuple[tuple[str, str], ...]] = {
     "corpus_christi.sequence_13": (
         ("Et ibi commenaalen,", "Tu nos ibi commensales,"),
     ),
+    "corpus_christi.secret": (
+        ("Preface No. 8, page 16", "Preface No. 3, page 16"),
+    ),
     "corpus_christi.postcommunion": (
         ("we beseech Thee, O Lordord, to be filled of with the everlasting", "we beseech Thee, O Lord, to be filled with the everlasting"),
+    ),
+    "christmas_day.gospel": (
+        (": III the beginning J-c. p. 31.", "IN the beginning &c., p. 31."),
+        (": In the beginning &c. p. 31.", "IN the beginning &c., p. 31."),
+        ("e beginning J-c. p. 31.", "the beginning &c., p. 31."),
+    ),
+    "advent_ember_friday.gospel": (
+        ("OH the frt'sl nf th' Visitation, July 2 in the 7, of the Saints, p. 468.", "On the Feast of the Visitation, July 2, in the Proper of the Saints, p. 468."),
+    ),
+    "advent_ember_friday.lesson": (
+        ("fafl\" the girdle of His reinss.", "faith the girdle of His reins."),
+    ),
+    "advent_ember_friday.offertory": (
+        ("n&c. grant us", "and grant us"),
+    ),
+    "advent_ember_friday.postcommunion": (
+        ('"MAY th holy receiving', "MAY the holy receiving"),
+    ),
+    "advent_ember_saturday.secret": (
+        ("TO thou favourably regard these Sacrifices,", "DO Thou favourably regard these Sacrifices,"),
+    ),
+    "st_silvester.offertory": (
+        ("I hhave found David,", "I have found David,"),
+    ),
+    "circumcision.epistle": (
+        ("The grace of God it-c., p. 50.", "The grace of God &c., p. 50."),
+    ),
+    "circumcision.gradual": (
+        ("spoke in tunes past", "spoke in times past"),
+    ),
+    "septuagesima_friday_prayer.collect": (
+        ("CHRIST, who in the garden,", "O LORD JESU CHRIST, who in the garden,"),
+    ),
+    "ash_wednesday.postcommunion": (
+        ("afford us help, O Lord; that our fasting,", "AFFORD us help, O Lord; that our fasting"),
+        ("turning to the jifCjilf, tttun, Utunblo your hearts before God; frm {/' thert b iw Deacon, it it made by a Priest with'l his turning to the proplf.", "turning to the people, says, Humble your hearts before God; or if there be no Deacon, it is made by a Priest without turning to the people."),
+    ),
+    "ash_wednesday.prayer": (
+        ("TPOX us, who bow down before Thy Majesty,", "UPON us, who bow down before Thy Majesty,"),
+    ),
+    "lent_1_ember_wednesday.intro": (
+        ("Station: St. Mary Major's..Vary Major's.", "Station: St. Mary Major's."),
+    ),
+    "lent_3_saturday.secret": (
+        ("&ertt. GRANT, we beseech Thee,", "GRANT, we beseech Thee,"),
+        ("offered Giftst of", "offered Gifts of"),
+    ),
+    "passion_thursday.secret": (
+        ("/O LORD our God,", "O LORD our God,"),
+        ("ap pointed", "appointed"),
+        ("pre sent", "present"),
+    ),
+    "pentecost_ember_saturday.lesson_03": (
+        ("Moses wrote", "Moses"),
+    ),
+    "pentecost_24.intro": (
+        ("m 26, /row", "on 26th, from"),
+        ("m 27U,/Wa AmJwVir., pse 88:-", "on 27th, from Advent., page 83."),
+        ("Sunday after Hfnpk.,", "Sunday after Epiph.,"),
+        ("If S8 Sund", "If 28 Sund"),
     ),
 }
 
@@ -17026,6 +17138,905 @@ _PASS16_POST_REPAIRS: dict[str, tuple[tuple[str, str], ...]] = {
     ),
 }
 
+_PASS17_CURATED_REPAIRS: dict[str, tuple[tuple[str, str], ...]] = {
+    "easter_sunday.introit": (
+        ("Resurrexi fa. to Ps.", "Resurrexi &c. to Ps."),
+        ("Thy hand Upon me,", "Thy hand upon me,"),
+    ),
+    "easter_sunday.gradual": (
+        ("The following Sequence* it said daily", "The following Sequence is said daily"),
+    ),
+    "easter_sunday.sequence_04": (
+        ("Hail, Eternal Hope on high 1", "Hail, Eternal Hope on high!"),
+        ("Hail, Thou Prince of life adored I", "Hail, Thou Prince of life adored!"),
+        ("Help and nave us, gracious Lord", "Help and save us, gracious Lord."),
+    ),
+    "easter_sunday.gospel": (
+        ("Mary Macdalen, and Mary iV the mother of James, and Salome, (ought sweet spices, that, coming, they might anoint.iesus.", "Mary Magdalen, and Mary the mother of James, and Salome, bought sweet spices, that, coming, they might anoint Jesus."),
+        ("the sun beinc now risen.", "the sun being now risen."),
+        ("behold the place whee they laid Him.", "behold the place where they laid Him."),
+        ("tell His dinuiples, and Peter, that He goeth before you into Gali lee: there nhall you see Him,", "tell His disciples, and Peter, that He goeth before you into Galilee: there shall you see Him,"),
+    ),
+    "easter_sunday.offertory": (
+        ("et The earth trembled, and in was still: whilst God arose in judgment. Alleluia,", "The earth trembled, and was still: whilst God arose in judgment. Alleluia."),
+    ),
+    "easter_sunday.communion": (
+        ("im- Christ our Pasch", "Christ our Pasch"),
+        ("et veritaUs. Alleluia", "et veritatis. Alleluia"),
+    ),
+    "easter_sunday.postcommunion": (
+        ('"POUR down upon us,', "POUR down upon us,"),
+        ("on Easter Monday and Tuesday", "on Easter Monday and Tuesday."),
+    ),
+    "easter_monday.gradual": (
+        ("Israel now say,", "Let Israel now say,"),
+    ),
+    "easter_tuesday.gradual": (
+        ("hung upon the cross", "hung upon the cross."),
+    ),
+    "easter_tuesday.sequence": (
+        ("vocem Buam: etnpparuerunt f on tea aquarnm, alleluia,", ""),
+    ),
+    "easter_tuesday.offertory": (
+        ("Intonuit de coelo Dominus: The Lord thundered froa Alleluia dedit baavsu and the Most High gave His voice: and the fonn tains of water appeared, allel", "The Lord thundered from heaven, and the Most High gave His voice: and the fountains of water appeared, alleluia."),
+        ("The Lord thundered from heaven, and the Most High gave His voice: and the fonn tains of water appeared, allel", "The Lord thundered from heaven, and the Most High gave His voice: and the fountains of water appeared, alleluia."),
+        ("the fonn tains of water appeared, allel", "the fountains of water appeared, alleluia."),
+        ("et Altissimus dedit vocem Buam: etnpparuerunt f on tea aquarnm, alleluia,", "et Altissimus dedit vocem suam: et apparuerunt fontes aquarum, alleluia."),
+    ),
+    "easter_wednesday.collect": (
+        ("2nd Collect, page 5", "2nd Collect, page 5."),
+    ),
+    "easter_wednesday.epistle": (
+        ("said, Te men of Israel, and ye that fear God, bear.", "said, Ye men of Israel, and ye that fear God, hear."),
+        ("Bat those things,", "But those things,"),
+        ("your sins may be* blotted out.", "your sins may be blotted out."),
+    ),
+    "easter_wednesday.gospel": (
+        ("shewed Himself ngnin to the disciples at the sen of Tiberius.", "shewed Himself again to the disciples at the sea of Tiberius."),
+        ("Simon Peter, end Thomas,", "Simon Peter, and Thomas,"),
+        ("Children, hare ye any meat?", "Children, have ye any meat?"),
+        ("when be heard", "when he heard"),
+        ("AH soon then as they came to liu.it. they saw hot coals lying, and a fish kid thereon,", "As soon then as they came to land, they saw hot coals lying, and a fish laid thereon,"),
+        ("which ye hare now caught.", "which ye have now caught."),
+        ("And none of thorn,", "And none of them,"),
+        ("and fish in like manner This is now", "and fish in like manner. This is now"),
+    ),
+    "easter_wednesday.offertory": (
+        ("opened the gatesof ham*a, and rained upon the'-'n manna that they might eat: the bread, and giveth them: the bread of Angela did man eat: alle.1.", "opened the gates of heaven, and rained upon them manna that they might eat: the bread of heaven He gave them: the bread of Angels did man eat: alleluia."),
+    ),
+    "easter_wednesday.secret": (
+        ("IITE offer, O Lord, with Easter gladness, that VV Sacrifice by which, in a wonderful manner, Thy Church in both fed and nourished imt, pe J", "WE offer, O Lord, with Easter gladness, that Sacrifice by which, in a wonderful manner, Thy Church is both fed and nourished. Through &c. 2nd Secret, page 13."),
+    ),
+    "easter_thursday.introit": (
+        ("they have praised Thy for wisdom hath opened the mouth of the dumb, and made the tongues of alleluia. P*. Sing ye", "they have praised Thy victorious hand, alleluia: for wisdom hath opened the mouth of the dumb, and made the tongues of children eloquent, alleluia. Ps. Sing ye"),
+        ("VV victorious hand, alleluia: children eloquent, alleluia,", ""),
+    ),
+    "easter_thursday.epistle": (
+        ("The ugel of the Lord", "The angel of the Lord"),
+    ),
+    "easter_thursday.gradual": (
+        ("Thin in the day", "This is the day"),
+        ("Sequence, Victim*, page 174.", "Sequence, Victimae, page 174."),
+    ),
+    "easter_thursday.gospel": (
+        ('\'*"*i*i, 4 T thy\'.t time, Mary stood ttt the sepulchre without, Job* 20. /Y weeping.', "AT that time, Mary stood at the sepulchre without, John 20, weeping."),
+        ("Now an she was weeping,", "Now as she was weeping,"),
+        ("into the sepulchweeping: and she saw two Angels in white, sitting, one ut the head,", "into the sepulchre: and she saw two Angels in white, sitting, one at the head,"),
+        ("Be cause they have", "Because they have"),
+        ("turned herself buck,", "turned herself back,"),
+        ("where thou host laid Him:", "where thou hast laid Him:"),
+        ("saith to Him, Uablwui (which", "saith to Him, Rabboni (which"),
+    ),
+    "easter_thursday.postcommunion": (
+        ("TTEAK our prayers, O Lord: that thithis most holy communion", "HEAR our prayers, O Lord: that this most holy communion"),
+        ("Through f-c. 2nd p. Com., page 29.", "Through &c. 2nd P. Com., page 29."),
+    ),
+    "easter_friday.introit": (
+        ("and 1 the sen overwhelmed their enemies, alleluia, my people,", "and the sea overwhelmed their enemies, alleluia. Ps. Give ear, O my people,"),
+        ("alleluia, alleluia. Ps, Give ear, 0", "alleluia, alleluia."),
+    ),
+    "easter_friday.secret": (
+        ("Through 4'C. 2nd Secret, pue 18.", "Through &c. 2nd Secret, page 13."),
+    ),
+    "easter_friday.postcommunion": (
+        ("F. Ocm. LOOK down", "P. Com. LOOK down"),
+        ("2nd P. Com., page 29-", "2nd P. Com., page 29."),
+    ),
+    "easter_saturday.introit": (
+        ("with gladness, alle give glory unto the Lord,", "with gladness, alleluia, alleluia. Ps. O give glory unto the Lord,"),
+        ("luia, alleluia. Ps. O", "alleluia, alleluia."),
+    ),
+    "easter_saturday.epistle": (
+        ("EARLY beloved, Wherefore laying guide", "DEARLY beloved, Wherefore laying aside"),
+        ("envies. and all detractions,", "envies, and all detractions,"),
+        ("To you therefore that believe i* honour: bat to them that believe 001. the stone which", "To you therefore that believe is honour: but to them that believe not, the stone which"),
+        ("Bat ye are", "But ye are"),
+        ("now have obtained mercy", "now have obtained mercy."),
+    ),
+    "low_sunday.introit": (
+        ("P. Exultat* Deo adjutori nostro: Deo Jacob.", "Ps. Exultate Deo adjutori nostro: jubilate Deo Jacob."),
+    ),
+    "low_sunday.gradual": (
+        ("On the day of in? Resurrection, saith the Lord, i nh ill go before you", "On the day of my Resurrection, saith the Lord, I will go before you"),
+        ("the doors being qhut.Jesus stood", "the doors being shut, Jesus stood"),
+        ("In die KesurrectioDUi men, dicit Domitian, praecedain von in Galilcam. Alleluia. FOR diea octo jannis clansis, utetit Jesun in medio diHcipulodiscipulorum suorum,", "In die Resurrectionis meae, dicit Dominus, praecedam vos in Galilaeam. Alleluia. Post dies octo januis clausis, stetit Jesus in medio discipulorum suorum,"),
+        ("Pax vobis: alleluia", "Pax vobis: alleluia."),
+    ),
+    "low_sunday.gospel": (
+        ("When it was late that same a were shut", "When it was late that same day, the first of the week, and the doors were shut"),
+        ("faith less,", "faithless,"),
+        ("My Lord and my God, Jesus saith to him, Be cause thou Last seen me,", "My Lord and my God. Jesus saith to him, Because thou hast seen me,"),
+        ("and have believed.*", "and have believed."),
+    ),
+    "low_sunday.communion": (
+        ("believing: allel., allel", "believing: allel., allel."),
+    ),
+    "easter_2.introit": (
+        ("the earth in full, alleluia:", "THE earth is full of the mercy of the Lord, alleluia:"),
+        ("1*1 Domini plena est terra,", "MISERICORDIA Domini plena est terra,"),
+    ),
+    "easter_2.gradual": (
+        ("Tbedisciples knew", "The disciples knew"),
+        ("Cognoverunt discipuli Dominant JeHam, in fractions panis.", "Cognoverunt discipuli Dominum Jesum in fractione panis."),
+        ("et cognosce oves meas, et cognoscunt me me*. Alleluia.", "et cognosco oves meas, et cognoscunt me meae. Alleluia."),
+    ),
+    "easter_3.introit": (
+        ("all the O earth, allel.:", "all the earth, allel.:"),
+        ("psalmum dicito nomini ejus, Allel.: date gloriam laudi ejus. allel. terribili* sunt opera tua. Domino: in multitudine*", "psalmum dicite nomini ejus, allel.: date gloriam laudi ejus. Ps. Dicite Deo, quam terribilia sunt opera tua, Domine: in multitudine"),
+    ),
+    "easter_3.epistle": (
+        ("YEARLY beloved,", "DEARLY beloved,"),
+        ("there fore,", "therefore,"),
+        ("to the fro ward.", "to the froward."),
+        ("For this u thanks-worthy, in Christ Jesus our Lord,", "For this is thanksworthy, in Christ Jesus our Lord."),
+    ),
+    "easter_3.gradual": (
+        ("hath eut redemption", "hath sent redemption"),
+        ('should "offer, and rue again from the dead: and so enter Into Hii glory,', "should suffer, and rise again from the dead: and so enter into His glory,"),
+        ("Kademptl'.nom mlait frumento populo sub, alUluiiL, Oportebat ptl Christum,", "Redemptionem misit Dominus populo suo, alleluia. Oportebat pati Christum,"),
+    ),
+    "easter_3.gospel": (
+        ("Jesus said to His disciples: little while, and now you shall not sue me:", "Jesus said to His disciples: A little while, and now you shall not see me:"),
+        ("What is this that tie saith to u, A little while,", "What is this that He saith to us, A little while,"),
+        ("What is thy that He saith to us,", "What is this that He saith to us,"),
+        ("no man shall take from you,", "no man shall take from you."),
+    ),
+    "easter_3.secret": (
+        ("Other Secret*, page 13.", "Other Secrets, page 13."),
+    ),
+    "solemnity_st_joseph.introit": (
+        ("rulest Is rael:", "rulest Israel:"),
+        ("ejus sper&speravimus,", "ejus speravimus,"),
+        ("Ps. Qui regie Israel,", "Ps. Qui regis Israel,"),
+    ),
+    "solemnity_st_joseph.lesson": (
+        ("Oen. JOSEPH is a growing son, a growing son, c. 49, 22-26.J and comely", "Gen. 49, 22-26. JOSEPH is a growing son, a growing son, and comely"),
+        ("and Quarrelled with him,", "and quarrelled with him,"),
+        ("the bond, of his arms and hit hands were loosed,", "the bands of his arms and his hands were loosed,"),
+        ("with the Meanings of the deep", "with the blessings of the deep"),
+    ),
+    "solemnity_st_joseph.offertory": (
+        ("Praise the Lord, O Jf-rnsalem.bsiaasnebnthstn'nth iued the bolts of thy gates: Ho bath blessed thy children", "Praise the Lord, O Jerusalem: praise thy God, O Sion. Because He hath strengthened the bolts of thy gates: He hath blessed thy children"),
+        ("Landa, JrnsalAa Duminnm, quoniam confot lavit ATM portarnm tua suarum:", "Lauda, Jerusalem, Dominum: lauda Deum tuum, Sion. Quoniam confortavit seras portarum tuarum:"),
+    ),
+    "easter_4.gospel": (
+        ("shall show it to you", "shall show it to you."),
+    ),
+    "easter_4.postcommunion": (
+        ("delivered from all dangers Through &c. Other P. Com, page *y.", "delivered from all dangers. Through &c. Other P. Com., page 29."),
+    ),
+    "easter_5.introit": (
+        ("usque ad extremum terra;", "usque ad extremum terrae;"),
+        ("P*. Jubilate Deo", "Ps. Jubilate Deo"),
+    ),
+    "easter_5.epistle": (
+        ("EARLY beloved,", "DEARLY beloved,"),
+        ("deceiving hi own heart: this man'* religion in rain. Religion, clean and undefiled before God and the Father, in thin: to visit", "deceiving his own heart: this man's religion is vain. Religion, clean and undefiled before God and the Father, is this: to visit"),
+    ),
+    "easter_5.gospel": (
+        ("I came out from God. 1 came forth from the Father,", "I came out from God. I came forth from the Father,"),
+    ),
+    "easter_5.offertory": (
+        ("to be heard. who hath set my soul to live,", "to be heard: Who hath set my soul to live,"),
+        ("who hath not toru.xl away my prayer, and His mercy from IT*!Ionia", "who hath not turned away my prayer, and His mercy from me, alleluia."),
+        ("dedit conunoveri pedes meos;", "dedit commoveri pedes meos;"),
+    ),
+    "easter_5.secret": (
+        ("t. RECEIVE, we beseech Thee, O Lord, the prayers It of the faithful", "Secret. RECEIVE, we beseech Thee, O Lord, the prayers of the faithful"),
+        ("Other Secrets, page IS. Preface", "Other Secrets, page 13. Preface No. 7, page 16."),
+    ),
+    "rogation_days.intro": (
+        ("Monday, Tuesday ** Wednesday", "Monday, Tuesday and Wednesday"),
+        ("page xli, i* said,", "page xli, is said,"),
+        ("When said in. Procession,", "When said in Procession,"),
+        ("a special Mass it sung,", "a special Mass is sung,"),
+        ("the Missal pre scribes", "the Missal prescribes"),
+        ("fall on Any of these days,", "fall on any of these days,"),
+    ),
+    "rogation_days.gradual": (
+        ("Give praim onto the Lord, for lie la good: for Hi mercy", "Give praise unto the Lord, for He is good: for His mercy"),
+        ("Conftteraini Domlno, q uonum bonus: quonlam In saeculum minericordia ejus.", "Confitemini Domino, quoniam bonus: quoniam in saeculum misericordia ejus."),
+    ),
+    "ascension.gospel": (
+        ("At the conclusion of ikt Goj*i the Paschal Candle it txt*ir*ithtd, end only apt in lighted at the beginning of the Pont on B Aifcun-ftt", "At the conclusion of the Gospel the Paschal Candle is extinguished, and only again lighted at the blessing of the Font on Whitsun Eve."),
+    ),
+    "ascension.offertory": (
+        ("voce tub*: alleluia.", "Ascendit Deus in jubilatione, et Dominus in voce tubae: alleluia."),
+    ),
+    "ascension.secret": (
+        ("8**t. RECEIVE, O Lord, the gifts which we lay before IX Thee", "Secret. RECEIVE, O Lord, the gifts which we lay before Thee"),
+    ),
+    "ascension_sunday.introit": (
+        ("with which 11 I have cried", "with which I have cried"),
+        ('"EXAUDI, Domine,', "EXAUDI, Domine,"),
+    ),
+    "ascension_sunday.collect": (
+        ("A ALMIGHTY and everlasting God,", "ALMIGHTY and everlasting God,"),
+        ("Through 4e. CMAMOM. U* Acen*ont pno ML", "Through &c. Commem. of the Ascension, page 203."),
+    ),
+    "ascension_sunday.communion": (
+        ("bat that Thou", "but that Thou"),
+        ("allel, allel.", "allel., allel."),
+        ("quos dedisti mihi renio: non rogo et toll is eos da mnndo, ed ut serves eos a malo,", "sed vado ad te: non rogo ut tollas eos de mundo, sed ut serves eos a malo,"),
+    ),
+    "whitsun_eve.prophecy_06": (
+        ("BLESSING or THE FONT. the Protection you to the Font, Tract, Sicut cervus &c., p. 188. Them, before entering", "BLESSING OF THE FONT. The Procession goes to the Font, Tract, Sicut cervus &c., p. 188. Then, before entering"),
+    ),
+    "whitsun_eve.introit": (
+        ("from all the linda:", "from all the lands:"),
+        ("fbo TO* de univemia terrU: t efTuntlaiD super TO* aquam et mundabimini a* omnibus inquinamentis Vestris: et dabo vobis Spiritum notum, alleluia, alleluia, et. Benedicam Dominum In omni tempore:", "congregabo vos de universis terris: et effundam super vos aquam mundam, et mundabimini ab omnibus inquinamentis vestris: et dabo vobis Spiritum novum, alleluia, alleluia. Ps. Benedicam Dominum in omni tempore:"),
+        ("fbo TO* de univemia terrU:", "congregabo vos de universis terris:"),
+    ),
+    "whitsun_eve.gradual": (
+        ("Confitemini Domlno,", "Confitemini Domino,"),
+    ),
+    "whitsun_eve.secret": (
+        ("tu on Wkit Sunday, page 210. PrefPreface, No. 9,", "Secret, as on Whit Sunday, page 210. Preface, No. 9,"),
+    ),
+    "pentecost.introit": (
+        ("the Lord hath 1 filled the whole earth,", "the Lord hath filled the whole earth,"),
+    ),
+    "pentecost.collect": (
+        ("by the enlightening V of the Holy Ghost didst teach the hearts of the faithful, grant us by the same Spirit to relish what b right,", "by the enlightening of the Holy Ghost didst teach the hearts of the faithful, grant us by the same Spirit to relish what is right,"),
+        ("the same Holy Ghost *e.", "the same Holy Ghost &c."),
+    ),
+    "pentecost.gradual": (
+        ("Allel., (Bcrckneel.) Come, O fide- Holy Spirit,", "Allel., (Here kneel.) Come, O Holy Spirit,"),
+        ("Spiritum tuum, et buntur; et renovabis em terrae. Alleluia. (Here kneel.) Veni, Sancte Spiritas, reple tuorum corda ham;", "Emitte Spiritum tuum, et creabuntur; et renovabis faciem terrae. Veni, Sancte Spiritus, reple tuorum corda fidelium;"),
+    ),
+    "pentecost.offertory": (
+        ("presents unto Thee: alleluia", "presents unto Thee: alleluia."),
+    ),
+    "pentecost_monday.lesson": (
+        ("fell on aO that heard", "fell on all that heard"),
+        ("upon the Gen tiles also.", "upon the Gentiles also."),
+    ),
+    "pentecost_monday.gradual": (
+        ("mighty works of God, alle0 Holy Spirit,", "mighty works of God, alleluia. (Here kneel.) Come, O Holy Spirit,"),
+        ("and kindle in them the tire of Thy love.", "and kindle in them the fire of Thy love."),
+        ("Alleluia, alMuia. Loquebantur variis liuguis Apostoli", "Alleluia, alleluia. Loquebantur variis linguis Apostoli"),
+        ("Spiritus, reple tuorum", "Veni, Sancte Spiritus, reple tuorum"),
+        ("(Ifere kneel.) Veni. Saucte Inin. (Here kneel.) Come,", "(Here kneel.)"),
+    ),
+    "pentecost_tuesday.gradual": (
+        ("spoken unto Come, O Holy Spirit,", "spoken unto you. Alleluia. (Here kneel.) Come, O Holy Spirit,"),
+        ("AlleSancte Spiritus,", "Alleluia. Veni, Sancte Spiritus,"),
+        ("quia. (Here kneel.} Veni, you. Allel., (Here kneel.}", "(Here kneel.)"),
+    ),
+    "pentecost_tuesday.postcommunion": (
+        ("heal our minds 07 the divine Sacramenta: since He is Himself the remission of uil ain. Through... of the wniio Holy Ghost &c. A* to feasts", "heal our minds by the divine Sacraments: since He is Himself the remission of all sin. Through... of the same Holy Ghost &c. As to feasts"),
+    ),
+    "pentecost_ember_wednesday.offertory": (
+        ("Thy commandments -vhicb I have loved exceedingly: and lift up my hands to Thy com commandments", "Thy commandments which I have loved exceedingly: and lift up my hands to Thy commandments"),
+    ),
+    "pentecost_ember_wednesday.postcommunion": (
+        ("partake of the Sacrament* of heaven, VV beseech Thy clemency,", "partake of the Sacraments of heaven, we beseech Thy clemency,"),
+    ),
+    "pentecost_thursday.intro": (
+        ("I*Introit and Collect, at of Whitsun-Day,", "Introit and Collect, as on Whitsun-Day,"),
+    ),
+    "pentecost_thursday.lesson": (
+        ("and the Sequence, as on Whitsun-day,", "and the Sequence, as on Whitsun-day."),
+    ),
+    "pentecost_ember_friday.gradual": (
+        ("Come, 0 Holy Spirit,", "Come, O Holy Spirit,"),
+        ("Alleluia, alleluia. O how", "Alleluia, alleluia."),
+    ),
+    "pentecost_ember_saturday.prayer": (
+        ("providence we ar* governed.", "providence we are governed."),
+    ),
+    "pentecost_ember_saturday.gradual": (
+        ("Alleluia. (Here kne.et.)", "Alleluia."),
+    ),
+    "pentecost_ember_saturday.secret": (
+        ("to Thee, O Lord, 1 grant us,", "to Thee, O Lord, grant us,"),
+    ),
+    "trinity_sunday.introit": (
+        ("holy £ Trinity", "holy Trinity"),
+        ("shewn us Hut mercy. P. O Lord our Lord:", "shewn us His mercy. Ps. O Lord our Lord:"),
+        ("quam admirabile et nomen tuum in universa terra I", "quam admirabile est nomen tuum in universa terra!"),
+        ("I LMIGHTY and £*. aervanta baut", ""),
+    ),
+    "trinity_sunday.collect": (
+        ("in The Eternal Trinity, and to adore The Unity", "in the Eternal Trinity, and to adore the Unity"),
+        ("everlasting God, Who to Thy given,", "everlasting God, Who to Thy servants hast given,"),
+        ("may ever be defended from all adversities. Through 60. off O GOD, the strength", "may ever be defended from all adversities. Through &c. For 1st Sunday after Pentecost. O GOD, the strength"),
+        ("trust in The, mercifully accept our prayers: and becuiue rni- without Thee our mortais incapable of anything, do Thou grant ut the help of Thy grace: that in fulfilling Thy commandments, wu tuay tleaie Thee lxth will and M dsed. Through *e.", "trust in Thee, mercifully accept our prayers: and because without Thee our mortal frailty is incapable of anything, do Thou grant us the help of Thy grace: that in fulfilling Thy commandments, we may please Thee both in will and deed. Through &c."),
+    ),
+    "trinity_sunday.epistle": (
+        ("for ever. Amen,", "for ever. Amen."),
+    ),
+    "trinity_sunday.gradual": (
+        ("Blessed art Thou, 0 Lords Who beholdest", "Blessed art Thou, O Lord, Who beholdest"),
+    ),
+    "trinity_sunday.gospel": (
+        ("to His disciples: jj power is given", "to His disciples: All power is given"),
+        ("be hold, I am with you", "behold, I am with you"),
+    ),
+    "trinity_sunday.communion": (
+        ("before ull things living; beoans* He hath dealt with us aecording to His mercy.", "before all things living; because He hath dealt with us according to His mercy."),
+        ("quia fecit nobixum miserieordiam suum.", "quia fecit nobiscum misericordiam suam."),
+    ),
+    "corpus_christi.introit": (
+        ("with the fat 11 of wheat,", "with the fat of wheat,"),
+    ),
+    "corpus_christi.collect": (
+        ("we may ever fwel within us", "we may ever feel within us"),
+    ),
+    "corpus_christi.sequence_07": (
+        ("Here, beneath these signs, are hid den:\nPriceless Things, to nenao forbid-\nHifjn*, not things, r all we,\nKloab from bread, aivl 13'. od from\nYet is Clirint In either aijfn, ' in,\nAll entire, conft'd to be.", "Here, beneath these signs, are hidden\nPriceless Things, to sense forbidden;\nSigns, not things, are all we see;\nFlesh from bread, and Blood from wine;\nYet is Christ in either sign,\nAll entire, confess'd to be."),
+    ),
+    "corpus_christi.sequence_09": (
+        ("Yet with end* hnw opposite I\nLife to thou, 'tic dtih to those:\nSee how from like taking flows", "Yet with ends how opposite!\nLife to these, 'tis death to those:\nSee how from like taking flows"),
+    ),
+    "corpus_christi.gospel": (
+        ("to the multitude* of the Jews, My Flesh is meat indeed, and my Blood U drink indeed.", "to the multitudes of the Jews, My Flesh is meat indeed, and my Blood is drink indeed."),
+        ("abideth in me, and 1 1* him.", "abideth in me, and I in him."),
+    ),
+    "corpus_christi.offertory": (
+        ("not defile His Name: allel", "not defile His Name: alleluia."),
+        ("ideo saucti erunt", "ideo sancti erunt"),
+    ),
+    "corpus_christi.secret": (
+        ("Preface No. 3, page 16; and during the Octave,", "Preface No. 3, page 16; and during the Octave."),
+    ),
+    "pentecost_2.collect": (
+        ("constant love as 1*1 well as", "constant love as well as"),
+        ("The* Commem, of Corpus Christi,", "Commem. of Corpus Christi,"),
+    ),
+    "pentecost_2.epistle": (
+        ("EARLY beloved, Wonder not if the world ) nate you We know", "DEARLY beloved, Wonder not if the world hate you. We know"),
+    ),
+    "pentecost_2.gospel": (
+        (", Lute AT that time, Jesus spoke to the Pharisee* -'* A this parable:", "Luke 14. AT that time, Jesus spoke to the Pharisees this parable:"),
+        ("unto them that wore invited,", "unto them that were invited,"),
+        ("bold me excused.", "hold me excused."),
+    ),
+    "pentecost_2.offertory": (
+        ("for Thy mercy's sake,", "for Thy mercy's sake."),
+    ),
+    "pentecost_2.postcommunion": (
+        ("we beseech IT Thee. O Lord,", "we beseech Thee, O Lord,"),
+        ("Corpus Christi, page 228", "Corpus Christi, page 228."),
+    ),
+    "sacred_heart_of_jesus.collect": (
+        ("C*lUd. GRANT, we beseech Thee.", "Collect. GRANT, we beseech Thee,"),
+    ),
+    "sacred_heart_of_jesus.gradual": (
+        ("and ye shall find MIH ventrin. Alleluia. rest to your souls. Alleluia, for tkf Grodvii, Tra*. n*d Verses to bt M in Forttw Mat*, AM Septva&Mma. to Ptntteott, ** page iswJ.", "and ye shall find rest to your souls. Alleluia. For the Gradual, Tract, and Verses to be said in Votive Masses, from Septuagesima to Pentecost."),
+        ("et invenietis* requiem anima-", "et invenietis requiem animabus vestris. Alleluia."),
+    ),
+    "sacred_heart_of_jesus.gospel": (
+        ('A*" AT that time:', "AT that time:"),
+    ),
+    "sacred_heart_of_jesus.postcommunion": (
+        ("Thou, Who art. meek", "Thou, Who art meek"),
+        ("the world. O Thou that *e.", "the world. O Thou that livest &c."),
+    ),
+    "pentecost_3.introit": (
+        ("O my God, in Th do I put my trust, let me not be put to th&me.", "O my God, in Thee do I put my trust, let me not be put to shame."),
+        ("in me, et miserere mei. Domino,", "in me, et miserere mei, Domine,"),
+        ("Ps. Ad te, Domino,", "Ps. Ad te, Domine,"),
+    ),
+    "pentecost_3.epistle": (
+        ("EARLY beloved: Be ye humbled under * - V the mighty hand of God,", "DEARLY beloved: Be ye humbled under the mighty hand of God,"),
+        ("affliction befals", "affliction befalleth"),
+    ),
+    "pentecost_3.gradual": (
+        ("Cant thy care upon the Lord, and He will sustain' the. Whilst I cried to the Lord, fl heard my voice from them that draw near unto me. Alleluia, alleluia. God ix a judge, strong and patient; shall Heb* angry every day T Alleluia.", "Cast thy care upon the Lord, and He will sustain thee. Whilst I cried to the Lord, He heard my voice from them that draw near unto me. Alleluia, alleluia. God is a judge, strong and patient; shall He be angry every day? Alleluia."),
+        ("exau ilvit Tocein rueam ah his qui appropinquant mihi", "exaudivit vocem meam ab his qui appropinquant mihi."),
+        ("Deus Judex justus, fortis et patiens: numquid clauditur per nonaginta dies All.", "Deus Judex justus, fortis et patiens: numquid irascitur per singulos dies? Alleluia."),
+    ),
+    "pentecost_3.gospel": (
+        ("The Publicans and sinners Jrew near", "The Publicans and sinners drew near"),
+        ("Rejoice* with me, because i have found", "Rejoice with me, because I have found"),
+        ("call together he; friends", "call together her friends"),
+        ("joy before the Angela of God over one inner doiivg penance.", "joy before the Angels of God over one sinner doing penance."),
+    ),
+    "pentecost_4.introit": (
+        ("is my light and my 1 salvation;", "is my light and my salvation;"),
+        ("defensor vitae meas;", "defensor vitae meae;"),
+    ),
+    "pentecost_4.collect": (
+        ("rejoio in quiet devotion Through &c. Other Gollutt, page &.", "rejoice in quiet devotion. Through &c. Other Collects, page 5."),
+    ),
+    "pentecost_4.epistle": (
+        ("]pu. ftm. BRETHREN, 1 reckon that the sufferings. 8, 18-23. Jj o£ kjg time are not worthy to be com pared", "Ep., Rom. 8, 18-23. BRETHREN, I reckon that the sufferings of this time are not worthy to be compared"),
+        ("revealed in as.", "revealed in us."),
+        ("not only it, bat ourselves also,", "not only it, but ourselves also,"),
+        ("the first fruits of the spirit,", "the first fruits of the Spirit,"),
+    ),
+    "pentecost_4.gospel": (
+        ("AT that time: Vheu the multitude pressed A upon Jesus,", "AT that time: When the multitude pressed upon Jesus,"),
+        ("And He saw two hips standing", "And He saw two ships standing"),
+        ("were Washing their nets.", "were washing their nets."),
+        ("let down the net And when", "let down the net. And when"),
+    ),
+    "pentecost_4.communion": (
+        ("my refuge,' and my deliverer; my God is my helper,", "my refuge, and my deliverer; my God is my helper."),
+        ("adjutor mens.", "adjutor meus."),
+    ),
+    "pentecost_4.postcommunion": (
+        ("purify 1*1. us, we beseech Thee,", "purify us, we beseech Thee,"),
+        ("Other P. Com*., page 28", "Other P. Com., page 29."),
+    ),
+    "pentecost_5.introit": (
+        ("voice 'wherewith 11 I have cried", "voice wherewith I have cried"),
+        ("and my salvation ' whom shall I fear?", "and my salvation, whom shall I fear?"),
+    ),
+    "pentecost_5.gradual": (
+        ("Protector noster, O God, our protector, beaspice, Deus: et respire so- hold, and look upon Thy servants.", "O God, our protector, behold, and look upon Thy servants."),
+        ("prayers of Thy servant*. Alleluia,", "prayers of Thy servants. Alleluia,"),
+        ("per servos tuo.", "Protector noster, aspice, Deus: et respice super servos tuos."),
+    ),
+    "pentecost_6.gradual": (
+        ("bow down Thine ear unto roe, make haste to deliver me. Allel", "bow down Thine ear unto me, make haste to deliver me. Alleluia."),
+        ("accelera et eripe* me.", "accelera et eripe me."),
+    ),
+    "pentecost_6.secret": (
+        ("Others, p. 13. 13.", "Others, p. 13."),
+    ),
+    "pentecost_7.collect": (
+        ("Through &c. &n Collect,", "Through &c. 2nd Collect, page 5."),
+    ),
+    "pentecost_7.epistle": (
+        ("Epistle, hem BRETHREN,", "Epistle, Rom. 6. BRETHREN,"),
+        ("and iniquity unto iniquity: &o now yield your members", "and iniquity unto iniquity: so now yield your members"),
+    ),
+    "pentecost_7.gradual": (
+        ("Venite, filii, audite* me;", "Venite, filii, audite me;"),
+        ("juJubilate Deo", "jubilate Deo"),
+    ),
+    "pentecost_7.gospel": (
+        ("f that time, Jesus said to Hih disciple*, J Beware of false prophets,", "AT that time, Jesus said to His disciples, Beware of false prophets,"),
+        ("shalt eater into the Kingdom of Heaven; bat he that doeth", "shall enter into the Kingdom of Heaven; but he that doeth"),
+    ),
+    "pentecost_8.introit": (
+        ("received Thy i V mercy, O God,", "received Thy mercy, O God,"),
+        ("/. SUSCEPIMUS, DeO us,", "SUSCEPIMUS, Deus,"),
+        ("et laudabilis minis;", "et laudabilis nimis;"),
+    ),
+    "pentecost_8.gospel": (
+        ("to His disciples tnig parable:", "to His disciples this parable:"),
+        ("from me the stewardship To dig", "from me the stewardship? To dig"),
+        ("calling to gether", "calling together"),
+    ),
+    "pentecost_8.postcommunion": (
+        ("renew us is ILL mind and body;", "renew us in mind and body;"),
+        ("Through &c. Other*, page 29.", "Through &c. Others, page 29."),
+    ),
+    "pentecost_9.offertory": (
+        ("honeycomb; for TUB tmiH cuptodit ea. Thy servant keepeth them", "honeycomb; for Thy servant keepeth them."),
+        ("nam et ser-", "nam et servus tuus custodit ea."),
+    ),
+    "pentecost_9.secret": (
+        ("GRANT as, we beseech Thee, O Lord, worthily to vl frequent these Mysteries; since as often as the remembrance of this Victim in celebrated, to often is", "GRANT us, we beseech Thee, O Lord, worthily to frequent these Mysteries; since as often as the remembrance of this Victim is celebrated, so often is"),
+    ),
+    "pentecost_10.collect": (
+        ("other Collects, page 5", "Other Collects, page 5."),
+    ),
+    "pentecost_10.epistle": (
+        ("accord ing as you were led. Wherefore I give you to under stand,", "according as you were led. Wherefore I give you to understand,"),
+        ("to the game Spirit;", "to the same Spirit;"),
+        ("fee working of miracles;", "the working of miracles;"),
+        ("divert kind of tongues;", "divers kinds of tongues;"),
+        ("Bat &11 these things", "But all these things"),
+    ),
+    "pentecost_10.gospel": (
+        ("despised other*:", "despised others:"),
+    ),
+    "pentecost_10.offertory": (
+        ("O my God. in Thee", "O my God, in Thee"),
+        ("non confundentur aentur.", "non confundentur."),
+    ),
+    "pentecost_12.gospel": (
+        ("And Jesus answer ing, said,", "And Jesus answering, said,"),
+        ("thieves T But he Mid.", "thieves? But he said,"),
+    ),
+    "pentecost_12.offertory": (
+        ("&es in conspectu Domini Dei sui,", "Precatus est Moyses in conspectu Domini Dei sui,"),
+        ("quam dixit facere e populo suo.", "quam dixit facere populo suo."),
+    ),
+    "pentecost_12.secret": (
+        ("O ill Lord,", "O Lord,"),
+        ("Other*, p. IS.", "Others, p. 13."),
+    ),
+    "pentecost_12.postcommunion": (
+        ("quicken 1*1 us,", "quicken us,"),
+        ("Other*, p. 28.", "Others, p. 28."),
+    ),
+    "pentecost_13.introit": (
+        ("Thy 11 covenant,", "Thy covenant,"),
+        ("Why, O God. hast Thou", "Why, O God, hast Thou"),
+        ("avertisti captivitatem Jacob,", "avertisti captivitatem Jacob."),
+    ),
+    "pentecost_14.gospel": (
+        ("His disciples, £* No man can serve", "His disciples, No man can serve"),
+        ("which to-day is. and to-morrow", "which to-day is, and to-morrow"),
+        ("Seek ye there fore first", "Seek ye therefore first"),
+    ),
+    "pentecost_14.gradual": (
+        ("trust in num.,", "trust in man,"),
+        ("All. all.", "Allel., allel."),
+        ("unto God our Saviour. All", "unto God our Saviour. Alleluia."),
+    ),
+    "pentecost_15.secret": (
+        ("t. TUTMAY Thy Sacraments keep us, O Lord, and ever In protect us", "Secret. MAY Thy Sacraments keep us, O Lord, and ever protect us"),
+    ),
+    "pentecost_16.introit": (
+        ("HAVE mercy on me, 0 11 Lord,", "HAVE mercy on me, O Lord,"),
+        ("Call upon Thee. P. Bow down", "call upon Thee. Ps. Bow down"),
+        ("pauper sum ego. Other Collect, p. 6.", "pauper sum ego."),
+    ),
+    "pentecost_16.epistle": (
+        ('that He would grant 7°" according', "that He would grant you according"),
+        ("unto all generations. world without end. Amen.", "unto all generations, world without end. Amen."),
+    ),
+    "pentecost_16.gradual": (
+        ("Lord hutli built up Sion, and He shall be seen in Hits majesty. Allel, allel.,", "Lord hath built up Sion, and He shall be seen in His majesty. Allel., allel.,"),
+        ("ten nomen tuum,", "Timebunt gentes nomen tuum,"),
+    ),
+    "pentecost_16.postcommunion": (
+        ("our bodies may' likewise receive a bel* both present and future. Through 4-0. Others, page 29.", "our bodies may likewise receive a help both present and future. Through &c. Others, page 29."),
+    ),
+    "pentecost_17.introit": (
+        ("P. Blessed are the undefiled in the way; that vidk in Ui law of the TxrrS.", "Ps. Blessed are the undefiled in the way; that walk in the law of the Lord."),
+    ),
+    "pentecost_17.collect": (
+        ("we beseech Thee, 0 X Lord, to avoid every contain nation of the devil,", "we beseech Thee, O Lord, to avoid every contamination of the devil,"),
+    ),
+    "pentecost_17.gospel": (
+        ("tfM/., Matt. AT that time,", "Matt. AT that time,"),
+        ("Jesus said to him, Thou halt love", "Jesus said to him, Thou shalt love"),
+        ("This is the greatest, and the not commandment.", "This is the greatest, and the first commandment."),
+        ("Jesus asked them, flaying, What think ye", "Jesus asked them, saying, What think ye"),
+        ("The Lord aid unto my Lord,", "The Lord said unto my Lord,"),
+    ),
+    "pentecost_17.offertory": (
+        ("populum isturn,", "populum istum,"),
+    ),
+    "pentecost_17.postcommunion": (
+        ("obtain ever lasting remedies. Through etc. Other*, page 29.", "obtain everlasting remedies. Through &c. Others, page 29."),
+    ),
+    "september_ember_wednesday.prayer": (
+        ("TIT AT we, in our frailty, be supported by the remedies dies of Thy mercy, we beseech Thee, O Lord: that what through its own condition is broken, may to made whole again", "THAT we, in our frailty, be supported by the remedies of Thy mercy, we beseech Thee, O Lord: that what through its own condition is broken, may be made whole again"),
+        ("Behold the days come. °* * A mud the ploughman shall overtake", "Behold the days come, saith the Lord, and the ploughman shall overtake"),
+        ("my people large!: and they shall build", "my people Israel: and they shall build"),
+        ("and in habit them. and they", "and inhabit them, and they"),
+    ),
+    "september_ember_wednesday.lesson": (
+        ("gathered to - *** 8 1 gether an one man", "gathered together as one man"),
+        ("commanded to Israel Then brought", "commanded to Israel. Then brought"),
+        ("the Lord the groat God:", "the Lord the great God:"),
+        ("Bat the Levites, made silence", "But the Levites made silence"),
+        ("to bear the Law:", "to hear the Law:"),
+        ("to all the people, aid, This is", "to all the people, said, This is"),
+    ),
+    "september_ember_wednesday.secret": (
+        ("servants Through &c.-c. Others, p#e is.", "servants. Through &c. Others, page 13."),
+    ),
+    "september_ember_wednesday.communion": (
+        ("Ent fat meats", "Eat fat meats"),
+    ),
+    "september_ember_friday.lesson": (
+        ('Return, O Israel, to °* " 1 the Lord thy God:', "Return, O Israel, to the Lord thy God:"),
+        ("and his smell us that of Libanus.", "and his smell as that of Libanus."),
+        ("his memorial shall be its the wine of Libanus.", "his memorial shall be as the wine of Libanus."),
+        ("bat the transgressors shall fall in", "but the transgressors shall fall in them."),
+    ),
+    "september_ember_friday.gospel": (
+        ("desired Jesoa eat with him.", "desired Jesus to eat with him."),
+        ("anointed my feet Wherefore", "anointed my feet. Wherefore"),
+        ("for given thee.", "forgiven thee."),
+    ),
+    "september_ember_friday.secret": (
+        ("IAY the offerings of our fast be acceptable to Thee. We beseech Thee,", "MAY the offerings of our fast be acceptable to Thee, we beseech Thee,"),
+        ("Through &c. Others", "Through &c. Others, page 13."),
+    ),
+    "september_ember_saturday.secret": (
+        ("8*nt. GRANT, we beseech Thee,", "Secret. GRANT, we beseech Thee,"),
+    ),
+    "september_ember_saturday.postcommunion": (
+        ("we beseech Thee, O Lord, ill perfect within us", "we beseech Thee, O Lord, perfect within us"),
+        ("Through &c. Others*, pace 29.", "Through &c. Others, page 29."),
+    ),
+    "pentecost_18.collect": (
+        ('direct our 1"1 hearts, we beseech Thee, O Lord: for without Thee, we are not able to please Thee. Through', "direct our hearts, we beseech Thee, O Lord: for without Thee, we are not able to please Thee. Through &c. Other Collects, page 6."),
+    ),
+    "pentecost_18.epistle": (
+        ("my God Always for you,", "my God always for you,"),
+        ("unto the end with out crime,", "unto the end without crime,"),
+        ("our Lord Jesu Christ", "our Lord Jesus Christ."),
+    ),
+    "pentecost_18.gradual": (
+        ("Allel.allel, The Gentiles", "Allel., allel., The Gentiles"),
+        ("Thy glory. Allel", "Thy glory. Alleluia."),
+    ),
+    "pentecost_18.offertory": (
+        ("children of Israel", "children of Israel."),
+    ),
+    "pentecost_18.secret": (
+        ("communion with O Thee", "communion with Thee"),
+        ("that as wo have come", "that as we have come"),
+        ("Through &c. Others, pase la", "Through &c. Others, page 13."),
+    ),
+    "pentecost_18.communion": (
+        ("in His holy court", "in His holy court."),
+    ),
+    "pentecost_19.gospel": (
+        ("invited to the mar; and they would not come.", "invited to the marriage; and they would not come."),
+        ("The marriage in deed is ready;", "The marriage indeed is ready;"),
+        ("how earnest thou in hither,", "how camest thou in hither,"),
+        ("weeping and gnash ing of teeth.", "weeping and gnashing of teeth."),
+        ("few are chosen,", "few are chosen."),
+    ),
+    "pentecost_19.communion": (
+        ("keep Thy justifications I", "keep Thy justifications!"),
+    ),
+    "pentecost_19.postcommunion": (
+        ("Thy healiup operation,", "Thy healing operation,"),
+    ),
+    "pentecost_20.introit": (
+        ("obeyed Thy commandment*; bat give glory unto Thy Name, and deal with as according to the multitude of Thy mercy. I't.", "obeyed Thy commandments; but give glory unto Thy Name, and deal with us according to the multitude of Thy mercy. Ps."),
+        ("multitudinem misericordia tua.", "multitudinem misericordiae tuae."),
+        ("qui ambulant in lege Do-", "qui ambulant in lege Domini."),
+    ),
+    "pentecost_20.collect": (
+        ("F o Thou of Thy bounty, we beseech The, O A/ Lord,", "O Thou of Thy bounty, we beseech Thee, O Lord,"),
+        ("with secure minds Through &c. w*r Collect, page 6.", "with secure minds. Through &c. Other Collect, page 6."),
+    ),
+    "pentecost_20.epistle": (
+        ("See how you wait circum; not as unwise,", "See how you walk circumspectly; not as unwise,"),
+        ("wherein in luxury: but be ye tilled with the Holy Spirit, speak ing to yourselves", "wherein is luxury: but be ye filled with the Holy Spirit, speaking to yourselves"),
+        ("butug subject one to another", "being subject one to another"),
+    ),
+    "pentecost_20.gradual": (
+        ("All.-l allel.,", "Allel., allel.,"),
+        ("I will Mntf. and give praise unto Thy glory. Alleluia,", "I will sing, and give praise unto Thy glory. Alleluia."),
+        ("te hj rant, Domine; et tu das dhs escam", "Oculi omnium in te sperant, Domine; et tu das illis escam"),
+        ("et impleti omne Animal benedictione. Alleluia, illduu. 1'paratum cor meum, Dos, Paratum cor meum: cantate et psallam ' tibi gloria.", "et imples omne animal benedictione. Alleluia, alleluia. Paratum cor meum, Deus, paratum cor meum: cantabo et psallam tibi, gloria mea."),
+    ),
+    "pentecost_20.gospel": (
+        ("7*n AT that time,", "AT that time,"),
+        ("himself believed, and hi whole house.", "himself believed, and his whole house."),
+    ),
+    "pentecost_20.secret": (
+        ("O Lord, III afford us", "O Lord, afford us"),
+        ("Through &c. Other*, page 13.", "Through &c. Others, page 13."),
+    ),
+    "pentecost_21.introit": (
+        ("TN Thy will are all things, J. O Lord:", "IN Thy will are all things, O Lord:"),
+        ("for Thou hast mad* all things,", "for Thou hast made all things,"),
+        ("Blessed are the undefiled in the way. that walk in the law of the Lord", "Blessed are the undefiled in the way, that walk in the law of the Lord."),
+    ),
+    "pentecost_21.collect": (
+        ("we beseech Thee, 0 IV Lord,", "we beseech Thee, O Lord,"),
+        ("Through d-C. Otter Collect, page 6.", "Through &c. Other Collect, page 6."),
+    ),
+    "pentecost_21.epistle": (
+        ("Spilt. £/A.BRETHREN,", "Epistle, Eph. 6. BRETHREN,"),
+        ("taking ':he shield of faith,", "taking the shield of faith,"),
+    ),
+    "pentecost_21.gospel": (
+        ("to His disciple* jhij parable( the kingdom of Heaven", "to His disciples this parable: The kingdom of Heaven"),
+        ("having com passion", "having compassion"),
+    ),
+    "pentecost_21.secret": (
+        ("If MERCIFULLY receive,", "MERCIFULLY receive,"),
+        ("loving efficacy, Through dec Other*, page 13.", "loving efficacy. Through &c. Others, page 13."),
+    ),
+    "pentecost_21.postcommunion": (
+        ("follow out with pure mind*.", "follow out with pure minds."),
+    ),
+    "pentecost_22.secret": (
+        ("Through &c. Others$, p. IS.", "Through &c. Others, p. 13."),
+    ),
+    "pentecost_23.introit": (
+        ("THE Lord saith, I think 1 thoughts of peace, and not of affliction: ye shall call upon me, cud I will hear you; and bring back your captivity from all plucks. 1't.", "THE Lord saith, I think thoughts of peace, and not of affliction: ye shall call upon me, and I will hear you; and bring back your captivity from all places. Ps."),
+        ("non afflictionis*:", "non afflictionis:"),
+        ("avertisti captivitatem Jacob,", "avertisti captivitatem Jacob."),
+    ),
+    "pentecost_23.collect": (
+        ("OeU*. ABSOLVE", "Collect. ABSOLVE"),
+    ),
+    "pentecost_23.epistle": (
+        ("that walk so an you have", "that walk so as you have"),
+        ("of whom I hare told you", "of whom I have told you"),
+        ("And i entreat thee also,", "And I entreat thee also,"),
+        ("the rest of my fallow-labourer*. whose names", "the rest of my fellow-labourers, whose names"),
+    ),
+    "pentecost_23.gradual": (
+        ("hast pat them to shame that hate us. La God will we glory all the day:", "hast put them to shame that hate us. In God will we glory all the day:"),
+        ("Allel., allel, Out of the depths", "Allel., allel., Out of the depths"),
+        ("Lord, bear my prayer.", "Lord, hear my prayer."),
+        ("mine, x affligentibus nos: et OB qui nos oderunt confudisti.", "Liberasti nos, Domine, ex affligentibus nos: et eos qui nos oderunt confudisti."),
+    ),
+    "pentecost_23.communion": (
+        ("whatsoever ye ask in prayer. b* lieve that ye shall receive and U shalt be done to you.", "whatsoever ye ask in prayer, believe that ye shall receive, and it shall be done to you."),
+        ("ereelite quU accipietis. t net vobu.", "credite quia accipietis, et fiet vobis."),
+    ),
+    "pentecost_24.intro": (
+        ("Epiphany,, in the following order:", "Epiphany, in the following order:"),
+    ),
+    "pentecost_24.gospel": (
+        ("to His disciple*,", "to His disciples,"),
+        ("in those days But pray ye,", "in those days. But pray ye,"),
+        ("there shall arise take Christs,", "there shall arise false Christs,"),
+        ("Where soever the body shall be, there also shall the eagles also be gathered together.", "Wheresoever the body shall be, there shall the eagles also be gathered together."),
+        ("and thou 'shall all the tribes", "and then shall all the tribes"),
+        ("the Son of Man com ing", "the Son of Man coming"),
+        ("to the utmost bounds of them. -And from the fig-tree", "to the utmost bounds of them. And from the fig-tree"),
+    ),
+}
+
+_PASS17B_CURATED_REPAIRS: dict[str, tuple[tuple[str, str], ...]] = {
+    "easter_sunday.introit": (
+        ("Resurrexi &c. to Ps.", "Resurrexi &c."),
+    ),
+    "easter_monday.sequence": (
+        ("Victim:*?, page 174.", "Victimae paschali, page 174."),
+    ),
+    "easter_monday.secret": (
+        ("Receive, we beseech Thee, at on Easter Sunday, page 175", "Receive, we beseech Thee, as on Easter Sunday, page 175."),
+    ),
+    "easter_monday.postcommunion": (
+        ("Pour down upon us, as on Easter Sunday, page 175", "Pour down upon us, as on Easter Sunday, page 175."),
+    ),
+    "easter_wednesday.introit": (
+        ("Kingwhich", "Kingdom which"),
+        ("dom, alleluia:", "regnum, alleluia:"),
+    ),
+    "easter_wednesday.gospel": (
+        ("came to liu.it. they saw", "came to land, they saw"),
+    ),
+    "easter_wednesday.offertory": (
+        ("The Lord opened the gatesof ham*a, and rained upon the'-'n manna that they might eat: the bread, and giveth them: the bread of Angela did man eat: alle.1.", "The Lord opened the gates of heaven, and rained upon them manna that they might eat: the bread of heaven He gave them: the bread of Angels did man eat: alleluia."),
+        ("gatesof ham*a,", "gates of heaven,"),
+        ("upon the'-'n manna", "upon them manna"),
+        ("the bread, and giveth them:", "the bread of heaven He gave them:"),
+        ("of Angela did man eat: alle.1.", "of Angels did man eat: alleluia."),
+    ),
+    "easter_thursday.gospel": (
+        ("sepulchweeping:", "sepulchre:"),
+        ("one ut the head,", "one at the head,"),
+    ),
+    "easter_thursday.postcommunion": (
+        ("TTEAK our prayers,", "HEAR our prayers,"),
+        ("that thithis most", "that this most"),
+    ),
+    "easter_saturday.introit": (
+        ("allealleluia, alleluia. give glory", "alleluia, alleluia. Ps. O give glory"),
+        ("luia, alleluia. Ps. O", "alleluia, alleluia."),
+        ("luia, alleluia.", "alleluia, alleluia."),
+    ),
+    "low_sunday.gradual": (
+        ("KesurrectioDUi men,", "Resurrectionis meae,"),
+        ("dicit Domitian,", "dicit Dominus,"),
+        ("praecedain von in Galilcam.", "praecedam vos in Galilaeam."),
+        ("FOR diea octo jannis clansis,", "Post dies octo januis clausis,"),
+        ("utetit Jesun in medio diHcipulodiscipulorum", "stetit Jesus in medio discipulorum"),
+    ),
+    "easter_3.introit": (
+        ("terribili* sunt", "terribilia sunt"),
+        ("in multitudine* virtutis", "in multitudine virtutis"),
+    ),
+    "easter_5.secret": (
+        ("Other Secrets, page 13. Preface", "Other Secrets, page 13. Preface No. 7, page 16."),
+    ),
+    "ascension.offertory": (
+        ("God if gone op in jnbilajnbilatione: et Dominna in tion: and the Lord", "God is gone up in jubilation: and the Lord"),
+    ),
+    "ascension.secret": (
+        ("8**t. RECEIVE,", "Secret. RECEIVE,"),
+        ("lay before IX Thee", "lay before Thee"),
+    ),
+    "whitsun_eve.introit": (
+        ("WHEN I shall have been sanctified in you, I shall WHEN I shall have been", "WHEN I shall have been"),
+    ),
+    "whitsun_eve.secret": (
+        ("tu on Wkit Sunday,", "Secret, as on Whit Sunday,"),
+        ("PrefPreface,", "Preface,"),
+    ),
+    "pentecost_monday.lesson": (
+        ("fell on aO that heard", "fell on all that heard"),
+    ),
+    "pentecost_monday.gradual": (
+        ("(Ifere kneel.) Veni. Saucte Inin. (Here kneel.)", "(Here kneel.)"),
+    ),
+    "pentecost_tuesday.gradual": (
+        ("luia. (Here kneel.} Veni, you. Allel., (Here kneel.}", "(Here kneel.)"),
+    ),
+    "pentecost_tuesday.postcommunion": (
+        ("minds 07 the divine Sacramenta:", "minds by the divine Sacraments:"),
+        ("remission of uil ain.", "remission of all sin."),
+        ("the wniio Holy Ghost &c. A* to feasts", "the same Holy Ghost &c. As to feasts"),
+    ),
+    "pentecost_ember_friday.postcommunion": (
+        ("commanded in to do", "commanded us to do"),
+        ("O Thou that livest &c. 2nd P. Com.,", "O Thou that livest &c. 2nd P. Com., page 29."),
+    ),
+    "pentecost_ember_saturday.lesson_02": (
+        ("N those days: The Lord said to Moses:", "IN those days: The Lord said to Moses:"),
+    ),
+    "trinity_sunday.collect": (
+        ("Who to Thy £*. aervanta baut given,", "Who to Thy servants hast given,"),
+        ("and becuiue rni- without Thee our mortais", "and because without Thee our mortal frailty"),
+        ("do Thou grant ut the help", "do Thou grant us the help"),
+        ("wu tuay tleaie Thee lxth will and M dsed. Through *e.", "we may please Thee both in will and deed. Through &c."),
+    ),
+    "corpus_christi.gospel": (
+        ("to the multitude* of the Jews,", "to the multitudes of the Jews,"),
+        ("and my Blood U drink indeed.", "and my Blood is drink indeed."),
+    ),
+    "pentecost_3.gradual": (
+        ("Cant thy care upon the Lord, and He will sustain' the.", "Cast thy care upon the Lord, and He will sustain thee."),
+        ("Whilst I cried to the Lord, fl heard", "Whilst I cried to the Lord, He heard"),
+        ("God ix a judge,", "God is a judge,"),
+        ("shall Heb* angry every day T Alleluia.", "shall He be angry every day? Alleluia."),
+    ),
+    "pentecost_3.gospel": (
+        ("Rejoice* with me,", "Rejoice with me,"),
+    ),
+    "pentecost_4.epistle": (
+        ("]pu. ftm. BRETHREN, 1 reckon", "Ep., Rom. BRETHREN, I reckon"),
+        ("8, 18-23. Jj o£ kjg time", "8, 18-23, of this time"),
+        ("be com pared", "be compared"),
+    ),
+    "pentecost_7.collect": (
+        ("Through &c. &n Collect,", "Through &c. 2nd Collect, page 5."),
+    ),
+    "pentecost_7.gradual": (
+        ("juJubilate Deo", "jubilate Deo"),
+    ),
+    "pentecost_9.epistle": (
+        ("able to bear it", "able to bear it."),
+    ),
+    "pentecost_10.gradual": (
+        ("in Jerusalem. Allel", "in Jerusalem. Alleluia."),
+    ),
+    "pentecost_17.gospel": (
+        ("tfM/., Matt. AT that time,", "Matt. AT that time,"),
+        ("Jesus asked them, flaying,", "Jesus asked them, saying,"),
+        ("The Lord aid unto my Lord,", "The Lord said unto my Lord,"),
+    ),
+    "september_ember_friday.secret": (
+        ("IAY the offerings", "MAY the offerings"),
+        ("Through &c. Others", "Through &c. Others, page 13."),
+    ),
+    "pentecost_20.gradual": (
+        ("I will Mntf. and give praise", "I will sing, and give praise"),
+        ("unto Thy glory. Alleluia,", "unto Thy glory. Alleluia."),
+        ("Alleluia, illduu. 1'paratum cor meum, Dos,", "Alleluia, alleluia. Paratum cor meum, Deus,"),
+    ),
+    "pentecost_21.epistle": (
+        ("Spilt. £/A.BRETHREN,", "Epistle, Eph. 6. BRETHREN,"),
+        ("taking ':he shield of faith,", "taking the shield of faith,"),
+    ),
+    "pentecost_23.epistle": (
+        ("fellow-labourer*. whose names", "fellow-labourers, whose names"),
+    ),
+}
+
 TEMPORAL_POST_REPAIRS: dict[str, tuple[tuple[str, str], ...]] = {}
 for _d in (_PASS15_OVERRIDE_REPAIRS, _PASS15_NODE_REPAIRS_A, _PASS15_NODE_REPAIRS_B1, _PASS15_NODE_REPAIRS_B2):
     for _k, _v in _d.items():
@@ -17037,21 +18048,2881 @@ for _k, _v in _PASS16_NODE_REPAIRS.items():
     TEMPORAL_NODE_REPAIRS[_k] = TEMPORAL_NODE_REPAIRS.get(_k, ()) + _v
 for _k, _v in _PASS16_POST_REPAIRS.items():
     TEMPORAL_POST_REPAIRS[_k] = TEMPORAL_POST_REPAIRS.get(_k, ()) + _v
+for _k, _v in _PASS17_CURATED_REPAIRS.items():
+    if _k.endswith(".intro"):
+        TEMPORAL_POST_REPAIRS[_k] = TEMPORAL_POST_REPAIRS.get(_k, ()) + _v
+    else:
+        TEMPORAL_NODE_REPAIRS[_k] = TEMPORAL_NODE_REPAIRS.get(_k, ()) + _v
+for _k, _v in _PASS17B_CURATED_REPAIRS.items():
+    if _k.endswith(".intro"):
+        TEMPORAL_POST_REPAIRS[_k] = TEMPORAL_POST_REPAIRS.get(_k, ()) + _v
+    else:
+        TEMPORAL_NODE_REPAIRS[_k] = TEMPORAL_NODE_REPAIRS.get(_k, ()) + _v
+
+
+def _build_mass_repair_fallback(
+    node_map: dict[str, tuple[tuple[str, str], ...]],
+) -> dict[str, tuple[tuple[str, str], ...]]:
+    """Index unambiguous node-specific repair pairs (`len(bad) >= 8`) by `mass_id` so split parts inherit fixes."""
+    by_mass: dict[str, list[tuple[str, str]]] = {}
+    seen: dict[str, set[tuple[str, str]]] = {}
+    for key, pairs in node_map.items():
+        mid = key.split(".", 1)[0]
+        bucket = by_mass.setdefault(mid, [])
+        mid_seen = seen.setdefault(mid, set())
+        for pair in pairs:
+            if len(pair[0]) >= 8 and pair not in mid_seen:
+                mid_seen.add(pair)
+                bucket.append(pair)
+    return {
+        mid: tuple(sorted(pairs, key=lambda p: len(p[0]), reverse=True))
+        for mid, pairs in by_mass.items()
+    }
+
+
+_TEMPORAL_MASS_NODE_REPAIRS = _build_mass_repair_fallback(TEMPORAL_NODE_REPAIRS)
+_TEMPORAL_MASS_POST_REPAIRS = _build_mass_repair_fallback(TEMPORAL_POST_REPAIRS)
+
+
+def _safe_idempotent_replace(text: str, bad: str, good: str) -> str:
+    """Replace `bad` with `good` without double-applying when `bad` is a substring of `good`."""
+    if not bad or bad not in text:
+        return text
+    if bad in good and good in text:
+        marker = "\ue000IDEMP\ue001"
+        while marker in text:
+            marker += "X"
+        return text.replace(good, marker).replace(bad, good).replace(marker, good)
+    return text.replace(bad, good)
 
 
 def apply_temporal_node_repairs(local_id: str, text: str) -> str:
-    """Apply per-node verbatim OCR fixes once after token/line normalization."""
+    """Apply per-node verbatim OCR fixes idempotently after token/line normalization."""
     out = text
-    for bad, good in TEMPORAL_NODE_REPAIRS.get(local_id, ()):
-        out = out.replace(bad, good)
+    exact = TEMPORAL_NODE_REPAIRS.get(local_id, ())
+    seen_pairs: set[tuple[str, str]] = set()
+    for bad, good in exact:
+        out = _safe_idempotent_replace(out, bad, good)
+        seen_pairs.add((bad, good))
+    mid = local_id.split(".", 1)[0]
+    for bad, good in _TEMPORAL_MASS_NODE_REPAIRS.get(mid, ()):
+        if (bad, good) not in seen_pairs and bad in out:
+            out = _safe_idempotent_replace(out, bad, good)
     return re.sub(r"[ \t]{2,}", " ", out).strip()
 
 
 def apply_temporal_post_repairs(local_id: str, text: str) -> str:
-    """Apply post-normalization OCR repairs (e.g. post-token/Station `.intro` rubrics)."""
+    """Apply post-normalization OCR repairs idempotently (e.g. `.intro` rubrics)."""
     out = text
-    for bad, good in TEMPORAL_POST_REPAIRS.get(local_id, ()):
-        out = out.replace(bad, good)
+    exact = TEMPORAL_POST_REPAIRS.get(local_id, ())
+    seen_pairs: set[tuple[str, str]] = set()
+    for bad, good in exact:
+        out = _safe_idempotent_replace(out, bad, good)
+        seen_pairs.add((bad, good))
+    mid = local_id.split(".", 1)[0]
+    for bad, good in _TEMPORAL_MASS_POST_REPAIRS.get(mid, ()):
+        if (bad, good) not in seen_pairs and bad in out:
+            out = _safe_idempotent_replace(out, bad, good)
+    return re.sub(r"[ \t]{2,}", " ", out).strip()
+
+
+_VALID_PERIOD_COMMA_ABBREVS = frozenset({
+    "&c", "etc", "viz", "allel", "p", "pp", "no", "nos", "st", "sts", "ss",
+    "com", "coms", "coll", "colls", "secr", "offert", "ep", "epist", "ev", "ap",
+    "ps", "ch", "chap", "v", "vv", "i.e", "e.g", "matt", "rom", "cor", "gal",
+    "eph", "phil", "col", "thess", "heb", "tim", "tit", "pet", "jas", "isa", "is",
+    "jer", "ezek", "ezech", "dan", "exod", "gen", "deut", "wis", "cant", "lev",
+    "num", "ecclus", "prov", "apoc", "mach", "jan", "feb", "mar", "apr", "aug",
+    "sept", "oct", "nov", "dec", "bapt", "concept", "assumpt", "immac", "arch",
+    "mart", "conf", "virg", "prop", "suppl", "exc", "exclus", "inclus", "grad",
+    "tract", "seq", "comm", "epiph", "advent", "septuag", "pentec", "pent", "oct",
+    "pasch", "ascens", "trin",
+})
+
+
+def _clean_invalid_period_comma(m: re.Match[str]) -> str:
+    tok = m.group(1)
+    if len(tok) == 1 or tok.lower() in _VALID_PERIOD_COMMA_ABBREVS:
+        return m.group(0)
+    if "." in tok:
+        return m.group(0)
+    return f"{tok}."
+
+
+_PASS18_CURATED_REPAIRS: dict[str, tuple[tuple[str, str], ...]] = {
+    # === 03_ Proper of the Season (remaining OCR, Finding 4 & DR real-word fixes) ===
+    "easter_monday.gospel": (
+        ("because you are ad:", "because you are sad:"),
+        ("And lie said to them,", "And He said to them,"),
+        ("And lie said to them.", "And He said to them,"),
+        ("Angels, who pay that He is alive.", "Angels, who say that He is alive."),
+        ("to have offered these things,", "to have suffered these things,"),
+    ),
+    "easter_tuesday.lesson": (
+        ("Who mad both to be", "Who made both to be"),
+        ("Which was mad", "Which was made"),
+    ),
+    "easter_4.epistle": (
+        ("EARLY beloved, Every best gift,", "DEARLY beloved, Every best gift,"),
+    ),
+    "easter_5.postcommunion": (
+        ("Rome it at St. Peter' t., But", "Rome is at St. Peter's. But"),
+    ),
+    "easter_tuesday.gospel": (
+        ("and to rue again from the dead", "and to rise again from the dead"),
+    ),
+    "easter_wednesday.gospel": (
+        ("when they came to liu.it.", "when they came to land,"),
+        ("they came to liu.it. they saw", "they came to land, they saw"),
+        ("and a fish kid thereon,", "and a fish laid thereon,"),
+        ("And none of thorn, who were", "And none of them, who were"),
+    ),
+    "easter_thursday.epistle": (
+        ("for fox His life", "for His life"),
+        ("who shall declare? fox His life", "who shall declare? for His life"),
+        ("Breached onto him Jesus.", "preached unto him Jesus."),
+        ("And Philip said. II thou believest", "And Philip said, If thou believest"),
+        ("Queen of the Ethiopians, who had", "Queen of the Ethiopians, who had"),
+    ),
+    "easter_thursday.gospel": (
+        ("stood at the sepulchre without, John 20, weeping.", "stood at the sepulchre without, weeping."),
+        ("looked into the sepulchweeping:", "looked into the sepulchre:"),
+    ),
+    "easter_thursday.postcommunion": (
+        ("that thithis most holy communion", "that this most holy communion"),
+    ),
+    "easter_saturday.introit": (
+        ("gladness, allealleluia, alleluia. give glory unto the Lord,", "gladness, alleluia, alleluia. Give glory unto the Lord,"),
+    ),
+    "easter_saturday.epistle": (
+        ("rejected indeed by men, hut chosen", "rejected indeed by men, but chosen"),
+    ),
+    "easter_saturday.gradual": (
+        ("Allealleluia, alleluia.", "Alleluia, alleluia."),
+        ("Allealleluia alleluia", "Alleluia alleluia"),
+    ),
+    "easter_2.epistle": (
+        ("going astray: bat are now converted", "going astray: but are now converted"),
+    ),
+    "easter_4.epistle": (
+        ("hath He begotten UP by the word of truth,", "hath He begotten us by the word of truth,"),
+        ("be swift to bear, but slow", "be swift to hear, but slow"),
+    ),
+    "rogation_days.gospel": (
+        ("yet became of his importunity", "yet because of his importunity"),
+        ("An he from within should answer", "And he from within should answer"),
+    ),
+    "ascension_vigil.gospel": (
+        ("Thou hast given Hin power", "Thou hast given Him power"),
+        ("that Thou didst Bend me.", "that Thou didst send me."),
+        ("for the world, bat for them", "for the world, but for them"),
+    ),
+    "ascension.lesson": (
+        ("wait for ths promise of the Father,", "wait for the promise of the Father,"),
+        ("into heaven, shall no come, as you", "into heaven, shall so come, as you"),
+    ),
+    "ascension.secret": (
+        ("8**t. RECEIVE, O Lord,", "Secret. RECEIVE, O Lord,"),
+    ),
+    "pentecost.lesson": (
+        ("and it tilled the whole house", "and it filled the whole house"),
+    ),
+    "whitsun_eve.introit": (
+        ("will pour upon you aWn water,", "will pour upon you clean water,"),
+    ),
+    "whitsun_eve.secret": (
+        ("PrefPreface, No. 9,", "Preface, No. 9,"),
+    ),
+    "pentecost_monday.lesson": (
+        ("fell on aO that heard the word.", "fell on all that heard the word."),
+    ),
+    "pentecost_monday.gradual": (
+        ("(Ifere kneel.) Veni. Saucte Inin. (Here kneel.)", "(Here kneel.) Veni, Sancte Spiritus. (Here kneel.)"),
+    ),
+    "pentecost_monday.gospel": (
+        ("may not perish, bat have life everlasting.", "may not perish, but have life everlasting."),
+        ("he that doeth evil it proved", "he that doeth evil is reproved"),
+    ),
+    "pentecost_tuesday.gradual": (
+        ("luia. (Here kneel.} Veni, you. Allel., (Here kneel.}", "(Here kneel.) Veni, Sancte Spiritus."),
+    ),
+    "pentecost_tuesday.gospel": (
+        ("thief and a robber. Bat he that entereth", "thief and a robber. But he that entereth"),
+        ("All others, as many as nave come,", "All others, as many as have come,"),
+        ("as many as nave come, are thieves", "as many as have come, are thieves"),
+    ),
+    "pentecost_tuesday.postcommunion": (
+        ("of the wniio Holy Ghost &c. A* to feasts", "of the same Holy Ghost &c. As to feasts"),
+    ),
+    "pentecost_ember_wednesday.lesson_02": (
+        ("in the Lord was more in crossed:", "in the Lord was more increased:"),
+    ),
+    "pentecost_ember_wednesday.gospel": (
+        ("seen the Father: hut he who is of God,", "seen the Father: but he who is of God,"),
+        ("Amen, amen, I bay unto you,", "Amen, amen, I say unto you,"),
+    ),
+    "pentecost_thursday.lesson": (
+        ("The Tract in lieu of Gradual, and the Sequence, as o", "The Tract in lieu of Gradual, and the Sequence, as on Whit-Sunday."),
+    ),
+    "pentecost_thursday.gospel": (
+        ("over all devils, and to core diseases.", "over all devils, and to cure diseases."),
+    ),
+    "pentecost_ember_friday.gospel": (
+        ("men brought ill a bed a man", "men brought in a bed a man"),
+        ("who are they that bay blasphemies?", "who are they that say blasphemies?"),
+    ),
+    "pentecost_ember_saturday.lesson_04": (
+        ("come into the hind which the Lord", "come into the land which the Lord"),
+        ("with a strong band,", "with a strong hand,"),
+    ),
+    "pentecost_ember_saturday.lesson_02": (
+        ("reach unto the owing time:", "reach unto the sowing time:"),
+        ("quarters. Te shall pursue", "quarters. Ye shall pursue"),
+        ("and the earth ball bring", "and the earth shall bring"),
+        ("cast you off. I win walk among you,", "cast you off. I will walk among you,"),
+    ),
+    "pentecost_ember_saturday.gospel": (
+        ("for therefore am I vent", "for therefore am I sent."),
+    ),
+    "trinity_sunday.collect": (
+        ("rayers: and becuiue rni- without Thee our mortais incapable of", "and because without Thee our mortal frailty is"),
+        ("and becuiue rni- without Thee our mortais", "and because without Thee our mortal frailty"),
+    ),
+    "pentecost_1.gospel": (
+        ("to pull out the me to from thy brother's eye.", "to pull out the mote from thy brother's eye."),
+    ),
+    "corpus_christi.epistle": (
+        ("r. BRETHREN, I have received", "BRETHREN, I have received"),
+        ("also the Chalice, after lie had supped, Having,", "also the Chalice, after He had supped, saying,"),
+    ),
+    "pentecost_3.gospel": (
+        ("Rejoice* with me,", "Rejoice with me,"),
+    ),
+    "pentecost_4.epistle": (
+        ("]pu. ftm. BRETHREN, 1 reckon that the sufferings. 8, 18-23,", "Ep., Rom. 8:18-23. BRETHREN, I reckon that the sufferings"),
+        ("compared to the glory to come, mat shall be revealed", "compared to the glory to come, that shall be revealed"),
+    ),
+    "pentecost_5.epistle": (
+        ("EARLY beloved, Be ye all of one mind", "DEARLY beloved, Be ye all of one mind"),
+        ("for unto this arc you called,", "for unto this are you called,"),
+    ),
+    "pentecost_6.epistle": (
+        ("ep rom brethren,", "Ep., Rom. BRETHREN,"),
+        ("Christ, rising gain from the dead,", "Christ, rising again from the dead,"),
+    ),
+    "pentecost_7.collect": (
+        ("Through &c. &n Collect,", "Through &c. 2nd Collect, page 5."),
+    ),
+    "pentecost_7.gradual": (
+        ("juJubilate Deo", "jubilate Deo"),
+    ),
+    "pentecost_7.gospel": (
+        ("Heaven; bat he that doeth", "Heaven; but he that doeth"),
+    ),
+    "pentecost_9.gospel": (
+        ("And lie ran teaching daily", "And He was teaching daily"),
+    ),
+    "pentecost_11.epistle": (
+        ("born out of doe time.", "born out of due time."),
+    ),
+    "pentecost_11.gospel": (
+        ("He put His lingers into his ears,", "He put His fingers into his ears,"),
+    ),
+    "pentecost_13.gospel": (
+        ("going to Jesue. 17, 11-19. A salem.", "going to Jerusalem (Luke 17:11-19)."),
+        ("saying, Jews, Master, have mercy", "saying, Jesus, Master, have mercy"),
+        ("And He said to hi im, Arise,", "And He said to him, Arise,"),
+    ),
+    "pentecost_15.epistle": (
+        ("we have time, lot us work good", "we have time, let us work good"),
+    ),
+    "pentecost_15.gospel": (
+        ("the city was with hor Whom when the Lord had am, being moved", "the city was with her. Whom when the Lord had seen, being moved"),
+        ("was with hor", "was with her."),
+        ("Lord had am,", "Lord had seen,"),
+    ),
+    "september_ember_wednesday.lesson": (
+        ("man at the street which is before", "man to the street which is before"),
+        ("wood, which he bad made to speak from.", "wood, which he had made to speak from."),
+    ),
+    "september_ember_friday.secret": (
+        ("Through &c. Others", "Through &c. Others, page 13."),
+    ),
+    "september_ember_saturday.lesson_02": (
+        ("dwell alone ha the forest,", "dwell alone in the forest,"),
+    ),
+    "september_ember_saturday.gospel": (
+        ("And He kid His hands upon her,", "And He laid His hands upon her,"),
+    ),
+    "pentecost_17.gospel": (
+        ("tfM/., Matt. AT that time, The Pharisees came to Jesus, Matt. 22, 34-46;", "AT that time, The Pharisees came to Jesus (Matt. 22:34-46),"),
+    ),
+    "pentecost_21.epistle": (
+        ("Spilt. £/A.BRETHREN,", "Epistle, Eph. 6. BRETHREN,"),
+    ),
+    # === 02_ Proper of the Season (heavy nodes, Finding 4 & DR real-word fixes) ===
+    "advent_1.epistle": (
+        ("The night is pant, and the day", "The night is passed, and the day"),
+    ),
+    "advent_1.secret": (
+        ("Other Secrets, p. 1&", "Other Secrets, p. 13."),
+    ),
+    "advent_2.epistle": (
+        ("God of hope till you with all joy", "God of hope fill you with all joy"),
+    ),
+    "advent_3.introit": (
+        ("REJOICE in the Lord 1 always:", "REJOICE in the Lord always:"),
+    ),
+    "advent_ember_friday.lesson": (
+        ("shall re prove with equity", "shall reprove with equity"),
+        ("of His mouth, ana with the breath", "of His mouth, and with the breath"),
+    ),
+    "advent_ember_saturday.hymn": (
+        ("be with you if $aid without Let iu» kneel down.", "be with you is said without Let us kneel down."),
+    ),
+    "advent_ember_saturday.collect": (
+        ("graci ously grant", "graciously grant"),
+        ("other Colltcti, p. 5.", "Other Collects, p. 5."),
+    ),
+    "advent_4.intro": (
+        ("mi the 24th Dfc. fnnt i, on tie Vigil", "on the 24th Dec., that is, on the Vigil"),
+        ("other titan that of the Sunday:", "other than that of the Sunday:"),
+    ),
+    "advent_4.introit": (
+        ("glory of O God,", "glory of God,"),
+        ("Xl/ super, et nubes pluant", "desuper, et nubes pluant"),
+    ),
+    "advent_4.gospel": (
+        ("luL. K the fifteenth year", "IN the fifteenth year"),
+    ),
+    "advent_4.offertory": (
+        ("the Lord is with thee, hit -- 'i;nt thou among women,", "the Lord is with thee: blessed art thou among women,"),
+        ("-ii. Ave, Maria, jjratia }li i::i. Dominum tecum, benedicta tit in mulieribus, ctt beiitjilit-tus fratres eutris tui.", "Ave, Maria, gratia plena: Dominus tecum, benedicta tu in mulieribus, et benedictus fructus ventris tui."),
+    ),
+    "advent_4.communion": (
+        ("Virgin slin'l conceive,", "Virgin shall conceive,"),
+        ("Ecco Virpo ctiucipiet,.-t puer filium, et vocabitur u\"n. n ijus Emissa. '£U.", "Ecce Virgo concipiet, et pariet filium, et vocabitur nomen ejus Emmanuel."),
+    ),
+    "advent_4.postcommunion": (
+        ("of Thy gifts, we- beseech Thee,", "of Thy gifts, we beseech Thee,"),
+        ("our salvation may", "our salvation may increase."),
+    ),
+    "christmas_vigil.epistle": (
+        ("called £ to be an Apostle,", "called to be an Apostle,"),
+    ),
+    "christmas_vigil.gospel": (
+        ("the mother of Jesus was e. When His mother", "the mother of Jesus was espoused to Joseph: when His mother"),
+    ),
+    "christmas_vigil.secret": (
+        ("anticipate the adorable birth day festivities of Thy Son, so also we may receive His t.'rnal gifts: Who with Tlu-e liveth &c. The Ofdi,niry Pr'j'acr if tuiil, except it Ix Si'itdtty.", "anticipate the adorable birthday festivities of Thy Son, so also we may receive His eternal gifts: Who with Thee liveth &c. The Ordinary Preface is said, except it be Sunday."),
+    ),
+    "christmas_midnight.introit": (
+        ("The 1 art my Son,", "Thou art my Son,"),
+    ),
+    "christmas_midnight.epistle": (
+        ("EARLY beloved, The grace of God", "DEARLY beloved, The grace of God"),
+    ),
+    "christmas_dawn.intro": (
+        ("St. Anastasia's. '*.", "St. Anastasia's."),
+        ("'*.", ""),
+    ),
+    "christmas_dawn.gospel": (
+        ("heard and seen, n& it was told", "heard and seen, as it was told"),
+    ),
+    "christmas_dawn.offertory": (
+        ("bem terrae, qui non coinino.-l-itur; parata sedes tua Deus ex tune, a sji-culo tu e.", "Deus firmavit orbem terrae, qui non commovebitur: parata sedes tua Deus ex tunc, a saeculo tu es."),
+    ),
+    "christmas_day.gradual": (
+        ("salvation.' our God; sing joy fully", "salvation of our God; sing joyfully"),
+        ("just it iiini suaiu. Allrl. allel.,", "justitiam suam. Allel., allel.,"),
+        ("lux magna BuiK-r terram. Allel.", "lux magna super terram. Allel."),
+    ),
+    "christmas_day.postcommunion": (
+        ("At the end, Gospel of St. John.? ''-xl of St. John, f* KUi.1 the Gviptt uj kt fftffMHVi p T", "At the end, Gospel of St. John, In the beginning &c., p. 31."),
+    ),
+    "st_stephen.epistle": (
+        ("grace and fortitude, ' did great", "grace and fortitude, did great"),
+        ("Libertines, *nd Cyrenians,", "Libertines, and Cyrenians,"),
+    ),
+    "st_stephen.gradual": (
+        ("power of God. Allel", "power of God. Allel."),
+    ),
+    "st_stephen.gospel": (
+        ("between the temple And the altar.", "between the temple and the altar."),
+        ("till you *say, Blessed is lie that cometh", "till you say, Blessed is he that cometh"),
+    ),
+    "st_stephen.secret": (
+        ("Ps. 2 and 1, p. M, of St. Ktt )!** of the Nativity.", "Nos. 2 and 1, p. 57, of St. Stephen, and of the Nativity."),
+    ),
+    "st_stephen.communion": (
+        ("lay not this sin to their ehurge.", "lay not this sin to their charge."),
+    ),
+    "st_stephen.postcommunion": (
+        (": yr*. 2 rnxl 1, p. 57, o/.&c. j7", "Nos. 2 and 1, p. 57, &c."),
+    ),
+    "st_john_evangelist.collect": (
+        ("No. 3, for St. John, followed by No. 1 at Com. in* oration oof the Nativity.", "No. 3, for St. John, followed by No. 1, in commemoration of the Nativity."),
+    ),
+    "st_john_evangelist.gradual": (
+        ("till I come:* follow thou me.", "till I come: follow thou me."),
+        ("donec veniam;* tu me sequere.", "donec veniam; tu me sequere."),
+    ),
+    "st_john_evangelist.gospel": (
+        ("Follow me peter turning,", "Follow me. Peter turning,"),
+    ),
+    "st_john_evangelist.communion": (
+        ("but to the * only.", "but to thee only."),
+    ),
+    "holy_innocents.epistle": (
+        ("no man could say that long bat those", "no man could say that song, but those"),
+        ("follow the Lamb whithersoever* He goeth.", "follow the Lamb whithersoever He goeth."),
+    ),
+    "holy_innocents.gradual": (
+        ("upon the earth. * The preceding", "upon the earth. The preceding"),
+        ("praise the Name of the Lord. Allel", "praise the Name of the Lord. Allel."),
+    ),
+    "holy_innocents.gospel": (
+        ("appeared jn sleep unto Joseph,", "appeared in sleep unto Joseph,"),
+        ("have I called my Son* Then Herod,", "have I called my Son. Then Herod,"),
+    ),
+    "holy_innocents.offertory": (
+        ("al, 1ut to the * only.", "and we are delivered."),
+    ),
+    "st_thomas_of_canterbury.epistle": (
+        ("n.b. BRETHREN, Every high-priest taken from. *, l-o. J) among men", "Heb. 5. BRETHREN, Every high-priest taken from among men"),
+        ("to himself, hut he that is called", "to himself, but he that is called"),
+    ),
+    "sunday_within_christmas_octave.gradual": (
+        ("the sons of men: grace is poured", "Thou art beautiful above the sons of men: grace is poured"),
+        ("luy tongue is the pen of a writer, that writeth swiftly JU1L allel. The Lord hath wipned, H- is clutln-d with beauty: the Lord in clothed", "my tongue is the pen of a writer, that writeth swiftly. Allel., allel. The Lord hath reigned, He is clothed with beauty: the Lord is clothed"),
+        ("Allftl. nlld. Dominus FORnavit,", "Allel., allel. Dominus regnavit,"),
+    ),
+    "st_silvester.epistle": (
+        ("Dearly bclored, I i-li.-uve thee, from the C-itumon nf", "Dearly beloved, I charge thee, from the Common of Doctors, p. 327."),
+    ),
+    "holy_name_of_jesus.introit": (
+        ("IN the Name of JESUS L let every", "IN the Name of JESUS let every"),
+        ("and lot every tongue confess", "and let every tongue confess"),
+        ("/'. O Lord our Lord,", "Ps. O Lord our Lord,"),
+        ("IN Nomine JKSTT omJ. ne genu flectatur,", "IN Nomine JESU omne genu flectatur,"),
+    ),
+    "holy_name_of_jesus.secret": (
+        ('Ste.-it. "MAY Thy blessing, most merciful God, by which ill every creature liveth, sanctify we beseech The* -, tliih our Sacrifice, which we offer mi o Thee to the glory of the Name of Thy Son our Lord Jesus Christ; that it may please Thy Majesty as nn act of praise, ond profit us unto salvation. Through the same &c. Cnmmrmoriioi, nfraccording to the incidence offViefeut, nt provitUil in the Xott nfier the C\'olteet.', "Secret. MAY Thy blessing, most merciful God, by which every creature liveth, sanctify, we beseech Thee, this our Sacrifice, which we offer unto Thee to the glory of the Name of Thy Son our Lord Jesus Christ; that it may please Thy Majesty as an act of praise, and profit us unto salvation. Through the same &c. Commemoration according to the incidence of the feast, as provided in the Note after the Collect."),
+    ),
+    "holy_name_of_jesus.postcommunion": (
+        ("which wo have offered to Thy Majesty,", "which we have offered to Thy Majesty,"),
+        ("that Thy place being infuse! into us, under the glorious Name of JEST-S, that token of eternal prt-df-stinntioji. we may rejoice that our names an; written in heaven. Through the same ttv. tian, according to te incidence ofthtfta*t, an provided in the Note after the Column. If falling on January 5, the Gospel", "that Thy grace being infused into us, under the glorious Name of JESUS, that token of eternal predestination, we may rejoice that our names are written in heaven. Through the same &c. Commem. according to the incidence of the feast, as provided in the Note after the Collect."),
+    ),
+    "octave_st_john.intro": (
+        ("ON THE OCTAVE-DAY OF ST. JOHN, AP. & EV.", "On the Octave-day of St. John, Ap. & Ev."),
+    ),
+    "epiphany.introit": (
+        ("to the King's* Son Thy justice.", "to the King's Son Thy justice."),
+    ),
+    "epiphany.postcommunion": (
+        ("on p. 70, but **A the additional", "on p. 70, but with the additional"),
+    ),
+    "sunday_within_epiphany_octave.epistle": (
+        ("we have many numbers, but all the members", "we have many members, but all the members"),
+        ("all the members have not; the", "all the members have not the"),
+    ),
+    "epiphany_octave.gospel": (
+        ("because He wit before me.", "because He was before me."),
+    ),
+    "epiphany_2.gradual": (
+        ("and II in wondrous works", "and His wondrous works"),
+        ("all ye His Angela:", "all ye His Angels:"),
+        ("When a £unay' M its it tail on a wtlc-day in Ike weeks after the Epiphany and Pentecost Sundays, the Gradual is repeated with 2nd Collect.", "When a Sunday Mass is said on a week-day in the weeks after the Epiphany and Pentecost Sundays, the Gradual is repeated with 2nd Collect."),
+        ("omnes Angeli ems, laudato euro, omnes Virtntesius.", "omnes Angeli ejus, laudate eum, omnes Virtutes ejus."),
+        ("Alleluia virtt et above.", "Alleluia. versus et above."),
+    ),
+    "epiphany_3.epistle": (
+        ('KI "\'! /".\'/" "BRETHREN,', "Rom. 12:16-21. BRETHREN,"),
+    ),
+    "epiphany_3.gospel": (
+        ("And.Jesus stretching forth", "And Jesus stretching forth"),
+        ("See them tell no man;", "See thou tell no man;"),
+        ("Capharnaum,* there came", "Capharnaum, there came"),
+        ("in the king dom of heaven;", "in the kingdom of heaven;"),
+        ("there shall be weep ing and gnashing", "there shall be weeping and gnashing"),
+    ),
+    "epiphany_4.secret": (
+        ("Others,. 13.", "Others, p. 13."),
+    ),
+    "epiphany_5.collect": (
+        ("protection, other*, p. 5.", "protection. Others, p. 5."),
+    ),
+    "epiphany_5.gospel": (
+        ("sowed good seed in his Held.", "sowed good seed in his field."),
+    ),
+    "epiphany_6.collect": (
+        ("Others, p. S.", "Others, p. 5."),
+    ),
+    "epiphany_6.epistle": (
+        ("KIHH.,\\ rvw. pRKTHREN,", "1 Thess. 1. BRETHREN,"),
+        ("pRKTHREN, We give thanks", "BRETHREN, We give thanks"),
+    ),
+    "epiphany_6.gospel": (
+        ('**;,"". AT that time,', "AT that time,"),
+    ),
+    "epiphany_6.secret": (
+        ("and protect us. Others, p. 13-", "and protect us. Others, p. 13."),
+    ),
+    "septuagesima.introit": (
+        ("sue 1 rounded me,", "surrounded me,"),
+        ("it iot said from this day to Knstfr; except on and when the Mass is said *j Introit instead of the Season.", "Gloria in excelsis is not said from this day to Easter, except on Maundy Thursday and Holy Saturday, and when the Mass is said of a Feast instead of the Season."),
+        ("Gloria in excelsis Maundy Thursday and H!,i Saturday,", ""),
+    ),
+    "septuagesima.epistle": (
+        ("all drank the tame spiritual drink,", "all drank the same spiritual drink,"),
+    ),
+    "septuagesima.gradual": (
+        ("in tribulatione*': sperent", "in tribulatione: sperent"),
+        ("quis quaerentes* te, Domine.", "quis quaerentes te, Domine."),
+    ),
+    "septuagesima.gospel": (
+        ("also into my vine yard.", "also into my vineyard."),
+        ("having agreed with *he; for a penny", "having agreed with them for a penny"),
+    ),
+    "septuagesima_friday_prayer.intro": (
+        ("of the Tuesday* or Fridays from. Septuagesima to Passion Sunday, of certain feasts comiiut.wrating Our Aorrt'i Passion, fiat note stated in England, Scotland, and Ireland, and locally elsewhere. Only inhere specially autho.-tzid.", "of the Tuesdays or Fridays from Septuagesima to Passion Sunday, of certain feasts commemorating Our Lord's Passion, is now stated in England, Scotland, and Ireland, and locally elsewhere. Only where specially authorized."),
+    ),
+    "septuagesima_friday_prayer.introit": (
+        ("come upon me./'*. Save lue, C.", "come upon me. Ps. Save me, O God:"),
+    ),
+    "septuagesima_friday_prayer.epistle": (
+        ("the things which He Buffeted:", "the things which He suffered:"),
+    ),
+    "septuagesima_friday_prayer.gospel": (
+        ("ifo*it AT that time, Jesus going out, went, according Luke 22. J to jjjg custom,", "AT that time, Jesus going out, went, according to His custom (Luke 22),"),
+    ),
+    "sexagesima.introit": (
+        ("why sleepest Thou 1 O Lord?", "why sleepest Thou, O Lord?"),
+    ),
+    "sexagesima.epistle": (
+        ("in labours more numerous, jn prisons more frequent,", "in labours more numerous, in prisons more frequent,"),
+    ),
+    "sexagesima.postcommunion": (
+        ("Other*, p. 29.", "Others, p. 29."),
+    ),
+    "sexagesima_friday_passion.introit": (
+        ("to generation and generation,", "to generation and generation."),
+    ),
+    "quinquagesima.tract": (
+        ("et oves pascuae* ejus.", "et oves pascuae ejus."),
+    ),
+    "quinquagesima.gospel": (
+        ('"f" AT that time- Jesus took unto Him the * 1 Twelve,', "AT that time, Jesus took unto Him the Twelve,"),
+        ("that lie should hold his peace:", "that he should hold his peace:"),
+    ),
+    "quinquagesima.postcommunion": (
+        ("defended Other*, p 29.", "defended. Others, p. 29."),
+    ),
+    "ash_wednesday.blessing_ashes_anthem": (
+        ("and the reward* promised to the penitent.", "and the reward promised to the penitent."),
+        ("and ap j,c.nsed by satisfaction,", "and appeased by satisfaction,"),
+        ("Let us 4 ALMIGHTY", "Let us pray. ALMIGHTY"),
+        ("who to the Niniashes and sackcloth, didst grant the remedies of Thynanh.u; mercifully grant that we may so resemble them in their disdisposition,", "who to the Ninivites, fasting in ashes and sackcloth, didst grant the remedies of Thy pardon: mercifully grant that we may so resemble them in their disposition,"),
+        ("upon his forthead,", "upon his forehead,"),
+        ("saying, Remember, man, that thov art dust,", "saying, Remember, man, that thou art dust,"),
+        ("and find it not. * Attend, O Lord,", "and find it not. Attend, O Lord,"),
+        ("the. Priest, says, Doruiuus vobisOretnus.", "the Priest says, Dominus vobiscum. Oremus."),
+        ("pray. vites doing jM-uance in", "pray."),
+        ("When all hav revived the oshw,", "When all have received the ashes,"),
+    ),
+    "ash_wednesday.introit": (
+        ("THOU hast mercy tijion allr 1 O Lm-.l, and hut- M non of the things which Thou hast nmde, orenooldog the sins of men for the sake of repentmice, and Kpnrinjy them; because Thou art the Lord our God. Pit. Have mercy on me, O (i(Ml, have mercy on me; for in Tliec doth my soul trnst.", "THOU hast mercy upon all, O Lord, and hatest none of the things which Thou hast made, overlooking the sins of men for the sake of repentance, and sparing them; because Thou art the Lord our God. Ps. Have mercy on me, O God, have mercy on me; for in Thee doth my soul trust."),
+        ("T 1 8 E R E R I S omifl uium, Domine, et nihil odisti eornin quaferisti, dissiumluiis peceata hominnin propter poniiteiitinm, et part-ens illis; quiu tu PK Domains Peus noster. Ps. Miserere raei, Deus, mier?re mei; quoniaiu in te ronlidit nniina mea.", "MISERERIS omnium, Domine, et nihil odisti eorum quae fecisti, dissimulans peccata hominum propter poenitentiam, et parcens illis; quia tu es Dominus Deus noster. Ps. Miserere mei, Deus, miserere mei; quoniam in te confidet anima mea."),
+    ),
+    "ash_thursday.intro": (
+        ("for the Week-bails in 8ft pn** 5, 19, and '29 of the Missal at to the Prayrrt which t toitM follow UK Cnllett, S-'-ret, awi Pott- Communion of the Dau. I'rtfaqi, up to /-as*** Sviuiaj, Xo. 6, p. 1C; fntrn. Passion Sunday, ffo. tf, p. ie. Wit Skating of the Athts and the Afais will be /omul at ].'.\". of Ju Mi.*it.", "See the note for the Week-days in Lent, pp. 5, 13, and 29 of the Missal, as to the Prayers which follow the Collect, Secret, and Post-Communion of the Day. Preface, up to Passion Sunday, No. 5, p. 16; from Passion Sunday, No. 6, p. 16. The Blessing of the Ashes and the Mass will be found at p. 95 of the Missal."),
+    ),
+    "ash_friday.lesson": (
+        ("shall cry, and lie shall gay, Here I am.", "shall cry, and He shall say, Here I am."),
+        ("done until '.Inn day,", "done until this day,"),
+    ),
+    "ash_friday.gospel": (
+        ("i T that lime. Jesus enid to His disciples, You have j,.ur,i", "AT that time, Jesus said to His disciples, You have heard"),
+    ),
+    "ash_friday_crown_of_thorns.gradual": (
+        ("prevented Him with £he blessings", "prevented Him with the blessings"),
+    ),
+    "ash_friday_crown_of_thorns.gospel": (
+        ("Gwp. ////! AT that time.", "AT that time,"),
+    ),
+    "ash_saturday.gospel": (
+        ("Jesus alone on the h.nd.", "Jesus alone on the land."),
+        ("Genesareth, and net to the shore.", "Genesareth, and set to the shore."),
+    ),
+    "ash_saturday.prayer_over_people": (
+        ('"MAY Thy faithful people,', "MAY Thy faithful people,"),
+    ),
+    "lent_1_sunday.epistle": (
+        ("*/\"ct 2 ''- BRETHREN, Ve exhort you, that you re' ceive not the grace of God in vain.?'or He saith,", "2 Cor. 6. BRETHREN, We exhort you, that you receive not the grace of God in vain. For He saith,"),
+    ),
+    "lent_1_sunday.gradual": (
+        ("spe.rabis., Scuto", "sperabis, Scuto"),
+    ),
+    "lent_1_sunday.gospel": (
+        ("days ml forty nights,", "days and forty nights,"),
+        ("said to Him, Jf Thou be", "said to Him, If Thou be"),
+    ),
+    "lent_1_monday.introit": (
+        ("on us. P$. To Thee", "on us. Ps. To Thee"),
+    ),
+    "lent_1_monday.gradual": (
+        ("the prayers of Thy servants-,", "the prayers of Thy servants."),
+    ),
+    "lent_1_monday.gospel": (
+        ("and I It shall set the sheep", "and He shall set the sheep"),
+        ("them that shall lie on His right hand,", "them that shall be on His right hand,"),
+        ("into everlasting tire,", "into everlasting fire,"),
+        ("punishment: hut the just,", "punishment: but the just,"),
+    ),
+    "lent_1_tuesday.gospel": (
+        ("chairs of them that Bold doves:", "chairs of them that sold doves:"),
+        ("And there mine to Him the blind", "And there came to Him the blind"),
+    ),
+    "lent_1_ember_wednesday.introit": (
+        ("us kneel down & Rise up.", "Let us kneel down. Rise up."),
+    ),
+    "lent_1_ember_wednesday.lesson": (
+        ("and Moses was pone up,", "and Moses was gone up,"),
+        ("like a burning lire upon the top", "like a burning fire upon the top"),
+    ),
+    "lent_1_ember_wednesday.lesson_02": (
+        ("the second tune, and touched him", "the second time, and touched him"),
+        ("Arise, eat: for them hast yet", "Arise, eat: for thou hast yet"),
+    ),
+    "lent_1_thursday.lesson": (
+        ("and hath not denied his neighbour's wife,", "and hath not defiled his neighbour's wife,"),
+    ),
+    "lent_1_thursday.secret": (
+        ("Thee, O Lord, 1*1 propitiously", "Thee, O Lord, propitiously"),
+    ),
+    "lent_1_ember_saturday.introit": (
+        ("nor spent any thins; of them", "nor spent any thing of them"),
+    ),
+    "lent_1_friday_spear_and_nails.collect": (
+        ("GOD, who in the wen knew of that hYsh which h*ub&c. taken, wert pleased to lie pierced with Nails, and with a Spear to!* wounded for the salvation of the world; mercifully grant that we, who solemnly honour the same Spear", "GOD, who in the weakness of that flesh which Thou hadst taken, wert pleased to be pierced with Nails, and with a Spear to be wounded for the salvation of the world; mercifully grant that we, who solemnly honour the same Spear"),
+        ("without Allel.,", "without Allel."),
+    ),
+    "lent_1_friday_spear_and_nails.gradual": (
+        ("Ttvct, Ck*p. 119. Through &c., p. 92.", "Epist., Grad., Tract, Gosp., and Offert., from the Passion, p. 92."),
+    ),
+    "lent_1_friday_spear_and_nails.secret": (
+        ("IfAY this holy and spotless Kvenuijf Sacrifice IT! sanctify us, we beseech Thee, O Lord, which, IJJHMI the Cross for the salvation of the world. Thine only-begotten Son did offer: Who with Thee &c. of Isnt. I'lvfncf,.Vn. 6, p 16.", "MAY this holy and spotless Evening Sacrifice sanctify us, we beseech Thee, O Lord, which, upon the Cross for the salvation of the world, Thine only-begotten Son did offer: Who with Thee &c. Commem. of Lent. Preface, No. 6, p. 16."),
+    ),
+    "lent_1_friday_spear_and_nails.postcommunion": (
+        ("upon the Cmss didst *J offer Thyself a spotless and oluntary holocaust to Hod the Father: we beseech Thee, that this adorable obla tion of that same Sacrifice may obtain for us pardon and everlasting glory. () Thou that livest &c. tf J. nt. Lutt", "upon the Cross didst offer Thyself a spotless and voluntary holocaust to God the Father: we beseech Thee, that this adorable oblation of that same Sacrifice may obtain for us pardon and everlasting glory. O Thou that livest &c. Commem. of Lent. Last Gospel of Lent."),
+    ),
+    "lent_1_ember_friday.lesson": (
+        ("turn himself away from *his justice,", "turn himself away from his justice,"),
+    ),
+    "lent_1_ember_friday.gospel": (
+        ("day of the Jews, ftmi Jesus went up", "day of the Jews, and Jesus went up"),
+        ("was made whole: mid he took up his bed", "was made whole: and he took up his bed"),
+    ),
+    "lent_1_ember_saturday.lesson_02": (
+        ("Nehemias was utter this manner:", "Nehemias was after this manner:"),
+    ),
+    "lent_1_ember_saturday.epistle": (
+        ("rebuke the in quiet,", "rebuke the unquiet,"),
+        ("God of peace Himself sanctity you", "God of peace Himself sanctify you"),
+    ),
+    "lent_2_sunday.gradual": (
+        ("of my heart are multipliest: deliver in* from my necessities,", "of my heart are multiplied: deliver me from my necessities,"),
+        ("Behold mine- abjection", "Behold mine abjection"),
+        ("dilatata; Hunt: de tiinl-iis im is eriiM-Tne,., Vide humih'tat*rn meam et laborem meum:", "dilatatae sunt: de necessitatibus meis eripe me. Vide humilitatem meam et laborem meum:"),
+    ),
+    "lent_2_sunday.communion": (
+        ("my cry,: hearken", "my cry, hearken"),
+        ("IntelhVt* olamorjem. i: uMiiu: intende voci oratiohis mete,", "Intellige clamorem meum: intende voci orationis meae,"),
+    ),
+    "lent_2_monday.lesson": (
+        ("O Lord, saying, * 1 O Lord", "O Lord, saying, O Lord"),
+        ("all that are found about us.", "all that are round about us."),
+        ("and shew Thy lace upon Thy sanctuary", "and shew Thy face upon Thy sanctuary"),
+    ),
+    "lent_2_tuesday.lesson": (
+        ("morsel of bread in tin hand.", "morsel of bread in thy hand."),
+        ("rain upon the fact; of the earth.", "rain upon the face of the earth."),
+    ),
+    "lent_2_tuesday.offertory": (
+        ("blot out mine iniquity,", "blot out mine iniquity."),
+    ),
+    "lent_2_wednesday.lesson": (
+        ("Mardochai prayol to the Lord, sayj, o j,or,]t Lord, Almighty King, for all things are in l'hy poor. and there in none that can", "Mardochai prayed to the Lord, saying, O Lord, Lord, Almighty King, for all things are in Thy power, and there is none that can"),
+    ),
+    "lent_2_wednesday.gospel": (
+        ("and lie that will be first among you,", "and he that will be first among you,"),
+        ("ministered unto, hut to minister,", "ministered unto, but to minister,"),
+    ),
+    "lent_2_thursday.gospel": (
+        ("have Moses and the 1'Prophets;", "have Moses and the Prophets;"),
+        ("went to them from the lead, they will do penance.", "went to them from the dead, they will do penance."),
+    ),
+    "lent_2_friday.introit": (
+        ("made manifest. 7*s. Hear", "made manifest. Ps. Hear"),
+    ),
+    "lent_2_friday.lesson": (
+        ("nor shed his Mood: but cast him", "nor shed his blood: but cast him"),
+    ),
+    "lent_2_friday.gospel": (
+        ("(*ot]Kl, AT that time,", "AT that time,"),
+        ("And lust of all he sent to them his son,", "And last of all he sent to them his son,"),
+        ("the husbandmen among the son, said among themselves,", "the husbandmen seeing the son, said among themselves,"),
+        ("that shall render him", "that shall render him"),
+        ("Again lie sent other servants", "Again he sent other servants"),
+    ),
+    "lent_2_friday_winding_sheet.gospel": (
+        ("G*rl, AT that time,", "AT that time,"),
+    ),
+    "lent_2_friday_winding_sheet.communion": (
+        ("wrapped Him up in the fine linen", "wrapped Him up in the fine linen."),
+    ),
+    "lent_2_saturday.intro": (
+        ("SS. Marcellinus* and Peter'*.", "SS. Marcellinus and Peter's."),
+    ),
+    "lent_2_saturday.lesson": (
+        ("two kids of the test, that I may make of them moat for thy father,", "two kids of the best, that I may make of them meat for thy father,"),
+        ("of all before thou earnest?", "of all before thou camest?"),
+        ("I fear lest lie will think", "I fear lest he will think"),
+        ("Jacob being now gone our abroad.", "Jacob being now gone out abroad."),
+    ),
+    "lent_2_saturday.gospel": (
+        ("not many days lifter,", "not many days after,"),
+        ("And rising tip he came", "And rising up he came"),
+        ("for this thy brother was 'lead, and in come to life again IN* w'at* lost, and is found. /. Q*. MAY", "for this thy brother was dead, and is come to life again; he was lost, and is found. Secret."),
+        ("for HO many years do I serve thee,", "for so many years do I serve thee,"),
+        ("And lie divided unto them his substance.", "And he divided unto them his substance."),
+    ),
+    "lent_2_saturday.secret": (
+        ("of other*.", "of others."),
+    ),
+    "lent_2_saturday.communion": (
+        ("again IN* w'at* lost, and is found. /. Q*.", "again; he was lost, and is found."),
+    ),
+    "lent_3_sunday.collect": (
+        ("Majesty, other*, p. 5.", "Majesty. Others, p. 5."),
+    ),
+    "lent_3_sunday.gospel": (
+        ("Beelzebub 1 cast out devils.", "Beelzebub cast out devils."),
+    ),
+    "lent_3_sunday.secret": (
+        ("Other*, p. 13.", "Others, p. 13."),
+    ),
+    "lent_3_monday.lesson": (
+        ("in all the earth, but only in Israel", "in all the earth, but only in Israel."),
+        ("washed in the Jordan seven tunes,", "washed in the Jordan seven times,"),
+    ),
+    "lent_3_monday.gospel": (
+        ("Doubtless ye wiii gay tp me this similitude:,", "Doubtless ye will say to me this similitude,"),
+        ("three years and six mouths,", "three years and six months,"),
+        ("throughout all the hind:", "throughout all the land:"),
+        ("And Ho said, Amen I say", "And He said, Amen I say"),
+    ),
+    "lent_3_tuesday.lesson": (
+        ("to the Pro4 Kings Lesson, 4 Kings 4. saying,", "to the Prophet, saying,"),
+    ),
+    "lent_3_tuesday.gradual": (
+        ("from the greatest sin-", "from the greatest sin."),
+    ),
+    "lent_3_tuesday.gospel": (
+        ("Jesus saith to him, I pay not to thee,", "Jesus saith to him, I say not to thee,"),
+    ),
+    "lent_3_wednesday.introit": (
+        ("my lowliness. P*. In Thee,", "my lowliness. Ps. In Thee,"),
+    ),
+    "lent_3_wednesday.lesson": (
+        ("and ye snail offer thereon", "and ye shall offer thereon"),
+    ),
+    "lent_3_wednesday.gospel": (
+        ("Whosoever shall pay to father or mother,", "Whosoever shall say to father or mother,"),
+        ("But He answer ing, said to them,", "But He answering, said to them,"),
+        ("defileth a man: hut that which cometh", "defileth a man: but that which cometh"),
+    ),
+    "lent_3_thursday.gospel": (
+        ("of them, healed thorn.", "of them, healed them."),
+    ),
+    "lent_3_thursday.postcommunion": (
+        ("and Damianus. u&i- the.", "and Damianus."),
+    ),
+    "lent_3_friday.lesson": (
+        ("The children of Israel CHIMP toAether agaiuHt Moses", "The children of Israel came together against Moses"),
+    ),
+    "lent_3_saturday.lesson": (
+        ("watched a tit day,", "watched a fit day,"),
+        ("for never had thy-re been any", "for never had there been any"),
+        ("rising up in tin midst of the people,", "rising up in the midst of the people,"),
+        ("corner of the on-hard, see' ing this wickedness, ran tip to them, and -we saw them lie* together. And him indeed! we could not take, till he was stronger than we. and opening", "corner of the orchard, seeing this wickedness, ran up to them, and we saw them lie together. And him indeed we could not take, because he was stronger than we, and opening"),
+        ("cried out with a load voice,", "cried out with a loud voice,"),
+        ("With that all *the assembly cried out", "With that all the assembly cried out"),
+        ("they blessed **God. who saveth", "they blessed God, who saveth"),
+    ),
+    "lent_3_saturday.gospel": (
+        ("in stooping down, 11 o wrote on the ground.", "Jesus stooping down, wrote on the ground."),
+    ),
+    "lent_3_saturday.communion": (
+        ("condemned thee, woman * No man, Lord.", "condemned thee, woman? No man, Lord."),
+    ),
+    "lent_4_sunday.introit": (
+        ("REJOICE, O Jerusalem, It and come togetlu r all ye that love her: rejoice- with joy, ye that have been in sorrow: that ye may i;lt, and! tilled from the breasts of your consolation. l'n. I rejoic-etl nt the things that wexo said to me: We shall go into the house of the Lori.", "REJOICE, O Jerusalem, and come together all ye that love her: rejoice with joy, ye that have been in sorrow: that ye may exult, and be filled from the breasts of your consolation. Ps. I rejoiced at the things that were said to me: We shall go into the house of the Lord."),
+        ("Ps. Ju;tatus sum in Us. qua- dicta sunt mihi: In domum Domini ibi", "Ps. Laetatus sum in his quae dicta sunt mihi: In domum Domini ibimus."),
+    ),
+    "lent_4_sunday.collect": (
+        ("that M-o who justly.suffer for our deeds, may be relieved by the comfort of Thy race. otlttn, p. 5.", "that we, who justly suffer for our deeds, may be relieved by the comfort of Thy grace. Others, p. 5."),
+    ),
+    "lent_4_sunday.epistle": (
+        ('A>«/. oal. "nUKTHJ: EN, it is written that Abraham 1.D had two sons;', "Gal. 4. BRETHREN, it is written that Abraham had two sons;"),
+        ("Which things are aid by an allegory.", "Which things are said by an allegory."),
+    ),
+    "lent_4_sunday.offertory": (
+        ("Praise ye the Lord, for He fsgood: stngye His Name, for Hoisswrct: whatsoever II j would,", "Praise ye the Lord, for He is good: sing ye His Name, for He is sweet: whatsoever He would,"),
+        ("f-cit in cu-lo et in terra,", "fecit in coelo et in terra."),
+    ),
+    "lent_4_sunday.secret": (
+        ("Sacrifices; that they may Uth conduce to our devotion and salvation. other* t is.", "Sacrifices; that they may both conduce to our devotion and salvation. Others, p. 13."),
+    ),
+    "lent_4_tuesday.gospel": (
+        ("is the Christ * But we know", "is the Christ? But we know"),
+    ),
+    "lent_4_tuesday.prayer_over_people": (
+        ("mercifully grant them relief", "mercifully grant them relief."),
+    ),
+    "lent_4_wednesday.gospel": (
+        ("saw n man who 2 was blind", "saw a man who was blind"),
+        ("Neither bath this man sinned,", "Neither hath this man sinned,"),
+        ("He wont therefore, and washed,", "He went therefore, and washed,"),
+        ("and begged? Roma said: This is he.", "and begged? Some said: This is he."),
+        ("This mail is not of God,", "This man is not of God,"),
+        ("How were thine eyes opened?", "How were thine eyes opened?"),
+    ),
+    "lent_4_wednesday.prayer_over_people": (
+        ("MA *e eal'8 °* Tuy mercy, O Lord,", "MAY the ears of Thy mercy, O Lord,"),
+    ),
+    "lent_4_thursday.introit": (
+        ("evermore. 1'n. Give glory", "evermore. Ps. Give glory"),
+    ),
+    "lent_4_thursday.lesson": (
+        ("man of God saw hor coming towards,", "man of God saw her coming towards,"),
+        ("she caught bold of his feet:", "she caught hold of his feet:"),
+        ("the child's flesh grow warm.", "the child's flesh grew warm."),
+    ),
+    "lent_4_thursday.gospel": (
+        ("his mother mad she was a widow:", "his mother, and she was a widow:"),
+    ),
+    "lent_4_thursday.postcommunion": (
+        ("that }*ing ever pleasing", "that being ever pleasing"),
+        ("suffer not, 1 we beseech The.-,", "suffer not, we beseech Thee,"),
+    ),
+    "lent_4_friday.gospel": (
+        ("was still in that 1'place where Martha", "was still in that place where Martha"),
+        ("and a atone was laid over it", "and a stone was laid over it."),
+    ),
+    "lent_4_friday.secret": (
+        ("Purify us, O Lord, 1*1 wo beseech Thee;", "Purify us, O Lord, we beseech Thee;"),
+    ),
+    "lent_4_saturday.lesson": (
+        ("saith the Lord Almighty", "saith the Lord Almighty."),
+    ),
+    "lent_4_saturday.gospel": (
+        ("/'.*;{, AT that time,", "AT that time,"),
+        ("Thou livest testimony of thyself:", "Thou givest testimony of thyself:"),
+        ("whither I go: hot ye know not", "whither I go: but ye know not"),
+        ("and no mail laid hands on Him,", "and no man laid hands on Him,"),
+    ),
+    "lent_4_saturday.secret": (
+        ("rebellions, to turn to Thee,*", "rebellious, to turn to Thee."),
+    ),
+    "passion_sunday.gospel": (
+        ("john AT that time,", "John 8. AT that time,"),
+        ("Amen, amen, I pay to you,", "Amen, amen, I say to you,"),
+    ),
+    "passion_monday.introit": (
+        ("trodden 11 me down:", "trodden me down:"),
+    ),
+    "passion_monday.lesson": (
+        ("shall not perish * And God saw", "shall not perish. And God saw"),
+    ),
+    "passion_monday.gospel": (
+        ("The Killers and Pharisees sent ministers", "The Rulers and Pharisees sent ministers"),
+    ),
+    "passion_monday.secret": (
+        ("Preface, -Ao. fX&l'i.", "Preface, No. 6, p. 16."),
+    ),
+    "passion_tuesday.lesson": (
+        ("IN those daysays, The Babylonians came to the king, Dan. 14. J and Rnj jo jjimt Deliver unto us Daniel, who hath destroyed Bel, and slain the dragon, or else wo will destroy thee and thy house. And the king saw that they pressed upon him violently: and bring constrained by necessity. ho delivered Daniel to them.", "IN those days, The Babylonians came to the king (Dan. 14), and said to him, Deliver unto us Daniel, who hath destroyed Bel, and slain the dragon, or else we will destroy thee and thy house. And the king saw that they pressed upon him violently: and being constrained by necessity, he delivered Daniel to them."),
+        ("not given unto than that they might", "not given unto them that they might"),
+        ("there were seven lions, and they had given to them", "there were seven lions, and there were given to them"),
+    ),
+    "passion_tuesday.gospel": (
+        ("My tune is not yet come:", "My time is not yet come:"),
+    ),
+    "passion_wednesday.collect": (
+        ("do Thou, O God, 11 mercifully enlighten", "do Thou, O God, mercifully enlighten"),
+    ),
+    "passion_wednesday.gradual": (
+        ("from them that go down to the pit", "from them that go down to the pit."),
+    ),
+    "passion_thursday.gospel": (
+        ("for my feet; hut she with tears", "for my feet; but she with tears"),
+        ("My bend with oil thou didst not anoint;", "My head with oil thou didst not anoint;"),
+    ),
+    "passion_thursday.postcommunion": (
+        ("with the delight 1 1 i commandments.", "with the delight of Thy commandments."),
+    ),
+    "passion_friday.introit": (
+        ("Have mercy dc", "Have mercy &c."),
+    ),
+    "passion_friday.lesson": (
+        ("ain healed", "am healed"),
+    ),
+    "passion_friday_seven_sorrows.intro": (
+        ("changes* there indicated.", "changes there indicated."),
+    ),
+    "passion_saturday.intro": (
+        ("The Stn.tion, if at St. John'* before the Latin Gate. Introit, Have mercy {., us on Friday, p. 59.", "The Station is at St. John's before the Latin Gate. Introit, Have mercy &c., as on Friday, p. S. 59."),
+    ),
+    "passion_saturday.lesson": (
+        ("and bring thorn into the hands of the sword:", "and bring them into the hands of the sword:"),
+        ("and lot their husbands be put to death:", "and let their husbands be put to death:"),
+        ("destroy them, O lord", "destroy them, O Lord."),
+    ),
+    "passion_saturday.gospel": (
+        ("And 011 the next day a great multitude,", "And on the next day a great multitude,"),
+    ),
+    "passion_saturday.offertory": (
+        ("and Cam., as on Friday, p. $. 60.", "and Comm., as on Friday, p. S. 60."),
+    ),
+    "passion_saturday.postcommunion": (
+        ("this divine gift, £ we beseech Thee,", "this divine gift, we beseech Thee,"),
+    ),
+    "passion_saturday.prayer_over_people": (
+        ("\"I MAY Thy right hand, we beseech Thee, O Lord, ' 1*1 protect Thy suppliant people, and graciously instruct those who have been pnrined : that by means ol this present comfort,", "MAY Thy right hand, we beseech Thee, O Lord, protect Thy suppliant people, and graciously instruct those who have been purified: that by means of this present comfort,"),
+    ),
+    "palm_sunday.blessing_palms_anthem": (
+        ("in us the ntft* of Thine nuspe", "in us the riches of Thine unspeakable"),
+        ("to the Son of 11 David:", "to the Son of David:"),
+    ),
+    "palm_sunday.blessing_palms_gradual": (
+        ("saying, * The Romans &c.", "saying, The Romans &c."),
+        ("to temptation. * The spirit &c.", "to temptation. The spirit &c."),
+        ("credent in eum:* et venient Romani,", "credent in eum: et venient Romani,"),
+        ("eum, dicentes, * Et venient Romani,", "eum, dicentes, Et venient Romani,"),
+        ("calix iste. * Spiritus quidem", "calix iste. Spiritus quidem"),
+        ("tentationem. * Spiritus quidem", "tentationem. Spiritus quidem"),
+    ),
+    "palm_sunday.blessing_palms_gospel": (
+        ("unity of the Holy Ghost, God,", "unity of the Holy Ghost, God."),
+    ),
+    "palm_sunday.blessing_palms_offertory": (
+        ("in the highest. 1'. The Lord he with you:", "in the highest. V. The Lord be with you:"),
+        ("that mild ut all times and in all places, give thanks", "that we should at all times and in all places give thanks"),
+        ("council of Thy Salute: for Thee", "council of Thy Saints: for Thee"),
+        ("1'ater omnipotens, n'aeterne De ns. ui gloriaris iii cousih'o Sanctorum tuorum. Tibi enim serviunt creatura tu;r. miii te solum auctorum et I Jeum cognoscunt: et omnis factum tua te collaudat, et Itt-iifdicunt te Sancti tui Q uia illud magnum Unigeniti tui Nomen coram regibus et potestates hujus saeculi, libera voce c.iiititfiiti'.r. Cui assistunt Angeli et Archangeli, throni et dominationes-s; cumque omni citus, hymnum gloria* tuae concinunt, sine line dicentes:", "Pater omnipotens, aeterne Deus: qui gloriaris in consilio Sanctorum tuorum. Tibi enim serviunt creaturae tuae, quia te solum auctorem et Deum cognoscunt: et omnis factura tua te collaudat, et benedicunt te Sancti tui. Quia illud magnum Unigeniti tui Nomen coram regibus et potestatibus hujus saeculi, libera voce confitentur. Cui assistunt Angeli et Archangeli, throni et dominationes; cumque omni exercitu coelestis militiae, hymnum gloriae tuae concinunt, sine fine dicentes:"),
+    ),
+    "palm_sunday.blessing_palms_secret": (
+        ("things in sensible to shew the dispensation of 'our salvation;", "things insensible to shew the dispensation of our salvation;"),
+        ("boughs of olive hi a manner", "boughs of olive in a manner"),
+        ("Father Almighty, L'everlasting God, through the same Jesus Christ our I.\"i 1.", "Father Almighty, everlasting God, through the same Jesus Christ our Lord:"),
+        ("thou shall sprinkle me with hvH.-op, u Lord,", "Thou shalt sprinkle me with hyssop, O Lord,"),
+        ("send into thin pray. World Thy Son", "send into this world Thy Son"),
+        ("Htrt the distribution** of Palms taketh plnc,jirn lo the cifray; b.flnt&c.: all kneel except the Celebrtiut &c.", "Here the distribution of Palms taketh place, first to the Clergy, before &c.: all kneel except the Celebrant &c."),
+    ),
+    "palm_sunday.procession_anthem_02": (
+        ("repeat the two first verses", "repeat the two first verses."),
+    ),
+    "palm_sunday.procession_hymn_06": (
+        ("Gloria, lau» Ac. All glory Jcc.", "Gloria, laus &c. All glory &c."),
+        ("Then the SuMeaton tnth the font of the Crou knocks at the door, vhtc\\ being irjn-iH'l, tkt Proctuion mters Hit church rimjinQ,", "Then the Subdeacon with the foot of the Cross knocks at the door, which being opened, the Procession enters the church singing,"),
+        ("Inprediente Poniiiio in As the Lord entered the sanctum civitatem, Hebra?- holy city, the Hebrew child- oruiu pneri reBurrecuonem ren, declaring tho restirrec- vitw prauuntiantes, * Curn tiou of life, * With branches ramis imlinaruin, Hosanna, of palm shouted : Hosanna clamaluint, in excelsis. \u2014 Ciuu iii the highest. \u2014 When the un«lis<»-t populiih, qucxi Je- people heard that Jesus TOS veniret Jerosolyrnam, coming to Jerusalem, they exierunt obviaui eL Cum ra- went fortli to meet Him; fortli to meet BUS ttc. and * With brauchcH $c.", "Ingrediente Domino in sanctam civitatem, Hebraeorum pueri resurrectionem vitae pronuntiantes, cum ramis palmarum, Hosanna, clamabant in excelsis. Cum audisset populus, quod Jesus veniret Jerosolymam, exierunt obviam ei, cum ramis &c. As the Lord entered the holy city, the Hebrew children, declaring the resurrection of life, with branches of palm shouted: Hosanna in the highest. When the people heard that Jesus was coming to Jerusalem, they went forth to meet Him; with branches &c."),
+        ("All hold the Pa'.mt in th'ir hnmh whilst the Pasition and Gorpel are bring twny : but not during the rat of tin: Mau.", "All hold the Palms in their hands whilst the Passion and Gospel are being sung, but not during the rest of the Mass."),
+    ),
+    "palm_sunday.introit": (
+        ("meam. P*. Deus Deus", "meam. Ps. Deus Deus"),
+    ),
+    "palm_sunday.epistle": (
+        ("Let this mind Ixj in you, *, 5--in. J wj,jc you, aj80 jn Cl,riat Jesus;", "Let this mind be in you, which was also in Christ Jesus;"),
+        ("(hern kneel)", "(here kneel)"),
+    ),
+    "palm_sunday.tract": (
+        ("according to St. Matthew", "according to St. Matthew."),
+    ),
+    "palm_sunday.gospel": (
+        ("and the Sonef man shall be delivered up to!", "and the Son of Man shall be delivered up to be"),
+        ("as Tie was at table.", "as He was at table."),
+        ("dippeth his Sand with me", "dippeth his hand with me"),
+        ("whilst they wore at supper,", "whilst they were at supper,"),
+        ("saying, Where* wilt thou", "saying, Where wilt thou"),
+        ("he cannot save* if he be the King", "He cannot save; if He be the King"),
+    ),
+    "holy_monday.lesson": (
+        ("I have not termed away my face", "I have not turned away my face"),
+    ),
+    "holy_monday.gospel": (
+        ("house was idled with the odour", "house was filled with the odour"),
+        ("to betray Him, Why was not", "to betray Him, why was not"),
+    ),
+    "holy_tuesday.passion": (
+        ("and they ah* drank of it.", "and they all drank of it."),
+        ("drawing 11 sword,", "drawing a sword,"),
+        ("before the cook crow twice,", "before the cock crow twice,"),
+        ("when He was pone forward a little.", "when He was gone forward a little."),
+    ),
+    "holy_wednesday.introit": (
+        ("of things 1 in heaven,", "of things in heaven,"),
+    ),
+    "holy_wednesday.lesson": (
+        ("Lord, who hath Itelievvd J /. 5:s. J our report?", "Lord, who hath believed (Isa. 53) our report?"),
+        ("as it were it taper, and one struck", "as it were a leper, and one struck"),
+        ("should desire Him. 1 '-;! 1 and the most abject", "should desire Him: despised, and the most abject"),
+    ),
+    "holy_wednesday.gospel": (
+        ("he wraps ed Him in line linen,", "he wrapped Him in fine linen,"),
+    ),
+    "holy_wednesday.passion": (
+        ("the Prii'st a.'j* the Munda cr, pn#e 7.", "the Priest says the Munda cor, page 7."),
+        ("and 1 appoint to you,", "and I appoint to you,"),
+        ("If 1 tell you,", "If I tell you,"),
+        ("and if 1 also ask you,", "and if I also ask you,"),
+    ),
+    "low_sunday.epistle": (
+        ("EARLY beloved, Whatsoever", "DEARLY beloved, Whatsoever"),
+    ),
+    "maundy_thursday.gradual": (
+        ("even the* death of the Cross:", "even the death of the Cross:"),
+    ),
+    "maundy_thursday.secret": (
+        ("in consumed 0?, the Celebrant,", "is consumed by the Celebrant,"),
+    ),
+    "maundy_thursday.mandatum_anthem_08": (
+        ('"HE present, wo beseech D Thee, O Lord,', "BE present, we beseech Thee, O Lord,"),
+    ),
+    "maundy_thursday.procession_hymn_01": (
+        ("all price* excelling,", "all price excelling,"),
+    ),
+    "maundy_thursday.procession_hymn_06": (
+        ("On arritat at the plate prr^arf>l, tin- Chalice containing the Illi.<*ni", "On arrival at the place prepared, the Chalice containing the Blessed"),
+        ("Safr,ii,u-nt u incnutil, and plafd ui a fax or talttrnade. Tht Pro-", "Sacrament is incensed, and placed in a box or tabernacle. The Procession"),
+        ("<et*i'ni thm rtfurnt, and Fttj>fr* art. tail in th* Choir, (tee page 3. ~4", "then returns, and Vespers are said in the Choir (see page S. 74"),
+        ("tf the Suppttmtrit) ; after tehifh the Altar» are glripvjd. f'tr /At", "of the Supplement); after which the Altars are stripped."),
+        ("Aft?r the Pater noster and Ave Maria have been taid te^etly, th«", "After the Pater noster and Ave Maria have been said secretly, the"),
+    ),
+    "maundy_thursday.stripping_altars_anthem": (
+        ("after the stripping of thf Altar?,", "after the stripping of the Altars,"),
+        ("7/> Prelate or", "The Prelate or"),
+        ("and a Suhdeacon in white vest' mvnt.1.", "and a Subdeacon in white vestments."),
+        ("p. 150, is then sung b • the", "p. 150, is then sung by the"),
+        ("the Pi-date lays aside his cope,", "the Prelate lays aside his cope,"),
+        ("on his knees and oare-h' ad/'d,", "on his knees and bare-headed,"),
+    ),
+    "maundy_thursday.vespers_anthem_07": (
+        ("et non rommunicabo cum elect is eorum. (,'orripiet me Justus in misericordia, et increpabit me:", "et non communicabo cum electis eorum. Corripiet me Justus in misericordia, et increpabit me:"),
+        ("Cutosli me a laqueo", "Custodi me a laqueo"),
+        ("Mii-sacrificium vespertinum. 1'one, Domine, custodiam ori meo: et ostium circuni.-t i: ti;i- labiis meis.", "ut sacrificium vespertinum. Pone, Domine, custodiam ori meo: et ostium circumstantiae labiis meis."),
+        ("us when the thickness", "as when the thickness"),
+    ),
+    "maundy_thursday.vespers_anthem_08": (
+        ("from the stumblingblocks of them that work", "from the stumblingblocks of them that work iniquity."),
+    ),
+    "maundy_thursday.vespers_anthem_09": (
+        ("with 1 my voice:", "with my voice:"),
+    ),
+    "maundy_thursday.vespers_anthem_11": (
+        ("For He* hath regarded", "For He hath regarded"),
+        ("Tie hath put down", "He hath put down"),
+        ("name.-.", "name."),
+        ("from generation to: generations,", "from generation to generation,"),
+        ("with hi* attendants,", "with his attendants,"),
+        ('After Vexp"rs the Priest,', "After Vespers the Priest,"),
+        ("say ing the while,", "saying the while,"),
+        ("To vhich on Good Mortem autem Crucis.", "to which on Good Friday is added: Mortem autem Crucis."),
+    ),
+    "maundy_thursday.mandatum_anthem_04": (
+        ("wash one another'* feet?", "wash one another's feet?"),
+    ),
+    "maundy_thursday.mandatum_anthem_08": (
+        ("my crying corn* to Thee F.", "my crying come to Thee."),
+    ),
+    "good_friday.intro": (
+        ('Thy that jo in/ In the Altar, and a Reader reads aloud the Prophecies are read, which are taken fromle reads in a low wice. **", THUS wuth the Lord,', "They then go to the Altar, and a Reader reads in a low voice the Prophecies, while the Priest also reads them in a low voice. THUS saith the Lord,"),
+    ),
+    "good_friday.lesson": (
+        ("take a kid. Ami ye shall keep it", "take a kid. And ye shall keep it"),
+        ("holding staves in your haste,", "holding staves in your hands,"),
+    ),
+    "good_friday.passion": (
+        (". John, c. 18 and 1'J. AT that time,", "John, c. 18 and 19. AT that time,"),
+        ("cried they ah* again,", "cried they all again,"),
+    ),
+    "good_friday.solemn_prayers": (
+        ("Who savest all & men,", "Who savest all men,"),
+        ("people of God. /*. Let us pray.", "people of God. P. Let us pray."),
+        ("all the Order* thereof;", "all the Orders thereof;"),
+    ),
+    "good_friday.adoration_of_the_cross": (
+        ("On which bung the Saviour", "On which hung the Saviour"),
+        ("Priest advance* to the middle", "Priest advances to the middle"),
+        ("Saviour. at be/*r, Agios O Thco", "Saviour."),
+        ("Agios O Thcos *. done for thee", "Agios O Theos. What more ought I to have done for thee"),
+        ("to the Ps. ftdeii* &c., and the tvo linet Dvdcc", "after every stanza, the two lines Dulce lignum &c. alternately."),
+        ("In quo Saioa uaoiidi pepeutiil. 1t Chotr rttpond. Yenite adornnns.", "In quo Salus mundi pependit. R. Venite adoremus."),
+        ("ITU (wo Choirt then ting alttrnaltly itra debni facere tibi, et oon foci? Epo quidem", "Quid ultra debui facere tibi, et non feci? Ego quidem"),
+        ("EgO azaltavi magna virtu te: to vie snspeudisti in patibolo crucis.", "Ego exaltavi magna virtute: tu me suspendisti in patibulo crucis."),
+        ("to the. P. fflorlGi:, tke four lines Crux U#nuxa dx. being repeated", "Crux fidelis &c. is repeated."),
+        ("whole world. I'*. God be merciful", "whole world. Ps. God be merciful"),
+        ("lastly, the Priest", "Lastly, the Priest"),
+    ),
+    "good_friday.adoration_hymn_04": (
+        ("heavenly horn*", "heavenly home"),
+    ),
+    "good_friday.adoration_hymn_05": (
+        ("His member*", "His members"),
+    ),
+    "holy_saturday.intro": (
+        ("th * Deacon with", "the Deacon with"),
+        ("Almighty 1 God, flow down", "Almighty God, flow down"),
+    ),
+    "holy_saturday.introit": (
+        ("paid Ad&in's debt", "paid Adam's debt"),
+        ("Thank* be to God.", "Thanks be to God."),
+        ("Easter praise*: In the Name", "Easter praises: In the Name"),
+        ("breaking the chain* of death,", "breaking the chains of death,"),
+        ("hands of her Minister*.", "hands of her Ministers."),
+        ("victory of our grant King 1 Let the earth,", "victory of our great King! Let the earth,"),
+        ("most holy Father, roje. our Biaoop.V", "most holy Father, our Pope, and our Bishop."),
+        ("power. Hparkling firn doth now kindle. tkr rod.", ""),
+    ),
+    "holy_saturday.prophecy_01": (
+        ("according? *° their kinds,", "according to their kinds,"),
+        ("fishes of the Be*, and the fowls", "fishes of the sea, and the fowls"),
+        ("called the light Jay,", "called the light Day,"),
+        ("God made a armament,", "God made a firmament,"),
+        ("let the dry hind appear:", "let the dry land appear:"),
+        ("And lie set them", "And He set them"),
+        ("cattle -in I everything that creepeth", "cattle and everything that creepeth"),
+        ("Thy Son, Who with Thee", "Thy Son, Who with Thee liveth &c."),
+    ),
+    "holy_saturday.prophecy_02": (
+        ("for ah* flesh had corrupted", "for all flesh had corrupted"),
+        ("heaven. ah* things that", "heaven, all things that"),
+        ("the earth * Ail the fountains", "the earth. All the fountains"),
+        ("in '1 bent forth it raven,", "in, he sent forth a raven,"),
+        ("he walked with Gad.", "he walked with God."),
+        ("every thine that moveth", "every thing that moveth"),
+        ("of cattle, mid of beasts,", "of cattle, and of beasts,"),
+        ("they that wore with him", "they that were with him"),
+    ),
+    "holy_saturday.prophecy_03": (
+        ("of all nation*; grant", "of all nations; grant"),
+    ),
+    "holy_saturday.prophecy_04": (
+        ("on the right bind and on the 1' it:", "on the right hand and on the left:"),
+        ("were to thorn an a wall", "were to them as a wall"),
+        ("of the cloud, blow their host.", "of the cloud, slew their host."),
+    ),
+    "holy_saturday.prophecy_05": (
+        ("ishes. Through $.", "Through &c."),
+        ("ISHED. Through $.", "ished. Through &c."),
+        ("Through $.", "Through &c."),
+        ("that which in not bread,", "that which is not bread,"),
+        ("And as the ruin and the snow", "And as the rain and the snow"),
+        ("but it ball lo whatsoever I please.", "but it shall do whatsoever I please."),
+        ("in the things fir which I sent it:", "in the things for which I sent it:"),
+    ),
+    "holy_saturday.prophecy_06": (
+        ("that thou art denied with the dead;", "that thou art defiled with the dead;"),
+        ("gold, wherein men truest;", "gold, wherein men trust;"),
+        ("it in far from their fare.", "it is far from their face."),
+    ),
+    "holy_saturday.prophecy_07": (
+        ("upon your o*r. laud; saith", "upon your own land, saith"),
+    ),
+    "holy_saturday.prophecy_08": (
+        ("* TN that day seven women", "IN that day seven women"),
+        ("take hold of onman,", "take hold of one man,"),
+        ("every one that Mii.ill be left", "every one that shall be left"),
+    ),
+    "holy_saturday.tract_03": (
+        ("upon the grass, *all i; upon hay", "upon the grass, all is as hay"),
+    ),
+    "holy_saturday.tract_04": (
+        ("but only intense. Munda cor, p 7", "but only incense. Munda cor, p. 7."),
+    ),
+    "holy_saturday.prophecy_12": (
+        ("trumpet, &nd flute, and harp,", "trumpet, and flute, and harp,"),
+        ("of ah* kind of music,", "of all kind of music,"),
+        ("Nabuchodonosor, 0 king, live for ever.", "Nabuchodonosor, O king, live for ever."),
+        ("W\\at it now the Morning Service of Holy Saturday, tsot *n er*ninft service commencing after None, that it about half-paA tkree on Saturday afternvm, and not terminating till the morning <A Batter Sunday. Thut Mast was not celebrated either on Good Friday or Holy Saturday ; and the Mans now celebrated on Holy Saturday is by origin the First Matt of Easter Sunday, the Matt of the Hour »J the Returreetion. Dating from the Eleventh Century this Mass hat been gradually anticipated, until now it hat been brought to tkt morning of Holy Saturday.", "What is now the Morning Service of Holy Saturday, was an evening service commencing after None, that is about half-past three on Saturday afternoon, and not terminating till the morning of Easter Sunday. That Mass was not celebrated either on Good Friday or Holy Saturday; and the Mass now celebrated on Holy Saturday is by origin the First Mass of Easter Sunday, the Mass of the Hour of the Resurrection. Dating from the Eleventh Century this Mass has been gradually anticipated, until now it has been brought to the morning of Holy Saturday."),
+        ("The history of Vie Service thut explains the references to 'night,' which will be found in the prayers and services of H>>ly Saturday.", "The history of the Service thus explains the references to 'night,' which will be found in the prayers and services of Holy Saturday."),
+        ("THE BLESSING or TUB NEW FIRK, and of TUB as alto the PROPHECIES, or Lessons from lloly Scripture, will be found in the Supplenxnt, page S, 8S.", "THE BLESSING OF THE NEW FIRE, as also the PROPHECIES, or Lessons from Holy Scripture, will be found in the Supplement, page S. 88."),
+        ("4.fter thf rending of the Prophecies, the Priest, in Churches whert thtre it a Font, puts on a violet cope, and, preceded by the Cross and candles, and the Paschal Candle, and ac&nnpanied by the Cleryy and Attendants, goes to the Baptistery. Meanwhile it sung the Tract :", "After the reading of the Prophecies, the Priest, in Churches where there is a Font, puts on a violet cope, and, preceded by the Cross and candles, and the Paschal Candle, and accompanied by the Clergy and Attendants, goes to the Baptistery. Meanwhile is sung the Tract:"),
+        ("fontes aqnarnm : ita desiderat", "fontes aquarum: ita desiderat"),
+    ),
+    "holy_saturday.blessing_font_gradual": (
+        ("God?, Ky tears have been my bread day and ni'lit, whilst they sav o me daily, Where is thy GTod?", "God? My tears have been my bread day and night, whilst they say to me daily, Where is thy God?"),
+        ("Before entering the Bapllitf.ry, the Priest tayt, The Lord be with you. H. And with thy spirit. P. Lot its pray", "Before entering the Baptistery, the Priest says, The Lord be with you. R. And with thy spirit. P. Let us pray."),
+        ("who. like the hart,", "who, like the hart,"),
+        ("The* entering the Baptistery, he blesses the Pont.", "Then entering the Baptistery, he blesses the Font."),
+        ("at the Myj teries,", "at the Mysteries,"),
+        ("of Thy grent goodness; and semi forth the Spirit of Adoption to regener ate the now people whom unto Thee the Font of Baptism doth je duu* oy tiio luinilry uf a- fny servant*, maybe accomplished by Thy pftwor: Throngb jar J,ord JeHtiH Christ, Thy Son, Who with Thee Hreth and reigneth in the miity of the same Holy Ghost God:", "of Thy great goodness; and send forth the Spirit of Adoption to regenerate the new people whom unto Thee the Font of Baptism doth bring forth: that what is to be done by the ministry of our humble service, may be accomplished by Thy power: Through our Lord Jesus Christ, Thy Son, Who with Thee liveth and reigneth in the unity of the same Holy Ghost, God:"),
+        ("Then raitiny kit r*nrr to the tout of a Prrfaet, he jrroceedt, tVurM without cud: R. Amen. V. The Lord be with you: K. And with thy spirit. V. Lift up your hearts: /. We have lido! them up to the Lord. V. Let us give thnuk.i to the Lord our God: A It is mt-t and just", "Then raising his voice to the tone of a Preface, he proceeds, World without end: R. Amen. V. The Lord be with you: R. And with thy spirit. V. Lift up your hearts: R. We have lifted them up to the Lord. V. Let us give thanks to the Lord our God: R. It is meet and just."),
+        ("rmht iind tjalutary, that we ghonM:it all tim-H uiul in all places", "right and salutary, that we should at all times and in all places"),
+        ("Who by an invisible power dost rnarvelloualy give effect to the uork of Thy Sacraments: and Who, though we 1 unworthy to administer Mysteries so great, yet dost not desert the Kifts of Thy Grace, but even unto our prayers inclines! the ears of Thy goodness:", "Who by an invisible power dost marvellously give effect to the work of Thy Sacraments: and Who, though we are unworthy to administer Mysteries so great, yet dost not desert the Gifts of Thy Grace, but even unto our prayers inclinest the ears of Thy goodness:"),
+        ("in the very lxginning of the world, moved over the waters, that even then the nature of water might conceive the virtue of sanetification; O God, who by washing away in waUir the crimes of a sinful world, didst, even in thcoatpouruigof thedi-luge, mark out th- furm f regeneration, namely, how ouuaud The K'lim- element should become, by a mystery, but!) the eliding of vice and the beginniuj,' of virtue:", "in the very beginning of the world, moved over the waters, that even then the nature of water might conceive the virtue of sanctification; O God, who by washing away in water the crimes of a sinful world, didst, even in the outpouring of the deluge, mark out the form of regeneration, namely, how one and the same element should become, by a mystery, both the ending of vice and the beginning of virtue:"),
+        ("multiply in her Thy rogentratioua, Thou who by the streams of Thine abundam grace dost gladden Thy r-ity; and, throughout the world, opsiMHt the fonts of Baptism for the renovation of the (ieutiles: the.it. by the command of Thy Majesty, the may receive from the Holy Ghrst the grace of Tinik- ouly-oegotteti Son. Witk u Ain-/ f ilirvin the irafr n fV firm o/a erott: May He, by Hie secret ndmiiture of His Divine virtue, fertilise this water preji'iml for the regeneration of man kind; that, conceived in Kanctification, and born again a nsw rrention, there may come forth from the spotlees womb of this Diin* fonntain an oflFroring of heaven; and all whether ae x dittuigtiiah them In body, or pe in time, may be brought forth into the same infancy by grace, their spiritual motlier. Afar then, O Lord, l-t till uefeiUl spirits. HI Thy command, depart; nfr be the wile* and vn*y of the dcril-. U.t in o.i,. n*. itur hiT* P*\"*v it hover around us by eraft, or creep in among us by atealt or corrupt us by infection. He touchct the water with hit hand.", "multiply in her Thy regenerations, Thou who by the streams of Thine abundant grace dost gladden Thy city; and, throughout the world, openest the fonts of Baptism for the renovation of the Gentiles: that, by the command of Thy Majesty, she may receive from the Holy Ghost the grace of Thine only-begotten Son. With his hand he divides the water in the form of a cross: May He, by the secret admixture of His Divine virtue, fertilise this water prepared for the regeneration of mankind; that, conceived in sanctification, and born again a new creation, there may come forth from the spotless womb of this Divine fountain an offspring of heaven; and all, whether sex distinguish them in body, or age in time, may be brought forth into the same infancy by grace, their spiritual mother. Far then, O Lord, let all unclean spirits, at Thy command, depart; far be the wiles and wickedness of the devil: let no evil spirit here hover around us by craft, or creep in among us by stealth, or corrupt us by infection. He toucheth the water with his hand."),
+        ("the rig*, of the crott thrice over the Font: toying.", "the sign of the cross thrice over the Font, saying,"),
+        ("I bless thee, O W-iter,", "I bless thee, O Water,"),
+        ("He divide* the water with hit hand, and pours tome toieardt", "He divides the water with his hand, and pours some towards"),
+        ("to water the whole earth with thy four rivers Who", "to water the whole earth with thy four rivers: Who"),
+        ("miracle of His power, changed thee", "miracle of His power, changed thee"),
+        ("Who made thee to flow out of Hig side together with His blood:", "Who made thee to flow out of His side together with His blood;"),
+        ("tone of hit voice to that of a leston, he continuet", "tone of his voice to that of a lesson, he continues:"),
+        ("He breathet thrice upon the water in tneform of a crott: tayiny, Do Thou with Thy month", "He breathes thrice upon the water in the form of a cross, saying, Do Thou with Thy mouth"),
+        ("Herr the Priest thrice lett down the Paschal Candle into t*e water, jack time deeper: laying in the tone of a preface, and each time raising hit voice highrr,", "Here the Priest thrice lets down the Paschal Candle into the water, each time deeper, saying in the tone of a preface, and each time raising his voice higher,"),
+        ("he continue*,", "he continues,"),
+        ("Here the Paschal Candle it taken out of the water. Here may the stains of every sin be blotted out: here rant human nature, created to Thine image, and reformed for the honour of its Author, be cleansed from all the filth of its old nature: that all who receive this Sacrament of regeuentUoii, may be born again inU the new childhood of trn* tnilOCeDCe. The remainder it taiJ fV or.finary r-adin? frm. Through our Lord Jesus C iiribt Thy Son: who shall come to judge the living and the dead, and the world by fire. Thereupon the people are tprinJcled with the nevly-bletied teater: and tome of it u retarded for tprtniling in hoMfi and other placet. After which the Priest who it bUutng the Font, pour* tome of the Oil of Oateehument into the water, in the form of a erott: jayt'n? in an May thin font be sanctified and fertilized by this Oil of salvation, for such as shall be born again thereirom auto Then, rn the tame manner, ke pour* in Ckritm: tavina, May this pourinp in of the Chrism of our Lord Jesus. Christ, and of the Holy Ghost, the Comforter, be made in the Name of the Holy Trinity. H. Amen. Lattly, ke pour* of the said Oil and Carim together into the water, in the /on* of a erott: Mjri*7, May this mingling together of the Chrinui of Sanctificatiou, and of the Oil of Unction, and of the Water of Baptism, be likewise made in the Name of the Father, and of the Son, and of the Holy Ghost. R. Amen. Water, and with hit hand be a*y to receive Baptitm, he taplusf them in the *L*ual manner.", "Here the Paschal Candle is taken out of the water. Here may the stains of every sin be blotted out: here may human nature, created to Thine image, and reformed for the honour of its Author, be cleansed from all the filth of its old nature: that all who receive this Sacrament of regeneration, may be born again into the new childhood of true innocence. The remainder is said in the ordinary reading tone. Through our Lord Jesus Christ Thy Son: who shall come to judge the living and the dead, and the world by fire. Thereupon the people are sprinkled with the newly-blessed water, and some of it is reserved for sprinkling in houses and other places. After which the Priest who is blessing the Font pours some of the Oil of Catechumens into the water, in the form of a cross, saying, May this font be sanctified and fertilized by this Oil of salvation, for such as shall be born again therefrom unto life everlasting. R. Amen. Then, in the same manner, he pours in Chrism, saying, May this pouring in of the Chrism of our Lord Jesus Christ, and of the Holy Ghost, the Comforter, be made in the Name of the Holy Trinity. R. Amen. Lastly, he pours of the said Oil and Chrism together into the water, in the form of a cross, saying, May this mingling together of the Chrism of Sanctification, and of the Oil of Unction, and of the Water of Baptism, be likewise made in the Name of the Father, and of the Son, and of the Holy Ghost. R. Amen."),
+        ("et apparebo ante faciem Dei?, Foerunt mihi lacrymae meae panes die ac nocte, dam dicitur mihi per singnlos dies,", "et apparebo ante faciem Dei? Fuerunt mihi lacrymae meae panes die ac nocte, dum dicitur mihi per singulos dies,"),
+        ("forlh, tu&t wiuit ia V. Per omnia Macula saeculorum: K. Amen. V. Dominun voblacum: A. Et cum sj.iritu tuo. V. Sursum curda: &. Habeuiuaad Dominum. V. Grutlaa atfaiaus Domino Doonoatro: et. Dignum et Jnstum cirt. R. Amen. nwhblr voice, life ererUuting. II. Auieu. Then h minuet tkt Oil tttetf iritA tht ifrtadi it ov*r tU vkolefont. If there'", "Per omnia saecula saeculorum: R. Amen. V. Dominus vobiscum: R. Et cum spiritu tuo. V. Sursum corda: R. Habemus ad Dominum. V. Gratias agamus Domino Deo nostro: R. Dignum et justum est. R. Amen."),
+        ("A i the friett, Clfryy, and Attendant i move baek to tht Altar, the", "As the Priest, Clergy, and Attendants move back to the Altar, the"),
+        ("Lttany it tteng by (wo Cantor i, tht Choir repeating tnrti invocation.", "Litany is sung by two Cantors, the Choir repeating each invocation."),
+        ("The Litany teill be found at page »H ; but tht mvucaiiont marked", "The Litany will be found at page S. 74; but the invocations marked"),
+        ("with an atteritk are omitted.", "with an asterisk are omitted."),
+        ("In Chmrehtt irhrre there it M font, the Print, after amcluding the", "In Churches where there is a font, the Priest, after concluding the"),
+        ("Prayer wkie.k folltnet thelatt Pmpkeey, p«U off hit rhatubU, andwkiUt", "Prayer which followeth the last Prophecy, puts off his chasuble, and whilst"),
+        ("the Ltiatty it tuny, liet prottratt itUk hit Minittert on the Altar-", "the Litany is sung, lies prostrate with his Ministers on the Altar-"),
+        ("tttpt, tht rttt hneeltng.", "steps, the rest kneeling."),
+        ("When the wordt Peccatorw, Siuoera, are reathed, the Priett and hit", "When the words Peccatores, te rogamus, are reached, the Priest and his"),
+        ("Mtnittert rite, find proceed to the ijarritiy, where tf»<y put on tihite", "Ministers rise, and proceed to the sacristy, where they put on white"),
+        ("vtitmenttfor M>LU : the eundlet on the H\\gk Altar being mea**hiit", "vestments for Mass: the candles on the High Altar being meanwhile"),
+        ("lifhUd.", "lighted."),
+        ("Immediately afUr the Chriite euudi noc the Can tort *»emnlv in-", "Immediately after the Christe audi nos the Cantors solemnly"),
+        ("t**< the Kyrie eleUon, Chrbite «lei»on, Kyrle eJeiaon, rtpeatinf", "intone the Kyrie eleison, Christe eleison, Kyrie eleison, repeating"),
+        ("tach \\nvocatum tkrut, Metinwkde tht Priett entert «nt* hu a+titt-", "each invocation thrice. Meanwhile the Priest enters with his"),
+        ("•nlt, and at the foot of the Altar tryint Matt in the ue*al voy (fOfe", "attendants, and at the foot of the Altar begins Mass in the usual way"),
+        ("IV ia*i*ff the Ptaim Judic*. Then, going uf to tht AU IT. hi M»-", "(omitting the Psalm Judica). Then, going up to the Altar, he"),
+        ("wn** it; and after the Choir hot Jlnithed the Kyrle eldscn, to", "incenses it; and after the Choir has finished the Kyrie eleison, he"),
+        ("toiemnlfi inbnut the Gloria in excelaia ; vhen tlu bell* aft run?.", "solemnly intones the Gloria in excelsis; when the bells are rung."),
+    ),
+    "holy_saturday.epistle": (
+        (",T)BETHKEN, If ye be risen with Christ, seek the Col. 8. £) things", "Col. 3. BRETHREN, If ye be risen with Christ, seek the things"),
+        ("Aft** fa Epistle, the Celebrant tings thrice Alleluia, rowing his voice fack time; the Choir repeat* tach of the Alleluias in the same tone, and then tings the following versicle:", "After the Epistle, the Celebrant sings thrice Alleluia, raising his voice each time; the Choir repeats each of the Alleluias in the same tone, and then sings the following versicle:"),
+    ),
+    "holy_saturday.secret": (
+        ("the Easter clause in the Hanc igitur, page 21. The Agnus", "the Easter clause in the Hanc igitur, page 21."),
+    ),
+    "holy_saturday.communion": (
+        ("the ' Peace ' given; and there it HO the Communion, the following it sung in the Choir IN lieu of", "no Kiss of Peace given; and for the Communion, the following is sung in the Choir in lieu of it."),
+        ("Dei, p. 26, taid, nor it Po4t-'oTnnunion Vrrtt, After", "Agnus Dei, p. 26, is not said, nor a Post-Communion Verse. After"),
+    ),
+    "holy_saturday.vespers_anthem": (
+        ("audat eum omnes* populi.", "Laudate eum omnes populi."),
+    ),
+    "holy_saturday.vespers_anthem_02": (
+        ("teordt of the following Anthem, which it continued by the Choir.", "words of the following Anthem, which is continued by the Choir."),
+        ("which dawns in the nrnt day of the week,", "which dawns in the first day of the week,"),
+        ("TKt Priett then cAantt the three fint Vespere autem Sabbati: quae liiMcit in prima Uabbati, TOnit Maria Ma'Magdalene, et alleluia,de-re sepulchrum:", "The Priest then chants the three first words, Vespere autem Sabbati: quae lucescit in prima Sabbati, venit Maria Magdalene, et altera Maria videre sepulchrum: alleluia."),
+    ),
+    "holy_saturday.postcommunion": (
+        ("POUR down upon us O Lord, the Spirit of Thy love: I and of Thy goodness, make thorn to be of one mind, whom Thou hunt batiafied with the Paschal Sacraments. s. Through our Lord in the unity of the Holy Ghost lc. in. Aninn. P. Dominim vobiscum &c. f. The Lord be with you &c. Tke Dmron. Ito MiMa eat: D. Go, M.MW is cudcd: allo illeluia, %llLuia. R Deo gra- luia, i*ll.:ln.i. R. Th*uka U to ': alleluia, ulleluU. God: alleluia. nUoluu Matt u thin AniJui u utunt. t*ffe ML", "POUR down upon us, O Lord, the Spirit of Thy love: and of Thy goodness, make them to be of one mind, whom Thou hast satisfied with the Paschal Sacraments. Through our Lord in the unity of the same Holy Ghost &c. R. Amen. P. Dominus vobiscum &c. The Lord be with you &c. The Deacon. Ite, Missa est, alleluia, alleluia. R. Deo gratias, alleluia, alleluia. D. Go, the Mass is ended, alleluia, alleluia. R. Thanks be to God, alleluia, alleluia."),
+    ),
+}
+
+
+_PASS19_CURATED_REPAIRS: dict[str, tuple[tuple[str, str], ...]] = {
+    "advent_1.gospel": (
+        ("x that time, Jesus said", "AT that time, Jesus said"),
+    ),
+    "advent_1.introit": (
+        ("Unto Thee &c. to P*.", "Unto Thee &c. to Ps."),
+        ("Ad te levavi. A1 te levnvi &c. to Ps.", "Ad te levavi &c. to Ps."),
+    ),
+    "advent_4.communion": (
+        ('Ecco Virpo ctiucipiet,.-t puer filium, et vocabitur u"n. n ijus Em-', "Ecce Virgo concipiet, et pariet filium, et vocabitur nomen ejus Emmanuel."),
+    ),
+    "advent_4.intro": (
+        ("Should thin Sunday fall, on the 24th Dec.", "Should this Sunday fall, on the 24th Dec."),
+        ("the. Nativity,", "the Nativity,"),
+        ("no commemoration other than", "no commemoration other than"),
+        ("mi the 24th Dfc. fnnt i, on tie Vigil", "on the 24th Dec., that is, on the Vigil"),
+        ("other titan that of the Sunday", "other than that of the Sunday"),
+    ),
+    "advent_4.introit": (
+        ("Rorate caeli. DROP", "DROP"),
+    ),
+    "advent_4.postcommunion": (
+        ("increase. Ot'ltfA. U. '£U.", "increase. Others, p. 29."),
+    ),
+    "advent_4.secret": (
+        ("O Thouourably regard", "FAVOURABLY regard"),
+    ),
+    "advent_ember_wednesday.epistle": (
+        ("The Lord Hioke to Achaz, and the Son of blessed Virgin; read on the Advent in the name of Himn, 3'o. 1, p. 238", "The Lord spoke to Achaz, as in the Mass of the Blessed Virgin in Advent, in the Common of Saints, No. 1, p. 238."),
+    ),
+    "advent_ember_wednesday.lesson": (
+        ("The Prophet Isaias said, Jn ' the last days", "The Prophet Isaias said, In the last days"),
+        ("O eternal Rates,", "O eternal gates,"),
+    ),
+    "advent_ember_saturday.hymn": (
+        ("D O Lord, the God", "O Lord, the God"),
+        ("for ever, And", "for ever. And"),
+        ("glorious for ever, Let all", "glorious for ever. Let all"),
+        ("forever.", "for ever."),
+        ("in now, and ever", "is now, and ever"),
+        ("the Lord be with you if $aid without Let iu» kneel down.", "Here The Lord be with you is said without Let us kneel down."),
+        ("Here The Lord be with you if $aid without Let iu» kneel down.", "Here The Lord be with you is said without Let us kneel down."),
+    ),
+    "ash_friday.lesson": (
+        ("release all your debtors", "release all your debtors"),
+        ("a ur debtor", "all your debtors"),
+        ("an i", "and"),
+        ("for I am merciful i", "if thou wilt take away"),
+    ),
+    "ash_friday.gospel": (
+        ("Thou shall love thy neighbour", "Thou shalt love thy neighbour"),
+        ("But I any to you,", "But I say to you,"),
+        ("and on the had, and raineth upon the just and the must.", "and on the bad, and raineth upon the just and the unjust."),
+    ),
+    "ash_friday_crown_of_thorns.lesson": (
+        ("dove s", "doves"),
+    ),
+    "ash_saturday.lesson": (
+        ("lift thee tip above", "lift thee up above"),
+    ),
+    "ash_thursday.gospel": (
+        ("t, AT that time, When Jesus had entered", "AT that time, When Jesus had entered"),
+        ("beseeching Him; and saving, Lord,", "beseeching Him; and saying, Lord,"),
+        ("and\" he goeth;", "and he goeth;"),
+        ("outer dark ness:", "outer darkness:"),
+    ),
+    "ash_thursday.intro": (
+        ("for the Week-bails in 8ft pn** 5, 19, and '29 of the Missal at to the Prayrrt which t toitM follow UK Cnllett, S-'-ret, awi Pott- Communion of the Dau. I'rtfaqi, up to /-as*** Sviuiaj, Xo. 6, p. 1C; fntrn. Passion Sunday, ffo. tf, p. ie. Wit Skating of the Athts and the Afais will be /omul at ].'.\". of Ju Mi.*it.", "For the Week-days in Lent, see pp. 5, 13, and 29 of the Missal as to the Prayers which follow the Collect, Secret, and Post-Communion of the Day. Preface, up to Passion Sunday, No. 5, p. 16; from Passion Sunday, No. 6, p. 16. The Blessing of the Ashes and the Mass will be found at the beginning of Lent."),
+    ),
+    "ash_wednesday.blessing_ashes_anthem": (
+        (" P. Oremus. pray. Memento, homo, quia pulvis es, et in pulverem revertens.", " P. Oremus. Memento, homo, quia pulvis es, et in pulverem reverteris."),
+        (" When all have received the ashes, Dominus vobiscum: R. Et cum spiritu tuo.", " Dominus vobiscum. R. Et cum spiritu tuo."),
+    ),
+    "ash_wednesday.blessing_ashes_prayer": (
+        ("self -restraint Through Christ our Lord Amen.", "self-restraint. Through Christ our Lord. Amen."),
+        ("Tli' Stntio* M ftt St. Soljiita'*.", "The Station is at St. Sabina's."),
+    ),
+    "ash_wednesday.communion": (
+        ("in tempore suo. M", "in tempore suo."),
+    ),
+    "ash_wednesday.gospel": (
+        ("His disciples, Jfc When you fast", "His disciples, When you fast"),
+        ("your selves", "yourselves"),
+        ("heart.also.", "heart also."),
+    ),
+    "ash_wednesday.prayer": (
+        ("TPOX us, who bow down", "UPON us, who bow down"),
+    ),
+    "ash_wednesday.postcommunion": (
+        ("Otke,-, Jit*. 6 and 1, p. '&.", "Others, Nos. 6 and 1, p. 29."),
+    ),
+    "christmas_dawn.gradual": (
+        ("Allel. allel, The Txml hath reigned,", "Allel., allel., The Lord hath reigned,"),
+        ("oculis nosh-is.", "oculis nostris."),
+        ("virtute. Allel,ju.", "virtute. Alleluia."),
+    ),
+    "christmas_dawn.postcommunion": (
+        ("T AV the uirth-day newness", "MAY the birth-day newness"),
+    ),
+    "christmas_day.communion": (
+        ("Viderunt ouuu's fines terrae", "Viderunt omnes fines terrae"),
+    ),
+    "christmas_day.offertory": (
+        ("judgment ar; the", "judgment are the"),
+        ("O/trt. Tui sunt ca-li,", "Tui sunt coeli,"),
+        ("ira'paratio sedis tua!.", "praeparatio sedis tuae."),
+    ),
+    "christmas_day.secret": (
+        ("rpHP' tfiftH we offer, do Thou, O Lord, sanctify by the new birth of Thine only-begotten Son; and tis from the stains of our tius.", "THE gifts we offer, do Thou, O Lord, sanctify by the new birth of Thine only-begotten Son; and cleanse us from the stains of our sins."),
+    ),
+    "christmas_midnight.communion": (
+        ("In splendoribus -...;:! i ex utero uite luciferum", "In splendoribus sanctorum, ex utero ante luciferum"),
+        ("day- star", "day-star"),
+    ),
+    "christmas_midnight.gospel": (
+        ("from '.', i-i. 2 Caesar Augustus, that the whole-- world be", "from Caesar Augustus, that the whole world should be"),
+        ("who is ( 'Christ the Lord", "who is Christ the Lord"),
+        ("Son. and wrapped", "Son, and wrapped"),
+    ),
+    "christmas_midnight.introit": (
+        ("The 1 art my Son. this day", "Thou art my Son, this day"),
+        ("devise;! vain things?", "devised vain things?"),
+        ('"DOMINUS dixit ad ) me, Filius moiiH es tu,', "DOMINUS dixit ad me: Filius meus es tu,"),
+    ),
+    "christmas_midnight.offertory": (
+        ("faciem Domini. &c.uonium venit.", "faciem Domini, quoniam venit."),
+    ),
+    "christmas_vigil.gospel": (
+        ("is of the Holy -host.", "is of the Holy Ghost."),
+        ("for Ho shall save", "for He shall save"),
+        ("unless the i/ bf.S'unt/a//.", "unless it fall on a Sunday."),
+    ),
+    "christmas_vigil.introit": (
+        ("shall je know", "shall ye know"),
+        ("TJ 0 DIE scietis JLL quia", "HODIE scietis quia"),
+        ("gloriam ejus,s.", "gloriam ejus."),
+        ("habitant hi eo.", "habitant in eo."),
+    ),
+    "christmas_vigil.offertory": (
+        ("youyour gates,", "your gates,"),
+        ("King of Glory Shalt enter in.", "King of Glory shall enter in."),
+        ("Tollite portaK, priiiTollite portas,", "Tollite portas,"),
+    ),
+    "circumcision.offertory": (
+        ("r.5.", "p. 55."),
+        (": Tui sunt coeli. as on p.", "Tui sunt coeli, as on p. 55."),
+    ),
+    "circumcision.secret": (
+        ("Receive, O Lord (v.", "Receive, O Lord &c."),
+    ),
+    "corpus_christi.sequence_01": (
+        ("praise thy\nKing;:", "praise thy\nKing;"),
+    ),
+    "corpus_christi.sequence_04": (
+        ("paschal Off 'ring", "paschal Off'ring"),
+    ),
+    "easter_3.gospel": (
+        ("you shall not sue me:", "you shall not see me:"),
+    ),
+    "easter_5.secret": (
+        ("Preface No. 7, page 16. No. 7, page 16.", "Preface No. 7, page 16."),
+    ),
+    "easter_monday.gospel": (
+        ("and are ad?", "and are sad?"),
+        ("women had aid,", "women had said,"),
+    ),
+    "easter_thursday.epistle": (
+        ("was reading was thin.", "was reading was this."),
+    ),
+    "easter_tuesday.lesson": (
+        ("fulfilled them; soul finding no cause", "fulfilled them; and finding no cause"),
+        ("which was mad? to our fathers,", "which was made to our fathers,"),
+    ),
+    "easter_wednesday.gospel": (
+        ("fishes. AH soon then as they came", "fishes. As soon then as they came"),
+    ),
+    "epiphany.gospel": (
+        ("Bethlehem of yy Juda,", "Bethlehem of Juda,"),
+        ("be hold there came", "behold there came"),
+    ),
+    "epiphany_2.communion": (
+        ("fecit Jesus primnm coram", "fecit Jesus primum coram"),
+    ),
+    "epiphany_2.gradual": (
+        ("2nd Collect. AlULuia virtt at above.", "2nd Collect. Alleluia, Praise the Lord as above."),
+        ("filii* hominum.", "filii hominum."),
+    ),
+    "epiphany_3.collect": (
+        ("graciously A look upon", "graciously look upon"),
+        ("Others, J-. 5.", "Others, p. 5."),
+    ),
+    "epiphany_3.gospel": (
+        ('-"[\'""\' *at *\'me ncn c3118 was come down', "AT that time, When Jesus was come down"),
+        ("forth with", "forthwith"),
+    ),
+    "epiphany_4.intro": (
+        ("Intruit, Gradual,", "Introit, Gradual,"),
+    ),
+    "epiphany_4.gospel": (
+        ("Lord, save ut;", "Lord, save us;"),
+    ),
+    "epiphany_5.epistle": (
+        ("bond of per faction:", "bond of perfection:"),
+    ),
+    "epiphany_5.intro": (
+        ("lntroit, Gradual, Off'glory, and Comm.", "Introit, Gradual, Offertory, and Comm."),
+        ("lntroit, Gradual, Off'glory, and", "Introit, Gradual, Offertory, and Comm. as on Third Sunday, p. 79."),
+    ),
+    "epiphany_6.gospel": (
+        ("is like tn a grain of mustard -seed,", "is like to a grain of mustard-seed,"),
+    ),
+    "good_friday.adoration_of_the_cross": (
+        ("With hit face to", "With his face to"),
+        ("the world. all except", "the world. All except"),
+        ("at Lastly, the Priest", "at first. Lastly, the Priest"),
+        ("And having taken off his shoes,", "and having taken off his shoes,"),
+        ("O holy God. O holy God, O holy Immortal One, have mercy upon us. mercy upon us.", "O holy God, O holy Strong One, O holy Immortal One, have mercy upon us."),
+        ("for thy Saviour.s *. done for thee, and have not done it", "for thy Saviour. What more ought I to have done for thee, and have not done it?"),
+        ("namque sitim meam potasti:", "for in my thirst"),
+        ("the judgment-hall", "the judgment-hall"),
+        ("O my people de.", "O my people &c."),
+        ("O my people Poi'iUe maoa £3 Ttoo of the lit Ototr. *.RO u u I gave thee a royal sceptre: and thou hast given to my head and thou hast given to my head a crown of thorns (dedisti capiti meo spineam coronam)., Popule meus &c., O my people &c. te I lifted thee up with great et power: and thou Last hang me upon the gibbet of the cross. O my people fe.", "O my people &c. I gave thee a royal sceptre: and thou hast given to my head a crown of thorns. O my people &c. I lifted thee up with great power: and thou hast hung me upon the gibbet of the cross. O my people &c."),
+        ("God be merciful", "May God be merciful"),
+        ("Thy Cross 4'c. after every stanza, the two lines Dulce lignum &c. alternately. alternately after every stanza.", "Thy Cross &c. Then are sung the Verse Crux fidelis, and the Hymn Pange lingua, repeating after every stanza the two lines Crux fidelis and Dulce lignum alternately."),
+        ("percussisti arnudinecapatiaeoiB. dbi sceptrum regale: et, Ego exaltavi magna virtute: tu me suspendisti in patibulo crucis.", "percussisti arundine caput meum. Popule meus &c. Ego dedi tibi sceptrum regale: et tu dedisti capiti meo spineam coronam. Popule meus &c. Ego te exaltavi magna virtute: et tu me suspendisti in patibulo crucis."),
+        ("Illuminet suam super nos,", "Illuminet vultum suum super nos,"),
+        ("Popule mens &c.", "Popule meus &c."),
+        ("Crux fidelis &c. is repeated.", "Crux fidelis &c."),
+        ("Populi?", "Popule"),
+    ),
+    "good_friday.intro": (
+        ("Thy that jo in/ In the Altar, and a Reader reads aloud the Prophecies are read, which are taken fromle reads in a low wice. **\", THUS wuth the Lord, In their affliction they shall. rise early to me, Come, and let us return to the for He hath taken us, and Ho will heal us: lie will strike, and He will cure us.", "The Priest and his Ministers go to the Altar, and a Reader reads aloud the following Prophecy (but without title), which the Priest meanwhile reads in a low voice. THUS saith the Lord, In their affliction they shall rise early to me: Come, and let us return to the Lord, for He hath taken us, and He will heal us: He will strike, and He will cure us."),
+        ("after two days:;", "after two days;"),
+    ),
+    "good_friday.lesson": (
+        ("eat the head will i the feet", "eat the head with the feet"),
+        ("If there he anything left,", "If there be any thing left,"),
+    ),
+    "good_friday.passion": (
+        ("according to StJohn,", "according to St. John,"),
+        ("father in-law", "father-in-law"),
+        ("The in:in. therefore, that was portress,", "The maid therefore, that was portress,"),
+        ("Now the Servants and ministers stood at a the of coals. Because it was cold, and warned themselves; and with them was Peter also standing, and warning himself. The High Priest thin-fore", "Now the servants and ministers stood at a fire of coals, because it was cold, and warmed themselves; and with them was Peter also standing, and warming himself. The High Priest therefore"),
+        ("Askest, thou me?", "askest thou me?"),
+        ("Ami Annas", "And Annas"),
+        ("sen-nuts of the High Priest,", "servants of the High Priest,"),
+        ("accusation luring ye against", "accusation bring ye against"),
+        ("Jesus answered:, Sayest", "Jesus answered, Sayest"),
+        ("the sixth hoar: and he with to the Jews,", "the sixth hour: and he saith to the Jews,"),
+        ("the write", "the writing"),
+        ("put it on the troas: and the writing wag,", "put it on the cross: and the writing was,"),
+        ("nigh to he city;", "nigh to the city;"),
+        ("let us not cut it, hut coast lots for it, whose it shall he;", "let us not cut it, but cast lots for it, whose it shall be;"),
+        ("among then:,", "among them,"),
+        ("Woman. IM hold thy son.", "Woman, behold thy son."),
+        ("H.' said, It is accomplished. And lowing His head,", "He said, It is accomplished. And bowing His head,"),
+        ("great Sabbath that they might h- taken away. The soldiers, therefore;, Mm-; and tin broke the legs", "great Sabbath), besought Pilate that their legs might be broken, and that they might be taken away. The soldiers, therefore, came; and they broke the legs"),
+        ("that re also may believe.", "that ye also may believe."),
+        ("for bidding to give tribute", "forbidding to give tribute"),
+        ("about body of Jesus,", "bringing a mixture of myrrh and aloes, about a hundred pound weight. They took therefore the body of Jesus,"),
+        ("to-day", "today"),
+        ("The. Priest,", "The Priest,"),
+    ),
+    "holy_innocents.collect": (
+        ("No. 4, p. W,fo!loiced by Ifo. 1.", "No. 4, p. 56, followed by No. 1."),
+    ),
+    "holy_innocents.communion": (
+        ("heard in Hiuan,", "heard in Rama,"),
+        ("Vox in linnm auditn est,", "Vox in Rama audita est,"),
+        ("et voluit. noluit consolari,", "et noluit consolari,"),
+    ),
+    "holy_innocents.epistle": (
+        ("Apw. IN those days,", "Apoc. IN those days,"),
+    ),
+    "holy_innocents.introit": (
+        ("J'a. O Lord", "Ps. O Lord"),
+        ("Neither the Gloria in excelsis, vor allclnin, nor It Miann est are omittedlthe Sunday. Then &c.t, however, given the office of the.", "Neither the Gloria in excelsis, nor alleluia, nor Ite, Missa est are omitted, unless it fall on a Sunday. They are, however, said on the Octave of the feast."),
+    ),
+    "holy_innocents.offertory": (
+        ("Anima nostrum, as in the Graduand we are delivered.", "Anima nostra, as in the Gradual."),
+    ),
+    "holy_innocents.postcommunion": (
+        (": 2fo 4, p. Jl,foilaietd by Ku. 1.", "No. 4, p. 57, followed by No. 1."),
+    ),
+    "holy_innocents.secret": (
+        ("Ao. 4. p. 56, t'olloirfd hj/ No. 1.", "No. 4, p. 56, followed by No. 1."),
+    ),
+    "holy_monday.gospel": (
+        ("day of ray burial.", "day of my burial."),
+    ),
+    "holy_monday.lesson": (
+        ("N those days, Isaias said,", "IN those days, Isaias said,"),
+    ),
+    "holy_name_of_jesus.gospel": (
+        ("His Name was called Jeers:", "His Name was called Jesus:"),
+    ),
+    "holy_name_of_jesus.introit": (
+        ("TN the Name of JESUS L let every knee bow,", "IN the Name of Jesus let every knee bow,"),
+        ("omnes lingua", "omnis lingua"),
+    ),
+    "holy_name_of_jesus.offertory": (
+        ("Avith my whole heart,", "with my whole heart,"),
+        ("forever;", "for ever;"),
+        ("Lord. art sweet and tfontlo,", "Lord, art sweet and gentle,"),
+        ("Offertorium. Confitebor", "Confitebor"),
+    ),
+    "holy_saturday.alleluia": (
+        ("endurethfor ever.", "endureth for ever."),
+        ("Confitemini Domino, quomam bonus:", "Confitemini Domino, quoniam bonus:"),
+    ),
+    "holy_saturday.blessing_font_gradual": (
+        ("And Thy mercies Through ttc.", "And Thy mercies. Through &c."),
+        ("perfection of a perfect puri fication.", "grace of a perfect purification."),
+        ("grace of a perfect puri fication.", "grace of a perfect purification."),
+        ("a won drous miracle", "a wondrous miracle"),
+        ("Jesus C iiribt Thy Son:", "Jesus Christ Thy Son:"),
+        ("salvation- bringing bath,", "salvation-bringing bath,"),
+        ("here rant human nature,", "here may human nature,"),
+        ("Sacrament of regeuentUoii, may be born again inU the new childhood of trn* tnilOCeDCe. The remainder it taiJ fV or.finary r-adin? frm.", "Sacrament of regeneration, may be born again into the new childhood of true innocence. The remainder is said in the ordinary reading tone."),
+        ("people are tprinJcled with the nevly-bletied teater: and tome of it u retarded for tprtniling in hoMfi and other placet.", "people are sprinkled with the newly-blessed water: and some of it is reserved for sprinkling in houses and other places."),
+        ("Priest who it bUutng the Font, pour* tome of the Oil of Oateehument into the water, in the form of a erott: jayt'n? in an nwhblr voice, May thin font be sanctified and fertilized by this Oil of salvation, for such as shall be born again thereirom auto life ererUuting. II. Auieu.", "Priest who is blessing the Font, pours some of the Oil of Catechumens into the water, in the form of a cross: saying in an audible voice, May this font be sanctified and fertilized by this Oil of salvation, for such as shall be born again therefrom unto life everlasting. R. Amen."),
+        ("Then, rn the tame manner, ke pour* in Ckritm: tavina, May this pourinp in of the Chrism of our Lord Jesus.", "Then, in the same manner, he pours in Chrism: saying, May this pouring in of the Chrism of our Lord Jesus"),
+        ("Lattly, ke pour* of the said Oil and Carim together into the water, in the /on* of a erott: Mjri*7, May this mingling together of the Chrinui of Sanctificatiou,", "Lastly, he pours of the said Oil and Chrism together into the water, in the form of a cross: saying, May this mingling together of the Chrism of Sanctification,"),
+        ("with hit hand be a*y to receive Baptitm, he taplusf them in the *L*ual manner.", "If there be any to receive Baptism, he baptizes them in the usual manner."),
+        ("forlh, tu&t wiuit ia V.", "V."),
+        ("Per omnia Macula saeculorum: K. Amen. V. Dominun voblacum: A. Et cum sj.iritu tuo. V. Sursum curda: &. Habeuiuaad Dominum. V. Grutlaa atfaiaus Domino Doonoatro: et. Dignum et Jnstum cirt. Then h minuet tkt Oil tttetf iritA tht ifrtadi it ov*r tU vkolefont. If there", "Per omnia saecula saeculorum: R. Amen. V. Dominus vobiscum: R. Et cum spiritu tuo. V. Sursum corda: R. Habemus ad Dominum. V. Gratias agamus Domino Deo nostro: R. Dignum et justum est."),
+        ("A i the friett, Clfryy, and Attendant i move baek to tht Altar, the", "As the Priest, Clergy, and Attendants move back to the Altar, the"),
+        ("Lttany it tteng by (wo Cantor i, tht Choir repeating tnrti invocation.", "Litany is sung by two Cantors, the Choir repeating each invocation."),
+        ("The Litany teill be found at page »H ; but tht mvucaiiont marked", "The Litany will be found at page 171; but the invocations marked"),
+        ("with an atteritk are omitted.", "with an asterisk are omitted."),
+        ("In Chmrehtt irhrre there it M font, the Print, after amcluding the", "In Churches where there is a Font, the Priest, after concluding the"),
+        ("Prayer wkie.k folltnet thelatt Pmpkeey, p«U off hit rhatubU, andwkiUt", "Prayer which followeth the last Prophecy, puts off his chasuble, and whilst"),
+        ("the Ltiatty it tuny, liet prottratt itUk hit Minittert on the Altar-", "the Litany is sung, lies prostrate with his Ministers on the Altar-"),
+        ("tttpt, tht rttt hneeltng.", "steps, the rest kneeling."),
+        ("When the wordt Peccatorw, Siuoera, are reathed, the Priett and hit", "When the words Peccatores, Sinners, are reached, the Priest and his"),
+        ("Mtnittert rite, find proceed to the ijarritiy, where tf»<y put on tihite", "Ministers rise, and proceed to the Sacristy, where they put on white"),
+        ("vtitmenttfor M>LU : the eundlet on the H\\gk Altar being mea**hiit", "vestments for Mass: the candles on the High Altar being meanwhile"),
+        ("lifhUd.", "lighted."),
+        ("Immediately afUr the Chriite euudi noc the Can tort *»emnlv in-", "Immediately after the Christe exaudi nos, the Cantors solemnly in-"),
+        ("t**< the Kyrie eleUon, Chrbite «lei»on, Kyrle eJeiaon, rtpeatinf", "tone the Kyrie eleison, Christe eleison, Kyrie eleison, repeating"),
+        ("tach \\nvocatum tkrut, Metinwkde tht Priett entert «nt* hu a+titt-", "each invocation thrice. Meanwhile the Priest enters with his assist-"),
+        ("•nlt, and at the foot of the Altar tryint Matt in the ue*al voy (fOfe", "ants, and at the foot of the Altar begins Mass in the usual way (not"),
+        ("IV ia*i*ff the Ptaim Judic*. Then, going uf to tht AU IT. hi M»-", "saying the Psalm Judica). Then, going up to the Altar, he in-"),
+        ("wn** it; and after the Choir hot Jlnithed the Kyrle eldscn, to", "censes it; and after the Choir has finished the Kyrie eleison, he"),
+        ("toiemnlfi inbnut the Gloria in excelaia ; vhen tlu bell* aft run?.", "solemnly intones the Gloria in excelsis; when the bells are rung."),
+    ),
+    "holy_saturday.collect": (
+        ("Thy Br.:iiUM, together. T uith the whole bcnly o the clergy mid people", "Thy brethren, together with the whole body of the clergy and people"),
+    ),
+    "holy_saturday.collect_02": (
+        ("Adop tion", "Adoption"),
+        ("our Lord..... ir the unity of the Holy GhoHt &c,. Ao other Collect.", "our Lord... in the unity of the Holy Ghost &c. No other Collect."),
+        ("pre serve", "preserve"),
+    ),
+    "holy_saturday.communion": (
+        ("Agnus Dei, p. 26, is not said, nor a Post-Communion Verse. After", "Agnus Dei, p. 26."),
+    ),
+    "holy_saturday.gospel": (
+        ("ND in the end of the Sabbath, when it began to j dawn", "AND in the end of the Sabbath, when it began to dawn"),
+        ("Mary -Magdalen", "Mary Magdalen"),
+        ("his countenance woe as lightning,", "his countenance was as lightning,"),
+        ("said offer./ Larabo.", "said after the Lavabo."),
+    ),
+    "holy_saturday.intro": (
+        ("out.in.ie the Church,", "outside the Church,"),
+        ("Corner Ston,", "Corner Stone,"),
+        ("Holy Water an// Incense,", "Holy Water and Incense,"),
+        ("fire of Thy;", "fire of Thy brightness;"),
+        ("Almighty 1 God,", "Almighty God,"),
+        ("invisible Renewed of all things,", "invisible Renewer of all things,"),
+        ("pre sent.", "present."),
+        ("triple candle hat been fixed:", "triple candle hath been fixed:"),
+        ("th * Deacon", "the Deacon"),
+        ("is lighted", "is lighted"),
+        ("candle it lighted,", "candle is lighted,"),
+    ),
+    "holy_saturday.introit": (
+        ("illuniiiiTasliata nated by rays", "illuminated by rays"),
+        ("darkness of in.", "darkness of sin."),
+        ("thick-darkness of ain,", "thick-darkness of sin,"),
+        ("it b written.", "it is written,"),
+        ("arach and so great a Redeemer!", "such and so great a Redeemer!"),
+        ("known not -.-thing that Star", "knoweth not setting, that Star"),
+        ("R*pia splendore illustrata.", "aeterni Regis splendore illustrata."),
+        ("tantis a fulgoribus:", "tantis fulgoribus:"),
+    ),
+    "holy_saturday.prophecy_01": (
+        ("And it was o. And the earth", "And it was so. And the earth"),
+        ("created lie them And God", "created He them. And God"),
+        ("And O God said, Let there be lights", "And God said, Let there be lights"),
+    ),
+    "holy_saturday.prophecy_03": (
+        ("and ho himself carried", "and he himself carried"),
+        ("And ho answered,", "And he answered,"),
+        ("saith ho, fire", "saith he, fire"),
+    ),
+    "holy_saturday.prophecy_05": (
+        ("God. find for the holy", "God, and for the holy"),
+        ("while lie is near.", "while He is near."),
+        ("thoughts arc not your thoughts,", "thoughts are not your thoughts,"),
+    ),
+    "holy_saturday.prophecy_06": (
+        ("Where arc the princes", "Where are the princes"),
+        ("work in Over,", "work in silver,"),
+        ("chosen sold?", "chosen gold?"),
+    ),
+    "holy_saturday.prophecy_07": (
+        ("these bones, mid say", "these bones, and say"),
+        ("the hence came together,", "the bones came together,"),
+        ("And lie said to me,", "And He said to me,"),
+        ("said to roe, Son of man,", "said to me, Son of man,"),
+        ("say onto them:", "say unto them:"),
+        ("ye shall live, nod I shall make", "ye shall live, and I shall make"),
+    ),
+    "holy_saturday.prophecy_09": (
+        ("Exod. 12. In those days, The Lord said onto Hoses and Aaron in the land of Egypt &c., page 154. P. Let us pray. D. Let us kneel down. 8. Rise up. i ALMIGHTY and everlasting God, Who in the dispensation A. of all Thy works art indeed wonderful: grant that they whom Thou hast redeemed may understand that the creation of the world hi the beginning was not a work more excellent th;is is, in the end of time, the sacrifice, as our Passover, or Christ: Who with Thee &c.", "Exod. 12. In those days, The Lord said unto Moses and Aaron in the land of Egypt &c., page 154. P. Let us pray. D. Let us kneel down. R. Rise up. ALMIGHTY and everlasting God, Who in the dispensation of all Thy works art indeed wonderful: grant that they whom Thou hast redeemed may understand that the creation of the world in the beginning was not a work more excellent than is, in the end of time, the sacrifice of Christ our Passover: Who with Thee &c."),
+    ),
+    "holy_saturday.prophecy_10": (
+        ("Jonas s. In those days", "Jonas 3. In those days"),
+    ),
+    "holy_saturday.prophecy_11": (
+        ("bow reach more when I shall be dead?", "how much more when I shall be dead?"),
+    ),
+    "holy_saturday.prophecy_12": (
+        ("had set tip.", "had set up."),
+        ("that hall deliver TOO out of my hand?", "that shall deliver you out of my hand?"),
+        ("answered and aid to king", "answered and said to king"),
+        ("furnace of burning Are:", "furnace of burning fire:"),
+        ("heated seven timed more thau", "heated seven times more than"),
+        ("Ami immediately these men", "And immediately these men"),
+        ("furnace was boated exceedingly.", "furnace was heated exceedingly."),
+        ("flame of the are slew those men", "flame of the fire slew those men"),
+        ("furnace of homing tire.", "furnace of burning fire."),
+        ("in the midst of 'if flame,", "in the midst of the flame,"),
+        ("is not said ALMIGHTY", "is not said. ALMIGHTY"),
+        ("W\\at it now the Morning Service of Holy Saturday, tsot", "What is now the Morning Service of Holy Saturday, was"),
+        ("*n er*ninft service commencing after None, that it about half-paA", "an evening service commencing after None, that is about half-past"),
+        ("tkree on Saturday afternvm, and not terminating till the morning <A", "three on Saturday afternoon, and not terminating till the morning of"),
+        ("Batter Sunday. Thut Mast was not celebrated either on Good Friday", "Easter Sunday. Thus Mass was not celebrated either on Good Friday"),
+        ("or Holy Saturday ; and the Mans now celebrated on Holy Saturday is", "or Holy Saturday; and the Mass now celebrated on Holy Saturday is"),
+        ("by origin the First Matt of Easter Sunday, the Matt of the Hour »J", "by origin the First Mass of Easter Sunday, the Mass of the Hour of"),
+        ("the Returreetion. Dating from the Eleventh Century this Mass hat", "the Resurrection. Dating from the Eleventh Century this Mass has"),
+        ("been gradually anticipated, until now it hat been brought to tkt", "been gradually anticipated, until now it has been brought to the"),
+        ("The history of Vie Service thut explains the references to 'night,'", "The history of the Service thus explains the references to 'night,'"),
+        ("which will be found in the prayers and services of H>>ly Saturday.", "which will be found in the prayers and services of Holy Saturday."),
+        ("THE BLESSING or TUB NEW FIRK, and of TUB", "THE BLESSING OF THE NEW FIRE, and of the"),
+        ("as alto the PROPHECIES, or Lessons from lloly", "as also the PROPHECIES, or Lessons from Holy"),
+        ("Scripture, will be found in the Supplenxnt, page S, 8S.", "Scripture, will be found in the Supplement, page S. 88."),
+        ("4.fter thf rending of the Prophecies, the Priest, in Churches whert", "After the reading of the Prophecies, the Priest, in Churches where"),
+        ("thtre it a Font, puts on a violet cope, and, preceded by the Cross and", "there is a Font, puts on a violet cope, and, preceded by the Cross and"),
+        ("candles, and the Paschal Candle, and ac&nnpanied by the Cleryy and", "candles, and the Paschal Candle, and accompanied by the Clergy and"),
+        ("Attendants, goes to the Baptistery. Meanwhile it sung the Tract :", "Attendants, goes to the Baptistery. Meanwhile is sung the Tract:"),
+        ("Sicut cervus desiderat ad As the hart panteth after", "As the hart panteth after"),
+        ("fontes aqnarnm : ita desiderat the fountains of water : so", "the fountains of water: so"),
+    ),
+    "holy_saturday.vespers_anthem": (
+        ("lLaudate eum", "laudate eum"),
+        ("mercy la confirmed", "mercy is confirmed"),
+    ),
+    "holy_saturday.vespers_anthem_02": (
+        ("Allel., allel., alleluia. words of the following", "Allel., allel., alleluia. The Priest then chants the three first words of the following"),
+        ("Allel., allel., alleluia. The Priest then chants the three first words, Vespere autem", "Allel., allel., alleluia. Vespere autem"),
+    ),
+    "holy_tuesday.passion": (
+        ("filth r", "Father"),
+    ),
+    "holy_wednesday.collect": (
+        ("GOD, who. that Thou mightest expel from us the ) power", "GOD, who, that Thou mightest expel from us the power"),
+        ("Thy sen-ants", "Thy servants"),
+    ),
+    "holy_wednesday.communion": (
+        ("mingled hiy drink", "mingled my drink"),
+        ("like press: hut Thou,", "like grass: but Thou,"),
+        ("time in come", "time is come"),
+        ("mercy on IUT.", "mercy on Sion."),
+    ),
+    "holy_wednesday.gospel": (
+        ("i nd In-bold,", "And behold,"),
+        ("who /I was a counsellor,", "who was a counsellor,"),
+    ),
+    "holy_wednesday.lesson_02": (
+        ("garments, mid I have stained", "garments, and I have stained"),
+    ),
+    "holy_wednesday.passion": (
+        ("to the-in.", "to them."),
+        ("bought opportunity", "sought opportunity"),
+        ("with my disciples:'", "with my disciples?"),
+        ("AIM! He said", "And He said"),
+        ("as pitcher of water:", "a pitcher of water:"),
+        ("Son of Mar indeed", "Son of Man indeed"),
+        ("shall IM betrayed.", "shall be betrayed."),
+        ("table, And", "table. And"),
+        ("AH he that serveth.", "as he that serveth."),
+        ("writ ten", "written"),
+        ("band? me;", "hands against me;"),
+        ("a lire in the midst", "a fire in the midst"),
+        ("nun that held Him", "men that held Him"),
+        ("blind- folded Him,", "blindfolded Him,"),
+        ("Prophesy, ho is it", "Prophesy, who is it"),
+        ("then after the Son of Man", "hereafter the Son of Man"),
+        ("for bidding", "forbidding"),
+        ("saying:,", "saying,"),
+        ("worthy of death I will chastise him therefore, and release necessity", "worthy of death is done to Him. I will chastise him therefore, and release him. Now of necessity"),
+        ("which if toiled Calvary,", "which is called Calvary,"),
+        ("worked Him,", "mocked Him,"),
+        ("find the veil of the temple", "and the veil of the temple"),
+        ("Now the Centurion Seeing", "Now the Centurion seeing"),
+        ("r. -turned, striking", "returned, striking"),
+        ("women that hail followed", "women that had followed"),
+        ("litre the Priest says", "Here the Priest says"),
+    ),
+    "holy_wednesday.postcommunion": (
+        ("/1 RANT us. Almighty God. to realise", "GRANT us, Almighty God, to realise"),
+        ("2nd P. Com. page 29. Over the LOOK down, we beseech Thee, O Lord, upon this Thy family, for which our Lord Jesus Christ was willing to, he delivered into the hands of the wicked, and to undergo the torment of the Cross: He who with Thee liveth Cc. WEDNESDAY IN HOLY WEEK.", "2nd P. Com., page 29. Over the people. LOOK down, we beseech Thee, O Lord, upon this Thy family, for which our Lord Jesus Christ was willing to be delivered into the hands of the wicked, and to undergo the torment of the Cross: He who with Thee liveth &c."),
+    ),
+    "lent_1_ember_wednesday.lesson": (
+        ("Aaron and Mm- with you:", "Aaron and Hur with you:"),
+        ("Moses was pone up,", "Moses was gone up,"),
+    ),
+    "lent_1_friday_spear_and_nails.postcommunion": (
+        ("Last Gospel of Lent. Q-tand nails.", "Last Gospel of Lent."),
+    ),
+    "lent_1_monday.gospel": (
+        ("Foundation cf the world.", "foundation of the world."),
+        ("foundation cf the world.", "foundation of the world."),
+    ),
+    "lent_1_sunday.collect": (
+        ("Purifiest Thy f 'Church by tle yearly fast", "purifiest Thy Church by the yearly fast"),
+        ("purifiest Thy f 'Church by tle yearly fast", "purifiest Thy Church by the yearly fast"),
+        ("obtain Irom Thee", "obtain from Thee"),
+        ("Others, Ko. 6 and 7, p. 6.", "Others, Nos. 6 and 7, p. 6."),
+    ),
+    "lent_1_sunday.gradual": (
+        ("Scuto circmndabit to veritas ejus: 11011 timebis a -timore nocturno.", "Scuto circumdabit te veritas ejus: non timebis a timore nocturno."),
+    ),
+    "lent_1_thursday.gospel": (
+        ("cn ing out after Him,", "crying out after Him,"),
+        ("crying out after Him,", "crying out after Him,"),
+    ),
+    "lent_1_thursday.lesson": (
+        ("in the land of Israel, baying,", "in the land of Israel, saying,"),
+        ("a proverb hi Israel.", "a proverb in Israel."),
+    ),
+    "lent_1_tuesday.communion": (
+        ("God af my justice:", "God of my justice:"),
+        ("hear my prayer. P.", "hear my prayer."),
+    ),
+    "lent_1_tuesday.gospel": (
+        ("the Prophet,:rom Nazareth", "the Prophet, from Nazareth"),
+    ),
+    "lent_2_friday.gospel": (
+        ("did to them hi like manner.", "did to them in like manner."),
+        ("Did ye never rend in the Scriptures,", "Did ye never read in the Scriptures,"),
+    ),
+    "lent_2_friday_winding_sheet.gradual": (
+        ("and Tract, at on Friday qfts.r jmyeitimia, p. 5'J.", "and Tract, as on Friday after Septuagesima, p. 89."),
+    ),
+    "lent_2_saturday.communion": (
+        ("Son.thou oughtest to rejoice,", "Son, thou oughtest to rejoice,"),
+        ("recesses of our h- art.s, and powerful;, render us {partakers- r-. the r--of.", "recesses of our hearts, and powerfully render us partakers thereof."),
+    ),
+    "lent_2_saturday.gospel": (
+        ("was 'lead, and in come to life", "was dead, and is come to life"),
+        ("came to himself,", "came to himself,"),
+        ("sinned against heaven, and in fore thee.", "sinned against heaven, and before thee."),
+    ),
+    "lent_2_saturday.postcommunion": (
+        ("Owr the PRESERVE Thy family, we beseech Thse, O Lord, people. 1 thrrmeh Thy continued promises: that they who rely in the sure hope of Thy heavenly grace, may ul he.1. fi-nded by heavenly protection.", "Over the people. PRESERVE Thy family, we beseech Thee, O Lord, through Thy continued promises: that they who rely in the sure hope of Thy heavenly grace, may ever be defended by heavenly protection."),
+    ),
+    "lent_2_sunday.offertory": (
+        ("Meditator in mandatis tuis, qua? dilexi valde: et levabo manus meas ad. mandata tua, qua- Dilexi.", "Meditabor in mandatis tuis, quae dilexi valde: et levabo manus meas ad mandata tua, quae dilexi."),
+    ),
+    "lent_2_tuesday.lesson": (
+        ("The word of the Lord came to 3 Kings 17. ± Elias the Thesbite,", "3 Kings 17. The word of the Lord came to Elias the Thesbite,"),
+    ),
+    "lent_2_wednesday.lesson": (
+        ("are under tin heaven.", "are under the heaven."),
+        ("O Lord, O Kin-, O God", "O Lord, O King, O God"),
+    ),
+    "lent_3_friday.collect": (
+        ("T O Thou, we beseech Thee,", "O GOD, we beseech Thee,"),
+    ),
+    "lent_3_friday.introit": (
+        ("because I aiu needy", "because I am needy"),
+        ("and hew me,", "and hear me,"),
+    ),
+    "lent_3_friday.lesson": (
+        ("glory of the: Lord", "glory of the Lord"),
+        ("Moses, saying:, Take", "Moses, saying, Take"),
+        ("incredulous, O we bring you", "incredulous, can we bring you"),
+    ),
+    "lent_3_monday.lesson": (
+        ("tell my lord,", "tell my lord,"),
+        ("ten talents", "ten talents"),
+    ),
+    "lent_3_saturday.gospel": (
+        ("And agaJesus stooping down,", "And again Jesus stooping down,"),
+    ),
+    "lent_3_saturday.lesson": (
+        ("resorted to him,.Because he was", "resorted to him, because he was"),
+        ("the old men saw jer going in", "the old men saw her going in"),
+        ("and he with us.", "and be with us."),
+        ("having taken\"- this woman,", "having taken this woman,"),
+        ("doors be leaped out", "doors he leaped out"),
+        ("none of those, things, which these men have,", "none of those things which these men have"),
+    ),
+    "lent_3_saturday.secret": (
+        ("offered Giftst of this Sacrifice", "offered Gifts of this Sacrifice"),
+    ),
+    "lent_3_sunday.offertory": (
+        ("custo'lit ea.", "custodit ea."),
+    ),
+    "lent_3_sunday.secret": (
+        ("TVTAY this Victim, we beseech Thee, O Lord, cleanse away our sins, awl sanctify", "MAY this Victim, we beseech Thee, O Lord, cleanse away our sins, and sanctify"),
+    ),
+    "lent_3_thursday.gospel": (
+        ("synagogue, j went into Simon's", "synagogue, went into Simon's"),
+    ),
+    "lent_3_thursday.lesson": (
+        ("your ways, find your doings:", "your ways, and your doings:"),
+    ),
+    "lent_3_thursday.offertory": (
+        ("and aewust the wrath of mine enemies Thou wilt stretch forth Thim hand; and Thy right uajid shall save me.", "and against the wrath of mine enemies Thou wilt stretch forth Thy hand; and Thy right hand shall save me."),
+    ),
+    "lent_3_thursday.postcommunion": (
+        ('II" MAY the sure salvation of Thy Sacrament come to ill us, O Lord: which we auk through the merits of Thy blessed Martyrs Cosjaas and Damianus. MAY a heavenly propitiation strengthen Thy subject people, we beseech J he,. i J.,rd: and ovsr make them to obey Thy commandments.', "MAY the sure salvation of Thy Sacrament come to us, O Lord: which we ask through the merits of Thy blessed Martyrs Cosmas and Damianus. Over the people. MAY a heavenly propitiation strengthen Thy subject people, we beseech Thee, O Lord: and ever make them to obey Thy commandments."),
+    ),
+    "lent_3_thursday.secret": (
+        ("/N this anniversary of the precious death of these Thy Just, we offer, O Lord, that Sacrifice from which martyrdom drew its very iK-giuning.", "IN this anniversary of the precious death of these Thy Just, we offer, O Lord, that Sacrifice from which martyrdom drew its very beginning."),
+    ),
+    "lent_3_tuesday.postcommunion": (
+        ("Over the people.ou, O Lord, shield us with Thy protection, Pt°P- 17 and ever preserve us from all siu.", "Over the people. Do Thou, O Lord, shield us with Thy protection, and ever preserve us from all sin."),
+    ),
+    "lent_3_wednesday.gospel": (
+        ("His disciples, aid said to Him,", "His disciples, and said to Him,"),
+        ("they are Mind, and leaders of the blind.", "they are blind, and leaders of the blind."),
+    ),
+    "lent_4_friday.lesson": (
+        ("so as to sky her son?", "so as to slay her son?"),
+    ),
+    "lent_4_monday.gospel": (
+        ("upon the festival da;,", "upon the festival day,"),
+    ),
+    "lent_4_monday.offertory": (
+        (".Sing joyfully to God, all the earth: serve ye the Lord with gladness.; enter into Ilia presence", "Sing joyfully to God, all the earth: serve ye the Lord with gladness; enter into His presence"),
+    ),
+    "lent_4_saturday.introit": (
+        ("A YE that thirst,", "ALL YE that thirst,"),
+        ("drink with joy. Fs. Attend, O my people,", "drink with joy. Ps. Attend, O my people,"),
+    ),
+    "lent_4_saturday.postcommunion": (
+        ('If" MAY Thy holy Sacraments purify us, we beseech Thee, O Lord: and by their operation render us pleasing to Thee. GOD, who unto them that trust in Thee, choosest rather to be merciful than wrathful: grant that we may worthily mourn th- evil v- him- done, that we maj deserve to find the grace of Thy comfort.', "MAY Thy holy Sacraments purify us, we beseech Thee, O Lord: and by their operation render us pleasing to Thee. Over the people. GOD, who unto them that trust in Thee, choosest rather to be merciful than wrathful: grant that we may worthily mourn the evil we have done, that we may deserve to find the grace of Thy comfort."),
+    ),
+    "lent_4_sunday.communion": (
+        ("built as a, n rity, that in compact to gether; for thither did the tribes go up, tlct tribes of the Lord,", "built as a city, that is compact together; for thither did the tribes go up, the tribes of the Lord,"),
+    ),
+    "lent_4_sunday.epistle": (
+        ('"nUKTHJ: EN, it is written that Abraham 1.D had two sons;', "BRETHREN, it is written that Abraham had two sons;"),
+    ),
+    "lent_4_sunday.gradual": (
+        ("shall ie as mount Sion:", "shall be as mount Sion:"),
+        ("iiai. Lwtatrts sum in his, qua} dicta", "Laetatus sum in his, quae dicta"),
+    ),
+    "lent_4_sunday.introit": (
+        ("Domini ibimus.mus.", "Domini ibimus."),
+    ),
+    "lent_4_sunday.secret": (
+        ("T O Thou, O Lord, we beseech Thee, look down and be appeased by thene present Sacri fires; that they may Uth conduce to our devotion and salvation. other* t is.", "DO Thou, O Lord, we beseech Thee, look down and be appeased by these present Sacrifices; that they may both conduce to our devotion and salvation. Others, p. 13."),
+    ),
+    "lent_4_thursday.intro": (
+        ("The Station it it Stt. Sylvester a,ul Martin't.", "The Station is at Sts. Sylvester and Martin's."),
+    ),
+    "lent_4_thursday.introit": (
+        ("T ET the heart rejoice", "LET the heart rejoice"),
+    ),
+    "lent_4_thursday.lesson": (
+        ("said Lo Giezi,", "said to Giezi,"),
+        ("salute tin. answer him not:", "salute thee, answer him not:"),
+        ("he went tip, and lay", "he went up, and lay"),
+    ),
+    "lent_4_tuesday.gospel": (
+        ("hut he that seeketh", "but he that seeketh"),
+        ("hut of the fathers;)", "but of the fathers;)"),
+    ),
+    "lent_4_wednesday.communion": (
+        ("believed in God,", "believed in God."),
+    ),
+    "lent_4_wednesday.gospel": (
+        ("washed, and I se Some therefore", "washed, and I see. Some therefore"),
+        ("that whereas I was band, now I see.", "that whereas I was blind, now I see."),
+    ),
+    "lent_4_wednesday.postcommunion": (
+        ('"(I ill Lord our God, both fill us with spiritual aliments, and defend us by bodily help.', "MAY the Sacraments which we have received, O Lord our God, both fill us with spiritual aliments, and defend us by bodily help."),
+        ("ill Lord our God, both fill us with spiritual aliments,", "MAY the Sacraments which we have received, O Lord our God, both fill us with spiritual aliments,"),
+        ("and defend us by bodily health govern the people. Tuy mercy, O Lord, be open to the prayers of them that beseech Thee: and that Thou mayest grant Thy petitioners that which they de fire, make them to ask the things that are pleasing to Thee.", "and defend us by bodily help. Over the people. MAY the ears of Thy mercy, O Lord, be open to the prayers of them that beseech Thee: and that Thou mayest grant Thy petitioners that which they desire, make them to ask the things that are pleasing to Thee."),
+    ),
+    "lent_4_wednesday.prayer_over_people": (
+        ("Tuy mercy, O Lord, be open to the prayers of them that beseech Thee: and that Thou mayest grant Thy petitioners that which they de fire,", "MAY the ears of Thy mercy, O Lord, be open to the prayers of them that beseech Thee: and that Thou mayest grant Thy petitioners that which they desire,"),
+        ("MA^ *^e eal'8 °* Tuy mercy, O Lord,", "MAY the ears of Thy mercy, O Lord,"),
+        ("ptopit. JJ1 tije prayers", "to the prayers"),
+    ),
+    "maundy_thursday.procession_hymn_05": (
+        ("cernui:,\nEt antiquum", "cernui,\nEt antiquum"),
+        ("cernui:,\nEt antiquum documentum\nNovo cedat ritui:\n- -MI.] '; m.:iuii.", "cernui,\nEt antiquum documentum\nNovo cedat ritui:\nPraestet fides supplementum\nSensuum defectui."),
+    ),
+    "maundy_thursday.procession_hymn_06": (
+        ("and the- Son,", "and the Son,"),
+        ("praise adoring-\n", "praise adoring\n"),
+        ("On arritat at the plate prr^arf>l, tin- Chalice containing the Illi.<*ni", "On arriving at the place prepared, the Chalice containing the Blessed"),
+        ("Safr,ii,u-nt u incnutil, and plafd ui a fax or talttrnade. Tht Pro-", "Sacrament is incensed, and placed in a box or tabernacle. The Pro-"),
+        ("<et*i'ni thm rtfurnt, and Fttj>fr* art. tail in th* Choir, (tee page 3. ~4", "cession then returns, and Vespers are said in the Choir, (see page S. 74"),
+        ("tf the Suppttmtrit) ; after tehifh the Altar» are glripvjd. f'tr /At", "of the Supplement); after which the Altars are stripped. For the"),
+        ("Aft?r the Pater noster and Ave Maria have been taid te^etly, th«", "After the Pater noster and Ave Maria have been said secretly, the"),
+    ),
+    "maundy_thursday.secret": (
+        ('"JLTAY our Lord JC-H.JS Christ Thy Son,', "MAY our Lord Jesus Christ Thy Son,"),
+        ("day or. which our Lord", "day on which our Lord"),
+        ("memory c? the glorious", "memory of the glorious"),
+        ("On this clay two Hosts arc consecrated,", "On this day two Hosts are consecrated,"),
+        ("Mess of Good Friday", "Mass of Good Friday"),
+        ("takes plate.", "takes place."),
+    ),
+    "maundy_thursday.stripping_altars_anthem": (
+        ("Dens, Deus mens.", "Deus, Deus meus."),
+        ("stripping of thf Altar?, the Clergy", "stripping of the Altars, the Clergy"),
+        ("7/> Prelate or", "The Prelate or"),
+        ("and a Suhdeacon in white ve&t'", "and a Subdeacon in white vest-"),
+        ("and a Suhdeacon in white vest'", "and a Subdeacon in white vest-"),
+        ("mvnt.1. The Gospel for Mass, St^John 13, page 150, is then sung b • the", "ments. The Gospel for Mass, St. John 13, page 150, is then sung by the"),
+        ("Gospel, the Pi-date lays", "Gospel, the Prelate lays"),
+        ("oare-h' ad/'d, he washes,", "bare-headed, he washes,"),
+    ),
+    "maundy_thursday.vespers_anthem_07": (
+        ("before mj, mouth,", "before my mouth,"),
+        ("not com municate with", "not communicate with"),
+        ("correct in in mercy,", "correct me in mercy,"),
+        ("wicked shall full in", "wicked shall fall in"),
+    ),
+    "maundy_thursday.vespers_anthem_09": (
+        ("tribulatioiiem meam", "tribulationem meam"),
+        ("do nec retribuas", "donec retribuas"),
+    ),
+    "maundy_thursday.vespers_anthem_11": (
+        ("done groat things", "done great things"),
+        ("AH He spoke", "as He spoke"),
+        ("hath exulted the humble.", "hath exalted the humble."),
+        ("The Anth. Confitebimur is then Christus factus est pro nobis obediens usque ad mortem, to which on Good Friday is added: Mortem autem Crucis.", "The Anth. Confitebimur is then repeated; after which is said, Christus factus est pro nobis obediens usque ad mortem, to which on Good Friday is added: Mortem autem Crucis."),
+        ('After Vexp"rs the Priest, with hi* attendants, strips first the High"', "After Vespers the Priest, with his attendants, strips first the High"),
+    ),
+    "palm_sunday.blessing_palms_anthem": (
+        ("is lie the, cometh", "is He that cometh"),
+        ("O Kin\" of Israel:", "O King of Israel:"),
+        ("riches of Thine unspeakableftkahlf m.-; and ha, is the Di-ath of Thy Sin, children tliiiis in which we believe, profit us through Hi Kc-Resurrection there to arrive", "riches of Thine unspeakable mercy; and grant that both we may be cleansed from all sins, and obtain through His Resurrection the rewards of eternal life, whither we tend."),
+        ("riches of Thine unspeakableftkahlf m.-; and having, is the Di-ath of Thy Sin, children tliiiis in which we believe, profit us through Hi Kc-Resurrection there to arrive", "riches of Thine unspeakable mercy; and grant that both we may be cleansed from all sins, and obtain through His Resurrection the rewards of eternal life, whither we tend."),
+        ("Dominus Tovobiscum.", "Dominus vobiscum."),
+        ("cum spirituintu tuo.", "cum spiritu tuo."),
+    ),
+    "palm_sunday.blessing_palms_communion": (
+        ("spread then- garments", "spread their garments"),
+        ("R. Antf with thy spirit.", "R. And with thy spirit."),
+    ),
+    "palm_sunday.blessing_palms_gospel": (
+        ("forth with", "forthwith"),
+        ("'Blessed is He", "Blessed is He"),
+        ("AT THE BLESSING OF THE PALMSS.", "AT THE BLESSING OF THE PALMS."),
+    ),
+    "palm_sunday.blessing_palms_lesson": (
+        ("into KUin, where", "into Elim, where"),
+        ("and Author what is sufficient", "and gather what is sufficient"),
+    ),
+    "palm_sunday.blessing_palms_offertory": (
+        ("things that arc dispersed, Q( preservest what is gathered:", "things that are dispersed, and preservest what is gathered:"),
+        ("went, out to meet Jesus:", "went out to meet Jesus:"),
+    ),
+    "palm_sunday.blessing_palms_postcommunion": (
+        ("Let us i ALMIGHTY and everlasting God, who wert pleased pray. /!.", "Let us pray. ALMIGHTY and everlasting God, who wert pleased"),
+        ("Procodainus in pace :", "Procedamus in pace:"),
+        ("It In nomine Christi.", "R. In nomine Christi."),
+        ("And gome, or all, of the following Anthems are sung while the Pro-", "And some, or all, of the following Anthems are sung while the Pro-"),
+    ),
+    "palm_sunday.blessing_palms_secret": (
+        ("sprinkle me with hvH.-op, u Lord,", "sprinkle me with hyssop, O Lord,"),
+    ),
+    "palm_sunday.communion": (
+        ("I'attr, si non potest", "Pater, si non potest"),
+    ),
+    "palm_sunday.gospel": (
+        ("Jesus paid t His disciples: You know },i-' T. that after two days", "Jesus said to His disciples: You know that after two days"),
+        ("And said to the m.", "And said to them,"),
+        ("to -i certain man,", "to a certain man,"),
+        ("giving thanks: and gave to them, laying,", "giving thanks: and gave to them, saying,"),
+        ("Blood of the flew Testament,", "Blood of the New Testament,"),
+        ("saying, What, Could you", "saying, What? Could you"),
+        ("enter in it into temptation.", "enter not into temptation."),
+        ("pray, the third time, MI!!!' the same words.", "prayed the third time, saying the same words."),
+        ("the IN. ur is at hand,", "the hour is at hand,"),
+        ("for envy they luid delivered Him.", "for envy they had delivered Him."),
+        ("destroy.I-us.", "destroy Jesus."),
+        ("me you to it.", "see you to it."),
+        ("platting crown of thorns,", "platting a crown of thorns,"),
+        ("a reed in Hin right hand.", "a reed in His right hand."),
+        ("until the thin! day,", "until the third day,"),
+        ("Healing the stone", "sealing the stone"),
+    ),
+    "palm_sunday.offertory": (
+        ("gave me all for my fowl, and in my thirst ave me vinegar", "gave me gall for my food, and in my thirst gave me vinegar"),
+        ("potavenmt me Aceto.", "potaverunt me aceto."),
+    ),
+    "palm_sunday.procession_anthem_02": (
+        ("How great i.- He,", "How great is He,"),
+        ("written-n.", "written."),
+        ("ill their hands", "in their hands"),
+        ("Return of the Provision,", "return of the Procession,"),
+        ("return of the Provision,", "return of the Procession,"),
+    ),
+    "palm_sunday.procession_hymn_06": (
+        ("Gloria, lau» Ac. All glory Jcc.", "Gloria, laus &c. All glory &c."),
+        ("Then the SuMeaton tnth the font of the Crou knocks at the door,", "Then the Subdeacon with the foot of the Cross knocks at the door,"),
+        ("vhtc\\ being irjn-iH'l, tkt Proctuion mters Hit church rimjinQ,", "which being opened, the Procession enters the church singing,"),
+        ("Inprediente Poniiiio in As the Lord entered the", "As the Lord entered the"),
+        ("sanctum civitatem, Hebra?- holy city, the Hebrew child-", "holy city, the Hebrew child-"),
+        ("oruiu pneri reBurrecuonem ren, declaring tho restirrec-", "ren, declaring the resurrec-"),
+        ("vitw prauuntiantes, * Curn tiou of life, * With branches", "tion of life, with branches"),
+        ("ramis imlinaruin, Hosanna, of palm shouted : Hosanna", "of palm shouted: Hosanna"),
+        ("clamalnint, in excelsis. \u2014 Ciuu iii the highest. \u2014 When the", "in the highest. When the"),
+        ("un«lis<»-t populiih, qucxi Je- people heard that Jesus", "people heard that Jesus"),
+        ("TOS veniret Jerosolyrnam, coming to Jerusalem, they", "was coming to Jerusalem, they"),
+        ("exierunt obviaui eL Cum ra- went fortli to meet Him;", "went forth to meet Him;"),
+        ("fortli to meet", "went forth to meet"),
+        ("BUS ttc. and * With brauchcH $c.", "with branches &c."),
+        ("All hold the Pa'.mt in th'ir hnmh whilst the Pasition and Gorpel", "All hold the Palms in their hands whilst the Passion and Gospel"),
+        ("are bring twny : but not during the rat of tin: Mau.", "are being sung: but not during the rest of the Mass."),
+    ),
+    "palm_sunday.tract": (
+        ("Thou wilt not Irar; by night, and it shall lot be reputed as folly in nic. But Thou dwellest", "Thou wilt not hear; by night, and it shall not be reputed as folly in me. But Thou dwellest"),
+        ("confound ed. but I am", "confounded. But I am"),
+    ),
+    "passion_friday.lesson": (
+        ("And I ain not troubled,", "And I am not troubled,"),
+    ),
+    "passion_friday.postcommunion": (
+        ("Ovr th- GRANT, we beseech Thee, Almighty God, that we, proplf. j wuo 8 e grace of Thy protection,", "Over the people. GRANT, we beseech Thee, Almighty God, that we, protected by the grace of Thy protection,"),
+    ),
+    "passion_saturday.collect": (
+        ("If we beseech Thee, O Lord, in the sentiments d n pious devotion,", "we beseech Thee, O Lord, in the sentiments of a pious devotion,"),
+    ),
+    "passion_saturday.gospel": (
+        ("how gayest thou,", "how sayest thou,"),
+    ),
+    "passion_saturday.intro": (
+        ("The Stn.tion, if at St. John'* before the Latin Gate. Introit, Have mercy {., us on Friday, p. 59.", "The Station is at St. John's before the Latin Gate. Introit, Have mercy, as on Friday, p. 159."),
+    ),
+    "passion_saturday.lesson": (
+        ("to take rue,", "to take me,"),
+        ("and lot not their sin be blotted out from Thy sight: lot them IN- overthrown before Thee;", "and let not their sin be blotted out from Thy sight: let them be overthrown before Thee;"),
+    ),
+    "passion_sunday.epistle": (
+        ("Mediator of the Now Testament;", "Mediator of the New Testament;"),
+    ),
+    "passion_sunday.introit": (
+        ("Judica t&c. to the Ps.", "Judica &c. to the Ps."),
+        ("JUDICA. me, Deus V et discerne", "JUDICA me, Deus, et discerne"),
+    ),
+    "passion_thursday.epistle": (
+        ("A/.ariah prayed unto the Lord, sayill O Lord our id. deliwr us not up for ever, we beseech Thee, for Thy Name's Bake, and abolish not Thy cti.-nant. And take not away Thy merry from us for the; sake", "Azariah prayed unto the Lord, saying, O Lord our God, deliver us not up for ever, we beseech Thee, for Thy Name's sake, and abolish not Thy covenant. And take not away Thy mercy from us for the sake"),
+    ),
+    "passion_thursday.introit": (
+        ("4 LL Unit Thou hast done unto us, O Lord, Thou J. hast done in true judgment:", "ALL that Thou hast done unto us, O Lord, Thou hast done in true judgment:"),
+        ("and ded with us", "and deal with us"),
+        ("J'x. Blessed are", "Ps. Blessed are"),
+    ),
+    "passion_tuesday.collect": (
+        ("O Lord, we 111 beseech Thee;", "O Lord, we beseech Thee;"),
+        ("lead iw to the everlasting goodness.", "lead us to the everlasting joys."),
+    ),
+    "passion_wednesday.collect": (
+        ("TT AVTNG sanctified this our fast,", "HAVING sanctified this our fast,"),
+        ("sentiments of de votion.", "sentiments of devotion."),
+    ),
+    "passion_wednesday.introit": (
+        ("Thou art JLc.", "Thou art &c."),
+    ),
+    "passion_wednesday.lesson": (
+        ("children of Ttfilil.", "children of Israel,"),
+        ("deceive him neighbour.", "deceive his neighbour."),
+    ),
+    "pentecost_1.epistle": (
+        ("God bath to us.", "God hath to us."),
+    ),
+    "pentecost_4.epistle": (
+        ("]pu. ftm. BRETHREN, I reckon that the sufferings. 8, 18-23, of this time", "Ep., Rom. 8, 18-23. BRETHREN, I reckon that the sufferings of this time"),
+    ),
+    "pentecost_4.intro": (
+        ("FOURTH SUNDAY AFTER PENTECOST. Mtm*. TOMINUS illu- THE Lord is my light and my", "FOURTH SUNDAY AFTER PENTECOST."),
+    ),
+    "pentecost_4.introit": (
+        ("1 salvation; whom shall I fear?", "THE Lord is my light and my salvation; whom shall I fear?"),
+        ("minatio mea et salus mea;", "DOMINUS illuminatio mea et salus mea;"),
+    ),
+    "pentecost_6.epistle": (
+        ("He died to ain,", "He died to sin,"),
+    ),
+    "pentecost_15.gospel": (
+        ("And they;hat carried it,", "And they that carried it,"),
+    ),
+    "pentecost_16.collect": (
+        ("Through &c. 0(Vr CelltHt, pe 6.", "Through &c. Other Collects, p. 5."),
+    ),
+    "pentecost_16.introit": (
+        ("inops et pauper gum ego.", "inops et pauper sum ego."),
+    ),
+    "pentecost_ember_friday.gospel": (
+        ("easier to Bay, Thy sins", "easier to say, Thy sins"),
+    ),
+    "pentecost_ember_saturday.lesson_02": (
+        ("Five of yours hall pursue", "Five of yours shall pursue"),
+    ),
+    "pentecost_ember_saturday.lesson_04": (
+        ("gave as this hind flowing", "gave us this land flowing"),
+    ),
+    "pentecost_thursday.lesson": (
+        ("Whit-Sunday.n Whitsun-day.", "Whit-Sunday."),
+    ),
+    "quinquagesima.communion": (
+        ("sunt fraudati et desiderio suo. by it against all adversities.", "non sunt fraudati a desiderio suo."),
+        ("Lord! gave them", "Lord gave them"),
+    ),
+    "quinquagesima.secret": (
+        ("celebration of this Sacrificium.", "celebration of this Sacrifice."),
+    ),
+    "sacred_heart_of_jesus.epistle": (
+        ("ye shall nay in that day,", "ye shall say in that day,"),
+    ),
+    "september_ember_saturday.gospel": (
+        ("Cut it down therefore;", "Cut it down therefore;"),
+    ),
+    "september_ember_saturday.lesson_03": (
+        ("word of the Lord come to me,", "word of the Lord came to me,"),
+        ("your fathers Lad provoked me", "your fathers had provoked me"),
+        ("And the won! of the Lord", "And the word of the Lord"),
+    ),
+    "septuagesima.offertory": (
+        ("Bonum est counted Domino:", "Bonum est confiteri Domino:"),
+    ),
+    "septuagesima_friday_prayer.epistle": (
+        ("Order of Melchisedech. '//./. My soul is filled with evils: and my life batii 1 ru, u niph unto hill I am counted among them that go down to the pit: I am become like to a man without he!i.", "order of Melchisedech. Grad. My soul is filled with evils: and my life hath drawn nigh unto hell. I am counted among them that go down to the pit: I am become like to a man without help."),
+    ),
+    "septuagesima_friday_prayer.intro": (
+        ("Tuesday* or Fridays from. Septuagesima to Passion Sunday, of certain feasts comiiut.wrating Our Aorrt'i Passion, fiat note stated in England, Scotland, and Ireland, and locally elsewhere. Only inhere specially autho.-tzid.", "Tuesdays or Fridays from Septuagesima to Passion Sunday, of certain feasts commemorating Our Lord's Passion, is not kept in England, Scotland, and Ireland, and locally elsewhere. Only where specially authorized."),
+    ),
+    "septuagesima_friday_prayer.introit": (
+        ('"If Y heart is troubled within me, and the fear of death is fallen upon me. Fenr and tr iii are come upon me.', "MY heart is troubled within me, and the fear of death is fallen upon me. Fear and trembling are come upon me."),
+        ("waters are come hi even", "waters are come in even"),
+        ("CUM. LORD JESU", ""),
+    ),
+    "st_john_evangelist.collect": (
+        (": p. 66, So. 3, for St. John, followed by No. 1 at Com. in* oration oof the Nativity.", "p. 66, No. 3, for St. John, followed by No. 1 in commemoration of the Nativity."),
+    ),
+    "st_john_evangelist.secret": (
+        ("No. 3, p. 5fi, followed by No. 1.", "No. 3, p. 56, followed by No. 1."),
+    ),
+    "st_silvester.collect": (
+        ("Commem nation of the Octave of' the Nativity, ffo. 1, p. 50.", "Commemoration of the Octave of the Nativity, No. 1, p. 50."),
+    ),
+    "st_silvester.gradual": (
+        ("T'ehold, a great Priest,", "Behold, a great Priest,"),
+        ("Inveni David david so vum meum,", "Inveni David servum meum,"),
+    ),
+    "st_stephen.secret": (
+        ("2 and 1, p. 57,", "Nos. 2 and 1, p. 57,"),
+    ),
+    "st_thomas_of_canterbury.gradual": (
+        ("in bin days pleased God.", "in his days pleased God."),
+        ("Allel allel., I am the Good Slu-plu-rrt; and I know my sheep, mid mine know me.", "Allel., allel., I am the Good Shepherd; and I know my sheep, and mine know me."),
+        ("similis's illi,", "similis illi,"),
+    ),
+    "st_thomas_of_canterbury.secret": (
+        (": A'I/J. 5 and 1.", "Nos. 5 and 1."),
+    ),
+    "sunday_within_christmas_octave.collect": (
+        ("Collect in Circumcisionnoration of the Nativity,", "Collect in commemoration of the Nativity,"),
+    ),
+    "sunday_within_christmas_octave.epistle": (
+        ("Ual. BRETHREN,", "Gal. BRETHREN,"),
+    ),
+    "sunday_within_christmas_octave.gradual": (
+        ("Speciosusforniapraj Speciosus forma", "Speciosus forma"),
+    ),
+    "sunday_within_epiphany_octave.epistle": (
+        ("Jesus our Lord. y-wlnul. Beuedictus Donii- Blessed be the Lord, the", "Jesus our Lord. Gradual. Blessed be the Lord, the"),
+    ),
+    "sunday_within_epiphany_octave.gradual": (
+        ("nas Deus Israel,", "Benedictus Dominus Deus Israel,"),
+        ('et colles justitiam.', 'et colles justitiam.'),
+    ),
+    "sunday_within_epiphany_octave.intro": (
+        ("THE SUNDAY WITHIN THE OCTAVE. the Epiphany fall on a. Sunday, th /oUotring Mass it au/ on the Saturday within the Octave.", "THE SUNDAY WITHIN THE OCTAVE. Should the Epiphany fall on a Sunday, the following Mass is said on the Saturday within the Octave."),
+    ),
+    "sunday_within_epiphany_octave.introit": (
+        ("Servite Domino in laetitia. Collecta. T ET Thy Divine", "Servite Domino in laetitia."),
+    ),
+    "trinity_sunday.collect": (
+        ("trust in The, mercifully accept our pand because without Thee our mortal frailty is anything,", "trust in Thee, mercifully accept our prayers: and because without Thee our mortal weakness is incapable of anything,"),
+    ),
+    "whitsun_eve.prophecy_06": (
+        ("page (Suppl.).", "page S. 97 (Suppl.)."),
+    ),
+}
+
+_PASS20_CURATED_REPAIRS: dict[str, tuple[tuple[str, str], ...]] = {
+    "advent_1.introit": (
+        ("P Show me, O Lord,", "Ps. Show me, O Lord,"),
+        ("Ad te levavi &c. to Ps.", "Ad te levavi &c."),
+    ),
+    "advent_3.introit": (
+        ("unto O God. /'. Thou hast", "unto God. Ps. Thou hast"),
+        ("ht.-oit. GAUDETE in DoDomino semper:", "Introitus. GAUDETE in Domino semper:"),
+        ("Ps. ii. noli isti, Domini-, terram tuam:", "Ps. Benedixisti, Domine, terram tuam:"),
+    ),
+    "advent_4.introit": (
+        ("DROP down,ye heavens,dew", "DROP down, ye heavens, dew"),
+        ("/**. The heavens show forth", "Ps. The heavens show forth"),
+        ("frtt-.-oir. T) ORATE calidedesuper,", "RORATE coeli desuper,"),
+    ),
+    "advent_ember_saturday.hymn": (
+        ("Here The Lord be with you if $aid without Let in kneel down.", "Here The Lord be with you is said without Let us kneel down."),
+    ),
+    "advent_ember_saturday.lesson_04": (
+        ("we beseech Thee, O 11 Lord, to the", "we beseech Thee, O Lord, to the"),
+        ("nine-and-forty on bits;", "nine-and-forty cubits;"),
+    ),
+    "ash_friday.lesson": (
+        ('Be hold, in the" day of your fast', "Behold, in the day of your fast"),
+    ),
+    "ash_wednesday.blessing_ashes_prayer": (
+        ("Tli' Stntio* M ftt St. Soljiita'*.", "The Station is at St. Sabina's."),
+    ),
+    "ascension.secret": (
+        ("Secret. RECEIVE, O Lord,", "RECEIVE, O Lord,"),
+    ),
+    "christmas_dawn.intro": (
+        ("Station: St. Anastasia's. '*.", "Station: St. Anastasia's."),
+        ("'*.", ""),
+    ),
+    "christmas_dawn.offertory": (
+        ("Di-us finuavit orDeus firmavit", "Deus firmavit"),
+    ),
+    "christmas_midnight.intro": (
+        ("The Station is at the Afanyc,- l,> fit. Mary JA//V/*.", "The Station is at the Manger, in St. Mary Major's."),
+        ("Mary. Mass,", ""),
+    ),
+    "circumcision.offertory": (
+        ("Tui sunt coeli, as on p. 55.", "Tui sunt coeli."),
+        ("p. 55.", "As on p. 55."),
+    ),
+    "corpus_christi.epistle": (
+        ("Wherefore, whose ever shall eat", "Wherefore, whosoever shall eat"),
+    ),
+    "corpus_christi.intro": (
+        ("Feast of Corpus Christi", "Feast of Corpus Christi."),
+    ),
+    "corpus_christi.sequence_08": (
+        ("the self -same meat,", "the self-same meat,"),
+    ),
+    "corpus_christi.sequence_09": (
+        ("Yet with end* hnw opposite I\nLife to thou, 'tic dtih to thoflo:", "Yet with ends how opposite!\nLife to these, 'tis death to those:"),
+    ),
+    "easter_2.introit": (
+        ("AF the mercy of the Lord THE earth is full", "THE earth is full"),
+        ("IflSERICORDI A MISERICORDIA Domini", "MISERICORDIA Domini"),
+    ),
+    "easter_4.epistle": (
+        ("EARLY beloved, Every best gift,", "DEARLY beloved, Every best gift,"),
+    ),
+    "easter_5.postcommunion": (
+        ("Rome it at St. Peter' t., But", "Rome is at St. Peter's. But"),
+    ),
+    "easter_tuesday.gospel": (
+        ("while I was yet with you. '...at all things", "while I was yet with you, that all things"),
+        ("handle me. and see:", "handle me, and see:"),
+        ("flesh and bones, up ye see me to have.", "flesh and bones, as ye see me to have."),
+    ),
+    "easter_wednesday.epistle": (
+        ("Peter opening his month, said,", "Peter opening his mouth, said,"),
+        ("that Eia Christ should suffer, He hath HO fulfilled. R*psot, therefore,", "that His Christ should suffer, He hath so fulfilled. Repent, therefore,"),
+    ),
+    "easter_wednesday.gospel": (
+        ("at the sea of Tiberius.", "at the sea of Tiberias."),
+        ("said to them. Children,", "said to them, Children,"),
+        ("durst a.sk Him. ho art Thou?", "durst ask Him: Who art Thou?"),
+        ("fish in like manner This is now", "fish in like manner. This is now"),
+    ),
+    "epiphany_2.postcommunion": (
+        ("P. Com. 111. increased, we beseech Thee, O Lord, that quickened by this divine Sacrament, wo may,", "BE the working of Thy power increased in us, we beseech Thee, O Lord, that quickened by this divine Sacrament, we may,"),
+        ("these Matter cannot all b. said on their proper Sundays, such of them as are omitted are laid-so far as the Prayers, Epistle*, and Gospels,", "these Masses cannot all be said on their proper Sundays, such of them as are omitted are said, so far as the Prayers, Epistles, and Gospels,"),
+    ),
+    "epiphany_3.introit": (
+        ("-/'*.The Lord hath reigned,", "Ps. The Lord hath reigned,"),
+    ),
+    "epiphany_octave.intro": (
+        ("At on the Fttut, p. 70, ex&pt", "As on the Feast, p. 70, except:"),
+        ("As on the Feast, p. 70, except", "As on the Feast, p. 70, except:"),
+    ),
+    "good_friday.adoration_hymn_04": (
+        ("From the Father's heavenly horn*\n", "From the Father's heavenly home,\n"),
+    ),
+    "good_friday.adoration_hymn_05": (
+        ("While the Mother-Maid His member*\nWraps in meum and lowly bands,", "While the Mother-Maid His members\nWraps in mean and lowly bands,"),
+    ),
+    "good_friday.adoration_hymn_07": (
+        ("From the stain of sin hath freed-", "From the stain of sin hath freed."),
+    ),
+    "good_friday.adoration_hymn_10": (
+        ("Who is ever One and Three", "Who is ever One and Three."),
+    ),
+    "good_friday.intro": (
+        ("Thy that jo in/ In the Altar, and a Reader reads aloud the Prophecies are read, which are taken fromle reads in a low wice. **\",", "They then go to the Altar, and a Reader reads aloud the following Prophecy (but without title), which the Priest meanwhile reads in a low voice."),
+        ("Thy that jo in/ In the Altar, and a Reader reads aloud the Prophecies are read, which are taken fromle reads in a low wice.", "They then go to the Altar, and a Reader reads aloud the following Prophecy (but without title), which the Priest meanwhile reads in a low voice."),
+        ("The Priest and his Ministers go to the Altar, and a Reader reads in a low voice the Prophecies, while the Priest also reads them in a low voice.", "They then go to the Altar, and a Reader reads aloud the following Prophecy (but without title), which the Priest meanwhile reads in a low voice."),
+    ),
+    "good_friday.passion": (
+        ("on the Sabbath day, for that was a great Sabbath),", "on the Sabbath day (for that was a great Sabbath),"),
+        ("and hearing His own cross,", "and bearing His own cross,"),
+        ("where Jebus was crucified", "where Jesus was crucified"),
+        ("hut coast lots for it,", "but cast lots for it,"),
+    ),
+    "good_friday.prayer": (
+        ("A GOD, from whom on the one hand", "O GOD, from whom on the one hand"),
+    ),
+    "good_friday.prophecy_01": (
+        ("JL**\",\\, rpHUS wuth tho Ixml, In Uieir aflliction tln-y HlinJl", "THUS saith the Lord, In their affliction they shall"),
+        ("**\", THUS wuth the Lord,", "THUS saith the Lord,"),
+        ("shall. rise early to me, Come, and let us return to the for He hath taken us,", "shall rise early to me: Come, and let us return to the Lord, for He hath taken us,"),
+        ("and He will litnl us : lie will", "and He will heal us: He will"),
+        ("and lie will cure us.", "and He will cure us."),
+        ("shall follow onv", "shall follow on"),
+    ),
+    "holy_name_of_jesus.gradual": (
+        ("and exclusive of, the alleluia; and then", "and exclusive of, the alleluia; and then:"),
+    ),
+    "holy_name_of_jesus.intro": (
+        ("then on January.'. of the most Holy Name off", "then on January 2, Feast of the most Holy Name of Jesus."),
+        ("of thr ttost 3)oli> jflame of", "Feast of the most Holy Name of Jesus."),
+    ),
+    "holy_saturday.blessing_font_gradual": (
+        ("their souls and bodies Through ttc.", "their souls and bodies. Through &c."),
+        ("A i the friett, Clfryy, and Attendant i move baek to the Altar, the", "As the Priest, Clergy, and Attendants move back to the Altar, the"),
+        ("Lttany it tteng by (wo Cantor i, the Choir repeating tnrti invocation.", "Litany is sung by two Cantors, the Choir repeating each invocation."),
+        ("The Litany teill be found at page H; but the mvucaiiont marked", "The Litany will be found at page 171; but the invocations marked"),
+        ("Prayer wkie.k folltnet thelatt Pmpkeey, pU off hit rhatubU, andwkiUt", "Prayer which follows the last Prophecy, puts off his chasuble, and whilst"),
+        ("tttpt, the rttt hneeltng.", "steps, the rest kneeling."),
+        ("When the wordt Peccatorw, Siuoera, are reathed, the Priest and hit", "When the words Peccatores, Sinners, are reached, the Priest and his"),
+        ("Mtnittert rite, find proceed to the ijarritiy, where tfy put on tihite", "Ministers rise, and proceed to the Sacristy, where they put on white"),
+        ("vtitmenttfor MLU: the eundlet on the Hgk Altar being mea**hiit", "vestments for Mass: the candles on the High Altar being meanwhile"),
+        ("Immediately afUr the Chriite euudi noc the Can tort *emnlv in-", "Immediately after the Christe audi nos the Cantors solemnly"),
+        ("t** the Kyrie eleUon, Chrbite leion, Kyrie eJeiaon, rtpeatinf", "intone the Kyrie eleison, Christe eleison, Kyrie eleison, repeating"),
+        ("tach nvocatum tkrut, Metinwkde the Priest entert nt* hu a+titt-", "each invocation thrice. Meanwhile the Priest enters with his"),
+        ("nlt, and at the foot of the Altar tryint Matt in the ue*al voy (fOfe", "assistants, and at the foot of the Altar begins Mass in the usual way"),
+        ("IV is*i*ff the Ptaim Judic*. Then, going uf to the AU IT. hi M-", "(omitting the Psalm Judica). Then, going up to the Altar, he"),
+        ("wn** it; and after the Choir hot Jlnithed the Kyrie eldscn, to", "kisses it; and after the Choir has finished the Kyrie eleison, he"),
+        ("toiemnlfi inbnut the Gloria in excelaia; vhen the bell* aft run?.", "solemnly intones the Gloria in excelsis; when the bells are rung."),
+    ),
+    "holy_saturday.collect_02": (
+        ("ir the unity of the Holy GhoHt &c,. Ao other Collect.", "in the unity of the Holy Ghost &c. No other Collect."),
+    ),
+    "holy_saturday.intro": (
+        ("in their order, th * Deacon with the", "in their order, the Deacon with the"),
+        ("we beseech Thee, Almighty 1 God, flow down", "we beseech Thee, Almighty God, flow down"),
+        ("Creator of very light, blest this light which hath boen hallowed", "Creator of every light, bless this light which hath been hallowed"),
+        ("Through the tune Christ our Lord. it. Amen.", "Through the same Christ our Lord. R. Amen."),
+        ("Let us f HOLY LORD,", "Let us pray. HOLY LORD,"),
+        ("grains of incense, which, in th? form of a Cross,", "grains of incense, which, in the form of a Cross,"),
+        ("grains of incense are bring lighted,", "grains of incense are being lighted,"),
+        ("triple candle hat been fixed:", "triple-candle hath been fixed:"),
+        ("candle on the rod it lighted", "candle on the rod is lighted"),
+        ("from a candle which hat itself been lighted", "from a candle which hath itself been lighted"),
+        ("At each candle is lighted, the Deacon, kneels,", "As each candle is lighted, the Deacon kneels,"),
+        ("And all, the cross-bearer excepted, kneeling,", "And all, the cross-bearer excepted, kneeling, answer: Deo gratias."),
+    ),
+    "holy_saturday.prophecy_02": (
+        ("which he had in '1 bent forth it raven;", "which he had made, he sent forth a raven;"),
+    ),
+    "holy_saturday.prophecy_04": (
+        ("right hand and on the 1' it:", "right hand and on the left:"),
+    ),
+    "holy_saturday.prophecy_11": (
+        ("always been rebellions against the Lord;", "always been rebellious against the Lord;"),
+    ),
+    "holy_saturday.tract": (
+        ("miracles of old wo see shining oven in", "miracles of old we see shining even in"),
+    ),
+    "holy_saturday.prophecy_12": (
+        ("Wat it now the Morning Service of Holy Saturday, tsot", "What is now the Morning Service of Holy Saturday, was"),
+        ("tkree on Saturday afternvm, and not terminating till the morning A", "three on Saturday afternoon, and not terminating till the morning of"),
+        ("Better Sunday. Thut Mast was not celebrated either on Good Friday", "Easter Sunday. Thus Mass was not celebrated either on Good Friday"),
+        ("or Holy Saturday; and the Mans now celebrated on Holy Saturday is", "or Holy Saturday; and the Mass now celebrated on Holy Saturday is"),
+        ("by origin the First Matt of Easter Sunday, the Matt of the Hour J", "by origin the First Mass of Easter Sunday, the Mass of the Hour of"),
+        ("The history of Vie Service that explains the references to 'night,'", "The history of the Service thus explains the references to 'night,'"),
+        ("which will be found in the prayers and services of Hly Saturday.", "which will be found in the prayers and services of Holy Saturday."),
+        ("Attendants, goes to the Baptistery. Meanwhile it sung the Tract:", "Attendants, goes to the Baptistery. Meanwhile is sung the Tract:"),
+        ("fontes aqnarnm: ita desiderat the fountains of water: so", "the fountains of water: so"),
+    ),
+    "holy_tuesday.lesson": (
+        ("thou, O Lord af hosts,", "thou, O Lord of hosts,"),
+    ),
+    "holy_wednesday.gospel": (
+        ("i ND In-bold, there was", "AND behold, there was"),
+    ),
+    "holy_wednesday.lesson_02": (
+        ('in the wine-press.? " The wine-press', "in the wine-press? The wine-press"),
+    ),
+    "holy_wednesday.intro": (
+        ("WEDNESDAY IN HOLY WEEK", "WEDNESDAY IN HOLY WEEK."),
+    ),
+    "holy_wednesday.introit": (
+        ("let every knee how,", "let every knee bow,"),
+        ("even the death of the Dross:", "even the death of the Cross:"),
+        ("and let my trying come to Thee. In the Name die. Rise up.", "and let my crying come to Thee. In the Name &c. Rise up."),
+    ),
+    "lent_1_ember_saturday.introit": (
+        ("nor spent any thins; of them", "nor spent any thing of them"),
+    ),
+    "lent_1_friday_spear_and_nails.collect": (
+        ("that tic. f'u»imnn. of Isnt,fr<>i* n<r.t .l/«i»x.", "that livest &c. Commem. of Lent, from next Mass."),
+        ("A'/»(V., 6'/w/., Ttvct, Ck*p^t»tdOJf.fnmti»e)lm»**ftitt />«<«« /on, p. 92.", "Epist., Grad., Tract, Gospel, and Offert. from the Mass of the Passion, p. 92."),
+    ),
+    "lent_1_friday_spear_and_nails.gradual": (
+        ("A'/»(V., 6'/w/., Ttvct, Ck*p^t»tdOJf.fnmti»e)lm»**ftitt />«<«« /on, p. 92.", "Epist., Grad., Tract, Gospel, and Offert. from the Mass of the Passion, p. 92."),
+    ),
+    "lent_1_friday_spear_and_nails.postcommunion": (
+        ("/'. cnO LORD JESU CHRIST,", "O LORD JESU CHRIST,"),
+    ),
+    "lent_2_friday.gospel": (
+        ("Have you never rend in the Scriptures,", "Have you never read in the Scriptures,"),
+    ),
+    "lent_2_monday.introit": (
+        ("for I my foot hath stood", "for my foot hath stood"),
+        ("/'.*. Judge me, O Lord,", "Ps. Judge me, O Lord,"),
+    ),
+    "lent_2_monday.lesson": (
+        ("unto the Lord, saying, * 1 O Lord our God,", "unto the Lord, saying, O Lord our God,"),
+    ),
+    "lent_2_saturday.intro": (
+        ("Marcellinus* and Peter'*.", ""),
+    ),
+    "lent_4_friday.secret": (
+        ("O Lord, 1*1 wo beseech Thee;", "O Lord, we beseech Thee;"),
+        ("O Lord, 1*1 we beseech Thee;", "O Lord, we beseech Thee;"),
+    ),
+    "lent_4_sunday.communion": (
+        ("built as a, n rity, that in compact together; for thither did the tribes go up, tlct tribes", "built as a city, that is compact together; for thither did the tribes go up, the tribes"),
+    ),
+    "lent_2_sunday.intro": (
+        ("Mai-y't in DJI,I,H-I.", ""),
+        ("St. Mary's in Domnica.", "St. Mary's in Dominica."),
+    ),
+    "lent_2_sunday.introit": (
+        ("pE mindful, () Ixinl, of Thy J ) compassion* am! of Thy mercy,", "BE mindful, O Lord, of Thy compassions and of Thy mercy,"),
+        ("lnt,-.;,t. 1 K M I N I S C E R E It miseratiouum tuREMINISCERE miserationum tuarum,", "REMINISCERE miserationum tuarum,"),
+    ),
+    "lent_2_tuesday.gospel": (
+        ("And whosoever shall exult himself,", "And whosoever shall exalt himself,"),
+    ),
+    "lent_3_monday.lesson": (
+        ("messenger to him, saving, Go,", "messenger to him, saying, Go,"),
+    ),
+    "lent_3_sunday.epistle": (
+        ("Left. no man deceive you", "Let no man deceive you"),
+    ),
+    "lent_4_sunday.introit": (
+        ("pL.REJOICE, O Jerusalem,", "REJOICE, O Jerusalem,"),
+        ("lMir,t. LAETARE, JenisaLaetare Jerusalem,", "LAETARE, Jerusalem,"),
+    ),
+    "lent_4_thursday.lesson": (
+        ("did I not say to the..., Do not deceive me?", "did I not say to thee, Do not deceive me?"),
+        ("and there was 110 voice nor sense:", "and there was no voice nor sense:"),
+        ("and his eye: upon his eyes,", "and his eyes upon his eyes,"),
+        ("opened 'his eyes.", "opened his eyes."),
+    ),
+    "lent_4_wednesday.postcommunion": (
+        ('"MAY the Sacraments which we have received. O Lord our God, both fill us with spiritual aliments, and defend us by bodily helOver the people.', "MAY the Sacraments which we have received, O Lord our God, both fill us with spiritual aliments, and defend us by bodily help. Over the people."),
+        ("Tuy mercy, O Lord,", "Thy mercy, O Lord,"),
+        ("which they de fire,", "which they desire,"),
+    ),
+    "low_sunday.epistle": (
+        ("EARLY beloved, Whatsoever", "DEARLY beloved, Whatsoever"),
+    ),
+    "maundy_thursday.gradual": (
+        ("even the* death of the Cross.", "even the death of the Cross."),
+    ),
+    "maundy_thursday.mandatum_anthem_08": (
+        ('"HE present, wo beseech D Thee, O Lord,', "BE present, we beseech Thee, O Lord,"),
+    ),
+    "maundy_thursday.procession_hymn_01": (
+        ("mystery tell.\nli Of the glorious Body, sing,',", "mystery tell,\nOf the glorious Body sing,"),
+        ("And the Blood, all price* excelling,", "And the Blood, all price excelling,"),
+    ),
+    "maundy_thursday.procession_hymn_06": (
+        ("On arritat at the plate prrarfl, tin- Chalice containing the Illi.*ni", "On arrival at the place prepared, the Chalice containing the Blessed"),
+        ("Safr,in,u-nt u incnutil, and plafd in a fax or talttrnade. The Pro-", "Sacrament is incensed, and placed in a box or tabernacle. The"),
+        ("et*i'ni thm rtfurnt, and Fttjfr* art. tail in th* Choir, (tee page 3. 4", "Procession then returns, and Vespers are said in the Choir (see page S. 74"),
+        ("Procession then returns, and Vespers are said in the Choir (see page S. 74", "Procession then returns, and Vespers are said in the Choir (see page S. 74 of the Supplement);"),
+        ("of the Supplement); after which the Altars are stripped.", "Afterwards the Altars are stripped."),
+        ("tf the Suppttmtrit); after tehifh the Altar are glripvjd. f'tr /At", "Afterwards the Altars are stripped."),
+        ("Aft?r the Pater noster and Ave Maria have been laid teetly, th'", "After the Pater noster and Ave Maria have been said secretly, the"),
+        ("Aft?r the Pater noster and Ave Maria have been laid teetly, th", "After the Pater noster and Ave Maria have been said secretly, the"),
+    ),
+    "maundy_thursday.stripping_altars_anthem": (
+        ("7/ Prelate or", "The Prelate or"),
+        ("appointed, accompanied by a Deacon and a Subdeacon in white vest-", "appointed, accompanied by a Deacon and a Subdeacon in white vestments."),
+        ("mvnt.1. The Gospel for Mass, StJohn 13, page 150, is then sung b the", "The Gospel for Mass, St. John 13, page 150, is then sung by the"),
+    ),
+    "maundy_thursday.vespers_anthem_11": (
+        ("The Anth. Confitebimur is then repeated; after which is said, Christus factus est pro nobis obediens usque ad mortem, to which on Good Friday is added: Mortem autem Crucis.", "Christus factus est pro nobis obediens usque ad mortem. Mortem autem Crucis."),
+    ),
+    "palm_sunday.blessing_palms_anthem": (
+        ("true justice, 0 multiply in us", "true justice, O multiply in us"),
+        ("whither we tend. whither we tend.", "whither we tend."),
+    ),
+    "palm_sunday.blessing_palms_postcommunion": (
+        ("Procodainus in pace:", "Procedamus in pace:"),
+        ("are sung while the Pro-", "are sung while the Procession lasts."),
+    ),
+    "palm_sunday.procession_anthem_02": (
+        ("uia Jesus VPnit Jerosolym", "quia Jesus venit Jerosolym"),
+        ("qquia Jesus venit", "quia Jesus venit"),
+        ("Turba multa, qua? convenerat", "Turba multa, quae convenerat"),
+        ("When the people beard that", "When the people heard that"),
+        ("triumphant conquer or:", "triumphant conqueror:"),
+        ("Hosanna hi the highest.", "Hosanna in the highest."),
+        ("met to gether at", "met together at"),
+        ("cried nut to the Lord,", "cried out to the Lord,"),
+        ("Hosanna in ths highest.", "Hosanna in the highest."),
+    ),
+    "palm_sunday.procession_hymn_06": (
+        ("Gloria, lau &c. All glory &c.", "Gloria, laus &c. All glory &c."),
+        ("vhtc being irjn-iH'l, tkt Proctuion mters Hit church rimjinQ,", "which being opened, the Procession enters the church singing,"),
+        ("holy city, the Hebrew child-", "holy city, the Hebrew children,"),
+        ("ren, declaring the resurrec-", "declaring the resurrection"),
+        ("tion of life, with branches", "of life, with branches"),
+        ("ramis imlinaruin, Hosanna, of palm shouted: Hosanna", "of palm shouted: Hosanna"),
+        ("unslis-t populiih, qucxi Je- people heard that Jesus", "When the people heard that Jesus"),
+        ("BUS ttc. and * With brauchcH &c.", "and with branches &c."),
+        ("All hold the Pa'.mt in th'ir hnmh whilst the Pasition and Gospel", "All hold the Palms in their hands whilst the Passion and Gospel"),
+        ("are bring twny: but not during the rat of tin: Mau.", "are being sung: but not during the rest of the Mass."),
+    ),
+    "passion_friday_seven_sorrows.intro": (
+        ("with the changes* there indicated.", "with the changes there indicated."),
+    ),
+    "passion_saturday.collect": (
+        ('"MAY the people that is dedicated', "MAY the people that is dedicated"),
+    ),
+    "passion_saturday.gospel": (
+        ("Offert. and Cam. as on Friday, p. $. 60.", "Offert. and Comm. as on Friday, p. S. 60."),
+    ),
+    "passion_saturday.intro": (
+        ("if at St. John'* before the Latin", "is at St. John's before the Latin"),
+    ),
+    "passion_saturday.lesson": (
+        ("for good,because they have digged", "for good, because they have digged"),
+        ("and lot not their sin", "and let not their sin"),
+        ("lot them IN- overthrown", "let them be overthrown"),
+        ("for Thou shall bring", "for Thou shalt bring"),
+    ),
+    "passion_saturday.prayer_over_people": (
+        ('"I MAY Thy right hand, we beseech Thee, O Lord, \' 1*1 protect Thy suppliant', "MAY Thy right hand, we beseech Thee, O Lord, protect Thy suppliant"),
+    ),
+    "passion_sunday.introit": (
+        ("Judica &c. to the Ps.", "Judica &c."),
+    ),
+    "passion_tuesday.lesson": (
+        ("IN those daysays, The Babylonians came to the king, Dan. 14. J and Rnj jo jjimt Deliver unto us Daniel,", "IN those days, The Babylonians came to the king, and said, Deliver unto us Daniel,"),
+        ("and bring constrained by necessity. ho delivered", "and being constrained by necessity, he delivered"),
+        ("devour Daniel Now there was", "devour Daniel. Now there was"),
+        ("Let all the in habitants", "Let all the inhabitants"),
+    ),
+    "pentecost_7.introit": (
+        ("A CLAP your hands,", "CLAP your hands,"),
+        ("MrrftAMNESgentes.planw dite manibns:", "OMNES gentes, plaudite manibus:"),
+        ("Quoniam Dominus excelsis,", "Quoniam Dominus excelsus,"),
+    ),
+    "pentecost_12.introit": (
+        ("A GOD, incline unto mine", "O GOD, incline unto mine"),
+        ('"DEUS, in adjutoriJ DEUS, in adjutorium', "DEUS, in adjutorium"),
+    ),
+    "pentecost_17.introit": (
+        ("introu. JUSTUS es, DoJUSTUS es, Domine,", "JUSTUS es, Domine,"),
+    ),
+    "pentecost_19.intro": (
+        ("t. QALUS populi *go T AM the salvation of th", ""),
+        ("t. SALUS populi *go T AM the salvation of th", ""),
+    ),
+    "pentecost_19.introit": (
+        ("I AM the salvation of the people, saith the Lord: I AM the salvation of the people, saith the Lord:", "I AM the salvation of the people, saith the Lord:"),
+        ("U sum, aicit DomiSALUS populi ego sum, dicit Dominus:", "SALUS populi ego sum, dicit Dominus:"),
+        ("SALUS populi ego sum, U sum, aicit DomiSALUS populi ego sum, dicit Dominus:", "SALUS populi ego sum, dicit Dominus:"),
+    ),
+    "pentecost_20.introit": (
+        ("Thou u.iht done in true", "Thou hast done in true"),
+        ("Omnia quae fecisti nobifl, Domine,", "Omnia quae fecisti nobis, Domine,"),
+    ),
+    "pentecost_22.introit": (
+        ("TF Thou, Lord, shouldest", "IF Thou, Lord, shouldest"),
+        ("n I iniquitates obserSI iniquitates observaveris,", "SI iniquitates observaveris,"),
+    ),
+    "pentecost_24.intro": (
+        ("If 28 Sundays: MO, from 3rd Sunday", "If 28 Sundays: on 24th, from 3rd Sunday"),
+    ),
+    "pentecost_24.introit": (
+        ("I think J. thoughts of peace,", "I think thoughts of peace,"),
+        ("JMoM Mn Dicit Dominus,", "Dicit Dominus,"),
+        ("cunctis locis. P. Benedixisti,", "cunctis locis. Ps. Benedixisti,"),
+    ),
+    "quinquagesima.epistle": (
+        ('BRETHREN", If I speak', "BRETHREN, If I speak"),
+        ("whether prophecies be madee void,", "whether prophecies be made void,"),
+        ("there re main faith,", "there remain faith,"),
+    ),
+    "september_ember_friday.intro": (
+        ("FRIDAY IN THE SEPTEMBER EMBER-QUARTER", "FRIDAY IN THE SEPTEMBER EMBER-QUARTER."),
+    ),
+    "september_ember_wednesday.intro": (
+        ("WEDNESDAY IN THE SEPTEMBER EMBER-QUARTER-", "WEDNESDAY IN THE SEPTEMBER EMBER-QUARTER."),
+    ),
+    "septuagesima.epistle": (
+        ("they * 9 24 to 10- 5- D that run", "they that run"),
+    ),
+    "septuagesima_friday_prayer.epistle": (
+        ("according to the order of Melchisedech. '//./. My soul is filled with evils: and my life batii 1 ru, u niph unto hill I am counted among them that go down to the pit: I am become like to a man without he!i.", "according to the order of Melchisedech. Gradual. My soul is filled with evils: and my life hath drawn nigh unto hell. I am counted among them that go down to the pit: I am become like to a man without help."),
+    ),
+    "septuagesima_friday_prayer.gospel": (
+        ("not my will, but Thin'' be done.", "not my will, but Thine be done."),
+    ),
+    "sexagesima.collect": (
+        ("adversities, others, p. :.", "adversities. Others, p. 5."),
+        ("adversities, others, p.:", "adversities. Others, p. 5."),
+    ),
+    "sexagesima.epistle": (
+        ("suffer the '' J foolish;", "suffer the foolish;"),
+    ),
+    "sexagesima_friday_passion.introit": (
+        ("HUMILIAVIT SPXI mctipsum Dominus Jesus Christus usque ad Humiliavit semetipsum", "HUMILIAVIT semetipsum"),
+    ),
+    "sexagesima.introit": (
+        ("and forgettest our troubles f our belly", "and forgettest our troubles? our belly"),
+        ("I'tt'wt. EXSURGE, quare obEXURGE,", "Introitus. EXSURGE,"),
+    ),
+    "solemnity_st_joseph.introit": (
+        ("of §t. Joseph, Universal Church. THE Lord is our helper", "THE Lord is our helper"),
+        ("have we trusted, allel, allel.", "have we trusted, allel., allel."),
+        ('"Che Solemnity Patron of tho Introitus. ADJUTOR', "Introitus. ADJUTOR"),
+    ),
+    "st_silvester.epistle": (
+        ("Common of Doctors, p. 327. Doctor*, 32'.", "Common of Doctors, p. 327."),
+    ),
+    "st_stephen.secret": (
+        ("Ps. 2 and 1, p. M,", "Nos. 2 and 1, p. 57."),
+    ),
+    "st_thomas_of_canterbury.introit": (
+        ("JET n all rejoice in the", "LET us all rejoice in the"),
+        ("Praise the Son of God. /'. Exult,", "praise the Son of God. Ps. Exult,"),
+        ("praise the Son of God. /'. Exult,", "praise the Son of God. Ps. Exult,"),
+    ),
+}
+
+
+def _apply_post_systemic_ocr_hygiene(text: str, *, is_latin: bool) -> str:
+    """Apply residual symbol, digit-letter, punctuation, and DR real-word hygiene post node-repair."""
+    out = text
+    out = re.sub(r"\b(?:drc|ofec)\.(?!\w)", "&c.", out)
+    out = re.sub(r"(?<!\w)(?:[#$£]\s*c\.?|&\s*[eC]\.|[$#]\s*;)", "&c.", out)
+    for bad, good in (
+        ("J-c.", "&c."),
+        ("it-c.", "&c."),
+        ("4-c.", "&c."),
+        ("f£-c.", "&c."),
+        ("£Corpus &Christi", "Corpus Christi"),
+    ):
+        if bad in out:
+            out = out.replace(bad, good)
+    if not is_latin:
+        # Systemic `0` -> `O` and `1` -> `I` OCR repairs in English liturgical prose
+        out = re.sub(
+            r"\b0\s+(?=(?:God|GOD|Lord|LORD|Thou|my|ye|all|Sion|Jerusalem|Israel|King|king|blessed|most|sin|Heaven|hell|Jesus|Christ|Father|Spirit|Son|Mary|give|sing|bless|say|unbelieving|People|people|that|who|Who|Thee|thou|our)\b)",
+            "O ",
+            out,
+        )
+        out = re.sub(
+            r"(?<!\.)\b1\s+(?=(?:am|will|have|had|was|were|went|say|said|saw|know|knew|heard|hoped|loved|lay|suffered|dare|cried|asked|may|must|shall|should|can|could|did|do|beseech|entreat|thank|give|pray|go|told|found|laid|speak|think|marvel|girded|besought|became|cast|seek|also|appoint|tell|reckon|live)\b)",
+            "I ",
+            out,
+        )
+        out = re.sub(
+            r"\b(Behold,|Thee,|me,|for|that|also|and|If|when)\s+1(?=\s+[a-z]+\b)",
+            r"\1 I",
+            out,
+        )
+        # High-frequency Douay-Rheims / liturgical real-word OCR confusions
+        out = re.sub(r"\bHoly\s+-host\b", "Holy Ghost", out)
+        out = re.sub(
+            r"\b(and|that|for|And|For)\s+Ho\s+(?=(?:said|saith|answered|went|came|was|is|hath|had|spake|spoke|commanded|opened|stretched|called|sent|took|gave|put|will|shall|would|might|himself|lifted|cast|turned|looked|departed|slept|prayed|cried|stood|sat|told|began|will)\b)",
+            r"\1 He ",
+            out,
+        )
+        out = re.sub(
+            r"\b(and|that|while|when|wherefore|which|but)\s+lie\s+(?=(?:took|had|hath|saith|said|went|came|answered|would|called|put|began|was|himself|is|rose|arose|opened|saw|stood|cried|stayed|entered|returned|turned|sent)\b)",
+            r"\1 he ",
+            out,
+        )
+        out = re.sub(
+            r"(?<=[A-Za-z,;:.!?]\s)\bhut\s+(?=(?:the|he|she|it|they|we|ye|you|in|of|to|on|by|from|that|what|when|not|also|be|as|now|his|her|their|our|my|if|rather|with|thou)\b)",
+            "but ",
+            out,
+        )
+        out = re.sub(r"\bto\s+piss\b", "to pass", out)
+        out = re.sub(r"\bDECEIVE(?=,?\s*(?:we|O\s+Lord|these|our))", "RECEIVE", out)
+        out = re.sub(r"\bDeceive(?=,?\s*(?:we|O\s+Lord|these|our))", "Receive", out)
+        out = re.sub(
+            r"\bthin\s+(?=(?:Sacrifice|Sacrament|Offering|Mystery|Scripture|day|manner|generation|earth|world|wickedness|celestial|garment)\b)",
+            "this ",
+            out,
+        )
+        out = re.sub(r"\bthin\s+cup\b", "this cup", out)
+        out = re.sub(
+            r"\bto\s+he\s+(?=(?:delivered|called|of\s+one\s+mind|made|born|fed|filled|given|saved|cleansed|healed|restored|brought|taken|sent|done|seen|known|offered|kept|led|pierced)\b)",
+            "to be ",
+            out,
+        )
+        out = re.sub(r"\b(and|he|she|they|I|Jesus)\s+Raid\b", r"\1 said", out)
+        out = re.sub(r"\b(Thy|thy|my|his|her|right|left|strong)\s+band\b", r"\1 hand", out)
+        out = re.sub(r"\bon\s+the\s+right\s+bind\b", "on the right hand", out)
+        out = re.sub(r"\b([Tt]hey|[Ww]ere|[Bb]e|[Ss]hall be|[Mm]ay be|[Aa]re|[Ii]t)\s+tilled\b", r"\1 filled", out)
+        out = re.sub(r"\btilled\s+them\b", "filled them", out)
+        out = re.sub(r"\bPriesta\b", "Priests", out)
+        out = re.sub(
+            r"\btile\s+(?=(?:earth|Lord|world|heavens|day|Son|way|King|kingdom|people|law|grace|name|Father|Spirit|cross|blood|flesh|water|altar|temple|city|house|poor|light|word|time|first|last|holy|whole)\b)",
+            "the ",
+            out,
+        )
+        out = re.sub(r"\bTIE\s+(?=(?:fed|saith|came|went|said)\b)", "HE ", out)
+        out = re.sub(r"\bHoly\s+host\b", "Holy Ghost", out)
+        out = re.sub(r"\bmarvellons\b", "marvellous", out)
+        out = re.sub(r"\bJesua\b|\bJenua\b|\bJesuit(?=\s+saith\b)", "Jesus", out)
+        out = re.sub(r"\bvliol\b", "whole", out)
+        out = re.sub(r"\btliip\b", "ship", out)
+        out = re.sub(r"\bihe\b", "the", out)
+        out = re.sub(r"\bmst\s+indeed\b", "meat indeed", out)
+        out = re.sub(r"\biriuketh\b", "drinketh", out)
+        out = re.sub(r"\bof\s+Chnat\b", "of Christ", out)
+        out = re.sub(r"\bword\s+of\s+the\s+spirit\b", "sword of the Spirit", out)
+        out = re.sub(r"\bshall\s+eater\s+into\b", "shall enter into", out)
+        out = re.sub(r"\btake\s+Christs\b", "false Christs", out)
+        out = re.sub(r"\bcontain\s+nation\b", "contamination", out)
+        out = re.sub(r"\bfallow-labourer", "fellow-labourer", out)
+        out = re.sub(r"\baccord\s+ing\b", "according", out)
+        out = re.sub(r"\bsay\s+ing\b", "saying", out)
+        out = re.sub(r"\bstand\s+ing\b", "standing", out)
+        out = re.sub(r"\bwho\s+soever\b", "whosoever", out)
+        out = re.sub(r"\bwrit\s+ten\b", "written", out)
+        out = re.sub(r"\bdark\s+ness\b", "darkness", out)
+        out = re.sub(r"\bthen\s+fore\b", "therefore", out)
+        out = re.sub(r"\bthin\s+fore\b", "therefore", out)
+        out = re.sub(r"\bfor\s+ward\b", "forward", out)
+        out = re.sub(r"\bbe\s+hold\b", "behold", out)
+        out = re.sub(r"\bBe\s+hold\b", "Behold", out)
+        out = re.sub(r"\bGen\s+tiles\b", "Gentiles", out)
+        out = re.sub(r"\bhus\s+band\b", "husband", out)
+        out = re.sub(r"\bpenny\s+worth\b", "pennyworth", out)
+        out = re.sub(r"\bin\s+justice\b", "injustice", out)
+        out = re.sub(r"\bthere\s+fore\b", "therefore", out)
+        out = re.sub(r"\bde\s+part\b", "depart", out)
+        out = re.sub(r"\bre\s+store\b", "restore", out)
+        out = re.sub(r"\bre\s+deem\b", "redeem", out)
+        out = re.sub(r"\bconcern\s+ing\b", "concerning", out)
+        out = re.sub(r"\bhand\s+maids\b", "handmaids", out)
+        out = re.sub(r"\bwhose\s+ever\b", "whosoever", out)
+        out = re.sub(r"\bin\s+deed\b", "indeed", out)
+        out = re.sub(r"\bbe\s+cause\b", "because", out)
+        out = re.sub(r"\bhonour\s+able\b", "honourable", out)
+        out = re.sub(r"\bto\s+gether\b", "together", out)
+        out = re.sub(r"\bcom\s+passion\b", "compassion", out)
+        out = re.sub(r"\bbe\s+hind\b", "behind", out)
+        out = re.sub(r"\bwo\s+(?=(?:beseech|may|see|have|are|will|shall|should)\b)", "we ", out)
+        out = re.sub(r"\bnow\s+know\s+1\s+that\b", "now know I that", out)
+    else:
+        out = re.sub(r"\b0\s+Domine\b", "O Domine", out)
+    # Deterministic punctuation hygiene (`,,`, stray `..` or `....`, `;.`, `:.`, and invalid `.,` on full words)
+    out = re.sub(r",+", ",", out)
+    out = re.sub(r"\.{4,}", "...", out)
+    out = re.sub(r"\bThrough\.\.(?=\s+(?:of\s+the\s+same|in\s+the\s+unity))", "Through...", out)
+    out = re.sub(r"(?<!\.)\.\.(?!\.)", ".", out)
+    out = re.sub(r"([;:])\.", r"\1", out)
+    out = re.sub(r"\b([A-Za-z&']+(?:\.[A-Za-z]+)*)\.,", _clean_invalid_period_comma, out)
     return re.sub(r"[ \t]{2,}", " ", out).strip()
 
 
@@ -17152,4 +21023,17 @@ def apply_temporal_text_repairs(
         out = apply_temporal_node_repairs(local_id, out)
     if apply_post_repairs:
         out = apply_temporal_post_repairs(local_id, out)
-    return out.strip()
+    out = _apply_post_systemic_ocr_hygiene(out, is_latin=is_latin)
+    if apply_post_repairs and local_id in _PASS18_CURATED_REPAIRS:
+        for bad, good in _PASS18_CURATED_REPAIRS[local_id]:
+            out = _safe_idempotent_replace(out, bad, good)
+        out = _apply_post_systemic_ocr_hygiene(out, is_latin=is_latin)
+    if apply_post_repairs and local_id in _PASS19_CURATED_REPAIRS:
+        for bad, good in _PASS19_CURATED_REPAIRS[local_id]:
+            out = _safe_idempotent_replace(out, bad, good)
+        out = _apply_post_systemic_ocr_hygiene(out, is_latin=is_latin)
+    if apply_post_repairs and local_id in _PASS20_CURATED_REPAIRS:
+        for bad, good in _PASS20_CURATED_REPAIRS[local_id]:
+            out = _safe_idempotent_replace(out, bad, good)
+        out = _apply_post_systemic_ocr_hygiene(out, is_latin=is_latin)
+    return out
