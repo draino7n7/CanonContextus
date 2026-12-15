@@ -67,7 +67,7 @@ This document serves as the authoritative provenance and copyright verification 
 ### F. Roman Missal Adapted to the Use of the Laity (1913/1920 Westminster Edition)
 - **Work Slug:** `roman-missal`
 - **Work Title:** `The Roman Missal (1913/1920 Westminster Edition)`
-- **Files:** `corpus/works/roman-missal/manifest.json`, `00_Introductory-and-Calendar.json`, `01_Ordinary-of-the-Mass.json`
+- **Files:** `corpus/works/roman-missal/manifest.json`, `00_Introductory-and-Calendar.json`, `01_Ordinary-of-the-Mass.json`, `02_Proper-of-the-Season-Advent-to-Holy-Saturday.json`, `03_Proper-of-the-Season-Easter-to-Pentecost-24.json`
 - **Text Status:** `public_domain` (verified pre-1931 print edition, `NOT_IN_COPYRIGHT`, unrestricted open-download scan; parallel Latin liturgical text and pre-1931 English translation).
 - **Print Edition & Imprint:** *The Roman Missal Adapted to the Use of the Laity from the Missale Romanum: as corrected under a decree of the Tridentine Council, issued by command of Pope St. Pius V., revised by subsequent Popes, and reformed by authority of Pope Pius X*, Twenty-first Edition, with appendices for English-speaking countries, the Roman, Benedictine, Servite and Jesuit clergy, and a collection of prayers (`lxiv, 840, 102 p.`), issued in Toronto by W. E. Blake & Son, Limited (Catholic Church Supplies, 123 Church St., Toronto, Canada), marked `Printed in England` on the verso of the title leaf (MARC cataloging notes original publication in London by Burns, Oates & Washbourne).
 - **Ecclesiastical Approval (*Nihil Obstat* & *Imprimatur*):**
@@ -84,4 +84,4 @@ This document serves as the authoritative provenance and copyright verification 
 
 ## 3. Planned Target Source Dossiers (Upcoming Works)
 
-*(All currently registered works, `douay-rheims`, `baltimore-catechism`, `catechism-of-trent`, `catechism-ccc`, and `roman-missal`, have been verified and promoted to Section 2 above. Subsequent Roman Missal divisions such as the Proper of the Season, Common of Saints, and Proper of Saints will extend the `roman-missal` work using this same verified pre-1931 Westminster source dossier.)*
+*(All currently registered works, `douay-rheims`, `baltimore-catechism`, `catechism-of-trent`, `catechism-ccc`, and `roman-missal`, have been verified and promoted to Section 2 above. Subsequent Roman Missal divisions such as the Common of Saints and Proper of Saints will extend the `roman-missal` work using this same verified pre-1931 Westminster source dossier.)*

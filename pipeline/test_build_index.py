@@ -1125,10 +1125,10 @@ class TestBuildIndexWave1Integration(unittest.TestCase):
 
     def test_wave1_build_statistics_and_zero_broken_links(self) -> None:
         self.assertEqual(self._stats["work_count"], 5)
-        self.assertEqual(self._stats["chunk_count"], 1797)
-        self.assertEqual(self._stats["node_count"], 43658)
+        self.assertEqual(self._stats["chunk_count"], 1943)
+        self.assertEqual(self._stats["node_count"], 44721)
         self.assertEqual(self._stats["link_set_count"], 6)
-        self.assertGreater(self._stats["outgoing_edge_count"], 385000)
+        self.assertGreater(self._stats["outgoing_edge_count"], 391000)
         self.assertEqual(
             self._stats["outgoing_edge_count"],
             self._stats["reverse_backlink_count"],
@@ -1253,22 +1253,24 @@ class TestBuildIndexWave1Integration(unittest.TestCase):
                             self.assertNotIn(forbidden, edge)
 
         # Verify search_records.json contains zero catechism-ccc records
-        # (35,813 Douay-Rheims verses + 1,423 Baltimore + 2,143 Trent = 39,379)
+        # (35,813 Douay-Rheims verses + 1,423 Baltimore + 2,143 Trent + 1,141 Roman Missal = 40,520)
         search_payload = json.loads(
             (self._out_dir / "search_records.json").read_text(encoding="utf-8")
         )
-        self.assertEqual(search_payload["record_count"], 39457)
+        self.assertEqual(search_payload["record_count"], 40520)
         self.assertTrue(
             all(r["work"] != "catechism-ccc" for r in search_payload["records"])
         )
         missal_records = [r for r in search_payload["records"] if r["work"] == "roman-missal"]
-        self.assertEqual(len(missal_records), 78)
+        self.assertEqual(len(missal_records), 1141)
 
         # Verify every compiled chunk has valid links_path and UTF-8 without BOM / LF endings
         toc_master = json.loads((self._out_dir / "toc.json").read_text(encoding="utf-8"))
         self.assertEqual(len(toc_master["works"]), 5)
         missal_canon = json.loads((self._out_dir / "chunks" / "roman-missal" / "ordo.canon.json").read_text(encoding="utf-8"))
         self.assertTrue(any(nd.get("latin_text") for nd in missal_canon["nodes"]))
+        missal_easter = json.loads((self._out_dir / "chunks" / "roman-missal" / "easter_sunday.json").read_text(encoding="utf-8"))
+        self.assertTrue(any(nd.get("poetry") for nd in missal_easter["nodes"]))
         routes_master = json.loads((self._out_dir / "routes.json").read_text(encoding="utf-8"))
         self.assertEqual(routes_master["works"]["douay-rheims"]["strategy"], "book_shard")
         self.assertEqual(routes_master["works"]["catechism-ccc"]["strategy"], "work_map")
