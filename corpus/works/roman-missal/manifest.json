@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "work": "roman-missal",
+  "work_title": "The Roman Missal (1913/1920 Westminster Edition)",
+  "text_status": "public_domain",
+  "language": "la-en",
+  "edition": "The Roman Missal Adapted to the Use of the Laity from the Missale Romanum, reformed by authority of Pope Pius X (Twenty-first Edition; W. E. Blake & Son, Toronto / Burns, Oates & Washbourne, London; Printed in England, c. 1919-1921)",
+  "imprimatur": "Edm. Canonicus Surmont, Vicarius Generalis (Westmonasterii); Nihil Obstat: F. Thos. Bergh, O.S.B., Censor Deputatus",
+  "citation_scheme": "vulgate",
+  "primary_sources": [
+    "https://archive.org/details/romanmissaladapt00unknuoft",
+    "https://archive.org/download/romanmissaladapt00unknuoft/romanmissaladapt00unknuoft_chocr.html.gz",
+    "https://archive.org/download/romanmissaladapt00unknuoft/romanmissaladapt00unknuoft_page_numbers.json"
+  ],
+  "division_count": 2,
+  "mass_count": 12,
+  "node_count": 78,
+  "citation_count": 28,
+  "files": [
+    "00_Introductory-and-Calendar.json",
+    "01_Ordinary-of-the-Mass.json"
+  ]
+}

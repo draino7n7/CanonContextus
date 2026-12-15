@@ -1,0 +1,1029 @@
+{
+  "schema_version": "1.0.0",
+  "work": "roman-missal",
+  "work_title": "The Roman Missal (1913/1920 Westminster Edition)",
+  "division": "ordo",
+  "division_title": "The Ordinary and Canon of the Mass",
+  "mass_index": [
+    {
+      "division": "ordo",
+      "division_title": "The Ordinary and Canon of the Mass",
+      "mass_id": "ordo.asperges",
+      "mass_title": "Asperges Me and Vidi Aquam"
+    },
+    {
+      "division": "ordo",
+      "division_title": "The Ordinary and Canon of the Mass",
+      "mass_id": "ordo.preparatory",
+      "mass_title": "Preparatory Prayers, Kyrie, Gloria, Collects, Epistle, Gospel, and Creed"
+    },
+    {
+      "division": "ordo",
+      "division_title": "The Ordinary and Canon of the Mass",
+      "mass_id": "ordo.offertory",
+      "mass_title": "Offertory, Lavabo, Orate Fratres, and Additional Secrets"
+    },
+    {
+      "division": "ordo",
+      "division_title": "The Ordinary and Canon of the Mass",
+      "mass_id": "ordo.prefaces",
+      "mass_title": "The Prefaces and Sanctus"
+    },
+    {
+      "division": "ordo",
+      "division_title": "The Ordinary and Canon of the Mass",
+      "mass_id": "ordo.canon",
+      "mass_title": "The Canon of the Mass (Te Igitur through Per Ipsum)"
+    },
+    {
+      "division": "ordo",
+      "division_title": "The Ordinary and Canon of the Mass",
+      "mass_id": "ordo.communion",
+      "mass_title": "Pater Noster, Agnus Dei, Communion, and Private Devotions"
+    },
+    {
+      "division": "ordo",
+      "division_title": "The Ordinary and Canon of the Mass",
+      "mass_id": "ordo.concluding",
+      "mass_title": "Ablutions, Dismissal, Last Gospel, and Thanksgiving After Mass"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "roman-missal:ordo.asperges.01_asperges_me",
+      "mass_id": "ordo.asperges",
+      "title": "Asperges Me",
+      "latin_incipit": "Asperges me, Domine",
+      "rubrics": [
+        "Ofc, SPUIMKIJNG or HOLY WATER HKKOHK THE PAROCHIAL OH SOLKMN MASS ON SUNDAYS. 1. From Trinity to Palm Sunday inclusively."
+      ],
+      "latin_text": "ASPERGES me, Domine, hyssopo, et mundabor; lavabis me, et super nivem dealbabor. Ps. Miserere mei, Deus, secundum magnam misericordiam tuam. Gloria Patri, et Filio, et Spiritui Sancto. Sicut erat in principio, et iiunc, et semper; et in saecula saeculorum. Amen, Repetitur Anth. Asperges me. V. Ostende nobis, Domine, misericordiiim tuam. R. Et salutare tuum da nobis. r. Domine, exaudi orationem meam. R. Et clamor meus ad te veniat, V. Dominus vobiscum. R. Et cum spiritu tuo. Oremus. EXAUDI nos, Domine sancte, Pater omnipotens, aeterne Deus: et mittere digneris sanctum Angel urn tuum de coelis, qui custodiat, foveat, protegat, visitet, atque defendat omnes habitantes in hoc habitaculo. Per Christum torn Dominum nostrum. R. Amen.",
+      "text": "SPRINKLE me with hyssop, JO O Lord, and I shall be cleansed: wash me, and I shall be made whiter than snow. Pa. Have mercy on me, O ( i. d. according to Thy great mercy. Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen. V. Show ns. O Lord, Thy mercy. R. And grant us Thy salvation. P. Lord, hear my prayer, R. And let my crying come to Thee. V. The Lord be with you. R. And with thy spin! Let us pray. GRACIOUSLY hear tin, Holy Lord, Father Almighty, Everlasting God: and vouchsafe to send Thiiib Holy Angel from heaven to guard, cherish, protect, visit, and defend all that are assembled in this house, Through Christ our Lord. Amen.",
+      "notes": [
+        "Antiphon and Psalm verse cite Ps. 50:9, 3; versicle Ostende nobis cites Ps. 84:8."
+      ],
+      "citations": [
+        {
+          "raw": "Ps. 50:9",
+          "label": "Psalm 50:9",
+          "scheme": "vulgate",
+          "osis": "Ps",
+          "chapter": 50,
+          "verse": 9,
+          "target": "douay-rheims:Ps.50.9",
+          "targets": [
+            "douay-rheims:Ps.50.9"
+          ]
+        },
+        {
+          "raw": "3",
+          "label": "Psalm 50:3",
+          "scheme": "vulgate",
+          "osis": "Ps",
+          "chapter": 50,
+          "verse": 3,
+          "target": "douay-rheims:Ps.50.3",
+          "targets": [
+            "douay-rheims:Ps.50.3"
+          ]
+        },
+        {
+          "raw": "Ps. 84:8",
+          "label": "Psalm 84:8",
+          "scheme": "vulgate",
+          "osis": "Ps",
+          "chapter": 84,
+          "verse": 8,
+          "target": "douay-rheims:Ps.84.8",
+          "targets": [
+            "douay-rheims:Ps.84.8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:ordo.asperges.02_vidi_aquam",
+      "mass_id": "ordo.asperges",
+      "title": "Vidi Aquam (Paschaltide)",
+      "latin_incipit": "Vidi aquam egredientem",
+      "rubrics": [
+        "2. From Easter to Whitsunday inclusively.",
+        "Ostcnde nobis &c., 04 tr.frre, hut with. Alleluia added to the V. mU J"
+      ],
+      "latin_text": "VIDI aquam egredienti-m V de templo a latere duxtro, allvluiu; et omnes ad quos wjrvemt.-1111111 ista. salvi facti Hunt, et dicent, alleluia, alleluia. Ps.. Confitemim Domino, quoniam bonus: qaoniam in sseculum misericordia ejus. cUoria &c., Vidi aqnam &c.",
+      "text": "I SAW water flowing from I the right side of the temple, alleluia; and all to whom that water came were saved, and they shall say, alleluia, alleluia. Pa. 0 praise the Lord, for He is good for His mercy endureth for ever. Glory &c..",
+      "notes": [
+        "Antiphon and Psalm verse cite Ezech. 47:1-2 and Ps. 117:1."
+      ],
+      "citations": [
+        {
+          "raw": "Ezech. 47:1-2",
+          "label": "Ezechiel 47:1-2",
+          "scheme": "vulgate",
+          "osis": "Ezek",
+          "chapter": 47,
+          "verse": 1,
+          "verse_end": 2,
+          "target": "douay-rheims:Ezek.47.1",
+          "targets": [
+            "douay-rheims:Ezek.47.1",
+            "douay-rheims:Ezek.47.2"
+          ]
+        },
+        {
+          "raw": "Ps. 117:1",
+          "label": "Psalm 117:1",
+          "scheme": "vulgate",
+          "osis": "Ps",
+          "chapter": 117,
+          "verse": 1,
+          "target": "douay-rheims:Ps.117.1",
+          "targets": [
+            "douay-rheims:Ps.117.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:ordo.preparatory.00_devotions_before_mass",
+      "mass_id": "ordo.preparatory",
+      "title": "Devotions Before Mass",
+      "rubrics": [
+        "Private prayer for the laity before Mass (p. 2)."
+      ],
+      "text": "GRANT us, we beseech Thee, O Lord, to be present at this great Sacrifice with becoming reverence and de votion; and to offer it up in a manner acceptable to Thee in memory of the Passion and Death of Thine only- begot ten Son; for the greater honour and glory of Thy Name; in thanksgiving for all Thy benefits; in satisfaction for our sins; and to obtain, for the living and departed, all requisite graces and blessings: especially... Ma v these intentions be pleasing to Thee, O Lord; and do Thou graciously hear our prayers: through Christ OUT Lord. Amen,"
+    },
+    {
+      "id": "roman-missal:ordo.preparatory.01_prayers_at_foot_of_altar",
+      "mass_id": "ordo.preparatory",
+      "title": "Prayers at the Foot of the Altar (Introibo and Judica Me)",
+      "latin_incipit": "In nomine Patris",
+      "rubrics": [
+        "Standing at the foot of the Altar, the Priest makes the sign f the L'ruu, and, in an audible voice, says;",
+        "Ps. 42 (omitted from Passion Sunday to Maundy Thursdnt/ inclu' sively, and in Masses for the Dfrtd)."
+      ],
+      "latin_text": "IN Nomine Patris, et Filii, et Spiritus Sancti. Amen. Priest. Introibo ad altare Dei: Clfi-l. Ad Deum qui la titi--.it juventutem me- a i u JUDICA me, Deus, et disfj ceme causam meam de gente non sancta:;i IH-J a: ab homine iniquo et doloso erue me. d. Quia tu es, Deus, fortitndo UK!i; qtiare me repulisti? et quare tristia incedo, dum affligit me inimicus? P. Emitte lucem tuam et veritatem tuam: ipsa me deduxerunt et adduxerunt in mniitt'Tii -:i in -Hi n i 1 11 1 mi. et ill tabernacula tua. ('. Et introUxi ad altare Dei: ad Dt-um qni lH-titioat juventutem in iiM-am. P. Confitebor tibi in cithara, Deus, Delia menu: quare tristis es, anima mea? et quare conturbas me? ' '. Spera in Deo, quoniam adhuc fontitelxir illi: salutarc vultus mei, et Deus uieufi. P. Gloria Patri, et Filio, et Spiritui Sancto. C. Sicut erat in principio, et mine, et semper, et in saecula saeculorum. Amen. P. Introibo ad altare Dei: C. Ad Deum qui laetificat juventutem meam. P. Adjutorium nostrum in nomine Domini: C. Qui fecit coelum et ter rain.",
+      "text": "IN the Name of the Father, and of the Son, and of the Holy Ghost. Ani.-ii. I will go in to the altar of God: To God who giveth joy to my youth. TFDGE me, O God, and distin- guish my cause from the nation that is not holy: from the unjust and deceitful man deliver me. For Thou, God, art my Htrriigth; why hast Thou cast me off? and why go I Korrowful whilst the enemy afflicteth me? Send forth Thy hit and Thj- truth: they have led me and brought me unto Thy holy hill, and into Thy taber nacles. And I will go in to the altar of God: to God who gi giveth joy to my youth. 1 will praise Thee on the harp, O (God, my God: why art tin m sad, O my soul? and why disquietest thou me? Hope in (Jod, for I will yet praise Him: the salvation of my count) countenance, and my God Glory be to the Father, and to the' Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen. I will go in to the altar of God; To God, who giveth joy to my youth. Our help is in the Name of the Lord: Who made heaven and earth.",
+      "notes": [
+        "Recites Ps. 42:1-5 (Psalm 43 in modern numbering) and Ps. 123:8."
+      ],
+      "citations": [
+        {
+          "raw": "Ps. 42",
+          "label": "Psalm 42",
+          "scheme": "vulgate",
+          "osis": "Ps",
+          "chapter": 42,
+          "granularity": "chapter",
+          "target": "douay-rheims:Ps.42",
+          "targets": [
+            "douay-rheims:Ps.42"
+          ]
+        },
+        {
+          "raw": "Ps. 42:1-5",
+          "label": "Psalm 42:1-5",
+          "scheme": "vulgate",
+          "osis": "Ps",
+          "chapter": 42,
+          "verse": 1,
+          "verse_end": 5,
+          "target": "douay-rheims:Ps.42.1",
+          "targets": [
+            "douay-rheims:Ps.42.1",
+            "douay-rheims:Ps.42.2",
+            "douay-rheims:Ps.42.3",
+            "douay-rheims:Ps.42.4",
+            "douay-rheims:Ps.42.5"
+          ]
+        },
+        {
+          "raw": "Psalm 43",
+          "label": "Psalm 43",
+          "scheme": "vulgate",
+          "osis": "Ps",
+          "chapter": 43,
+          "granularity": "chapter",
+          "target": "douay-rheims:Ps.43",
+          "targets": [
+            "douay-rheims:Ps.43"
+          ]
+        },
+        {
+          "raw": "Ps. 123:8",
+          "label": "Psalm 123:8",
+          "scheme": "vulgate",
+          "osis": "Ps",
+          "chapter": 123,
+          "verse": 8,
+          "target": "douay-rheims:Ps.123.8",
+          "targets": [
+            "douay-rheims:Ps.123.8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:ordo.preparatory.02_confiteor_and_absolution",
+      "mass_id": "ordo.preparatory",
+      "title": "Confiteor, Absolution, and Prayers Ascending the Altar",
+      "latin_incipit": "Confiteor Deo omnipotenti",
+      "rubrics": [
+        "The Priest here says the Confiteor, to which the Clerk answers:"
+      ],
+      "latin_text": "MISEREATUR tui omnipotens Deus, et dimissis peccatis tuis, perducat te ad vitam aeternam. P. Amen. The Clerk then repeats CONFITEOR Deo omnipoi 1 tenti, bcata' Maria' sem per virgini, beato Michaeli Joanni Archangelo, beato Baptistae, sanctis Apostolis Petro et Paulo, omnibus Sanctis, et tibi, Pater: quia peccavi nimis cogitatione, verbo, et opere, mea culpa, mea culpa, mea maxima culpa. Ideo precor beatam Mariam semper virgiuem, beatum Michaelem Archangelum, beaturn Joannem Baptistam, sanctos Apostolos Petrum et Paulum, omnes Sanctos, et te, Pater, orare pro me ad Dominum Deum nostrum. TISEREATURvestriomui ill potens Deus, et dimisi peccatis vestris, perducat vos id vitam aeternam. C '- Amen, TNDULGENTIAM, absolutionem tionein, et remissionem peccatorum nostrorum, tri bu nt nobis omnipotens et luisericors Dominus. C. Amen. F. Deus, tu conversus vivificabis nos: C. Et plebs tna In t:ititur in te. P. Ostende nobis, Domini-, nnserirordiain tuam: bis..'. Et salutare tmim da iio/'. Dcmiiiie, exaudi oraa'outin inwun: f '. Et clamor loeiiB ad te veniat. P. Dominus vobiscuiu: ( '. Et nun tqiritu tuo. P. Oremus. Al'l I-'. 1 1 u nobis, quaesumus Domitic, iniqnitatce nostras ntl Sancta Sajictrum puris mereamur mcnti bus introire. 1't-r Christum Dominum noHtrmn..Jiien 01.'AMI'S te, Pomine, per merita Sanctorum tuorum quorum rcliqm'n' hie Hunt, et omnium Sanctorum, ut indtilgerc digneris omnia peccnta mea. Amen.",
+      "text": "MAY Almighty God have mercy on thee, and, forgiving thee thy sins, bring: thee to life everlasting. Amen. the Confiteor: T CONFESS to Almighty God, to blessed Mary ever-virgin, to blessed Michael the Archangel, to bless ed John the Baptist, to the holy Apostles Peter and Paul, to all the Saints, and to thee, Father, that I have sin ned exceedingly, in thought, word, and deed, through my fault, through my fault, through my most grievous fault. Therefore I beseech blessed Mary ever-virgin, blessed Michael the Arch angel, blessed John the Bap tist, the holy Apostles Peter and Paul, all the Saints, and thee, Father, to pray to the Lord our God for me. If AY Almighty #od have mercy 011 you. and, forgiving you your sins, bring you to life everlasting. Amen If AY the almighty and mer- ciful Lord grant us the pardon, absolution, and re mission of our sins. Amen. Turn Thee, 0 God, and quicken us: And Thy people shall re joice in Thee. Show us, O Lord, Thy mercy:. tion. And grant us Thy salvation. Lord, hear my prayer: And let my crying come to Thee. The Lord be with you: And with thy spirit. Let us pray. When body '- Altar: TAKE away from us our iniquities, we Thee, ( Lord; that we may be made worthy to enter with pure minds into the Holy of llo lirist our Lord. Amen. TVE beseech Thee, () Lord, V. Y by the merits of those of Thy Saints whose relics are here, and of all the Saints, vouchsafe to for:ie us all our sins. Amen.",
+      "notes": [
+        "Versicles Deus, tu conversus and Ostende nobis cite Ps. 84:7-8."
+      ],
+      "citations": [
+        {
+          "raw": "Ps. 84:7-8",
+          "label": "Psalm 84:7-8",
+          "scheme": "vulgate",
+          "osis": "Ps",
+          "chapter": 84,
+          "verse": 7,
+          "verse_end": 8,
+          "target": "douay-rheims:Ps.84.7",
+          "targets": [
+            "douay-rheims:Ps.84.7",
+            "douay-rheims:Ps.84.8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:ordo.preparatory.03_introit_and_kyrie",
+      "mass_id": "ordo.preparatory",
+      "title": "Introit Rubrics and Kyrie Eleison",
+      "latin_incipit": "Kyrie eleison",
+      "rubrics": [
+        "In -,,1'iun Masses the Altar is here incensed. The Priest th,i goes to the I'ft (or Spittle) tide of' the Altar,, and making the sign of the Cross, reads Introit T: which with the OOLLKCT, EPISTLK, Go 3 PEL, and other varying portions of the Matt will be found, according to the Day or feast, either in the Proper of the Beaton, or '. n the Common or Proper of the Saints. In the INTROIT note. that Glory bu to the Father, Ac., is said after he Psalm-verse of the Introit; ami that the Introit is then rf repeated at far as the Psalm exclusively., The i ia it, however, omitted during Passion and Holy Wtiks. and in Masses for the Dead.",
+        "After the Introit the Priest returns to the. middle. of the Attar, returns s-it/s alternately with the Clerk:"
+      ],
+      "latin_text": "Kyrie eleLson, thrice; Christc clcison, thrice; Kyrie eleison, thrice.",
+      "text": "Lord, have mercy on us. Christ, have mercy ou us. Lord, have mercy on us."
+    },
+    {
+      "id": "roman-missal:ordo.preparatory.04_gloria_in_excelsis",
+      "mass_id": "ordo.preparatory",
+      "title": "Gloria in Excelsis Deo",
+      "latin_incipit": "Gloria in excelsis Deo",
+      "rubrics": [
+        "Tht Gloria in excelsis is said on all Sundays, those in Advent, ind from Septuagrsima to Palm Sunday excepted; throughout Kasteriime; and on all 'feasts,' unless otherwise directed. It is not said or the Sundays in Advent, nor on those from Septuagesima to Palm Sunday; in Musses for the Diad; nor, unless otherwise directed, in Votive Mattes, on ' ferias ' out of Easter, or fasting Vigils",
+        "And at the left side of the Altar, saying first, Oremns, Let us pray he reads the COLLECT (or Collects), the KPISTLE, and the GRADUAL. The first and last Collects, unless otherwise directed, art- concluded with, Through our Lord Jesus Christ Thy Son, who with Thee li giveth and reigneth in the unity of the Holy Ghost God, world without end. Amen. Should, how.ver, the Prayer be. addressed to God the Son, or reference he made to Him at the end of the prayer, the Collect is con cluded, Who livest and reignest with God the Father in the unity of the Holy Ghost God, world without end. Amen; or. Who with Thee liveth and reigneth in the unity. &c."
+      ],
+      "latin_text": "GLORIA in excelsis Deo: Et in terra pax hoiiii-libus bom? voluntatis. Laudamus te: Benedicimus te: Adoramus te: Glorificamus te. Gratias agimus tibi propter magnam gloriam tuam: Domine Deus, Rex coelestis: Deus Pater omnipotens. Domine Fili unigenite Jesu Christe: Domine Deus, Agnus Dei, Filius Patris: Qxii tollis peccata mundi, miserere nobis. Qui tollis jK'ccata mundi,STiscipe deprecationem nostram. Qui sedes ad dexteram Patris, miserere nobis. Quoniam Tu solus sanctus: Tu solus Dominus: Tu solus altissimus, Jesu Christe: Cum Sancto Spiritu, in gloria Dei Patris. Amen. Thi.n, turning P. Dominus vobiscum: C. Et cum spiritu tuo.",
+      "text": "p LORY be to God on high, and on earth peace to men of good will. We praise Thee, we bless Thee, we adore Thee, we glorify Thee. We give Thee thanks for Thy great glory, () Lord God. Heavenly King God the Father Almighty. ( Lord, the only-begotten Son. Jesu Christ; O Lord God, Lamb of God, Son of the Father, that takest away the sins of the world, have mercy on us. Thou that takest away the sins of the world, receive our prayer. Thou that sittest at the right ham of the Father, have mercy on For Thou only art holy; Thou only art the Lord; Thou only most high, O Jesu Christ, with the Holy Ghost, in the glory of God the Father. Amen. to tlit People, the Priest says, The Lord Je with you: And with thy spirit.",
+      "notes": [
+        "Opening hymn cites Luke 2:14."
+      ],
+      "citations": [
+        {
+          "raw": "Luke 2:14",
+          "label": "Luke 2:14",
+          "scheme": "vulgate",
+          "osis": "Luke",
+          "chapter": 2,
+          "verse": 14,
+          "target": "douay-rheims:Luke.2.14",
+          "targets": [
+            "douay-rheims:Luke.2.14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:ordo.preparatory.05_additional_collects",
+      "mass_id": "ordo.preparatory",
+      "title": "Additional Collects (Rules, Seasons, and Prayers 1-13)",
+      "rubrics": [
+        "ADDITIONAL COLLECTS. On feasts of, and above, the rank of 'double,' ons Collect only it to/id, unless a ' commemoration ' /iaj to M made of a Sunday, or \"feria, or of a feast occurring on VM same day. On Sundays within an Octave, tiro Collects are said; on ordinary Sunday! and 'Mint doubles,' three; on ' simples ' and 'ferias.' three, fire, or even sn-cn. The 2nd and 3rd Collects to be thus said, vary with the season of the year, and are given below. Collects for a special purpose may bt added to the appointed Col lect or Collects, on all days, Doublet of the 1st class, &c., excepted. When, on a Sunday, the Mass of a feast it said instead of the Sunday Matt, the Sunday is commemorated. And similarly, a minor ff ust, a week-day in Advent or Lntt, an Ember or Rogation day, nr a day within an Octave, is commemorated when superseded by a other feast. See paragraph 5, page xii, and the Table,paje XT! When, on a Sunday or Semi-donbi,', mf, commemoration has bent made, t/ie 2nd of the Collects 'for the.V\"son ' is omitted; and when two commemorations have been made., both those Collects are omitted. The 2nd and 3rd Collects appointed for the several Seasons are: Advent. 2nd, No. I of It V. Mary. 3rd, for Church, or Pope. From Christmas to the Purification. 2nd, No. 2 of B.V.M. 3rd, for Church, or Pope. From the Purification to Ath-Wedueflday exclus. 2nd, Defend. 3rd, at the I'riett't choice. From Ash-Wednesday to Passion Sunday exclus.. 2nd, Defend. 3rd, for the Living and Departed. From Passi ' n -H u n d:ty to Wednosday in Holy-Woek, '2nd, for Church, or Popf. A'o third. Wednesday to Saturday in Easter Week. 2nd, for Church, or Pope. No third. From after Low-Sunday to Whltaun-eve excli ihi voly. 2nd, A'o. 8 of B VM. 3rd, for Church, or Pope, Wednesday to Saturday in Whitnun -Week. 2nd, for Church, or Pope. A'o third. From after Trinity-Sunday to Advent. 2nd, Defend. Snf, at the. Prifst's choice. On Vlib, and Weekdays within Octaves (those of BVM and All Saints' Kuxpttd, when 2nd Coil, is of the Holy Ghost), 2nd, of B VM. 3? d, for Church, or Pope."
+      ],
+      "text": "1. Of the B.V. Mary: Oftht O GOD, who wert pleased that Thy Word should, at the message of the Angel, take flesh in the womb of the blessed Virgin Mary; grant that we Thy suppliants, who believe her to be truly the Mother of God, may be helped by her intercession with Thee.\n\n2. Of the B.V. Mary (Another): 0/t)u GOD, who, by the fruitful virginity of blessed Mary, hast bestowed upon the human race the rewards of eternal salvation; grant, we beseech Thee, that we may feel that She is interceding for us, through whom we have attained to receive the Author of Life, Jesus Christ Thy Son, our Lord, who with Thee liveth, &c.\n\n3. Of the B.V. Mary (Eastertide to Advent): GRANT us, Thy servants, we beseech Thee, O Lord God, to enjoy perpetual health of mind and of body; and by the glorious intercession of blessed Mary ever-virgin, to be delivered from present sadness, and to rejoice in eternal gladness.\n\n4. For the Church: the OF Thy Church, do Thou, we beseech Thee, O Lord; mercifully hear the prayers; that all adversities and errors being removed, she may serve Thee in secure liberty.\n\n5. For the Pope: O GOD, of all the faithful the Pastor and Ruler, graciously look upon Thy servant N., whom Thou hast been pleased to set as Pastor over Thy Church; grant him, we beseech Thee, both by word and example to benefit those over whom he is set, that together with the flock committed to him, he may come to life everlasting.\n\n6. To ask the prayers of the Saints: Toaskthf. DEFEND us, we beseech Thee, O Lord, from all jj dangers of mind and of body; and by the intercession of the blessed and glorious ever- virgin Mother of God Mary, and of blessed Joseph: of Thy blessed Apostles Peter and Paul: of blessed N. (the Patron Saint), and of all Thy Saints, graciously grant us health and peace, that all adversities and errors being removed, Thy Church may serve Thee in secure liberty.\n\n7. For the Living and Departed: the ALMIGHTY and everlasting God, who hast do dominion over the living and the dead, and mercy to all whom Thou foreknowest to be Thine by faith and good works; we humbly beseech Thee, that they for whom we purpose to offer our prayers, whether this present world still detains them in the flesh, or the world to come hath already received them bereft of their bodies, may by the intercession of all Thy Saints, and the ten derness of Thy compassion, obtain the pardon of all their sins.\n\n8. Of the Holy Ghost: O GOD, who by the enlightening of the Holy Holy Ghost. Ghost, didst teach the hearts of the faithful: grant us by the same Spirit to relish what is right, and ever to rejoice in His comfort.\n\n9. In Thanksgiving: thanks- O GOD, whose mercies are without number, and the treasure of whose goodness is inexhaust ible, we give Thee thanks for the gifts conferred upon us by Thy most gracious Majesty; ever imploring Thy mercy not to forsake those whose prayers Thou hast granted, but to dispose them for the rewards to come.\n\n10. In any want: O GOD, our refuge and strength, and Thyself the Author of all good, give ear to tin' devout prayers of Thy Church; and grant that what we ask with faith, we may effectively obtain.\n\n11. In any calamity: DISREGARD not, we beseech Thee, Almighty calamity. God, Thy people who cry to Thee in their being appeased, for the glory of Thy Name, succour them in their tribulation.\n\n12. For peace: O GOD, from whom holy desires, right counsels, Poce. and just works proceed, give unto Thy ser vants that peace which the world cannot give; that our hearts being devoted to Thy commandments, and the fear of enemies removed, our times may, by Thy protection, be peaceful\n\n13. For any departed: any INCLINE Thine ear, O Lord, to the prayers with departed. which we humbly besi ech Thy mercy, to grant unto the soul of Thy servant -V., whom Thou hast bid to pass from this world, a place of light and peace; and to com mand that he (she) may be joined to the fellowship of Thy Saints."
+    },
+    {
+      "id": "roman-missal:ordo.preparatory.06_epistle_and_gospel_prayers",
+      "mass_id": "ordo.preparatory",
+      "title": "Epistle Rubrics, Munda Cor Meum, and Gospel",
+      "latin_incipit": "Munda cor meum",
+      "rubrics": [
+        "AT THE EPISTLE. The Priest prefaces the reading of the Epistle with: Lectio Kpistolw beati Psiuli Apostoli ad Romanos, or, Lectio Actuum Apostolorum, or, Lectio Isaiae Prophetae, A Lesson from the Epistle of blessed Paul the Apostle to the Romans, nr, A Lesson from the Acts of the Apostles, or, A Lesson from the Prophet Isaias, or otherwise, at the case may be. At the end of the Epistle the Clerk says, Deo gratias, Thanks be to God: and, after the Gradual, transfers the Missal to the right side of the Altar. At THE GOSPEL. After Alleluia (or TRACT in Lent), the Priest returns to the middle",
+        "Then going to the. right side of the Altar, whither the Clerk has mean while transferred the Missal, the Priest reads the GOSPEL, says:"
+      ],
+      "latin_text": "tftttf. Altar, and boieixy down, says: MUNDA cor meum ac labia mea. omnijwrtenH Deus. qui labia Isaiw I'rojdietn mloulo inimdu.st i ignito: ita im tua pnita miHerntione dipnanmniKlare, ut sanctum Eiitug.-liniii ttniin dime valctun mint uin Per Christum Dominum nostrum. Amen. TUBE, Domine, benedicere: fj Dominus sit in corde meo, et iri labiis meis: ut digne et competenter anauntiem Evnngeh'um suum. Amen. he. commences it, P. Dominus vobiscum: C. Et cmn spiritu tuo. P. Sequentia for Initinm) Sancti Evangelii secundnm.V. C. Gloria tibi, Domine. At the end of the Gospel the. Laus tibi, Christ e. Thf. Priest, kissing Per Evangeliea dicta deleantur nostra delicta.",
+      "text": "CLEANSE my heart and my I lips, Almighty G.nl, who didst cleanse the lips of the I'rophet Isniaa with a 1 ITU coal coal; and through Thy (gracious mercy, vouchsafe HO to purify mo. that I may worthily announce Thy holy Gospel. Throagb Chriwt.mi VOUCHSAFE to bless me, V. O Lord: The Lord be in my heart and on my lips, that I may worthily and fittingly proclaim His GospeL Amen. The Lord be with you: And with thy spirit. A passage from (or The be ginning of ) the Holy Gospel accordin.c to N. Glory 'be to Thee, O Lord. Cleric answers, Praise be to Thee, 0 Christ. the. Book, says, Through the words of the Gospel be our sins blotted out.",
+      "notes": [
+        "Munda cor meum cites Isa. 6:6-7."
+      ],
+      "citations": [
+        {
+          "raw": "Isa. 6:6-7",
+          "label": "Isaias 6:6-7",
+          "scheme": "vulgate",
+          "osis": "Isa",
+          "chapter": 6,
+          "verse": 6,
+          "verse_end": 7,
+          "target": "douay-rheims:Isa.6.6",
+          "targets": [
+            "douay-rheims:Isa.6.6",
+            "douay-rheims:Isa.6.7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:ordo.preparatory.07_nicene_creed",
+      "mass_id": "ordo.preparatory",
+      "title": "The Nicene Creed (Credo)",
+      "latin_incipit": "Credo in unum Deum",
+      "rubrics": [
+        "And returns to the middle of the Altar, where, if it is to be said. he recites the Creed. THE NICENE CREED is said on all Sundays: on all feasts of Our Lord, the Hlf.sstd Virgin, the Angels, Apostles, Evangelists, and Doctors of the Church: the feast of All Saints: the feasts of the Patron and Dedication of a Church: and during the Octaves of all these feasts when they have one; on the feast of St. Alai'i/ Magdalen, and u Jew other days."
+      ],
+      "latin_text": "Deuni: in unum Patrem onmipotentem, factorem coeli et terra?, visibilium omnium et invisibilium. Et in unum Dominum Jesum Christum, Filium Dei unigenitum. Et ex Patre naturn ante omnia saeculorum. Deum de Deo, lumen de lumine, Deum verum de Deo vero. Genitum non factum, consubstantialem Patri, per quem omnia facta sunt. (ui propter nos homines, et propternostram salutem descendit de coelis. Et incarnatus est de Spiritu Sancto ox Mnria Virgine; ET HOMO FACTUS EST. Crucifixus etiam pro nobis sub Pontio Pilato, passus, ft sepultus est. Et resurrexit tertia die, secundum Scripturas. Et ascendit in coelum; si-ilrt ad dexteram Patris. Et iterum venturus est cum gloria, judicare vivos et mortuos; cujus regni uon erit finis. Et in Spirituin Sanctum, Dominum et viviucoiitem, qui ex Patre Filioque procedit. Qui cum Patre et Filio siniul adoratur et couglorificatur; qui locutus est per Prophetas. Et unam i.'u ( 'ittlioliriiiu ft Ajostolicam Ecclesiam teor i in i tin Buptihina in reluissiouem peccatorum. Et expecto resurrectionem mortuorum, et itaui venturi b.iculi. Ain.n. P. Dominus vobiscum: C. Et cum spiritn tuo. P. Oremus.",
+      "text": "f BELIEVE in one God, the JL Father Almighty, Maker of heaven and earth, of all things visible and invisible. And in one Lord Jesus Christ, the only-begotten Son of God, and born of the Father before all ages; God of God, light of light, true God of true God; begotten not made; consubstantial with the Father; by whom all things were made, Who for ns men, and for our salvation, came down from heaven; and was incarnate by the Holy Ghost of the Virgin Mary; AMD WAH MAIB MAN. He was crucified also for us under Pontius Pilate, He suffered, and was buried, Anil the third day He rose a::un according to the Scriptures; and ascended into heaven; sitteth at the ri;ht hand of the Father; and shall come again with glory to judge the living and the dead; of whose kingdom there shall he no end. And in the Holy Ghost, the Lord and lifegiver, who proceedeth from the Father and the Son; who with the Father and the Son together is adored and glorified; lio spoke by tin holy Catholic prophets. Aiu:md Apostolic (,'hurch. 1 con fess one Baptism for the re mission of sins. And I look for the resurrection of the dead, an.l the life of the world to mi in-. Amen. The Lord be with you: And with thy spirit. Let us pray/"
+    },
+    {
+      "id": "roman-missal:ordo.offertory.01_offertory_verse_and_host",
+      "mass_id": "ordo.offertory",
+      "title": "Offertory Verse Rubrics and Offering of the Host",
+      "latin_incipit": "Suscipe, sancte Pater",
+      "rubrics": [
+        "The Priest that says the Offertory Verse, which varies with the Day av Frn.it occurring. -?kt following Verse may bf substituted by those who ilu not any the one proper to the Day: Perfect Thou my goings in Thy paths, that my footsteps be not moved: incline Thinoear, an'l i..-.tr.. ii to in/ wilt-tin: show forth Thy wonderful Thou who savest them that trust iu Theo, PRAYERS AT THE OFFERING OF THE BREAD AND WINE. Thffirtt of Uie following Prayers the Print says in UK middle of inrr the Host; the second at the left riil; tr/Mtt the Altar whilst nffr infj the tfivr nn-l a littlf wiitrr into the Clmtirr; the th'ml. after returning to the mid/lie of the Altar, tahiUt offering the Chaliee; Ux other tioo irhilit bowing l\"u n, and then itretchinff out hit hands."
+      ],
+      "latin_text": "OUSCTl'E, sancte Pater, SCTl'E, 0 omnipotens a-tenie Deus, hanc immaculatam Hostiam, quam ego indignus famulus tuus offero tihi Deo meo vivo nt vero, pro innunierabilibus peccatis et otfensiouibus et negligentiis meis, et pro omnibus circumstantibus, sed et pro omnibus fidelibus Christianis, vivis atque defunctis: ut mihi et iUis proficiat ad salutem in vitam aeternam. Amen.",
+      "text": "RECEIVE, O holy Fathei; It almighty and everlasting God, this Host without spot, which I, Thine unworthy servant, offer unto Thee my living and true God, for mine innumerable sins, offences, and negligences: as also for all here present, and for all faithful Christians living and departed: that to me and to them it may be profitable unto life everlasting. Amen.",
+      "notes": [
+        "Substitute Offertory verse ('Perfect Thou my goings in Thy paths') cites Ps. 16:5-6."
+      ],
+      "citations": [
+        {
+          "raw": "Ps. 16:5-6",
+          "label": "Psalm 16:5-6",
+          "scheme": "vulgate",
+          "osis": "Ps",
+          "chapter": 16,
+          "verse": 5,
+          "verse_end": 6,
+          "target": "douay-rheims:Ps.16.5",
+          "targets": [
+            "douay-rheims:Ps.16.5",
+            "douay-rheims:Ps.16.6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:ordo.offertory.02_water_wine_and_chalice",
+      "mass_id": "ordo.offertory",
+      "title": "Mingling of Water and Wine, Offering of the Chalice, and Veni Sanctificator",
+      "latin_incipit": "Deus, qui humanae substantiae",
+      "latin_text": "DEUS, qui humanae sub stantive dignitatem mirabiliter condidisti,et mirabilius reformasti: da nobis per hujus aqure et vini mysterium, ejus divinitatis esse consortes, qui humanitatis nostrum fieri dignatus est particeps, Jesus Christus Filius tuns Dominus noster: qui tecum vivit et regnat in unitate Spiritus Sancti Deus, per omnia saeculorum sseculorum. Amen. OFFERIMUS tibi, Domine, Calicem salutaris, tuani deprecantes clementiam, ut in conspectu divinie Majestatis tuie pro nostra et totius mundi salute cum odore suavitatis ascendat. Amen. Fspiritu humilitatis, et in animo contrito, suscipiamur a te, Domine; et sic nat Sacrificium nostrum in conspectu tuo hodie, ut placeat tibi, Domine Deus. VENI, Sanctificator, omniiotens atenie Deus, et benedic hoc Sacrificium, tuo sancto nomini praeparatum.",
+      "text": "O GOD, who didst wonder fully create and dignify the human race, and hast still more wonderfully reformed it: grant that by the mystery I this water 'and wine, we may be made partakers of His Godhead who vouchsafed to become partaker of our manhood, Jesus Christ Thy Son our Lord, who with Thee liveth and reigneth in the unity of the Holy Ghost God, world without end. Amen. WE offer unto Thee, O Lord, the Chalice of Salvation, beseeching Thy clemency that into the sight of Thy Divine Majesty it may ascend with the odour of sweetness, for our salvation and that of the whole world. Amen. 1 the spirit of humility and with a contrite heart, let us be received by Thee, O Lord: and so let our Sacrifice be made before Thee this day, that it may be pit- using to Thee, O Lord God. COME, Thou Sauctifier. alJ mighty ami rti -rnal God. and bless this Sacrifice prepared for Thy holy Name."
+    },
+    {
+      "id": "roman-missal:ordo.offertory.03_incensation_prayers",
+      "mass_id": "ordo.offertory",
+      "title": "Prayers at the Incensation (Solemn Mass)",
+      "latin_incipit": "Per intercessionem beati Michaelis",
+      "rubrics": [
+        "At Solemn Masses the Bread and the Altar are here incensed, with the following Prayers:"
+      ],
+      "latin_text": "PER intercessionem beati Michaelis Archangeli, utantis a dextris altaris inceusi, et omnium Electorum fuionun, incensum istud dignetur Dominus beuedicere, et in'odorem sua-itatis accipere. Per Christum Domiit.im nostrum. Am. n. Inceusum istud a te benefUcturn ascendat ad te, Domine, et descendnt super nos '. iserkordia tur. Dirigatur, Dumine, oratio mea sicut incensum in conspectu tuo: elevatio manuum menrum Hacrificium vespcrtinum. Tone, Domuie, custu.Iiaiii ori meo, et ostium circumstantiae labiis meis, lit non declinet cor ineum in verba malitije, ad excusan(?'iw excusatioues in peccatis. A. C. mlat in nobis Domi nus igxem sui amoris, et llaiiiiiiiiiu n t'-rnn- caritcf Is.",
+      "text": "THROUGH the intercession of blessed Michael the Archangel standing at the right hand of the Altar of incense, and of all His Elect, may the Lord vouchsafe to bless this incense, and to re ceive it for an odour of sweet ness. Through Christ our Lord. Amen. May this incense, which Thou hast blest, ascend to Thee, O Lord; and may Thy mercy descend upon us. Let my prayer, () Iord, be directed like 'incense in Thy sight; the lifting up of my hands as an evening sacrifice. Set a watch, () Lord, before my mouth, and a door round about my lips: that my heart incline not to evil words, to make excuses in sins. May the Lord kindle in us the fire of His love, and the flame of everlasting charity. An;, -ii.",
+      "notes": [
+        "Dirigatur and Pone, Domine cite Ps. 140:2-4."
+      ],
+      "citations": [
+        {
+          "raw": "Ps. 140:2-4",
+          "label": "Psalm 140:2-4",
+          "scheme": "vulgate",
+          "osis": "Ps",
+          "chapter": 140,
+          "verse": 2,
+          "verse_end": 4,
+          "target": "douay-rheims:Ps.140.2",
+          "targets": [
+            "douay-rheims:Ps.140.2",
+            "douay-rheims:Ps.140.3",
+            "douay-rheims:Ps.140.4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:ordo.offertory.04_lavabo",
+      "mass_id": "ordo.offertory",
+      "title": "At the Lavabo (Washing of Hands)",
+      "latin_incipit": "Lavabo inter innocentes",
+      "rubrics": [
+        "AT THE LAVABO AITD BCMBQUEHT PRAVRRH. to the left side of the Altar f.kt Prittt washes kit.., Pi. 'Ib.-Thf Gloria at Utt and u omit'.td in iututu qf IM Passion during Passion-time, and in Maj+tt for the Dead.)"
+      ],
+      "latin_text": "AHO inter innocentes manus niea.s: et circumdo altare tuuin, Domine: Ut audiam voccm laudis: et enarrem uni versa mirabilia tuo Domine, dilexi decorem domus tua?, et locum habitationis gloriae tuae. Ne pei-das cum impiis, Deus, animam meam; et cum viris saiiguinum vitam meam. In quorum manibus iniquitates sunt: dextera eorum repleta est muneribus. Ego autem in innocentia mea ingressus sum: redime me, et miserere mei. Pes meus stetit in directo: in ecclesiis benedicam te, Domine. Gloria Patri &c.",
+      "text": "T WILl wash my hands J. among the innocent: and compass Thine altar, O Lord: Tnat I may hear the voice of Thy praise: and tell of al! Thy wondrous works. Lord, I have loved the beauty of Thy house: and the place where Thy glory dwelleth. Destroy not my soul with the wicked, 0 God: nor my life with men of blood. In whose hands are iniqui ties: their right hand is filled with gifts. But I have walked in mine innocence: redeem me, and have mercy on me. My foot hath stood in the straight way: in the churches I will bless Thee, O Lord. Glory be to the Father &e.",
+      "notes": [
+        "Liturgical Psalm text from Ps. 25:6-12."
+      ],
+      "citations": [
+        {
+          "raw": "Ps. 25:6-12",
+          "label": "Psalm 25:6-12",
+          "scheme": "vulgate",
+          "osis": "Ps",
+          "chapter": 25,
+          "verse": 6,
+          "verse_end": 12,
+          "target": "douay-rheims:Ps.25.6",
+          "targets": [
+            "douay-rheims:Ps.25.6",
+            "douay-rheims:Ps.25.7",
+            "douay-rheims:Ps.25.8",
+            "douay-rheims:Ps.25.9",
+            "douay-rheims:Ps.25.10",
+            "douay-rheims:Ps.25.11",
+            "douay-rheims:Ps.25.12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:ordo.offertory.05_suscipe_sancta_trinitas_and_orate_fratres",
+      "mass_id": "ordo.offertory",
+      "title": "Suscipe, Sancta Trinitas and Orate, Fratres",
+      "latin_incipit": "Suscipe, sancta Trinitas",
+      "rubrics": [
+        "Whan, returning to the middle of the Altar, he bows down:"
+      ],
+      "latin_text": "SUSCIPE, sancta Trinitas, haiic Oblationem quam tibi offerimus ob memoriam Passionis, Resurrectionis, et Ascensionis Jesu Christi Do mini nostri: et in honorem beatac Marine semper virginis, et beati Jounnis Baptistae, et sanctorum Apostolorum Petri et Pauli, et istorum et omnium Sanctorum: ut illis proficiat ad honorem, nobis autem ad salutem: et iUi pro nobis intercedere dignentur in cctlis, quorum memoriam riam agimus in terris. Per eumdem Christum Dominum nostrum. Amen. When turntny ORATE, fratres, ut ineum ac vestrum Sacrificium: accc ptabile fiat apud Deum Patrem omnipotentem. C. Suscipiat Dominus Saerificium de manibus tin's, ad laudem et gloriam nominis sui, ad utilitatem quoque DOStotiusque Ecclesiae suae. P. Amen.",
+      "text": "RECEIVE, O holy Trinity, this Offering which we make to Thee in memory of the Passion, Kesurrection, and Ascension of our Lord Jesus Christ; and in honour of blessed Mary ever-virgin, of blessed John the Baptist, of the holy Apostles Peter and Paul, of those whose relics are here, and of all the S/iints; that to them it may be for an increase of honour, but to us, of salvation; and that they may vouchsafe to intercede for us in heaven, whose me mory we celebrate on earth. Through the same Christ our Lord. Amen. towards the people.: \"ORETHREN, pray that D this, my Sacrifice and yours, may be acceptable to God the Father Almighty. R. May the Lord receive the Sacrifice from thy hands, to the praise and glory of His Name, and to our benefit, and that of the whole of His holy Church. Amen."
+    },
+    {
+      "id": "roman-missal:ordo.offertory.06_additional_secrets",
+      "mass_id": "ordo.offertory",
+      "title": "The Secret Prayer Rubric and Additional Secrets (1-13)",
+      "rubrics": [
+        "THE PRAYER CALLED SECRET. it said i,i a low voice by the Priest, and varies with the Day or Feast. ADDITIONAL SECBETK. They are said under Uu same conditions as Me Collects, see p. 5, and tin i i' number and ord- r should exactly correspond."
+      ],
+      "text": "1. Of the B.V. Mary: CONFIRM in our minds, we beseech Thee, 0 j Lord, the Mysteries of the true faith; that we who acknowledge Him who was born of the Virgin to be true (rod and true Man, may, by the saving power of His.Resurrection, attain to reach everlasting gladness.\n\n2. Of the B.V. Mary (Another): RECEIVE, we beseech Thee, O Lord, our Offerings and prayers; and, through these heavenly Mysteries, both cleanse us, and mercifully grant what we ask.\n\n3. Of the B.V. Mary (Eastertide to Advent): THROUGH Thy favour, O Lord, and the intercession J. of blessed Mary ever-virgin, may this Oblation present and future prosperity and peace.\n\n4. For the Church: PROTECT, O Lord, us who serve Thy Mysteries; that cleaving to heavenly things, we may serve Thee in mind and in body.\n\n5. For the Pope: LOOK favourably, we beseech Thee, O Lord, Jj upon the Gifts here offered; and with con stant protection govern Thy servant N., whom Thou hast been pleased to set as Pastor over Thy Church.\n\n6. To ask the prayers of the Saints: GRACIOUSLY hear us, O God of our salvaj tion, that by the virtue of this Sacrament Thoti wouldest jrotect us from all enemies of mind and Ixwly; granting us grace now, and glory hereafter.\n\n7. For the Living and Departed: O GOD, to whom only is known the number of the elect to be placed in everlastin/ bliss; grant, we beseech Thee, that by the int. -n-, s i..n of all Thy Saints, the Book if blessed predestination may ever retain the names Ixith of all those whom we have had commended to our prayers, and of all the faithful in general.\n\n8. Of the Holy Ghost: SANCTIFY, we beseech Thee, O Lord, the the Gifts WP offer; and purify our hearts by enlightening of the Holy Ghost.\n\n9. In Thanksgiving: thanks- RECEIVE, O Lord, the savour of this Sacrifice together with our thanksgivings, and vouchsafe henceforth to guard from all adversity those whose prayers Thou hast been pleased to hear; and grant that they maybe strengthened hi Thy service and love.\n\n10. In any want: any GRANT, O merciful God, that this salutary j Oblation may both free us from our own sins, and shield us from all adversities.\n\n11. In any calamity: any GRACIOUSLY accept, O Lord, the Offerings j by means of which Thou art willing both Thyself to be appeased, and that deliverance should come to us with loving efficacy\n\n12. For peace: O GOD, who sufferest not that any terrors j should disturb those nations that believe in Thee; vouchsafe to accept the prayers and offerings of this Thy people; that peace being granted through Thy loving goodness, Christian territories may be secure from every enemy.\n\n13. For any departed: any GRANT, we beseech Thee, O Lord, that the j soul of Thy servant N. may benefit by this Oblation, by whose immolation the whole world was released from sin."
+    },
+    {
+      "id": "roman-missal:ordo.prefaces.00_dialogue",
+      "mass_id": "ordo.prefaces",
+      "title": "The Preface Dialogue (Sursum Corda)",
+      "latin_incipit": "Per omnia saecula saeculorum",
+      "rubrics": [
+        "THE PREFACE. * The special parts for certain feasts and seasons, marked *, are fo be inserted or added at * in Preface No. 3. The Priest, concluding the last Secret with Through our Lord &c.t raises his voice when he comes to the words,"
+      ],
+      "latin_text": "PER omnia ssecula saeculorum. C. Amen. P. Dominus vobiscuni: (!. Et cum spiritu tuo. P. Sursum corda: C. Habemus ad Domiuum. P. Gratias ugamus Domino Deo noatro: 0. Dignum et justum est.",
+      "text": "WORLD without end. VV Amen. The Lord be with you: And with thy spirit. Let us lift up our hearts: We do lift them up to the Lord. Let us give thanks to the Lord our God: It is meet and just."
+    },
+    {
+      "id": "roman-missal:ordo.prefaces.01_trinity",
+      "mass_id": "ordo.prefaces",
+      "title": "1. Preface of the Most Holy Trinity",
+      "latin_incipit": "Vere dignum et justum est",
+      "rubrics": [
+        "On Trinity Sunday and all Sundays which have none proper."
+      ],
+      "latin_text": "VERE dignum et justum est, aequum et salutare, nos tibi semper et ubique gratias agere, Domine sancte, Pater omnipotens, Dean: Qui cum Filio tiio ot Spiritu Sancto onus es Deus, uuus es Do minus: non in mans sin-n Uritntc perHome. sed in unius triiiitute Hubstuntirc. Quod enim de tua gloria, revelante ie, credimuH, hoc de Filio tuo, hoe de Spiritu Sancto. trine differentia discretions Hentimns. Ut in confessione verae st'inpitermrqne Deitnvis, et in personis proprirtas, et in essentia unitos, et in una Majestate adoretur aequalitas. Quam laudant AnpeH atque Archangeli, Cheru- riiliini qooque ac Seraphim; qui non cossant claniarc quotMif. una voce dicentes, &c.t p. 18.",
+      "text": "IT is truly meet and just, J. right and salutary, that we should at all times and in all places give thanks unto Thee Holy l.m-,1. F.ith.T. Mn Everlasting God: Who to gether.vitli Thine only-begotten Son and the Holy (Ghost art one God and one Ixird; not in the singleness of one person, but in the trinity of one substance. Forthat which, by Thy revelation, we believe of Thy glory, the same also do we hold as to Thy Son, the same as to the Holy Ghost, without difference or distinc tion. That in the confession ol the true and everlastinp(iurlhead, distinction in Persons, unity in Essence, and equality in Majesty may be adored: which the Angels and Arch angels, the Cherubim also and Seraphim praise; who cease not daily to cry out, with one voice: saying, Holy it-c., p. 18."
+    },
+    {
+      "id": "roman-missal:ordo.prefaces.02_common",
+      "mass_id": "ordo.prefaces",
+      "title": "2. Common Preface",
+      "latin_incipit": "Vere dignum et justum est",
+      "rubrics": [
+        "2. On festivals and week-days which have nn,.r projxr; and in Masses for the Dead."
+      ],
+      "latin_text": "VERE dignum et justuiu ebt, lequuij) et naliiture, iios tibi semper et ubique gratias agere, Domine sancte, I'ntrr omnipotens, u-tenif Deus: per Christum Dominum nostrum. Per quem MajeMteteni tuam huidant n:'fli, adontnt DominatioliOH, treuiunt PotestaU-H. Ca;li. rcelontiuqne Virtutes, ac beata Sernptiim gocia exultatione concelebrant. Cum quibiiK ct noHtraM voces, ut uiiuiitti jubeas deprecamur, Kuppli- i toiifcsHiune iliceutes: SauctuH fa., p. 18.",
+      "text": "II truly meet and just, right and salutary, that we should at all times' and in all places, give i hanks unto Thee, Hofv Lord, Father Almighty, Everlasting God: tl'ii:i','h Christ our Lord. Through whom the Angels praiw.tlie Dominations adore, and the Powers fear Thy Majesty: the Heavens also, and the heavenly Forces, and the blessed Seraphim glorify it in common exultation. Wit h whom, we beseech Thee, bid that our voices also be ji'ii.iittrd in suppliant praise; Maying, Holy fc.t p. 18.",
+      "notes": [
+        "For Requiem Masses after April 9, 1919, see Preface No. 13 (decree of Pope Benedict XV)."
+      ]
+    },
+    {
+      "id": "roman-missal:ordo.prefaces.03_nativity",
+      "mass_id": "ordo.prefaces",
+      "title": "3. Preface of the Nativity",
+      "latin_incipit": "Quia per incarnati Verbi mysterium",
+      "rubrics": [
+        "3. From Chrintnifts-day to Jan. 5 (Jan. 3 excl...)', on the feasts cy the M. H. Name of Jesus, the Purification, Corpus Christi and Oclavt, ami the Transfiguration; and in Masses of the Blessed Sacrament."
+      ],
+      "latin_text": "FRE dignum et justum est, aequum et salutare, nos tibi semper et ubique gratias agere, DomiBe sancte, seterue Pater omnipotens, Deus., * Quia per incarnati Verl)i mysterium nova meritis nostrsc oculis lux tua claritatis inf ulsit; nt dum visibiliter Devun cognoscimus, per hunc in invisibiliuni amorem rapiamur. Et ideo p. 18.",
+      "text": "JT is truly meet and just, 1 right and salutary, that we should at all times and in all places give thanks to Thee, Holy Lord, Father Almighty, Everlasting God., *Because, by the mystery of the Word made Flesh, a new ray of Thy glory has shone Qpon the eyes of our minds: that while wv know our God visibly, we may by Him be drawn to the love of things invisible. And therefore die., p. 18."
+    },
+    {
+      "id": "roman-missal:ordo.prefaces.04_epiphany",
+      "mass_id": "ordo.prefaces",
+      "title": "4. Preface of the Epiphany",
+      "latin_incipit": "Quia cum Unigenitus tuus",
+      "rubrics": [
+        "On the Epiphany, and during its Octave. Begin as at No. 3."
+      ],
+      "latin_text": "4. On the Epiphany, and durinff its * Qiu'a cum Unigenitus tuus in substantia nostrrc mortalitatis apparuit, nova nos immortalitatis sure luce reparavit. Et ideo &c.r., 18.",
+      "text": "Octave., Begin as at No. 3. * Because when Thine only-begotten Son appeared in the substance of our mortality, He re-established us by the new light of His immortality. And therefore d-c., p. 18."
+    },
+    {
+      "id": "roman-missal:ordo.prefaces.05_lent",
+      "mass_id": "ordo.prefaces",
+      "title": "5. Preface of Lent",
+      "latin_incipit": "Qui corporali jejunio",
+      "rubrics": [
+        "From Ash-Wednesday to Passion-Sunday exclusively. Begin as at No. 3."
+      ],
+      "latin_text": "5. From Auk- Wednesday to * Qui corporali jejnnio vitia comprimis, mentein elevas, virtutem largiris et pra mia: per Christum Dominum nostrum. Per quem ctr., p. 18.",
+      "text": "Passion-Sunday exclus.., Begin as at A'o 3. * Who by a bodily fast restrainest vices, upliftest our minds, and grantest strength and rewards: through Christ our Lord. Through, d-c., p. 18."
+    },
+    {
+      "id": "roman-missal:ordo.prefaces.06_holy_cross",
+      "mass_id": "ordo.prefaces",
+      "title": "6. Preface of the Holy Cross",
+      "latin_incipit": "Qui salutem humani generis",
+      "rubrics": [
+        "6. From Passion- Sunday to Maundy -Thursday; on certain feasts of Our Lord, and on those of the Holy Cross., Begin as at A'o. 3."
+      ],
+      "latin_text": "*Qui salutem humarii generis in Jimo CrucLs constituisti; ut undo mors oriebatnr, inde vita resurgeret, et qui in ligno vincebat, in ligno quoque vinceretur, per Christum Dominum nostrum. Per quem rf;c., p. 18.",
+      "text": "* Wlio didst establish the salvation of mankind in the wood of the Cross: that life should thence arise whence death had come: and that he who had overcome in the tree, should in the tree also be overcome, by Christ our Lord. Through whom &c., p. 18."
+    },
+    {
+      "id": "roman-missal:ordo.prefaces.07_easter",
+      "mass_id": "ordo.prefaces",
+      "title": "7. Preface of Easter",
+      "latin_incipit": "Te quidem, Domine, omni tempore",
+      "rubrics": [
+        "From Holy Saturday to Ascension Eve."
+      ],
+      "latin_text": "et justum est, aequum et salutare, te quidem, Domino, omni ternpore, sod in hoc potismiunm -1,.rsitis prirdicare, cum Pasclia nostrum immolatus est Christus. Ipse enim verus est Agnns qui abstnlit peccata mundi. Qui mortem nostram moriendo destrnxit, et vitam rcsnrgendo repamit. Et ideo &c., p. 18.",
+      "text": "It is truly meet and just, meet and sah:tary.at nil times in.i-d to glorify Thee O Lord, hut now morn specially when Christ our Passover is saeritic?!. For Ho is the true? Lamb that took away the sins of the world. Who dying destroyed our death, and rising again restored ua unto life. And therefore &c.r.. p. 18."
+    },
+    {
+      "id": "roman-missal:ordo.prefaces.08_ascension",
+      "mass_id": "ordo.prefaces",
+      "title": "8. Preface of the Ascension",
+      "latin_incipit": "Qui post Resurrectionem suam",
+      "rubrics": [
+        "From Ascension Day to Whitsun-Eve exclusively. Begin as at No. 3."
+      ],
+      "latin_text": "8. From Ascension-Day to * Per Christum I)omintun nostrum: qui post Itesurreclion- in suain omnibus discipnlis suis manifestus apparuit, et ipsis ceruentibus est elevatns in coalum, nt nos 'IhinitatiK RUOJ trilraeret esse jnii -ti -ijx-s. Et idcortc., p. 18.",
+      "text": "Whitsun-Eve exclusively., Begin as at Kt. 9. * Through Christ our Lord: Who after His Resurrection appeared openly to all His disciples, and whilst they looked on, was taken up into heaven, that He might grant us the fellowship of His Godhead. And therefore &c., p. 18."
+    },
+    {
+      "id": "roman-missal:ordo.prefaces.09_pentecost",
+      "mass_id": "ordo.prefaces",
+      "title": "9. Preface of Pentecost",
+      "latin_incipit": "Qui ascendens super omnes coelos",
+      "rubrics": [
+        "9. Prfim Whitsun-Eve to the following Saturday; and in Mass qf tl,r Ifnly (ihntt - Btffin tu at No. 3."
+      ],
+      "latin_text": "* Per Christum Dominion noHtrtnn: Qui ascendens super onmes coslos, sedcnsquu ad dexteram tnnm, promissum Spiritnm Sanctum i hodierna die) in fihos adoptioius offtidit. Qnapropter jirof nsis totns in nrln- terraiiiiindTis exultat. Sed et Buperuw Virtntes atque angelicae Pole-states hymnum glorise tuat conciniint, sine fine dicentea.Sanctns &c.",
+      "text": "' Tlirough Christ our Lord: Who ascending above ail the heavens and sitting at Thy right hand, (this day) poured forth the promised Holy Ghost upon the children of adoption. Wherefore the whole world exults with exceeding joy. But the heavenly Forces also, and the An-t liPowers, sound forth the hymn of Thy glory: saying without end, Holy &c.., p. 18."
+    },
+    {
+      "id": "roman-missal:ordo.prefaces.10_blessed_virgin",
+      "mass_id": "ordo.prefaces",
+      "title": "10. Preface of the Blessed Virgin Mary",
+      "latin_incipit": "Et te in Festivitate beatae Mariae",
+      "rubrics": [
+        "10. On feasts of the ft. V. Mary (the Puriftration excepted, when Ao. 3 u said) and during their Octaves., On the grtatrr.r-cuts, take substitute the name t$. the Anininciutiou /or the words this festival,"
+      ],
+      "latin_text": "- li'-ffiii Of nt JVb. 3. * Et te vi/fslicitalf beatae Mariae semper Virginia colLiudare, Iwuexliccre, ct prwilicare. Qua? et Unigeniturn tutun Sancti Sj)iritus obuiuhratione concepit. ct Tirginitatis gloria pennanente, lumen ieternum mundo eftudit, Jesum Christum tum Doininuni nostrum., Per quem Ma j esta te m t u a m laudaut Angeli, adorant Dominationes, tremunt Potestates. Coeli, ccelormnque Virtutes, ac beata Seraphim socia exultationc concelebrant. Cum quibus et nostras voces, ut admitti jubeas deprecamur, supplici confessione dicentes: Sanctus iScc",
+      "text": "'And that we should praise, Mess, and extol Thee on this festival of blessed Mary ever-virgin: Who both conceived Thine only-begotten Son by the overshadowing of the Holy Ghost; and the glory of her virginity still enduring, brought forth to the world the Everlasting Light, Jesus Christ our Lord., Through whom the Angels praise, the Dominations adore, and the Powers fear Thy Majesty ty; the Heavens also and the heavenly Forces, and the blessed Seraphim glorify it in common exultation. With whom, we beseech Thee, bid that our voices also be ad mitted in suppliant praise: saying, Holy $c. (Dec. 27th, exc.), and their Octare$."
+    },
+    {
+      "id": "roman-missal:ordo.prefaces.11_apostles",
+      "mass_id": "ordo.prefaces",
+      "title": "11. Preface of the Apostles",
+      "latin_incipit": "Te, Domine, suppliciter exorare",
+      "rubrics": [
+        "On feasts of Apostles and Evangelists (Dec. 27th excepted), and their Octaves."
+      ],
+      "latin_text": "11. On feasts of Apostles and Evangelists, Vere dignum et justum est, asquum et salutare, te, Domine, suppliciter exorare, ut gregem tuum, Pastor aeterue, non deseras, sed per heatos Apostolos tuos continua protectione custodies. Ut iisdem rectoribus gubernetnr.quos operis tui Vicarios eidem contulisti praeesse pastores., Et ideo cum Angelis et Archangelis, cum Thronis et Dominationibus, cumque omni mih'tia coelestis exercitus, hymnum gloriae tuae canimus, sine fine dicentes:",
+      "text": "It is truly meet and just, right and salutary, suppliantly to beseech Thee, Lord, the Everlasting Shepherd, not to forsake Thy flock, but through Thy blessed Apostles to keep it\" under Thy con tinued protection. That it may be governed by those rulers whom, as the Vicars of Thy work, Thou hast given to preside over it as Pastors., And therefore with Angels and Archangels, with Thrones and Dominations, and with all the host of hea ven, we sing the hymn of Thy glory, saying without end:"
+    },
+    {
+      "id": "roman-missal:ordo.prefaces.12_st_joseph",
+      "mass_id": "ordo.prefaces",
+      "title": "12. Preface of St. Joseph (Decree of April 9, 1919)",
+      "latin_incipit": "Et te in Festivitate beati Joseph",
+      "rubrics": [
+        "Dated April 9th, 1919, Our H'./ Father Pope Benedict published the following 1're/acefor Masses of the feast of St. 'lemnity of St. Joseph and during ill Octave, and in"
+      ],
+      "latin_text": "t Votive Masses of St. Joteph. VKUK (lignum et justum ust, aaquum et sal u tare, DOS tibi semper et ubijue gratias agere: Domine sancte, Pater omnipotens, aeterne Dana: (Bite in Festi vi late) beat i Joaeph debitia magnincarepreeconiia, hcnedicere et praadicare. Qui et TIT Justus, a ta Deiparsj Virgini Sponaua est datos: at fidelia scrvua ao prudena, taper Faiuiliam tuain eat oonstitutuH: at Dnigenitum tnnm, Sancti Spirituaobumbratione conoeptnm, paterna vice caatodiret, Jesam Christum Dominant Nostram. Par qaera majeata tem tuam laudant Angeli, adorant Dominationes, tremunt Potestates. Coeli, ecaloromqaa Virtutea, aa beata Seraphim, socia extultatione concelebrant. Cam quibuaet noatras voces, at adrnitti iubeas dyreca mur, Hiippllci confeBsiona dicentes: [In Missis votivis dicitur: Et te in Veneratione.]",
+      "text": "TT is truly worthy and just, 1 right and salutary, that we should always and in every place give thanks unto Thee, Holy Lord. Omnipoteut Father, Eternal God, and that we should bless and proclaim Thee, and magnify Thee with becoming praise (on the Festival) of 1 Mossed Joseph. Who, being a just man. was given by Thee to the Virgin Mothor of God, as a Spouse, and who also, an a faithful and prudent servant, was placed over Thy Family, in order that he might guard HH a Father, Thine only begotten Son, conceived by the oversha/lowing of the Holy Spirit, Jn.-ms Christ our Lord. Through Whom the Angels praise Thy Majesty, the Dominations adore, and the Powers tremble; the Heavens, the Heavenly Virtues, and the Bleasod Seraphim, Celebrate together together; Wjth whom we beseech Thee that Thou mayest admit our own Tpicaa in suppliant confession. saying: [In Votive Mattet it laid: And on this Veneration.]",
+      "notes": [
+        "Tipped-in p. 192A (leaf n272); decreed by Pope Benedict XV on April 9, 1919."
+      ]
+    },
+    {
+      "id": "roman-missal:ordo.prefaces.13_requiem",
+      "mass_id": "ordo.prefaces",
+      "title": "13. Preface in Masses for the Dead (Decree of April 9, 1919)",
+      "latin_incipit": "In quo nobis spes beatae resurrectionis",
+      "rubrics": [
+        "By decree dated April 9th, 1919, Pope Benedict XV published this Preface for all Requiem Masses (leaf n662)."
+      ],
+      "latin_text": "PER omnia saecula saeculorum. R. Amen. L V. Dominua vobiscum. V. Bursuin curda. VERE dignnm et justum est, aequum t-t salutare, noa tiiii semper et ubique gratias agere, Domine aancte, Pater oomipo tens, aterne DEUS, per Christum Domin um nostram. In quo nobis apea beatae rewurrectionis enulait: nt quos contriutat certa morinnii conditio, eoadem consoletur futuraa, immortalitatifl promiHHio. Tuia enim tidelibtiH, Domine, vita mutatur, non tollitur: et diaaoluta torrcHtrin huinfl incolatua dnruo, sotcrna in coolin habitatin roinparatur. Et iileo cum Angelin ft Archangelis, cum Thronia et Dominationibus, cmmjue omni militia c.n-antia xercitiiH, hyiunum florin; tmn canimua, tine fine dicentes",
+      "text": "h. Et cum npiritu tuo. K. Habemus ad Dominum. V. Gratias again us Domino Doo noatro. h. Dignum et iuutum eat. IT is truly worthy and just, right and salutary, that we should always and in every place give thanks unto Thee, Holy Lord, Om nipotent Father, Eternal God. through Christ our Lord. In Whom the hope of a blessed resurrection hath shone forth unto ua: that those who are saddened by the certainty of having to die, are consoled by the promise of future immor tality. For to Thy Faith ful, O Lord, life ia but changed, not taken away, I- mi whilst the house of our dwelling on earth IH crumb ling away, an eternal habita tion is being prepared in Heaven. And therefore with Angels and Arch angels, with Thrones and Dominations, with the whole troop of the celestial armies, we sing a Hymn unto Thy glory, repeating without end:"
+    },
+    {
+      "id": "roman-missal:ordo.prefaces.14_sanctus",
+      "mass_id": "ordo.prefaces",
+      "title": "Sanctus and Benedictus",
+      "latin_incipit": "Sanctus, Sanctus, Sanctus",
+      "latin_text": "SANCTUS, Sanctus, Sanctus, Dominus Deus Sabaoth. 1'leui sunt cceli et ten-a gloria tua. Hosanna iu excelsis. Benedictus qui venit in nomine Domini. Hosanna iu excelsis.",
+      "text": "HOLY, Holy, Holy, is the Lord (rod of hosts. Full are the heavens and the earth of Thy glory; Hosanua in the heights. Blessed is He that comet ll in the Name of the Lord: Hosanna in the heights.",
+      "notes": [
+        "Cites Isa. 6:3, Ps. 117:26, and Matt. 21:9."
+      ],
+      "citations": [
+        {
+          "raw": "Isa. 6:3",
+          "label": "Isaias 6:3",
+          "scheme": "vulgate",
+          "osis": "Isa",
+          "chapter": 6,
+          "verse": 3,
+          "target": "douay-rheims:Isa.6.3",
+          "targets": [
+            "douay-rheims:Isa.6.3"
+          ]
+        },
+        {
+          "raw": "Ps. 117:26",
+          "label": "Psalm 117:26",
+          "scheme": "vulgate",
+          "osis": "Ps",
+          "chapter": 117,
+          "verse": 26,
+          "target": "douay-rheims:Ps.117.26",
+          "targets": [
+            "douay-rheims:Ps.117.26"
+          ]
+        },
+        {
+          "raw": "Matt. 21:9",
+          "label": "Matthew 21:9",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 21,
+          "verse": 9,
+          "target": "douay-rheims:Matt.21.9",
+          "targets": [
+            "douay-rheims:Matt.21.9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:ordo.canon.01_te_igitur_and_memento_living",
+      "mass_id": "ordo.canon",
+      "title": "Te Igitur and Memento of the Living",
+      "latin_incipit": "Te igitur, clementissime Pater",
+      "rubrics": [
+        "The Canon of the ut tl:. middle of the Altar, ami, for the most part, with outttretfhf.1 hands, the Priest p,-oc'-di humbly:"
+      ],
+      "latin_text": "'PE iyitur. clementissime Pal ter, per Jesuin Christum Filinm tumn Doniinum nos trum, suppliers ropunus ac petimus ut i accepta habeas et iMbenedicas haec dona, htt'C iniiihaec illibata Sucrinciu iliibata, in primis, qure tibi offeriiiius pro Ki'dcsia tua sanota catholion: quam pacificare, cnstodirc, adunaro, ot repere (bgiioriH toto orbe terraruui, una cum fainulo tno Papa iiostro.V., ft Antititnostro.V., et omnibus orthodoxis, atque catholicte ct apostolicae fidei cultoribus. rMKN TO, Domini.-, famulornm fniiiulnrnmque tuanim.V. et A\". Here the living fur whom it is intended Et omnium circmnMttuitiuni, quorum tibi Mi'8 cognita ost, et nota devotio: pn (juibtiF tibi off friii ins, vel qui tibi offenmtboo SarriGciuiu luudiu. pro so, Buisquc omiiilius. pro redemptione animarum.- aninmnmi sunrum, pro ape sftlutit, et incolumituttH HUM: tibiquc reddunt vota HUB, setenio Deo, vivo et vero.",
+      "text": "THKE, therefore, most merciful Father, we suppliantly pray and entreat tlirou&h Jesus Christ Thy Son our Lord, to accept and blew those gifts and presents, this holy and perfect Sacrifice which wi; otter unto Thee in the first place for Thy holy Catholic Church, that Thou wouldest vouchsafe to grant unto her peace, as also pre serve, unite, and govern her throughout the world: to gether with Thy servant N. our Pope, and.V. our Jiishop, and all orthodox believers and professor H of the Catholic and Apostolic faith. BE mindful, O Lord, of Thy servants and handmaids A', and N. and specially to pray, art named. And of all here present, whose faith and devotion are known unto Thee: who themselves. or for whom we offer up to Thee this Sacrincof pr.nse: tor them, and all belonging to them: for the redempi ion of their souls: for the health nd welfare tb y hope for; and who pay their vows unto Thee, the ever lasting, living, and true God."
+    },
+    {
+      "id": "roman-missal:ordo.canon.02_communicantes",
+      "mass_id": "ordo.canon",
+      "title": "Communicantes and Proper Octave Inserts",
+      "latin_incipit": "Communicantes, et memoriam venerantes",
+      "rubrics": [
+        "* During the Octaves oftlw following Feasts, insert after the word Communicantes one. of the following paragraphs: observing that if either Our Lord or the B. V. Mary is mentioned, the words ejusdem, of the same, should precede their names in the clause sed et memo riam; e.g., sed et memoriam vcnerantes in primis ejasdf.ni glorioste semper virginis Maria;, Genitricis ejusilcm Dei, &c., and reverencing moreover the memory of the same glorious and ever-Virgin Mary, Mother of the same our Lord &c."
+      ],
+      "latin_text": "COMMUNICANTES, * et c memoriam venerantes, iu primis gloriosse semper virginis Marine, Genitricis Dei et Domini nostri Jesu Christ!: sed et beatoruin Apostolorum ac Martyrum tuorum, Petri et Panli, Andreae, Jacobi, Joannis, Thoirw, Jacobi, Philipl-i. Bartholomaei, M:itth:i-i, Simonis et Tliaddn-i; Lini, Cleti, dementis, Xysti, Cornelii, Cypriani, Laurent ii, ','hrysogoni, Joannis et Pauli, yOsnwe et Dainiani, et oin.mnn Sanctorum tiionim: quorum meritis precibusque coucelas, ut in omnibus protectionis tuie niuuiaiiuir auxilio. Per euindem Christum Douiinum nostrum. Amen. Christi: et diem sacratissiinum celebrautes, quo beata; Mariaj iiitemerata virginitas huic niundo edidit Salvatorem: sed et memoriam &c. Epiphany: et diem sacratissimum celebrautes, quo Unigenitus tuus iu tua tecum gloria coa'tcrnus, in veritate carnis nostrae visibiliter corporalis apparuit: sed et memoruim &c. From Holy frtturday to the folloteimj Saturday iuclmsiae: et diem sacratissimum celebrantes, Resurrectionis Domini nostri Jesu Christi secundum carnem: sed et memoriam etc. Ascension: et diern sacratissi mum celebrantes, quo Dominus noster, unigenitus Filius tuus, unitiiui Hibi fragilitatis nostne sulwtantiutn in gloria; tusedextera colloeuvit: sed ot memoriaui tfcc. From the Vigil of Pentecost to the SJ.turJaij following incliuiv:: et diem sacratissimum Pentecostes celebrantes, quo Spiritus Saner us Apostolis innumeris linguis ot &c.",
+      "text": "COMMUNICATING with,* and reverencing in the first place the memory of the glo rious and ever-virgin Mary, Mother of our Lord and God Jesus Christ; as also of Thy blessed Apostles and Martyrs, Peter ana Fanl, Audrey., James, John, Thomas, James, Philip. Bartholomew, Mat thew, Simon ami Thaddeus; Linus, Clettis, Clement, Xystns, Cornelius, Cyprian, Lau rence.Chrysogouus, John and Paul, Cosmas and Dnmianus, and of allThj Saints: through boso merits and prayers f,Tant that in all things we may be defended by the help of Thy protection, Through the same Christ our Lord. Amen.\n\nProper Octave Clauses:\nand celebrating that most sacred day in which the undefiled virginity of blessed Mary brought lorth the Saviour into this world: and reverencing more over, in the first place d'C. and celebrating that most sacred day on which Thine only -begot ten Son, co-eternal with Thee in Thy glory, appeared visibly as man in the reality of our tlesh: and reverencing more over, in the first place etc. and celebrating the most sacred day of the Resurrection of our Lord Jesus Christ according to the flesh: and reverencing moreover, in the first place nd celebrating that most sacred day on which our Lord, Thine only-begotten Son, did place on the\" right hand of Thy glory, that substance of our frailty which He had united to Himself: and reverencing moreover, in the first place d-c. and celebrating the most sacred day of Pentecost, on which the Holy Ghost appeared to the Apostles in numberless tongues: and reverencing moreover, in thi; first plice o;c."
+    },
+    {
+      "id": "roman-missal:ordo.canon.03_hanc_igitur_and_quam_oblationem",
+      "mass_id": "ordo.canon",
+      "title": "Hanc Igitur and Quam Oblationem",
+      "latin_incipit": "Hanc igitur oblationem",
+      "rubrics": [
+        "AT THE CONXKCIIATION. Wlicn the 1'rirxt.'jiruiilt h 1 1.aiulg ova- tlif Oblation.",
+        "* Here, from the Satvrdat/i before Haxtrr and Prnttoott to the fallow ing Saturdays, it inserted (with reference to as Catechument):"
+      ],
+      "latin_text": "ANC igittir oblationem II.Mills nostrae, sed et UB faiuiJio; tuae,* quajsiuuus, Domine, ut placatua accipius; diesque uounostros in tua pace dinpoiuui, atque ah aeterna damuatioue uos eripi, et in electuruiii tuoruiii julxias esse uuinerari. Per Cliristiiiii Duininum nostrum. Amen. QUAM obktionem tu, Deus, in omnibus, qna'.sumns, benedictam, adscriptnm, ratuiu, ratiiuinl.ilfiii, uceeptabilemque fac.-re digneris; ut nobis Corpus et Sanpnis fiat dilectissimi Filii tui Domini nostri Jcsu Christi,, quam tlbi ofTcriraiiB pro his quoque quos rcgcncrare dignatus es ex aqua t Spiritu to",
+      "text": "THIS, then, the Oblation oi our service, and of that of Thy whole family,* we be seech Thee, O Lord, mercifully to accept; and to dispose our days in Thy peace; bid us to be preserved from ever lasting damnation, and to be numbered among the flock of Thine Elect: through Christ our Lord. Amen. WHICH Oblation do Thou, V. O God, vouchsafe in all things to bless, sanction, approve, ratify, and make acceptable: that it may In-come to us the Body and 'Ekod of Thy most he-loved Son, our Lord Jesus Christ,,\n\nEaster and Whitsun Insertion:\nwhich we offer unto Thcc for those nlao, whom Thou luut vouchsafed regenerate by water ami tlio Bancto, tribuens eis rcmlwii- Holy Ohiwt, gnnttoff them the rw oncm dinniuin pocc;kturuui, remission of all their sins,"
+    },
+    {
+      "id": "roman-missal:ordo.canon.04_consecration",
+      "mass_id": "ordo.canon",
+      "title": "Qui Pridie (The Consecration of the Bread and Chalice)",
+      "latin_incipit": "Qui pridie quam pateretur",
+      "latin_text": "AUI pridie quam pateretur, V accepit panem in sanctas ac venerabiles manus suas, et elevatis ocnlis in coelum, ad te Deum Patrem suum omnipotentem: tibi gratias agens, benedixit, fregit,deditque discipulis suis: dicens, Accipite, et manducate ex hoc omnes; HOC EST ENIM CORPUS MEUM.* SIMILI modo postquam cccnatum est, accipiens et hunc praeclarum calicem in sanctas ac venerabiles inanus suas, item tibi gratias agens, benedixit, deditque discipulis sin's, dicens: Accipite et bibite ex eo omnes; HIC EST ENIM CALIX SANGUINIS MEI NOVI ET AETERNI TESTAMENTI; MYSTERIUM FIDEI; QUI PRO VOBIS ET PRO MULTIS EFFUNDETUR IN REMISSION KM PECCATORUM. Haec quotiescmnquefeceritis.inmei rneinoriam facietis.f",
+      "text": "WHO the day before He suffered took bread into His holy and adorable hands: and having lifted up His eyes to heaven, to Thee, God, His almighty Father, giving thanks to Thee, did bless break, and give to His dis ciples: saying, Take, and eat ye all of this, FOR THIS is MY BODY.* TN like manner after they had JL supped, taking also this excellent Chalice into His holy and adorable bands; and giving thanks to Thee, He blessed, and gave it to His disciples: saying, Take, and drink ye all of this, FOK THIS IS THE CHALICE OF MY BLOOD, OF THE NEW AND ETERNAL TESTAMENT; A MYSTERY OF FAITH; WHICH SHALL BE SHED FOR YOU AND FOR MANY, TO THE REMISSION OF SINS. As often as ye do these things, do them in memory of me.t",
+      "notes": [
+        "Words of Institution cite Matt. 26:26-28 and 1 Cor. 11:24-25."
+      ],
+      "citations": [
+        {
+          "raw": "Matt. 26:26-28",
+          "label": "Matthew 26:26-28",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 26,
+          "verse": 26,
+          "verse_end": 28,
+          "target": "douay-rheims:Matt.26.26",
+          "targets": [
+            "douay-rheims:Matt.26.26",
+            "douay-rheims:Matt.26.27",
+            "douay-rheims:Matt.26.28"
+          ]
+        },
+        {
+          "raw": "1 Cor. 11:24-25",
+          "label": "1 Corinthians 11:24-25",
+          "scheme": "vulgate",
+          "osis": "1Cor",
+          "chapter": 11,
+          "verse": 24,
+          "verse_end": 25,
+          "target": "douay-rheims:1Cor.11.24",
+          "targets": [
+            "douay-rheims:1Cor.11.24",
+            "douay-rheims:1Cor.11.25"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:ordo.canon.05_elevation_devotions",
+      "mass_id": "ordo.canon",
+      "title": "Private Devotions at the Elevation: Ave, Caro Christi Cara and O Pie Pellicane",
+      "latin_incipit": "Ave, Caro Christi cara",
+      "rubrics": [
+        "'This may bt said during the Elevation of the Host.",
+        "t The following may be said during the Elfvation of the Chalice."
+      ],
+      "latin_text": "AVE, Caro Christ! cara, Imujolata Crucis ara, Pro redemptis Hostia. Morte tua nos amara Fac redemptos luce dura AVith Tecum frui gluria. O PIE Pellicane, Jesu Domine, imniundum munda tuo banguine, cere ni scelere.",
+      "text": "FLESH of Christ, hath Sweet Obla- Sacrifice for our salvation, tion, On the Cross a Victim slain. Saved by that Thy death of sadness, Raise us, decked in light and gladThee glorified to reign. ness,\n\nFOUNT of love, Good Jesu, V/ Lord, Cleanse us, unclean, in Thine all-cleansing Blood: Cujus una stilla salvum fa- Of which one drop for sinners spilt, rotum mundum quitab om- Can free the entire world from all its.milt.",
+      "poetry": true
+    },
+    {
+      "id": "roman-missal:ordo.canon.06_unde_et_memores_to_supplices",
+      "mass_id": "ordo.canon",
+      "title": "Unde et Memores, Supra Quae, and Supplices Te Rogamus",
+      "latin_incipit": "Unde et memores, Domine",
+      "rubrics": [
+        "AFTER THK CONSECRATION."
+      ],
+      "latin_text": "UNDE et memores, Domine, U nos servi tui, Bed et pK-bs tua saucta, ejusderu Christi Filii tni Domini nostri tarn b--:ita Passiouis, in necnon et ab inferis Kesiurectionis, sed et ill ctilos gloriosae Ascensionis: ofTeriuins prx-clarit Majt-stafi f;.i. ili- tub; ilonis ac datis, Hostiam puram, Hostiam sanctam, Hostiam imiuaculatam, Panem sanctum via ttterna, et Calicem salutib perpetuae. St 1'IJA qua; propitio ac sereno vultu respicere digneris et occcpta habere, fiicuti acceptn liabero dinatus es nimicm j-in-ri tni justi Abel, et sacriiii-iuin 1'ati i;trclia- nostri Abrahae, et qutxl tibi obtulit siiiiiifiiis saccriloH tuns Melchisedech, saiictuui sncriticimn.iiniaaculataiuhostinin. SUPPLICES te O oninijxitenH Deus, jnbe haw perferri pctr manus Miiicti Anceli tui in sul)linio altare tuiiin, iii I-MII -M-, tu.'i.iiiiiMajuatatiu tun-, ut quotquot ex hac altarih Mrtkapiaae, socrosanctuni Filii tui Orpiih et Sanguinem Biinipseriiuus, onmi benedicttoue cu-lesti et rratia n-pleauiur. 1'er t-iuuilt-ni Cbribtuni Domiuiuu uoutruni. Aini-u.",
+      "text": "O Lord, we Thy servants a.s also Thy holy people, mindful alike of the blessed Passion and Resurrection from bell of the same Christ Thy Son our Lord, and of His glorious Ascension into heaven: offer unto Thy most excellent Majesty, of Thy gifts and presents, a pore Sacrifice, a holy Sacrifice, a spotless Sacrifice: the sacred Bread of everlasting life, and the Chalice of perpetual salva tion. TTPON which do Thou vouchsafe smic to look with a gra cious and favourable counte nance, and to accept them, even as Thou wert pleased to accept the gifts of Thy just servant Abel, and the sacrifice of our patriarch Abraham, and that holy sacrilif ct which Thine high-priest Melchisodecb offered unto Thee, a spotless victim. SUPPLIANLY we beseech Thee, Almighty God, bid these Tilings to be borne by the hands of Thy L.Jy Angel to '1 hi in- Altar on high, in the.sight of Thy Divine Majesty: that as many of us as par bike, in this holy Communion, of the most sacred Body and Blood of Thy Son, may bo filled with every heavenly grace and blessing. Throod the same Christ our Lord."
+    },
+    {
+      "id": "roman-missal:ordo.canon.07_memento_dead_and_nobis_quoque",
+      "mass_id": "ordo.canon",
+      "title": "Memento of the Dead, Nobis Quoque Peccatoribus, and Doxology",
+      "latin_incipit": "Memento etiam, Domine",
+      "rubrics": [
+        "Here the Dead for whom it is intended specially to pray are named."
+      ],
+      "latin_text": "MEMENTO etiam, Domine, famulorum famularumiue tuarum N. et N., qui prascesserunt cum signo fidei, et dormiunt in somno pacis. Ipsis, Domine, et omni bus in Christo quiescentibus, locum refrigerii, lucis et pacis, ut indulgeas, deprecamur. Per eumdem Christum Dominum nostrum. Amen. When the Prient strikes his NOBIS quoque peccatoribus ll famulis tuis, de multitudine miserationum tuarum sperantibus, partem aliquam et societatem douare digneris cum tuis sanctis Apostolis et Martyribus; cum Joanne, Stephano, Matthia, Barnaba, Ignatio, Alexandro, Marcellino, Petro, Fehcitate, Perpetua, Agatha, Lucia, Agnete, Caecilia, Anastasja, et omnibus Sanctis tuis: iiitra quo rum nos consortium, non estimator meriti, sed veniae, quaesumus, largitor admitte. Per Christum Dominum nos trum. Per qnemhaec omnia, Domine, semper bona creas, sanctificas, vivificas, benedicis, et praastas nobis. Per psum, e cum pso, et in et ipso, est tibi Deo Patri omnipotenti, in imitate Spiritus Sancti, omnis honor et gloria: PER omnia saeculorum saeculorum. R.",
+      "text": "BE mindful also, O Lord, of Thy servants and hand maids N. and N., who are gone before us with the sign of faith, and rest in the sleep of peace. Unto these, O Lord, and to all that rest in Christ, grant, we beseech Thee, a place of refreshment, light, and peace. Through the same Christ our Lord. Amen. breast saying, Nobis quuque pcccatoribus. A ND to us sinners also, Thy servants, who trust iii the multitude of Thy mercies, vouchsafe to grant some part and fellowship with Thy holy Apostles KDL Martyrs; with John, Stephen, Matthias, Bariiabas, Ignatius, Alexanler, Marcellinus, Peter, Felicitas, Perpetua, Agatha, Lucy, Agnes, Cecilia, Anastasia, and all Thy Saints: into whose company admit us, we beseech Thee, not weigh ing our merits, but pardoning our offences. Through Christ our Lord: through whom, O Lord, Thou dost ever cre ate all these good things: sanctifiest, quickenest, blessest, and givest them to us: through Him, and with Him, and in Him, is to Thee, God the Father Almighty, in the unity of the Holy Ghost, all honour and glory \"WORLD without end. R. Amen."
+    },
+    {
+      "id": "roman-missal:ordo.communion.01_pater_noster_libera_and_pax",
+      "mass_id": "ordo.communion",
+      "title": "Pater Noster, Libera Nos, and Pax Domini",
+      "latin_incipit": "Praeceptis salutaribus moniti",
+      "latin_text": "Oremus. Praeceptis salu tarihus iiMiuiti. et diviim institutioue fonnati. audemus dicere: PATEii -...i. r. -(in te iii coelis, sanrtiticetur nomeii tuuin: adveniat regnum i niiijj: Hut voluntas tua, sicut iii coelo et in terra. Panem nostrum quotidianum da noiiH 1 ioi In-. Et dimitte nobis ili-liit:i im-tr.-i, sicut et uos dimittimus debitoribus uostris. Et lie nos inducas m tentationem. C. Sed libera MI - a mail. / '. A ii ii-ii. LIBERA iios, j Donune, ab omnibus malis, prateritis, pro-'seiitibus, et futuris: et intercedente J.t-at;i et fjloriosa semper Virjfiiie Dei Genitricf Maria, cum beatis Apostolis tms Petro et Panlo, titquu -Viulrt-a, et umiiibuu Sauctis, cia propitius pacem: hi iii-:.i:- nustris. ut OJK; nuHericordiae tuu; adjuti, et a peccato sluiUH seinpcr liberi, et ab uiniii penuriMitioue Hecuri. I'er eumdem Dominum ill: j IlObtrUlll.Ifijli: 'liri-t'iiu Filiuiii tuuiii, qui ietriiin -ivit et repiat in tiniill- Spirit us Saiicti DPUH, I)1!.' i.:,iiua Hiccilla tuccillornm. ( '. Amen. P. Pax Domini sit semper Tobisrum. C. Et ciun spiritu tuo. Tht 1',-u.t dividtt (he J/ort, Clerk. Amen. Haec commixtio et cnttio Corporiti et S Domini no.stri Jesu Christ! fiat accipientibus nobis in vitain aeternam. Amen.",
+      "text": "Let us pray. Instructed by salutary precepts, and taught by divine example, we presume to say: OIK Fatlier, who art iii heaven, hallowed be Thy Nairn-: Thy kingdom come: Thy will IMJ done on earth as it is in heaven. Give us this day our daily bread. And forgive us our trespasses, as we forgive them that trespass against us. And lead us not into temptation. Bat deliver us from evil. Amen. DELIVER us, we beseech Thee, () Lord, from all. just, present, and future; and by the interces sion of the blessed and glory ous ever-virgin Mother ol God Mary, of Thy hoh Apostles Peter and Puul and Andrew, and all the Saints, graciously grant peace in our days; that by the help of Thy mercy we may both ever be free from sin, and safe from all disturbance. Through the same our Lord Jesus Christ Thy Son, who with Thee Ihrth and rei/jneth in the unity of the Holy Glmnt (Jou, WORLD) without end. VV Amen. May the peace of the Lonf be ever with you: And with thy spirit. fellow a particle of it and pure c, jayi/ij/: May tlii.s miii'liiig and conof the Body and Blood of our Lord Jesus Christ be to all that receive it for life everlasting. Amen.",
+      "notes": [
+        "The Lord's Prayer cites Matt. 6:9-13; Pax Domini cites John 14:27."
+      ],
+      "citations": [
+        {
+          "raw": "Matt. 6:9-13",
+          "label": "Matthew 6:9-13",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 6,
+          "verse": 9,
+          "verse_end": 13,
+          "target": "douay-rheims:Matt.6.9",
+          "targets": [
+            "douay-rheims:Matt.6.9",
+            "douay-rheims:Matt.6.10",
+            "douay-rheims:Matt.6.11",
+            "douay-rheims:Matt.6.12",
+            "douay-rheims:Matt.6.13"
+          ]
+        },
+        {
+          "raw": "John 14:27",
+          "label": "John 14:27",
+          "scheme": "vulgate",
+          "osis": "John",
+          "chapter": 14,
+          "verse": 27,
+          "target": "douay-rheims:John.14.27",
+          "targets": [
+            "douay-rheims:John.14.27"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:ordo.communion.02_agnus_dei_and_prayers_before_communion",
+      "mass_id": "ordo.communion",
+      "title": "Agnus Dei and Prayers Before Communion",
+      "latin_incipit": "Agnus Dei, qui tollis peccata mundi",
+      "rubrics": [
+        "BEFORE THE COMMUNION.",
+        "In the following Prayers those who are not commit iiica ting sacramentally, may make a Spiritual Communion: applying (hem to past, and future Communions. --The Prayer which immediately follows is"
+      ],
+      "latin_text": "AGNUS Dei, qui tollis peccata mundi, miserere nobis. Agnus Dei, qui tollis peccata mundi, miserere nobis. Agnus Dei, qui tollis peccata mundi, dona nobis pacem. In Masses for the Dead Have 1 and 2. Dona eis requiem. 3. Dona eis requiem sempiternam. omitted id Matstsfor the Dead. DOMINE Jesu Christe, qui dixisti Apostolis tuis, Pacem relinquo vobis, pacem meam do vobis; ne respicias peccata mea, sed fidem ECclesite tuae; eamque secundum voluntatem tuam pacificare et coadunare digneris; qui vivis et regnas Deus, per omnia snecula sfoulorum. Amen. In Solemn Masses the \"Pears,\" or FvOMINE Jesu Christe, Fili Dei vivi, qui ex voluntate Patris, co-operante SpirituSancto, per mortem tuain imindum vivificasti; h'bera meperhocsacrosanctumCorpus et Sanguinem tuum ab omnibus iniquitatibus meis, et universis milis, et fac me tous semper inhaerere mandatis et a te numquam separari permittas: tnii cuu: tecum -in Deo Patre et Spirit u S:in to vivis et reruns Deus in sa-culu fmrciiloruni. Amen. PERCEPTIO Corporis ttu, Domine Jc.su Christe, quod ego indignus sumere pnesittnio, non inihi proveuiat in judicium et condemnationem: Red pro tua pietnte prosit niihi ad tutamentum meritis ct coqMirin, et ad iuo medelam pereipiendam. Qni vi vis ct ref/nati rum Deo Pat re, in imitate Spiritus Sancti Delia, per ouinia ha-t ulu scecu'oriuu. Amen.",
+      "text": "T AMB of God, that takest IJ away the sins of the world, have mercy on us. Lamb of God, that takest away the sins of the world, have mercy on us. Lamb of God. that takest away the sins of the world, grant us peace. mercy on us is not said, but: 1 and 2. Grant them rest. 3. Grunt them everlasting rest, A LOKD Jesus Christ, who U saidest to Thine Apostles, Peace I leave you, my peace I give you; regard not my sins, but the faith of thy Church; and vouchsafe to grant to her that peace and unity which are agreeable to Thy will; O Thou that livest and reignest God, world without end. Amen. embrace, is here given by the. Clergy. A LORD Jesus Christ, Son of the living God, who by the will of Thy Father, and the co-operation of the Holy Ghost, didst through Thy Death give life to the world: deliver me by this Thy most sacred Body and Blood from all mine iniqui ties, and from all evils: and make me ever to cleave to Thy commandments; nor ever suffer me to be separated from Thee: who with the Fatlier and the Holy Ghost livest and reignest God, world without end. Ann u. T j:T not the participation L of Thy Body, O Lord Jesus Christ, which I, though unworthy, presume to re ceive, turn to my judgment and condemnation: but oi Thy goodness let it he a safeguard and a remedy to mind and body: O Thou, that livest and reignest with God the Father in the unity of the Holy Ghost, Gotl, world with out end. An.-.:i"
+    },
+    {
+      "id": "roman-missal:ordo.communion.03_priests_and_laitys_communion",
+      "mass_id": "ordo.communion",
+      "title": "At the Communion (Priest and Laity)",
+      "latin_incipit": "Panem coelestem accipiam",
+      "latin_text": "AT THE COMMUNION. PANEM coelestem accipiam, et nomen Domini invocabo. DOMINE, non sum dignus ut intres sub ut intras luouin; eoci taiitum dlxf Teibo, ot Mnabltur et sanabitur anima mea. Corpus Domini nostri Jcai. custodiat MJuiuxza linrlUrnvtcrttam. Amen, QUID retribuam Domloo pro ir.iBlUM quae rutribuit mi hi? (Jalloem nolutarla aociplain, et Calicem salutaris itiyocatju. Laadaiui luvocabo Docalnuio, lit ah inimicis meis salvus ero. Sanguis Domini 11 nostri Jesu nlmam",
+      "text": "AT THE COMMUNION. I WILL tak. the Bread of 1 Heaven, and ani call upon the Name of the Lord. The Priest says thrice: I OIID, I am not worthy that L Thin; shouldest enter under my roof; but only nay the word and my soul Mini! be healed. MAT the Body o/ our Lord.i. HUJ Christ keep my soul unto life everlasting. Amen. said Uu Priest's Body. WHAT shall I render to the Lord for all Re hath rendered unto me? I will take the Oalice of Salvation, aod call \"F-n the Name of the Lord auin will I call upon the Lord, and t* saved fr'in mlo THE Blood of Christ my.mil unbr, Laity then follows.",
+      "notes": [
+        "Quotes Ps. 115:3-4 and Matt. 8:8."
+      ],
+      "citations": [
+        {
+          "raw": "Ps. 115:3-4",
+          "label": "Psalm 115:3-4",
+          "scheme": "vulgate",
+          "osis": "Ps",
+          "chapter": 115,
+          "verse": 3,
+          "verse_end": 4,
+          "target": "douay-rheims:Ps.115.3",
+          "targets": [
+            "douay-rheims:Ps.115.3",
+            "douay-rheims:Ps.115.4"
+          ]
+        },
+        {
+          "raw": "Matt. 8:8",
+          "label": "Matthew 8:8",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 8,
+          "verse": 8,
+          "target": "douay-rheims:Matt.8.8",
+          "targets": [
+            "douay-rheims:Matt.8.8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:ordo.communion.04_ave_verum_and_anima_christi",
+      "mass_id": "ordo.communion",
+      "title": "Private Devotions After Communion: Ave Verum Corpus and Anima Christi",
+      "latin_incipit": "Ave verum Corpus",
+      "rubrics": [
+        "Prayer t Ave verum and Anirm Christi do not form part of the Mass, but are given for private devotion,.."
+      ],
+      "latin_text": "vnrum Corpun, natum Ex Maria Virgine 'irgine, ere passum, iinmolati: t In Cruca pro hoinino. Onj us lutuji perforatum Fluxit unda et Hanguin Ksto nobis prwguatatxim Mortis in examine. 0 clomnns, O pie 0 duleia Jeau.'Fili ANIMA Christi, sanctifica A. me: Corpun Christi, palva me: Sanguis Christi. inebria me: Aqua lateris Christ), lava mo: Pessio Christi. conforta rao. 0 bone Jesn, exaudi me: Intrs tna vulnera abscoude me: Ne me ninas aeparari a to: Ab hostc inadefende me: In bora mortis mese voca me: Et jube me venire ad te: Ut cum Sanctis tnis landem re: Tn asecula s.saeculorum. tnen.",
+      "text": "HAIL to The.;, true Body, sprang From the Virgin Mary's womb; Which upon the Cross when hung Boro for man the bitter doom: Thou, Whose side was pierc'd and flow'd blood: Both with water and with Suffer us to taste of Thee In our life's last agony. O kind, O loving one, Swoet Josu, Mary's Son. OOUL of Christ, sat sanctify O me: Body of Christ, save ve me: Blood of Christ, inebriate me: Water from the side of Christ, wash me: Passioo of Christ, strengthen mo. O good Josn, hear me: Within Thy wounds hide me: Suffer me not to be separated from Thee: From the malignant foe defend me: In the hour of my death call mr;: And bid me come to Thee, that with Thy Saints I may praise Thee, world without end. Amen.",
+      "poetry": true
+    },
+    {
+      "id": "roman-missal:ordo.concluding.01_ablutions_and_additional_postcommunions",
+      "mass_id": "ordo.concluding",
+      "title": "The Ablutions, Post-Communion Rubric, and Additional Post-Communions (1-13)",
+      "latin_incipit": "Quod ore sumpsimus, Domine",
+      "rubrics": [
+        "THB COMMUNION. At fh', Ablutiont.",
+        "Having taken the Ablutions and covered the Chalice with the veil, the Priest goes to the left side of the Altar, and reads COMMUNION. VKRSK and POST-COMMUNION PRAYER, which vary with the day. ADDITIONAL They are said, in order and number, with the Collects said; iff p. 5."
+      ],
+      "latin_text": "HOD ore sumpsimus, DoQ mine, para mente capiamus; et de muuere temporali fiat nobis remedinm sempitprnnm. CORPUS tnnm. Domine. 1.' qaod snmt'si.et Swifjuia.pein potavi, adhaereat visceribus meis; et prtrsta, nt in ne UCQ remaneat scelerum aiM;oU. qaerc jmrs et sancta refecerunt Sacramento. Qni vivis et regnas in saecula saeculorum. Amen.",
+      "text": "WHAT with our lips we have taken, may we, O Lord, with pure minds receive; and from a tempera! gift, may it become to P.P %B everlasting remedy. MAY Thy Body and Blood, lil Lord, which I have rflceiv-\"d, cleave to mine inmo t parts; and grant that DO ftai of of sin may remain in me, whom ihix pure and holy Sacrament hath refreshed: O Thou tl.nt livest mid reignest world without end. Amen.\n\n1. Of the B.V. Mary: POUR forth, we beseech Thee, O Lord, Thy R.V.Mary. grace into our hearts; that we, to whom the Incarnation of Christ Thy Son was made known by the message of the Angel, may. by His Passion and Cross, he brought to the glory of His Resurrection.\n\n2. Of the B.V. Mary (Another): BY this Communion, O Lord, cleanse us from guilt, and by the intercession of blessed Mary the Virgin Mother of God, make us sharers of the heavenly remedy.\n\n3. Of the B.V. Mary (Eastertide to Advent): HAVING partaken, O Lord, of this aid to our sal va tion, grant, we beseech Thee, that always and everywhere wo may be protected through the patronage of blessed Mary ever-virgin, in whose honour wo have made these offerings to Thy Majesty.\n\n4. For the Church: the WE beseech Thee, O Lord our God, not to YY leave exposed to human dangers those whom Thou grantest to rejoice in this divine participation.\n\n5. For the Pope: the MAY this reception of Thy divine Sacrament protect us, we beseech Thee, O Lord; and. the flock entrusted to him, ever save and de fend Thy servant A'., whom Thou hast been pleased to set PS Pawtor over Thy Church.\n\n6. To ask the prayers of the Saints: MAY the gift of this divine Sacrament which we have offered, cleanse and defend us, we the Saints. beseech Thee, O Ix)rd; and by the intercession of the blessed Virgin-Mother of God Mary, and of blessed Joseph, of Thy holy Apostles Peter and Paul, of bk-ssed y. (the Patron Saint), and of nil Thy Saints, render us Mh purified from all sin, and secure from all adversity.\n\n7. For the Living and Departed: the MAY these Mysteries (which we have received) Living frail purify us, we lx.'suech Thee, almighty and,nerciftil God; and, by the intercession of all Thy Saints, grant that this Thy Sacrament may not become to us a cause of punishment, but an efficacious appeal foi pardon: may it be the washing away of guilt; the strength of the frail, a protection against all the dangers of life, and a remission of all their offences to the faithful, living and departed.\n\n8. Of the Holy Ghost: the MAY the infusion of the Holy Ghost cleanse Holy Ghost. our hearts, O Lord; and by the sprinkling of His dew fertilize our inmost parts.\n\n9. In Thanksgiving: Thanks- O GOD, who sufferest not that any who hope in Thee should be over-much afflicted, but listenest kindly to their requests; we give Thee thanks for having granted our prayers and vows; most humbly beseech ing Thee, that, through this Holy Communion, we may be delivered from all adversities.\n\n10. In any want: any WE have partaken, O Lord, of the Gifts of this sacred Mystery, humbly beseeching Thee, that that which Thou hast commanded us to do in remembrance of Thee, may profit us as an aid to our weak ness. Who livest &c.\n\n11. In any calamity: any OUR tribulation do Thou, we beseech Thee, calamity. O Lord, mercifully regard; and turn away the anger of Thy wrath, which we deserve for our sins.\n\n12. For peace: For O GOD, the author and lover of peace, knowing whom is to live, and serving whom is to reign; protect Thy suppliants, from every hostile attack; that we who put our trust in Thy defence, may not have to fear the might of any enemy.\n\n13. For any departed: any RELEASE, we beseech Thee, O Lord, the soul departed. of Thy servant N. from every bond of sin: glory of resurrection he (she) may awake, and live amongst Thy Saints and Elect."
+    },
+    {
+      "id": "roman-missal:ordo.concluding.02_ite_missa_est_placeat_and_blessing",
+      "mass_id": "ordo.concluding",
+      "title": "Dismissal (Ite, Missa Est), Placeat Tibi, and Final Blessing",
+      "latin_incipit": "Ite, missa est",
+      "rubrics": [
+        "AT THE BLESSING."
+      ],
+      "latin_text": "P. Dominus vobiscum: C. Et cum spiritu tuo. P. Ite, missa ost: C. Deo gratia. 4 In Advent P. Benedicamus and Lent, &c. C. Deo gratias. * During P. Ite, missa eat: Kastti'-irf.ti: f. Deo gratia: * In Masses R. Requiescant in PLACEAT tibi, sancta Trinitas, obsequium servitutismeac; et pra-stn ut Sacrificium qnod octulis tn.v Majes tatis indignus obtuli. tibi sit acceptabUe,nrihiqrne,etoTnnibus pro qnibus illnd obtuli. Bit, to miserante, propitiabile. Per Christum Dominum nostrrcm. Amen. BENEDICAT voa oninipotens Deus: Pater, et 1-iliiifi, K Spirit us Sauctus. C. Amen.",
+      "text": "The Lord be with you: And with thy spirit'. *Go, Mass is ended: Thimits be to Gou. Doniiuo: Let us bless the Lord. Thanks be to God. alleluia, alleluia alleluia, alleluia. May they rest ill peace. for the Dead. pace. C. Amen. Amen. MAY the performance of my homage please Thee, O holy Trinity: and grant that the Sacrifice which, though unworthy. I have offered up in the sight of Thy Majesty, may be acceptable to Thee; and through Thy mercy be a propitiation for mo and all those for whom it has been offered '1! ro r_'h Christ our Lord. Amen. MAY Almighty God bless JJ. us: the Father, and the Son, and the Holy Ghost. Amen."
+    },
+    {
+      "id": "roman-missal:ordo.concluding.03_last_gospel",
+      "mass_id": "ordo.concluding",
+      "title": "The Last Gospel (John 1:1-14)",
+      "latin_incipit": "Initium sancti Evangelii secundum Joannem",
+      "rubrics": [
+        "AT THK LAST GOSPEL. When the Mnju of &c. feast oceur,-ing ntlt/er on a Sunday, or on a feria in but, &c.n Entfttr r Kogation-dnii, or a Vigils, if tf the Mait appointed for Hit Sunday, ftrin, if-r. th'. Sunday feria, d-c., it Mass in place of one which follows."
+      ],
+      "latin_text": "I'. Dominus vobincum: C. Et cum spiritu tuo. P. Initium sancti Evangelii secundum Joannem. C. Gloria tibi, Domine. IN principio erat Verbum, et Verbum erat apud Deum; et Deus erat Verbtuu: hoc erat in principio apud Deum. Omnia per ipsum facta stint, et sine ipso facttmn eht nihil quod fartum est: in ipso vita erut, et vita erat lux hominum; et lux in tenebris lucet, et U-nohne ejun non comprehenderunt. Fuit homo mifsfls a Deo, nii jiomen erat Joannes. Hie venit in testimonium, ut testiinoniarn perhiberet de lu mine, ut omnes crederent per ilium. Non erat ille lux; sed ut testiinonium perhiberet de lumine. Erat lux vera quae illuminat omnem hominem venientem in hunc mundum. In mundo erat, et mundus per ipsum factus eat, et inundus eum non cognovit. In propria venit, et sui eum non receperunt. Quotquot autem receperiuit eum, dedit eis potestatem filios Dei fieri: his qui crediuit in nomine ejus, qui non ex sanguinibus, neque ex voluntate carnis, neque ex voluntate viri, sed ex Deo nati stint. ET VERBUM CARO FACTUM EST, et habitavit in nobis; et vidimus gloriam ejus, gloriam quasi Unigeniti a Patre, plenum gra tis et veritatis. ('. Deo gratia s.",
+      "text": "The Lord be with you: And with thy spirit. The beginning of the holy Gospel according: to S. John. Glory bt to Thee, O Lord. IN the bej,'ini.ju was the 1 Word, and the Word was with God, and the Word was (lod: the Same was in the beginning,' with (God. Ml things were, made by HIM. and without Him was made nothing that was made. In Him was life; and the life was the bf?bt of men; and the li::ht shineth in darkness, and the darkness did not comprehend it. There was;i man sent fn.m (io.l, whose name was John. 'J'hin man came for a witness, to hear witness of the light, that all might believe through him. He was not the light, but was to bear witness of the light. That was the true light, which enlighteneth every man that cometh into this world. He was in the world, and the world was made by Him: and the world knew Him not. He came unto His own; and His own received Him not. But as many as received Him, to them gave He power to be made the sons of God: to them that believe in His Name; who are born, not of blood, nor of the will of the flesh, nor of the will of man, but of God. And THE WORD WAS MADE FLESH, Mid dwelt among us; and we saw His glory, the glory as it were of the * Only-begotten of the Father, full of grace and truth. R. Thanks be to God.",
+      "notes": [
+        "Gospel pericope: John 1:1-14."
+      ],
+      "citations": [
+        {
+          "raw": "John 1:1-14",
+          "label": "John 1:1-14",
+          "scheme": "vulgate",
+          "osis": "John",
+          "chapter": 1,
+          "verse": 1,
+          "verse_end": 14,
+          "target": "douay-rheims:John.1.1",
+          "targets": [
+            "douay-rheims:John.1.1",
+            "douay-rheims:John.1.2",
+            "douay-rheims:John.1.3",
+            "douay-rheims:John.1.4",
+            "douay-rheims:John.1.5",
+            "douay-rheims:John.1.6",
+            "douay-rheims:John.1.7",
+            "douay-rheims:John.1.8",
+            "douay-rheims:John.1.9",
+            "douay-rheims:John.1.10",
+            "douay-rheims:John.1.11",
+            "douay-rheims:John.1.12",
+            "douay-rheims:John.1.13",
+            "douay-rheims:John.1.14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:ordo.concluding.04_prayer_for_the_sovereign",
+      "mass_id": "ordo.concluding",
+      "title": "Prayer for the Sovereign (Domine, Salvum Fac Regem)",
+      "latin_incipit": "Domine, salvum fac Regem nostrum",
+      "rubrics": [
+        "Thanksgiving after MOM, p. Ixlv.; after Ooromunloa, P- Irti. Prayer for the Sovereign. This Prayer it usually Mid after the Sunday't Uiffk Mass."
+      ],
+      "latin_text": "Domine, salvum fac Regem nostrum N.: et exaudi nos fa die qua invocaverimus te Oremus. QUAESUMUS, omnipotens Deus, ut famulus tuns V., Rex noctar, qui tua ruineratione suscepit regni gubernacula, virtutum oti&iji ouiniutn percipiat tncnsmonu; quibus deceucer ornatus, et vitioruiu monatra devitare, et ad te, qui via, reritas, et vita es, gratiosus pervenire. Per Christum, Dominum am nostrum. Aman.",
+      "text": "O Lord, save N. our King: aod hear us In the duy when we call upon Thee. Let us pr.iy. WE beseech Thee, Almighty God, that Thy servant ff.t our King, who by Thy mercy hath received the government of this Realm, may.ilso obtain an increase of all virtue; that becomingly adorned therewith. he may both avoid the blemishes of sin, and attain unto Thee that art the Way, the Truth, and the Life. Through Christ Ae.",
+      "notes": [
+        "Versicle cites Ps. 19:9; prayer cites John 14:6."
+      ],
+      "citations": [
+        {
+          "raw": "Ps. 19:9",
+          "label": "Psalm 19:9",
+          "scheme": "vulgate",
+          "osis": "Ps",
+          "chapter": 19,
+          "verse": 9,
+          "target": "douay-rheims:Ps.19.9",
+          "targets": [
+            "douay-rheims:Ps.19.9"
+          ]
+        },
+        {
+          "raw": "John 14:6",
+          "label": "John 14:6",
+          "scheme": "vulgate",
+          "osis": "John",
+          "chapter": 14,
+          "verse": 6,
+          "target": "douay-rheims:John.14.6",
+          "targets": [
+            "douay-rheims:John.14.6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:ordo.concluding.05_thanksgiving_after_mass",
+      "mass_id": "ordo.concluding",
+      "title": "Devotions: A Thanksgiving After Mass (Ps. 150)",
+      "rubrics": [
+        "Printed on p. 2 (leaf n77) for private devotion after Mass."
+      ],
+      "text": "A Thanksgiving after Mass. Ps. 150. PRAISE the Lord V in His holy places: praise Him in the firmament of His power. Praise Him for His mighty acts: praise Him according to the multitude of His greatness. Praise Him with sound of trumpet: praise Him with psaltery and harp, Praise Him with timbrel and choir: praise Him with strings and organs, Praise Him on high sounding cymbals: praise Him on cymbals of joy: let every spirit praise the Lord. Glory &c.\n\nITTE give Thee thanks, Father Almighty, that in Thy great VV goodness Thou hast ui:do us, Thine unworthy ser vants, partakers in this most holy Sacrifice, wherein we have renewed the memory of the Passion and Death of Th? Son, our Lord and Savioul- Jesus Christ. Grant, we be seech Thee, that by the virtue ami operation of thin Mystery, ire may persevere in Faith, Hop.-, and Ch.-iruy. and obtain the rewards of everlasting life. Through the nuiae Christ our Ixrd. Amen.",
+      "notes": [
+        "Recites Ps. 150."
+      ],
+      "citations": [
+        {
+          "raw": "Ps. 150",
+          "label": "Psalm 150",
+          "scheme": "vulgate",
+          "osis": "Ps",
+          "chapter": 150,
+          "granularity": "chapter",
+          "target": "douay-rheims:Ps.150",
+          "targets": [
+            "douay-rheims:Ps.150"
+          ]
+        }
+      ]
+    }
+  ]
+}

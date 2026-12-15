@@ -1124,9 +1124,9 @@ class TestBuildIndexWave1Integration(unittest.TestCase):
         cls._tmp_dir.cleanup()
 
     def test_wave1_build_statistics_and_zero_broken_links(self) -> None:
-        self.assertEqual(self._stats["work_count"], 4)
-        self.assertEqual(self._stats["chunk_count"], 1785)
-        self.assertEqual(self._stats["node_count"], 43580)
+        self.assertEqual(self._stats["work_count"], 5)
+        self.assertEqual(self._stats["chunk_count"], 1797)
+        self.assertEqual(self._stats["node_count"], 43658)
         self.assertEqual(self._stats["link_set_count"], 6)
         self.assertGreater(self._stats["outgoing_edge_count"], 385000)
         self.assertEqual(
@@ -1257,14 +1257,18 @@ class TestBuildIndexWave1Integration(unittest.TestCase):
         search_payload = json.loads(
             (self._out_dir / "search_records.json").read_text(encoding="utf-8")
         )
-        self.assertEqual(search_payload["record_count"], 39379)
+        self.assertEqual(search_payload["record_count"], 39457)
         self.assertTrue(
             all(r["work"] != "catechism-ccc" for r in search_payload["records"])
         )
+        missal_records = [r for r in search_payload["records"] if r["work"] == "roman-missal"]
+        self.assertEqual(len(missal_records), 78)
 
         # Verify every compiled chunk has valid links_path and UTF-8 without BOM / LF endings
         toc_master = json.loads((self._out_dir / "toc.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(toc_master["works"]), 4)
+        self.assertEqual(len(toc_master["works"]), 5)
+        missal_canon = json.loads((self._out_dir / "chunks" / "roman-missal" / "ordo.canon.json").read_text(encoding="utf-8"))
+        self.assertTrue(any(nd.get("latin_text") for nd in missal_canon["nodes"]))
         routes_master = json.loads((self._out_dir / "routes.json").read_text(encoding="utf-8"))
         self.assertEqual(routes_master["works"]["douay-rheims"]["strategy"], "book_shard")
         self.assertEqual(routes_master["works"]["catechism-ccc"]["strategy"], "work_map")

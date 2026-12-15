@@ -44,6 +44,16 @@
       "paragraph_count": 2865,
       "node_count": 2865,
       "manifest": "works/catechism-ccc/manifest.json"
+    },
+    {
+      "work": "roman-missal",
+      "work_title": "The Roman Missal (1913/1920 Westminster Edition)",
+      "text_status": "public_domain",
+      "language": "la-en",
+      "citation_scheme": "vulgate",
+      "division_count": 2,
+      "node_count": 78,
+      "manifest": "works/roman-missal/manifest.json"
     }
   ]
 }

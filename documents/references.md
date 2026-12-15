@@ -64,15 +64,10 @@ This document serves as the authoritative provenance and copyright verification 
   - [Holy See Archive: Catechism of the Catholic Church](https://www.vatican.va/archive/ENG0015/_INDEX.HTM) (`__P1.HTM` through `__PAE.HTM`, official external `vatican.va` reading target for every node and factual structural/citation index extraction).
   - [St. Charles Borromeo Catholic Church: CCC Second Edition Table of Contents & Marginal Cross-Reference Index](https://www.scborromeo.org/ccc/ccc_toc2.htm) (posted with permission of *Amministrazione del Patrimonio della Sede Apostolica*, case no. 130389; consulted strictly in external cache to extract uncopyrightable numeric `catechism-ccc:<N>` marginal cross-reference edges from `cr/<N>.htm` with zero HTML or prose committed to Git).
 
----
-
-## 3. Planned Target Source Dossiers (Upcoming Works)
-
-*(All Wave 1 works, `douay-rheims`, `baltimore-catechism`, `catechism-of-trent`, and `catechism-ccc`, have been verified and promoted to Section 2 above.)*
-
-### F. Roman Missal Adapted to the Use of the Laity (c. 1919 to 1921 Edition) [Target Source Dossier]
-- **Planned Work Slug:** `roman-missal` (target for upcoming ingestion; not yet registered in `corpus/catalog.json`)
-- **Planned Work Title:** `The Roman Missal (Pre-1931 Latin-English)`
+### F. Roman Missal Adapted to the Use of the Laity (1913/1920 Westminster Edition)
+- **Work Slug:** `roman-missal`
+- **Work Title:** `The Roman Missal (1913/1920 Westminster Edition)`
+- **Files:** `corpus/works/roman-missal/manifest.json`, `00_Introductory-and-Calendar.json`, `01_Ordinary-of-the-Mass.json`
 - **Text Status:** `public_domain` (verified pre-1931 print edition, `NOT_IN_COPYRIGHT`, unrestricted open-download scan; parallel Latin liturgical text and pre-1931 English translation).
 - **Print Edition & Imprint:** *The Roman Missal Adapted to the Use of the Laity from the Missale Romanum: as corrected under a decree of the Tridentine Council, issued by command of Pope St. Pius V., revised by subsequent Popes, and reformed by authority of Pope Pius X*, Twenty-first Edition, with appendices for English-speaking countries, the Roman, Benedictine, Servite and Jesuit clergy, and a collection of prayers (`lxiv, 840, 102 p.`), issued in Toronto by W. E. Blake & Son, Limited (Catholic Church Supplies, 123 Church St., Toronto, Canada), marked `Printed in England` on the verso of the title leaf (MARC cataloging notes original publication in London by Burns, Oates & Washbourne).
 - **Ecclesiastical Approval (*Nihil Obstat* & *Imprimatur*):**
@@ -82,5 +77,11 @@ This document serves as the authoritative provenance and copyright verification 
   - Leaf `ia` (*General Church Calendar: A List of the Principal Changes Made by the Decree of October 28, 1913*) and *Notes and Directions* (`pp. iii-xvii`) embody Pope St. Pius X's *Divino Afflatu* liturgical reform (Apostolic Constitution of November 1, 1911 and *Motu Proprio* of October 23 / Decree of October 28, 1913) alongside the Papal Decree of April 28, 1914 (*Feasts Outside the General Calendar*).
   - Incorporates Pope Benedict XV's Apostolic Constitution of August 10, 1915 (three Requiem Masses on All Souls' Day), 1916 diocesan and regional appendix calendar notes (`September, 1916`, `November, 1916`, `December 18, 1916`), and the April 9, 1919 decrees of *"Our Holy Father Pope Benedict XV"* introducing the Prefaces for St. Joseph (`p. 192A`) and Masses for the Dead, placing this printing cleanly in the pre-1931 window (c. 1919 to 1921, prior to Benedict XV's death in January 1922 and containing no post-1922 feasts such as 1925 Christ the King).
 - **Primary Digital Sources (Verified Pre-1931 Open-Download Archive):**
-  - [Internet Archive: The Roman Missal Adapted to the Use of the Laity (Twenty-first Edition)](https://archive.org/details/romanmissaladapt00unknuoft) (Emmanuel College, University of Toronto scan; `ark:/13960/t3xs5jq2t`).
+  - [Internet Archive: The Roman Missal Adapted to the Use of the Laity %28Twenty-first Edition%29](https://archive.org/details/romanmissaladapt00unknuoft) (Emmanuel College, University of Toronto scan; `ark:/13960/t3xs5jq2t`).
   - [Internet Archive chOCR Layer (`romanmissaladapt00unknuoft_chocr.html.gz`)](https://archive.org/download/romanmissaladapt00unknuoft/romanmissaladapt00unknuoft_chocr.html.gz), [hOCR Layer (`romanmissaladapt00unknuoft_hocr.html`)](https://archive.org/download/romanmissaladapt00unknuoft/romanmissaladapt00unknuoft_hocr.html), [DjVu Plain Text (`romanmissaladapt00unknuoft_djvu.txt`)](https://archive.org/download/romanmissaladapt00unknuoft/romanmissaladapt00unknuoft_djvu.txt), [Page Number Metadata (`romanmissaladapt00unknuoft_page_numbers.json`)](https://archive.org/download/romanmissaladapt00unknuoft/romanmissaladapt00unknuoft_page_numbers.json), and [MARC Cataloging Record (`romanmissaladapt00unknuoft_marc.xml`)](https://archive.org/download/romanmissaladapt00unknuoft/romanmissaladapt00unknuoft_marc.xml).
+
+---
+
+## 3. Planned Target Source Dossiers (Upcoming Works)
+
+*(All currently registered works, `douay-rheims`, `baltimore-catechism`, `catechism-of-trent`, `catechism-ccc`, and `roman-missal`, have been verified and promoted to Section 2 above. Subsequent Roman Missal divisions such as the Proper of the Season, Common of Saints, and Proper of Saints will extend the `roman-missal` work using this same verified pre-1931 Westminster source dossier.)*
