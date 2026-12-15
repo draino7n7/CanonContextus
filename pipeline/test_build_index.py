@@ -17,6 +17,9 @@ if str(PIPELINE_DIR) not in sys.path:
 from build_index import (
     BuildIndexError,
     FORBIDDEN_EXTERNAL_PROSE_FIELDS,
+    _build_node_search_text,
+    _format_node_label,
+    _format_node_snippet,
     build_index,
 )
 
@@ -732,6 +735,371 @@ class TestBuildIndexUnit(unittest.TestCase):
         )
         self.assertIs(j6_chunk["nodes"][0]["paragraph_start"], True)
         self.assertNotIn("poetry", j6_chunk["nodes"][0])
+
+    def test_liturgical_mass_id_chunking_metadata_search_and_backlinks(self) -> None:
+        root = self._make_temp_repo()
+        works_dir = root / "corpus" / "works"
+        catalog_path = root / "corpus" / "catalog.json"
+        catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+        catalog["works"].append(
+            {
+                "work": "roman-missal",
+                "work_title": "The Roman Missal (Pre-1931 Latin-English)",
+                "text_status": "public_domain",
+                "language": "la-en",
+                "citation_scheme": "vulgate",
+                "manifest": "works/roman-missal/manifest.json",
+            }
+        )
+        _write_json(catalog_path, catalog)
+
+        _write_json(
+            works_dir / "roman-missal" / "manifest.json",
+            {
+                "schema_version": "1.0.0",
+                "work": "roman-missal",
+                "work_title": "The Roman Missal (Pre-1931 Latin-English)",
+                "text_status": "public_domain",
+                "language": "la-en",
+                "citation_scheme": "vulgate",
+                "files": [
+                    "00_Ordinary.json",
+                    "02_Proper-of-the-Season.json",
+                ],
+            },
+        )
+        _write_json(
+            works_dir / "roman-missal" / "00_Ordinary.json",
+            {
+                "schema_version": "1.0.0",
+                "work": "roman-missal",
+                "work_title": "The Roman Missal (Pre-1931 Latin-English)",
+                "text_status": "public_domain",
+                "division": 0,
+                "division_title": "Ordinary of the Mass",
+                "nodes": [
+                    {
+                        "id": "roman-missal:ordo.canon.te-igitur",
+                        "mass_id": "ordo.canon",
+                        "mass_title": "Canon of the Mass",
+                        "title": "Te igitur",
+                        "type": "prayer",
+                        "latin_incipit": "Te igitur",
+                        "latin_text": "Te igitur, clementissime Pater, per Jesum Christum...",
+                        "text": "We therefore humbly pray and beseech Thee, most merciful Father...",
+                        "rubrics": ["Extending and joining his hands, the Priest begins the Canon."],
+                    }
+                ],
+            },
+        )
+        _write_json(
+            works_dir / "roman-missal" / "02_Proper-of-the-Season.json",
+            {
+                "schema_version": "1.0.0",
+                "work": "roman-missal",
+                "work_title": "The Roman Missal (Pre-1931 Latin-English)",
+                "text_status": "public_domain",
+                "division": 1,
+                "division_title": "Proper of the Season",
+                "nodes": [
+                    {
+                        "id": "roman-missal:tempora.easter-sunday.introit",
+                        "mass_id": "tempora.easter-sunday",
+                        "mass_title": "Easter Sunday",
+                        "title": "Introit",
+                        "latin_incipit": "Resurrexi",
+                        "liturgical_rank": "Double of the First Class",
+                        "liturgical_color": "White",
+                        "roman_station": "St. Mary Major",
+                        "feast_date": "Movable (Easter)",
+                        "season": "Eastertide",
+                        "latin_text": "Resurrexi, et adhuc tecum sum, alleluia.",
+                        "text": "I arose, and am still with Thee, alleluia.",
+                        "rubrics": ["Station at St. Mary Major."],
+                    },
+                    {
+                        "id": "roman-missal:tempora.easter-sunday.sequence",
+                        "mass_id": "tempora.easter-sunday",
+                        "mass_title": "Easter Sunday",
+                        "title": "Sequence",
+                        "latin_text": "Victimae paschali laudes immolent Christiani.",
+                        "text": "Forth to the Paschal Victim Christians bring their sacrifice of praise.",
+                        "poetry": True,
+                        "stanza_start": True,
+                    },
+                    {
+                        "id": "roman-missal:tempora.corpus-christi.introit",
+                        "mass_id": "tempora.corpus-christi",
+                        "mass_title": "Feast of Corpus Christi",
+                        "title": "Introit",
+                        "latin_incipit": "Cibavit eos",
+                        "liturgical_rank": "Double of the First Class",
+                        "liturgical_color": "White",
+                        "season": "After Pentecost",
+                        "latin_text": "Cibavit eos ex adipe frumenti, alleluia.",
+                        "text": "He fed them with the fat of wheat, alleluia.",
+                        "citations": [
+                            {
+                                "raw": "Ps. 22:1",
+                                "label": "Psalm 22:1",
+                                "scheme": "vulgate",
+                                "osis": "Ps",
+                                "chapter": 22,
+                                "verse": 1,
+                                "target": "douay-rheims:Ps.22.1",
+                                "targets": ["douay-rheims:Ps.22.1"],
+                            }
+                        ],
+                    },
+                    {
+                        "id": "roman-missal:tempora.corpus-christi.gospel",
+                        "mass_id": "tempora.corpus-christi",
+                        "mass_title": "Feast of Corpus Christi",
+                        "title": "Gospel",
+                        "type": "prayer",
+                        "latin_text": "Caro enim mea vere est cibus, et sanguis meus vere est potus.",
+                        "text": "For my flesh is meat indeed: and my blood is drink indeed.",
+                        "rubrics": ["Gospel of St. John 6:56-59 (Vulgate 6:54-57)."],
+                        "citations": [
+                            {
+                                "raw": "John 6:54",
+                                "label": "John 6:54",
+                                "scheme": "vulgate",
+                                "osis": "John",
+                                "chapter": 6,
+                                "verse": 54,
+                                "target": "douay-rheims:John.6.54",
+                                "targets": ["douay-rheims:John.6.54"],
+                            }
+                        ],
+                    },
+                ],
+            },
+        )
+
+        # Direct helper checks
+        sample_gospel = {
+            "id": "roman-missal:tempora.corpus-christi.gospel",
+            "mass_id": "tempora.corpus-christi",
+            "mass_title": "Feast of Corpus Christi",
+            "title": "Gospel",
+            "type": "prayer",
+            "latin_incipit": "Caro enim mea",
+            "latin_text": "Caro enim mea vere est cibus.",
+            "text": "For my flesh is meat indeed: and my blood is drink indeed.",
+            "rubrics": ["Read at the Gospel side of the altar."],
+        }
+        self.assertEqual(
+            _format_node_label("roman-missal", sample_gospel),
+            "Feast of Corpus Christi: Gospel",
+        )
+        self.assertEqual(
+            _format_node_snippet("roman-missal", sample_gospel),
+            "For my flesh is meat indeed: and my blood is drink indeed.",
+        )
+        helper_search = _build_node_search_text(sample_gospel)
+        for token in (
+            "Gospel",
+            "Caro enim mea",
+            "Caro enim mea vere est cibus.",
+            "For my flesh is meat indeed: and my blood is drink indeed.",
+            "Read at the Gospel side of the altar.",
+        ):
+            self.assertIn(token, helper_search)
+
+        out = root / "compiled"
+        pagefind_out = root / "pagefind_html"
+        stats = build_index(
+            repo_root=root,
+            output_dir=out,
+            write_search_records=True,
+            pagefind_dir=pagefind_out,
+        )
+        self.assertEqual(stats["work_count"], 5)
+
+        # Verify 3 individual Mass chunks across 2 division files and prev/next linkage
+        canon_chunk = json.loads(
+            (out / "chunks" / "roman-missal" / "ordo.canon.json").read_text(encoding="utf-8")
+        )
+        easter_chunk = json.loads(
+            (out / "chunks" / "roman-missal" / "tempora.easter-sunday.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        corpus_chunk = json.loads(
+            (out / "chunks" / "roman-missal" / "tempora.corpus-christi.json").read_text(
+                encoding="utf-8"
+            )
+        )
+
+        self.assertEqual(canon_chunk["division"], 0)
+        self.assertEqual(canon_chunk["division_title"], "Ordinary of the Mass")
+        self.assertEqual(canon_chunk["mass_id"], "ordo.canon")
+        self.assertEqual(canon_chunk["mass_title"], "Canon of the Mass")
+        self.assertEqual(canon_chunk["latin_incipit"], "Te igitur")
+        self.assertIsNone(canon_chunk["prev_chunk_id"])
+        self.assertEqual(canon_chunk["next_chunk_id"], "tempora.easter-sunday")
+        self.assertNotIn("season", canon_chunk)
+
+        self.assertEqual(easter_chunk["division"], 1)
+        self.assertEqual(easter_chunk["division_title"], "Proper of the Season")
+        self.assertEqual(easter_chunk["mass_id"], "tempora.easter-sunday")
+        self.assertEqual(easter_chunk["mass_title"], "Easter Sunday")
+        self.assertEqual(easter_chunk["latin_incipit"], "Resurrexi")
+        self.assertEqual(easter_chunk["liturgical_rank"], "Double of the First Class")
+        self.assertEqual(easter_chunk["liturgical_color"], "White")
+        self.assertEqual(easter_chunk["roman_station"], "St. Mary Major")
+        self.assertEqual(easter_chunk["feast_date"], "Movable (Easter)")
+        self.assertEqual(easter_chunk["season"], "Eastertide")
+        self.assertEqual(easter_chunk["prev_chunk_id"], "ordo.canon")
+        self.assertEqual(easter_chunk["next_chunk_id"], "tempora.corpus-christi")
+        self.assertIs(easter_chunk["nodes"][1]["poetry"], True)
+        self.assertIs(easter_chunk["nodes"][1]["stanza_start"], True)
+
+        self.assertEqual(corpus_chunk["prev_chunk_id"], "tempora.easter-sunday")
+        self.assertIsNone(corpus_chunk["next_chunk_id"])
+        self.assertEqual(corpus_chunk["latin_incipit"], "Cibavit eos")
+        self.assertEqual(corpus_chunk["nodes"][1]["label"], "Feast of Corpus Christi: Gospel")
+        self.assertNotIn("roman_station", corpus_chunk)
+
+        # Verify TOC sections metadata forwarding
+        missal_toc = json.loads(
+            (out / "toc" / "roman-missal.json").read_text(encoding="utf-8")
+        )
+        self.assertEqual(missal_toc["chunk_count"], 3)
+        self.assertEqual(
+            [s["chunk_id"] for s in missal_toc["sections"]],
+            ["ordo.canon", "tempora.easter-sunday", "tempora.corpus-christi"],
+        )
+        easter_toc = missal_toc["sections"][1]
+        self.assertEqual(easter_toc["division"], 1)
+        self.assertEqual(easter_toc["division_title"], "Proper of the Season")
+        self.assertEqual(easter_toc["mass_id"], "tempora.easter-sunday")
+        self.assertEqual(easter_toc["mass_title"], "Easter Sunday")
+        self.assertEqual(easter_toc["latin_incipit"], "Resurrexi")
+        self.assertEqual(easter_toc["liturgical_rank"], "Double of the First Class")
+        self.assertEqual(easter_toc["liturgical_color"], "White")
+        self.assertEqual(easter_toc["roman_station"], "St. Mary Major")
+        self.assertEqual(easter_toc["feast_date"], "Movable (Easter)")
+        self.assertEqual(easter_toc["season"], "Eastertide")
+        self.assertEqual(missal_toc["sections"][0]["division"], 0)
+
+        # Verify O(1) routing
+        missal_routes = json.loads(
+            (out / "routes" / "roman-missal.json").read_text(encoding="utf-8")
+        )
+        self.assertEqual(
+            missal_routes["nodes"]["roman-missal:tempora.corpus-christi.gospel"],
+            "tempora.corpus-christi",
+        )
+
+        # Verify backlinks on John 6:54 carry clean liturgical label and English snippet
+        j6_links = json.loads(
+            (out / "links" / "douay-rheims" / "John.6.json").read_text(encoding="utf-8")
+        )
+        j54_backlinks = j6_links["backlinks"]["douay-rheims:John.6.54"]
+        missal_bl = [
+            b
+            for b in j54_backlinks
+            if b["source"] == "roman-missal:tempora.corpus-christi.gospel"
+        ][0]
+        self.assertEqual(missal_bl["source_label"], "Feast of Corpus Christi: Gospel")
+        self.assertEqual(
+            missal_bl["snippet"],
+            "For my flesh is meat indeed: and my blood is drink indeed.",
+        )
+
+        # Verify search_records.json and Pagefind HTML index both Latin and English fields
+        search_payload = json.loads((out / "search_records.json").read_text(encoding="utf-8"))
+        missal_records = {
+            r["id"]: r for r in search_payload["records"] if r["work"] == "roman-missal"
+        }
+        self.assertEqual(len(missal_records), 5)
+        easter_rec = missal_records["roman-missal:tempora.easter-sunday.introit"]
+        self.assertIn("Resurrexi", easter_rec["text"])
+        self.assertIn("Resurrexi, et adhuc tecum sum", easter_rec["text"])
+        self.assertIn("I arose, and am still with Thee", easter_rec["text"])
+        self.assertIn("Station at St. Mary Major.", easter_rec["text"])
+
+        corpus_html = (
+            pagefind_out / "roman-missal" / "tempora.corpus-christi.html"
+        ).read_text(encoding="utf-8")
+        self.assertIn('data-pagefind-filter="work:roman-missal"', corpus_html)
+        self.assertIn('data-pagefind-meta="chunk:tempora.corpus-christi"', corpus_html)
+        self.assertIn("Feast of Corpus Christi: Gospel", corpus_html)
+        self.assertIn("Caro enim mea vere est cibus", corpus_html)
+        self.assertIn("For my flesh is meat indeed", corpus_html)
+        self.assertIn("Cibavit eos", corpus_html)
+
+    def test_liturgical_mass_id_validation_rejects_missing_or_unsafe_ids(self) -> None:
+        root = self._make_temp_repo()
+        works_dir = root / "corpus" / "works"
+        catalog_path = root / "corpus" / "catalog.json"
+        catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+        catalog["works"].append(
+            {
+                "work": "roman-missal",
+                "work_title": "The Roman Missal (Pre-1931 Latin-English)",
+                "text_status": "public_domain",
+                "manifest": "works/roman-missal/manifest.json",
+            }
+        )
+        _write_json(catalog_path, catalog)
+        _write_json(
+            works_dir / "roman-missal" / "manifest.json",
+            {
+                "schema_version": "1.0.0",
+                "work": "roman-missal",
+                "work_title": "The Roman Missal (Pre-1931 Latin-English)",
+                "text_status": "public_domain",
+                "files": ["01_Bad.json"],
+            },
+        )
+
+        # Case 1: Unsafe chunk_id in mass_id
+        _write_json(
+            works_dir / "roman-missal" / "01_Bad.json",
+            {
+                "schema_version": "1.0.0",
+                "work": "roman-missal",
+                "work_title": "The Roman Missal (Pre-1931 Latin-English)",
+                "text_status": "public_domain",
+                "nodes": [
+                    {
+                        "id": "roman-missal:bad.1",
+                        "mass_id": "../escape",
+                        "text": "Bad mass ID.",
+                    }
+                ],
+            },
+        )
+        with self.assertRaises(BuildIndexError):
+            build_index(repo_root=root, output_dir=root / "out_bad1")
+
+        # Case 2: Mixed nodes where one node lacks mass_id
+        _write_json(
+            works_dir / "roman-missal" / "01_Bad.json",
+            {
+                "schema_version": "1.0.0",
+                "work": "roman-missal",
+                "work_title": "The Roman Missal (Pre-1931 Latin-English)",
+                "text_status": "public_domain",
+                "nodes": [
+                    {
+                        "id": "roman-missal:good.1",
+                        "mass_id": "ordo.canon",
+                        "text": "First node.",
+                    },
+                    {
+                        "id": "roman-missal:missing.2",
+                        "text": "Missing mass_id.",
+                    },
+                ],
+            },
+        )
+        with self.assertRaises(BuildIndexError) as ctx:
+            build_index(repo_root=root, output_dir=root / "out_bad2")
+        self.assertIn("mass_id", str(ctx.exception))
 
 
 class TestBuildIndexWave1Integration(unittest.TestCase):

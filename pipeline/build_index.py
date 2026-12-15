@@ -54,6 +54,18 @@ MANAGED_ROOT_FILES = (
 )
 MANAGED_SUBDIRS = ("toc", "routes", "chunks", "links")
 MAX_SNIPPET_CHARS = 100
+LITURGICAL_METADATA_KEYS = (
+    "division",
+    "division_title",
+    "mass_id",
+    "mass_title",
+    "latin_incipit",
+    "liturgical_rank",
+    "liturgical_color",
+    "roman_station",
+    "feast_date",
+    "season",
+)
 
 
 class BuildIndexError(ValueError):
@@ -144,7 +156,11 @@ def _assert_no_external_prose(obj: Dict[str, Any], loc: str) -> None:
             )
 
 
-def _format_node_label(work: str, node: Dict[str, Any]) -> str:
+def _format_node_label(
+    work: str,
+    node: Dict[str, Any],
+    default_mass_title: Optional[str] = None,
+) -> str:
     if isinstance(node.get("label"), str) and node["label"].strip():
         return node["label"].strip()
     node_type = node.get("type")
@@ -164,6 +180,14 @@ def _format_node_label(work: str, node: Dict[str, Any]) -> str:
         chapter = node.get("chapter")
         paragraph = node.get("paragraph")
         return f"Trent {part}.{chapter}.{paragraph}"
+    mass_title = str(node.get("mass_title") or default_mass_title or "").strip()
+    node_title = str(node.get("title") or "").strip()
+    if mass_title and node_title:
+        return mass_title if mass_title == node_title else f"{mass_title}: {node_title}"
+    if mass_title:
+        return mass_title
+    if node_title and "mass_id" in node:
+        return node_title
     raw_id = str(node.get("id", ""))
     if ":" in raw_id:
         return raw_id.split(":", 1)[1]
@@ -177,7 +201,12 @@ def _format_node_snippet(work: str, node: Dict[str, Any]) -> str:
         answer = str(node.get("text", "")).strip()
         combined = f"Q. {q_num}: {question} {answer}".strip()
         return _truncate_snippet(combined)
-    if node.get("type") == "prayer" and node.get("title"):
+    if (
+        node.get("type") == "prayer"
+        and node.get("title")
+        and "mass_id" not in node
+        and not node.get("mass_title")
+    ):
         combined = f"{node['title']}: {node.get('text', '')}".strip()
         return _truncate_snippet(combined)
     return _truncate_snippet(str(node.get("text", "")))
@@ -185,11 +214,11 @@ def _format_node_snippet(work: str, node: Dict[str, Any]) -> str:
 
 def _build_node_search_text(node: Dict[str, Any]) -> str:
     parts: List[str] = []
-    for key in ("title", "question", "text"):
+    for key in ("title", "latin_incipit", "question", "latin_text", "text"):
         val = node.get(key)
         if isinstance(val, str) and val.strip():
             parts.append(" ".join(val.split()))
-    for list_key in ("footnotes", "notes"):
+    for list_key in ("rubrics", "footnotes", "notes"):
         items = node.get(list_key)
         if isinstance(items, list):
             for entry in items:
@@ -545,6 +574,94 @@ def _compile_chapter_work(
     return chunks, toc_payload, route_index_payload, book_route_shards, global_order
 
 
+def _partition_mass_work(
+    work_slug: str,
+    all_nodes: List[Tuple[str, Dict[str, Any], Dict[str, Any]]],
+) -> List[Tuple[str, Dict[str, Any], List[Dict[str, Any]]]]:
+    """Partition liturgical nodes carrying `mass_id` into one chunk per Mass or Ordinary section."""
+    grouped_items: List[Tuple[str, List[Tuple[Dict[str, Any], Dict[str, Any]]]]] = []
+    group_idx: Dict[str, int] = {}
+
+    for rel_name, file_payload, node in all_nodes:
+        raw_mass_id = node.get("mass_id")
+        if not isinstance(raw_mass_id, str):
+            raise BuildIndexError(
+                f"{work_slug}/{rel_name} ({node['id']}): missing string 'mass_id'"
+            )
+        cid = _validate_chunk_id(raw_mass_id, work_slug)
+        if cid not in group_idx:
+            group_idx[cid] = len(grouped_items)
+            grouped_items.append((cid, []))
+        grouped_items[group_idx[cid]][1].append((file_payload, node))
+
+    groups: List[Tuple[str, Dict[str, Any], List[Dict[str, Any]]]] = []
+    for cid, items in grouped_items:
+        mass_index_entry: Dict[str, Any] = {}
+        for file_payload, _ in items:
+            raw_index = file_payload.get("mass_index")
+            if isinstance(raw_index, list):
+                for entry in raw_index:
+                    if isinstance(entry, dict) and entry.get("mass_id") == cid:
+                        mass_index_entry = entry
+                        break
+            if mass_index_entry:
+                break
+
+        meta: Dict[str, Any] = {"kind": "mass", "mass_id": cid}
+
+        div_val = mass_index_entry.get("division")
+        if div_val is None:
+            for _, node in items:
+                if node.get("division") is not None:
+                    div_val = node["division"]
+                    break
+        if div_val is None:
+            for file_payload, _ in items:
+                if file_payload.get("division") is not None:
+                    div_val = file_payload["division"]
+                    break
+        if div_val is not None:
+            meta["division"] = div_val
+
+        for key in LITURGICAL_METADATA_KEYS:
+            if key in ("division", "mass_id"):
+                continue
+            val = mass_index_entry.get(key)
+            if not (isinstance(val, str) and val.strip()):
+                val = None
+                for _, node in items:
+                    cand = node.get(key)
+                    if isinstance(cand, str) and cand.strip():
+                        val = cand.strip()
+                        break
+            if val is None:
+                for file_payload, _ in items:
+                    cand = file_payload.get(key)
+                    if isinstance(cand, str) and cand.strip():
+                        val = cand.strip()
+                        break
+            if isinstance(val, str) and val.strip():
+                meta[key] = val.strip()
+
+        title = str(
+            meta.get("mass_title")
+            or items[0][1].get("title")
+            or items[0][0].get("title")
+            or cid
+        ).strip()
+        div_title = meta.get("division_title")
+        breadcrumb = (
+            f"{div_title} > {title}"
+            if isinstance(div_title, str) and div_title and div_title != title
+            else title
+        )
+        meta["title"] = title
+        meta["breadcrumb"] = breadcrumb
+        groups.append((cid, meta, [node for _, node in items]))
+
+    return groups
+
+
 def _partition_node_work(
     work_slug: str,
     file_entries: List[Tuple[str, Dict[str, Any]]],
@@ -553,6 +670,7 @@ def _partition_node_work(
     """
     Partition a node-based work into responsive reading chunks.
 
+    - Liturgical Missal style (`mass_id`): `<mass_id>` (e.g., `ordo.canon`, `tempora.easter-sunday`)
     - Baltimore Catechism style (`lesson` + optional `prayer` type): `P`, `L0`..`L37`
     - Catechism of Trent style (`part` + `chapter`): `<part>.<chapter>`
     - External copyrighted / structural catechism (`catechism-ccc`): contiguous
@@ -577,6 +695,10 @@ def _partition_node_work(
                         f"{work_slug}/{rel_name} ({node['id']}): missing https:// external_url"
                     )
             all_nodes.append((rel_name, payload, node))
+
+    # Case 0: Liturgical Mass-partitioned work (e.g., roman-missal)
+    if any("mass_id" in node for _, _, node in all_nodes):
+        return _partition_mass_work(work_slug, all_nodes)
 
     first_node = all_nodes[0][2]
 
@@ -776,7 +898,11 @@ def _compile_node_work(
             if node_id in node_registry:
                 raise BuildIndexError(f"Duplicate canonical node ID: {node_id}")
 
-            label = _format_node_label(work_slug, node)
+            label = _format_node_label(
+                work_slug,
+                node,
+                default_mass_title=meta.get("mass_title"),
+            )
             breadcrumb = str(node.get("breadcrumb") or meta["breadcrumb"]).strip()
             ext_url = node.get("external_url") if text_status == "external_copyrighted" else None
             snippet = _format_node_snippet(work_slug, node) if text_status == "public_domain" else None
@@ -847,6 +973,7 @@ def _compile_node_work(
             "subsection_title",
             "paragraph_range",
             "external_url",
+            *LITURGICAL_METADATA_KEYS,
         ):
             if meta.get(opt_key) is not None:
                 chunk_payload[opt_key] = meta[opt_key]
@@ -895,6 +1022,7 @@ def _compile_node_work(
             "subsection_title",
             "paragraph_range",
             "external_url",
+            *LITURGICAL_METADATA_KEYS,
         ):
             if meta.get(opt_key) is not None:
                 toc_entry[opt_key] = meta[opt_key]

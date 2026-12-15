@@ -203,6 +203,34 @@ def _validate_citations_array(
                         pending_citation_checks.append((f"{loc_label}.citations[{c_idx}]", sub_t))
 
 
+def _validate_flow_flags(
+    entry: Dict[str, Any],
+    loc_label: str,
+    errors: List[str],
+    allowed_flags: Tuple[str, ...],
+) -> None:
+    """Validate optional strictly-true boolean flow flags and mutual dependencies."""
+    for flow_flag in allowed_flags:
+        if flow_flag in entry and entry[flow_flag] is not True:
+            errors.append(
+                f"{loc_label}: '{flow_flag}' must be strictly boolean true when present (omit when false)"
+            )
+
+    if (
+        "paragraph_start" in allowed_flags
+        and entry.get("paragraph_start") is True
+        and entry.get("poetry") is True
+    ):
+        errors.append(
+            f"{loc_label}: verse cannot simultaneously set 'paragraph_start' and 'poetry'"
+        )
+
+    if entry.get("stanza_start") is True and entry.get("poetry") is not True:
+        errors.append(
+            f"{loc_label}: 'stanza_start' requires 'poetry': true"
+        )
+
+
 def _validate_public_domain_chapters(
     slug: str,
     payload: Dict[str, Any],
@@ -236,21 +264,12 @@ def _validate_public_domain_chapters(
             loc_label = f"{file_label} {ch_key}:{v_key}"
             _validate_clean_prose(v_obj.get("text"), "text", loc_label, errors)
 
-            for flow_flag in ("paragraph_start", "poetry", "stanza_start"):
-                if flow_flag in v_obj and v_obj[flow_flag] is not True:
-                    errors.append(
-                        f"{loc_label}: '{flow_flag}' must be strictly boolean true when present (omit when false)"
-                    )
-
-            if v_obj.get("paragraph_start") is True and v_obj.get("poetry") is True:
-                errors.append(
-                    f"{loc_label}: verse cannot simultaneously set 'paragraph_start' and 'poetry'"
-                )
-
-            if v_obj.get("stanza_start") is True and v_obj.get("poetry") is not True:
-                errors.append(
-                    f"{loc_label}: 'stanza_start' requires 'poetry': true"
-                )
+            _validate_flow_flags(
+                v_obj,
+                loc_label,
+                errors,
+                allowed_flags=("paragraph_start", "poetry", "stanza_start"),
+            )
 
             if "footnotes" in v_obj:
                 _validate_string_list_field(v_obj["footnotes"], "footnotes", loc_label, errors)
@@ -269,7 +288,7 @@ def _validate_public_domain_nodes(
     work_nodes: Set[str],
     pending_citation_checks: List[Tuple[str, str]],
 ) -> None:
-    """Validate clean prose, Q&A fields, notes, and citations inside a node-based work JSON file."""
+    """Validate clean prose, Q&A/bilingual fields, notes/rubrics, flow flags, and citations inside a node-based work JSON file."""
     nodes = payload.get("nodes")
     if not isinstance(nodes, list) or not nodes:
         errors.append(f"{file_label}: 'nodes' must be a non-empty list")
@@ -297,12 +316,18 @@ def _validate_public_domain_nodes(
 
         _validate_clean_prose(node.get("text"), "text", loc_label, errors)
 
-        if "question" in node:
-            _validate_clean_prose(node["question"], "question", loc_label, errors)
-        if "title" in node:
-            _validate_clean_prose(node["title"], "title", loc_label, errors)
+        for opt_prose_field in ("question", "title", "latin_text", "latin_incipit"):
+            if opt_prose_field in node:
+                _validate_clean_prose(node[opt_prose_field], opt_prose_field, loc_label, errors)
 
-        for list_field in ("notes", "footnotes"):
+        _validate_flow_flags(
+            node,
+            loc_label,
+            errors,
+            allowed_flags=("poetry", "stanza_start"),
+        )
+
+        for list_field in ("notes", "footnotes", "rubrics"):
             if list_field in node:
                 _validate_string_list_field(node[list_field], list_field, loc_label, errors)
 

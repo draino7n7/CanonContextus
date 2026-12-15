@@ -604,6 +604,137 @@ class VerifyCorpusTests(unittest.TestCase):
         self.assertTrue(any("cannot simultaneously set 'paragraph_start' and 'poetry'" in err for err in errors))
         self.assertTrue(any("'stanza_start' requires 'poetry': true" in err for err in errors))
 
+    def test_validates_and_rejects_bilingual_liturgical_node_fields(self) -> None:
+        root = self._create_temp_repo()
+        missal_dir = root / "corpus" / "works" / "roman-missal"
+        missal_dir.mkdir(parents=True)
+
+        catalog_path = root / "corpus" / "catalog.json"
+        catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+        catalog["works"] = [
+            {
+                "work": "roman-missal",
+                "work_title": "The Roman Missal (Pre-1931 Latin-English)",
+                "text_status": "public_domain",
+            }
+        ]
+        catalog_path.write_text(json.dumps(catalog, indent=2), encoding="utf-8")
+        (root / "documents" / "references.md").write_text(
+            "# Ledger\n- `roman-missal`: [IA](https://archive.org/details/romanmissaladapt00unknuoft)\n",
+            encoding="utf-8",
+        )
+        (missal_dir / "manifest.json").write_text(
+            json.dumps(
+                {
+                    "work": "roman-missal",
+                    "work_title": "The Roman Missal (Pre-1931 Latin-English)",
+                    "text_status": "public_domain",
+                    "files": ["02_Proper-of-the-Season.json"],
+                },
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+        valid_payload = {
+            "work": "roman-missal",
+            "work_title": "The Roman Missal (Pre-1931 Latin-English)",
+            "text_status": "public_domain",
+            "division": 1,
+            "division_title": "Proper of the Season",
+            "nodes": [
+                {
+                    "id": "roman-missal:tempora.easter-sunday.introit",
+                    "mass_id": "tempora.easter-sunday",
+                    "mass_title": "Easter Sunday",
+                    "title": "Introit",
+                    "latin_incipit": "Resurrexi",
+                    "latin_text": "Resurrexi, et adhuc tecum sum, alleluia.",
+                    "text": "I arose, and am still with Thee, alleluia.",
+                    "rubrics": ["Said kneeling or standing according to the Choir rubric."],
+                },
+                {
+                    "id": "roman-missal:tempora.easter-sunday.sequence.1",
+                    "mass_id": "tempora.easter-sunday",
+                    "mass_title": "Easter Sunday",
+                    "title": "Sequence",
+                    "latin_text": "Victimae paschali laudes immolent Christiani.",
+                    "text": "To the Paschal Victim Christians offer a sacrifice of praise.",
+                    "poetry": True,
+                    "stanza_start": True,
+                },
+                {
+                    "id": "roman-missal:tempora.easter-sunday.sequence.2",
+                    "mass_id": "tempora.easter-sunday",
+                    "mass_title": "Easter Sunday",
+                    "title": "Sequence",
+                    "latin_text": "Agnus redemit oves.",
+                    "text": "The Lamb hath redeemed the sheep.",
+                    "poetry": True,
+                },
+            ],
+        }
+        (missal_dir / "02_Proper-of-the-Season.json").write_text(
+            json.dumps(valid_payload, indent=2),
+            encoding="utf-8",
+        )
+        self.assertEqual(verify_corpus(root), [])
+
+        invalid_payload = {
+            "work": "roman-missal",
+            "work_title": "The Roman Missal (Pre-1931 Latin-English)",
+            "text_status": "public_domain",
+            "nodes": [
+                {
+                    "id": "roman-missal:tempora.easter-sunday.bad1",
+                    "title": "Introit",
+                    "latin_incipit": "   ",
+                    "latin_text": "",
+                    "text": "Valid English text.",
+                    "rubrics": [],
+                    "poetry": False,
+                },
+                {
+                    "id": "roman-missal:tempora.easter-sunday.bad2",
+                    "title": "Collect",
+                    "latin_incipit": "\\v 1 Resurrexi",
+                    "latin_text": "<p>Dominus vobiscum</p>",
+                    "text": "Valid English text.",
+                    "rubrics": ["<b>Stand</b>", "\\p Kneel", "   "],
+                    "stanza_start": 1,
+                },
+                {
+                    "id": "roman-missal:tempora.easter-sunday.bad3",
+                    "title": "Sequence",
+                    "latin_text": "Dies irae, dies illa.",
+                    "text": "Day of wrath and doom impending.",
+                    "poetry": "yes",
+                },
+                {
+                    "id": "roman-missal:tempora.easter-sunday.bad4",
+                    "title": "Sequence",
+                    "latin_text": "Solvet saeclum in favilla.",
+                    "text": "David's word with Sibyl's blending.",
+                    "stanza_start": True,
+                },
+            ],
+        }
+        (missal_dir / "02_Proper-of-the-Season.json").write_text(
+            json.dumps(invalid_payload, indent=2),
+            encoding="utf-8",
+        )
+        errors = verify_corpus(root)
+        self.assertTrue(any("missing non-empty 'latin_incipit'" in err for err in errors))
+        self.assertTrue(any("missing non-empty 'latin_text'" in err for err in errors))
+        self.assertTrue(any("'rubrics' must be omitted if empty" in err for err in errors))
+        self.assertTrue(any("'latin_incipit' must not contain raw USFM markers" in err for err in errors))
+        self.assertTrue(any("'latin_text' must not contain HTML tags" in err for err in errors))
+        self.assertTrue(any("rubrics[0]: must not contain HTML tags" in err for err in errors))
+        self.assertTrue(any("rubrics[1]: must not contain raw USFM markers" in err for err in errors))
+        self.assertTrue(any("rubrics[2]: must be a non-empty string" in err for err in errors))
+        self.assertTrue(any("'poetry' must be strictly boolean true" in err for err in errors))
+        self.assertTrue(any("'stanza_start' must be strictly boolean true" in err for err in errors))
+        self.assertTrue(any("'stanza_start' requires 'poetry': true" in err for err in errors))
+
 
 if __name__ == "__main__":
     unittest.main()
