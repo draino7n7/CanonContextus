@@ -25,6 +25,8 @@ if str(PIPELINE_DIR) not in sys.path:
     sys.path.insert(0, str(PIPELINE_DIR))
 
 from citations import CitationContext, CitationParser, serialize_citations  # noqa: E402
+import missal_commune_votive_parser  # noqa: E402
+import missal_commune_votive_spec  # noqa: E402
 import missal_hocr  # noqa: E402
 import missal_lexicon  # noqa: E402
 import missal_node_repairs  # noqa: E402
@@ -1124,6 +1126,48 @@ def ingest_tempora_easter_pentecost(
     )
 
 
+def ingest_common_of_saints(
+    raw_pages: Sequence[str],
+    page_numbers: Dict[int, str],
+    citation_parser: CitationParser,
+    valid_dr_nodes: Set[str],
+) -> Dict[str, Any]:
+    """Ingest `06_Common-of-the-Saints.json` (`division="commune"`)."""
+    return missal_commune_votive_parser.build_commune_or_votive_division(
+        specs=missal_commune_votive_spec.COMMUNE_SPECS,
+        raw_pages=raw_pages,
+        citation_parser=citation_parser,
+        valid_dr_nodes=valid_dr_nodes,
+        work_slug=WORK_SLUG,
+        work_title=WORK_TITLE,
+        division_id="commune",
+        division_title="The Common of Saints and Dedication of a Church",
+        division_file_id="commune",
+        build_node_fn=_build_node,
+    )
+
+
+def ingest_votive_and_dead(
+    raw_pages: Sequence[str],
+    page_numbers: Dict[int, str],
+    citation_parser: CitationParser,
+    valid_dr_nodes: Set[str],
+) -> Dict[str, Any]:
+    """Ingest `07_Votive-Masses-and-Masses-for-the-Dead.json` (`division="votive"`)."""
+    return missal_commune_votive_parser.build_commune_or_votive_division(
+        specs=missal_commune_votive_spec.VOTIVE_SPECS,
+        raw_pages=raw_pages,
+        citation_parser=citation_parser,
+        valid_dr_nodes=valid_dr_nodes,
+        work_slug=WORK_SLUG,
+        work_title=WORK_TITLE,
+        division_id="votive",
+        division_title="Votive Masses, Order of Marriage, Occasional Prayers, and Masses for the Dead",
+        division_file_id="votive",
+        build_node_fn=_build_node,
+    )
+
+
 def resolve_internal_missal_citations(
     work_dir: Path,
     payloads: Sequence[Dict[str, Any]],
@@ -1137,8 +1181,9 @@ def resolve_internal_missal_citations(
     all_page_targets: Dict[str, str] = {}
     for p in payloads:
         for m in p.get("mass_index", []):
-            if m.get("id") and m.get("start_node"):
-                all_page_targets[m["id"]] = m["start_node"]
+            mk = m.get("id") or m.get("mass_id")
+            if mk and m.get("start_node"):
+                all_page_targets[mk] = m["start_node"]
         for n in p.get("nodes", []):
             all_emitted_node_ids.add(n["id"])
             all_page_targets[n["id"]] = n["id"]
@@ -1153,8 +1198,9 @@ def resolve_internal_missal_citations(
             except json.JSONDecodeError:
                 continue
             for m in existing.get("mass_index", []):
-                if m.get("id") and m.get("start_node"):
-                    all_page_targets.setdefault(m["id"], m["start_node"])
+                mk = m.get("id") or m.get("mass_id")
+                if mk and m.get("start_node"):
+                    all_page_targets.setdefault(mk, m["start_node"])
             for n in existing.get("nodes", []):
                 if isinstance(n.get("id"), str):
                     all_emitted_node_ids.add(n["id"])
@@ -1169,6 +1215,13 @@ def resolve_internal_missal_citations(
     }
 
     for payload in payloads:
+        if payload.get("division") in {"commune", "votive"}:
+            missal_commune_votive_parser.resolve_commune_votive_cross_references(
+                payload=payload,
+                all_node_targets=all_emitted_node_ids,
+                all_mass_first_nodes=all_page_targets,
+            )
+            continue
         if payload.get("division") != "tempora":
             continue
         for node in payload.get("nodes", []):
@@ -1211,6 +1264,8 @@ DIVISION_INGESTERS: Dict[
     "ordo": ("01_Ordinary-of-the-Mass.json", ingest_ordinary_of_the_mass),
     "tempora_advent_lent": ("02_Proper-of-the-Season-Advent-to-Holy-Saturday.json", ingest_tempora_advent_lent),
     "tempora_easter_pentecost": ("03_Proper-of-the-Season-Easter-to-Pentecost-24.json", ingest_tempora_easter_pentecost),
+    "commune": ("06_Common-of-the-Saints.json", ingest_common_of_saints),
+    "votive": ("07_Votive-Masses-and-Masses-for-the-Dead.json", ingest_votive_and_dead),
 }
 
 
@@ -1304,13 +1359,12 @@ def run_ocr_audit(repo_root: Path, division_payloads: Sequence[Dict[str, Any]]) 
         "ap", "ev", "evang", "ep", "epist", "introit", "grad", "offert", "secr", "comm", "com",
         "coll", "allel", "suppl", "adv", "advent", "concept", "coms", "exclus",
         "mm", "mart", "conf", "virg", "archang", "arch", "ab", "bapt", "assumpt", "oct",
-        "e", "g", "b", "bl", "s", "m", "n", "k", "j", "d", "l",
+        "mach", "e", "g", "b", "bl", "s", "m", "n", "k", "j", "d", "l",
     }
-
     issues: List[str] = []
     suspicious_chars = re.compile(r"[\u2014\u2013<>\\|^~•»«_\ufffd#$£]")
     digit_noise = re.compile(
-        r"\b(?!(?:[1-9]\d*(?:st|nd|rd|th)|[12]d|d[12][ao]?|d2a|n\d+|628a|192a|romanmissaladapt00unknuoft))\w*\d\w*\b",
+        r"\b(?!(?:[1-9]\d*(?:st|nd|rd|th)|[12]d|d[12][ao]?|d2a|n\d+|628a|192a|470b|romanmissaladapt00unknuoft))\w*\d\w*\b",
         re.IGNORECASE,
     )
     roman_page_ref_re = re.compile(
@@ -1335,7 +1389,7 @@ def run_ocr_audit(repo_root: Path, division_payloads: Sequence[Dict[str, Any]]) 
     allowed_latin_single = {"a", "e", "o"}
 
     for payload in division_payloads:
-        is_temporal_div = payload.get("division") == "tempora"
+        is_temporal_div = payload.get("division") in {"tempora", "commune", "votive"}
         for node in payload.get("nodes", []):
             nid = node["id"]
             is_ordo_node = nid.startswith("roman-missal:ordo.")
@@ -1442,7 +1496,7 @@ def run_ocr_audit(repo_root: Path, division_payloads: Sequence[Dict[str, Any]]) 
                             stripped_s
                             and not node.get("poetry")
                             and pk_base != "intro"
-                            and not re.search(r"[.!?:)\"'\u201d\u2019]$", stripped_s)
+                            and not re.search(r"(?:[.!?:)\"'\u201d\u2019]|\.\s*\])$", stripped_s)
                         ):
                             issues.append(f"{nid} [text] truncated-ending: {stripped_s[-60:]!r}")
                     if is_latin_field:
@@ -1551,7 +1605,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser.add_argument("--source-dir", type=Path, default=None)
     parser.add_argument("--cache-dir", type=Path, default=None)
     parser.add_argument("--skip-download", action="store_true")
-    parser.add_argument("--divisions", default="intro,ordo,tempora")
+    parser.add_argument("--divisions", default="intro,ordo,tempora,commune,votive")
     parser.add_argument("--audit-ocr", action="store_true", help="Print any suspicious residual OCR tokens and exit.")
     args = parser.parse_args(argv)
 

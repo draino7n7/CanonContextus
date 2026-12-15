@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unit and integration tests for Roman Missal hOCR parser and ingestion (Issues #38, #39)."""
+"""Unit and integration tests for Roman Missal hOCR parser and ingestion (Issues #38, #39, #41)."""
 
 from __future__ import annotations
 
@@ -282,6 +282,10 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         cls.tempora_late = json.loads(
             (cls.work_dir / "03_Proper-of-the-Season-Easter-to-Pentecost-24.json").read_text(encoding="utf-8")
         )
+        cls.commune = json.loads((cls.work_dir / "06_Common-of-the-Saints.json").read_text(encoding="utf-8"))
+        cls.votive = json.loads(
+            (cls.work_dir / "07_Votive-Masses-and-Masses-for-the-Dead.json").read_text(encoding="utf-8")
+        )
 
     def test_catalog_and_manifest_metadata(self) -> None:
         entries = [w for w in self.catalog["works"] if w["work"] == "roman-missal"]
@@ -293,10 +297,10 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         self.assertEqual(entry["citation_scheme"], "vulgate")
 
         self.assertEqual(self.manifest["work_title"], entry["work_title"])
-        self.assertEqual(self.manifest["division_count"], 4)
-        self.assertEqual(self.manifest["mass_count"], 158)
-        self.assertEqual(self.manifest["node_count"], 1609)
-        self.assertEqual(self.manifest["citation_count"], 664)
+        self.assertEqual(self.manifest["division_count"], 6)
+        self.assertEqual(self.manifest["mass_count"], 224)
+        self.assertEqual(self.manifest["node_count"], 2307)
+        self.assertEqual(self.manifest["citation_count"], 927)
         self.assertEqual(
             self.manifest["files"],
             [
@@ -304,6 +308,8 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
                 "01_Ordinary-of-the-Mass.json",
                 "02_Proper-of-the-Season-Advent-to-Holy-Saturday.json",
                 "03_Proper-of-the-Season-Easter-to-Pentecost-24.json",
+                "06_Common-of-the-Saints.json",
+                "07_Votive-Masses-and-Masses-for-the-Dead.json",
             ],
         )
 
@@ -660,10 +666,239 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         self.assertIn("roman-missal:epiphany_3.introit", p24_tgts)
         self.assertFalse(any("supplement" in t.lower() for t in p24_tgts), p24_tgts)
 
+    def test_pr46_temporal_text_cleanups(self) -> None:
+        all_nodes = {
+            n["id"]: n
+            for payload in (self.tempora_early, self.tempora_late)
+            for n in payload["nodes"]
+        }
+        self.assertIn("the prayers of Thy people", all_nodes["roman-missal:easter_sunday.secret"]["text"])
+        self.assertNotIn("prayers IV", all_nodes["roman-missal:easter_sunday.secret"]["text"])
+        self.assertIn("the prayers of Thy people", all_nodes["roman-missal:lent_3_wednesday.secret"]["text"])
+        self.assertNotIn("prayers It", all_nodes["roman-missal:lent_3_wednesday.secret"]["text"])
+        self.assertIn(
+            "The men of Ninive shall rise in judgment",
+            all_nodes["roman-missal:lent_1_ember_wednesday.gospel"]["text"],
+        )
+
+    def test_commune_of_saints_completeness_and_canonical_formulars(self) -> None:
+        self.assertEqual(self.commune["division"], "commune")
+        self.assertEqual(len(self.commune["mass_index"]), 34)
+        self.assertEqual(len(self.commune["nodes"]), 384)
+
+        all_nodes = {
+            n["id"]: n
+            for payload in (
+                self.intro,
+                self.ordo,
+                self.tempora_early,
+                self.tempora_late,
+                self.commune,
+                self.votive,
+            )
+            for n in payload["nodes"]
+        }
+
+        expected_incipits = {
+            "commune.bvm_advent": "RORATE coeli desuper et",
+            "commune.bvm_pentecost_to_advent": "SALVE sancta Parens enixa",
+            "commune.one_martyr_bishop_1": "STATUIT ei Dominus testamentum",
+            "commune.one_martyr_bishop_2": "SACERDOTES Dei benedicite Dominum",
+            "commune.confessor_bishop_1": "STATUIT ei Dominus testamentum",
+            "commune.confessor_bishop_2": "SACERDOTES tui Domine induant",
+            "commune.doctors": "IN medio Ecclesiae aperuit",
+            "commune.confessor_not_bishop_1": "OS Justi meditabitur sapientiam",
+            "commune.confessor_not_bishop_2": "JUSTUS ut palma florebit",
+            "commune.abbots": "OS Justi meditabitur sapientiam",
+            "commune.virgin_martyr_1": "LOQUEBAR de testimoniis tuis",
+            "commune.virgin_martyr_2": "ME exspectaverunt peccatores ut",
+            "commune.virgin_not_martyr_1": "DILEXISTI justitiam et odisti",
+            "commune.virgin_not_martyr_2": "VULTUM tuum deprecabuntur omnes",
+            "commune.holy_woman_not_martyr": "COGNOVI Domine quia aequitas",
+            "commune.dedication_of_church": "TERRIBILIS est locus iste",
+        }
+        for mid, expected_inc in expected_incipits.items():
+            introit = all_nodes[f"roman-missal:{mid}.introit"]
+            self.assertEqual(introit.get("latin_incipit"), expected_inc, mid)
+            self.assertTrue(introit.get("latin_text", "").strip(), mid)
+            self.assertTrue(introit.get("text", "").strip(), mid)
+
+        bvm_masses = {m["mass_id"] for m in self.commune["mass_index"]}
+        self.assertTrue(
+            {
+                "commune.bvm_advent",
+                "commune.bvm_christmas_to_candlemas",
+                "commune.bvm_candlemas_to_easter",
+                "commune.bvm_easter_to_pentecost",
+                "commune.bvm_pentecost_to_advent",
+            }
+            <= bvm_masses
+        )
+
+        parts_by_mass: dict[str, set[str]] = {}
+        for nd in self.commune["nodes"]:
+            cits = nd.get("citations", [])
+            tgts = [c["target"] for c in cits]
+            self.assertEqual(len(tgts), len(set(tgts)), f"Duplicate citations on {nd['id']}")
+            for tgt in tgts:
+                if tgt.startswith("roman-missal:"):
+                    self.assertIn(tgt, all_nodes, f"Broken internal citation from {nd['id']}")
+            base_part = re.sub(r"_\d+$", "", nd["id"].split(".")[-1])
+            parts_by_mass.setdefault(nd["mass_id"], set()).add(base_part)
+
+        for mid in (
+            "commune.bvm_advent",
+            "commune.bvm_pentecost_to_advent",
+            "commune.one_martyr_bishop_1",
+            "commune.one_martyr_not_bishop_1",
+            "commune.many_martyrs_1",
+            "commune.confessor_bishop_1",
+            "commune.doctors",
+            "commune.confessor_not_bishop_1",
+            "commune.abbots",
+            "commune.virgin_martyr_1",
+            "commune.virgin_not_martyr_1",
+            "commune.holy_woman_not_martyr",
+            "commune.dedication_of_church",
+        ):
+            parts = parts_by_mass[mid]
+            for req in ("introit", "collect", "gospel", "offertory", "secret", "communion", "postcommunion"):
+                self.assertIn(req, parts, f"{mid} missing {req}")
+            self.assertTrue(parts & {"epistle", "lesson"}, f"{mid} missing reading")
+            self.assertTrue(parts & {"gradual", "alleluia"}, f"{mid} missing gradual/alleluia")
+
+        self.assertTrue(all(f"roman-missal:commune.many_martyrs_supplements.introit_{i}" in all_nodes for i in range(1, 6)))
+        self.assertIn("roman-missal:commune.doctors.epistle_3", all_nodes)
+        self.assertIn("roman-missal:commune.doctors.gradual_2", all_nodes)
+
+    def test_votive_masses_and_masses_for_the_dead_completeness(self) -> None:
+        self.assertEqual(self.votive["division"], "votive")
+        self.assertEqual(len(self.votive["mass_index"]), 32)
+        self.assertEqual(len(self.votive["nodes"]), 314)
+
+        all_nodes = {
+            n["id"]: n
+            for payload in (
+                self.intro,
+                self.ordo,
+                self.tempora_early,
+                self.tempora_late,
+                self.commune,
+                self.votive,
+            )
+            for n in payload["nodes"]
+        }
+
+        votive_masses = {m["mass_id"] for m in self.votive["mass_index"]}
+        for expected_mid in (
+            "votive.general_rubrics",
+            "votive.blessed_trinity",
+            "votive.holy_ghost",
+            "votive.blessed_sacrament",
+            "votive.holy_cross",
+            "votive.passion",
+            "votive.saint_mary",
+            "votive.immaculate_conception",
+            "votive.sacred_heart",
+            "votive.order_of_marriage",
+            "votive.nuptial_mass",
+            "votive.occasional_prayers",
+            "votive.requiem",
+            "votive.absolution_for_the_dead",
+            "votive.all_souls_day",
+        ):
+            self.assertIn(expected_mid, votive_masses)
+
+        for nd in self.votive["nodes"]:
+            cits = nd.get("citations", [])
+            tgts = [c["target"] for c in cits]
+            self.assertEqual(len(tgts), len(set(tgts)), f"Duplicate citations on {nd['id']}")
+            for tgt in tgts:
+                if tgt.startswith("roman-missal:"):
+                    self.assertIn(tgt, all_nodes, f"Broken internal citation from {nd['id']}")
+
+        sacred_heart_cits = {c["target"] for c in all_nodes["roman-missal:votive.sacred_heart.intro"].get("citations", [])}
+        self.assertIn("roman-missal:sacred_heart_of_jesus.intro", sacred_heart_cits)
+
+        self.assertEqual(
+            all_nodes["roman-missal:votive.nuptial_mass.introit"].get("latin_incipit"),
+            "DEUS Israel conjungat vos",
+        )
+        for p in ("collect", "epistle", "gradual", "gospel", "offertory", "secret", "nuptial_blessing", "communion", "postcommunion", "solemn_blessing"):
+            self.assertIn(f"roman-missal:votive.nuptial_mass.{p}", all_nodes)
+
+        for idx in range(1, 11):
+            for p in ("collect", "secret", "postcommunion"):
+                self.assertIn(f"roman-missal:votive.occasional_prayers.prayer_{idx:02d}_{p}", all_nodes)
+
+        # Verify Requiem Mass + Dies irae 19 stanzas + post-Sequence Gospels/Offertory/Secrets/Communion/Post-Communions.
+        self.assertEqual(
+            all_nodes["roman-missal:votive.requiem.introit"].get("latin_incipit"),
+            "REQUIEM aeternam dona eis",
+        )
+        for i in range(1, 20):
+            seq = all_nodes[f"roman-missal:votive.requiem.sequence_{i:02d}"]
+            self.assertIs(seq.get("poetry"), True)
+            self.assertIs(seq.get("stanza_start"), True)
+            self.assertTrue(seq.get("latin_text", "").strip())
+            self.assertTrue(seq.get("text", "").strip())
+        for part in (
+            "epistle_1",
+            "epistle_2",
+            "lesson_3",
+            "lesson_4",
+            "gradual",
+            "tract",
+            "gospel_1",
+            "gospel_2",
+            "gospel_3",
+            "gospel_4",
+            "offertory",
+            "preface",
+            "communion",
+            "dismissal_rubric",
+        ):
+            self.assertIn(f"roman-missal:votive.requiem.{part}", all_nodes)
+        for suffix in ("1", "3", "4", "5", "6a", "6b", "6c", "7", "8", "9"):
+            for p in ("collect", "secret", "postcommunion"):
+                self.assertIn(f"roman-missal:votive.requiem.{p}_{suffix}", all_nodes)
+        for req_id in (
+            "roman-missal:votive.requiem.collect_2_pope",
+            "roman-missal:votive.requiem.collect_2_clergy",
+            "roman-missal:votive.requiem.secret_2",
+            "roman-missal:votive.requiem.postcommunion_2",
+        ):
+            self.assertIn(req_id, all_nodes)
+        peace_cits = {c["target"] for c in all_nodes["roman-missal:votive.peace.postcommunion"].get("citations", [])}
+        self.assertIn("roman-missal:ordo.concluding.01_ablutions_and_additional_postcommunions", peace_cits)
+        self.assertEqual(
+            all_nodes["roman-missal:votive.all_souls_day.third_readings"]["text"],
+            "Epistle, No. 4, p. 556; Gospel, No. 4, p. 559.",
+        )
+
+        expected_requiem_dr = {
+            "votive.requiem.epistle_1": "douay-rheims:1Cor.15.51",
+            "votive.requiem.epistle_2": "douay-rheims:1Thess.4.12",
+            "votive.requiem.lesson_3": "douay-rheims:2Macc.12.43",
+            "votive.requiem.lesson_4": "douay-rheims:Rev.14.13",
+            "votive.requiem.gospel_1": "douay-rheims:John.5.25",
+            "votive.requiem.gospel_2": "douay-rheims:John.11.21",
+            "votive.requiem.gospel_3": "douay-rheims:John.6.37",
+            "votive.requiem.gospel_4": "douay-rheims:John.6.51",
+        }
+        for local_id, tgt in expected_requiem_dr.items():
+            cits = {c["target"] for c in all_nodes[f"roman-missal:{local_id}"].get("citations", [])}
+            self.assertIn(tgt, cits, f"{local_id} missing {tgt}")
+
+        for abs_id in ("prayer_non_intres", "responsory_libera_me", "concluding_prayers", "anthem_in_paradisum"):
+            self.assertIn(f"roman-missal:votive.absolution_for_the_dead.{abs_id}", all_nodes)
+        for souls_id in ("intro", "second_collect", "second_readings", "third_collect", "third_postcommunion"):
+            self.assertIn(f"roman-missal:votive.all_souls_day.{souls_id}", all_nodes)
+
     def test_hardened_ocr_audit_zero_hits_and_negative_detection(self) -> None:
         clean_hits = ingest_roman_missal.run_ocr_audit(
             REPO_ROOT,
-            [self.intro, self.ordo, self.tempora_early, self.tempora_late],
+            [self.intro, self.ordo, self.tempora_early, self.tempora_late, self.commune, self.votive],
         )
         self.assertEqual(clean_hits, [], f"Expected 0 OCR audit hits, got: {clean_hits[:10]}")
 
@@ -706,7 +941,14 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         self.assertNotIn("'heav'", joined)
 
     def test_zero_em_dashes_or_unclean_ocr_characters_in_emitted_json(self) -> None:
-        for payload in (self.intro, self.ordo, self.tempora_early, self.tempora_late):
+        for payload in (
+            self.intro,
+            self.ordo,
+            self.tempora_early,
+            self.tempora_late,
+            self.commune,
+            self.votive,
+        ):
             raw = json.dumps(payload, ensure_ascii=False)
             self.assertNotIn("\u2014", raw)
             self.assertNotIn("\u2013", raw)

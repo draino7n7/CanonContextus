@@ -17893,6 +17893,9 @@ _PASS17B_CURATED_REPAIRS: dict[str, tuple[tuple[str, str], ...]] = {
     "easter_sunday.introit": (
         ("Resurrexi &c. to Ps.", "Resurrexi &c."),
     ),
+    "easter_sunday.secret": (
+        ("the prayers IV of Thy people", "the prayers of Thy people"),
+    ),
     "easter_monday.sequence": (
         ("Victim:*?, page 174.", "Victimae paschali, page 174."),
     ),
@@ -18686,6 +18689,9 @@ _PASS18_CURATED_REPAIRS: dict[str, tuple[tuple[str, str], ...]] = {
     "lent_1_ember_wednesday.introit": (
         ("us kneel down & Rise up.", "Let us kneel down. Rise up."),
     ),
+    "lent_1_ember_wednesday.gospel": (
+        ("Th men of Ninive shall rise, ill judgment", "The men of Ninive shall rise in judgment"),
+    ),
     "lent_1_ember_wednesday.lesson": (
         ("and Moses was pone up,", "and Moses was gone up,"),
         ("like a burning lire upon the top", "like a burning fire upon the top"),
@@ -18841,6 +18847,9 @@ _PASS18_CURATED_REPAIRS: dict[str, tuple[tuple[str, str], ...]] = {
         ("Whosoever shall pay to father or mother,", "Whosoever shall say to father or mother,"),
         ("But He answer ing, said to them,", "But He answering, said to them,"),
         ("defileth a man: hut that which cometh", "defileth a man: but that which cometh"),
+    ),
+    "lent_3_wednesday.secret": (
+        ("the prayers It of Thy people", "the prayers of Thy people"),
     ),
     "lent_3_thursday.gospel": (
         ("of them, healed thorn.", "of them, healed them."),
