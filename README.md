@@ -8,8 +8,8 @@ An open-source Catholic digital library and cross-reference reader linking Sacre
 
 ## Project Highlights
 
-- **100% Plain-Text JSON Source of Truth:** All verified public-domain Catholic texts, footnotes, versification maps, and cross-reference datasets live in human-readable UTF-8 JSON under [`corpus/`](corpus/). Wave 1 includes all 4 planned foundational works: the complete **1899 Douay-Rheims Catholic Bible** (`douay-rheims`: 73 books, 35,813 verses and prologues with deterministic prose paragraph and psalter/poetry flow metadata, 1,943 Bishop Challoner footnotes, and 508 extracted footnote citations), the **1885 Baltimore Catechism No. 3** (`baltimore-catechism`: 38 section files covering 11 preliminary prayers, 37 lessons, 1,400 Q&As including 421 Third Plenary Council questions, 642 Kinkead 1891 explanation paragraphs, and 90 resolved `douay-rheims` Scripture citations), the **1923 Catechism of the Council of Trent** (`catechism-of-trent`: 5 division files covering Introductory and Parts I to IV across 42 chapters, 2,143 paragraph nodes, 1,751 translator/patristic footnotes, and 1,584 resolved `douay-rheims` Scripture citations), and the **1992 Catechism of the Catholic Church Citation Index** (`catechism-ccc`: zero-prose `external_copyrighted` factual index covering all 2,865 paragraphs across 5 division files, official `vatican.va` deep links, 4,277 resolved `douay-rheims` Scripture citations, and 3,158 internal `catechism-ccc` cross-references), plus 376,242 public-domain *Treasury of Scripture Knowledge* (`TSK`) cross-reference edges across 6 canonical division files under `corpus/links/`.
-- **Clear, Self-Explanatory Identifiers:** Works use readable names (`douay-rheims`, `catechism-of-trent`, `baltimore-catechism`, `catechism-ccc`) and carry explicit `"work_title"` labels in every JSON file.
+- **100% Plain-Text JSON Source of Truth:** All verified public-domain Catholic texts, footnotes, versification maps, and cross-reference datasets live in human-readable UTF-8 JSON under [`corpus/`](corpus/). Wave 1 includes all 4 planned foundational works: the complete **1899 Douay-Rheims Catholic Bible** (`douay-rheims`: 73 books, 35,813 verses and prologues with deterministic prose paragraph and psalter/poetry flow metadata, 1,943 Bishop Challoner footnotes, and 508 extracted footnote citations), the **1885 Baltimore Catechism No. 3** (`baltimore-catechism`: 38 section files covering 11 preliminary prayers, 37 lessons, 1,400 Q&As including 421 Third Plenary Council questions, 642 Kinkead 1891 explanation paragraphs, and 90 resolved `douay-rheims` Scripture citations), the **1923 Catechism of the Council of Trent** (`catechism-of-trent`: 5 division files covering Introductory and Parts I to IV across 42 chapters, 2,143 paragraph nodes, 1,751 translator/patristic footnotes, and 1,584 resolved `douay-rheims` Scripture citations), and the **1992 Catechism of the Catholic Church Citation Index** (`catechism-ccc`: zero-prose `external_copyrighted` factual index covering all 2,865 paragraphs across 5 division files, official `vatican.va` deep links, 4,277 resolved `douay-rheims` Scripture citations, and 3,158 internal `catechism-ccc` cross-references), plus 376,242 public-domain *Treasury of Scripture Knowledge* (`TSK`) cross-reference edges across 6 canonical division files under `corpus/links/`. Initial Wave 2 liturgical ingestion adds **The Roman Missal (1913/1920 Westminster Edition)** (`roman-missal`: Introductory Notes, General Calendar, and the bilingual Latin/English Ordinary and Canon of the Mass across 2 division files, 12 `mass_id` sections, 78 nodes, and 28 resolved `douay-rheims` Scripture citations).
+- **Clear, Self-Explanatory Identifiers:** Works use readable names (`douay-rheims`, `catechism-of-trent`, `baltimore-catechism`, `catechism-ccc`, `roman-missal`) and carry explicit `"work_title"` labels in every JSON file.
 - **Vulgate & Modern Versification Bridge:** Preserves authentic 1899 Douay-Rheims (*Imprimatur*) text and Vulgate numbering while automatically bridging modern citations (such as mapping modern `Psalm 23:1` and `John 6:53` to Douay-Rheims `Psalm 22:1` and `John 6:54`).
 - **Strict Copyright & Provenance Verification:** Every text in `corpus/` has its pre-1931 edition, translator, *Imprimatur*, and primary archival scan verified in [`documents/references.md`](documents/references.md). Modern copyrighted works (such as the 1992 *Catechism of the Catholic Church*) store only factual structural metadata, citation edges, and official `vatican.va` deep links.
 - **Dual-Mode Web Reader (`web/`):** Static TypeScript reader offering both a mobile-first **Read Mode** (simplified Library Bookshelf and centered single-column `ReadBookFrame` with continuous e-reader prose paragraphs, Psalter/poetry typesetting, persisted `Aa` Display Options, and automatic end-of-chapter Versification Notes, defaulting automatically on viewports `<= 767px`) and a desktop-first **Study Mode** (horizontal card-deck workspace for tracing chains of 3 to 5 connected Catholic documents side by side, defaulting on viewports `> 767px`) with lossless chain round-trip toggling, pre-compiled static chunks, automatic reverse backlinks, and Pagefind client-side full-text search.
@@ -36,7 +36,8 @@ CanonContextus/
 │   │   ├── baltimore-catechism/     # 1885 Baltimore Catechism No. 3 (38 section JSONs + Kinkead notes)
 │   │   ├── catechism-ccc/           # 1992 Catechism (CCC) zero-prose factual index (5 division JSONs)
 │   │   ├── catechism-of-trent/      # 1923 Catechism of the Council of Trent (5 division JSONs)
-│   │   └── douay-rheims/            # 1899 Douay-Rheims (73 book JSONs + Challoner notes)
+│   │   ├── douay-rheims/            # 1899 Douay-Rheims (73 book JSONs + Challoner notes)
+│   │   └── roman-missal/            # 1913/1920 Westminster Roman Missal (Intro/Calendar + Ordinary JSONs)
 │   └── links/                       # Standalone cross-reference datasets (6 TSK divisions)
 ├── documents/                       # Authoritative specifications and workflow guides
 │   ├── requirements.md              # Data schema, compiler, and reader UI specifications
@@ -52,10 +53,13 @@ CanonContextus/
 │   ├── ingest_catechism_ccc.py      # Deterministic 1992 CCC zero-prose citation index builder
 │   ├── ingest_catechism_of_trent.py # Deterministic 1923 Catechism of the Council of Trent encoder
 │   ├── ingest_douay_rheims.py       # Deterministic 1899 Douay-Rheims & TSK encoder
+│   ├── ingest_roman_missal.py       # Deterministic 1913/1920 Westminster Roman Missal encoder
+│   ├── missal_hocr.py               # Reusable two-column Latin/English hOCR geometric parser
+│   ├── missal_repairs.py            # Verified ABBYY OCR repair maps and calendar/precedence tables
 │   ├── versification.py             # 73-book catalog & Vulgate-to-Modern citation resolver
 │   ├── verify_corpus.py             # Automated schema, copyright, and provenance verifier
 │   ├── verify_dist.py               # Production web/dist artifact and REQ-ARCH-03 hygiene verifier
-│   └── test_*.py                    # Python unittest suites (80 unit & Wave 1 integration tests)
+│   └── test_*.py                    # Python unittest suites (93 unit & integration tests)
 └── web/                             # React + Vite + TypeScript horizontal card-deck reader & renderers
 ```
 
@@ -76,13 +80,13 @@ python -m unittest discover -s pipeline -p "test_*.py" -v
 ```
 
 ### Build Static Reader Index & Search Exports
-Compiles all 4 Wave 1 works, 73-book dual-versification metadata, O(1) routing maps, `1,785` granular reader chunks, `43,580` addressable nodes, and `390,612` deduplicated outgoing citations and reverse backlinks into gitignored `web/public/data/` without modifying `corpus/`:
+Compiles all 5 registered works, 73-book dual-versification metadata, O(1) routing maps, `1,797` granular reader chunks, `43,658` addressable nodes, and `390,677` deduplicated outgoing citations and reverse backlinks into gitignored `web/public/data/` without modifying `corpus/`:
 ```powershell
 python pipeline/build_index.py
 ```
 Optional flags:
 - `--output-dir <path>`: Write compiled bundles to a custom directory instead of `web/public/data/`.
-- `--search-records`: Emit `search_records.json` strictly for `public_domain` works (`39,379` records).
+- `--search-records`: Emit `search_records.json` strictly for `public_domain` works (`39,457` records).
 - `--pagefind-dir <path>`: Emit semantic Pagefind-ready HTML pages strictly for `public_domain` works.
 
 ### Web Reader Setup, Tests & Local Preview (`web/`)
@@ -96,7 +100,7 @@ python pipeline/verify_dist.py --dist-dir web/dist --pagefind-dir web/.pagefind-
 npm --prefix web run dev
 ```
 - `npm --prefix web run build:data`: Compiles static chunks, routes, TOCs, and versification JSON from `corpus/` into `web/public/data/`.
-- `npm --prefix web run build:search`: Compiles `web/public/data/` and public-domain Pagefind HTML into `web/.pagefind-src/` and builds the static Pagefind search index into `web/public/pagefind/` (`1,417` public-domain pages, zero `catechism-ccc` prose).
+- `npm --prefix web run build:search`: Compiles `web/public/data/` and public-domain Pagefind HTML into `web/.pagefind-src/` and builds the static Pagefind search index into `web/public/pagefind/` (`1,429` public-domain pages, zero `catechism-ccc` prose).
 - `npm --prefix web test`: Runs the `91` Vitest unit and component tests across `17` test files (`hashRouter`, `themeTokens`, `dataClient`, `citationJump`, `pagefindClient`, `readerMode`, `readerSettings`, `versificationNote`, `LibraryFooter`, `vite.config`, `App` shell, `CardDeck` + collapsible spines, `ReadModeShell`, `ReadModeReader`, `JumpSearchBar`, Wave 1 work renderers, and lazy `LinkDrawer`).
 - `npm --prefix web run build`: Runs strict TypeScript typechecking (`tsc -b`) and builds the production static bundle into `web/dist/` (`npm --prefix web run preview` serves the built bundle locally).
 - `python pipeline/verify_dist.py --dist-dir web/dist --pagefind-dir web/.pagefind-src`: Verifies `CNAME`, `.nojekyll`, `favicon.svg`, canonical/OG tags in `index.html`, compiled `data/` & `pagefind/` bundles, zero `.pagefind-src` leakage, and strict `REQ-ARCH-03` copyright separation across `web/dist/`.
@@ -104,7 +108,7 @@ npm --prefix web run dev
 ### GitHub Pages Deployment & CI Overview
 - **Live Site:** [`https://canoncontextus.org`](https://canoncontextus.org) (configured via `web/public/CNAME`, `web/public/.nojekyll`, canonical/Open Graph tags in `web/index.html`, and root Vite `base: "/"`).
 - **Repository GitHub Pages Setup:** Under repository **Settings -> Pages**, configure Build and deployment Source to **GitHub Actions**, Custom domain to `canoncontextus.org`, and **Enforce HTTPS** enabled.
-- **CI Verification (`.github/workflows/verify.yml`):** Runs on every pull request and push to `main`, executing all `80` Python unit tests, `pipeline/verify_corpus.py`, `npm --prefix web ci`, `npm --prefix web run build:search`, `npm --prefix web test` (`91` Vitest tests), `npm --prefix web run build`, and `pipeline/verify_dist.py` (checking out with `fetch-tags: true` so release tags at `HEAD` are accurately resolved).
+- **CI Verification (`.github/workflows/verify.yml`):** Runs on every pull request and push to `main`, executing all `93` Python unit tests, `pipeline/verify_corpus.py`, `npm --prefix web ci`, `npm --prefix web run build:search`, `npm --prefix web test` (`91` Vitest tests), `npm --prefix web run build`, and `pipeline/verify_dist.py` (checking out with `fetch-tags: true` so release tags at `HEAD` are accurately resolved).
 - **Automated Deployment (`.github/workflows/deploy.yml`):** Runs on pushes to `main` and `workflow_dispatch`, executing the full corpus verification, static index/Pagefind build, Vitest suite, Vite production build, and `pipeline/verify_dist.py` hygiene gate before publishing `web/dist` via `actions/configure-pages@v5`, `actions/upload-pages-artifact@v3`, and `actions/deploy-pages@v4`.
 
 ### Resolve & Parse Scripture Citations (CLI Helpers)
@@ -120,6 +124,7 @@ python pipeline/ingest_douay_rheims.py --source-dir .cache --skip-download
 python pipeline/ingest_baltimore_catechism.py --source-dir .cache --skip-download
 python pipeline/ingest_catechism_of_trent.py --source-dir .cache --skip-download
 python pipeline/ingest_catechism_ccc.py --source-dir .cache/catechism-ccc --skip-download
+python pipeline/ingest_roman_missal.py --source-dir .cache --skip-download --audit-ocr
 ```
 
 ---
