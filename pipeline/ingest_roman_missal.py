@@ -1437,6 +1437,8 @@ def run_ocr_audit(repo_root: Path, division_payloads: Sequence[Dict[str, Any]]) 
                 strs = val if isinstance(val, list) else ([val] if isinstance(val, str) else [])
                 is_latin_field = fld in ("latin_text", "latin_incipit")
                 for s in strs:
+                    if fld == "notes" and s.startswith("Transcription status:"):
+                        continue
                     contracted_spans = [cm.span() for cm in contracted_english_re.finditer(s)] if not is_latin_field else []
                     for m in suspicious_chars.finditer(s):
                         issues.append(f"{nid} [{fld}] char-noise: {s[max(0, m.start() - 12):m.end() + 12]!r}")

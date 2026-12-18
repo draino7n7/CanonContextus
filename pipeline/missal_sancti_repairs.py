@@ -481,6 +481,16 @@ def rubric_override(local_id: str) -> List[str]:
     return [r.strip() for r in text.split("\u00b6") if r.strip()]
 
 
+RECONSTRUCTION_NOTE = (
+    "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was "
+    "rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified "
+    "transcription. Proofread against the page images."
+)
+PLACEHOLDER_NOTE = (
+    "Transcription status: placeholder. The printed text of this entry is illegible in the scan text "
+    "layer; this line is a conservative stand-in, not a transcription. Proofread against the page images."
+)
+
 MANUAL_MASSES_TEXT = r"""
 [sancti.01_11_octave_of_epiphany_commem_st_hyginus]
 mass_reference | ref | Mass of the Octave of the Epiphany, with Commemoration of St. Hyginus, Pope and Martyr, from the Mass Statuit, page 298.

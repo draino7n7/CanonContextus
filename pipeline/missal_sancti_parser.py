@@ -669,6 +669,11 @@ def parts_to_nodes(
         )
         if citations:
             node["citations"] = citations
+        if part.manual:
+            marker = missal_sancti_repairs.RECONSTRUCTION_NOTE
+            if spec.mass_id == "sancti.01_17_st_antony":
+                marker = missal_sancti_repairs.PLACEHOLDER_NOTE
+            node["notes"] = list(node.get("notes") or []) + [marker]
         nodes.append(node)
     return nodes
 
