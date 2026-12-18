@@ -1125,8 +1125,8 @@ class TestBuildIndexWave1Integration(unittest.TestCase):
 
     def test_wave1_build_statistics_and_zero_broken_links(self) -> None:
         self.assertEqual(self._stats["work_count"], 5)
-        self.assertEqual(self._stats["chunk_count"], 2030)
-        self.assertEqual(self._stats["node_count"], 45987)
+        self.assertEqual(self._stats["chunk_count"], 2052)
+        self.assertEqual(self._stats["node_count"], 46099)
         self.assertEqual(self._stats["link_set_count"], 6)
         self.assertGreater(self._stats["outgoing_edge_count"], 395000)
         self.assertEqual(
@@ -1140,7 +1140,7 @@ class TestBuildIndexWave1Integration(unittest.TestCase):
         self.assertEqual(work_map["baltimore-catechism"]["chunk_count"], 39)
         self.assertEqual(work_map["catechism-of-trent"]["chunk_count"], 42)
         self.assertEqual(work_map["catechism-ccc"]["chunk_count"], 368)
-        self.assertEqual(work_map["roman-missal"]["chunk_count"], 245)
+        self.assertEqual(work_map["roman-missal"]["chunk_count"], 267)
 
     def test_wave1_study_chain_routing_and_prev_next_links(self) -> None:
         # Resolve full study chain:
@@ -1258,12 +1258,12 @@ class TestBuildIndexWave1Integration(unittest.TestCase):
         search_payload = json.loads(
             (self._out_dir / "search_records.json").read_text(encoding="utf-8")
         )
-        self.assertEqual(search_payload["record_count"], 41786)
+        self.assertEqual(search_payload["record_count"], 41898)
         self.assertTrue(
             all(r["work"] != "catechism-ccc" for r in search_payload["records"])
         )
         missal_records = [r for r in search_payload["records"] if r["work"] == "roman-missal"]
-        self.assertEqual(len(missal_records), 2407)
+        self.assertEqual(len(missal_records), 2519)
 
         # Verify every compiled chunk has valid links_path and UTF-8 without BOM / LF endings
         toc_master = json.loads((self._out_dir / "toc.json").read_text(encoding="utf-8"))
