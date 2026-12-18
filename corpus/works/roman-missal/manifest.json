@@ -12,15 +12,16 @@
     "https://archive.org/download/romanmissaladapt00unknuoft/romanmissaladapt00unknuoft_chocr.html.gz",
     "https://archive.org/download/romanmissaladapt00unknuoft/romanmissaladapt00unknuoft_page_numbers.json"
   ],
-  "division_count": 6,
-  "mass_count": 224,
-  "node_count": 2307,
-  "citation_count": 927,
+  "division_count": 7,
+  "mass_count": 245,
+  "node_count": 2407,
+  "citation_count": 999,
   "files": [
     "00_Introductory-and-Calendar.json",
     "01_Ordinary-of-the-Mass.json",
     "02_Proper-of-the-Season-Advent-to-Holy-Saturday.json",
     "03_Proper-of-the-Season-Easter-to-Pentecost-24.json",
+    "04_Proper-of-the-Saints-Winter-Spring.json",
     "06_Common-of-the-Saints.json",
     "07_Votive-Masses-and-Masses-for-the-Dead.json"
   ]

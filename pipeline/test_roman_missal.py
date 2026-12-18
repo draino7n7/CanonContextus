@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unit and integration tests for Roman Missal hOCR parser and ingestion (Issues #38, #39, #41)."""
+"""Unit and integration tests for Roman Missal hOCR parser and ingestion (Issues #38, #39, #41, #42)."""
 
 from __future__ import annotations
 
@@ -19,6 +19,7 @@ if str(PIPELINE_DIR) not in sys.path:
 import ingest_roman_missal  # noqa: E402
 import missal_hocr  # noqa: E402
 import missal_repairs  # noqa: E402
+import missal_sancti_spec  # noqa: E402
 import missal_tempora_parser  # noqa: E402
 
 
@@ -282,6 +283,9 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         cls.tempora_late = json.loads(
             (cls.work_dir / "03_Proper-of-the-Season-Easter-to-Pentecost-24.json").read_text(encoding="utf-8")
         )
+        cls.sancti = json.loads(
+            (cls.work_dir / "04_Proper-of-the-Saints-Winter-Spring.json").read_text(encoding="utf-8")
+        )
         cls.commune = json.loads((cls.work_dir / "06_Common-of-the-Saints.json").read_text(encoding="utf-8"))
         cls.votive = json.loads(
             (cls.work_dir / "07_Votive-Masses-and-Masses-for-the-Dead.json").read_text(encoding="utf-8")
@@ -297,10 +301,21 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         self.assertEqual(entry["citation_scheme"], "vulgate")
 
         self.assertEqual(self.manifest["work_title"], entry["work_title"])
-        self.assertEqual(self.manifest["division_count"], 6)
-        self.assertEqual(self.manifest["mass_count"], 224)
-        self.assertEqual(self.manifest["node_count"], 2307)
-        self.assertEqual(self.manifest["citation_count"], 927)
+        self.assertEqual(self.manifest["division_count"], 7)
+        self.assertEqual(self.manifest["mass_count"], 224 + 21)
+        self.assertEqual(self.manifest["node_count"], 2307 + len(self.sancti["nodes"]))
+        self.assertEqual(entry["node_count"], self.manifest["node_count"])
+        self.assertEqual(entry["division_count"], 7)
+        self.assertEqual(
+            self.manifest["citation_count"],
+            sum(
+                len(n.get("citations", []))
+                for payload in (
+                    self.intro, self.ordo, self.tempora_early, self.tempora_late, self.sancti, self.commune, self.votive
+                )
+                for n in payload["nodes"]
+            ),
+        )
         self.assertEqual(
             self.manifest["files"],
             [
@@ -308,6 +323,7 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
                 "01_Ordinary-of-the-Mass.json",
                 "02_Proper-of-the-Season-Advent-to-Holy-Saturday.json",
                 "03_Proper-of-the-Season-Easter-to-Pentecost-24.json",
+                "04_Proper-of-the-Saints-Winter-Spring.json",
                 "06_Common-of-the-Saints.json",
                 "07_Votive-Masses-and-Masses-for-the-Dead.json",
             ],
@@ -895,10 +911,145 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         for souls_id in ("intro", "second_collect", "second_readings", "third_collect", "third_postcommunion"):
             self.assertIn(f"roman-missal:votive.all_souls_day.{souls_id}", all_nodes)
 
+    def _all_node_ids(self) -> set[str]:
+        ids: set[str] = set()
+        for payload in (
+            self.intro, self.ordo, self.tempora_early, self.tempora_late, self.sancti, self.commune, self.votive
+        ):
+            ids.update(n["id"] for n in payload["nodes"])
+        return ids
+
+    def test_sancti_slice_one_masses_dates_and_part_splitting(self) -> None:
+        payload = self.sancti
+        self.assertEqual(payload["division"], "sancti")
+        self.assertEqual(payload["work"], "roman-missal")
+        self.assertEqual(payload["work_title"], self.manifest["work_title"])
+        expected = [s.mass_id for s in missal_sancti_spec.specs_for_slice(1)]
+        self.assertEqual([m["mass_id"] for m in payload["mass_index"]], expected)
+        self.assertEqual(len(expected), 21)
+        self.assertTrue(all(m["feast_date"][:2] in {"11", "12"} for m in payload["mass_index"]))
+
+        by_mass: dict[str, list[dict]] = {}
+        for node in payload["nodes"]:
+            by_mass.setdefault(node["mass_id"], []).append(node)
+        node_ids = {n["id"] for n in payload["nodes"]}
+        for entry in payload["mass_index"]:
+            self.assertRegex(entry["feast_date"], r"^\d{2}-\d{2}$")
+            self.assertTrue(entry["mass_title"])
+            self.assertTrue(entry.get("liturgical_rank"), entry["mass_id"])
+            nodes = by_mass[entry["mass_id"]]
+            self.assertEqual(entry["node_count"], len(nodes))
+            self.assertIn(entry["start_node"], node_ids)
+        # no Mass collapses into a catch-all node
+        self.assertFalse([n["id"] for n in payload["nodes"] if n["id"].endswith(".intro")])
+
+        immaculate = {n["id"].split(".")[-1]: n for n in by_mass["sancti.12_08_immaculate_conception"]}
+        for part in (
+            "introit", "collect", "lesson", "gradual", "gospel", "offertory", "secret", "communion", "postcommunion"
+        ):
+            self.assertIn(part, immaculate)
+        dec8 = next(m for m in payload["mass_index"] if m["mass_id"] == "sancti.12_08_immaculate_conception")
+        self.assertEqual(dec8["feast_date"], "12-08")
+        self.assertEqual(dec8["liturgical_rank"], "Double of the 1st Class")
+        self.assertTrue(immaculate["introit"]["latin_text"].startswith("GAUDENS gaudebo in Domino"))
+        self.assertTrue(immaculate["introit"]["text"].startswith("REJOICING, I will rejoice"))
+        self.assertEqual(immaculate["introit"]["latin_incipit"], "GAUDENS gaudebo in Domino")
+        self.assertTrue(immaculate["gospel"]["text"].startswith("AT that time"))
+        self.assertTrue(immaculate["collect"]["text"].startswith("O GOD, Who by the Virgin's Immaculate Conception"))
+        self.assertEqual(immaculate["collect"]["rubrics"], ["Commemoration of Advent."])
+
+    def test_sancti_scripture_readings_align_to_douay_rheims_targets(self) -> None:
+        nodes = {n["id"].split(":", 1)[1]: n for n in self.sancti["nodes"]}
+
+        def dr_targets(local_id: str) -> list[str]:
+            targets: list[str] = []
+            for cit in nodes[local_id].get("citations", []):
+                targets.extend(cit.get("targets") or [cit["target"]])
+            return [t for t in targets if t.startswith("douay-rheims:")]
+
+        self.assertIn("douay-rheims:Luke.1.26", dr_targets("sancti.12_08_immaculate_conception.gospel"))
+        self.assertIn("douay-rheims:Prov.8.22", dr_targets("sancti.12_08_immaculate_conception.lesson"))
+        self.assertIn("douay-rheims:Rom.10.10", dr_targets("sancti.11_30_st_andrew.epistle"))
+        self.assertIn("douay-rheims:Matt.4.18", dr_targets("sancti.11_30_st_andrew.gospel"))
+        self.assertIn("douay-rheims:John.1.35", dr_targets("sancti.11_29_vigil_of_st_andrew.gospel"))
+        self.assertIn("douay-rheims:Mark.16.15", dr_targets("sancti.12_03_st_francis_xavier.gospel"))
+        self.assertIn("douay-rheims:Heb.13.7", dr_targets("sancti.12_06_st_nicholas.epistle"))
+        # printed liturgical incipits and restored Douay-Rheims wording
+        gospel = nodes["sancti.11_29_vigil_of_st_andrew.gospel"]["text"]
+        self.assertTrue(gospel.startswith("AT that time: John stood"))
+        self.assertIn("Behold the Lamb of God", gospel)
+        self.assertIn("Nathanael", gospel)
+        epistle = nodes["sancti.11_30_st_andrew.epistle"]["text"]
+        self.assertIn("BRETHREN, With the heart we believe unto justice", epistle)
+        self.assertIn("How beautiful are the feet of them that preach the gospel of peace", epistle)
+
+    def test_sancti_text_has_no_residual_scan_noise_characters(self) -> None:
+        for node in self.sancti["nodes"]:
+            for fld in ("title", "text", "latin_text", "latin_incipit", "rubrics", "notes"):
+                val = node.get(fld)
+                for s in val if isinstance(val, list) else ([val] if isinstance(val, str) else []):
+                    for ch in ("%", "@", "|", "^", "~", "*", "$", "#", "\u00b6"):
+                        self.assertNotIn(ch, s, f"Scan noise {ch!r} in {node['id']} [{fld}]")
+
+    def test_sancti_cross_references_target_emitted_nodes_only(self) -> None:
+        import ingest_roman_missal as ingest
+
+        valid_dr = ingest.load_douay_rheims_node_ids(REPO_ROOT)
+        node_ids = self._all_node_ids()
+        internal: list[str] = []
+        for node in self.sancti["nodes"]:
+            for cit in node.get("citations", []):
+                for target in cit.get("targets") or [cit["target"]]:
+                    if target.startswith("roman-missal:"):
+                        self.assertIn(target, node_ids, f"broken edge from {node['id']}")
+                        internal.append(target)
+                    else:
+                        self.assertIn(target, valid_dr, f"unknown Scripture target from {node['id']}")
+        self.assertTrue(any(t.startswith("roman-missal:commune.") for t in internal))
+        self.assertTrue(any(t.startswith("roman-missal:ordo.prefaces.") for t in internal))
+        self.assertTrue(any(t.startswith("roman-missal:ordo.preparatory.") for t in internal))
+        # forward links to later slices stay inactive until those Masses are emitted
+        self.assertFalse([t for t in internal if t.startswith("roman-missal:sancti.01_")])
+        thomas = [n for n in self.sancti["nodes"] if n["id"] == "roman-missal:sancti.12_21_st_thomas.postcommunion"][0]
+        targets = {c["target"] for c in thomas["citations"]}
+        self.assertTrue(any(t.startswith("roman-missal:christmas_vigil.") for t in targets))
+
+    def test_sancti_reference_stubs_and_commemorations_are_separate_nodes(self) -> None:
+        titles = {n["id"].split(":", 1)[1]: n["title"] for n in self.sancti["nodes"]}
+        self.assertEqual(titles["sancti.12_11_st_damasus.gradual"], "Gradual (Reference)")
+        self.assertEqual(titles["sancti.12_11_st_damasus.collect"], "Collect")
+        self.assertEqual(titles["sancti.11_29_vigil_of_st_andrew.commemoration_collect"], "Commemoration Collect")
+        self.assertEqual(titles["sancti.12_09_octave_immaculate_conception_day2.mass_reference"], "Mass Reference")
+        text = next(
+            n["text"] for n in self.sancti["nodes"] if n["id"] == "roman-missal:sancti.12_11_st_damasus.gradual"
+        )
+        self.assertEqual(text, "Ecce sacerdos, page 324.")
+
+    @unittest.skipUnless(
+        (REPO_ROOT / ".cache" / "roman-missal" / "romanmissaladapt00unknuoft_chocr.html.gz").is_file(),
+        "scan cache not present",
+    )
+    def test_sancti_ingest_is_idempotent_against_the_committed_file(self) -> None:
+        import missal_hocr as hocr
+        from citations import CitationParser
+        from versification import VersificationCatalog
+
+        cache = REPO_ROOT / ".cache" / "roman-missal"
+        raw_pages = hocr.parse_hocr_pages(cache / "romanmissaladapt00unknuoft_chocr.html.gz")
+        parser = CitationParser(catalog=VersificationCatalog(REPO_ROOT / "corpus" / "versification"))
+        valid_dr = ingest_roman_missal.load_douay_rheims_node_ids(REPO_ROOT)
+        first = ingest_roman_missal.ingest_sancti_winter_spring(raw_pages, {}, parser, valid_dr)
+        second = ingest_roman_missal.ingest_sancti_winter_spring(raw_pages, {}, parser, valid_dr)
+        self.assertEqual(first, second)
+        self.assertEqual([n["id"] for n in first["nodes"]], [n["id"] for n in self.sancti["nodes"]])
+        for fresh, committed in zip(first["nodes"], self.sancti["nodes"]):
+            self.assertEqual(fresh.get("text"), committed.get("text"))
+            self.assertEqual(fresh.get("latin_text"), committed.get("latin_text"))
+
     def test_hardened_ocr_audit_zero_hits_and_negative_detection(self) -> None:
         clean_hits = ingest_roman_missal.run_ocr_audit(
             REPO_ROOT,
-            [self.intro, self.ordo, self.tempora_early, self.tempora_late, self.commune, self.votive],
+            [self.intro, self.ordo, self.tempora_early, self.tempora_late, self.sancti, self.commune, self.votive],
         )
         self.assertEqual(clean_hits, [], f"Expected 0 OCR audit hits, got: {clean_hits[:10]}")
 
@@ -946,6 +1097,7 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
             self.ordo,
             self.tempora_early,
             self.tempora_late,
+            self.sancti,
             self.commune,
             self.votive,
         ):

@@ -31,11 +31,15 @@ import missal_hocr  # noqa: E402
 import missal_lexicon  # noqa: E402
 import missal_node_repairs  # noqa: E402
 import missal_repairs  # noqa: E402
+import missal_sancti_parser  # noqa: E402
+import missal_sancti_spec  # noqa: E402
 import missal_tempora_parser  # noqa: E402
 import missal_tempora_spec  # noqa: E402
 from versification import VersificationCatalog  # noqa: E402
 
 WORK_SLUG = "roman-missal"
+REPO_ROOT = Path(__file__).resolve().parent.parent  # overridden by --repo-root in main()
+SANCTI_EMITTED_SLICE = 1  # slices 2 to 4 are ingested by follow-up issues
 WORK_TITLE = "The Roman Missal (1913/1920 Westminster Edition)"
 EDITION_DESC = (
     "The Roman Missal Adapted to the Use of the Laity from the Missale Romanum, "
@@ -1126,6 +1130,27 @@ def ingest_tempora_easter_pentecost(
     )
 
 
+def ingest_sancti_winter_spring(
+    raw_pages: Sequence[str],
+    page_numbers: Dict[int, str],
+    citation_parser: CitationParser,
+    valid_dr_nodes: Set[str],
+) -> Dict[str, Any]:
+    """Ingest `04_Proper-of-the-Saints-Winter-Spring.json` (`division="sancti"`)."""
+    return missal_sancti_parser.build_sancti_division(
+        specs=missal_sancti_spec.specs_for_slice(SANCTI_EMITTED_SLICE),
+        raw_pages=raw_pages,
+        citation_parser=citation_parser,
+        valid_dr_nodes=valid_dr_nodes,
+        work_slug=WORK_SLUG,
+        work_title=WORK_TITLE,
+        division_title="Proper of the Saints (Winter-Spring: November 29 to June 30)",
+        division_file_id="sancti_winter_spring",
+        build_node_fn=_build_node,
+        repo_root=REPO_ROOT,
+    )
+
+
 def ingest_common_of_saints(
     raw_pages: Sequence[str],
     page_numbers: Dict[int, str],
@@ -1215,6 +1240,13 @@ def resolve_internal_missal_citations(
     }
 
     for payload in payloads:
+        if payload.get("division") == "sancti":
+            missal_sancti_parser.resolve_sancti_cross_references(
+                payload=payload,
+                all_node_targets=all_emitted_node_ids,
+                all_mass_first_nodes=all_page_targets,
+            )
+            continue
         if payload.get("division") in {"commune", "votive"}:
             missal_commune_votive_parser.resolve_commune_votive_cross_references(
                 payload=payload,
@@ -1264,6 +1296,7 @@ DIVISION_INGESTERS: Dict[
     "ordo": ("01_Ordinary-of-the-Mass.json", ingest_ordinary_of_the_mass),
     "tempora_advent_lent": ("02_Proper-of-the-Season-Advent-to-Holy-Saturday.json", ingest_tempora_advent_lent),
     "tempora_easter_pentecost": ("03_Proper-of-the-Season-Easter-to-Pentecost-24.json", ingest_tempora_easter_pentecost),
+    "sancti_winter_spring": ("04_Proper-of-the-Saints-Winter-Spring.json", ingest_sancti_winter_spring),
     "commune": ("06_Common-of-the-Saints.json", ingest_common_of_saints),
     "votive": ("07_Votive-Masses-and-Masses-for-the-Dead.json", ingest_votive_and_dead),
 }
@@ -1389,7 +1422,7 @@ def run_ocr_audit(repo_root: Path, division_payloads: Sequence[Dict[str, Any]]) 
     allowed_latin_single = {"a", "e", "o"}
 
     for payload in division_payloads:
-        is_temporal_div = payload.get("division") in {"tempora", "commune", "votive"}
+        is_temporal_div = payload.get("division") in {"tempora", "sancti", "commune", "votive"}
         for node in payload.get("nodes", []):
             nid = node["id"]
             is_ordo_node = nid.startswith("roman-missal:ordo.")
@@ -1605,19 +1638,22 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser.add_argument("--source-dir", type=Path, default=None)
     parser.add_argument("--cache-dir", type=Path, default=None)
     parser.add_argument("--skip-download", action="store_true")
-    parser.add_argument("--divisions", default="intro,ordo,tempora,commune,votive")
+    parser.add_argument("--divisions", default="intro,ordo,tempora,sancti,commune,votive")
     parser.add_argument("--audit-ocr", action="store_true", help="Print any suspicious residual OCR tokens and exit.")
     args = parser.parse_args(argv)
 
+    global REPO_ROOT
     repo_root = args.repo_root.resolve()
+    REPO_ROOT = repo_root
     raw_requested = [d.strip().lower() for d in args.divisions.split(",") if d.strip()]
     requested: List[str] = []
     for item in raw_requested:
-        expanded = (
-            ["tempora_advent_lent", "tempora_easter_pentecost"]
-            if item == "tempora"
-            else [item]
-        )
+        if item == "tempora":
+            expanded = ["tempora_advent_lent", "tempora_easter_pentecost"]
+        elif item == "sancti":
+            expanded = ["sancti_winter_spring"]
+        else:
+            expanded = [item]
         for key in expanded:
             if key not in requested:
                 requested.append(key)

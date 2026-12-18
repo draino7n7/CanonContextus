@@ -1,0 +1,875 @@
+#!/usr/bin/env python3
+"""
+Sanctoral Cycle parser for Part I (Winter-Spring) of the Proper of the Saints
+(`04_Proper-of-the-Saints-Winter-Spring.json`, `division: "sancti"`) in the
+pre-1931 Westminster Roman Missal (`romanmissaladapt00unknuoft`).
+
+Pipeline per Mass:
+
+1. Extract hOCR rows inside the Mass leaf slices (`missal_hocr`).
+2. Split the rows into proper parts (Introit, Collect, Epistle or Lesson, Gradual,
+   Gospel, Offertory, Secret, Communion, Post-Communion, commemorations, and
+   reference stubs) with fuzzy label detection plus liturgical order inference.
+3. Restore the text programmatically with `missal_aligner` (Douay-Rheims verses for
+   Scripture readings, already ingested Roman Missal passages for recurring prayers
+   and chants, lexicon plus bigram repair for the rest), then apply the compact
+   errata in `missal_sancti_repairs`.
+"""
+
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Any, Callable, Dict, List, Optional, Sequence, Set, Tuple
+
+import missal_aligner as aligner
+import missal_commune_votive_spec as cvs
+import missal_hocr
+import missal_lexicon
+import missal_sancti_repairs
+import missal_sancti_spec
+import missal_tempora_parser as mtp
+import missal_tempora_repairs
+import missal_tempora_spec as mts
+
+# ----------------------------------------------------------------------------
+# Data structures and constants
+# ----------------------------------------------------------------------------
+
+
+@dataclass
+class _Part:
+    key: str
+    title: str
+    chant: bool = False
+    reading: bool = False
+    reference: bool = False
+    en: List[str] = field(default_factory=list)
+    la: List[str] = field(default_factory=list)
+    rubrics: List[str] = field(default_factory=list)
+    cues: List[str] = field(default_factory=list)
+
+
+@dataclass
+class _Line:
+    kind: str  # "chant" or "text"
+    en: str
+    la: str = ""
+    cue: str = ""
+    starts: bool = True  # first line of a printed paragraph (text lines only)
+
+
+_RANK: Dict[str, int] = {
+    "introit": 0, "collect": 1, "commemoration_collect": 1, "epistle": 2, "lesson": 2, "gradual": 3,
+    "tract": 3, "alleluia": 3, "gospel": 4, "offertory": 5, "secret": 6, "commemoration_secret": 6,
+    "preface": 6, "communion": 7, "postcommunion": 8, "commemoration_postcommunion": 8,
+}
+
+_TITLES: Dict[str, str] = {
+    "introit": "Introit", "collect": "Collect", "epistle": "Epistle", "lesson": "Lesson",
+    "gradual": "Gradual", "tract": "Tract", "alleluia": "Alleluia", "gospel": "Gospel",
+    "offertory": "Offertory", "secret": "Secret", "communion": "Communion",
+    "postcommunion": "Post-Communion", "preface": "Preface",
+    "commemoration_collect": "Commemoration Collect", "commemoration_secret": "Commemoration Secret",
+    "commemoration_postcommunion": "Commemoration Post-Communion", "mass_reference": "Mass Reference",
+}
+
+_LABEL_WORDS: Tuple[Tuple[str, str], ...] = (
+    ("introit", "introit"), ("collect", "collect"), ("epistle", "epistle"), ("lesson", "lesson"),
+    ("gradual", "gradual"), ("tract", "tract"), ("alleluia", "alleluia"), ("gospel", "gospel"),
+    ("offertory", "offertory"), ("offert", "offertory"), ("secret", "secret"),
+    ("communion", "communion"), ("preface", "preface"), ("postcommunion", "postcommunion"),
+)
+_JUNK = r"[\s.,;:\-*|\\/'\"`~\u2022\u00ab\u00bb]*"
+_LABEL_TOKEN_RE = re.compile(rf"^{_JUNK}([^\s.,:;]{{2,14}})\s*([.,:;])?\s*(.*)$", re.DOTALL)
+_PCOM_RE = re.compile(rf"^{_JUNK}[Pp/9fFrl1][.,]?\s*[CcOQ0][A-Za-z0-9*]{{1,3}}[.,:]?\s+(?=\S)")
+_REF_RE = re.compile(r"(?:\bpa[g\u00ab]e\b|\bpage\s*\d|\bp\.\s*\d|\bpp\.\s*\d|&c\b|\bsame\b.*\bMass\b)", re.IGNORECASE)
+_INCIPIT_RE = re.compile(
+    rf"^{_JUNK}(?:[A-Za-z]\s+)?(?:A\s*T|L\s*T|AT)\s+that\s+(?:time|tune)|^{_JUNK}(?:I\s*N|IN)\s+those\s+days|"
+    rf"^{_JUNK}(?:Brethren|BRETHREN|DUETHREN|IkRETUIiBN|Dearly\s+beloved|Beloved\b)",
+    re.IGNORECASE,
+)
+_PRAYER_END_RE = re.compile(r"(?:Through|Who\s+(?:liveth|livest|with)|\bAmen\b)")
+_INLINE_SPLIT_RE = re.compile(
+    r"(?:(?<=[.!?:])|(?<=\u2014)|(?<=-))\s*(?:[\u2014\-]\s*)?(?=(?:Gradual|Offert|Offrrt|Oomm|Comm|Gospel|Gotpel|Ootpel|Secret|Spittle|Epistle|Lesson)\b[.,]?\s)"
+)
+_HEAD_RE = re.compile(r"^\W*(?:Nov|Dec|D[ae]c|glee|Jan|Feb)[a-z.]*\W{0,3}[0-9IlOo!]{1,2}", re.IGNORECASE)
+_RUBRIC_TAIL_RE = re.compile(
+    r"\s*(?:\(?\s*(?:Comm(?:em)?\.?|Commemoration)\s*(?:of|o/|qf|\.)\s*[^.]{0,40}\.?\)?|\(\s*In\s+Advent[^)]*\)?)\s*$", re.IGNORECASE
+)
+_COMMEM_START_RE = re.compile(r"^(?:For\s+)?Commem(?:oration)?\.?\s+of\b", re.IGNORECASE)
+_COMM_TOKENS = {"comm", "oomm", "camm", "conn", "oom", "comn", "comrn", "ctnnm", "conm", "cmm", "omm"}
+
+PARA_BREAK = "\u00b6"  # errata marker forcing a paragraph break inside a merged OCR paragraph
+_REPAIR_CACHE: Dict[Tuple[str, bool], str] = {}
+
+
+def _generic_repair(text: str, *, latin: bool) -> str:
+    key = (text, latin)
+    hit = _REPAIR_CACHE.get(key)
+    if hit is None:
+        hit = missal_tempora_repairs.apply_temporal_text_repairs("", text, is_latin=latin, apply_node_repairs=False)
+        _REPAIR_CACHE[key] = hit
+    return hit
+
+
+_EN_MARK = {"the", "and", "of", "to", "that", "which", "who", "with", "from", "through", "is", "are", "for", "this", "page", "mass", "lord", "his", "her", "our", "thy", "thee", "may", "us", "we", "by", "or"}
+_LA_MARK = {"et", "ut", "cum", "qui", "quae", "est", "sunt", "domini", "domino", "deus", "dei", "me", "te", "non", "ejus", "tuo", "tui", "omnes", "super", "quia", "mea", "meo"}
+
+
+def _is_mostly_english(text: str) -> bool:
+    toks = [t.lower() for t in re.findall(r"[A-Za-z]+", text)]
+    en = sum(1 for t in toks if t in _EN_MARK)
+    la = sum(1 for t in toks if t in _LA_MARK)
+    return en >= 2 and en > la * 2
+
+
+def _label_of(token: str, thresh: float = 0.74) -> Optional[str]:
+    """Fuzzy match a single leading token to a Mass part label."""
+    low = re.sub(r"[^a-z]", "", token.lower())
+    if len(low) < 4:
+        return None
+    best: Optional[str] = None
+    best_sim = 0.0
+    for word, key in _LABEL_WORDS:
+        if len(low) < min(5, len(word)):
+            continue
+        sim = aligner.similarity(low, word)
+        if sim >= thresh and sim > best_sim:
+            best, best_sim = key, sim
+    return best
+
+
+def detect_label(text: str) -> Optional[Tuple[str, str]]:
+    """Return (part key, remaining text) when `text` starts with a printed part label."""
+    m = _LABEL_TOKEN_RE.match(text)
+    if m:
+        tok, punct, rest = m.group(1), m.group(2), m.group(3)
+        key = _label_of(tok)
+        if key and punct:
+            return key, rest.lstrip(" ,;:").strip()
+        lowtok = re.sub(r"[^a-z]", "", tok.lower())
+        if lowtok in _COMM_TOKENS and punct and not re.match(r"^(?:of|o/|qf|ofA)\b", rest, re.IGNORECASE):
+            return "communion", rest.lstrip(" ,;:").strip()
+    pm = _PCOM_RE.match(text)
+    if pm:
+        return "postcommunion", text[pm.end():].strip()
+    return None
+
+
+def _is_prayer_closed(lines: Sequence[str]) -> bool:
+    tail = " ".join(lines)[-110:]
+    last = None
+    for last in _PRAYER_END_RE.finditer(tail):
+        pass
+    return last is not None and len(tail) - last.start() <= 95
+
+
+def _is_reference_text(text: str) -> bool:
+    if len(text) >= 260:
+        return False
+    if re.search(r"\bpa[g\u00ab^]e\b|\bpage\s*\d|\bp\.\s*\d|\bpp\.\s*\d|\bsame\b.*\bMass\b", text, re.IGNORECASE):
+        return True
+    return "&c" in text and len(text) < 110 and not _PRAYER_END_RE.search(text)
+
+
+def _is_heading(text: str) -> bool:
+    letters = [c for c in text if c.isalpha()]
+    if not letters:
+        return True
+    if _HEAD_RE.match(text) and not re.search(r"\b(?:Mass|page|Introit|Collect)\b", text):
+        return True
+    upper = sum(1 for c in letters if c.isupper())
+    return upper / len(letters) >= 0.7 and len(text) < 90 and not re.search(r"\b(?:GOD|LORD|WE|MAY|GRANT)\b", text)
+
+
+class _State:
+    """Tracks the liturgical position inside one Mass while splitting rows into parts."""
+
+    def __init__(self) -> None:
+        self.parts: List[_Part] = []
+        self.current: Optional[_Part] = None
+        self.max_rank = -1
+        self.seen: Set[str] = set()
+        self.pending_rubrics: List[str] = []
+        self.count: Dict[str, int] = {}
+
+    def begin(self, key: str, *, chant: bool = False, reading: bool = False, reference: bool = False) -> _Part:
+        n = self.count.get(key, 0) + 1
+        self.count[key] = n
+        part_key = key if n == 1 else f"{key}_{n:02d}"
+        title = _TITLES.get(key, key.title())
+        part = _Part(key=part_key, title=title if n == 1 else f"{title} ({n})", chant=chant, reading=reading, reference=reference)
+        part.rubrics.extend(self.pending_rubrics)
+        self.pending_rubrics.clear()
+        self.parts.append(part)
+        self.current = part
+        self.max_rank = max(self.max_rank, _RANK.get(key, self.max_rank))
+        self.seen.add(key)
+        return part
+
+
+def _prayer_slot(state: _State) -> str:
+    r = state.max_rank
+    if r <= 1:
+        slot = "collect"
+    elif r <= 5:
+        slot = "secret"
+    elif r == 6:
+        slot = "secret" if "communion" not in state.seen and "preface" not in state.seen else "postcommunion"
+    else:
+        slot = "postcommunion"
+    return slot if slot not in state.seen else f"commemoration_{slot}"
+
+
+def _chant_slot(state: _State) -> str:
+    r = state.max_rank
+    if r <= 0 and "introit" not in state.seen:
+        return "introit"
+    if r <= 3:
+        return "gradual"
+    if r <= 5:
+        return "offertory"
+    return "communion"
+
+
+def _row_lines(spec: missal_sancti_spec.SanctiMassSpec, raw_pages: Sequence[str]) -> List[_Line]:
+    """Convert hOCR rows of one Mass into `_Line` objects carrying paragraph-start geometry."""
+    lines: List[_Line] = []
+    last_chant: Optional[_Line] = None
+    seen_y: List[Tuple[int, int]] = []
+    prev: Optional[Any] = None
+    prev_edge = 0
+    for sl in spec.slices:
+        rows = [
+            r for r in missal_hocr.extract_temporal_rows(raw_pages[sl.leaf])
+            if r.y0 >= sl.y_min and (sl.y_max is None or r.y0 <= sl.y_max)
+        ]
+        full = [r for r in rows if r.kind in {"full", "left"}]
+        xs0 = sorted(r.x0 for r in full)
+        xs1 = sorted(r.x1 for r in full)
+        margin = xs0[len(xs0) // 4] if xs0 else 0
+        edge = xs1[(len(xs1) * 85) // 100] if xs1 else 0
+        flow = [r for r in rows if r.kind in {"full", "left", "heading"}]
+        indent = {id(r): r.x0 > margin + 60 for r in flow}
+        for row in rows:
+            if any(lf == sl.leaf and abs(row.y0 - y) <= 12 for lf, y in seen_y[-2:]):
+                continue
+            if row.kind not in {"2col", "heading"} and lines and lines[-1].kind == "text" and prev is not None:
+                prev_words = set(re.findall(r"[a-z]{4,}", lines[-1].en.lower()))
+                cur_words = set(re.findall(r"[a-z]{4,}", (row.full_text or "").lower()))
+                if 0 < row.y0 - prev.y0 <= 20 and len(prev_words & cur_words) >= 2 and row.x0 >= prev.x0:
+                    # ABBYY emitted the same printed line twice with a slight offset: keep the longer reading
+                    if len(row.full_text or "") > len(lines[-1].en):
+                        lines[-1].en = missal_sancti_repairs.apply_line_errata(spec.mass_id, _generic_repair(row.full_text or "", latin=False))
+                    prev, prev_edge = row, edge
+                    continue
+            seen_y.append((sl.leaf, row.y0))
+            cue = (row.margin_cue or "").strip()
+            if row.kind == "2col":
+                left = missal_sancti_repairs.apply_line_errata(spec.mass_id, _generic_repair(row.left_text or "", latin=True))
+                right = missal_sancti_repairs.apply_line_errata(spec.mass_id, _generic_repair(row.right_text or "", latin=False))
+                left_label = detect_label(left)
+                if left.startswith(PARA_BREAK):  # errata marker: this "chant" row is really running English text
+                    lines.append(_Line("text", f"{left[1:]} {right}".strip(), cue=cue, starts=False))
+                    last_chant = None
+                    prev = None
+                    continue
+                if (
+                    (left_label and left_label[0] in {"collect", "secret", "postcommunion"})
+                    or re.match(r"^\W*pa[g\u00ab^]e\b", right, re.IGNORECASE)
+                    or (_is_mostly_english(left) and _is_mostly_english(right))
+                ):
+                    lines.append(_Line("text", f"{left} {right}".strip(), cue=cue))
+                    last_chant = None
+                else:
+                    last_chant = _Line("chant", right, left, cue)
+                    lines.append(last_chant)
+                prev = None
+                continue
+            raw = (row.full_text or row.left_text or row.right_text or "").strip()
+            if not raw:
+                continue
+            if row.kind == "left" and last_chant is not None and not _is_mostly_english(raw):
+                last_chant.la = f"{last_chant.la} {_generic_repair(raw, latin=True)}".strip()
+                continue
+            text = _generic_repair(raw, latin=False)
+            if not text:
+                continue
+            k = flow.index(row) if row in flow else -1
+            nxt = flow[k + 1] if 0 <= k < len(flow) - 1 else None
+            was_indented = prev is not None and indent.get(id(prev), False)
+            if prev is not None and id(prev) not in indent:
+                was_indented = False
+            dropcap_pair = indent.get(id(row), False) and nxt is not None and indent.get(id(nxt), False) and not was_indented
+            labelled = detect_label(text) is not None and bool(_LABEL_TOKEN_RE.match(text).group(2) if _LABEL_TOKEN_RE.match(text) else False)
+            continues = text[:1].islower() or (
+                bool(lines) and lines[-1].kind == "text" and bool(re.search(r"(?:-|[A-Za-z,])$", lines[-1].en))
+            )
+            starts = prev is None or prev.x1 < prev_edge - 70 or ((dropcap_pair or labelled) and not continues)
+            lines.append(_Line("text", text, cue=cue, starts=starts))
+            prev, prev_edge = row, edge
+            if row.kind != "left":
+                last_chant = None
+    return lines
+
+
+def _clean_chant_label(la: str) -> Tuple[str, str]:
+    """Strip a printed chant label from the Latin column and report which chant it names."""
+    m = re.match(rf"^{_JUNK}([A-Za-z\u00ab\u00bb*]{{2,10}})[.,:]?\s+", la)
+    if m:
+        tok = re.sub(r"[^a-z]", "", m.group(1).lower())
+        key = _label_of(m.group(1))
+        if key in {"introit", "gradual", "tract", "alleluia", "offertory"}:
+            return key, la[m.end():]
+        if tok in _COMM_TOKENS:
+            return "communion", la[m.end():]
+    return "", la
+
+
+def _paragraph_items(spec: missal_sancti_spec.SanctiMassSpec, raw_pages: Sequence[str]) -> List[_Line]:
+    """Merge consecutive text lines into paragraphs; chant rows stay individual."""
+    items: List[_Line] = []
+    for ln in _row_lines(spec, raw_pages):
+        if ln.kind == "text" and items and items[-1].kind == "text" and not ln.starts:
+            items[-1].en = _join_lines([items[-1].en, ln.en])
+            items[-1].cue = items[-1].cue or ln.cue
+        else:
+            items.append(ln)
+    out: List[_Line] = []
+    for it in items:
+        if it.kind == "text":
+            it.en = missal_sancti_repairs.apply_line_errata(spec.mass_id, it.en).strip()
+            if not it.en:
+                continue
+        if it.kind == "text" and PARA_BREAK in it.en:
+            chunks = [c.strip() for c in it.en.split(PARA_BREAK) if c.strip()]
+            out.extend(_Line("text", c, cue=it.cue if k == 0 else "") for k, c in enumerate(chunks))
+        else:
+            out.append(it)
+    return out
+
+
+def segment_mass(spec: missal_sancti_spec.SanctiMassSpec, raw_pages: Sequence[str]) -> List[_Part]:
+    """Split one Mass into ordered `_Part` objects (raw, uncleaned text lines)."""
+    state = _State()
+    for ln in _paragraph_items(spec, raw_pages):
+        if ln.kind == "chant":
+            label, la_rest = _clean_chant_label(ln.la)
+            cur = state.current
+            if label == "alleluia" and cur is not None and cur.chant and cur.key.split("_")[0] in {"gradual", "tract", "alleluia"}:
+                label = ""  # the Alleluia verse belongs to the Gradual block it follows
+            if label or cur is None or not cur.chant:
+                cur = state.begin(label or _chant_slot(state), chant=True)
+            if la_rest.strip():
+                cur.la.append(la_rest.strip())
+            if ln.en.strip():
+                cur.en.append(ln.en.strip())
+            continue
+        text = ln.en
+        if not state.parts and not state.pending_rubrics and _is_heading(text):
+            continue
+        if ln.cue and re.search(r"Gosp|Epist|Less|Spit|Ootp|Goep|Qotp", ln.cue, re.IGNORECASE) and not detect_label(text):
+            text = f"{ln.cue} {text}"
+        segments = [
+            piece.strip()
+            for s in _INLINE_SPLIT_RE.split(text) if s and s.strip()
+            for piece in _split_inline_labels(s)
+            if piece.strip()
+        ] or [text]
+        for seg in segments:
+            _handle_paragraph(state, seg)
+    if state.pending_rubrics:
+        if state.parts:
+            state.parts[-1].rubrics.extend(state.pending_rubrics)
+        else:
+            state.begin("mass_reference", reference=True).en.extend(state.pending_rubrics)
+        state.pending_rubrics.clear()
+    return state.parts
+
+
+def _handle_paragraph(state: _State, seg: str) -> None:
+    cur = state.current
+    lab = detect_label(seg)
+    if lab is not None:
+        key, rest = lab
+        reading = key in {"epistle", "lesson", "gospel"}
+        if key in {"collect", "secret", "postcommunion"} and key in state.seen:
+            key = {"collect": "commemoration_collect", "secret": "commemoration_secret", "postcommunion": "commemoration_postcommunion"}[key]
+        reference = key == "preface" or (bool(rest) and _is_reference_text(rest) and len(rest) < 200)
+        part = state.begin(key, reading=reading and not reference, reference=reference)
+        if rest:
+            part.en.append(rest)
+            if reading or reference:
+                part.cues.append(rest)
+        return
+    if cur is not None and cur.reading and not cur.reference and not _INCIPIT_RE.match(seg) and not _is_prayer_like(seg):
+        cur.en.append(seg)
+        return
+    if _INCIPIT_RE.match(seg):
+        at_that_time = re.match(rf"^{_JUNK}(?:[A-Za-z]\s+)?(?:A\s*T|L\s*T|AT)\s+that", seg, re.IGNORECASE)
+        key = "gospel" if (at_that_time or state.max_rank >= 3) else "epistle"
+        part = state.begin(key, reading=True)
+        part.en.append(seg)
+        return
+    if _is_prayer_like(seg) or (
+        _COMMEM_START_RE.match(seg) and len(seg) > 70 and re.search(r"\b[A-Z]{2,}\b", seg[:140]) and not _is_reference_text(seg[:70])
+    ):
+        part = state.begin(_prayer_slot(state))
+        part.en.append(seg)
+        return
+    if cur is not None and cur.chant:
+        cur.rubrics.append(seg)
+        state.current = None  # the next chant row after an interrupting rubric opens a new chant part
+        return
+    if _is_reference_text(seg) or len(seg) < 60:
+        if not state.parts:
+            part = state.begin("mass_reference", reference=True)
+            part.en.append(seg)
+        elif state.current is not None and state.current.key == "mass_reference":
+            state.current.en.append(seg)
+        else:
+            state.parts[-1].rubrics.append(seg)
+        return
+    # a long unlabeled paragraph that is neither prayer nor reading is an English-only chant
+    part = state.begin(_chant_slot(state), chant=True)
+    part.en.append(seg)
+
+
+def _split_inline_labels(text: str) -> List[str]:
+    """Split run-in reference labels after an em-dash (`world\u2014 Gradual, ...`), tolerating OCR noise."""
+    parts = re.split(r"\s*\u2014\s*", text)
+    if len(parts) == 1:
+        return [text]
+    out = [parts[0]]
+    canon = {"offertory": "Offert.", "gradual": "Gradual,", "communion": "Comm.", "gospel": "Gospel,", "epistle": "Epistle,",
+             "lesson": "Lesson,", "secret": "Secret,", "tract": "Tract,", "introit": "Introit,", "preface": "Preface,"}
+    for tail in parts[1:]:
+        m = _LABEL_TOKEN_RE.match(tail)
+        key = _label_of(m.group(1), 0.55) if m and m.group(2) else None
+        if key is None and re.match(r"^[Oo0]/?[a-z]{1,3}t\b", tail):
+            key = "offertory"
+        if key and m:
+            out.append(f"{canon.get(key, key.title() + ',')} {m.group(3)}".strip())
+        else:
+            out[-1] = f"{out[-1]}, {tail}"
+    return out
+
+
+def _is_prayer_like(text: str) -> bool:
+    """Prayers end with a printed `Through ... &c.` formula (OCR tolerant)."""
+    return len(text) > 70 and _is_prayer_closed([text]) and not _is_reference_text(text[:60])
+
+
+# ----------------------------------------------------------------------------
+# Text restoration
+# ----------------------------------------------------------------------------
+
+_DR_CHAPTER_CACHE: Dict[int, List[Tuple[str, str]]] = {}
+
+
+def _dr_chapter_passages(corpus: aligner.ReferenceCorpus) -> List[Tuple[str, str]]:
+    key = id(corpus)
+    if key not in _DR_CHAPTER_CACHE:
+        chapters: Dict[Tuple[str, int], List[Tuple[int, str]]] = {}
+        for (osis, ch, v), txt in corpus.dr_verses.items():
+            chapters.setdefault((osis, ch), []).append((v, txt))
+        _DR_CHAPTER_CACHE[key] = [
+            (f"douay-rheims:{o}.{c}", " ".join(t for _, t in sorted(vs))) for (o, c), vs in sorted(chapters.items())
+        ]
+    return _DR_CHAPTER_CACHE[key]
+
+
+_CLOSER_RE = re.compile(
+    r"\b(Through(?:\s+the\s+same)?|Who(?:\s+with\s+Thee)?\s+liveth(?:\s+and\s+reigneth)?)[\s,.\u2014-]*([^\sA-Za-z0-9]*(?:[A-Za-z0-9\u00ab\u00bb]{1,3}[-.]?){1,2}[^\sA-Za-z0-9]*)\.?(?=\s|$)"
+)
+_CLOSER_WORDS = {"our", "the", "him", "his", "her", "thy", "who", "and", "for", "this", "that", "all", "thee", "you", "them", "one", "god", "its", "may", "unto"}
+
+
+def _normalize_closers(text: str) -> str:
+    """Normalize OCR variants of the printed abbreviation `&c.` after `Through` and `Who liveth`."""
+
+    def repl(m: re.Match[str]) -> str:
+        tok = re.sub(r"[^A-Za-z]", "", m.group(2)).lower()
+        if tok in _CLOSER_WORDS or (tok == "" and not re.search(r"\d", m.group(2))):
+            return m.group(0)
+        return f"{m.group(1)} &c."
+
+    return _CLOSER_RE.sub(repl, text)
+
+
+def _hygiene(text: str) -> str:
+    """Drop isolated scan noise that survives correction (`!**`, stray asterisks and bullets)."""
+    text = re.sub(r"[!*]{2,}", "", text)
+    text = re.sub(r"(?<=\w)\*+(?=[\s,.;:!?]|$)", "", text)
+    text = re.sub(r"(?:^|\s)\*+(?=\s|$)", " ", text)
+    return re.sub(r"\s{2,}", " ", text).strip()
+
+
+def _join_hyphenation(text: str) -> str:
+    return re.sub(r"(?<=[a-z])-\s+(?=[a-z])", "", text)
+
+
+class Restorer:
+    """Bundle of reference data and correctors shared by all Masses of a run."""
+
+    def __init__(self, repo_root: Path) -> None:
+        self.corpus = aligner.ReferenceCorpus(repo_root)
+        protected = missal_sancti_repairs.PROTECTED_WORDS
+        en_protected = set(protected) | set(missal_lexicon.ENGLISH_EMBEDDED_LATIN_RUBRICS) | set(missal_lexicon.SANCTI_EMBEDDED_LATIN_RUBRICS)
+        self.en_corrector = aligner.TokenCorrector(self.corpus.en_vocab, self.corpus.en_freq, self.corpus.en_bigrams, en_protected)
+        self.la_corrector = aligner.TokenCorrector(self.corpus.la_vocab, self.corpus.la_freq, self.corpus.la_bigrams, protected)
+        self.en_finder = aligner.PassageFinder(
+            list(self.corpus.missal_en_passages) + _dr_chapter_passages(self.corpus), self.corpus.en_vocab
+        )
+        self.la_finder = aligner.PassageFinder(self.corpus.missal_la_passages, self.corpus.la_vocab)
+
+    def restore_english(self, text: str, *, dr_targets: Sequence[str] = (), allow_passage: bool = True) -> str:
+        text = missal_sancti_repairs.apply_phrase_errata(_normalize_closers(_join_hyphenation(text)))
+        if dr_targets:
+            ref = aligner.dr_reference_text(self.corpus, dr_targets)
+            if ref:
+                text, _, _ = aligner.restore_from_reference(text, ref, self.corpus.en_vocab)
+        elif allow_passage:
+            hit = self.en_finder.best(text)
+            if hit is not None:
+                text, _, _ = aligner.restore_from_reference(
+                    text, hit[1], self.corpus.en_vocab, min_similarity=0.6, trust_gaps=False
+                )
+        text, _ = self.en_corrector.correct_text(text)
+        return _hygiene(_normalize_closers(missal_sancti_repairs.apply_phrase_errata(text)))
+
+    def restore_latin(self, text: str) -> str:
+        text = missal_sancti_repairs.apply_phrase_errata(_join_hyphenation(text), latin=True)
+        hit = self.la_finder.best(text, min_words=5)
+        if hit is not None:
+            text, _, _ = aligner.restore_from_reference(
+                text, hit[1], self.corpus.la_vocab, min_similarity=0.6, trust_gaps=False
+            )
+        text, _ = self.la_corrector.correct_text(text)
+        return _hygiene(missal_sancti_repairs.apply_phrase_errata(text, latin=True))
+
+
+def _join_lines(lines: Sequence[str]) -> str:
+    out = ""
+    for ln in lines:
+        ln = ln.strip()
+        if not ln:
+            continue
+        out = out[:-1] + ln if out.endswith("-") and ln[:1].islower() else f"{out} {ln}".strip()
+    return out
+
+
+def _dr_targets(citations: Sequence[Dict[str, Any]]) -> List[str]:
+    out: List[str] = []
+    for c in citations:
+        ts = c.get("targets") or ([c.get("target")] if c.get("target") else [])
+        out.extend(str(t) for t in ts if str(t).startswith("douay-rheims:"))
+    return out
+
+
+def _split_rubric_tail(text: str) -> Tuple[str, List[str]]:
+    """Move trailing commemoration rubrics such as `Comm. of Advent.` out of prayer text."""
+    m = _RUBRIC_TAIL_RE.search(text)
+    if m and m.start() > 40:
+        return text[: m.start()].rstrip(), [text[m.start():].strip(" ()")]
+    return text, []
+
+
+def _finish_punct(text: str) -> str:
+    text = text.strip().rstrip(",;")
+    if text and not re.search(r"[.!?:;)\"'\u201d\u2019]$", text):
+        text += "."
+    return text
+
+
+def _override(local_id: str, suffix: str = "") -> Optional[str]:
+    return missal_sancti_repairs.full_text_override(f"{local_id}{suffix}")
+
+
+def parts_to_nodes(
+    spec: missal_sancti_spec.SanctiMassSpec,
+    parts: Sequence[_Part],
+    restorer: Restorer,
+    citation_parser: Any,
+    valid_dr_nodes: Set[str],
+    build_node_fn: Callable[..., Dict[str, Any]],
+) -> List[Dict[str, Any]]:
+    nodes: List[Dict[str, Any]] = []
+    for part in parts:
+        local_id = f"{spec.mass_id}.{part.key}"
+        raw_en = _join_lines(part.en)
+        rubrics = [missal_sancti_repairs.apply_phrase_errata(r) for r in part.rubrics]
+        cue_sources = [missal_sancti_repairs.normalize_cue(c) for c in part.cues]
+        base = re.sub(r"_\d+$", "", part.key)
+        title = part.title
+        latin_text: Optional[str] = None
+        incipit: Optional[str] = None
+        notes: List[str] = []
+        citations: List[Dict[str, Any]] = []
+        if part.reference:
+            if part.key != "mass_reference":
+                title = f"{title} (Reference)"
+            text = restorer.restore_english(raw_en, allow_passage=False)
+            text = _finish_punct(missal_sancti_repairs.apply_node_errata(local_id, text))
+            sources = [missal_sancti_repairs.normalize_cue(text)] + cue_sources
+        elif part.reading:
+            sources = cue_sources + [raw_en[:200]]
+            probe = build_node_fn(
+                local_id=local_id, mass_id=spec.mass_id, title=title, text=raw_en, citation_parser=citation_parser,
+                valid_dr_nodes=valid_dr_nodes, citation_sources=sources,
+            )
+            aligned = mtp._align_reading_citations_with_douay_rheims(
+                part_key=base, eng_text=probe["text"], cues=[" ".join(cue_sources)],
+                existing_cits=list(probe.get("citations", [])), valid_dr_nodes=valid_dr_nodes,
+            )
+            citations = list(aligned or probe.get("citations", []))
+            text = restorer.restore_english(raw_en, dr_targets=_dr_targets(citations))
+            text = _finish_punct(missal_sancti_repairs.apply_node_errata(local_id, text))
+            dr_labels = [str(c["label"]) for c in citations if str(c.get("target", "")).startswith("douay-rheims:") and c.get("label")]
+            if dr_labels:
+                notes = [f"{title}: {'; '.join(dr_labels)}"]
+            sources = ()
+        elif part.chant:
+            text = _override(local_id) or (restorer.restore_english(raw_en) if raw_en else "")
+            text = _finish_punct(missal_sancti_repairs.apply_node_errata(local_id, text)) if text else ""
+            la_raw = _join_lines(part.la)
+            if la_raw or _override(local_id, "#la"):
+                latin_text = _override(local_id, "#la") or restorer.restore_latin(la_raw)
+                latin_text = missal_sancti_repairs.apply_node_errata(f"{local_id}#la", latin_text)
+                incipit = mtp.extract_latin_incipit(latin_text)
+            sources = ()
+        else:
+            text = _override(local_id) or restorer.restore_english(raw_en)
+            text, tail = _split_rubric_tail(text)
+            rubrics = rubrics + tail
+            text = _finish_punct(missal_sancti_repairs.apply_node_errata(local_id, text))
+            sources = ()
+        node = build_node_fn(
+            local_id=local_id, mass_id=spec.mass_id, title=title, text=text, latin_text=latin_text,
+            latin_incipit=incipit, rubrics=rubrics, notes=notes or None, citation_parser=citation_parser,
+            valid_dr_nodes=valid_dr_nodes, citation_sources=sources,
+        )
+        if citations:
+            node["citations"] = citations
+        nodes.append(node)
+    return nodes
+
+
+def parse_sancti_mass(
+    spec: missal_sancti_spec.SanctiMassSpec,
+    raw_pages: Sequence[str],
+    restorer: Restorer,
+    citation_parser: Any,
+    valid_dr_nodes: Set[str],
+    build_node_fn: Callable[..., Dict[str, Any]],
+) -> List[Dict[str, Any]]:
+    parts = [p for p in segment_mass(spec, raw_pages) if p.en or p.la or p.rubrics]
+    nodes = parts_to_nodes(spec, parts, restorer, citation_parser, valid_dr_nodes, build_node_fn)
+    if spec.notes and nodes:
+        existing = list(nodes[0].get("notes") or [])
+        existing.extend(n for n in spec.notes if n not in existing)
+        nodes[0]["notes"] = existing
+    return nodes
+
+
+def build_sancti_division(
+    specs: Sequence[missal_sancti_spec.SanctiMassSpec],
+    raw_pages: Sequence[str],
+    citation_parser: Any,
+    valid_dr_nodes: Set[str],
+    work_slug: str,
+    work_title: str,
+    division_title: str,
+    division_file_id: str,
+    build_node_fn: Callable[..., Dict[str, Any]],
+    repo_root: Path,
+) -> Dict[str, Any]:
+    restorer = Restorer(repo_root)
+    all_nodes: List[Dict[str, Any]] = []
+    mass_index: List[Dict[str, Any]] = []
+    for spec in specs:
+        nodes = parse_sancti_mass(spec, raw_pages, restorer, citation_parser, valid_dr_nodes, build_node_fn)
+        all_nodes.extend(nodes)
+        incipit = next((str(n["latin_incipit"]) for n in nodes if n.get("latin_incipit")), "")
+        entry: Dict[str, Any] = {
+            "mass_id": spec.mass_id,
+            "mass_title": spec.mass_title,
+            "division": "sancti",
+            "division_title": division_title,
+            "season": "sancti",
+            "feast_date": spec.feast_date,
+            "liturgical_color": spec.liturgical_color,
+        }
+        if incipit:
+            entry["latin_incipit"] = incipit
+        if spec.liturgical_rank:
+            entry["liturgical_rank"] = spec.liturgical_rank
+        if spec.roman_station:
+            entry["roman_station"] = spec.roman_station
+        if nodes:
+            entry["start_node"] = nodes[0]["id"]
+            entry["node_count"] = len(nodes)
+        mass_index.append(entry)
+    return {
+        "schema_version": "1.0.0",
+        "work": work_slug,
+        "work_title": work_title,
+        "division": "sancti",
+        "division_title": division_title,
+        "section_id": division_file_id,
+        "source_edition": "The Roman Missal Adapted to the Use of the Laity (Westminster 1913/1920 Edition)",
+        "mass_index": mass_index,
+        "nodes": all_nodes,
+    }
+
+
+# ----------------------------------------------------------------------------
+# Intra-Missal cross references
+# ----------------------------------------------------------------------------
+
+def _normalize_sancti_preface_target(context: str) -> Optional[str]:
+    low = context.lower()
+    if "nativity" in low:
+        return cvs.ORDO_PREFACE_NUM_TO_NODE[3]
+    if "epiphany" in low:
+        return cvs.ORDO_PREFACE_NUM_TO_NODE[4]
+    if "lent" in low:
+        return cvs.ORDO_PREFACE_NUM_TO_NODE[5]
+    if "cross" in low:
+        return cvs.ORDO_PREFACE_NUM_TO_NODE[6]
+    if "easter" in low:
+        return cvs.ORDO_PREFACE_NUM_TO_NODE[7]
+    if "ascension" in low:
+        return cvs.ORDO_PREFACE_NUM_TO_NODE[8]
+    if "pentecost" in low or "whitsun" in low or "holy ghost" in low:
+        return cvs.ORDO_PREFACE_NUM_TO_NODE[9]
+    if "virgin" in low or "b.v.m" in low or "b. v. m." in low or "immaculate" in low or "espousal" in low or "mary" in low or "lourdes" in low or "expectation" in low:
+        return cvs.ORDO_PREFACE_NUM_TO_NODE[10]
+    if "apostle" in low:
+        return cvs.ORDO_PREFACE_NUM_TO_NODE[11]
+    if "joseph" in low:
+        return cvs.ORDO_PREFACE_NUM_TO_NODE[12]
+    if "common" in low:
+        return cvs.ORDO_PREFACE_NUM_TO_NODE[2]
+    m_num = re.search(r"\bno\.?\s*(\d{1,2})\b", low)
+    if m_num:
+        num = int(m_num.group(1))
+        if num in cvs.ORDO_PREFACE_NUM_TO_NODE:
+            return cvs.ORDO_PREFACE_NUM_TO_NODE[num]
+    return None
+
+
+def _match_sancti_specific_part(context: str, target_mass: str) -> Optional[str]:
+    low = context.lower()
+    if "introit" in low:
+        return f"roman-missal:{target_mass}.introit"
+    if "gradual" in low:
+        return f"roman-missal:{target_mass}.gradual"
+    if "tract" in low:
+        return f"roman-missal:{target_mass}.tract"
+    if "epistle" in low or "lesson" in low:
+        return f"roman-missal:{target_mass}.epistle"
+    if "gospel" in low:
+        return f"roman-missal:{target_mass}.gospel"
+    if "offert" in low:
+        return f"roman-missal:{target_mass}.offertory"
+    if "secret" in low and "post" not in low:
+        return f"roman-missal:{target_mass}.secret"
+    if "p. com" in low or "post-comm" in low or "postcomm" in low:
+        return f"roman-missal:{target_mass}.postcommunion"
+    if re.search(r"\bcomm(?:union|\.)\b", low) and "commem" not in low:
+        return f"roman-missal:{target_mass}.communion"
+    if "collect" in low or "prayer" in low or "commem" in low:
+        return f"roman-missal:{target_mass}.collect"
+    return None
+
+
+def resolve_sancti_cross_references(
+    payload: Dict[str, Any],
+    all_node_targets: Set[str],
+    all_mass_first_nodes: Dict[str, str],
+) -> None:
+    """Resolve printed Sanctoral intra-work cross-references against `all_node_targets`."""
+    for node in payload.get("nodes", []):
+        nid = str(node.get("id") or "")
+        text_parts = [str(node.get("title") or ""), str(node.get("text") or "")]
+        for rb in node.get("rubrics", ()) or ():
+            text_parts.append(str(rb))
+        for nt in node.get("notes", ()) or ():
+            text_parts.append(str(nt))
+        combined = " \n ".join(text_parts)
+
+        existing: List[Dict[str, str]] = list(node.get("citations") or [])
+        seen: Set[str] = {str(c.get("target") or "") for c in existing if c.get("target")}
+
+        def _add(target: str, label: str) -> None:
+            if not target or target == nid or target not in all_node_targets or target in seen:
+                return
+            seen.add(target)
+            existing.append({"target": target, "label": label})
+
+        for m in re.finditer(r"\bPreface\b[^.\n;]{0,65}(?:\b(?:No\.?|page|p\.)\s*[0-9IVX]+)?", combined, re.IGNORECASE):
+            pref_tgt = _normalize_sancti_preface_target(m.group(0))
+            if pref_tgt:
+                _add(pref_tgt, m.group(0).strip(" .,;:"))
+
+        page_pat = re.compile(r"\bp(?:ages?|p\.)?\.?\s*(\d{1,3}[a-dA-D]?)\b", re.IGNORECASE)
+        for m in page_pat.finditer(combined):
+            pkey = m.group(1).lower()
+            prefix_ctx = combined[max(0, m.start() - 75) : m.end() + 20]
+            num_m = re.match(r"^(\d+)", pkey)
+            if not num_m:
+                continue
+            pnum = int(num_m.group(1))
+            if re.search(r"Supplement|Appendix", prefix_ctx, re.IGNORECASE):
+                continue
+
+            if 1 <= pnum <= 32:
+                if pnum >= 14 and "preface" in prefix_ctx.lower():
+                    pref_tgt = _normalize_sancti_preface_target(prefix_ctx)
+                    if pref_tgt:
+                        _add(pref_tgt, f"Ordinary of the Mass p. {m.group(1)}")
+                        continue
+                ordo_tgt = cvs.resolve_ordo_page_target(pnum, context=prefix_ctx)
+                if ordo_tgt:
+                    _add(ordo_tgt, f"Ordinary of the Mass p. {m.group(1)}")
+            elif 33 <= pnum <= 285:
+                t_mass = mts.resolve_book_page_to_mass(pkey, context=prefix_ctx)
+                if t_mass:
+                    cand = _match_sancti_specific_part(prefix_ctx, t_mass)
+                    if cand and cand in all_node_targets:
+                        _add(cand, f"Proper of the Season p. {m.group(1)}")
+                    elif t_mass in all_mass_first_nodes:
+                        _add(all_mass_first_nodes[t_mass], f"Proper of the Season p. {m.group(1)}")
+            elif 286 <= pnum <= 377:
+                cv_mass = cvs.resolve_commune_votive_page_to_mass(pkey, context=prefix_ctx)
+                if cv_mass:
+                    cand = _match_sancti_specific_part(prefix_ctx, cv_mass)
+                    if cand and cand in all_node_targets:
+                        _add(cand, f"Roman Missal p. {m.group(1)}")
+                    elif f"roman-missal:{cv_mass}.lesson" in all_node_targets and "epistle" in prefix_ctx.lower():
+                        _add(f"roman-missal:{cv_mass}.lesson", f"Roman Missal p. {m.group(1)}")
+                    elif cv_mass in all_mass_first_nodes:
+                        _add(all_mass_first_nodes[cv_mass], f"Roman Missal p. {m.group(1)}")
+            elif 378 <= pnum <= 464:
+                s_mass = missal_sancti_spec.resolve_sancti_page_to_mass(pkey, context=prefix_ctx)
+                if s_mass and s_mass != node.get("mass_id"):
+                    cand = _match_sancti_specific_part(prefix_ctx, s_mass)
+                    if cand and cand in all_node_targets:
+                        _add(cand, f"Proper of the Saints p. {m.group(1)}")
+                    elif s_mass in all_mass_first_nodes:
+                        _add(all_mass_first_nodes[s_mass], f"Proper of the Saints p. {m.group(1)}")
+
+        # Calendar pointers printed after St. Thomas (Dec. 24 to 31 and Jan. 1 to 10) lead into the Proper of the Season.
+        for pattern, t_mass, lbl in (
+            (r"Dec\.\s*24\s+to\s+31", "christmas_vigil", "Proper of the Season pp. 46-67 (Christmas Octave)"),
+            (r"Jan\.\s*1\s+to\s+10", "circumcision", "Proper of the Season pp. 68-74 (Octave of Epiphany)"),
+        ):
+            if node.get("mass_id") == "sancti.12_21_st_thomas" and re.search(pattern, combined) and t_mass in all_mass_first_nodes:
+                _add(all_mass_first_nodes[t_mass], lbl)
+
+        if existing:
+            node["citations"] = existing
+
