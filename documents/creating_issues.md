@@ -9,10 +9,14 @@ This document defines the structure, naming conventions, and `gh` CLI workflow f
 1. **Self-Contained & Actionable:** Include exact architectural decisions, target work slugs, schema details, and acceptance criteria so an autonomous agent or contributor never has to guess design intent.
 2. **Clear Component Boundaries:** Group acceptance criteria logically by affected areas (`corpus/`, `pipeline/`, `web/`, automated tests, provenance ledger, and documentation).
 3. **Explicit Dependencies:** Note any prerequisite issues at the very top (`**Depends on #<issue_number>**`).
-4. **No Duplicates:** Always run `gh issue list --state all --json number,title,state` before filing a new issue.
+4. **No Duplicates:** Always run `gh issue list --state all --limit 100 --json number,title,state` before filing a new issue so older closed issues are never truncated past GitHub CLI's default 30-item limit.
 5. **Writing Style:** Never use em-dashes or parenthetical en-dashes in issue titles or bodies.
 6. **One Issue Per Subagent Invocation:** Each `issue_creator` subagent invocation must create **exactly one** GitHub issue so the subagent only needs to focus on a single self-contained specification.
-7. **Pre-Creation Specification & User Alignment (Gate 0):** Never invoke `issue_creator` immediately on a raw user prompt. First inspect relevant files, draft a robust expanded version of the proposed issue (title, problem & context, affected files, acceptance criteria, and any clarifying questions), and get explicit user agreement before creating the GitHub issue.
+7. **Pre-Creation Specification & User Alignment (Gate 0):** Never invoke `issue_creator` immediately on a raw user prompt. First inspect relevant files, validate `<= 30`-minute issue sizing (Item 8 below), draft a robust expanded version of the proposed issue (title, problem & context, affected files, acceptance criteria, and any clarifying questions), and get explicit user agreement before creating the GitHub issue.
+8. **`<= 30`-Minute Issue Sizing Standard (Gate 0):** Scope every proposed issue so an `issue_resolver` can complete implementation, verification, and PR creation within **<= 30 minutes**:
+   - **Noisy-OCR / Scan Ingestion Slices:** Separate parser/engine setup from bulk content slices, and cap each ingestion content slice at **`<= 60` Masses or `<= 350` uncleaned nodes per issue**.
+   - **`web/` UI Issues:** Cap `web/` UI issues requiring 4-viewport visual browser QA (`[data-theme="light"]` and `[data-theme="dark"]` across `1440x900` and `390x844`) at **`1` to `2` primary components per issue**.
+   - **Decomposition:** When a user request exceeds these caps, split it at Gate 0 into sequential, dependency-ordered issues (`**Depends on #<issue_number>**`) before invoking `issue_creator`.
 
 ---
 
@@ -80,6 +84,7 @@ Apply at least one standard GitHub label: `enhancement`, `bug`, `documentation`,
 When creating or editing an issue on Windows PowerShell, always write the body to a temporary UTF-8 `.md` file using `write_file` and pass `--body-file` to avoid PowerShell quoting and newline corruption:
 
 ```powershell
+gh issue list --state all --limit 100 --json number,title,state
 gh issue create --title "Pipeline - Add Catholic Scripture Citation Parser" --body-file issue_body.md --label "enhancement"
 Remove-Item -Force issue_body.md
 ```

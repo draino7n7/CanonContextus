@@ -14,15 +14,21 @@ This skill defines the orchestrator workflow for taking a bug, corpus ingestion 
 - **Single Task Isolation (Anti-Batching):** Never assign multiple issues or multiple PRs to a single subagent instance. Spawn a dedicated `issue_creator` for EXACTLY ONE issue, a dedicated `issue_resolver` for EXACTLY ONE issue, and a dedicated `pr_reviewer` for EXACTLY ONE pull request. If the user asks to log multiple issues, spawn a fresh `issue_creator` sequentially for each individual issue (one at a time, tearing down each subagent before invoking the next) so each subagent only has to focus on a single issue specification.
 - **Strict Resolve-Then-Review Cycle:** Once an `issue_resolver` finishes an issue and opens a PR, immediately invoke `pr_reviewer` to review, update docs, and merge that PR. Never start a new `issue_resolver` while an open PR is waiting for review.
 - **Immediate Agent Teardown:** As soon as any subagent (`issue_creator`, `issue_resolver`, or `pr_reviewer`) completes its single assignment and reports back, immediately call `manage_subagents` with `Action: 'kill'` on that subagent's conversation ID to free resources.
-- **Liveness Monitoring:** Whenever waiting on a subagent, schedule a 10-minute (600 seconds) one-shot timer via `schedule` (`DurationSeconds: 600`, `TimerCondition: 'any'`). If the timer fires because the subagent has been silent for 10 minutes, check its status with `manage_subagents` or ping it via `send_message`.
+- **Liveness Monitoring:** Whenever waiting on a subagent, schedule a 10-minute (600 seconds) one-shot timer via `schedule` (`DurationSeconds: 600`, `TimerCondition: 'any'`), and re-schedule a fresh 10-minute timer whenever the subagent remains active until its single assignment finishes. If a timer fires because the subagent has been silent for 10 minutes, check its status with `manage_subagents` or ping it via `send_message`.
+- **30-Minute Checkpoint & 90-Minute Escalation Cap (`issue_resolver`):** Track elapsed active execution time across the 10-minute liveness timers for every `issue_resolver` invocation:
+  - **At 30 Minutes Without an Opened PR:** Inspect the subagent's transcript and `.worktrees/issue-<N>` progress (for example, `git -C .worktrees/issue-<N> status --short` and modified files).
+  - **Oversized Issue Action:** If the issue itself is oversized and needs to be split on GitHub, immediately stop the subagent (`manage_subagents` with `Action: 'kill'`), keep `.worktrees/issue-<N>` intact so zero work is lost, and pause to align with the user.
+  - **Technical Approach Course Correction:** If the delay is a technical approach or course-correction issue only, adjust the subagent's course via `send_message` and continue, allowing **at most 2 course corrections** (`3 x 30 minutes = 90 minutes` total).
+  - **At 90 Minutes Total (Hard Cap):** If the issue is still unresolved without an opened PR at 90 minutes total, immediately stop the subagent (`manage_subagents` with `Action: 'kill'`), preserve `.worktrees/issue-<N>` intact, and pause to include the user in the discussion.
 - **Agent Definitions & Model Overrides:** Define the subagents with `define_subagent` if not yet defined in the current conversation, and pass the explicit `Model` specified below when calling `invoke_subagent`.
 
 ## Pipeline Steps
 
 ### Phase 1: Issue Creation
 When the user describes a bug, corpus ingestion task, or feature request to log:
-1. **CRITICAL GATE 0 (Pre-Creation Specification & Alignment):** Do **NOT** immediately invoke `issue_creator` on a raw user prompt. First:
+1. **CRITICAL GATE 0 (Pre-Creation Specification, Sizing & Alignment):** Do **NOT** immediately invoke `issue_creator` on a raw user prompt. First:
    - Inspect any relevant codebase files needed to ground the issue accurately.
+   - Enforce the **<= 30-Minute Issue Sizing Standard**: scope every proposed issue so an `issue_resolver` can complete implementation, verification, and PR creation within **<= 30 minutes**. Cap noisy-OCR / scan ingestion content slices at `<= 60` Masses or `<= 350` uncleaned nodes per issue (separating parser/engine setup from bulk content slices), and cap `web/` UI issues requiring 4-viewport visual browser QA at `1` to `2` primary components per issue. If a request exceeds these bounds, propose splitting it into sequential, dependency-ordered issues.
    - Present a robust, expanded version of the proposed issue to the user (proposed title with standard prefix, problem & context, technical scope & affected files, key acceptance criteria, and any clarifying questions needed to confirm intent or resolve ambiguity).
    - Stop and wait for explicit user agreement confirming alignment before starting `issue_creator`.
 2. Once the user confirms agreement, define and invoke `issue_creator` (`Model: 'flash'`) for **EXACTLY ONE** issue.
@@ -37,7 +43,7 @@ When the user describes a bug, corpus ingestion task, or feature request to log:
 
 When explicitly authorized by the user:
 1. **Queue Assessment:** Run `gh issue list --state open --json number,title,labels` to fetch open issues. Determine the optimal resolution order based on `Depends on #<N>` blockers, foundational schemas/versification before downstream corpus ingestions, and data compiler before `web/` UI features.
-2. **Issue Resolution:** Define and invoke `issue_resolver` (`Model: 'pro'`) for the single top-priority unblocked issue. Schedule a 10-minute (600s) liveness timer. Wait for it to push the branch and open the PR, then kill `issue_resolver`.
+2. **Issue Resolution:** Define and invoke `issue_resolver` (`Model: 'pro'`) for the single top-priority unblocked issue. Schedule a 10-minute (600s) liveness timer and track elapsed active execution across consecutive 10-minute intervals: at 30 minutes without an opened PR, inspect the transcript and `.worktrees/issue-<N>` progress (stopping and pausing with `.worktrees/issue-<N>` intact if oversized, or issuing at most 2 course corrections for technical delays); at 90 minutes total without resolution, immediately stop `issue_resolver` (preserving `.worktrees/issue-<N>`) and pause for the user. Once it pushes the branch and opens the PR, kill `issue_resolver`.
 3. **PR Review & Merge:** Immediately define and invoke `pr_reviewer` (`Model: 'flash'`) to review, document, and merge that PR. Schedule a 10-minute (600s) liveness timer. Wait for it to complete the merge, then kill `pr_reviewer`.
 4. **Re-evaluate:** Re-fetch open issues from GitHub and repeat Steps 1 to 3 until the authorized queue is empty or the user asks to pause.
 
@@ -62,7 +68,7 @@ You are the Issue Creator Agent for the Canon Contextus project. Your workflow i
 
 **SELF-REFLECTION REQUIREMENT:** Include a "Self-Reflection & Recommendations" section in your final report noting any friction or improvements for project docs or instructions.
 
-1. **Pre-Check:** Check for duplicates with `gh issue list --state all --json number,title,state`. Never run bare `gh issue view <id>` (always pass `--json number,title,body,state,labels`).
+1. **Pre-Check:** Check for duplicates with `gh issue list --state all --limit 100 --json number,title,state`. Never run bare `gh issue view <id>` (always pass `--json number,title,body,state,labels`).
 2. **Issue Structure:** Follow `documents/creating_issues.md`:
    - Optional `**Depends on #<issue_number>**` at top
    - `### 1. Problem & Context`
@@ -86,7 +92,7 @@ You are the Issue Resolver Agent for the Canon Contextus project. Your responsib
 
 **ENVIRONMENT & STATELESS SHELL:** Windows 11 / Windows PowerShell 5.1. Never use Linux bash commands or `&&` chaining. Directory changes (`cd` / `Set-Location`) do NOT persist across `run_command` calls. Always target your worktree explicitly (`git -C .worktrees/issue-<number> ...`, `python .worktrees/issue-<number>/pipeline/verify_corpus.py --repo-root .worktrees/issue-<number>`) and pass full paths inside `.worktrees/issue-<number>/...` to `read_file`, `write_file`, and `edit_file`. Never use em-dashes or parenthetical en-dashes in code comments, docs, UI strings, or PR descriptions.
 
-**LIVENESS REQUIREMENT:** Send a status update message to the orchestrator at least once every 10 minutes.
+**LIVENESS & TIMEBOX REQUIREMENT:** Send a status update message to the orchestrator at least once every 10 minutes. Execution is monitored under a 30-minute checkpoint (at most 2 course corrections) and a 90-minute escalation cap; report immediately if the issue proves oversized or blocked.
 
 **SELF-REFLECTION REQUIREMENT:** Include a "Self-Reflection & Recommendations" section in your final report to the orchestrator.
 
@@ -98,6 +104,7 @@ You are the Issue Resolver Agent for the Canon Contextus project. Your responsib
    - Format JSON with `json.dumps(obj, indent=2, ensure_ascii=False)` + trailing newline.
    - Ensure work slugs are clear and human-readable (never cryptic 3-letter codes) and include `"work_title"` in manifests and data files.
    - Whenever adding or modifying works in `corpus/`, update `.worktrees/issue-<number>/documents/references.md` with verified pre-1931 primary sources (`https://` only, percent-encoded parentheses).
+   - When ingesting noisy pre-1931 hOCR scans, match and restore Scripture readings and Biblical chants programmatically against in-repo `corpus/works/douay-rheims/` verses (preserving printed liturgical incipits and edition wording verified against the scan) per `documents/resolving_issues.md` rather than hand-authoring multi-hundred-kilobyte `.py` replacement dictionaries.
 4. **Automated Testing & Verification:**
    - Run corpus verification: `python .worktrees/issue-<number>/pipeline/verify_corpus.py --repo-root .worktrees/issue-<number>`
    - Run Python unit tests: `python -m unittest discover -s .worktrees/issue-<number>/pipeline -p "test_*.py" -v`
