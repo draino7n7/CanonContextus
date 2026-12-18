@@ -302,7 +302,7 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
 
         self.assertEqual(self.manifest["work_title"], entry["work_title"])
         self.assertEqual(self.manifest["division_count"], 7)
-        self.assertEqual(self.manifest["mass_count"], 224 + 21)
+        self.assertEqual(self.manifest["mass_count"], 224 + 21 + 22)
         self.assertEqual(self.manifest["node_count"], 2307 + len(self.sancti["nodes"]))
         self.assertEqual(entry["node_count"], self.manifest["node_count"])
         self.assertEqual(entry["division_count"], 7)
@@ -925,9 +925,11 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         self.assertEqual(payload["work"], "roman-missal")
         self.assertEqual(payload["work_title"], self.manifest["work_title"])
         expected = [s.mass_id for s in missal_sancti_spec.specs_for_slice(1)]
+        expected += [s.mass_id for s in missal_sancti_spec.specs_for_slice(2, ("01",))]
         self.assertEqual([m["mass_id"] for m in payload["mass_index"]], expected)
-        self.assertEqual(len(expected), 21)
-        self.assertTrue(all(m["feast_date"][:2] in {"11", "12"} for m in payload["mass_index"]))
+        self.assertEqual(len(expected), 21 + 22)
+        self.assertEqual(len(set(expected)), len(expected))
+        self.assertTrue(all(m["feast_date"][:2] in {"11", "12", "01"} for m in payload["mass_index"]))
 
         by_mass: dict[str, list[dict]] = {}
         for node in payload["nodes"]:
@@ -957,6 +959,42 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         self.assertTrue(immaculate["gospel"]["text"].startswith("AT that time"))
         self.assertTrue(immaculate["collect"]["text"].startswith("O GOD, Who by the Virgin's Immaculate Conception"))
         self.assertEqual(immaculate["collect"]["rubrics"], ["Commemoration of Advent."])
+
+    def test_sancti_january_slice_complete_and_split_into_parts(self) -> None:
+        jan = [s.mass_id for s in missal_sancti_spec.specs_for_slice(2, ("01",))]
+        self.assertEqual(len(jan), 22)
+        self.assertEqual(len(missal_sancti_spec.specs_for_slice(2)), 40)
+        by_mass: dict[str, list[dict]] = {}
+        for node in self.sancti["nodes"]:
+            by_mass.setdefault(node["mass_id"], []).append(node)
+        for mass_id in jan:
+            self.assertIn(mass_id, by_mass, mass_id)
+            self.assertTrue(all(n["text"] for n in by_mass[mass_id]), mass_id)
+        self.assertFalse([m for m in by_mass if m.startswith("sancti.02_")])
+        chair = {n["id"].split(".")[-1]: n for n in by_mass["sancti.01_18_st_peters_chair_at_rome"]}
+        for part in ("introit", "collect", "epistle", "gradual", "tract", "gospel", "offertory", "secret", "communion", "postcommunion"):
+            self.assertIn(part, chair)
+        self.assertTrue(chair["introit"]["latin_text"].startswith("STATUIT ei Dominus"))
+        self.assertIn("douay-rheims:1Pet.1.3", {t for c in chair["epistle"]["citations"] for t in c.get("targets", [])})
+        paul = {n["id"].split(".")[-1]: n for n in by_mass["sancti.01_25_conversion_of_st_paul"]}
+        self.assertIn("douay-rheims:Acts.9.1", {t for c in paul["epistle"]["citations"] for t in c.get("targets", [])})
+        self.assertTrue(paul["introit"]["latin_text"].startswith("SCIO cui credidi"))
+
+    def test_sancti_manual_part_and_node_override_mechanism(self) -> None:
+        import missal_sancti_repairs as repairs
+
+        parts = repairs.manual_parts("sancti.01_21_st_agnes")
+        self.assertEqual(parts[0][0], "introit")
+        self.assertEqual({p[1] for p in parts} - {"ref", "text", "chant", "reading"}, set())
+        self.assertEqual(repairs.manual_parts("sancti.12_08_immaculate_conception"), [])
+        parsed = repairs._parse_manual("[x.y]\na | text | Hello |  | Rub one \u00b6 Rub two\nb | ref | Stub")
+        self.assertEqual(parsed["x.y"][0], ("a", "text", "Hello", "", ("Rub one", "Rub two")))
+        self.assertEqual(parsed["x.y"][1][4], ())
+        with self.assertRaises(ValueError):
+            repairs._parse_manual("[x.y]\na | bogus | Hello")
+        self.assertEqual(
+            [m.mass_id for m in missal_sancti_spec.specs_for_slice(2, ("02",))][0], "sancti.02_01_st_ignatius_of_antioch"
+        )
 
     def test_sancti_scripture_readings_align_to_douay_rheims_targets(self) -> None:
         nodes = {n["id"].split(":", 1)[1]: n for n in self.sancti["nodes"]}
@@ -1009,7 +1047,7 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         self.assertTrue(any(t.startswith("roman-missal:ordo.prefaces.") for t in internal))
         self.assertTrue(any(t.startswith("roman-missal:ordo.preparatory.") for t in internal))
         # forward links to later slices stay inactive until those Masses are emitted
-        self.assertFalse([t for t in internal if t.startswith("roman-missal:sancti.01_")])
+        self.assertFalse([t for t in internal if t.startswith("roman-missal:sancti.02_")])
         thomas = [n for n in self.sancti["nodes"] if n["id"] == "roman-missal:sancti.12_21_st_thomas.postcommunion"][0]
         targets = {c["target"] for c in thomas["citations"]}
         self.assertTrue(any(t.startswith("roman-missal:christmas_vigil.") for t in targets))

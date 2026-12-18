@@ -6543,6 +6543,31 @@ SANCTI_LATIN_WORDS: frozenset[str] = frozenset(
         "sponsam", "vestimentis",
     }
 )
+# Proper of the Saints (Winter-Spring, slice 2a, January): verified printed words.
+SANCTI_ENGLISH_WORDS = frozenset(
+    SANCTI_ENGLISH_WORDS
+    | {"espousal", "pricks", "loosen", "talenta", "virtute", "intret", "justorum", "clamaverunt", "exsultabunt",
+       "expectaverunt", "afferentur", "prudentes", "emerentiana", "raymund", "pennafort", "nolasco", "hyginus",
+       "marcellus", "polycarp", "chrysostom", "canute", "martina", "prisca", "felix", "antony", "timothy",
+       "sebastian", "fabian", "anastasius", "vincent", "marius", "audifax", "abachum", "agnes", "hilary",
+       "possessed", "gladdenest", "thraldom", "choosest", "frail", "advocacy", "gaude", "maria", "quinque",
+       "vultum", "tuum", "loquebar", "specie", "tua", "mihi", "autem", "dico", "anima", "nostra", "fidelis",
+       "beatus", "vir", "veni", "sponsa", "christi", "seminant", "statuit", "sacerdotes", "laetabitur"}
+)
+SANCTI_LATIN_WORDS = frozenset(
+    SANCTI_LATIN_WORDS
+    | {"aedificabo", "praevalebunt", "claves", "quodcumque", "ligaveris", "ligatum", "solveris", "solutum",
+       "exsultate", "languentium", "vexabantur", "spiritibus", "immundis", "certus", "depositum", "servare",
+       "scio", "apostolatum", "gratiam", "vacua", "paulus", "vas", "electionis", "gloriificari", "meruit",
+       "duodecimum", "possidere", "paule", "apostole", "praedicator", "laetamini", "exaltent", "plebis",
+       "seniorum", "mansuetudinem", "mirabiliter", "dextera", "prudentes", "virgines", "acceperunt", "oleum",
+       "vasis", "lampadibus", "sponsus", "obviam", "diffusa", "labiis", "benedixit", "veritatem", "justitiam",
+       "deducet", "reliquistis", "secuti", "centuplum", "accipietis", "aeternam", "possidebitis", "testamentum",
+       "pacis", "principem", "sacerdotii", "dignitas", "memento", "mansuetudinis", "operatus", "inter",
+       "gentes", "cognoverunt", "praedicator", "veritatis", "doctor", "gentium", "intercede", "elegit",
+       "probasti", "cognovisti", "sessionem", "resurrectionem", "justus", "judex", "potens", "credidi",
+       "illum", "diem", "multitudo", "sanabat", "exibat", "virtus", "veniebant", "recti", "corde", "gloriamini"}
+)
 MISSAL_ENGLISH_WORDS = frozenset(MISSAL_ENGLISH_WORDS | SANCTI_ENGLISH_WORDS)
 ENGLISH_EMBEDDED_LATIN_RUBRICS = frozenset(ENGLISH_EMBEDDED_LATIN_RUBRICS | SANCTI_EMBEDDED_LATIN_RUBRICS)
 MISSAL_LATIN_WORDS = frozenset(MISSAL_LATIN_WORDS | SANCTI_LATIN_WORDS)

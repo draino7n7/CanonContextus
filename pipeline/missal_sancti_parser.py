@@ -49,6 +49,7 @@ class _Part:
     la: List[str] = field(default_factory=list)
     rubrics: List[str] = field(default_factory=list)
     cues: List[str] = field(default_factory=list)
+    manual: bool = False  # text is a verified hand reconstruction and bypasses the OCR restorer
 
 
 @dataclass
@@ -608,10 +609,25 @@ def parts_to_nodes(
         incipit: Optional[str] = None
         notes: List[str] = []
         citations: List[Dict[str, Any]] = []
-        if part.reference:
+        rub_override = missal_sancti_repairs.rubric_override(local_id)
+        if rub_override:
+            rubrics = rub_override
+        if part.manual and not part.reading:
+            if part.reference and part.key != "mass_reference":
+                title = f"{title} (Reference)"
+            text = _override(local_id) or raw_en
+            if part.reference:
+                sources = [missal_sancti_repairs.normalize_cue(text)] + cue_sources
+            else:
+                sources = ()
+            la_raw = _override(local_id, "#la") or _join_lines(part.la)
+            if la_raw:
+                latin_text = la_raw
+                incipit = mtp.extract_latin_incipit(latin_text)
+        elif part.reference:
             if part.key != "mass_reference":
                 title = f"{title} (Reference)"
-            text = restorer.restore_english(raw_en, allow_passage=False)
+            text = _override(local_id) or restorer.restore_english(raw_en, allow_passage=False)
             text = _finish_punct(missal_sancti_repairs.apply_node_errata(local_id, text))
             sources = [missal_sancti_repairs.normalize_cue(text)] + cue_sources
         elif part.reading:
@@ -653,8 +669,25 @@ def parts_to_nodes(
         )
         if citations:
             node["citations"] = citations
+        if part.manual:
+            marker = missal_sancti_repairs.RECONSTRUCTION_NOTE
+            if spec.mass_id == "sancti.01_17_st_antony":
+                marker = missal_sancti_repairs.PLACEHOLDER_NOTE
+            node["notes"] = list(node.get("notes") or []) + [marker]
         nodes.append(node)
     return nodes
+
+
+def _manual_part(key: str, kind: str, en: str, la: str, rubrics: Sequence[str]) -> _Part:
+    base = re.sub(r"_\d+$", "", key)
+    n = re.search(r"_(\d+)$", key)
+    title = _TITLES.get(base, base.replace("_", " ").title())
+    if n and int(n.group(1)) > 1:
+        title = f"{title} ({int(n.group(1))})"
+    return _Part(
+        key=key, title=title, chant=kind == "chant", reading=kind == "reading", reference=kind == "ref",
+        en=[en] if en else [], la=[la] if la else [], rubrics=list(rubrics), manual=True,
+    )
 
 
 def parse_sancti_mass(
@@ -665,7 +698,11 @@ def parse_sancti_mass(
     valid_dr_nodes: Set[str],
     build_node_fn: Callable[..., Dict[str, Any]],
 ) -> List[Dict[str, Any]]:
-    parts = [p for p in segment_mass(spec, raw_pages) if p.en or p.la or p.rubrics]
+    manual = missal_sancti_repairs.manual_parts(spec.mass_id)
+    if manual:
+        parts = [_manual_part(*m) for m in manual]
+    else:
+        parts = [p for p in segment_mass(spec, raw_pages) if p.en or p.la or p.rubrics]
     nodes = parts_to_nodes(spec, parts, restorer, citation_parser, valid_dr_nodes, build_node_fn)
     if spec.notes and nodes:
         existing = list(nodes[0].get("notes") or [])

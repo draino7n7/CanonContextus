@@ -1659,6 +1659,13 @@ def resolve_sancti_page_to_mass(page_key: str, context: str = "") -> Optional[st
     return cands[-1][1]
 
 
-def specs_for_slice(slice_no: int) -> Tuple[SanctiMassSpec, ...]:
-    """Return the Masses assigned to one calendar slice (1 to 4), in book order."""
-    return tuple(s for s in SANCTI_WINTER_SPRING_SPECS if s.slice == slice_no)
+def specs_for_slice(slice_no: int, months: Optional[Sequence[str]] = None) -> Tuple[SanctiMassSpec, ...]:
+    """Return the Masses assigned to one calendar slice (1 to 4), in book order.
+
+    `months` optionally restricts the slice to feast dates in the given two-digit months
+    (for example `("01",)` for the January half of slice 2).
+    """
+    return tuple(
+        s for s in SANCTI_WINTER_SPRING_SPECS
+        if s.slice == slice_no and (months is None or s.feast_date[:2] in months)
+    )

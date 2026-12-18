@@ -39,7 +39,9 @@ from versification import VersificationCatalog  # noqa: E402
 
 WORK_SLUG = "roman-missal"
 REPO_ROOT = Path(__file__).resolve().parent.parent  # overridden by --repo-root in main()
-SANCTI_EMITTED_SLICE = 1  # slices 2 to 4 are ingested by follow-up issues
+# (slice, months) pairs emitted so far; None means the whole slice. February (slice 2b),
+# slices 3 and 4 are ingested by follow-up issues.
+SANCTI_EMITTED_SLICES: Tuple[Tuple[int, Optional[Tuple[str, ...]]], ...] = ((1, None), (2, ("01",)))
 WORK_TITLE = "The Roman Missal (1913/1920 Westminster Edition)"
 EDITION_DESC = (
     "The Roman Missal Adapted to the Use of the Laity from the Missale Romanum, "
@@ -1138,7 +1140,9 @@ def ingest_sancti_winter_spring(
 ) -> Dict[str, Any]:
     """Ingest `04_Proper-of-the-Saints-Winter-Spring.json` (`division="sancti"`)."""
     return missal_sancti_parser.build_sancti_division(
-        specs=missal_sancti_spec.specs_for_slice(SANCTI_EMITTED_SLICE),
+        specs=tuple(
+            spec for n, months in SANCTI_EMITTED_SLICES for spec in missal_sancti_spec.specs_for_slice(n, months)
+        ),
         raw_pages=raw_pages,
         citation_parser=citation_parser,
         valid_dr_nodes=valid_dr_nodes,
@@ -1433,6 +1437,8 @@ def run_ocr_audit(repo_root: Path, division_payloads: Sequence[Dict[str, Any]]) 
                 strs = val if isinstance(val, list) else ([val] if isinstance(val, str) else [])
                 is_latin_field = fld in ("latin_text", "latin_incipit")
                 for s in strs:
+                    if fld == "notes" and s.startswith("Transcription status:"):
+                        continue
                     contracted_spans = [cm.span() for cm in contracted_english_re.finditer(s)] if not is_latin_field else []
                     for m in suspicious_chars.finditer(s):
                         issues.append(f"{nid} [{fld}] char-noise: {s[max(0, m.start() - 12):m.end() + 12]!r}")
