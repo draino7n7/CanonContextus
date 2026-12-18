@@ -1,0 +1,1565 @@
+{
+  "schema_version": "1.0.0",
+  "work": "roman-missal",
+  "work_title": "The Roman Missal (1913/1920 Westminster Edition)",
+  "division": "sancti",
+  "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+  "section_id": "sancti_winter_spring",
+  "source_edition": "The Roman Missal Adapted to the Use of the Laity (Westminster 1913/1920 Edition)",
+  "mass_index": [
+    {
+      "mass_id": "sancti.11_29_vigil_of_st_andrew",
+      "mass_title": "Vigil of St. Andrew, Apostle",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "11-29",
+      "liturgical_color": "Violet",
+      "liturgical_rank": "Vigil",
+      "start_node": "roman-missal:sancti.11_29_vigil_of_st_andrew.mass_reference",
+      "node_count": 13
+    },
+    {
+      "mass_id": "sancti.11_30_st_andrew",
+      "mass_title": "St. Andrew the Apostle",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "11-30",
+      "liturgical_color": "Red",
+      "latin_incipit": "Venite post me faciam",
+      "liturgical_rank": "Double of the 2nd Class",
+      "start_node": "roman-missal:sancti.11_30_st_andrew.mass_reference",
+      "node_count": 12
+    },
+    {
+      "mass_id": "sancti.12_02_st_bibiana",
+      "mass_title": "St. Bibiana, Virgin and Martyr",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-02",
+      "liturgical_color": "Red",
+      "liturgical_rank": "Semidouble",
+      "start_node": "roman-missal:sancti.12_02_st_bibiana.mass_reference",
+      "node_count": 2
+    },
+    {
+      "mass_id": "sancti.12_03_st_francis_xavier",
+      "mass_title": "St. Francis Xavier, Priest and Confessor",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-03",
+      "liturgical_color": "White",
+      "latin_incipit": "Loquebar de testimoniis tuis",
+      "liturgical_rank": "Greater Double",
+      "start_node": "roman-missal:sancti.12_03_st_francis_xavier.introit",
+      "node_count": 8
+    },
+    {
+      "mass_id": "sancti.12_04_st_peter_chrysologus",
+      "mass_title": "St. Peter Chrysologus, Bishop of Ravenna and Doctor of the Church",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-04",
+      "liturgical_color": "White",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.12_04_st_peter_chrysologus.mass_reference",
+      "node_count": 5
+    },
+    {
+      "mass_id": "sancti.12_05_commem_st_sabbas",
+      "mass_title": "Feria of Advent with Commemoration of St. Sabbas, Abbot",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-05",
+      "liturgical_color": "Violet",
+      "liturgical_rank": "Feria",
+      "start_node": "roman-missal:sancti.12_05_commem_st_sabbas.mass_reference",
+      "node_count": 1
+    },
+    {
+      "mass_id": "sancti.12_06_st_nicholas",
+      "mass_title": "St. Nicholas, Bishop of Myra and Confessor",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-06",
+      "liturgical_color": "White",
+      "latin_incipit": "Inveni David servum meum",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.12_06_st_nicholas.introit",
+      "node_count": 9
+    },
+    {
+      "mass_id": "sancti.12_07_st_ambrose",
+      "mass_title": "St. Ambrose, Bishop of Milan and Doctor of the Church",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-07",
+      "liturgical_color": "White",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.12_07_st_ambrose.mass_reference",
+      "node_count": 4
+    },
+    {
+      "mass_id": "sancti.12_07_vigil_of_immaculate_conception",
+      "mass_title": "Vigil of the Immaculate Conception of the Blessed Virgin Mary",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-07",
+      "liturgical_color": "Violet",
+      "liturgical_rank": "Vigil",
+      "start_node": "roman-missal:sancti.12_07_vigil_of_immaculate_conception.collect",
+      "node_count": 3
+    },
+    {
+      "mass_id": "sancti.12_08_immaculate_conception",
+      "mass_title": "The Immaculate Conception of the Blessed Virgin Mary",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-08",
+      "liturgical_color": "White",
+      "latin_incipit": "GAUDENS gaudebo in Domino",
+      "liturgical_rank": "Double of the 1st Class",
+      "start_node": "roman-missal:sancti.12_08_immaculate_conception.introit",
+      "node_count": 11
+    },
+    {
+      "mass_id": "sancti.12_09_octave_immaculate_conception_day2",
+      "mass_title": "Second Day within the Octave of the Immaculate Conception",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-09",
+      "liturgical_color": "White",
+      "liturgical_rank": "Semidouble within the Octave",
+      "start_node": "roman-missal:sancti.12_09_octave_immaculate_conception_day2.mass_reference",
+      "node_count": 1
+    },
+    {
+      "mass_id": "sancti.12_10_octave_immaculate_conception_day3",
+      "mass_title": "Third Day within the Octave of the Immaculate Conception",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-10",
+      "liturgical_color": "White",
+      "liturgical_rank": "Semidouble within the Octave",
+      "start_node": "roman-missal:sancti.12_10_octave_immaculate_conception_day3.mass_reference",
+      "node_count": 1
+    },
+    {
+      "mass_id": "sancti.12_11_st_damasus",
+      "mass_title": "St. Damasus I, Pope and Confessor",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-11",
+      "liturgical_color": "White",
+      "liturgical_rank": "Semidouble",
+      "start_node": "roman-missal:sancti.12_11_st_damasus.mass_reference",
+      "node_count": 9
+    },
+    {
+      "mass_id": "sancti.12_12_octave_immaculate_conception_day5",
+      "mass_title": "Fifth Day within the Octave of the Immaculate Conception",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-12",
+      "liturgical_color": "White",
+      "liturgical_rank": "Semidouble within the Octave",
+      "start_node": "roman-missal:sancti.12_12_octave_immaculate_conception_day5.mass_reference",
+      "node_count": 1
+    },
+    {
+      "mass_id": "sancti.12_13_st_lucy",
+      "mass_title": "St. Lucy, Virgin and Martyr",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-13",
+      "liturgical_color": "Red",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.12_13_st_lucy.mass_reference",
+      "node_count": 4
+    },
+    {
+      "mass_id": "sancti.12_14_octave_immaculate_conception_day7",
+      "mass_title": "Seventh Day within the Octave of the Immaculate Conception",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-14",
+      "liturgical_color": "White",
+      "liturgical_rank": "Semidouble within the Octave",
+      "start_node": "roman-missal:sancti.12_14_octave_immaculate_conception_day7.mass_reference",
+      "node_count": 1
+    },
+    {
+      "mass_id": "sancti.12_15_octave_day_immaculate_conception",
+      "mass_title": "Octave-Day of the Immaculate Conception of the B.V. Mary",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-15",
+      "liturgical_color": "White",
+      "liturgical_rank": "Greater Double",
+      "start_node": "roman-missal:sancti.12_15_octave_day_immaculate_conception.mass_reference",
+      "node_count": 1
+    },
+    {
+      "mass_id": "sancti.12_16_st_eusebius",
+      "mass_title": "St. Eusebius, Bishop of Vercelli and Martyr",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-16",
+      "liturgical_color": "Red",
+      "liturgical_rank": "Semidouble",
+      "start_node": "roman-missal:sancti.12_16_st_eusebius.mass_reference",
+      "node_count": 1
+    },
+    {
+      "mass_id": "sancti.12_18_expectation_bvm",
+      "mass_title": "The Expectation of the Blessed Virgin Mary",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-18",
+      "liturgical_color": "White",
+      "liturgical_rank": "Greater Double",
+      "start_node": "roman-missal:sancti.12_18_expectation_bvm.mass_reference",
+      "node_count": 1
+    },
+    {
+      "mass_id": "sancti.12_20_vigil_of_st_thomas",
+      "mass_title": "Vigil of St. Thomas the Apostle",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-20",
+      "liturgical_color": "Violet",
+      "liturgical_rank": "Vigil",
+      "start_node": "roman-missal:sancti.12_20_vigil_of_st_thomas.mass_reference",
+      "node_count": 1
+    },
+    {
+      "mass_id": "sancti.12_21_st_thomas",
+      "mass_title": "St. Thomas the Apostle",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "12-21",
+      "liturgical_color": "Red",
+      "latin_incipit": "Mitte manum tuam et",
+      "liturgical_rank": "Double of the 2nd Class",
+      "start_node": "roman-missal:sancti.12_21_st_thomas.mass_reference",
+      "node_count": 11
+    }
+  ],
+  "nodes": [
+    {
+      "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.mass_reference",
+      "mass_id": "sancti.11_29_vigil_of_st_andrew",
+      "title": "Mass Reference",
+      "text": "See Note V., Cl. 4, p. xiii; IV., 2, p. xv; VIII., p. xvii."
+    },
+    {
+      "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.introit",
+      "mass_id": "sancti.11_29_vigil_of_st_andrew",
+      "title": "Introit",
+      "text": "THE Lord, walking by the seaside of Galilee, saw two brethren, Peter and Andrew: and He called them, Come ye after me, and I will make you fishers of men. Ps. The heavens tell forth the glory of God: and the firmament announceth the work of His hands."
+    },
+    {
+      "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.collect",
+      "mass_id": "sancti.11_29_vigil_of_st_andrew",
+      "title": "Collect",
+      "rubrics": [
+        "In Advent, Commemoration thereof."
+      ],
+      "text": "WE beseech Thee, Almighty God, that the blessed Apostle Andrew, whose festival we forestall, may implore Thy help for us: that we, absolved from our offences, may likewise be delivered from all dangers. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.commemoration_collect",
+      "mass_id": "sancti.11_29_vigil_of_st_andrew",
+      "title": "Commemoration Collect",
+      "rubrics": [
+        "See page 5, as to additional Prayers on Vigils."
+      ],
+      "text": "Commemoration of St. Saturninus. O GOD, Who grantest us to be gladdened by the heavenly birthday of blessed Saturninus Thy Martyr, vouchsafe that we may be helped by his merits.",
+      "citations": [
+        {
+          "target": "roman-missal:ordo.preparatory.05_additional_collects",
+          "label": "Ordinary of the Mass p. 5"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.lesson",
+      "mass_id": "sancti.11_29_vigil_of_st_andrew",
+      "title": "Lesson (Reference)",
+      "text": "The blessing of the Lord &c., page 295.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.apostles.introit",
+          "label": "Roman Missal p. 295"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.gradual",
+      "mass_id": "sancti.11_29_vigil_of_st_andrew",
+      "title": "Gradual (Reference)",
+      "text": "No. 2, page 296, Nimis honorati &c., without a special verse.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.apostles.introit",
+          "label": "Roman Missal p. 296"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.gospel",
+      "mass_id": "sancti.11_29_vigil_of_st_andrew",
+      "title": "Gospel",
+      "text": "AT that time: John stood, and two of his disciples. And beholding Jesus walking, he saith, Behold the Lamb of God. And the two disciples heard him speak, and they followed Jesus. And Jesus turning, and seeing them following Him, saith to them, What seek ye? Who said to Him, Rabbi (which is to say, being interpreted, Master), where dwellest Thou? He saith to them, Come and see. They came, and saw where He abode, and they abode with Him that day: now it was about the tenth hour. And Andrew, the brother of Simon Peter, was one of the two who had heard from John, and followed Him. He findeth first his brother Simon, and saith to him, We have found the Messias, which is, being interpreted, the Christ. And he brought him to Jesus. And Jesus looking upon him, said, Thou art Simon, the son of Jona: thou shalt be called Cephas: which is interpreted, Peter. On the following day He would go forth into Galilee, and He findeth Philip. And Jesus saith to him, Follow me. Now Philip was of Bethsaida, the city of Andrew and Peter. Philip findeth Nathanael, and saith to him, We have found him of whom Moses in the Law, and the Prophets did write, Jesus the son of Joseph of Nazareth. And Nathanael said to him, Can any thing good come from Nazareth? Philip saith to him, Come and see. Jesus saw Nathanael coming to Him, and He saith to him, Behold an Israelite indeed, in whom there is no guile. Nathanael saith to Him, Whence knowest Thou me? Jesus answered and said to him, Before that Philip called thee, when thou wast under the fig tree, I saw thee. Nathanael answered Him, and said, Rabbi, Thou art the Son of God, Thou art the King of Israel. Jesus answered, and said to him, Because I said unto thee, I saw thee under the fig-tree, thou believest: greater things than these shalt thou see. And He saith to him. Amen, amen I say to you, ye shall see the heaven opened, and the Angels of God ascending and descending upon the Son of Man.",
+      "notes": [
+        "Gospel: John 1:35-51"
+      ],
+      "citations": [
+        {
+          "raw": "John 1:35-51",
+          "label": "John 1:35-51",
+          "scheme": "vulgate",
+          "osis": "John",
+          "chapter": 1,
+          "verse": 35,
+          "target": "douay-rheims:John.1.35",
+          "targets": [
+            "douay-rheims:John.1.35",
+            "douay-rheims:John.1.36",
+            "douay-rheims:John.1.37",
+            "douay-rheims:John.1.38",
+            "douay-rheims:John.1.39",
+            "douay-rheims:John.1.40",
+            "douay-rheims:John.1.41",
+            "douay-rheims:John.1.42",
+            "douay-rheims:John.1.43",
+            "douay-rheims:John.1.44",
+            "douay-rheims:John.1.45",
+            "douay-rheims:John.1.46",
+            "douay-rheims:John.1.47",
+            "douay-rheims:John.1.48",
+            "douay-rheims:John.1.49",
+            "douay-rheims:John.1.50",
+            "douay-rheims:John.1.51"
+          ],
+          "verse_end": 51
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.offertory",
+      "mass_id": "sancti.11_29_vigil_of_st_andrew",
+      "title": "Offertory (Reference)",
+      "text": "Gloria et honore &c., page 294.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.vigil_of_apostle.offertory",
+          "label": "Roman Missal p. 294"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.secret",
+      "mass_id": "sancti.11_29_vigil_of_st_andrew",
+      "title": "Secret",
+      "rubrics": [
+        "For Commemoration of St. Saturninus, &c."
+      ],
+      "text": "WE offer, O Lord, a Gift to be made holy unto Thee: and thereby keeping the festival of the blessed Apostle Andrew, we likewise implore that our minds may be purified. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.commemoration_secret",
+      "mass_id": "sancti.11_29_vigil_of_st_andrew",
+      "title": "Commemoration Secret (Reference)",
+      "text": "Sanctify, page 303, omitting the words and Pontiff.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_not_bishop_1.secret",
+          "label": "Roman Missal p. 303"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.communion",
+      "mass_id": "sancti.11_29_vigil_of_st_andrew",
+      "title": "Communion",
+      "text": "Saith Andrew to Simon his brother, We have found the Messias, who is called Christ: and he brought him to Jesus."
+    },
+    {
+      "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.postcommunion",
+      "mass_id": "sancti.11_29_vigil_of_st_andrew",
+      "title": "Post-Communion",
+      "text": "HAVING received Thy Sacrament, we suppliantly beseech Thee, O Lord, that, by the intercession of Andrew Thine Apostle, what we do in remembrance of his revered martyrdom, may profit us as a remedy. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.commemoration_postcommunion",
+      "mass_id": "sancti.11_29_vigil_of_st_andrew",
+      "title": "Commemoration Post-Communion",
+      "rubrics": [
+        "Where Mass is of St. Saturninus, as Laetabitur, page 301."
+      ],
+      "text": "Commemoration of St. Saturninus. MAY the reception of Thy Sacrament sanctify us, we beseech Thee, O Lord: and by the intercession of Thy Saints, render us acceptable unto Thee.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_2.introit",
+          "label": "Roman Missal p. 301"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.11_30_st_andrew.mass_reference",
+      "mass_id": "sancti.11_30_st_andrew",
+      "title": "Mass Reference",
+      "text": "See Note VII., Cl. 4, p. xvi.",
+      "notes": [
+        "Regional Calendar Note (Dec. 1): In England, B. Edmund Campion, Martyr (Appendix, p. 606)."
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.11_30_st_andrew.introit",
+      "mass_id": "sancti.11_30_st_andrew",
+      "title": "Introit (Reference)",
+      "text": "Mihi autem, page 295.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.apostles.introit",
+          "label": "Roman Missal p. 295"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.11_30_st_andrew.collect",
+      "mass_id": "sancti.11_30_st_andrew",
+      "title": "Collect",
+      "rubrics": [
+        "(In Advent, Commemoration thereof.)"
+      ],
+      "text": "WE suppliantly entreat Thy Majesty, O Lord, that, even as the blessed Apostle Andrew was unto Thy Church a Preacher and Ruler, so now with Thee he may be a perpetual intercessor for us. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.11_30_st_andrew.epistle",
+      "mass_id": "sancti.11_30_st_andrew",
+      "title": "Epistle",
+      "text": "Rom. 10. BRETHREN, With the heart we believe unto justice, but with the mouth confession is made unto salvation. For the Scripture saith. Whosoever believeth in Him shall not be confounded. For there is no distinction of Jew and Greek; for the same is Lord over all, rich unto all that call upon Him. For, Whosoever shall call upon the Name of the Lord shall be saved. How then shall they call on Him, in Whom they have not believed? Or how shall they believe Him, of Whom they have not heard? And how shall they hear without a preacher? And, how shall they preach, unless they be sent? as it is written, How beautiful are the feet of them that preach the gospel of peace, of them that bring glad tidings of good things! But all do not obey the Gospel. For Isaias saith, Lord, who hath believed our report? Faith then cometh by hearing; and hearing by the word of Christ. But I say, Have they not heard? Yes, verily, their sound hath gone forth into all the earth, and their words unto the ends of the world.",
+      "notes": [
+        "Epistle: Romans 10:10-18"
+      ],
+      "citations": [
+        {
+          "raw": "Rom 10:10-18",
+          "label": "Romans 10:10-18",
+          "scheme": "vulgate",
+          "osis": "Rom",
+          "chapter": 10,
+          "verse": 10,
+          "target": "douay-rheims:Rom.10.10",
+          "targets": [
+            "douay-rheims:Rom.10.10",
+            "douay-rheims:Rom.10.11",
+            "douay-rheims:Rom.10.12",
+            "douay-rheims:Rom.10.13",
+            "douay-rheims:Rom.10.14",
+            "douay-rheims:Rom.10.15",
+            "douay-rheims:Rom.10.16",
+            "douay-rheims:Rom.10.17",
+            "douay-rheims:Rom.10.18"
+          ],
+          "verse_end": 18
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.11_30_st_andrew.gradual",
+      "mass_id": "sancti.11_30_st_andrew",
+      "title": "Gradual (Reference)",
+      "text": "Constitues &c., page 295, with special 3rd verse.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.apostles.introit",
+          "label": "Roman Missal p. 295"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.11_30_st_andrew.gospel",
+      "mass_id": "sancti.11_30_st_andrew",
+      "title": "Gospel",
+      "text": "AT that time: Jesus, walking by the sea of Galilee, saw two brethren, Simon, who is called Peter and Andrew his brother, casting a net into the sea (for they were fishers). And He saith to them, Come ye after me, and I will make you to be fishers of men. And they straight way leaving their nets, followed Him. And going on from thence, He saw other two brethren, James the son of Zebedee and John his brother, in a ship with Zebedee their father, mending their nets; and He called them. And they forthwith left their nets and their father, and followed Him.",
+      "notes": [
+        "Gospel: Matthew 4:18-22"
+      ],
+      "citations": [
+        {
+          "raw": "Matt 4:18-22",
+          "label": "Matthew 4:18-22",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 4,
+          "verse": 18,
+          "target": "douay-rheims:Matt.4.18",
+          "targets": [
+            "douay-rheims:Matt.4.18",
+            "douay-rheims:Matt.4.19",
+            "douay-rheims:Matt.4.20",
+            "douay-rheims:Matt.4.21",
+            "douay-rheims:Matt.4.22"
+          ],
+          "verse_end": 22
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.11_30_st_andrew.offertory",
+      "mass_id": "sancti.11_30_st_andrew",
+      "title": "Offertory (Reference)",
+      "text": "No. 1, page 297, Mihi autem &c.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.apostles.introit",
+          "label": "Roman Missal p. 297"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.11_30_st_andrew.secret",
+      "mass_id": "sancti.11_30_st_andrew",
+      "title": "Secret",
+      "rubrics": [
+        "Commemoration of Advent."
+      ],
+      "text": "MAY the holy prayer of the blessed Apostle Andrew, we beseech Thee, O Lord, render our Sacrifice pleasing unto Thee: that as it is solemnly offered in honour of him, it may be made acceptable by his merits. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.11_30_st_andrew.preface",
+      "mass_id": "sancti.11_30_st_andrew",
+      "title": "Preface (Reference)",
+      "text": "No. 11, page 18.",
+      "citations": [
+        {
+          "target": "roman-missal:ordo.prefaces.11_apostles",
+          "label": "Ordinary of the Mass p. 18"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.11_30_st_andrew.communion",
+      "mass_id": "sancti.11_30_st_andrew",
+      "title": "Communion",
+      "latin_incipit": "Venite post me faciam",
+      "latin_text": "Venite post me, faciam vos fieri piscatores hominum; et illi continuo, relictis retibus, secuti sunt Dominum.",
+      "text": "Come ye after me, I will make you fishers of men: and they straightway leaving their nets, followed the Lord."
+    },
+    {
+      "id": "roman-missal:sancti.11_30_st_andrew.postcommunion",
+      "mass_id": "sancti.11_30_st_andrew",
+      "title": "Post-Communion",
+      "text": "WE have received the Divine Mysteries, O Lord, rejoicing in the festival of blessed Andrew:"
+    },
+    {
+      "id": "roman-missal:sancti.11_30_st_andrew.commemoration_postcommunion",
+      "mass_id": "sancti.11_30_st_andrew",
+      "title": "Commemoration Post-Communion",
+      "rubrics": [
+        "Commemoration of Advent."
+      ],
+      "text": "we beseech Thee, that as unto Thy Saints Thou makest them a source of glory, so unto us Thou wouldest make them a source of pardon. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_02_st_bibiana.mass_reference",
+      "mass_id": "sancti.12_02_st_bibiana",
+      "title": "Mass Reference",
+      "text": "Mass, Me exspectaverunt, page 341, all but the Collect.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.virgin_martyr_1.introit",
+          "label": "Roman Missal p. 341"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_02_st_bibiana.collect",
+      "mass_id": "sancti.12_02_st_bibiana",
+      "title": "Collect",
+      "text": "O GOD, lover of good things, Who in Thy servant Bibiana didst, to the flower of virginity, join the palm of martyrdom: do Thou by her intercession join our minds unto Thee by charity, that through the removal of dangers we may obtain the everlasting rewards. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_03_st_francis_xavier.introit",
+      "mass_id": "sancti.12_03_st_francis_xavier",
+      "title": "Introit",
+      "latin_incipit": "Loquebar de testimoniis tuis",
+      "latin_text": "Loquebar de testimoniis tuis in conspectu regum, et non confundebar: et meditabar in mandatis tuis, quae dilexi nimis. Ps. Laudate Dominum, omnes gentes: laudate eum omnes populi: quoniam confirmata est super nos misericordia ejus, et veritas Domini manet in aeternum.",
+      "text": "I spoke of Thy testimonies in the sight of kings, and was not put to shame: and I meditated on Thy commandments, which I loved exceedingly. Ps. Praise the Lord, all ye nations: praise Him, all ye people: because His mercy is confirmed upon us, and the truth of the Lord endureth for ever."
+    },
+    {
+      "id": "roman-missal:sancti.12_03_st_francis_xavier.collect",
+      "mass_id": "sancti.12_03_st_francis_xavier",
+      "title": "Collect",
+      "rubrics": [
+        "Commemoration of Advent."
+      ],
+      "text": "O GOD, Who by the preaching and miracles of blessed Francis wert pleased to add unto Thy Church the nations of the Indies: mercifully grant, that we who venerate his glorious merits, may also follow the example of his virtues. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_03_st_francis_xavier.epistle",
+      "mass_id": "sancti.12_03_st_francis_xavier",
+      "title": "Epistle (Reference)",
+      "text": "Brethren, with the heart &c., page 379.",
+      "citations": [
+        {
+          "target": "roman-missal:sancti.11_30_st_andrew.epistle",
+          "label": "Proper of the Saints p. 379"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_03_st_francis_xavier.gradual",
+      "mass_id": "sancti.12_03_st_francis_xavier",
+      "title": "Gradual (Reference)",
+      "text": "Justus ut palma &c., page 331.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.doctors.introit",
+          "label": "Roman Missal p. 331"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_03_st_francis_xavier.gospel",
+      "mass_id": "sancti.12_03_st_francis_xavier",
+      "title": "Gospel",
+      "text": "AT that time, Jesus said to His disciples: Go ye into the whole world, and preach the gospel to every creature. He that believeth, and is baptized, shall be saved; but he that believeth not, shall be condemned. And these signs shall follow them that believe. In my Name they shall cast out devils; they shall speak with new tongues; they shall take up serpents; and if they drink any thing deadly, it shall not hurt them; they shall lay their hands upon the sick, and they shall recover.",
+      "notes": [
+        "Gospel: Mark 16:15-18"
+      ],
+      "citations": [
+        {
+          "raw": "Mark 16:15-18",
+          "label": "Mark 16:15-18",
+          "scheme": "vulgate",
+          "osis": "Mark",
+          "chapter": 16,
+          "verse": 15,
+          "target": "douay-rheims:Mark.16.15",
+          "targets": [
+            "douay-rheims:Mark.16.15",
+            "douay-rheims:Mark.16.16",
+            "douay-rheims:Mark.16.17",
+            "douay-rheims:Mark.16.18"
+          ],
+          "verse_end": 18
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_03_st_francis_xavier.offertory",
+      "mass_id": "sancti.12_03_st_francis_xavier",
+      "title": "Offertory (Reference)",
+      "text": "Veritas mea &c., page 333.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_not_bishop_1.offertory",
+          "label": "Roman Missal p. 333"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_03_st_francis_xavier.secret",
+      "mass_id": "sancti.12_03_st_francis_xavier",
+      "title": "Secret",
+      "text": "GRANT us, we beseech Thee, Almighty God, that the Offering of our humility may both be pleasing unto Thee in honour of Thy Saints, and also purify us both in body and in mind. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_03_st_francis_xavier.postcommunion",
+      "mass_id": "sancti.12_03_st_francis_xavier",
+      "title": "Post-Communion",
+      "text": "WE beseech Thee, Almighty God, that we, who have received a heavenly food, may, blessed Francis Thy Confessor interceding, thereby be protected from all adversity. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_04_st_peter_chrysologus.mass_reference",
+      "mass_id": "sancti.12_04_st_peter_chrysologus",
+      "title": "Mass Reference",
+      "text": "Mass, In medio &c., page 327, modified as follows:",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_bishop_2.introit",
+          "label": "Roman Missal p. 327"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_04_st_peter_chrysologus.collect",
+      "mass_id": "sancti.12_04_st_peter_chrysologus",
+      "title": "Collect",
+      "rubrics": [
+        "Commemoration of Advent. Also of St. Barbara, Virgin and Martyr, from the Mass, Loquebar, page 339."
+      ],
+      "text": "O GOD, Who wert pleased that blessed Peter Chrysologus, that distinguished Teacher, should, by divine shewing, be chosen as a ruler and instructor of Thy Church: grant, we beseech Thee, that whom we have had as a teacher on earth, we may be worthy to have as an intercessor in heaven. Through &c.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.virgin_martyr_1.introit",
+          "label": "Roman Missal p. 339"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_04_st_peter_chrysologus.epistle",
+      "mass_id": "sancti.12_04_st_peter_chrysologus",
+      "title": "Epistle (Reference)",
+      "text": "No. 3, page 328.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.doctors.introit",
+          "label": "Roman Missal p. 328"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_04_st_peter_chrysologus.gradual",
+      "mass_id": "sancti.12_04_st_peter_chrysologus",
+      "title": "Gradual (Reference)",
+      "text": "Ecce sacerdos &c., page 329, No. 1, with special verse.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.doctors.introit",
+          "label": "Roman Missal p. 329"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_04_st_peter_chrysologus.offertory",
+      "mass_id": "sancti.12_04_st_peter_chrysologus",
+      "title": "Offertory (Reference)",
+      "rubrics": [
+        "In churches where the Mass is of St. Barbara, it is Loquebar, p. 339."
+      ],
+      "text": "Justus, and Comm., Domine quinque, page 331.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.doctors.offertory",
+          "label": "Roman Missal p. 331"
+        },
+        {
+          "target": "roman-missal:commune.virgin_martyr_1.introit",
+          "label": "Roman Missal p. 339"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_05_commem_st_sabbas.mass_reference",
+      "mass_id": "sancti.12_05_commem_st_sabbas",
+      "title": "Mass Reference",
+      "text": "Of the week-day, with Commemoration of St. Sabbas, Abbot, from the Mass, Os justi, p. 337; 3rd Prayer, No. 1, p. 5. In England, St. Eirinus, Bp. of Dorchester, Oxfordshire. Mass, Statuit, p. 323, with Commemoration of Advent, and of St. Sabbas, as above.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.abbots.collect",
+          "label": "Roman Missal p. 337"
+        },
+        {
+          "target": "roman-missal:ordo.preparatory.05_additional_collects",
+          "label": "Ordinary of the Mass p. 5"
+        },
+        {
+          "target": "roman-missal:commune.many_martyrs_supplements.introit_1",
+          "label": "Roman Missal p. 323"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_06_st_nicholas.introit",
+      "mass_id": "sancti.12_06_st_nicholas",
+      "title": "Introit (Reference)",
+      "text": "Statuit, page 323.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.many_martyrs_supplements.introit_1",
+          "label": "Roman Missal p. 323"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_06_st_nicholas.collect",
+      "mass_id": "sancti.12_06_st_nicholas",
+      "title": "Collect",
+      "rubrics": [
+        "Commemoration of Advent."
+      ],
+      "text": "O GOD, Who didst adorn the blessed Pontiff Nicholas with innumerable miracles: grant, we beseech Thee, that by his merits and prayers, we may be delivered from the flames of hell. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_06_st_nicholas.epistle",
+      "mass_id": "sancti.12_06_st_nicholas",
+      "title": "Epistle",
+      "text": "Heb. 13. BRETHREN: Remember your prelates, who have spoken the word of God to you: whose faith follow, considering the end of their conversation. Jesus Christ yesterday, and to-day, and the same for ever. Be not led away by various and strange doctrines. For it is best that the heart be established with grace; not with meats, which have not profited those that walk in them. We have an Altar whereof they have no power to eat, that serve the tabernacle. For the bodies of those beasts, whose blood is brought into the Holies by the High-Priest for sin, are burned without the camp. Wherefore Jesus also, that He might sanctify the people by His own blood, suffered without the gate. Let us go forth therefore to Him without the camp, bearing His reproach. For we have not here a lasting city, but we seek one that is to come. By Him therefore let us offer the Sacrifice of praise always to God, that is the fruit of lips confessing to His Name. And forget not to do good and to impart; for by such sacrifices is God's favour obtained. Obey your prelates, and be subject to them. For they watch as having to render an account of your souls.",
+      "notes": [
+        "Epistle: Hebrews 13:7-17"
+      ],
+      "citations": [
+        {
+          "raw": "Heb 13:7-17",
+          "label": "Hebrews 13:7-17",
+          "scheme": "vulgate",
+          "osis": "Heb",
+          "chapter": 13,
+          "verse": 7,
+          "target": "douay-rheims:Heb.13.7",
+          "targets": [
+            "douay-rheims:Heb.13.7",
+            "douay-rheims:Heb.13.8",
+            "douay-rheims:Heb.13.9",
+            "douay-rheims:Heb.13.10",
+            "douay-rheims:Heb.13.11",
+            "douay-rheims:Heb.13.12",
+            "douay-rheims:Heb.13.13",
+            "douay-rheims:Heb.13.14",
+            "douay-rheims:Heb.13.15",
+            "douay-rheims:Heb.13.16",
+            "douay-rheims:Heb.13.17"
+          ],
+          "verse_end": 17
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_06_st_nicholas.gradual",
+      "mass_id": "sancti.12_06_st_nicholas",
+      "title": "Gradual",
+      "latin_incipit": "Inveni David servum meum",
+      "latin_text": "Inveni David servum meum, oleo sancto unxi eum: manus enim mea auxiliabitur ei, et brachium meum confortabit eum. Nihil proficiet inimicus in eo, et filius iniquitatis non nocebit ei. Alleluia, alleluia. Justus ut palma florebit: sicut cedrus Libani multiplicabitur. Alleluia.",
+      "text": "I have found David my servant, with my holy oil have I anointed him: for my hand shall help him, and mine arm shall strengthen him. The enemy shall not prevail against him, nor the son of iniquity hurt him. Alleluia, alleluia. The Just man shall flourish like a palm-tree: as a cedar of Libanus shall he be multiplied. Alleluia."
+    },
+    {
+      "id": "roman-missal:sancti.12_06_st_nicholas.gospel",
+      "mass_id": "sancti.12_06_st_nicholas",
+      "title": "Gospel (Reference)",
+      "text": "Matt. 25, page 324.",
+      "citations": [
+        {
+          "raw": "Matt. 25",
+          "label": "Matthew 25",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 25,
+          "granularity": "chapter",
+          "target": "douay-rheims:Matt.25",
+          "targets": [
+            "douay-rheims:Matt.25"
+          ]
+        },
+        {
+          "target": "roman-missal:commune.confessor_bishop_1.gospel",
+          "label": "Roman Missal p. 324"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_06_st_nicholas.offertory",
+      "mass_id": "sancti.12_06_st_nicholas",
+      "title": "Offertory (Reference)",
+      "text": "Veritas mea, page 300.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_1.offertory",
+          "label": "Roman Missal p. 300"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_06_st_nicholas.secret",
+      "mass_id": "sancti.12_06_st_nicholas",
+      "title": "Secret",
+      "rubrics": [
+        "Commemoration of Advent."
+      ],
+      "text": "SANCTIFY, we beseech Thee, O Lord God, these Gifts which we offer on the festival of Thy blessed Pontiff Nicholas: that by means of them our life, whether in prosperity or adversity, may always be directed. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_06_st_nicholas.communion",
+      "mass_id": "sancti.12_06_st_nicholas",
+      "title": "Communion (Reference)",
+      "text": "Semel juravi, page 300.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_1.communion",
+          "label": "Roman Missal p. 300"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_06_st_nicholas.postcommunion",
+      "mass_id": "sancti.12_06_st_nicholas",
+      "title": "Post-Communion",
+      "text": "MAY the Sacrifice which we have received on the festival of Thy holy Pontiff Nicholas, preserve us with an everlasting protection. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_07_st_ambrose.mass_reference",
+      "mass_id": "sancti.12_07_st_ambrose",
+      "title": "Mass Reference",
+      "text": "Mass, except Secret and P. Com., In medio, page 327, No. 2; Gradual, No. 1; and Offertory, Veritas mea. Commemoration of Advent, also of the Vigil of the Immaculate Conception of B. V. Mary, as on the next page.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_bishop_2.gradual",
+          "label": "Roman Missal p. 327"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_07_st_ambrose.secret",
+      "mass_id": "sancti.12_07_st_ambrose",
+      "title": "Secret",
+      "text": "ALMIGHTY and everlasting God, do Thou, through the intercession of blessed Ambrose Thy Confessor and Pontiff, render the Gifts offered unto Thy Majesty profitable unto our eternal salvation. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_07_st_ambrose.communion",
+      "mass_id": "sancti.12_07_st_ambrose",
+      "title": "Communion (Reference)",
+      "text": "Semel juravi, page 300.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_1.communion",
+          "label": "Roman Missal p. 300"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_07_st_ambrose.postcommunion",
+      "mass_id": "sancti.12_07_st_ambrose",
+      "title": "Post-Communion",
+      "rubrics": [
+        "For the Vigil, Gospel, Matt. 1, The Book &c."
+      ],
+      "text": "GRANT, we beseech Thee, Almighty God, that we, who have received the Sacrament of our salvation, may everywhere be helped by the prayers of blessed Ambrose Thy Confessor and Pontiff, in honour of whom we have made these Offerings unto Thy Majesty. Through &c.",
+      "citations": [
+        {
+          "raw": "Matt. 1",
+          "label": "Matthew 1",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 1,
+          "granularity": "chapter",
+          "target": "douay-rheims:Matt.1",
+          "targets": [
+            "douay-rheims:Matt.1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_07_vigil_of_immaculate_conception.collect",
+      "mass_id": "sancti.12_07_vigil_of_immaculate_conception",
+      "title": "Collect",
+      "text": "O GOD, Who didst marvellously, in her conception preserve from original sin the Mother of Thine only-begotten Son: grant, we beseech Thee, that strengthened by her intercession, we may with clean hearts take part in her festival. Through the same &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_07_vigil_of_immaculate_conception.secret",
+      "mass_id": "sancti.12_07_vigil_of_immaculate_conception",
+      "title": "Secret",
+      "text": "MAY the prayer of the Immaculate Mother of God commend our Gifts unto Thy clemency: she whom Thou didst preserve from all stain of original sin, that she might become a worthy dwelling-place for Thy Son: Who with Thee liveth &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_07_vigil_of_immaculate_conception.postcommunion",
+      "mass_id": "sancti.12_07_vigil_of_immaculate_conception",
+      "title": "Post-Communion",
+      "text": "GRANT, O merciful God, a help unto our frailty; that we who forestall the festival of the Immaculate Conception of the Mother of Thine only-begotten Son, may by the help of her intercession, rise again from our iniquities. Through the same &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_08_immaculate_conception.introit",
+      "mass_id": "sancti.12_08_immaculate_conception",
+      "title": "Introit",
+      "latin_incipit": "GAUDENS gaudebo in Domino",
+      "latin_text": "GAUDENS gaudebo in Domino, et exultabit anima mea in Deo meo: quia induit me vestimentis salutis, et indumento justitiae circumdedit me, quasi sponsam ornatam monilibus suis. Ps. Exaltabo te, Domine, quoniam suscepisti me: nec delectasti inimicos meos super me.",
+      "text": "REJOICING, I will rejoice in the Lord, and my soul shall exult in my God: for He hath clothed me with the raiment of salvation, and covered me with the vesture of justice, as a bride adorned with her jewels. Ps. I will extol Thee, O Lord, because Thou hast upheld me: and hast not made mine enemies to rejoice over me."
+    },
+    {
+      "id": "roman-missal:sancti.12_08_immaculate_conception.collect",
+      "mass_id": "sancti.12_08_immaculate_conception",
+      "title": "Collect",
+      "rubrics": [
+        "Commemoration of Advent."
+      ],
+      "text": "O GOD, Who by the Virgin's Immaculate Conception, didst prepare a worthy dwelling for Thy Son: we pray that Thou, Who through the foreseen death of that Thy Son, didst preserve her from every stain, wouldest also, through her intercession, grant that we may come unto Thee with clean hearts. Through the same &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_08_immaculate_conception.lesson",
+      "mass_id": "sancti.12_08_immaculate_conception",
+      "title": "Lesson",
+      "text": "Prov. 8. THE Lord possessed me from the beginning of His ways, before He made any thing, from the beginning. From eternity was I established, and of old, before the earth was made. The depths were not as yet, and I was already conceived; neither as yet had the fountains of water sprang forth; nor yet were the mountains established with their huge bulk; before the hills was I brought forth: while as yet He had not made earth, nor the rivers, nor the poles of the world. When He prepared the heavens, I was present: when, with a certain law and compass, He enclosed the depths; when He established the sky above, and poised the fountains of waters; when He compassed the sea with its bounds, and set a law to the waters that they should not pass their limits; when He balanced the foundations of the earth: I was with Him, forming all things, and I sported day by day, playing before Him at all times, playing on the face of the earth: and my delight is to be with the children of men. Now, therefore, O ye children, hearken unto me: Blessed are they that keep my ways. Hear instruction, and be wise, and refuse it not. Blessed is the man that heareth me. and that watcheth daily at my gates, and waiteth at the posts of my doors. He that shall find me, shall find life; and shall draw salvation from the Lord.",
+      "notes": [
+        "Lesson: Proverbs 8:22-35"
+      ],
+      "citations": [
+        {
+          "raw": "Prov 8:22-35",
+          "label": "Proverbs 8:22-35",
+          "scheme": "vulgate",
+          "osis": "Prov",
+          "chapter": 8,
+          "verse": 22,
+          "target": "douay-rheims:Prov.8.22",
+          "targets": [
+            "douay-rheims:Prov.8.22",
+            "douay-rheims:Prov.8.23",
+            "douay-rheims:Prov.8.24",
+            "douay-rheims:Prov.8.25",
+            "douay-rheims:Prov.8.26",
+            "douay-rheims:Prov.8.27",
+            "douay-rheims:Prov.8.28",
+            "douay-rheims:Prov.8.29",
+            "douay-rheims:Prov.8.30",
+            "douay-rheims:Prov.8.31",
+            "douay-rheims:Prov.8.32",
+            "douay-rheims:Prov.8.33",
+            "douay-rheims:Prov.8.34",
+            "douay-rheims:Prov.8.35"
+          ],
+          "verse_end": 35
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_08_immaculate_conception.gradual",
+      "mass_id": "sancti.12_08_immaculate_conception",
+      "title": "Gradual",
+      "latin_incipit": "Benedicta es tu Virgo",
+      "rubrics": [
+        "In Votive Masses the Gradual and Alleluia are as follows:"
+      ],
+      "latin_text": "Benedicta es tu, Virgo Maria, a Domino Deo excelso, prae omnibus mulieribus super terram. Tu gloria Jerusalem, tu laetitia Israel, tu honorificentia populi nostri. Alleluia, alleluia. Tota pulchra es, Maria: et macula originalis non est in te. Alleluia.",
+      "text": "Blessed art thou, O Virgin Mary, by the Lord the most high God above all women upon the earth. Thou art the glory of Jerusalem, thou the joy of Israel, thou the honour of our people. Alleluia, alleluia. All fair art thou, O Mary: and the first stain is not in thee. Alleluia."
+    },
+    {
+      "id": "roman-missal:sancti.12_08_immaculate_conception.gradual_02",
+      "mass_id": "sancti.12_08_immaculate_conception",
+      "title": "Gradual (2)",
+      "latin_incipit": "Fundamenta ejus in montibus",
+      "latin_text": "Fundamenta ejus in montibus sanctis: diligit Dominus portas Sion super omnia tabernacula Jacob. Gloriosa dicta sunt de te, civitas Dei. Homo natus est in ea, et ipse fundavit eam Altissimus. Alleluia, alleluia. Tu gloria Jerusalem, tu laetitia Israel, tu honorificentia populi nostri. Alleluia. Tota pulchra es, Maria, et macula originalis non est in te. Alleluia.",
+      "text": "Her foundations are in the holy mountains: the Lord loveth the gates of Sion above all the tabernacles of Jacob. Glorious things are said of thee, O City of God. A man is born in her, and the Most High Himself hath founded her. Alleluia, alleluia. Thou art the glory of Jerusalem, thou the joy of Israel, thou the honour of our people. Alleluia. All fair art thou, O Mary: and the first stain is not in thee. Alleluia."
+    },
+    {
+      "id": "roman-missal:sancti.12_08_immaculate_conception.gospel",
+      "mass_id": "sancti.12_08_immaculate_conception",
+      "title": "Gospel",
+      "text": "AT that time, The Angel Gabriel was sent from God into a city of Galilee, called Nazareth, to a Virgin espoused to a man whose name was Joseph, of the house of David; and the Virgin's name was Mary. And the Angel being come in unto her, said, Hail, full of grace, the Lord is with thee; blessed art thou among women.",
+      "notes": [
+        "Gospel: Luke 1:26-28"
+      ],
+      "citations": [
+        {
+          "raw": "Luke 1:26-28",
+          "label": "Luke 1:26-28",
+          "scheme": "vulgate",
+          "osis": "Luke",
+          "chapter": 1,
+          "verse": 26,
+          "target": "douay-rheims:Luke.1.26",
+          "targets": [
+            "douay-rheims:Luke.1.26",
+            "douay-rheims:Luke.1.27",
+            "douay-rheims:Luke.1.28"
+          ],
+          "verse_end": 28
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_08_immaculate_conception.offertory",
+      "mass_id": "sancti.12_08_immaculate_conception",
+      "title": "Offertory",
+      "latin_incipit": "Ave Maria gratia plena",
+      "latin_text": "Ave, Maria, gratia plena: Dominus tecum: benedicta tu in mulieribus. Alleluia.",
+      "text": "Hail, Mary, full of grace: the Lord is with thee; blessed art thou among women. Alleluia."
+    },
+    {
+      "id": "roman-missal:sancti.12_08_immaculate_conception.secret",
+      "mass_id": "sancti.12_08_immaculate_conception",
+      "title": "Secret",
+      "rubrics": [
+        "Commemoration of Advent."
+      ],
+      "text": "RECEIVE, O Lord, the salutary Oblation which we offer unto Thee on this solemnity of the Immaculate Conception of the blessed Virgin Mary: and grant, that as we confess that she, through Thy preventing grace, was kept free from every stain of sin, so by her intercession we may be absolved from all our offences. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_08_immaculate_conception.preface",
+      "mass_id": "sancti.12_08_immaculate_conception",
+      "title": "Preface (Reference)",
+      "text": "No. 10, page 17; inserting Immaculate Conception where proper.",
+      "citations": [
+        {
+          "target": "roman-missal:ordo.prefaces.10_blessed_virgin",
+          "label": "Ordinary of the Mass p. 17"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_08_immaculate_conception.communion",
+      "mass_id": "sancti.12_08_immaculate_conception",
+      "title": "Communion",
+      "latin_incipit": "Gloriosa dicta sunt de",
+      "latin_text": "Gloriosa dicta sunt de te, Maria: quia fecit tibi magna qui potens est.",
+      "text": "Glorious things are said of thee, O Mary: for He that is mighty, hath done great things to thee."
+    },
+    {
+      "id": "roman-missal:sancti.12_08_immaculate_conception.postcommunion",
+      "mass_id": "sancti.12_08_immaculate_conception",
+      "title": "Post-Communion",
+      "rubrics": [
+        "Commemoration of Advent."
+      ],
+      "text": "MAY the Sacrament which we have received, O Lord our God, heal in us the wounds of that sin, from which Thou didst alone preserve the immaculate Conception of blessed Mary. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_09_octave_immaculate_conception_day2.mass_reference",
+      "mass_id": "sancti.12_09_octave_immaculate_conception_day2",
+      "title": "Mass Reference",
+      "text": "Of the Octave of the Immaculate Conception. Mass as on the Feast, page 384; 2nd Prayer of Advent, and 3rd of the Holy Ghost, page 6.",
+      "citations": [
+        {
+          "target": "roman-missal:sancti.12_08_immaculate_conception.collect",
+          "label": "Proper of the Saints p. 384"
+        },
+        {
+          "target": "roman-missal:ordo.preparatory.05_additional_collects",
+          "label": "Ordinary of the Mass p. 6"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_10_octave_immaculate_conception_day3.mass_reference",
+      "mass_id": "sancti.12_10_octave_immaculate_conception_day3",
+      "title": "Mass Reference",
+      "text": "Of the Octave. Mass, page 384; Commemoration of Advent and of St. Melchiades, Pope and Martyr, from the Mass, Statuit, page 298.",
+      "citations": [
+        {
+          "target": "roman-missal:sancti.12_08_immaculate_conception.collect",
+          "label": "Proper of the Saints p. 384"
+        },
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_1.introit",
+          "label": "Roman Missal p. 298"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_11_st_damasus.mass_reference",
+      "mass_id": "sancti.12_11_st_damasus",
+      "title": "Mass Reference",
+      "text": "Mass, Sacerdotes, page 325, excepting as follows:",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_bishop_1.introit",
+          "label": "Roman Missal p. 325"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_11_st_damasus.collect",
+      "mass_id": "sancti.12_11_st_damasus",
+      "title": "Collect",
+      "rubrics": [
+        "Commemoration of the Octave and of Advent."
+      ],
+      "text": "HEAR our prayers, O Lord, and blessed Damasus Thy Confessor and Pontiff interceding, mercifully grant us pardon and peace. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_11_st_damasus.epistle",
+      "mass_id": "sancti.12_11_st_damasus",
+      "title": "Epistle (Reference)",
+      "text": "Heb. 7, page 326.",
+      "citations": [
+        {
+          "raw": "Heb. 7",
+          "label": "Hebrews 7",
+          "scheme": "vulgate",
+          "osis": "Heb",
+          "chapter": 7,
+          "granularity": "chapter",
+          "target": "douay-rheims:Heb.7",
+          "targets": [
+            "douay-rheims:Heb.7"
+          ]
+        },
+        {
+          "target": "roman-missal:commune.confessor_bishop_2.epistle",
+          "label": "Roman Missal p. 326"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_11_st_damasus.gradual",
+      "mass_id": "sancti.12_11_st_damasus",
+      "title": "Gradual (Reference)",
+      "text": "Ecce sacerdos, page 324.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_bishop_1.gradual",
+          "label": "Roman Missal p. 324"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_11_st_damasus.gospel",
+      "mass_id": "sancti.12_11_st_damasus",
+      "title": "Gospel (Reference)",
+      "text": "Matt. 24, page 327.",
+      "citations": [
+        {
+          "raw": "Matt. 24",
+          "label": "Matthew 24",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 24,
+          "granularity": "chapter",
+          "target": "douay-rheims:Matt.24",
+          "targets": [
+            "douay-rheims:Matt.24"
+          ]
+        },
+        {
+          "target": "roman-missal:commune.confessor_bishop_2.gospel",
+          "label": "Roman Missal p. 327"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_11_st_damasus.offertory",
+      "mass_id": "sancti.12_11_st_damasus",
+      "title": "Offertory (Reference)",
+      "text": "Inveni David, page 326.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_bishop_2.offertory",
+          "label": "Roman Missal p. 326"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_11_st_damasus.secret",
+      "mass_id": "sancti.12_11_st_damasus",
+      "title": "Secret (Reference)",
+      "text": "May the offering &c., page 325.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_bishop_1.secret",
+          "label": "Roman Missal p. 325"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_11_st_damasus.communion",
+      "mass_id": "sancti.12_11_st_damasus",
+      "title": "Communion (Reference)",
+      "text": "Domine quinque &c., page 331.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.doctors.communion",
+          "label": "Roman Missal p. 331"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_11_st_damasus.postcommunion",
+      "mass_id": "sancti.12_11_st_damasus",
+      "title": "Post-Communion",
+      "text": "GRANT unto Thy faithful people, we beseech Thee, O Lord, ever to rejoice in the veneration of Thy Saints, and to be protected by their continual supplications. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_12_octave_immaculate_conception_day5.mass_reference",
+      "mass_id": "sancti.12_12_octave_immaculate_conception_day5",
+      "title": "Mass Reference",
+      "text": "Of the Octave. Mass as on the Feast."
+    },
+    {
+      "id": "roman-missal:sancti.12_13_st_lucy.mass_reference",
+      "mass_id": "sancti.12_13_st_lucy",
+      "title": "Mass Reference",
+      "text": "Mass, Dilexisti (in Collect, add 'Martyr'), page 344; Commem. of the Octave and of Advent.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.virgin_not_martyr_1.collect",
+          "label": "Roman Missal p. 344"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_13_st_lucy.gradual",
+      "mass_id": "sancti.12_13_st_lucy",
+      "title": "Gradual (Reference)",
+      "text": "Dilexisti, page 339.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.virgin_martyr_1.gradual",
+          "label": "Roman Missal p. 339"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_13_st_lucy.gospel",
+      "mass_id": "sancti.12_13_st_lucy",
+      "title": "Gospel (Reference)",
+      "text": "Matt. 13, page 345.",
+      "citations": [
+        {
+          "raw": "Matt. 13",
+          "label": "Matthew 13",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 13,
+          "granularity": "chapter",
+          "target": "douay-rheims:Matt.13",
+          "targets": [
+            "douay-rheims:Matt.13"
+          ]
+        },
+        {
+          "target": "roman-missal:commune.virgin_not_martyr_1.gospel",
+          "label": "Roman Missal p. 345"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_13_st_lucy.offertory",
+      "mass_id": "sancti.12_13_st_lucy",
+      "title": "Offertory (Reference)",
+      "text": "Offerentur, and Comm., Principes, page 341.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.virgin_martyr_1.offertory",
+          "label": "Roman Missal p. 341"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_14_octave_immaculate_conception_day7.mass_reference",
+      "mass_id": "sancti.12_14_octave_immaculate_conception_day7",
+      "title": "Mass Reference",
+      "text": "Of the Octave. Mass of the day, the Mass of the Ember-day, with a Commemoration of the Octave and 3rd Prayer of the Holy Ghost. See 'Notes and Directions,' page xvii."
+    },
+    {
+      "id": "roman-missal:sancti.12_15_octave_day_immaculate_conception.mass_reference",
+      "mass_id": "sancti.12_15_octave_day_immaculate_conception",
+      "title": "Mass Reference",
+      "text": "Octave of the Immaculate Conception of the B. V. M. Mass as on the Feast, page 384, with Commemoration of Advent. When this is Ember-Wednesday, see paragraph 8, 'Notes and Directions,' page xvii.",
+      "citations": [
+        {
+          "target": "roman-missal:sancti.12_08_immaculate_conception.collect",
+          "label": "Proper of the Saints p. 384"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_16_st_eusebius.mass_reference",
+      "mass_id": "sancti.12_16_st_eusebius",
+      "title": "Mass Reference",
+      "text": "Mass, Sacerdotes, page 301, with Commemoration of Advent.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_2.collect",
+          "label": "Roman Missal p. 301"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_18_expectation_bvm.mass_reference",
+      "mass_id": "sancti.12_18_expectation_bvm",
+      "title": "Mass Reference",
+      "text": "Where specially authorised. Mass, Rorate, page 286; with the alterations in the Introit and Gradual there noted. Commemoration of Advent.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.bvm_advent.introit",
+          "label": "Roman Missal p. 286"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_20_vigil_of_st_thomas.mass_reference",
+      "mass_id": "sancti.12_20_vigil_of_st_thomas",
+      "title": "Mass Reference",
+      "text": "Mass, Ego autem, page 293, with Commemoration of Advent. If, however, the Vigil falls on an Ember-day, the Vigil is only commemorated. See Note V., Cl. 4, p. xiii; VI., 2, 8, p. xv; VIII., p. xvii.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.bvm_pentecost_to_advent.collect",
+          "label": "Roman Missal p. 293"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_21_st_thomas.mass_reference",
+      "mass_id": "sancti.12_21_st_thomas",
+      "title": "Mass Reference",
+      "text": "See Note II., 4, p. xvi."
+    },
+    {
+      "id": "roman-missal:sancti.12_21_st_thomas.introit",
+      "mass_id": "sancti.12_21_st_thomas",
+      "title": "Introit (Reference)",
+      "text": "Mihi autem, page 295.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.apostles.introit",
+          "label": "Roman Missal p. 295"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_21_st_thomas.collect",
+      "mass_id": "sancti.12_21_st_thomas",
+      "title": "Collect",
+      "rubrics": [
+        "Commemoration of Advent."
+      ],
+      "text": "GRANT us, we beseech Thee, O Lord, to glory in the solemnity of Thy blessed Apostle Thomas, that we may ever both be helped by his patronage, and imitate his faith with due devotion. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_21_st_thomas.epistle",
+      "mass_id": "sancti.12_21_st_thomas",
+      "title": "Epistle",
+      "text": "Eph. 2. BRETHREN: Ye are now no more guests and strangers, but fellow citizens with the saints, and members of the household of God, being built upon the foundation of the Apostles and Prophets, Jesus Christ Himself being the chief corner-stone: in Whom all the building, being framed together, groweth up into a holy temple in the Lord, in Whom ye also are built together into a habitation of God in the Spirit.",
+      "notes": [
+        "Epistle: Ephesians 2:19-22"
+      ],
+      "citations": [
+        {
+          "raw": "Eph 2:19-22",
+          "label": "Ephesians 2:19-22",
+          "scheme": "vulgate",
+          "osis": "Eph",
+          "chapter": 2,
+          "verse": 19,
+          "target": "douay-rheims:Eph.2.19",
+          "targets": [
+            "douay-rheims:Eph.2.19",
+            "douay-rheims:Eph.2.20",
+            "douay-rheims:Eph.2.21",
+            "douay-rheims:Eph.2.22"
+          ],
+          "verse_end": 22
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_21_st_thomas.gradual",
+      "mass_id": "sancti.12_21_st_thomas",
+      "title": "Gradual (Reference)",
+      "text": "Nimis honorati, No. 2, p. 296, with special 3rd verse.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.apostles.introit",
+          "label": "Roman Missal p. 296"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_21_st_thomas.gospel",
+      "mass_id": "sancti.12_21_st_thomas",
+      "title": "Gospel (Reference)",
+      "text": "John 20. At that time, Thomas, one of the Twelve, who is called Didymus, &c., as in the Gospel at page 188.",
+      "citations": [
+        {
+          "raw": "John chap. 20",
+          "label": "John 20",
+          "scheme": "vulgate",
+          "osis": "John",
+          "chapter": 20,
+          "granularity": "chapter",
+          "target": "douay-rheims:John.20",
+          "targets": [
+            "douay-rheims:John.20"
+          ]
+        },
+        {
+          "target": "roman-missal:low_sunday.gospel",
+          "label": "Proper of the Season p. 188"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_21_st_thomas.offertory",
+      "mass_id": "sancti.12_21_st_thomas",
+      "title": "Offertory (Reference)",
+      "text": "In omnem, No. 2, page 297.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.apostles.introit",
+          "label": "Roman Missal p. 297"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_21_st_thomas.secret",
+      "mass_id": "sancti.12_21_st_thomas",
+      "title": "Secret",
+      "rubrics": [
+        "Commemoration of Advent."
+      ],
+      "text": "WE render unto Thee, O Lord, the duty of our service, suppliantly beseeching, that Thou wouldest protect Thy Gifts in us by the prayers of the blessed Apostle Thomas: on the feast of whose honoured martyrdom we offer unto Thee this Sacrifice of praise. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_21_st_thomas.preface",
+      "mass_id": "sancti.12_21_st_thomas",
+      "title": "Preface (Reference)",
+      "text": "No. 11, page 18.",
+      "citations": [
+        {
+          "target": "roman-missal:ordo.prefaces.11_apostles",
+          "label": "Ordinary of the Mass p. 18"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.12_21_st_thomas.communion",
+      "mass_id": "sancti.12_21_st_thomas",
+      "title": "Communion",
+      "latin_incipit": "Mitte manum tuam et",
+      "latin_text": "Mitte manum tuam et cognosce loca clavorum, et noli esse incredulus sed fidelis. Alleluia.",
+      "text": "Put in thy hand, and know the place of the nails, and be not faithless but believing. Alleluia."
+    },
+    {
+      "id": "roman-missal:sancti.12_21_st_thomas.postcommunion",
+      "mass_id": "sancti.12_21_st_thomas",
+      "title": "Post-Communion",
+      "rubrics": [
+        "Dec. 24 to 31. See pages 46 to 67.",
+        "Jan. 1 to 10. See pages 68 to 74.",
+        "Commemoration of Advent."
+      ],
+      "text": "BE with us, O merciful God: and blessed Thomas the Apostle interceding for us, mercifully guard Thy gifts around us. Through &c.",
+      "citations": [
+        {
+          "target": "roman-missal:advent_4.intro",
+          "label": "Proper of the Season p. 46"
+        },
+        {
+          "target": "roman-missal:circumcision.collect",
+          "label": "Proper of the Season p. 68"
+        },
+        {
+          "target": "roman-missal:christmas_vigil.intro",
+          "label": "Proper of the Season pp. 46-67 (Christmas Octave)"
+        },
+        {
+          "target": "roman-missal:circumcision.intro",
+          "label": "Proper of the Season pp. 68-74 (Octave of Epiphany)"
+        }
+      ]
+    }
+  ]
+}

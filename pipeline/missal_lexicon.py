@@ -6527,3 +6527,22 @@ MISSAL_LATIN_WORDS: frozenset[str] = frozenset(
         "unicis",
     }
 )
+
+
+# Proper of the Saints (Winter-Spring, slice 1): verified printed words absent from the earlier divisions.
+SANCTI_ENGLISH_WORDS: frozenset[str] = frozenset(
+    {"seaside", "edmund", "campion", "indies", "modified", "eirinus", "dorchester", "oxfordshire", "sported"}
+)
+SANCTI_EMBEDDED_LATIN_RUBRICS: frozenset[str] = frozenset(
+    {"honore", "veritas", "quinque", "laetabitur", "offerentur", "ecce", "sacerdos", "palma", "medio", "justi", "semel", "juravi", "principes", "inveni", "autem", "mihi", "nimis", "honorati", "constitues", "exspectaverunt", "dilexisti", "rorate", "loquebar", "justus", "domine", "statuit", "sacerdotes", "ego", "os", "gloria", "et", "mea", "ut", "in", "omnem"}
+)
+SANCTI_LATIN_WORDS: frozenset[str] = frozenset(
+    {
+        "continuo", "diligit", "faciam", "fundamenta", "fundavit", "gaudebo", "gaudens", "honorificentia",
+        "indumento", "monilibus", "montibus", "originalis", "ornatam", "piscatores", "relictis", "retibus",
+        "sponsam", "vestimentis",
+    }
+)
+MISSAL_ENGLISH_WORDS = frozenset(MISSAL_ENGLISH_WORDS | SANCTI_ENGLISH_WORDS)
+ENGLISH_EMBEDDED_LATIN_RUBRICS = frozenset(ENGLISH_EMBEDDED_LATIN_RUBRICS | SANCTI_EMBEDDED_LATIN_RUBRICS)
+MISSAL_LATIN_WORDS = frozenset(MISSAL_LATIN_WORDS | SANCTI_LATIN_WORDS)
