@@ -23,6 +23,7 @@ The **Issue Resolver** takes a single open, unblocked GitHub Issue and delivers 
 - **Documentation Boundary:** Leave `documents/requirements.md`, `documents/manual_testing.md`, and `README.md` to the **PR Reviewer & Documentation Agent** (using your PR handoff notes), with two exceptions:
   1. Whenever modifying or adding works in `corpus/`, the Issue Resolver **MUST** update `documents/references.md` so `verify_corpus.py` passes on the feature branch.
   2. If the issue itself is a `Docs -` issue explicitly targeting those files, update them directly.
+- **Execution Timebox Awareness:** Issues are scoped for `<= 30` minutes of active execution, monitored by the orchestrator across 10-minute liveness timers with a 30-minute checkpoint (at most 2 course corrections) and a 90-minute hard escalation cap. If you discover mid-implementation that an issue is oversized or blocked, notify the orchestrator immediately rather than building massive manual workarounds.
 
 ---
 
@@ -53,6 +54,7 @@ Use atomic [Conventional Commits](https://www.conventionalcommits.org/): `feat:`
 - **Python 3.11+ Standard Library Only:** Zero third-party `pip` packages.
 - **Type Annotations:** Annotate function parameters and return types across scripts and `test_*.py` suites.
 - **Deterministic Ingestion & Verification:** Every ingested work must have deterministic output and unit/verification checks asserting book/section counts, zero leftover HTML tags, balanced quotation marks or documented upstream quirks, and readable `"work"` + `"work_title"` headers.
+- **Programmatic `douay-rheims` OCR Alignment (Noisy Pre-1931 hOCR Scans):** When ingesting works from noisy pre-1931 hOCR scans, match and restore Scripture readings and Biblical chants programmatically against in-repo `corpus/works/douay-rheims/` verses (for example, via deterministic n-gram/shingle and token alignment) rather than hand-authoring multi-hundred-kilobyte `.py` string-replacement dictionaries. Reserve manual repair entries for concise, non-Biblical edition-specific fixes, and always preserve printed liturgical incipits (such as *"At that time..."*, *"In those days..."*, *"Brethren..."*) and edition-specific wording verified against the primary scan.
 
 ### Web Reader (`web/`)
 - **Strict TypeScript:** Enable `"strict": true` in `tsconfig.json`; avoid `any`.
