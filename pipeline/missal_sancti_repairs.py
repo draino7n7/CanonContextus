@@ -527,6 +527,78 @@ stumblingblock, and unto the Gentiles foolishness: But unto => stumbling-block, 
 foolishness of God is wiser than men; and the weakness of God is stronger than men. => foolishness of God, is wiser than men: and the weakness of God, is stronger than men. (The next sentence is only added on the Feast of St. Justin, April 14.)
 But of him are you in Christ Jesus, who of God => But of Him are ye in Christ Jesus, Who of God
 redemption: => redemption.
+# ---- Slice 4a (May): Westminster-vs-DR diff errata for `dr:` readings ----
+[sancti.05_01_sts_philip_and_james.gospel]
+Let not your heart be troubled. You => AT that time, Jesus said to His disciples: Let not your heart be troubled: ye
+house there are many mansions. If not, I would have told you: because I go => house are many mansions. If not, I would have told you, that I go
+if I shall go, and prepare a place for you, I will come again, and will take you to myself; that where I am, you also may be. => if I go and prepare a place for you, I will come again, and will take you to myself, that where I am, there ye also may be.
+go you know, and the way you know. => go, ye know, and the way ye know.
+saith to him: Lord, we know not whither thou goest; => saith to Him, Lord, we know not whither Thou goest;
+saith to him: I am the way, and the truth, and the life. No man cometh to the Father, => saith to him, I am the way, and the truth, and the life. No man cometh unto the Father,
+If you had known me, you would without doubt have known my Father also: and from henceforth you shall know him, and you have seen him. => If ye had known me, ye would without doubt have known my Father also: and from henceforth ye shall know Him; and ye have seen Him.
+saith to him: Lord, shew us the Father, => saith to Him, Lord, show us the Father,
+saith to him: Have I been so long a time with you; and have you not known me? Philip, he that seeth me seeth the Father also. How sayest thou, Shew us the Father? => saith to him, So long a time have I been with you, and have ye not known me? Philip, he that seeth me, seeth the Father also. How sayest thou, Show us the Father?
+Do you not believe, that I am in the Father, and the Father in me? => Believe ye not that I am in the Father, and the Father is in me?
+Father who abideth in me, he doth the works. => Father, Who abideth in me, He doeth the works.
+Believe you not => Believe ye not
+Otherwise believe for the very works’ sake. Amen, amen I say to you, he that believeth in me, the works that I do, he also shall do; and greater than these shall he do. Because I go to the Father: and whatsoever you shall ask the Father in my name, that will I do: that the Father may be glorified in the Son. => Otherwise, believe for the very works' sake. Amen, amen, I say to you, he that believeth in me, the works that I do, he also shall do: and greater than these shall he do: because I go to the Father. And whatsoever ye shall ask the Father in my Name, that will I do.
+
+[sancti.05_02_st_athanasius.epistle]
+For we preach not ourselves, => BRETHREN: We preach not ourselves,
+Christ our Lord; => Christ our Lord:
+God, who commanded => God, Who commanded
+darkness, hath shined => darkness, hath shined
+are not distressed; we are straitened, but are not destitute; We => are not distressed: we are straitened, but not destitute: we
+are not forsaken; we are cast down, but we perish not: Always => are not forsaken: we are cast down, but we perish not: always
+Jesus’ sake; => Jesus' sake:
+it is written: I believed, for which cause I have spoken; we also believe, for which cause we speak also: Knowing that he => it is written, I believed, wherefore also I have spoken: we also believe, for which cause we also speak. Knowing that He
+
+[sancti.05_02_st_athanasius.gospel]
+And when they shall persecute => AT that time, Jesus said to His disciples: When they shall persecute
+another. Amen I say to you, you shall not => another. Amen I say to you, ye shall not
+Son of man come. => Son of Man come.
+goodman of the house Beelzebub, how much more them of his household? => master of the house Beelzebub, how much more shall they call them of his household?
+not. For nothing => not. For nothing
+That which I tell you in the dark, speak => What I tell you in darkness, speak
+and that which you hear in the ear, preach ye upon the housetops. And fear ye not them that kill the body, and are not able to kill the soul: but rather fear him => and what ye hear in the ear, preach ye upon the house-tops. And fear not them that kill the body, but are not able to kill the soul: but rather fear Him
+
+[sancti.05_03_finding_of_holy_cross.gospel]
+And there was a man => AT that time: There was a man
+came to Jesus by night, and said to him: Rabbi, => came unto Jesus by night, and said to Him, Rabbi,
+thou dost, unless => thou doest, unless
+from God; for => from God: for
+answered, and said to him: Amen, amen I say to thee, => answered and said to him, Amen, amen, I say unto thee,
+kingdom of God. => Kingdom of God.
+saith to him: How => saith to Him, How
+can he enter => Can he enter
+mother’s womb => mother's womb
+Jesus answered: Amen, amen I say to thee, => Jesus answered, Amen, amen, I say unto thee,
+flesh; and => flesh: and
+Wonder not, that I said to thee, you must => Marvel not, that I said to thee, Ye must
+will; and thou hearest his voice, but thou knowest not whence he cometh, and whither he goeth: => will: and thou hearest his voice, but knowest not whence he cometh or whither he goeth:
+answered, and said to him: How => answered, and said to Him, How
+answered, and said to him: Art => answered and said to him, Art
+Amen, amen I say to thee, => Amen, amen, I say unto thee,
+and you receive not => and ye receive not
+and you believe not; how will you believe, if I shall speak to you heavenly things? => and ye believe not, how will ye believe, if I speak to you heavenly things?
+he that descended from heaven, the Son of man who => He that came down from heaven, the Son of Man, Who
+desert, so must the Son of man be lifted up: That whosoever believeth in him, may not perish; but may have => desert, even so must the Son of Man be lifted up, that whosoever believeth in Him may not perish, but have
+
+[sancti.05_28_st_augustine_of_canterbury.epistle]
+But having suffered many things before, and been shamefully treated (as you know) at Philippi, we had confidence => BRETHREN: We had confidence
+gospel of God => Gospel of God
+carefulness. For => carefulness. For
+deceit: But as => deceit: but as
+committed to us: even => committed to us, even
+that the gospel => that the Gospel
+God, who proveth => God, Who proveth
+flattery, as you know; => flattery, as ye know;
+witness: Nor sought => witness; nor sought
+others. Whereas => others; whereas
+apostles of Christ: but => Apostles of Christ: but
+children: So desirous of you, => children. So being desirous of you,
+because you were become => because ye were become
+For you remember, => For ye remember,
 """
 
 
@@ -1093,6 +1165,179 @@ mass_reference | ref | Mass, Dilexisti, page 344, the Prayers excepted. |  | (In
 collect | text | GRANT, we beseech Thee, Almighty God, that we who celebrate the heavenly birthday of blessed Catherine Thy Virgin, may both rejoice on this solemn anniversary, and also profit by the example of so great a virtue. Through &c.
 secret | text | UNTO Thee, O Lord, may the prayers ascend which we offer on the solemnity of blessed Catherine: as also this salutary Offering, redolent with a virginal fragrance. Through &c.
 postcommunion | text | MAY the heavenly Table of which we have partaken, O Lord, confer upon us everlasting life: that Table which supported even the earthly life of blessed Catherine Thy Virgin. Through &c.
+
+# ---- Slice 4a: May ----
+[sancti.05_01_sts_philip_and_james]
+introit | chant | UNTO Thee, O Lord, in the time of their trouble they cried: and Thou from heaven didst hearken unto them. [Alleluia, alleluia.] Ps. Rejoice, ye just, in the Lord: praise becometh the upright. | CLAMAVERUNT ad te, Domine, in tempore afflictionis suae: et tu de coelo exaudisti eos. [Alleluia, allel.] Ps. Exultate, justi, in Domino: rectos decet collaudatio. | The alleluias in brackets are said in Easter-time only.
+collect | text | O GOD, Who year by year dost gladden us with the solemnity of Thine Apostles Philip and James: grant, we beseech Thee, that we who rejoice in their merits, may seek instruction from their example. Through &c.
+lesson | ref | Lesson, The Just shall stand, page 306.
+alleluia | chant | Alleluia, alleluia. The heavens shall praise Thy wondrous works, O Lord: even Thy truth in the Church of the Saints. Allel. So long a time have I been with you, and have ye not known me? Philip, he that seeth me, seeth my Father also. Alleluia. | Alleluia, alleluia. Confitebuntur coeli mirabilia tua, Domine: etenim veritatem tuam in Ecclesia Sanctorum. Alleluia. Tanto tempore vobiscum sum, et non cognovistis me? Philippe, qui videt me, videt et Patrem meum. All. | Should this feast be celebrated out of Easter-time, the Gradual, Constitues, page 295, is substituted for that part of the following verse which precedes the asterisk.
+gospel | reading | dr:John 14:1-13
+offertory | chant | The heavens shall praise Thy wondrous works, O Lord: and Thy truth in the Church of the Saints: (Allel., allel.) | Confitebuntur coeli mirabilia tua, Domine: et veritatem tuam in Ecclesia Sanctorum: (Allel., allel.)
+secret | text | GRACIOUSLY receive, O Lord, the Offerings which we bring on the solemnity of Thine Apostles Philip and James, and turn aside all the evils which we deserve. Through &c.
+preface | ref | Preface, No. 11, page 18.
+communion | chant | So long a time have I been with you, and have ye not known me? Philip, he that seeth me, seeth my Father also (alleluia): believest thou not that I am in the Father, and the Father in me? (Alleluia, alleluia.) | Tanto tempore vobiscum sum, et non cognovistis me? Philippe, qui videt me, videt et Patrem meum (alleluia): non credis quia ego in Patre, et Pater in me est. (Alleluia, alleluia.)
+postcommunion | text | REPLENISHED with these salutary Mysteries, we beseech Thee, O Lord, that we may be aided by the prayers of those whose festival we celebrate. Through &c.
+
+[sancti.05_02_st_athanasius]
+introit | ref | Introit, In medio, page 327.
+collect | ref | Collect, Graciously hearken, page 326 (Secret and P. Com. from the same Mass).
+epistle | reading | dr:2Cor. 4:5-14
+alleluia | chant | Alleluia, alleluia. Thou art a Priest for ever, after the order of Melchisedech. Alleluia. Blessed is the man that endureth temptation: for when he hath been proved, he shall receive the crown of life. Alleluia. | Allel., allel. Tu es Sacerdos in aeternum secundum ordinem Melchisedech. Alleluia. Beatus vir qui suffert tentationem: quoniam cum probatus fuerit, accipiet coronam vitae. Alleluia. | In Easter-time.
+gradual | ref | Out of Easter, the Gradual, No. 2, Ecce sacerdos, page 329, is said: substituting at the dagger the above V., Beatus vir, for the V., Juravit.
+gospel | reading | dr:Matt. 10:23-28
+offertory | chant | I have found David my servant, with my holy oil have I anointed him: for my hand shall help him, and mine arm shall strengthen him. (Alleluia.) | Inveni David servum meum, oleo sancto meo unxi eum: manus enim mea auxiliabitur ei, et brachium meum confortabit eum. (All.)
+secret | ref | Secret, May the yearly festival, page 327.
+communion | chant | What I tell you in darkness, speak ye in the light, saith the Lord: and what ye hear in the ear, preach ye on the housetops. (Alleluia.) | Quod dico vobis in tenebris, dicite in lumine, dicit Dominus: et quod in aure auditis, praedicate super tecta. (Alleluia.)
+postcommunion | ref | P. Com., O God, the Rewarder, page 327.
+
+[sancti.05_03_finding_of_holy_cross]
+introit | chant | BUT we ought to glory in the Cross of our Lord Jesus Christ, in Whom is our salvation, life and resurrection: by Whom we are saved. [Alleluia, alleluia.] Ps. God be merciful to us, and bless us: may He cause the light of His countenance to shine upon us, and have mercy on us. | NOS autem gloriari oportet in Cruce Domini nostri Jesu Christi, in quo est salus, vita et resurrectio nostra: per quem salvati et liberati sumus. [Alleluia, alleluia.] Ps. Deus misereatur nostri, et benedicat nobis: illuminet vultum suum super nos, et misereatur nostri.
+collect | text | O GOD, Who in the memorable Finding of the Cross of our Redemption didst renew the wonders of Thy Passion: grant, that by means of the ransom paid on that Tree of Life, we may obtain help for life everlasting, O Thou that livest &c.
+commemoration_collect | text | GRANT, we beseech Thee, Almighty God, that we who celebrate the heavenly birthday of Thy Saints Alexander, Eventius, Theodulus, and Juvenal, may by their intercession, be preserved from all impending evils. Through &c. |  | In private Masses the following Comm. is made of Sts. Alexander, Eventius, and Theodulus, Martyrs, and of St. Juvenal, Bishop and Confessor.
+epistle | ref | Epistle, Brethren, let this mind, page 135.
+alleluia | chant | Alleluia, alleluia. Tell ye among the Gentiles, the Lord hath reigned from the Tree. Alleluia. O Sweet Wood, that bearest such sweet nails, so sweet a burden: thou that wert alone worthy to bear the Lord and King of heaven. Alleluia. | Allel., allel. Dicite in gentibus, quia Dominus regnavit a Ligno. Alleluia. Dulce Lignum, dulces clavos, dulcia ferens pondera: quae sola fuisti digna sustinere Regem coelorum et Dominum. All. | In Easter-time.
+gradual | ref | Out of Easter: Gradual as on the 14th of September, page 512.
+gospel | reading | dr:John 3:1-15
+offertory | chant | The right hand of the Lord hath wrought strength, the right hand of the Lord hath exalted me: I shall not die, but live, and declare the works of the Lord: (alleluia). | Dextera Domini fecit virtutem, dextera Domini exaltavit me: non moriar sed vivam, et narrabo opera Domini: (alleluia).
+secret | text | LOOK down, O Lord, and be appeased by the Sacrifice which we offer unto Thee: that it may deliver us from all the evils of war, and, by the standard of Thy Son's holy Cross, establish us in the security of Thy protection, that we may overcome the snares of the powers that oppose us. Through the same &c.
+commemoration_secret | text | MAY a plenteous blessing descend upon these Offerings, we beseech Thee, O Lord: and both mercifully work out our sanctification, and gladden us in the solemnity of these Thy Saints. Through &c. |  | Of Sts. Alexander &c.
+preface | ref | Preface of the Cross, No. 6, page 16.
+communion | chant | By the sign of the Cross, deliver us from our enemies, O Thou our God: (allel.) | Per signum Crucis de inimicis nostris libera nos, Deus noster: (allel.)
+postcommunion | text | FILLED with this heavenly Food, and refreshed by this spiritual Cup, we beseech Thee, Almighty God, to defend from the malignant foe, those whom Thou hast bid to triumph by the Wood of the holy Cross, that weapon of justice for the salvation of the world. Through the same our Lord &c.
+commemoration_postcommunion | text | REFRESHED by participation in this sacred Gift, we beseech Thee, O Lord our God, that by the intercession of Thy Saints Alexander, Eventius, Theodulus and Juvenal, we may experience the effect of the worship which we perform. Through &c. |  | Of Sts. Alexander &c. ¶ The Mass of Sts. Alexander &c., is, in Easter, Sancti tui, p. 308: out of Easter, Sapientiam, page 312: the Prayers as above.
+
+[sancti.05_04_st_monica]
+mass_reference | ref | Mass, Cognovi, p. 348. |  | (In Eng., Bd. John Fisher, etc.; p. 613.)
+collect | text | O GOD, the Comforter of the afflicted, and the salvation of them that hope in Thee: Thou Who didst mercifully receive the pious tears of blessed Monica for the conversion of her son Augustin: grant, that by their joint intercession, we may bewail our sins, and obtain Thine indulgent grace. Through &c.
+epistle | ref | Epistle, 1 Tim. 5, page 350.
+gospel | ref | Gospel, Luke 7, page 257.
+
+[sancti.05_05_st_pius_v]
+mass_reference | ref | Mass, Statuit, page 323, the Collect excepted.
+collect | text | O GOD, Who for the overthrow of the enemies of Thy Church, and for the restoration of Divine Worship, wert pleased to choose as Thine instrument the Chief Pontiff blessed Pius: grant us the help of his protection : and so let us cleave unto Thy service, that overcoming all the plots of our enemies, we may rejoice in perpetual peace. Through &c.
+
+[sancti.05_06_st_john_before_latin_gate]
+mass_reference | ref | In Easter-time, Mass, Protexisti, page 306, excepting what follows below. Out of Easter: Mass as on Dec. 27, page 59: but the Prayers and Gospel as follows.
+collect | text | O GOD, Who seest that on every side our many ills do sorely grieve us: grant, we beseech Thee, that of blessed John Thine Apostle and Evangelist the glorious intercession may protect us. Through &c.
+alleluia | chant | Alleluia, allel. The Just man shall flourish like a palm tree: as a cedar of Libanus shall he be multiplied. Alleluia. The Just man shall bud forth like a lily: and flower for ever before the Lord. Alleluia. | Alleluia, allel. Justus ut palma florebit; sicut cedrus Libani multiplicabitur. Alleluia. Justus germinabit sicut lilium: et florebit in aeternum ante Dominum. Alleluia.
+gospel | ref | Gospel, Matt. 20, as on July 25th, page 483.
+secret | text | ACCEPT our Gifts and Offerings, we beseech Thee, O Lord: and do Thou both cleanse us by means of these heavenly Mysteries, and of Thy mercy hear us. Through &c.
+preface | ref | Preface, No. 11, page 18.
+postcommunion | text | WE beseech Thee, O Lord, that the Heavenly Bread, with which we have been refreshed may sustain us unto life everlasting. Through &c.
+
+[sancti.05_07_st_stanislas]
+mass_reference | ref | In Easter, the Mass, Protexisti, page 306; Collect as below. Out of Easter: Mass, Sacerdotes, page 301; but Collect as follows, and Gospel, Luke 14, page 299.
+collect | text | O GOD, for Whose honour the glorious Pontiff Stanislas fell beneath the swords of the wicked : grant, we beseech Thee, that all who implore his help, may obtain a salutary effect to their petitions. Through &c. |  | Secret and P. Com., as at No. 2 for 'Martyr-Bishops.'
+
+[sancti.05_08_apparition_of_st_michael]
+mass_reference | ref | Mass as on Michaelmas-day, page 523, but with the changes proper to the Paschal Season.
+
+[sancti.05_09_st_gregory_nazianzen]
+mass_reference | ref | Mass, In medio, page 327 (Lesson, No. 1, The just shall give; Gradual, for Easter-time, No. 4; and the first Offert. and Comm.).
+
+[sancti.05_10_st_antoninus]
+mass_reference | ref | Mass, Statuit, page 323.
+collect | text | HELP us, O Lord, through the merits of blessed Antoninus Thy Confessor and Pontiff: that even as we proclaim Thee marvellous in him, so we may give glory unto Thee for Thy mercy unto ourselves. Through &c.
+commemoration_collect | text | GRANT, we beseech Thee, Almighty God, that we, who celebrate the festival of Thy blessed Martyrs Gordian and Epimachus, may have the help of their intercession with Thee. Through &c. |  | Commemoration of Sts. Gordian and Epimachus, Martyrs.
+commemoration_secret | text | ACCEPT graciously, O Lord, the Offerings dedicated unto Thee through the merits of Thy blessed Martyrs Gordian and Epimachus: and grant that they may conduce to our perpetual support. Through &c.
+commemoration_postcommunion | text | WE, who have partaken of this heavenly Food, beseech Thee, Almighty God, that, by the intercession of Thy holy Martyrs Gordian and Epimachus, we may thereby be protected against all adversities. Through &c. |  | Where the Mass is of Sts. Gordian and Epimachus, it is Sancti tui, page 308, with the preceding Prayers, and the Lesson, Apoc. 19 No. 7, page 318.
+
+[sancti.05_12_sts_nereus_achilleus_domitilla_pancras]
+introit | chant | BEHOLD, the eyes of the Lord are on them that fear Him, that hope in His mercy, alleluia: that He may deliver their souls from death, because He is our helper and protector: alleluia, alleluia. Ps. Exult, ye just, in the Lord: praise becometh the upright. | ECCE oculi Domini super timentes eum, sperantes in misericordia ejus, alleluia: ut eripiat a morte animas eorum, quoniam adjutor et protector noster est: alleluia, alleluia. Ps. Exultate, justi, in Domino: rectos decet collaudatio.
+collect | text | MAY Thy holy Martyrs Nereus, Achilles, Domitilla, and Pancras, whose solemnity we keep, ever protect us, we beseech Thee, O Lord, and render us worthy of Thy service. Through &c.
+lesson | ref | Lesson, The just shall stand &c., page 306.
+alleluia | chant | Alleluia, alleluia. This is the true brotherhood that vanquished the world's crimes: that followed Christ, and gained heaven's glorious realms. Allel. Thee the Martyrs' white-robed army praiseth, O Lord. Allel. | Alleluia, alleluia. Haec est vera fraternitas quae vicit mundi crimina: Christum secuta est, inclyta tenens regna coelestia. Alleluia. Te Martyrum candidatus laudat exercitus, Domine. Alleluia.
+gospel | ref | Gospel, John 4, page 276.
+offertory | ref | Offert., Confitebuntur coeli, page 307.
+secret | text | LET the confession of Thy holy Martyrs Nereus, Achilles, Domitilla and Pancras be pleasing unto Thee, O Lord: and both commend our Gifts, and ever implore for us Thy mercy. Through &c.
+communion | ref | Comm., Gaudete, page 309.
+postcommunion | text | WE beseech Thee, O Lord, that by the prayers of Thy blessed Martyrs Nereus, Achilles, Domitilla, and Pancras, the holy Sacraments which we have received may profit us to the increase of Thy merciful indulgence. Through &c. |  | Out of Easter-time the Mass is as follows: Introit, Salus, p. 313. Prayers as above. Epistle, No. 6, p. 318. Gradual, Gloriosus, p. 310, changing the V. at the dagger to Haec est vera. Gospel, John 4, p. 276. Offert., No. 1, and Comm. No. 2, p. 322.
+
+[sancti.05_14_st_boniface_martyr]
+mass_reference | ref | Mass, Protexisti, page 306.
+collect | text | GRANT, we beseech Thee, Almighty God, that we who celebrate the festival of blessed Boniface, Thy Martyr, may be helped by his intercession with Thee. Through &c. |  | Secret and P. Com., No. 1, for a Martyr only.
+
+[sancti.05_15_st_john_baptist_de_la_salle]
+mass_reference | ref | St. John Bapt. de la Salle; page 552A.
+
+[sancti.05_16_st_ubald]
+mass_reference | ref | Mass, Statuit, page 323.
+collect | text | DO Thou, we beseech Thee, O Lord, graciously impart unto us Thy help: and by the intercession of blessed Ubald Thy Confessor and Pontiff, stretch out over us, against all the malice of the devil, the right hand of Thy propitiation. Through &c.
+
+[sancti.05_17_st_paschal_baylon]
+mass_reference | ref | Mass, Os justi, page 331.
+collect | text | O GOD, Who didst adorn blessed Paschal Thy Confessor with a wondrous love of the Mysteries of Thy Body and Blood: mercifully grant, that, from this divine Banquet, we also may deserve to derive the same spiritual richness which he obtained, O Thou that livest &c.
+
+[sancti.05_18_st_venantius]
+mass_reference | ref | In Easter: Mass, Protexisti, page 306, the following Prayers excepted. Out of Easter: Mass, In virtute, page 302, the following Prayers, and the Gospel, Luke 14, page 299, excepted.
+collect | text | O GOD, Who hast consecrated this day by the triumph of blessed Venantius Thy Martyr, graciously hear the prayers of Thy people: and grant, that we who venerate his merits, may imitate the constancy of his faith. Through &c.
+secret | text | MAY the merits of blessed Venantius render this Oblation acceptable unto Thee, Almighty God, that, supported by his help, we may become fellow-sharers of his glory. Through &c.
+postcommunion | text | HAVING partaken of the Sacraments of everlasting life, we humbly beseech Thee, O Lord, that by the intercession for us of blessed Venantius Thy Martyr we may by means of these Sacraments obtain both pardon and grace. Through &c.
+
+[sancti.05_19_st_peter_celestine]
+mass_reference | ref | Mass, Statuit, page 323, the Collect and Gospel excepted. |  | (In England, St. Dunstan: see Appendix.)
+collect | text | O GOD, Who having uplifted blessed Peter Celestine to the height of the Supreme Pontificate, didst also teach him to renounce it for a lowly life: grant graciously, that we, following his example, may learn to despise all worldly things, and become worthy to arrive happily at the rewards promised unto the humble. Through.
+commemoration_collect | ref | Commemoration of St. Pudentiana, Virgin, from the Mass Dilexisti, page 344.
+gospel | ref | Gospel, Matt. 19, page 338.
+
+[sancti.05_20_st_bernardine_of_sienna]
+mass_reference | ref | Mass, Os justi, page 331, the Collect and Gospel excepted.
+collect | text | O LORD JESUS, Who unto blessed Bernardine Thy Confessor didst grant an eminent love of Thy holy Name: do Thou, we beseech Thee, by his merits and intercession, graciously pour down upon us the spirit of the love of Thee, Who livest and reignest &c.
+gospel | ref | Gospel, Matt. 19, page 338.
+
+[sancti.05_24_our_lady_help_of_christians]
+mass_reference | ref | Mass, Salve, No. V. (from Pentecost to Advent), page 290, but with the special Collect, Secret, and P. Com. there provided. In Easter-time the usual alleluias are added in the Introit, Offert., and Comm.; and instead of the Gradual, Benedicta, there is said the verse, Alleluia, alleluia, Virga Jesse &c., page 290. |  | Where authorized.
+
+[sancti.05_25_st_gregory_vii]
+mass_reference | ref | Mass, Statuit, page 323, the Collect and Gospel excepted. |  | (In England, St. Aldhelm: see Appendix.)
+collect | text | O GOD, the might of them that trust in Thee, Who didst strengthen blessed Gregory Thy Confessor and Pontiff with a valiant constancy for the defence of the liberty of the Church : grant us, through his example and prayers, to overcome valiantly all that is opposed to us. Through &c.
+gospel | ref | Gospel, Matt. 24, page 327.
+commemoration_collect | text | GRANT, we beseech Thee, Almighty God, that we who celebrate the festival of blessed Urban Thy Martyr and Pontiff, may have the help of his intercession with Thee. Through &c. |  | Commemoration of St. Urban I., Pope and Martyr.
+commemoration_secret | text | MAY this Offering, we beseech Thee, O Lord, cleanse away our offences : and sanctify both the minds and bodies of Thy servants about to celebrate this Sacrifice. Through.
+commemoration_postcommunion | text | REFRESHED by participation in this sacred Gift, we beseech Thee, O Lord our God, that blessed Urban Thy Martyr and Pontiff interceding, we may experience the effect of the worship which we perform. Through &c.
+
+[sancti.05_26_st_philip_neri]
+introit | chant | THE charity of God is poured abroad in our hearts by His indwelling Spirit within us. [Alleluia, alleluia.] Ps. Bless the Lord, O my soul: and all that is within me, bless His holy Name. | CARITAS Dei diffusa est in cordibus nostris per inhabitantem Spiritum ejus in nobis. [All., all.] Ps. Benedic, anima mea, Domino: et omnia quae intra me sunt, nomini sancto ejus. | (In England, St. Augustin: see Appendix, page 611.)
+collect | text | O GOD, Who didst exalt blessed Philip Thy Confessor to the glory of Thy Saints: grant graciously, that we, who joyfully celebrate his festival, may profit by the example of his virtues. Through &c.
+commemoration_collect | ref | Commemoration of St. Eleutherius, Pope and Martyr, from the Mass, Statuit, page 298.
+lesson | ref | Lesson, No. 2, page 328, I desired, and there was given to me &c.
+gradual | chant | Come, children, hearken unto me: the fear of the Lord I will teach you. Come ye near to Him and be enlightened: and your faces shall not be confounded. Alleluia, allel. From above hath He sent fire into my bones, and instructed me. Alleluia. | Venite, filii, audite me: timorem Domini docebo vos. Accedite ad eum, et illuminamini, et facies vestrae non confundentur. Alleluia, alleluia. De excelso misit ignem in ossibus meis, et erudivit me. Alleluia. | 1. Grad., out of Easter.
+alleluia | chant | My heart hath grown hot within me: and in my musing shall a fire flame out. Alleluia. | Concaluit cor meum intra me: et in meditatione mea exardescet ignis. Alleluia. | 2. In Easter-time the Gradual is said from the asterisk only, and then,
+gospel | ref | Gospel, Luke 12, Let your loins, page 333.
+offertory | chant | I have run the way of Thy commandments: when Thou didst enlarge my heart. (All.) | Viam mandatorum tuorum cucurri: cum dilatasti cor meum. (Alleluia.)
+secret | text | LOOK down, we beseech Thee, O Lord, and be appeased by this Sacrifice : and grant that the Holy Ghost may inflame us with that fire wherewith He so marvellously pierced the heart of blessed Philip. Through our Lord ... in the unity of the same H. G. &c.
+commemoration_secret | ref | Comm., p. 300.
+communion | chant | My heart and my flesh have exulted towards the living God. (Alleluia.) | Cor meum et caro mea exultaverunt in Deum vivum. (Alleluia.)
+postcommunion | text | WE, who have been fed on the delights of heaven, beseech Thee, O Lord, that by the merits of blessed Philip Thy Confessor, and by imitation of him, we may ever desire those things on which we truly live. Through &c.
+commemoration_postcommunion | ref | Commem., page 301.
+
+[sancti.05_27_st_bede]
+mass_reference | ref | Mass, In medio, page 327, the Collect excepted.
+collect | text | O GOD, Who dost enlighten Thy Church by the learning of blessed Bede Thy Confessor and Doctor: mercifully grant, that we Thy servants may ever gain instruction from his wisdom, and be helped by his merits. Through &c.
+commemoration_collect | ref | Commemoration of St. John I., Pope and Martyr, from the Mass, Sacerdotes Dei, page 301. In Easter-time the Mass of St. John is Protexisti, p. 306, with the Prayers as at No. 2 for a Mart.-Bishop.
+
+[sancti.05_28_st_augustine_of_canterbury]
+mass_reference | ref | Introit, Grad., Offert., and Comm. from the Mass, Sacerdotes, p. 325. |  | (In England, Bd. Margaret Pole.)
+collect | text | O GOD, Who, by the preaching and miracles of blessed Augustine Thy Confessor and Pontiff, wast pleased to spread the light of the true faith upon the people of England: grant, by his intercession, that the hearts of those who have wandered away may return to the unity of Thy Truth, and that we may all be of one mind in Thy will. Through &c.
+epistle | reading | dr:1Thess. 2:2-9
+gospel | ref | Gospel, Luke 10, The Lord appointed, page 297.
+secret | text | WE offer this Sacrifice unto Thee, O Lord, on the festival of blessed Augustine thy Confessor and Pontiff, humbly beseeching that the lost sheep may be brought back to the one fold, and be fed from this salutary Food. Through &c.
+postcommunion | text | REFRESHED by this salutary Victim, we suppliantly beseech Thee, O Lord, that through the interceding prayers of blessed Augustine, It may in every place be duly offered up unto Thy Name. Through &c.
+
+[sancti.05_29_st_mary_magdalen_of_pazzi]
+mass_reference | ref | Mass, Dilexisti, page 344.
+collect | text | O GOD, the lover of Virginity, Who with heavenly gifts didst adorn blessed Mary Magdalen, that Virgin burning with Thy love: grant that we may imitate the purity and charity of her whose festival we joyfully celebrate. Through &c.
+
+[sancti.05_30_st_felix_i]
+mass_reference | ref | Mass, in Easter-time, Protexisti, p. 306, prayers, No. 1. Out of Easter, Statuit, p. 298. |  | (In England, St. Eleutherius, Pope and Martyr. In Easter, Mass, Protexisti, p. 306, prayers, No. 1; out of Easter, Statuit, p. 298.)
+
+[sancti.05_31_st_angela_merici]
+mass_reference | ref | Mass, Dilexisti, page 344.
+collect | text | O GOD, Who wert pleased that by means of blessed Angela a new company of holy Virgins should flower forth in Thy Church: grant us, by her intercession, an angelic manner of life: that, renouncing all things earthly, we may worthily attain unto the joys of everlasting life. Through &c.
+commemoration_collect | ref | Commem. of St. Petronilla, Virg.; Mass, Vultum, p. 346.
+secret | text | MAY the Sacrifice which we offer unto Thee, O Lord, in honour of the memory of blessed Angela, both implore for us the pardon of our offences, and conciliate unto us the gifts of Thy grace. Through &c.
+postcommunion | text | REFRESHED by this heavenly Food, we suppliantly entreat Thee, O Lord, that, through the prayers of blessed Angela, and by imitation of her, we, cleansed from every stain, may please Thee both in mind and in body. Through &c.
 """
 
 _MANUAL = _parse_manual(MANUAL_MASSES_TEXT)

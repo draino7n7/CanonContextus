@@ -702,6 +702,19 @@ def parts_to_nodes(
         )
         if citations:
             node["citations"] = citations
+        elif local_id.startswith("sancti.05_") and node.get("citations"):
+            filtered = [
+                c for c in node["citations"]
+                if not (
+                    str(c.get("target", "")).startswith("douay-rheims:")
+                    and c.get("raw")
+                    and re.search(rf"{re.escape(str(c['raw']))}\s*,\s*Pope\b", text)
+                )
+            ]
+            if filtered:
+                node["citations"] = filtered
+            else:
+                node.pop("citations", None)
         nodes.append(node)
     return nodes
 
@@ -915,6 +928,9 @@ def resolve_sancti_cross_references(
                     if pkey == "198" and ("rogation" in low_t or "litany" in low_t) and "roman-missal:rogation_days.intro" in all_node_targets:
                         _add("roman-missal:rogation_days.intro", f"Proper of the Season p. {m.group(1)}")
                         continue
+                if nid.startswith("roman-missal:sancti.05_") and pkey == "59" and "dec. 27" in prefix_ctx.lower() and "roman-missal:st_john_evangelist.intro" in all_node_targets:
+                    _add("roman-missal:st_john_evangelist.intro", f"Proper of the Season p. {m.group(1)}")
+                    continue
                 t_mass = mts.resolve_book_page_to_mass(pkey, context=prefix_ctx)
                 if t_mass:
                     cand = _match_sancti_specific_part(prefix_ctx, t_mass)
@@ -964,6 +980,61 @@ def resolve_sancti_cross_references(
                     matched_apr = next((tgt for pk, cond, tgt in apr_map if pkey == pk and cond and tgt in all_node_targets), None)
                     if matched_apr:
                         _add(matched_apr, f"Roman Missal p. {m.group(1)}")
+                        continue
+                if nid.startswith("roman-missal:sancti.05_"):
+                    low_ctx = prefix_ctx.lower()
+                    is_may24 = node.get("mass_id") == "sancti.05_24_our_lady_help_of_christians"
+                    is_may26 = node.get("mass_id") == "sancti.05_26_st_philip_neri"
+                    if pkey == "290" and is_may24 and "salve" in low_ctx:
+                        for tgt in (
+                            "roman-missal:commune.bvm_pentecost_to_advent.introit",
+                            "roman-missal:commune.bvm_pentecost_to_advent.collect_help_of_christians",
+                            "roman-missal:commune.bvm_pentecost_to_advent.secret_help_of_christians",
+                            "roman-missal:commune.bvm_pentecost_to_advent.postcommunion_help_of_christians",
+                        ):
+                            _add(tgt, f"Roman Missal p. {m.group(1)}")
+                        continue
+                    if pkey == "322" and "no. 1" in low_ctx and "no. 2" in low_ctx:
+                        for tgt in (
+                            "roman-missal:commune.many_martyrs_supplements.offertory_1",
+                            "roman-missal:commune.many_martyrs_supplements.communion_2",
+                        ):
+                            _add(tgt, f"Roman Missal p. {m.group(1)}")
+                        continue
+                    may_map: Tuple[Tuple[str, bool, str], ...] = (
+                        ("290", "virga jesse" in low_ctx, "roman-missal:commune.bvm_easter_to_pentecost.alleluia"),
+                        ("295", "constitues" in low_ctx, "roman-missal:commune.apostles.gradual_1"),
+                        ("300", is_may26 and "comm." in low_ctx, "roman-missal:commune.one_martyr_bishop_1.secret"),
+                        ("301", is_may26 and "commem" in low_ctx, "roman-missal:commune.one_martyr_bishop_1.postcommunion"),
+                        ("306", "just shall stand" in low_ctx, "roman-missal:commune.one_martyr_easter.lesson"),
+                        ("307", "confitebuntur" in low_ctx, "roman-missal:commune.one_martyr_easter.offertory"),
+                        ("308", "sancti tui" in low_ctx, "roman-missal:commune.many_martyrs_easter.introit"),
+                        ("309", "gaudete" in low_ctx, "roman-missal:commune.many_martyrs_easter.communion"),
+                        ("310", "gloriosus" in low_ctx, "roman-missal:commune.many_martyrs_1.gradual"),
+                        ("312", "sapientiam" in low_ctx, "roman-missal:commune.many_martyrs_2.introit"),
+                        ("313", "salus" in low_ctx, "roman-missal:commune.many_martyrs_3.introit"),
+                        ("318", "apoc" in low_ctx or "no. 7" in low_ctx, "roman-missal:commune.many_martyrs_supplements.lesson_7"),
+                        ("318", "no. 6" in low_ctx, "roman-missal:commune.many_martyrs_supplements.epistle_6"),
+                        ("323", "statuit" in low_ctx, "roman-missal:commune.confessor_bishop_1.introit"),
+                        ("325", "sacerdotes" in low_ctx, "roman-missal:commune.confessor_bishop_2.introit"),
+                        ("326", "graciously hearken" in low_ctx, "roman-missal:commune.confessor_bishop_2.collect"),
+                        ("327", "in medio" in low_ctx, "roman-missal:commune.doctors.introit"),
+                        ("327", "may the yearly" in low_ctx, "roman-missal:commune.confessor_bishop_2.secret"),
+                        ("327", "rewarder" in low_ctx, "roman-missal:commune.confessor_bishop_2.postcommunion"),
+                        ("327", "matt. 24" in low_ctx, "roman-missal:commune.confessor_bishop_2.gospel"),
+                        ("328", "no. 1" in low_ctx or "just shall give" in low_ctx, "roman-missal:commune.doctors.lesson_1"),
+                        ("328", "no. 2" in low_ctx or "i desired" in low_ctx, "roman-missal:commune.doctors.lesson_2"),
+                        ("329", "no. 2" in low_ctx or "ecce sacerdos" in low_ctx, "roman-missal:commune.doctors.gradual_2"),
+                        ("331", "os justi" in low_ctx, "roman-missal:commune.confessor_not_bishop_1.introit"),
+                        ("333", "luke 12" in low_ctx or "let your loins" in low_ctx, "roman-missal:commune.confessor_not_bishop_1.gospel"),
+                        ("344", "dilexisti" in low_ctx, "roman-missal:commune.virgin_not_martyr_1.introit"),
+                        ("346", "vultum" in low_ctx, "roman-missal:commune.virgin_not_martyr_2.introit"),
+                        ("348", "cognovi" in low_ctx, "roman-missal:commune.holy_woman_not_martyr.introit"),
+                        ("350", "1 tim" in low_ctx or "epistle" in low_ctx, "roman-missal:commune.holy_woman_not_martyr.epistle_2"),
+                    )
+                    matched_may = next((tgt for pk, cond, tgt in may_map if pkey == pk and cond and tgt in all_node_targets), None)
+                    if matched_may:
+                        _add(matched_may, f"Roman Missal p. {m.group(1)}")
                         continue
                 cv_mass = cvs.resolve_commune_votive_page_to_mass(pkey, context=prefix_ctx)
                 if cv_mass:
