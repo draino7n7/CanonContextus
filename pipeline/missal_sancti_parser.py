@@ -624,7 +624,7 @@ def parts_to_nodes(
                 scripture_refs = [
                     missal_sancti_repairs.normalize_cue(f"{re.sub(r'^Wisdom\b', 'Wisd.', m.group(1))}.")
                     for m in re.finditer(
-                        r"\b((?:[12]\s*)?(?:Matt|Mark|Luke|John|Acts|Rom|Cor|Gal|Eph|Phil|Col|Thess|Tim|Titus|Heb|Jas|Pet(?:er)?|Ecclus|Prov|Wisd?(?:om)?|Isa)\.?[ \t]+\d{1,3})\b",
+                        r"\b((?:[12]\s*)?(?:Matt|Mark|Luke|John|Acts|Rom|Cor|Gal|Eph|Phil|Col|Thess|Tim|Titus|Heb|Jas|Pet(?:er)?|Ecclus|Prov|Wisd?(?:om)?|Isa|Ezech|Apoc)\.?[ \t]+\d{1,3})\b",
                         text,
                     )
                 ]
@@ -649,7 +649,15 @@ def parts_to_nodes(
                     valid_dr_nodes=valid_dr_nodes, citation_sources=[cue_text],
                 )
                 citations = list(probe.get("citations", []))
-                text = aligner.dr_reference_text(restorer.corpus, _dr_targets(citations), pad=0)
+                dr_tgts = _dr_targets(citations)
+                exact_parts: List[str] = []
+                for tgt in dr_tgts:
+                    parts_t = tgt.split(":", 1)[1].split(".")
+                    if len(parts_t) == 3 and parts_t[1].isdigit() and parts_t[2].isdigit():
+                        vtxt = restorer.corpus.dr_verses.get((parts_t[0], int(parts_t[1]), int(parts_t[2])))
+                        if vtxt:
+                            exact_parts.append(vtxt)
+                text = " ".join(exact_parts) if exact_parts else aligner.dr_reference_text(restorer.corpus, dr_tgts, pad=0)
                 text = _finish_punct(missal_sancti_repairs.apply_node_errata(local_id, text))
                 dr_labels = [str(c["label"]) for c in citations if str(c.get("target", "")).startswith("douay-rheims:") and c.get("label")]
                 if dr_labels:
@@ -899,6 +907,14 @@ def resolve_sancti_cross_references(
                 if ordo_tgt:
                     _add(ordo_tgt, f"Ordinary of the Mass p. {m.group(1)}")
             elif 33 <= pnum <= 285:
+                if nid.startswith("roman-missal:sancti.04_"):
+                    low_t = prefix_ctx.lower()
+                    if pkey == "192" and ("amen, amen" in low_t or "weep" in low_t) and "roman-missal:easter_3.gospel" in all_node_targets:
+                        _add("roman-missal:easter_3.gospel", f"Proper of the Season p. {m.group(1)}")
+                        continue
+                    if pkey == "198" and ("rogation" in low_t or "litany" in low_t) and "roman-missal:rogation_days.intro" in all_node_targets:
+                        _add("roman-missal:rogation_days.intro", f"Proper of the Season p. {m.group(1)}")
+                        continue
                 t_mass = mts.resolve_book_page_to_mass(pkey, context=prefix_ctx)
                 if t_mass:
                     cand = _match_sancti_specific_part(prefix_ctx, t_mass)
@@ -923,12 +939,38 @@ def resolve_sancti_cross_references(
                     if pkey == "347" and node.get("mass_id") == "sancti.03_06_sts_perpetua_and_felicitas" and "roman-missal:commune.holy_woman_martyr_not_virgin.introit" in all_node_targets:
                         _add("roman-missal:commune.holy_woman_martyr_not_virgin.introit", f"Roman Missal p. {m.group(1)}")
                         continue
+                if nid.startswith("roman-missal:sancti.04_"):
+                    low_ctx = prefix_ctx.lower()
+                    apr_map: Tuple[Tuple[str, bool, str], ...] = (
+                        ("295", "mihi autem" in low_ctx, "roman-missal:commune.apostles.introit"),
+                        ("302", "in virtute" in low_ctx, "roman-missal:commune.one_martyr_not_bishop_1.introit"),
+                        ("304", "laetabitur" in low_ctx, "roman-missal:commune.one_martyr_not_bishop_2.introit"),
+                        ("305", "mindful" in low_ctx, "roman-missal:commune.one_martyr_not_bishop_2.epistle"),
+                        ("307", "mart" in low_ctx or "secret" in low_ctx, "roman-missal:commune.one_martyr_easter.secret_1"),
+                        ("308", "sancti tui" in low_ctx, "roman-missal:commune.many_martyrs_easter.introit"),
+                        ("309", "intret" in low_ctx, "roman-missal:commune.many_martyrs_1.introit"),
+                        ("318", "apoc" in low_ctx or "no. 7" in low_ctx, "roman-missal:commune.many_martyrs_supplements.lesson_7"),
+                        ("321", "no. 4" in low_ctx or "gospel" in low_ctx, "roman-missal:commune.many_martyrs_supplements.gospel_4"),
+                        ("326", "sacerdotes" in low_ctx, "roman-missal:commune.confessor_bishop_2.collect"),
+                        ("327", "in medio" in low_ctx, "roman-missal:commune.doctors.introit"),
+                        ("328", "no. 1" in low_ctx or "just shall give" in low_ctx, "roman-missal:commune.doctors.lesson_1"),
+                        ("329", "no. 1" in low_ctx or "os justi" in low_ctx, "roman-missal:commune.doctors.gradual_1"),
+                        ("330", "no. 4" in low_ctx or "easter" in low_ctx, "roman-missal:commune.doctors.alleluia"),
+                        ("331", "os justi" in low_ctx, "roman-missal:commune.confessor_not_bishop_1.introit"),
+                        ("334", "gain" in low_ctx or "epistle" in low_ctx, "roman-missal:commune.confessor_not_bishop_1.epistle_2"),
+                        ("335", "justus ut palma" in low_ctx, "roman-missal:commune.confessor_not_bishop_2.introit"),
+                        ("344", "dilexisti" in low_ctx, "roman-missal:commune.virgin_not_martyr_1.introit"),
+                    )
+                    matched_apr = next((tgt for pk, cond, tgt in apr_map if pkey == pk and cond and tgt in all_node_targets), None)
+                    if matched_apr:
+                        _add(matched_apr, f"Roman Missal p. {m.group(1)}")
+                        continue
                 cv_mass = cvs.resolve_commune_votive_page_to_mass(pkey, context=prefix_ctx)
                 if cv_mass:
                     cand = _match_sancti_specific_part(prefix_ctx, cv_mass)
                     if cand and cand in all_node_targets:
                         _add(cand, f"Roman Missal p. {m.group(1)}")
-                    elif f"roman-missal:{cv_mass}.lesson" in all_node_targets and "epistle" in prefix_ctx.lower():
+                    elif f"roman-missal:{cv_mass}.lesson" in all_node_targets and ("epistle" in prefix_ctx.lower() or (nid.startswith("roman-missal:sancti.04_") and "lesson" in prefix_ctx.lower())):
                         _add(f"roman-missal:{cv_mass}.lesson", f"Roman Missal p. {m.group(1)}")
                     elif cv_mass in all_mass_first_nodes:
                         _add(all_mass_first_nodes[cv_mass], f"Roman Missal p. {m.group(1)}")

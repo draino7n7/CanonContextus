@@ -302,7 +302,7 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
 
         self.assertEqual(self.manifest["work_title"], entry["work_title"])
         self.assertEqual(self.manifest["division_count"], 7)
-        self.assertEqual(self.manifest["mass_count"], 224 + 21 + 22 + 18 + 15)
+        self.assertEqual(self.manifest["mass_count"], 224 + 21 + 22 + 18 + 15 + 16)
         self.assertEqual(self.manifest["node_count"], 2307 + len(self.sancti["nodes"]))
         self.assertEqual(entry["node_count"], self.manifest["node_count"])
         self.assertEqual(entry["division_count"], 7)
@@ -998,11 +998,11 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         self.assertEqual(payload["work_title"], self.manifest["work_title"])
         expected = [s.mass_id for s in missal_sancti_spec.specs_for_slice(1)]
         expected += [s.mass_id for s in missal_sancti_spec.specs_for_slice(2)]
-        expected += [s.mass_id for s in missal_sancti_spec.specs_for_slice(3, ("03",))]
+        expected += [s.mass_id for s in missal_sancti_spec.specs_for_slice(3)]
         self.assertEqual([m["mass_id"] for m in payload["mass_index"]], expected)
-        self.assertEqual(len(expected), 21 + 22 + 18 + 15)
+        self.assertEqual(len(expected), 21 + 22 + 18 + 15 + 16)
         self.assertEqual(len(set(expected)), len(expected))
-        self.assertTrue(all(m["feast_date"][:2] in {"11", "12", "01", "02", "03"} for m in payload["mass_index"]))
+        self.assertTrue(all(m["feast_date"][:2] in {"11", "12", "01", "02", "03", "04"} for m in payload["mass_index"]))
 
         by_mass: dict[str, list[dict]] = {}
         for node in payload["nodes"]:
@@ -1238,6 +1238,90 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         perpetua = next(n for n in by_mass["sancti.03_06_sts_perpetua_and_felicitas"] if n["id"].endswith(".mass_reference"))
         self.assertIn("roman-missal:commune.holy_woman_martyr_not_virgin.introit", {c["target"] for c in perpetua["citations"]})
 
+    def test_sancti_april_and_slice3_complete_and_verified(self) -> None:
+        apr = [s.mass_id for s in missal_sancti_spec.specs_for_slice(3, ("04",))]
+        self.assertEqual(len(apr), 16)
+        self.assertEqual(len(set(apr)), 16)
+        emitted_apr = [m["mass_id"] for m in self.sancti["mass_index"] if m["feast_date"].startswith("04-")]
+        self.assertEqual(emitted_apr, apr)
+
+        slice3 = [s.mass_id for s in missal_sancti_spec.specs_for_slice(3)]
+        self.assertEqual(len(slice3), 31)
+        emitted_s3 = [
+            m["mass_id"] for m in self.sancti["mass_index"]
+            if m["feast_date"].startswith(("03-", "04-"))
+        ]
+        self.assertEqual(emitted_s3, slice3)
+
+        by_mass: dict[str, list[dict]] = {}
+        for node in self.sancti["nodes"]:
+            by_mass.setdefault(node["mass_id"], []).append(node)
+        for mass_id in apr:
+            self.assertIn(mass_id, by_mass, mass_id)
+            self.assertTrue(all(n["text"] for n in by_mass[mass_id]), mass_id)
+            self.assertFalse([n["id"] for n in by_mass[mass_id] if n["id"].endswith(".intro")])
+
+        idx_map = {m["mass_id"]: m for m in self.sancti["mass_index"]}
+        self.assertEqual(idx_map["sancti.04_25_st_mark"]["roman_station"], "St. Peter's")
+        self.assertEqual(idx_map["sancti.04_30_st_catherine_of_sienna"]["mass_title"], "St. Catherine of Sienna, Virgin")
+
+        # Apr. 11 St. Leo I
+        leo = {n["id"].split(".")[-1]: n for n in by_mass["sancti.04_11_st_leo_i"]}
+        for part in ("introit", "collect", "lesson", "gospel", "offertory", "communion"):
+            self.assertIn(part, leo, part)
+        self.assertIn("roman-missal:commune.doctors.introit", {c["target"] for c in leo["introit"]["citations"]})
+        self.assertIn("roman-missal:commune.confessor_bishop_2.collect", {c["target"] for c in leo["collect"]["citations"]})
+        self.assertIn("roman-missal:commune.doctors.lesson_1", {c["target"] for c in leo["lesson"]["citations"]})
+        self.assertIn("roman-missal:commune.doctors.gradual_1", {c["target"] for c in leo["lesson"]["citations"]})
+        self.assertIn("roman-missal:commune.doctors.alleluia", {c["target"] for c in leo["lesson"]["citations"]})
+        self.assertIn("douay-rheims:Matt.16", {c["target"] for c in leo["gospel"]["citations"]})
+        self.assertIn("roman-missal:commune.confessor_bishop_1.offertory", {c["target"] for c in leo["offertory"]["citations"]})
+        self.assertIn("roman-missal:commune.confessor_bishop_2.communion", {c["target"] for c in leo["communion"]["citations"]})
+
+        # Apr. 23 St. George
+        george = {n["id"].split(".")[-1]: n for n in by_mass["sancti.04_23_st_george"]}
+        for part in ("mass_reference", "collect", "epistle", "secret", "postcommunion"):
+            self.assertIn(part, george, part)
+        self.assertIn("roman-missal:commune.one_martyr_easter.introit", {c["target"] for c in george["mass_reference"]["citations"]})
+        self.assertIn("roman-missal:commune.one_martyr_not_bishop_2.epistle", {c["target"] for c in george["epistle"]["citations"]})
+        self.assertIn("Octave of St. George", " ".join(george["postcommunion"].get("rubrics", [])))
+
+        # Apr. 25 St. Mark the Evangelist ('The Greater Litanies')
+        mark = {n["id"].split(".")[-1]: n for n in by_mass["sancti.04_25_st_mark"]}
+        for part in ("mass_reference", "collect", "lesson", "gospel", "secret", "preface", "postcommunion"):
+            self.assertIn(part, mark, part)
+        mark_ref_tgts = {c["target"] for c in mark["mass_reference"]["citations"]}
+        self.assertIn("roman-missal:rogation_days.intro", mark_ref_tgts)
+        self.assertIn("roman-missal:commune.one_martyr_easter.introit", mark_ref_tgts)
+        self.assertIn("roman-missal:commune.apostles.introit", mark_ref_tgts)
+        self.assertIn("douay-rheims:Ezek.1", {c["target"] for c in mark["lesson"]["citations"]})
+        self.assertIn("roman-missal:commune.apostles.lesson", {c["target"] for c in mark["lesson"]["citations"]})
+        self.assertIn("douay-rheims:Luke.10", {c["target"] for c in mark["gospel"]["citations"]})
+        self.assertIn("roman-missal:commune.apostles.gospel", {c["target"] for c in mark["gospel"]["citations"]})
+        self.assertIn("roman-missal:ordo.prefaces.11_apostles", {c["target"] for c in mark["preface"]["citations"]})
+
+        # Apr. 28 St. Paul of the Cross non-contiguous 1 Cor. 1:17-25, 30 (omitting vv. 26-29)
+        paul_ep = next(n for n in by_mass["sancti.04_28_st_paul_of_the_cross"] if n["id"].endswith(".epistle"))
+        ep_targets = {t for c in paul_ep["citations"] for t in c.get("targets", [])}
+        self.assertIn("douay-rheims:1Cor.1.17", ep_targets)
+        self.assertIn("douay-rheims:1Cor.1.25", ep_targets)
+        self.assertIn("douay-rheims:1Cor.1.30", ep_targets)
+        self.assertNotIn("douay-rheims:1Cor.1.26", ep_targets)
+        self.assertNotIn("For see your vocation", paul_ep["text"])
+        self.assertIn("stumbling-block", paul_ep["text"])
+        self.assertIn("Feast of St. Justin, April 14", paul_ep["text"])
+
+        # Apr. 14 St. Justin forward ref to Apr. 28, Apr. 17 to Easter 3 Gospel, Apr. 22 to Apoc. 19, Apr. 30 to Apr. 23
+        justin_ep = next(n for n in by_mass["sancti.04_14_st_justin"] if n["id"].endswith(".epistle"))
+        self.assertIn("roman-missal:sancti.04_28_st_paul_of_the_cross.epistle", {c["target"] for c in justin_ep["citations"]})
+        anicetus = next(n for n in by_mass["sancti.04_17_st_anicetus"] if n["id"].endswith(".mass_reference"))
+        self.assertIn("roman-missal:easter_3.gospel", {c["target"] for c in anicetus["citations"]})
+        soter = next(n for n in by_mass["sancti.04_22_sts_soter_and_caius"] if n["id"].endswith(".mass_reference"))
+        self.assertIn("douay-rheims:Rev.19", {c["target"] for c in soter["citations"]})
+        cath = next(n for n in by_mass["sancti.04_30_st_catherine_of_sienna"] if n["id"].endswith(".mass_reference"))
+        self.assertIn("roman-missal:sancti.04_23_st_george.mass_reference", {c["target"] for c in cath["citations"]})
+        self.assertIn("roman-missal:commune.virgin_not_martyr_1.introit", {c["target"] for c in cath["citations"]})
+
     def test_sancti_manual_part_and_node_override_mechanism(self) -> None:
         import missal_sancti_repairs as repairs
 
@@ -1306,7 +1390,8 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         self.assertTrue(any(t.startswith("roman-missal:ordo.preparatory.") for t in internal))
         # forward links to later slices stay inactive until those Masses are emitted
         self.assertTrue([t for t in internal if t.startswith("roman-missal:sancti.03_")])
-        self.assertFalse([t for t in internal if t.startswith("roman-missal:sancti.04_")])
+        self.assertTrue([t for t in internal if t.startswith("roman-missal:sancti.04_")])
+        self.assertFalse([t for t in internal if t.startswith("roman-missal:sancti.05_")])
         thomas = [n for n in self.sancti["nodes"] if n["id"] == "roman-missal:sancti.12_21_st_thomas.postcommunion"][0]
         targets = {c["target"] for c in thomas["citations"]}
         self.assertTrue(any(t.startswith("roman-missal:christmas_vigil.") for t in targets))

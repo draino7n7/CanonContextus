@@ -6600,6 +6600,22 @@ SANCTI_LATIN_WORDS = frozenset(
        "potentem", "poterunt", "praecisum", "praelia", "praeliaris", "protectionem", "pugnator", "pullulant",
        "rami", "recto", "rursum", "sprevit", "subtus", "superveniet", "timeat", "undique", "virescit", "vocabis"}
 )
+# Proper of the Saints (Winter-Spring, slice 3b, April): verified printed words.
+SANCTI_ENGLISH_WORDS = frozenset(
+    SANCTI_ENGLISH_WORDS
+    | {"apr", "ardour", "bounden", "discard", "dominican", "elphege", "fragrance", "harding", "maximus",
+       "mellitus", "redolent", "richard", "sally", "sapientia", "seraphic", "tendered", "uplift", "valerian"}
+)
+SANCTI_LATIN_WORDS = frozenset(
+    SANCTI_LATIN_WORDS
+    | {"abscondita", "aliquid", "all", "ambulate", "cognovissent", "coheredes", "compatimur",
+       "conglorificemur", "crucifixissent", "crucifixum", "detrimentum", "dilectione", "egenum",
+       "eminentem", "existimo", "exultantes", "fabulationes", "gaudeatis", "heredes", "intelligit",
+       "judicavi", "liberabit", "loquimur", "mortuus", "mysterio", "narraverunt", "nemo", "novit",
+       "passionibus", "pauperem", "perdam", "praedestinavit", "prudentiam", "prudentium", "reddet",
+       "relinquens", "reposita", "reprobabo", "revelatione", "sapientium", "scire", "sequamini",
+       "stultitia", "tradidit", "vanae", "vivant", "vivunt"}
+)
 MISSAL_ENGLISH_WORDS = frozenset(MISSAL_ENGLISH_WORDS | SANCTI_ENGLISH_WORDS)
 ENGLISH_EMBEDDED_LATIN_RUBRICS = frozenset(ENGLISH_EMBEDDED_LATIN_RUBRICS | SANCTI_EMBEDDED_LATIN_RUBRICS)
 MISSAL_LATIN_WORDS = frozenset(MISSAL_LATIN_WORDS | SANCTI_LATIN_WORDS)
