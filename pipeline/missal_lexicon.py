@@ -6629,6 +6629,27 @@ SANCTI_LATIN_WORDS = frozenset(
        "erudivit", "exardescet", "ferens", "inhabitantem", "mandatorum", "meditatione",
        "ossibus", "philippe", "pondera", "sustinere", "tanto", "timentes", "timorem", "videt"}
 )
+# Proper of the Saints (Winter-Spring, slice 4b, June): verified printed words.
+SANCTI_ENGLISH_WORDS = frozenset(
+    SANCTI_ENGLISH_WORDS
+    | {"alban", "athirst", "botolph", "botulph", "brightly", "clerks", "commun", "coram",
+       "crescentia", "disturbances", "erasmus", "etheldreda", "exultabunt", "franciscan",
+       "gems", "germany", "girdedst", "gloriabuntur", "jun", "kostka", "loquetur", "mainz",
+       "modestus", "multae", "opponents", "penitence", "posuerunt", "prayerful", "precursor",
+       "premonstratensians", "relinquish", "scio", "cui", "terram", "tribulationes", "unclose",
+       "walkedst", "wroughtest", "york"}
+)
+SANCTI_LATIN_WORDS = frozenset(
+    SANCTI_LATIN_WORDS
+    | {"abscondisti", "acutum", "antequam", "audietur", "cera", "certamine", "cervus",
+       "clamoris", "cognoscetur", "comedit", "confirmasti", "confirmatus", "declinabo",
+       "desiderat", "effuso", "electam", "elegisti", "eritis", "exires", "expectatione",
+       "exprobramini", "exultabo", "fletus", "fluvium", "formarem", "fortem", "generabunt",
+       "herodis", "inhabitabit", "innocentiam", "inundantem", "judaeorum", "liquescens",
+       "matris", "minuisti", "nunquam", "parare", "pars", "pauperibus", "potuit", "praeibis",
+       "protexit", "requiescet", "sagittam", "sanctificavi", "sedi", "solve", "jubente", "catenas",
+       "pateant", "tegumento", "tetigit", "torrentem", "vici", "violari", "vocaberis", "zelus"}
+)
 MISSAL_ENGLISH_WORDS = frozenset(MISSAL_ENGLISH_WORDS | SANCTI_ENGLISH_WORDS)
 ENGLISH_EMBEDDED_LATIN_RUBRICS = frozenset(ENGLISH_EMBEDDED_LATIN_RUBRICS | SANCTI_EMBEDDED_LATIN_RUBRICS)
 MISSAL_LATIN_WORDS = frozenset(MISSAL_LATIN_WORDS | SANCTI_LATIN_WORDS)

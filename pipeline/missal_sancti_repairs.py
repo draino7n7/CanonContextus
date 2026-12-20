@@ -599,6 +599,75 @@ apostles of Christ: but => Apostles of Christ: but
 children: So desirous of you, => children. So being desirous of you,
 because you were become => because ye were become
 For you remember, => For ye remember,
+# ---- Slice 4b (June): Westminster-vs-DR diff errata for `dr:` readings ----
+[sancti.06_04_st_francis_caracciolo.lesson]
+But the just man => THE just man
+years: but the understanding of a man is grey hairs. And a spotless life is old age. He pleased God and was beloved, and living among sinners he was translated. => years; but the understanding of a man is grey hairs, and a spotless life is old age. He pleased God, and was beloved: and living among sinners, was translated.
+time: For his soul pleased God: therefore he hastened to bring him out of the midst of iniquities: but the people see this, and understand not, nor lay up such things in their hearts: That the grace of God, and his mercy is with his saints, and that he hath respect to his chosen. => time: for his soul pleased God: therefore hastened He to bring him out of the midst of iniquities. (What follows is added only on the Feast of St. Stanislas Kostka, or when specially directed.) But the people see this, and understand not, nor lay up such things in their hearts, that the grace of God, and His mercy is with His saints, and that He hath respect to His Elect.
+[sancti.06_05_st_boniface_of_mainz.lesson]
+Let us now praise men of renown, and our fathers in their generation. The Lord hath wrought great glory through his magnificence => LET us praise the men of renown, and our fathers in their generation. The Lord hath wrought great glory through His magnificence
+prophets, And ruling => prophets, and ruling
+scriptures. Rich men in virtue, studying beautifulness: => Scriptures. Men rich in virtue, lovers of beautifulness:
+And there are some, of whom there is no memorial: who are perished, as if they had never been: and are become as if they had never been born, and their children with them. But these were men of mercy, whose godly deeds have not failed: Good things continue with their seed, Their posterity => and there are some, of whom there is no memorial: who are perished, as if they had never been: and are born, as if they had never been born, and their children with them. But these are men of mercy, whose godly deeds have not failed: good things continue with their seed: their posterity
+covenants. And their children => covenants; and their children
+Let the people shew forth their wisdom, and the church declare => Their wisdom let the people tell forth, and the Church declare
+[sancti.06_11_st_barnabas.lesson]
+And the hand of the Lord was with them: and a great number believing, were converted to the Lord. And the tidings came to the ears of the church that was at Jerusalem, touching these things: and they sent Barnabas as far as Antioch. Who, when he was come, and had seen the grace of God, rejoiced: and he exhorted them all with purpose of heart to continue => IN those days: A great number of believers at Antioch were converted to the Lord. And the tidings came to the ears of the Church that was in Jerusalem touching these things: and they sent Barnabas as far as Antioch. Who, when he was come, and had seen the grace of God, rejoiced; and he exhorted them all, that with purpose of heart they would continue
+Holy Ghost and of faith. And a great multitude was added to the Lord. And Barnabas went to Tarsus to seek Saul: whom, when he had found, he brought to Antioch. And they conversed there in the church a whole year; and they taught a great multitude, so => Holy Ghost, and of faith. And a great multitude was added to the Lord. And Barnabas went to Tarsus, to seek Saul; whom, when he had found, he brought to Antioch. And they conversed there in the Church a whole year; and they taught a great multitude; so
+church which was at Antioch, prophets and doctors, among whom was Barnabas, and Simon who was called Niger, and Lucius of Cyrene, and Manahen, who was the foster brother of Herod the tetrarch, and Saul. And as they were ministering to the Lord, and fasting, the Holy Ghost said to them: Separate me Saul and Barnabas, for the work => Church which was at Antioch prophets and doctors, among whom was Barnabas, and Simon who was called Niger, and Lucius of Cyrene, and Manahen who was the foster-brother of Herod the Tetrarch, and Saul. And as they were ministering to the Lord and fasting, the Holy Ghost said unto them, Separate me Saul and Barnabas for the work
+imposing their hands => laying their hands
+[sancti.06_11_st_barnabas.gospel]
+Behold I send you as sheep in the midst of wolves. Be ye therefore wise as serpents and simple as doves. But beware of men. For they will deliver you up in councils, and they will scourge you in their synagogues. And you shall be brought before governors, and before kings for my sake, for a testimony to them and to the Gentiles: => AT that time, Jesus said to His disciples, Behold, I send you forth as sheep in the midst of wolves. Be ye therefore wise as serpents, and simple as doves. But beware of men. For they will deliver you up in councils, and they will scourge you in their synagogues. And ye shall be brought before governors, and before kings, for my sake, for a testimony unto them and the Gentiles.
+what to speak: for it shall be given you in that hour what to speak. For it is not you that speak, but the Spirit of your Father that speaketh in you. The brother also shall deliver up the brother to death, and the father the son: and the children => what ye shall speak, for it shall be given you in that hour what ye shall speak. For it is not ye that speak, but the Spirit of your Father that speaketh in you. And the brother shall deliver up the brother to death, and the father the son; and the children
+death. And you shall be hated by all men for my name’s sake: => death; and ye shall be hated by all men for my Name's sake;
+[sancti.06_20_st_silverius.epistle]
+But you, my dearly beloved, be mindful of the words which have been spoken before by the apostles of our Lord Jesus Christ, Who told you, that in the last time there should come mockers, walking according to their own desires in ungodlinesses. These are they, who separate themselves, sensual men, having not the Spirit. But you, my beloved, => DEARLY beloved: Be mindful of the words which have been spoken before by the Apostles of our Lord Jesus Christ, who told you, that in the last time there should come mockers, walking according to their own desires in ungodliness. These are they who separate themselves, sensual men, having not the Spirit. But ye, beloved,
+Keep yourselves in the love of God, waiting for the mercy => keep yourselves in the love of God, looking for the mercy
+[sancti.06_21_st_aloysius_gonzaga.gospel]
+And Jesus answering, said to them: You err, not knowing the Scriptures, nor the power of God. For in the resurrection they shall neither marry nor be married; but shall be as the angels of God in heaven. And concerning the resurrection of the dead, have you not read that which was spoken by God, saying to you: I am => AT that time, Jesus answering, said to the Sadducees: Ye err, not knowing the Scriptures, nor the power of God. For in the Resurrection they shall neither marry, nor be married; but shall be as the Angels of God in heaven. And concerning the resurrection of the dead, have ye not read that which was spoken by God, saying to you, I am
+were in admiration at his doctrine. But the Pharisees hearing that he had silenced the Sadducees, came together: And one of them, a doctor of the law, asking him, tempting him: Master, which is the greatest commandment in the law? Jesus said to him: Thou => marvelled at His doctrine. But the Pharisees, hearing that He had silenced the Sadducees, came together; and one of them, a doctor of the Law, asked Him, tempting Him, Master, which is the great commandment in the Law? Jesus said to him, Thou
+like to this: Thou shalt love thy neighbor as thyself. On these two commandments dependeth the whole law and the prophets. => like unto this, Thou shalt love thy neighbour as thyself. On these two commandments dependeth the whole Law and the Prophets.
+[sancti.06_23_vigil_of_st_john_the_baptist.lesson]
+And the word of the Lord came to me, saying: => IN those days: The word of the Lord came to me, saying,
+And I said: Ah, ah, ah, Lord God: behold, I cannot speak, for I am a child. And the Lord said to me: Say not: I am a child: for thou shalt go to all that I shall send thee: and whatsoever I shall command thee, thou shalt speak. Be not afraid at their presence: for I am with thee to deliver thee, saith the Lord. And the Lord put forth his hand => And I said, Ah, ah, ah, Lord God: behold, I cannot speak, for I am a child. And the Lord said unto me, Say not, I am a child: for thou shalt go to all that I shall send thee: and whatsoever I command thee, thou shalt speak. Be not afraid at their presence: for I am with thee to deliver thee, saith the Lord. And the Lord put forth His hand
+to me: Behold I have given my words in thy mouth: Lo, I have set thee this day over the nations, and over the kingdoms, to root up, and pull down, and to waste, and to destroy, and to build, and to plant. => unto me, Behold I have put my words in thy mouth: Lo, I have set thee this day over the nations, and over kingdoms, to root up, and to pull down, and to waste, and to destroy, and to build, and to plant, saith the Lord Almighty.
+[sancti.06_23_vigil_of_st_john_the_baptist.gospel]
+There was in the days of Herod, the king of Judea, a certain priest named Zachary, of the course of Abia; and his wife was of the daughters of Aaron, and her name Elizabeth. => There was, in the days of Herod, the King of Judea, a certain Priest named Zacharias, of the course of Abia, and his wife was of the daughters of Aaron, and her name was Elizabeth.
+According to the custom of the priestly office, it was his lot to offer incense, going into the temple of the Lord. And all the multitude of the people was praying without, at the hour of incense. And there appeared to him an angel of the Lord, standing on the right side of the alter of incense. And Zachary seeing him, was troubled, => according to the custom of the priestly office, it was his lot to offer incense, going into the temple of the Lord; and all the multitude of the people were praying without at the hour of incense. And there appeared to him an Angel of the Lord, standing on the right side of the Altar of incense. And Zacharias seeing him was troubled,
+angel said to him: Fear not, Zachary, for thy prayer is heard; and thy wife Elizabeth shall bear thee a son, and thou shalt call his name John: And thou shalt have joy and gladness, and many shall rejoice in his nativity. For he shall be great before the Lord; and shall drink no wine nor strong drink: => Angel said unto him, Fear not, Zacharias, for thy prayer is heard; and thy wife Elizabeth shall bear thee a son, and thou shalt call his name John; and thou shalt have joy and gladness, and many shall rejoice in his nativity. For he shall be great before the Lord: and shall drink no wine nor strong drink;
+go before him => go before Him
+[sancti.06_24_nativity_of_st_john_the_baptist.lesson]
+Give ear, ye islands, and hearken, ye people from afar. The Lord hath called me from the womb, from the bowels of my mother he hath been mindful of my name. And he hath made my mouth like a sharp sword: in the shadow of his hand he hath protected me, and hath made me as a chosen arrow: in his quiver he hath hidden me. => LISTEN, O ye isles, and hearken, O ye people from afar: The Lord hath called me from the womb, from my mother's womb hath He been mindful of my name. And He hath made my mouth like a sharp sword, in the shadow of His hand hath He protected me; and He hath made me as a chosen shaft, in His quiver hath He hid me.
+And he said to me: Thou art my servant Israel, => And He said unto me, Thou art my servant, O Israel,
+formed me from the womb to be his servant, that I may bring back Jacob unto him, and Israel will not be gathered together: and I am glorified in the eyes of the Lord, and my God is made my strength. And he said: It is a small thing that thou shouldst be my servant to raise up the tribes of Jacob, and to convert the dregs of Israel. Behold, I have given thee to be the light of the Gentiles, that thou mayst be my salvation even to the farthest part of the earth. => formed me from the womb to be His servant, Behold, I have given thee for a light to the Gentiles, that thou mayest be my salvation even unto the farthest ends of the earth.
+Thus saith the Lord the redeemer of Israel, his Holy One, to the soul that is despised, to the nation that is abhorred, to the servant of rulers: Kings shall see, and princes shall rise up, and adore for the Lord’s sake, because he is faithful, and for the Holy One of Israel, who hath chosen thee. => Kings shall see, and Princes shall rise up, and adore because of the Lord, and the Holy One of Israel, Who hath chosen thee.
+[sancti.06_24_nativity_of_st_john_the_baptist.gospel]
+Now Elizabeth’s full time of being delivered was come, and she brought forth a son. And her neighbours and kinsfolks heard that the Lord had shewed his => ELIZABETH'S full time of being delivered was come, and she brought forth a son. And her neighbours and kinsfolk heard that the Lord had showed His
+name Zachary. And his mother answering, said: Not so; but he shall be called John. And they said to her: There is none of thy kindred that is called by this name. And they made signs to his father, how he would have him called. And demanding a writing table, he wrote, saying: John is his name. And they all wondered. => name, Zacharias. And his mother answering, said, Not so, but he shall be called John. And they said to her, There is none of thy kindred that is called by that name. And they made signs to his father, how he would have him called. And demanding a writing-table, he wrote, saying, John is his name. And they all marvelled.
+tongue loosed, and he spoke, blessing God. And fear came upon all their neighbours; and all these things were noised abroad over all the hill country of Judea. And all they that had heard them laid them up in their heart, saying: What an one, think ye, shall this child be? For the hand of the Lord was with him. And Zachary his father => tongue loosed: and he spoke, blessing God. And fear came upon all their neighbours; and all these things were noised abroad over all the hill-country of Judea; and all they that had heard them, laid them up in their hearts, saying, What an one, think ye, shall this child be? For the hand of the Lord was with him. And Zacharias his father
+prophesied, saying: Blessed be the Lord God of Israel; because he hath visited and wrought the redemption of his people: => prophesied, saying, Blessed be the Lord God of Israel, because He hath visited and wrought the redemption of His people.
+[sancti.06_28_vigil_of_sts_peter_and_paul.lesson]
+Now Peter and John went up into the temple at the ninth hour of prayer. And a certain man who was lame from his mother’s womb, was carried: whom they laid every day at the gate of the temple, which is called Beautiful, that he might ask alms of them that went into the temple. He, when he had seen Peter and John about to go into the temple, => IN those days: Peter and John went up into the Temple at the ninth hour of prayer. And a certain man who was lame from his mother’s womb, was carried; whom they laid every day at the gate of the Temple, which is called Beautiful, that he might ask alms of them that went into the Temple. He, when he had seen Peter and John about to go into the Temple,
+said: Look upon us. But he looked earnestly upon them, hoping that he should receive something of them. But Peter said: Silver and gold I have none; but what I have, I give thee: In the name of Jesus Christ of Nazareth, arise, and walk. And taking him by the right hand, he lifted him up, and forthwith => said, Look upon us. But he looked earnestly upon them, hoping that he should receive something of them. But Peter said, Silver and gold have I none: but what I have, I give thee: In the Name of Jesus Christ of Nazareth, arise, and walk. And taking him by the right hand, he lifted him up; and forthwith
+And he leaping up, stood, and walked, and went in with them into the temple, => And leaping up he stood, and walked and went in with them into the Temple,
+gate of the temple: => Gate of the Temple:
+[sancti.06_28_vigil_of_sts_peter_and_paul.gospel]
+When therefore they had dined, Jesus saith to Simon Peter: Simon son of John, => AT that time: Jesus said to Simon Peter, Simon, son of John,
+He saith to him: Yea, Lord, thou knowest that I love thee. He saith to him: Feed my lambs. He saith to him again: Simon, son of John, lovest thou me? He saith to him: Yea, Lord, thou knowest that I love thee. He saith to him: Feed my lambs. He said to him the third time: Simon, son of John, lovest thou me? Peter was grieved, because he had said to him the third time: Lovest thou me? And he said to him: Lord, thou knowest all things: thou knowest that I love thee. He said to him: Feed my sheep. Amen, amen I say to thee, when thou wast younger, thou didst gird thyself, and didst walk where thou wouldst. But when thou shalt be old, thou shalt stretch forth thy hands, and another shall gird thee, and lead thee whither thou wouldst not. And this he said, signifying by what death he should glorify God. And when he had said this, he saith to him: Follow me. => He saith to Him, Yea, Lord, Thou knowest that I love Thee. He saith to him, Feed my lambs. He saith to him again, Simon, son of John, lovest thou me? He saith to Him, Yea, Lord, Thou knowest that I love Thee. He saith to him, Feed my lambs. He said to him the third time, Simon, son of John, lovest thou me? Peter was grieved, because He said to him the third time, Lovest thou me? And he said to Him, Lord, Thou knowest all things: Thou knowest that I love Thee. He said to him, Feed my sheep. Amen, amen, I say to thee: When thou wast younger, thou girdedst thyself, and walkedst whither thou wouldest. But when thou shalt be old, thou shalt stretch forth thy hands, and another shall gird thee, and lead thee whither thou wouldest not. And this He said, signifying by what death he should glorify God.
+[sancti.06_29_sts_peter_and_paul.lesson]
+And at the same time, Herod the king stretched forth his hands, to afflict some of the church. => IN those days: Herod the King stretched forth his hands to afflict some of the Church.
+of the Azymes. And when he had apprehended him, he cast him into prison, delivering him to four files of soldiers to be kept, intending, after the pasch, to bring him forth to the people. Peter therefore was kept in prison. But prayer was made without ceasing by the church unto God for him. => of unleavened bread. And when he had apprehended him, he cast him into prison, delivering him to four files of soldiers to be kept, intending after the pasch to bring him forth to the people. Peter therefore was kept in prison. But prayer without ceasing was made for him by the Church unto God.
+bound with two chains: and the keepers before the door kept the prison. And behold an angel of the Lord stood by him: and a light shined in the room: and he striking Peter on the side, raised him up, saying: Arise quickly. And the chains fell off from his hands. And the angel said to him: Gird => bound with two chains; and the keepers before the door kept the prison. And, behold, an Angel of the Lord stood by him, and a light shined in the room; and he, striking Peter on the side, raised him up, saying, Arise quickly. And the chains fell off from his hands. And the angel said to him, Gird
+said to him: Cast thy garment about thee, and follow me. And going out, he followed him, and he knew not that it was true which was done by the angel: but thought he saw a vision. => said to him, Cast thy garment about thee, and follow me. And going out, he followed him: and knew not that it was true which was done by the Angel, but thought he saw a vision.
+through one street: and immediately the angel departed from him. And Peter coming to himself, said: Now I know in very deed, that the Lord hath sent his angel, => through one street, and immediately the Angel departed from him. And Peter coming to himself, said, Now know I in very deed that the Lord hath sent His Angel,
+[sancti.06_29_sts_peter_and_paul.gospel]
+And Jesus came into the quarters of Cesarea Philippi: and he asked his disciples, saying: Whom do men say that the Son of man is? But they said: Some John the Baptist, and other some Elias, and others Jeremias, or one of the prophets. Jesus saith to them: But whom do you say that I am? Simon Peter answered and said: => AT that time, Jesus came into the quarters of Cesarea Philippi: and He asked His disciples, saying, Whom do men say that the Son of Man is? But they said, Some, John the Baptist, and other some, Elias, and others, Jeremias, or one of the Prophets. Jesus saith to them, But whom do ye say that I am? Simon Peter answered, and said,
+living God. And Jesus answering, said to him: Blessed art thou, Simon Bar-Jona: because flesh and blood hath not revealed it to thee, but my Father who is in heaven. And I say to thee: That thou art Peter; and upon this rock I will build my church, => Living God. And Jesus answering, said to him, Blessed art thou, Simon Bar Jona, because flesh and blood hath not revealed it to thee, but my Father Who is in heaven. And I say unto thee, That thou art Peter, and upon this Rock I will build my Church,
+to thee the keys of the kingdom of heaven. And whatsoever thou shalt bind upon earth, it shall be bound also in heaven: and whatsoever thou shalt loose upon earth, it shall be loosed also in heaven. => unto thee the keys of the Kingdom of Heaven; and whatsoever thou shalt bind upon earth, it shall be bound also in heaven; and whatsoever thou shalt loose on earth, it shall be loosed also in heaven.
+[sancti.06_30_commem_of_st_paul.epistle]
+For I give you to understand, brethren, that the gospel which was preached by me is not according to man. For neither did I receive it of man, nor did I learn it; but by the revelation of Jesus Christ. For you have heard of my conversation in time past in the Jews’ religion: how that, beyond measure, I persecuted the church => BRETHREN: I give you to understand that the Gospel which was preached by me is not according to man. For neither did I receive it of man, nor did I learn it: but by the revelation of Jesus Christ. For ye have heard of my conversation in time past in the Jews’ religion: how that beyond measure I persecuted the Church
+Jews’ religion above many of my equals in my own nation, => Jews religion above many of my equals in mine own nation,
+him, who separated me from my mother’s womb, and called me by his grace, To reveal his Son in me, that I might preach him among the Gentiles, immediately I condescended not to flesh and blood. Neither went I to Jerusalem, to the apostles who were before me: but I went into Arabia, and again I returned to Damascus. Then, after three years, I went to Jerusalem, to see Peter, and I tarried with him fifteen days. But other of the apostles I saw none, saving James the brother of the Lord. => Him, Who separated me from my mother's womb, and called me by His grace, to reveal His Son in me, that I might preach Him among the Gentiles: immediately I condescended not to flesh and blood: neither went I to Jerusalem to the Apostles who were before me: but I went into Arabia, and again I returned to Damascus. Then after three years I went to Jerusalem to see Peter, and I tarried with him fifteen days: but other of the Apostles saw I none; saving James, the Lord's brother.
 """
 
 
@@ -1338,6 +1407,219 @@ collect | text | O GOD, Who wert pleased that by means of blessed Angela a new c
 commemoration_collect | ref | Commem. of St. Petronilla, Virg.; Mass, Vultum, p. 346.
 secret | text | MAY the Sacrifice which we offer unto Thee, O Lord, in honour of the memory of blessed Angela, both implore for us the pardon of our offences, and conciliate unto us the gifts of Thy grace. Through &c.
 postcommunion | text | REFRESHED by this heavenly Food, we suppliantly entreat Thee, O Lord, that, through the prayers of blessed Angela, and by imitation of her, we, cleansed from every stain, may please Thee both in mind and in body. Through &c.
+# ---- Slice 4b (June): verified against Westminster IIIF page images (L0548 to L0569) ----
+
+[sancti.06_02_sts_marcellinus_peter_erasmus]
+introit | ref | Introit, Clamaverunt, No. 5, page 316.
+collect | text | O GOD, Who year by year gladdenest us by the festival of Thy blessed Martyrs Marcellinus, Peter and Erasmus: grant, we beseech Thee, that we who rejoice at their merits, may be stirred up by their examples. Through &c.
+epistle | ref | Epistle, Brethren, I reckon, page 235.
+gradual | ref | Gradual, Clamaverunt, page 314, altering the V. at † to Ego vos.
+gospel | ref | Gospel, Luke 21, page 311.
+offertory | ref | Offert., No 2, page 322, Laetamini.
+secret | text | WE beseech Thee, O Lord, that the Sacrifice which we, recalling to mind the heavenly birthday of Thy holy Martyrs, offer unto Thee, may both set us free from the bonds of our vices, and obtain for us the gifts of Thy mercy. Through &c.
+communion | ref | Comm., No. 5, page 323, Justorum.
+postcommunion | text | SATISFIED by this sacred Gift, we suppliantly entreat Thee, O Lord, that the Mysteries which we, in fulfilment of our bounden duty, do celebrate, we may feel to be an increase to our salvation. Through &c.
+
+[sancti.06_04_st_francis_caracciolo]
+introit | chant | MY heart is become like wax melting within me because the zeal of Thy house hath eaten me up. [Alleluia, alleluia.] Ps. How good is God unto Israel: unto them that are of a right heart! | FACTUM est cor meum tamquam cera liquescens in medio ventris mei: quoniam zelus domus tuae comedit me. [All., all.] Ps. Quam bonus Israel Deus: his qui recto sunt corde! | Founder of the Regular Minor Clerks (Priests).
+collect | text | O GOD, Who didst adorn blessed Francis, the Founder of a new Order, with great zeal in prayer and a great love of penance: grant that we Thy servants may make such advances in the imitation of him, that by ever praying, and bringing our bodies into subjection, we also may become worthy to attain unto the glory of heaven. Through &c.
+lesson | reading | dr:Wis. 4:7-16
+gradual | chant | Like as the hart desireth the fountains of water: so longeth my soul after Thee, O God. My soul is athirst for the strong, the living God. Allel., allel. My flesh and my heart have fainted away: Thou, O God, art the God of my heart, and my portion for ever. Alleluia. | Quemadmodum desiderat cervus ad fontes aquarum: ita desiderat anima mea ad te, Deus. Sitivit anima mea ad Deum fortem vivum. Alleluia, allel. Defecit caro mea et cor meum: Deus cordis mei, et pars mea, Deus, in aeternum. Alleluia.
+alleluia | chant | Alleluia, allel. Blessed is he whom Thou hast chosen, and taken up: he shall dwell in Thy courts. Allel. He hath dispersed, he hath given to the poor: his justice abideth for ever and ever. Alleluia. | Alleluia, allel. Beatus quem elegisti et assumpsisti: inhabitabit in atriis tuis. Alleluia. Dispersit dedit pauperibus: justitia ejus manet in saeculum saeculi. Alleluia. | In Easter-time, in place of the Gradual, is said,
+gospel | ref | Gospel, Luke 12, Let your loins &c., page 333.
+offertory | chant | The just man shall flourish like a palm-tree: as a cedar of Libanus shall he be multiplied. | Justus ut palma florebit: sicut cedrus Libani multiplicabitur.
+secret | text | GRANT, O most merciful Jesu, that we, who commemorate the rare merits of blessed Francis, may be kindled with that same fire of charity which burnt in him, and so attain to serve worthily about this the sacred Table of Thee, Who livest and reignest &c.
+communion | chant | How great is the abundance of Thy sweetness, O Lord, which Thou hast hidden for them that fear Thee! | Quam magna multitudo dulcedinis tuae, Domine, abscondisti timentibus
+postcommunion | text | MAY the remembrance, we beseech Thee, O Lord, of the most holy Sacrifice which we have this day offered unto Thy Majesty on the festival of blessed Francis, ever remain grateful in our minds, and the fruit thereof enduring. Through &c.
+
+[sancti.06_05_st_boniface_of_mainz]
+introit | chant | WILL exult in Jerusalem, and rejoice in my people, and the voice of weeping shall not any more be heard in her, nor the voice of crying. Mine elect shall not labour in vain, nor bring forth in trouble: for they are the seed of the blessed of the Lord, and their posterity with them. [Allel., allel.] O God, we have heard it with our ears: our fathers have told us the work which Thou wroughtest in their days. | EXULTABO in Jerusalem, et gaudebo in populo meo, et non audietur in eo ultra vox fletus et vox clamoris. Electi mei non laborabunt frustra, neque generabunt in conturbatione: quia semen benedictorum Domini est, et nepotes eorum cum eis. [All., all.] Ps. Deus, auribus nostris audivimus: patres nostri narraverunt opus quod operatus es in diebus eorum. | Bishop of Mainz: Apostle of Germany.
+collect | text | O GOD, Who, by the zeal of blessed Boniface, Thy Martyr and Pontiff, wert pleased to call a multitude of people to the acknowledgment of Thy Name: grant graciously, that we who celebrate his festival, may also feel his patronage. Through &c.
+lesson | reading | dr:Sir. 44:1-15
+gradual | chant | If ye partake of the sufferings of Christ, rejoice, that when His glory is revealed, ye may also be glad with exceeding joy. If ye be reproached for the Name of Christ, blessed shall ye be: for that which is of the honour, glory, and power of God, and that which is of His Spirit shall rest upon you. Allel., all. I will bring upon him as it were a river of peace: and an overflowing torrent of glory. Alleluia. | Communicantes Christi passionibus gaudete, ut in revelatione gloriae ejus, gaudeatis exultantes. Si exprobramini in nomine Christi, beati eritis: quoniam quod est honoris, gloriae, et virtutis Dei, et qui est ejus Spiritus, super vos requiescet. Alleluia, alleluia. Declinabo super eum quasi fluvium pacis: et quasi torrentem inundantem gloriam. Alleluia. | 1. Out of Easter.
+alleluia | chant | Alleluia, allel. Rejoice with Jerusalem, and be glad with her, all ye that love the Lord. Alleluia.Ye shall see, and your heart shall rejoice: and the hand of the Lord shall be known unto His servants. Alleluia. | Alleluia, alleluia. Laetamini cum Jerusalem, et exultate in ea, omnes qui diligitis Dominum. Alleluia. Videbitis, et gaudebit cor vestrum: cognoscetur manus Domini servis ejus. Alleluia. | 2. In Easter-time, there is said in place of the Gradual:
+gospel | ref | Gospel, Matt. 5, as on All Saints'-Day, page 543.
+offertory | chant | I will bless the Lord, Who giveth me understanding: I have set God always before me, for He is at my right hand, that I be not moved. (Alleluia.) | Benedicam Dominum qui tribuit mihi intellectum: providebam Deum in conspectu meo semper, quoniam a dextris est mihi ne commovear. (Alleluia.)
+secret | text | MAY a plentiful blessing descend upon these Offerings, we beseech Thee, O Lord; and may that blessing both mercifully work out our sanctification, and also give us joy on the festival of blessed Boniface, Thy Martyr and Pontiff. Through &c.
+communion | chant | To him that shall overcome will I grant to sit with me, in my throne: as I also have overcome, and am set down with my Father in His throne. (Allel.) | Qui vicerit, dabo ei sedere mecum in throno meo: sicut et ego vici, et sedi cum Patre meo in throno ejus. (Alleluia.)
+postcommunion | text | SANCTIFIED by this Mystery of our salvation, we beseech Thee, O Lord, that since it hath pleased Thee to place us under the patronage of blessed Boniface Thy Martyr and Pontiff, his loving prayer may not fail us. Through &c.
+
+[sancti.06_06_st_norbert]
+mass_reference | ref | Mass, Statuit, page 323, the Collect excepted. |  | Founder of the Premonstratensians.
+collect | text | O GOD, Who didst render blessed Norbert Thy Confessor and Pontiff an eminent preacher of Thy Word, and by means of him didst enrich Thy Church with a new Offspring: grant, we beseech Thee, that, through the help of his merits, what he both by word and deed did teach, we, by Thy help, may be able to put into practice. Through &c. |  | June 8. (In England, St. William of York: see Appendix.)
+
+[sancti.06_09_sts_primus_and_felician]
+introit | ref | Introit, Sapientiam, page 312.
+collect | text | MAKE us, we beseech Thee, O Lord, ever to honour the feast of thy holy Martyrs Primus and Felician: and grant that through their prayers, we may feel the gifts of Thy protection. Through &c.
+lesson | ref | Lesson, Wisd. 5, page 312.
+gradual | ref | Gradual, No. 3, Confitebuntur, page 320.
+gospel | ref | Gospel, Matt. 11, page 321.
+offertory | ref | Offert., No. 3, Mirabilis, page 322.
+secret | text | WE beseech Thee, O Lord, that the Sacrifice, which, on the celebration of a martyrdom precious in Thy sight, we are about to consecrate unto Thee, may propitiate Thee: and both purify us from our sins, and render acceptable unto Thee the vows of Thy servants. Through &c.
+communion | ref | Comm., No. 4, Ego vos, page 322.
+postcommunion | text | WE beseech Thee, Almighty God, that the festival of Thy holy Martyrs Primus and Felician, which we have celebrated with these heavenly Mysteries, may obtain for us the indulgence of Thy propitiation. Through &c.
+
+[sancti.06_10_st_margaret_of_scotland]
+mass_reference | ref | Mass, Cognovi, page 348, the Collect excepted.
+collect | text | O GOD, Who didst render the blessed Queen Margaret truly admirable by reason of her eminent charity towards the poor: grant, that by her intercession and example, Thy charity may ever increase in our hearts. Through &c.
+
+[sancti.06_11_st_barnabas]
+mass_reference | ref | In Easter-time the Mass is as on the feast of St. Mark, p. 425, excepting the Prayers, Epistle, and Gospel, which are as given below. Out of Easter: Introit, Mihi autem, page 295.
+collect | text | O GOD, Who dost gladden us by the merits and intercession of blessed Barnabas Thine Apostle, grant graciously, that we who beg Thy benefits through him, may obtain them by the gift of Thy grace. Through &c.
+lesson | reading | dr:Acts. 11:21-26; Acts. 13:1-3
+gradual | ref | Gradual, No. 3, In omnem terram, page 296.
+gospel | reading | dr:Matt. 10:16-22
+offertory | ref | Offert. No. 3, Constitues, page 297.
+secret | text | SANCTIFY, O Lord, the Gifts which we offer: and blessed Barnabas Thine Apostle interceding, cleanse us through them from the stains of our sin. Through &c.
+preface | ref | Preface No. 11, page 18.
+communion | ref | Comm., Vos qui secuti, page 298.
+postcommunion | text | WE suppliantly beseech Thee, Almighty God, to grant that they whom Thou dost refresh with Thy Sacraments, may, by the intercession of blessed Barnabas Thine Apostle, serve Thee worthily by a manner of life pleasing unto Thee, Through &c.
+
+[sancti.06_12_st_john_of_san_fagondez]
+mass_reference | ref | Mass, Os justi, page 331, the following Collect excepted.
+collect | text | O GOD, the author of peace, and the lover of charity, Who didst wonderfully adorn blessed John Thy Confessor with the grace of reconciling opponents: do Thou, by his merits and prayers, grant that we, being confirmed in Thy love, may not by any temptations be separated from Thee. Through &c.
+commemoration_collect | text | MAY the prayerful solemnity of the heavenly birthday of Thy holy Martyrs Basilides, Cyrinus, Nabor, and Nazarius shine brightly for us, we beseech Thee, O Lord: and may the grace which brought them unto everlasting glory, be increased in us by the fruit of our devotion. Through &c. |  | Commemoration of Sts. Basilides, Cyrinus, Nabor, and Nazarius, Martyrs.
+commemoration_secret | text | WE solemnly offer unto Thee, O Lord, this Sacrifice in honour of the blood shed by Thy holy Martyrs Basilides, Cyrinus, Nabor, and Nazarius: we who fulfil the wondrous work of Thee, through Whom so great a victory was gained. Through &c.
+commemoration_postcommunion | text | GRANT, we beseech Thee, O Lord, that celebrating for ever the festival of Thy blessed Martyrs Basilides, Cyrinus, Nabor, and Nazarius, we may always feel their patronage. Through &c. |  | The Mass of Sts. Basilides &c., is: Introit, Intret, p. 309. Prayers, as above. Epistle, Heb. 10, p. 314. Gradual, No. 5, p. 320. Gospel, Matt. 24, p. 314. Offert., No. 4, p. 322. Comm. No. 6, p. 323.
+
+[sancti.06_13_st_antony_of_padua]
+mass_reference | ref | Mass, Os justi, page 331, excepting what follows. |  | (In Franciscan Churches, a special Mass, page 588c.)
+collect | text | LET the prayerful solemnity of blessed Antony Thy Confessor gladden Thy Church, O God: that she may ever be defended by spiritual help, and deserve to enjoy everlasting gladness. Through &c.
+epistle | ref | Epistle, Brethren, We are made a spectacle, page 335.
+gradual | ref | Gradual, Justus ut palma, p. 332, changing the V. at † to Amavit.
+secret | text | MAY this Offering be made salutary unto Thy people, O Lord: for whom Thou wert pleased to offer Thyself a living Sacrifice unto Thy Father : Thou Who with the same God the Father and Holy Ghost, livest &c.
+postcommunion | text | FILLED with these divine Gifts, we beseech Thee, O Lord, that by the merits and intercession of blessed Antony Thy Confessor, we may feel the effect of this salutary Sacrifice. Through &c.
+
+[sancti.06_14_st_basil_the_great]
+mass_reference | ref | Introit, In medio, page 327. Collect, Graciously hearken, page 326, with the Secret and P. Com. from the same Mass. Epistle, No. 3, 2 Tim. 4, p. 328. Gradual, Os justi, p. 329, altering V. at † to Inveni. Gospel, Luke 14, p. 299, with addition proper to this feast. Offert., Veritas, p. 300. Comm. Fidelis, p. 301.
+
+[sancti.06_15_sts_vitus_modestus_crescentia]
+introit | ref | Introit, No. 2, page 316, Multae tribulationes.
+collect | text | DO Thou, we beseech Thee, O Lord, through the intercession of Thy holy Martyrs Vitus, Modestus, and Crescentia, grant that Thy Church may not be proudly minded, but advance in that lowliness which is pleasing unto Thee: that disregarding all that is evil, she may with a generous charity put into practice all that is right. Through &c.
+epistle | ref | Epistle, Wisd. 3, page 310.
+gradual | ref | Gradual, No. 4, page 320, Exultabunt.
+gospel | ref | Gospel, Luke 10, No. 3, p. 321.
+offertory | ref | Offert., No. 3, p. 322, Mirabilis.
+secret | text | EVEN as the Gifts which we offer in honour of Thy Saints, attest the glory of Thy divine power: so also may they, O Lord, bring down upon us the effect of Thy salvation. Through &c.
+communion | ref | Comm., No. 5, p. 323, Justorum.
+postcommunion | text | FILLED with Thy solemn blessing, we beseech Thee, O Lord, that by the intercession of Thy holy Martyrs Vitus, Modestus, and Crescentia, the healing virtue of this Sacrament may benefit both our minds and bodies. Through &c. |  | June 17. In England, St. Botolph: see Appendix, page 623c.
+
+[sancti.06_18_sts_marcus_and_marcellianus]
+introit | ref | Introit, Salus, page 313.
+collect | text | GRANT, we beseech Thee, Almighty God, that we who celebrate the heavenly birthday of Thy holy Martyrs Marcus and Marcellianus, may, by their intercession, be delivered from all impending evils. Through &c.
+epistle | ref | Epistle, Rom. 5, No. 3, page 317.
+gradual | chant | This is the true brotherhood which no assault could break: which shed its blood to follow the Lord. Alleluia. | Haec est vera fraternitas quae nunquam potuit violari certamine: qui effuso sanguine secuti sunt Dominum. Alleluia. | Gradual, No. 2, page 319, Justorum, but the V. at † is,
+gospel | ref | Gospel, Luke 11, No. 2, page 321.
+offertory | ref | Offert., No. 1, page 322, Anima nostra.
+secret | text | SANCTIFY, O Lord, the Gifts dedicated unto Thee, and through the intercession of Thy holy Martyrs Marcus and Marcellianus, be Thou appeased by these gifts, and regard us favourably. Through.
+communion | ref | Comm., No. 2, p. 322.
+postcommunion | text | FILLED with the Gift of Thy salvation, we suppliantly entreat Thee, O Lord, that whilst de- lighting in the taste of this Sacrament, we may, by the intercession of Thy holy Martyrs Marcus and Marcellianus, be renewed by Its effect. Through &c.
+
+[sancti.06_19_st_juliana_of_falconieri]
+mass_reference | ref | Mass, Dilexisti, p. 344, excepting the Collect. |  | (A Special Mass, p. 720.)
+collect | text | O GOD, Who, when blessed Juliana Thy Virgin was labouring in her last illness, wert pleased in a wonderful manner to refresh her with the precious Body of Thy Son : grant, we beseech Thee, that by her interceding merits, we also, when in our agony of death, may be refreshed and strengthened by that same Body, and be brought to our heavenly home. Through the same &c.
+commemoration_collect | ref | Commem. of Sts. Gervasius and Protasius, Martyrs. Collect, Secret, and P. Com. from the Mass, Salus, page 313. When the Mass is of Sts. Gervasius and Protasius, it is: Introit, No. 3, p. 316, Loquetur. Collect, Secret and P. Com. from the Mass, Salus, p. 314. Epistle, No. 6, p. 318. Gradual, Gloriosus, p. 310, changing the V. at † to Haec est vera. Gospel, Luke 6, p. 313. Offert., No. 2, p. 322, Laetamini. Comm., No. 6, p. 323, Posuerunt.
+
+[sancti.06_20_st_silverius]
+mass_reference | ref | Mass, Statuit, page 298, the following Epistle excepted.
+epistle | reading | dr:Jude. 1:17-21
+
+[sancti.06_21_st_aloysius_gonzaga]
+introit | chant | THOU hast made him a little less than the Angels: Thou hast crowned him with glory and honour. Ps. Praise the Lord, all ye His Angels: praise Him, all ye His Hosts. | MINUISTI eum paulo minus ab Angelis: gloria et honore coronasti eum. Ps. Laudate Dominum, omnes Angeli ejus: laudate eum, omnes virtutes ejus.
+collect | text | O GOD, the Bestower of heavenly Gifts, Who, in that angelic youth Aloysius, didst join a wonderful innocency of life to a no less wonderful spirit of penitence: do Thou, through his merits and prayers, grant, that we who have not followed him in his innocence, may at least imitate his penitence. Through &c.
+lesson | ref | Lesson, Blessed is the man &c., page 332.
+gradual | chant | O Lord, my hope from my youth, by Thee have I been confirmed from the womb: from my mother's womb Thou art my protector. But Thou hast upheld me by reason of mine innocence, and established me in Thy sight for ever.Allel., all. Blessed is he whom Thou hast chosen and taken up : he shall dwell in Thy courts. Alleluia. | Domine, spes mea a juventute mea, in te confirmatus sum ex utero: de ventre matris meae tu es protector meus.Me autem propter innocentiam suscepisti: et confirmasti me in conspectu tuo in aeternum. Alleluia, alleluia. Beatus quem elegisti et assumpsisti : inhabitabit in atriis tuis. Alleluia.
+gospel | reading | dr:Matt. 22:29-40
+offertory | chant | Who shall ascend unto the mountain of the Lord, or who shall stand in His holy place? The innocent in hands, and clean of heart. | Quis ascendet in montem Domini, aut quis stabit in loco sancto ejus? Innocens manibus, et mundo corde.
+secret | text | GRANT, O Lord, that when sitting down to the heavenly Banquet, we may have on the wedding-garment: that garment which the devout preparation and unceasing tears of blessed Aloysius adorned with priceless gems. Through &c.
+communion | chant | The Bread of Heaven did He give them: the Bread of Angels did man eat. | Panem Coeli dedit eis: panem Angelorum manducavit homo.
+postcommunion | text | DO Thou, O Lord, grant that we who have been fed with the Bread of Angels, may also in our manner of life live like the Angels: and, following the example of him whom we this day honour, ever endure in thanksgiving. Through &c.
+
+[sancti.06_22_st_paulinus]
+introit | ref | Introit, Sacerdotes, p. 325. (The Gradual, Offertory, and Communion, are from the Mass Statuit, p. 323.) |  | (In England, St. Alban; see Appendix for England.)
+collect | text | O GOD, Who unto them that relinquish, for Thy sake, all things in this world, hast promised a hundredfold in the next and life everlasting: do Thou graciously grant, that, steadfastly following in the footsteps of the holy Pontiff Paulinus, we may have the strength to despise earthly things and to desire those only of heaven. O Thou that livest &c. |  | For the Epistle, 2 Cor. 8, and the remaining portions of the Mass, see p. 552B.
+
+[sancti.06_23_vigil_of_st_john_the_baptist]
+introit | chant | FEAR not, Zacharias: thy prayer hath been heard, and Elizabeth thy wife shall bear thee a son, and thou shalt call his name John: and he shall be great before the Lord, and be filled with the Holy Ghost even in his mother's womb: and many shall rejoice in his birth. Ps. In Thy strength, O Lord, shall the king joy : and in Thy salvation he shall rejoice exceedingly.
+collect | text | GRANT, we beseech Thee, Almighty God, that Thy household may walk in the way of salvation: and by following the exhortations of blessed John the Precursor, may surely attain unto Him Whom he foretold, even our Lord Jesus Christ Thy Son, Who with Thee &c. |  | Other Collects, as on Vigils, page 5.
+lesson | reading | dr:Jer. 1:4-10
+gradual | chant | to root up, and to pull down, and to waste, and to destroy, and to build, and to plant, saith the Lord Almighty. There was a man sent from God, whose name was John. This man came for a witness, to bear witness of the light: to prepare a perfect people unto the Lord.
+gospel | reading | dr:Luke. 1:5-17
+offertory | chant | With glory and honour hast Thou crowned him, and set him over the works of Thy hands, O Lord.
+secret | text | SANCTIFY, O Lord, the Gifts offered unto Thee; and, blessed John the Baptist interceding, cleanse us by means of them from the stains of our sins. Through &c.
+communion | chant | Great is his glory in Thy salvation: glory and great beauty shalt Thou lay upon him, O Lord.
+postcommunion | text | MAY the excellent prayer of blessed John the Baptist accompany us before Thee, O Lord: and may he beg of Him, Whose coming he foretold, to be appeased towards us: even our Lord Jesus Christ Thy Son, Who &c.
+
+[sancti.06_24_nativity_of_st_john_the_baptist]
+introit | chant | FROM my mother's womb hath the Lord called me by my name: and He hath made my mouth like a sharp sword: in the shadow of His hand hath He protected me, and made me as a chosen shaft. Ps. It is good to give praise to the Lord: and to make melody unto Thy Name, O Most High. | DE ventre matris meae vocavit me Dominus nomine meo: et posuit os meum ut gladium acutum: sub tegumento manus suae protexit me, et posuit me quasi sagittam electam. Ps. Bonum est confiteri Domino: et psallere nomini tuo, Altissime.
+collect | text | O GOD, Who hast made this, the birthday of blessed John, a day well worthy of our honour: grant unto Thy people the grace of spiritual joys, and direct the minds of all the faithful into the way of everlasting salvation. Through &c.
+lesson | reading | dr:Isa. 49:1-3, 5-7
+gradual | chant | Before I formed thee in the womb, I knew thee: and before thou camest forth therefrom, I sanctified thee. The Lord put forth His hand, and touched my mouth: and said to me. Alleluia, allel. Thou, Child, shalt be called the Prophet of the Most High; thou shalt go before the Lord to prepare His ways. Alleluia. | Priusquam te formarem in utero, novi te; et antequam exires de ventre, sanctificavi te. Misit Dominus manum suam, et tetigit os meum, et dixit mihi. Alleluia, allel. Tu, puer, Propheta Altissimi vocaberis: praeibis ante Dominum parare vias ejus. Alleluia.
+gospel | reading | dr:Luke. 1:57-68
+offertory | chant | The just man shall flourish like a palm-tree: as a cedar of Libanus shall be multiplied. | Justus ut palma florebit: sicut cedrus quae in Libano est. multiplicabitur.
+secret | text | WE place our Offerings on Thine Altar, O Lord, that we may with due honour celebrate the Birthday of him who both proclaimed the coming, and also pointed out the presence of the world's Redeemer, our Lord Jesus Christ Thy Son: Who with Thee liveth &c.
+communion | chant | Thou, Child, shalt be called the Prophet of the Most High: for thou shalt go before the face of the Lord to prepare His ways. | Tu, puer, Propheta Altissimi vocaberis : praeibis enim ante faciem Domini parare vias ejus.
+postcommunion | text | LET Thy Church, O God, rejoice at the Birth of blessed John the Baptist: he through whom she came to the knowledge of the Author of her new birth our Lord Jesus Christ Thy Son : Who with Thee &c. |  | June 25, 26. Commemoration of the Octave of St. John the Baptist's Nativity, p. 456.
+
+[sancti.06_25_st_william]
+mass_reference | ref | Mass, Os justi, page 337, the Collect excepted.
+collect | text | O GOD, Who to show us how, in our weakness, we should tread the path of salvation, hast in Thy Saints given us both an example and a help: grant that we may so venerate the merits of the blessed Abbot William, as both to receive his help, and to follow in his footsteps. Through &c.
+
+[sancti.06_26_sts_john_and_paul]
+introit | ref | Introit, No. 2, page 316, Multae tribulationes.
+collect | text | GRANT, we beseech Thee, Almighty God, that we may feel the twofold gladness which on this festival doth come from the glory gained by blessed John and Paul: whom a common faith and a common martyrdom made to be brothers indeed. Through &c.
+lesson | ref | Lesson, No. 8, page 319, These are men of mercy, with the Gradual, Ecce quam bonum.
+gospel | ref | Gospel, Luke 12, No. 4, p. 321.
+offertory | ref | Offert., No. 5, p. 322, Gloriabuntur.
+secret | text | RECEIVE graciously, O Lord, the Offerings dedicated unto Thee through the merits of Thy holy Martyrs John and Paul: and grant that they may turn to our perpetual support. Through &c.
+communion | ref | Commun., No. 8, page 323, Et si coram.
+postcommunion | text | WE have received the heavenly Sacraments, O Lord, in celebration of the festival of Thy holy Martyrs John and Paul: grant, we beseech Thee, that what we perform in this passing life, we may obtain in everlasting happiness. Through &c.
+
+[sancti.06_27_octave_of_st_john_the_baptist]
+mass_reference | ref | Of the Octave of St. John the Baptist. Mass as on June 24, p. 456; with the additional Collects for the Season, p. 5.
+
+[sancti.06_28_st_leo_ii]
+mass_reference | ref | Mass of St. Leo, Sacerdotes tui, page 325, excepting the Collect, Secret, and P. Com. |  | If the 28th be a Sunday, Mass is of the Sunday, with Commemorations of St. Leo, as below; and of St. John's Octave, p. 456; the Vigil is anticipated on the 27th.
+collect | text | O GOD, Who didst render the blessed Pontiff Leo worthy to be numbered among Thy Saints, grant graciously, that we who keep this festival in remembrance of him, may also imitate the examples set us in his life. Through &c. |  | Commem. of Octave, p. 456, and Vigil, p. 460.
+gospel | ref | Gospel, Matt. 25, A man going &c., page 324.
+secret | text | GRANT, we beseech Thee, O Lord, that by the intercession of blessed Leo, this Offering may benefit us: by the immolation of Which it pleased Thee to wipe out the sins of the whole world. Through &c. |  | Commem. of Octave and Vigil.
+postcommunion | text | O GOD, Who unto the soul of Thy servant Leo didst grant the rewards of everlasting blessedness, grant graciously, that we who are pressed down by the weight of our sins, may obtain relief through his prayers with Thee. Through &c. |  | Comm. of Octave and Vigil. ¶ The Gospel of the Vigil is said at the end of Mass.
+
+[sancti.06_28_vigil_of_sts_peter_and_paul]
+introit | chant | THE Lord saith unto Peter, When thou wast younger, thou didst gird thyself and walk whither thou wouldest: but when thou shalt be old, thou shalt stretch forth thy hands, and another shall gird thee, and lead thee whither thou wouldest not ; but this He said signifying by what death he should glorify God. Ps. The heavens shew forth the glory of God: and the firmament declareth the work of His hands. |  | Gloria in excelsis is not said.
+collect | text | VOUCHSAFE, we beseech Thee, Almighty God, to preserve from all disturbances us whom Thou hast firmly established on the rock of the Apostolic Confession. Through &c. |  | 2nd Collect, Secret, and P. Com. of Octave, page 456; 3rd of B.V.M., No. 3, page 6.
+lesson | reading | dr:Acts. 3:1-10
+gradual | ref | Gradual, No. 3, page 296, In omnem &c., but only as far as and exclusive of the Alleluias.
+gospel | reading | dr:John. 21:15-19
+offertory | ref | Offert., No. 1, page 297, Unto me indeed &c.
+secret | text | SANCTIFY Thy people's Gift, we beseech Thee, O Lord, by the intercession of Thine Apostles, and cleanse us from the stains of our sins. Through &c.
+communion | chant | Simon, son of John, lovest thou me more than these? Lord, Thou knowest all things: Thou knowest, Lord, that I love Thee.
+postcommunion | text | DO Thou, O Lord, through the intercession of the Apostles, keep from every adversity, those whom Thou hast fed with this heavenly Food. Through &c.
+
+[sancti.06_29_sts_peter_and_paul]
+introit | chant | NOW know I in very deed that the Lord hath sent His Angel: and hath delivered me out of the hand of Herod, and from all the expectation of the people of the Jews. Ps. Lord, Thou hast proved me, and known me: Thou hast known my downsitting and mine uprising. | NUNC scio vere quia misit Do- minus Angelum suum: et eripuit me de manu Herodis, et de omni expectatione plebis Judaeorum. Ps. Domine probasti me, et cognovisti me: tu cognovisti sessionem meam, et resurrectionem meam.
+collect | text | O GOD, Who hast consecrated this day by the martyrdom of Thine Apostles Peter and Paul: grant unto Thy Church in all things to follow the precepts of those through whom she received the beginnings of her Faith. Through &c.
+lesson | reading | dr:Acts. 12:1-11
+gradual | chant | Thou shalt make them princes over the whole earth: they shall be mindful of Thy Name, O Lord. Instead of thy fathers, are born unto thee sons: therefore shall the people praise thee. Alleluia, alleluia. Thou art Peter ; and upon this rock I will build my Church. Alleluia. | Constitues eos principes super omnem terram: memores erunt nominis tui, Domine. Pro patribus tuis nati sunt tibi filii: propterea populi confitebuntur tibi. Alleluia, alleluia. Tu es Petrus; et super hanc petram aedificabo Ecclesiam meam. Alleluia.
+alleluia | chant | I have prayed for thee, Peter, that thy faith fail not: and thou, when converted, confirm thy brethren. Alleluia. | Rogavi pro te, Petre, ut non deficiat fides tua: et tu aliquando conversus, confirma fratres tuos. Alleluia. | During the Octave the Gradual Constitues is said to the asterisk, and then,
+alleluia_02 | chant | Do thou at God's command, O Peter, break our earthly chains: who dost the heavenly realms unclose unto the blest. | Solve jubente Deo terrarum, Petre, catenas: qui facis ut pateant coelestia regna beatis. | On Aug. 1st, St. Peter's Chains, the Gradual Constitues is said to the asterisk, and then,
+gospel | reading | dr:Matt. 16:13-19
+offertory | chant | Thou shalt make them princes over the whole earth : they shall be mindful of Thy Name, O Lord, throughout all generations. | Constitues eos principes super omnem terram: memores erunt nominis tui, Domine, in omni progenie et generatione.
+secret | text | MAY the Apostles’ prayer, O Lord, accompany the Offerings about to be dedicated unto Thy Name; and do Thou grant that we may thereby be purified and defended. Through &c.
+communion | chant | Thou art Peter: and upon this rock I will build my Church. | Tu es Petrus: et super hanc petram aedificabo Ecclesiam meam.
+postcommunion | text | DO Thou, O Lord, through the Apostles’ intercession, keep from all adversity, those whom Thou hast fed with this heavenly Food. Through &c.
+
+[sancti.06_30_commem_of_st_paul]
+introit | ref | Introit, Scio cui, as on January 25th, page 396.
+collect | text | O GOD, Who by the preaching of the blessed Apostle Paul didst teach a multitude of the Gentiles: grant, we beseech Thee, that we, who honour his heavenly birthday, may feel his patronage of us with Thee. Through &c. |  | Commem. of St, Peter, O God, Who in delivering, page 390 ; and of St. John the Baptist, page 456.
+epistle | reading | dr:Gal. 1:11-20
+gradual | chant | He that wrought in Peter to the apostleship, wrought in me also among the Gentiles, and they have known the grace of God which is given to me.The grace of God in me hath not been void : but His grace remaineth always in me.Allel., allel. Holy Apostle Paul, preacher of truth, and teacher of the Gentiles, intercede for us. Alleluia. | Qui operatus est Petro in apostolatum, operatus est et mihi inter Gentes, et cognoverunt gratiam Dei, quae data est mihi.Gratia Dei in me vacua non fuit: sed gratia ejus semper in me manet.Alleluia, alleluia. Sancte Paule Apostole, praedicator veritatis et doctor Gentium, intercede pro nobis. Alleluia.
+gospel | ref | Gospel, Matt. 10, as on St. Barnabas's day, June 11, page 449.
+offertory | chant | Unto me, indeed, are Thy friends exceedingly honourable, O God: their principality is exceedingly strengthened. | Mihi autem nimis honorati sunt amici tui, Deus: nimis confortatus est principatus eorum.
+secret | text | SANCTIFY, O Lord, through the prayers of Thine Apostle Paul, the Gifts of Thy people: that the things which, through Thine ordaining, are already pleasing unto Thee, may become more pleasing by his intercession. Through &c. |  | Commem. of St. Peter, May the prayer, page 391; and of St. John the Baptist, We place, page 458.
+preface | ref | Preface, No. 11, page 18.
+communion | chant | Amen I say unto you, that ye who have left all and have followed me, shall receive an hundredfold, and possess everlasting life. | Amen dico vobis, quod vos qui reliquistis omnia et secuti estis me, centuplum accipietis, et vitam aeternam possidebitis.
+postcommunion | text | WE who have partaken of Thy Sacraments, O Lord, beg that through the intercession of blessed Paul Thine Apostle, the celebration we have made in his honour, may benefit us as a remedy. Through &c. |  | Commem. of St. Peter, p. 392, and of St. John the Baptist, p. 458.
 """
 
 _MANUAL = _parse_manual(MANUAL_MASSES_TEXT)
