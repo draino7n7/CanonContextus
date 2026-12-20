@@ -1798,6 +1798,324 @@ export const MOCK_VERSIFICATION: VersificationBundleData = {
   ],
 };
 
+export const MOCK_ROMAN_MISSAL_TOC: NodeWorkTocData = {
+  schema_version: "1.0.0",
+  work: "roman-missal",
+  work_title: "The Roman Missal (1913/1920 Westminster Edition)",
+  text_status: "public_domain",
+  chunk_count: 10,
+  sections: [
+    {
+      chunk_id: "intro.front_matter",
+      title: "Front Matter, Imprimatur, and 1913-1914 Calendar Changes",
+      breadcrumb:
+        "Introductory Rubrics and General Calendar > Front Matter, Imprimatur, and 1913-1914 Calendar Changes",
+      node_count: 3,
+      first_node_id: "roman-missal:intro.front_matter.title_and_imprimatur",
+      division: "intro",
+      division_title: "Introductory Rubrics and General Calendar",
+      mass_id: "intro.front_matter",
+      mass_title: "Front Matter, Imprimatur, and 1913-1914 Calendar Changes",
+    },
+    {
+      chunk_id: "ordo.canon",
+      title: "The Canon of the Mass",
+      breadcrumb: "The Ordinary and Canon of the Mass > The Canon of the Mass",
+      node_count: 8,
+      first_node_id: "roman-missal:ordo.canon.04_consecration",
+      division: "ordo",
+      division_title: "The Ordinary and Canon of the Mass",
+      mass_id: "ordo.canon",
+      mass_title: "The Canon of the Mass",
+      latin_incipit: "TE igitur, clementissime Pater",
+    },
+    {
+      chunk_id: "lent_4_sunday",
+      title: "Fourth Sunday in Lent (Laetare Sunday): Rubrics and Station",
+      breadcrumb:
+        "The Proper of the Season: Advent Sunday to Holy Saturday > Fourth Sunday in Lent (Laetare Sunday): Rubrics and Station",
+      node_count: 10,
+      first_node_id: "roman-missal:lent_4_sunday.intro",
+      division: "tempora",
+      division_title: "The Proper of the Season: Advent Sunday to Holy Saturday",
+      mass_id: "lent_4_sunday",
+      latin_incipit: "LAETARE Jerusalem et conventum",
+    },
+    {
+      chunk_id: "corpus_christi",
+      title: "Feast of Corpus Christi: Rubrics and Station",
+      breadcrumb:
+        "The Proper of the Season: Easter Sunday to the 24th Sunday after Pentecost > Feast of Corpus Christi: Rubrics and Station",
+      node_count: 23,
+      first_node_id: "roman-missal:corpus_christi.intro",
+      division: "tempora",
+      division_title:
+        "The Proper of the Season: Easter Sunday to the 24th Sunday after Pentecost",
+      mass_id: "corpus_christi",
+      latin_incipit: "CIBAVIT eos ex adipe",
+    },
+    {
+      chunk_id: "sancti.11_29_vigil_of_st_andrew",
+      title: "Vigil of St. Andrew, Apostle",
+      breadcrumb:
+        "Proper of the Saints (Winter-Spring: November 29 to June 30) > Vigil of St. Andrew, Apostle",
+      node_count: 13,
+      first_node_id: "roman-missal:sancti.11_29_vigil_of_st_andrew.mass_reference",
+      division: "sancti",
+      division_title: "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      mass_id: "sancti.11_29_vigil_of_st_andrew",
+      mass_title: "Vigil of St. Andrew, Apostle",
+      liturgical_rank: "Vigil",
+      liturgical_color: "Violet",
+      feast_date: "11-29",
+      season: "sancti",
+    },
+    {
+      chunk_id: "sancti.01_18_st_peters_chair_at_rome",
+      title: "St. Peter's Chair at Rome",
+      breadcrumb:
+        "Proper of the Saints (Winter-Spring: November 29 to June 30) > St. Peter's Chair at Rome",
+      node_count: 8,
+      first_node_id: "roman-missal:sancti.01_18_st_peters_chair_at_rome.introit",
+      division: "sancti",
+      division_title: "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      mass_id: "sancti.01_18_st_peters_chair_at_rome",
+      mass_title: "St. Peter's Chair at Rome",
+      latin_incipit: "STATUIT ei Dominus testamentum",
+      liturgical_rank: "Greater Double",
+      liturgical_color: "White",
+      feast_date: "01-18",
+      season: "sancti",
+    },
+    {
+      chunk_id: "sancti.08_15_assumption_bvm",
+      title: "The Assumption of the B. V. Mary",
+      breadcrumb:
+        "Proper of the Saints (Summer-Autumn: July 1 to November 28) > The Assumption of the B. V. Mary",
+      node_count: 9,
+      first_node_id: "roman-missal:sancti.08_15_assumption_bvm.introit",
+      division: "sancti",
+      division_title: "Proper of the Saints (Summer-Autumn: July 1 to November 28)",
+      mass_id: "sancti.08_15_assumption_bvm",
+      mass_title: "The Assumption of the B. V. Mary",
+      latin_incipit: "GAUDEAMUS omnes in Domino",
+      liturgical_color: "White",
+      feast_date: "08-15",
+      season: "sancti",
+    },
+    {
+      chunk_id: "sancti.11_26_st_silvester_abbot",
+      title: "St. Silvester, Abbot",
+      breadcrumb:
+        "Proper of the Saints (Summer-Autumn: July 1 to November 28) > St. Silvester, Abbot",
+      node_count: 5,
+      first_node_id: "roman-missal:sancti.11_26_st_silvester_abbot.mass_reference",
+      division: "sancti",
+      division_title: "Proper of the Saints (Summer-Autumn: July 1 to November 28)",
+      mass_id: "sancti.11_26_st_silvester_abbot",
+      mass_title: "St. Silvester, Abbot",
+      liturgical_color: "White",
+      feast_date: "11-26",
+      season: "sancti",
+    },
+    {
+      chunk_id: "commune.confessor_bishop_1",
+      title: "Common of a Confessor that is a Bishop: Mass I (Statuit ei Dominus)",
+      breadcrumb:
+        "The Common of Saints and Dedication of a Church > Common of a Confessor that is a Bishop: Mass I (Statuit ei Dominus)",
+      node_count: 10,
+      first_node_id: "roman-missal:commune.confessor_bishop_1.introit",
+      division: "commune",
+      division_title: "The Common of Saints and Dedication of a Church",
+      mass_id: "commune.confessor_bishop_1",
+      latin_incipit: "STATUIT ei Dominus testamentum",
+      liturgical_color: "White",
+      season: "commune",
+    },
+    {
+      chunk_id: "votive.all_souls_day",
+      title:
+        "All Souls' Day (Nov. 2): Commemoration of all the Faithful Departed (Three Masses)",
+      breadcrumb:
+        "Votive Masses, Order of Marriage, Occasional Prayers, and Masses for the Dead > All Souls' Day (Nov. 2): Commemoration of all the Faithful Departed (Three Masses)",
+      node_count: 12,
+      first_node_id: "roman-missal:votive.all_souls_day.intro",
+      division: "votive",
+      division_title:
+        "Votive Masses, Order of Marriage, Occasional Prayers, and Masses for the Dead",
+      mass_id: "votive.all_souls_day",
+      latin_incipit: "REQUIEM aeternam dona eis",
+      liturgical_color: "Black",
+      feast_date: "November 2",
+      season: "dead",
+    },
+  ],
+};
+
+const MISSAL_ROUTES: WorkMapRouteIndex = {
+  schema_version: "1.0.0",
+  work: "roman-missal",
+  work_title: "The Roman Missal (1913/1920 Westminster Edition)",
+  node_count: 3,
+  nodes: {
+    "roman-missal:intro.front_matter.title_and_imprimatur": "intro.front_matter",
+    "roman-missal:corpus_christi.intro": "corpus_christi",
+    "roman-missal:corpus_christi.gospel": "corpus_christi",
+    "roman-missal:lent_4_sunday.intro": "lent_4_sunday",
+    "roman-missal:sancti.08_15_assumption_bvm.introit": "sancti.08_15_assumption_bvm",
+  },
+};
+
+const CHUNK_MISSAL_CORPUS_CHRISTI: ReaderChunkData = {
+  schema_version: "1.0.0",
+  work: "roman-missal",
+  work_title: "The Roman Missal (1913/1920 Westminster Edition)",
+  text_status: "public_domain",
+  chunk_id: "corpus_christi",
+  title: "Feast of Corpus Christi: Rubrics and Station",
+  breadcrumb:
+    "The Proper of the Season: Easter Sunday to the 24th Sunday after Pentecost > Feast of Corpus Christi: Rubrics and Station",
+  division: "tempora",
+  division_title:
+    "The Proper of the Season: Easter Sunday to the 24th Sunday after Pentecost",
+  mass_id: "corpus_christi",
+  mass_title: "Feast of Corpus Christi",
+  latin_incipit: "CIBAVIT eos ex adipe",
+  prev_chunk_id: null,
+  next_chunk_id: null,
+  links_path: "links/roman-missal/corpus_christi.json",
+  outgoing_count: 4,
+  backlink_count: 0,
+  node_count: 1,
+  nodes: [
+    {
+      id: "roman-missal:corpus_christi.gospel",
+      title: "Gospel",
+      label: "Gospel",
+      text: "AT that time, Jesus said to the multitudes of the Jews, My Flesh is meat indeed, and my Blood is drink indeed.",
+      notes: ["Gospel: John 6:56-59"],
+      citations: [
+        {
+          raw: "John 6:56-59",
+          label: "John 6:56-59",
+          scheme: "vulgate",
+          osis: "John",
+          chapter: 6,
+          verse: 56,
+          verse_end: 59,
+          target: "douay-rheims:John.6.54",
+          targets: ["douay-rheims:John.6.54"],
+        },
+      ],
+      outgoing_count: 4,
+      backlink_count: 0,
+    },
+  ],
+};
+
+const CHUNK_MISSAL_LAETARE: ReaderChunkData = {
+  schema_version: "1.0.0",
+  work: "roman-missal",
+  work_title: "The Roman Missal (1913/1920 Westminster Edition)",
+  text_status: "public_domain",
+  chunk_id: "lent_4_sunday",
+  title: "Fourth Sunday in Lent (Laetare Sunday): Rubrics and Station",
+  breadcrumb:
+    "The Proper of the Season: Advent Sunday to Holy Saturday > Fourth Sunday in Lent (Laetare Sunday): Rubrics and Station",
+  division: "tempora",
+  division_title: "The Proper of the Season: Advent Sunday to Holy Saturday",
+  mass_id: "lent_4_sunday",
+  mass_title: "Fourth Sunday in Lent (Laetare Sunday)",
+  latin_incipit: "LAETARE Jerusalem et conventum",
+  prev_chunk_id: null,
+  next_chunk_id: null,
+  links_path: "links/roman-missal/lent_4_sunday.json",
+  outgoing_count: 0,
+  backlink_count: 0,
+  node_count: 1,
+  nodes: [
+    {
+      id: "roman-missal:lent_4_sunday.intro",
+      title: "Fourth Sunday in Lent (Laetare Sunday): Rubrics and Station",
+      label: "Intro",
+      latin_incipit: "LAETARE Jerusalem et conventum",
+      latin_text: "Laetare, Jerusalem, et conventum facite.",
+      text: "Rejoice, O Jerusalem, and come together all you that love her.",
+      outgoing_count: 0,
+      backlink_count: 0,
+    },
+  ],
+};
+
+export function createFiveWorkFixtureMap(): Record<string, unknown> {
+  const base = createExtendedFixtureMap();
+  const missalSummary = {
+    work: "roman-missal",
+    work_title: "The Roman Missal (1913/1920 Westminster Edition)",
+    text_status: "public_domain" as const,
+    language: "la-en",
+    citation_scheme: "vulgate" as const,
+    edition: "Westminster Edition, Burns Oates & Washbourne, 1913/1920",
+    toc_path: "toc/roman-missal.json",
+    routing_path: "routes/roman-missal.json",
+    chunk_count: 500,
+    node_count: 3744,
+    default_chunk_id: "intro.front_matter",
+    default_node_id: "roman-missal:intro.front_matter.title_and_imprimatur",
+    outgoing_edge_count: 6260,
+    incoming_backlink_count: 0,
+  };
+
+  const catalog5: CatalogData = {
+    ...MOCK_CATALOG,
+    stats: {
+      work_count: 5,
+      chunk_count: 2285,
+      node_count: 47324,
+      outgoing_edge_count: 396872,
+      reverse_backlink_count: 396872,
+      link_set_count: 6,
+    },
+    works: [...MOCK_CATALOG.works, missalSummary],
+  };
+
+  const tocMaster5: TocMasterData = {
+    schema_version: "1.0.0",
+    works: catalog5.works.map((w) => ({
+      work: w.work,
+      work_title: w.work_title,
+      text_status: w.text_status,
+      toc_path: w.toc_path,
+      chunk_count: w.chunk_count,
+      node_count: w.node_count,
+      default_chunk_id: w.default_chunk_id,
+      default_node_id: w.default_node_id,
+    })),
+  };
+
+  const routesManifest5: RoutesManifestData = {
+    schema_version: "1.0.0",
+    works: {
+      ...MOCK_ROUTES_MANIFEST.works,
+      "roman-missal": {
+        strategy: "work_map",
+        index_path: "routes/roman-missal.json",
+      },
+    },
+  };
+
+  return {
+    ...base,
+    "/data/catalog.json": catalog5,
+    "/data/toc.json": tocMaster5,
+    "/data/toc/roman-missal.json": MOCK_ROMAN_MISSAL_TOC,
+    "/data/routes.json": routesManifest5,
+    "/data/routes/roman-missal.json": MISSAL_ROUTES,
+    "/data/chunks/roman-missal/corpus_christi.json": CHUNK_MISSAL_CORPUS_CHRISTI,
+    "/data/chunks/roman-missal/lent_4_sunday.json": CHUNK_MISSAL_LAETARE,
+  };
+}
+
 export function createMockFetch(
   fixtures: Record<string, unknown>,
   calls?: string[],

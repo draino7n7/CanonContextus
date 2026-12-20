@@ -5,8 +5,10 @@ import App from "../App";
 import { createDataClient } from "../data/client";
 import {
   createExtendedFixtureMap,
+  createFiveWorkFixtureMap,
   createMockFetch,
 } from "../test/mockFixtures";
+import type { ChunkLinksData } from "../types/corpus";
 
 describe("Lazy-Loaded Interactive Citation & Backlink Drawer", () => {
   beforeEach(() => {
@@ -196,5 +198,146 @@ describe("Lazy-Loaded Interactive Citation & Backlink Drawer", () => {
       await screen.findByRole("heading", { name: "Cited By (Backlinks) (2)" }),
     ).toBeInTheDocument();
     expect(linkRequests).toBe(2);
+  });
+
+  it("prioritizes roman-missal correctly and filters cleanly via the Roman Missal work pill", async () => {
+    const user = userEvent.setup();
+    const fixtures = createFiveWorkFixtureMap();
+    const fiveWorkLinks: ChunkLinksData = {
+      schema_version: "1.0.0",
+      work: "douay-rheims",
+      work_title: "Douay-Rheims Catholic Bible (1899)",
+      text_status: "public_domain",
+      chunk_id: "John.6",
+      outgoing_count: 1,
+      backlink_count: 4,
+      outgoing: {
+        "douay-rheims:John.6.54": [
+          {
+            target: "douay-rheims:John.5.1",
+            target_work: "douay-rheims",
+            target_work_title: "Douay-Rheims Catholic Bible (1899)",
+            target_text_status: "public_domain",
+            target_chunk_id: "John.5",
+            target_label: "John 5:1",
+            target_breadcrumb: "John > John 5",
+            relationship: "cross_reference",
+            origin: "standalone_link_set",
+            snippet: "After these things was a festival day of the Jews.",
+          },
+        ],
+      },
+      backlinks: {
+        "douay-rheims:John.6.54": [
+          {
+            source: "catechism-ccc:1384",
+            source_work: "catechism-ccc",
+            source_work_title: "Catechism of the Catholic Church (1992 Citation Index)",
+            source_text_status: "external_copyrighted",
+            source_chunk_id: "1382-1401",
+            source_label: "CCC 1384",
+            source_breadcrumb: "Part II > VI. The Paschal Banquet",
+            relationship: "citation",
+            origin: "inline_citation",
+            external_url: "https://www.vatican.va/archive/ENG0015/__P42.HTM",
+          },
+          {
+            source: "roman-missal:corpus_christi.gospel",
+            source_work: "roman-missal",
+            source_work_title: "The Roman Missal (1913/1920 Westminster Edition)",
+            source_text_status: "public_domain",
+            source_chunk_id: "corpus_christi",
+            source_label: "Feast of Corpus Christi: Gospel",
+            source_breadcrumb: "Proper of the Season > Feast of Corpus Christi",
+            relationship: "citation",
+            origin: "inline_citation",
+            snippet: "My Flesh is meat indeed, and my Blood is drink indeed.",
+          },
+          {
+            source: "baltimore-catechism:L23.Q905",
+            source_work: "baltimore-catechism",
+            source_work_title: "Baltimore Catechism No. 3 (1885)",
+            source_text_status: "public_domain",
+            source_chunk_id: "L23",
+            source_label: "Lesson 23, Q. 905",
+            source_breadcrumb: "Lesson 23",
+            relationship: "citation",
+            origin: "inline_citation",
+            snippet: "To receive Holy Communion worthily...",
+          },
+          {
+            source: "catechism-of-trent:2.4.25",
+            source_work: "catechism-of-trent",
+            source_work_title: "Catechism of the Council of Trent (1923)",
+            source_text_status: "public_domain",
+            source_chunk_id: "2.4",
+            source_label: "Trent 2.4.25",
+            source_breadcrumb: "Part II > The Sacrament of the Eucharist",
+            relationship: "citation",
+            origin: "inline_citation",
+            snippet: "Christ Our Lord instituted this Sacrament.",
+          },
+        ],
+      },
+    };
+    const johnChunk = fixtures["/data/chunks/douay-rheims/John.6.json"] as {
+      nodes: Array<{ backlink_count: number; outgoing_count: number }>;
+    };
+    fixtures["/data/chunks/douay-rheims/John.6.json"] = {
+      ...johnChunk,
+      backlink_count: 4,
+      outgoing_count: 1,
+      nodes: johnChunk.nodes.map((n) => ({
+        ...n,
+        backlink_count: 4,
+        outgoing_count: 1,
+      })),
+    };
+    fixtures["/data/links/douay-rheims/John.6.json"] = fiveWorkLinks;
+
+    window.location.hash = "#douay-rheims:John.6.54";
+    const client = createDataClient({
+      baseUrl: "/data/",
+      fetchFn: createMockFetch(fixtures),
+    });
+
+    render(<App client={client} />);
+
+    const badge = await screen.findByRole("button", {
+      name: /Connections for John 6:54/i,
+    });
+    await user.click(badge);
+
+    const drawer = await screen.findByRole("region", {
+      name: /Connections for John 6:54/i,
+    });
+
+    // Priority order: Trent (0), Baltimore (1), Roman Missal (2), CCC (3), Douay-Rheims (4)
+    const peerButtons = within(drawer)
+      .getAllByRole("button")
+      .filter((btn) => btn.classList.contains("link-peer-card__trigger"));
+    expect(peerButtons[0]).toHaveTextContent("Trent 2.4.25");
+    expect(peerButtons[1]).toHaveTextContent("Lesson 23, Q. 905");
+    expect(peerButtons[2]).toHaveTextContent("Feast of Corpus Christi: Gospel");
+    expect(peerButtons[3]).toHaveTextContent("CCC 1384");
+    expect(peerButtons[4]).toHaveTextContent("John 5:1");
+
+    // Roman Missal work filter pill isolates the liturgical link
+    const missalPill = within(drawer).getByRole("button", {
+      name: "Roman Missal (1)",
+    });
+    expect(missalPill).toHaveClass("filter-pill--magisterial");
+    await user.click(missalPill);
+
+    expect(
+      within(drawer).getByRole("heading", { name: "Cited By (Backlinks) (1)" }),
+    ).toBeInTheDocument();
+    expect(
+      within(drawer).getByRole("heading", { name: "Outgoing Citations (0)" }),
+    ).toBeInTheDocument();
+    expect(
+      within(drawer).getByText("Feast of Corpus Christi: Gospel"),
+    ).toBeInTheDocument();
+    expect(within(drawer).queryByText("Trent 2.4.25")).not.toBeInTheDocument();
   });
 });

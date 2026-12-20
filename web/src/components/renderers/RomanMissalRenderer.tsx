@@ -83,7 +83,7 @@ export function formatMissalSeason(raw?: string): string | null {
     .replace(/\b\w/g, (ch) => ch.toUpperCase());
 }
 
-function getLiturgicalColorSlug(raw?: string): string {
+export function getLiturgicalColorSlug(raw?: string): string {
   const key = raw?.trim().toLowerCase() ?? "";
   if (
     key === "white" ||
