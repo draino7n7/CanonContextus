@@ -611,8 +611,8 @@ SANCTI_WINTER_SPRING_SPECS: Tuple[SanctiMassSpec, ...] = (
         liturgical_color="Red",
         slices=(LeafSlice(510, 985, None), LeafSlice(511, 0, 1425)),
         notes=(
-            "Regional Calendar Notes (Feb. 26/27 to Mar. 3): In England, St. Ethelbert (Feb. 26 or 27, Appendix p. 607c); "
-            "St. David (Mar. 1, Appendix p. 607c); St. Chad (Mar. 2, Appendix p. 616c); St. Elred (Mar. 3, Appendix p. 617).",
+            "Regional Calendar Notes (Feb. 26/27 to Mar. 3): In England, St. Ethelbert (Feb. 26 or 27, Appendix p. 607a); "
+            "St. David (Mar. 1, Appendix p. 607a); St. Chad (Mar. 2, Appendix p. 616a); St. Elred (Mar. 3, Appendix p. 617).",
         ),
     ),
     # ================= MARCH =================

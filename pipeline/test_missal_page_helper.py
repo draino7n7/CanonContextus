@@ -331,6 +331,166 @@ class TestStrictAuditorsAndWashbourneDiff(unittest.TestCase):
         hits = missal_page_helper.find_reconstruction_notes("roman-missal:sancti.01_17_st_antony.introit", notes)
         self.assertEqual(len(hits), 3)
 
+    def test_find_repeated_words_and_prefix_duplications(self) -> None:
+        nid = "roman-missal:sancti.02_12_seven_holy_founders.gradual"
+        self.assertEqual(
+            len(
+                missal_page_helper.find_repeated_words(
+                    nid, "text", "Alleluia, alleluia. Their Their wisdom let the people tell forth:"
+                )
+            ),
+            1,
+        )
+        self.assertEqual(
+            len(
+                missal_page_helper.find_repeated_words(
+                    nid, "latin_text", "Alleluia, alleluia. Alleluia, alleluia. Sapientiam ipsorum"
+                )
+            ),
+            1,
+        )
+        self.assertEqual(
+            len(
+                missal_page_helper.find_repeated_words(
+                    "roman-missal:sancti.02_02_purification_bvm.collect",
+                    "text",
+                    "in the sub substance of our flesh, under the ap appearance of a dove",
+                )
+            ),
+            2,
+        )
+        self.assertEqual(
+            len(
+                missal_page_helper.find_repeated_words(
+                    "roman-missal:sancti.02_02_purification_bvm.collect",
+                    "text",
+                    "to de destroy all flesh",
+                )
+            ),
+            1,
+        )
+        # Legitimate repetitions and short function words must not false-positive.
+        for clean in (
+            "He that hath said that that disciple should not die.",
+            "Deus Deus meus, respice in me.",
+            "Domine Domine virtus salutis meae.",
+            "Shall be betrayed, an answer, he heard, in iniquity.",
+            "Alleluia, alleluia. Their wisdom let the people tell forth:",
+        ):
+            self.assertEqual(
+                missal_page_helper.find_repeated_words(nid, "text", clean),
+                [],
+                f"Unexpected repeat/prefix hit for {clean!r}",
+            )
+        self.assertEqual(
+            missal_page_helper.find_repeated_words(nid, "latin_text", "Domine de descendendo"),
+            [],
+        )
+
+    def test_find_period_lowercase_comma_nospace_80_and_invalid_hyphen(self) -> None:
+        nid = "roman-missal:sancti.02_12_seven_holy_founders.collect"
+        for bad in ("as like. wise to share", "restored nature. both a remedy", "redemption. that, as"):
+            hits = missal_page_helper.find_period_lowercase(nid, "text", bad)
+            self.assertEqual(len(hits), 1, f"Expected period-lowercase hit for {bad!r}")
+        for good in ("See viz. page 12.", "i.e. on Sundays.", "e.g. during Lent.", "Commem. of St. Paul."):
+            self.assertEqual(missal_page_helper.find_period_lowercase(nid, "text", good), [], good)
+
+        self.assertEqual(
+            len(
+                missal_page_helper.find_comma_missing_space(
+                    "roman-missal:sancti.02_02_purification_bvm.introit",
+                    "latin_text",
+                    "in civitate Dei nostri,in monte sancto ejus.",
+                )
+            ),
+            1,
+        )
+        self.assertEqual(
+            len(
+                missal_page_helper.find_mid_sentence_80(
+                    "roman-missal:sancti.02_04_st_andrew_corsini.collect",
+                    "text",
+                    "grant unto Thy people 80 to follow the footsteps",
+                )
+            ),
+            1,
+        )
+        self.assertEqual(
+            missal_page_helper.find_mid_sentence_80(nid, "text", "On page 80, see the rubric."),
+            [],
+        )
+
+        en_vocab = {"order", "ransom", "captives", "only", "begotten", "cap", "the"}
+        la_vocab = {"es", "domine", "sanctus"}
+        self.assertEqual(
+            len(
+                missal_page_helper.find_invalid_hyphenated_tokens(
+                    "roman-missal:sancti.02_08_st_john_of_matha.collect",
+                    "text",
+                    "for the ransom of cap-es from the power",
+                    en_vocab=en_vocab,
+                    la_vocab=la_vocab,
+                )
+            ),
+            1,
+        )
+        self.assertEqual(
+            missal_page_helper.find_invalid_hyphenated_tokens(
+                nid,
+                "text",
+                "Thine only-begotten Son (pp. xviif-xviig).",
+                en_vocab=en_vocab,
+                la_vocab=la_vocab,
+            ),
+            [],
+        )
+
+    def test_audit_strict_findings_scopes_punct_glitches_to_sancti_unless_opted_in(self) -> None:
+        payloads = [
+            {
+                "division": "tempora",
+                "nodes": [
+                    {
+                        "id": "roman-missal:sample_temp.collect",
+                        "text": "The The priest,went out. and prayed 80 to live.",
+                    }
+                ],
+            },
+            {
+                "division": "sancti",
+                "nodes": [
+                    {
+                        "id": "roman-missal:sancti.02_12_test.collect",
+                        "text": "As like. wise,nostri,in Their Their cap-es.",
+                    }
+                ],
+            },
+        ]
+        en_vocab = {"like", "wise", "their", "cap", "as", "the", "priest", "went", "out", "and", "prayed", "to", "live"}
+        la_vocab = {"es", "nostri", "in"}
+
+        default_hits = missal_page_helper.audit_strict_findings(
+            payloads, en_vocab=en_vocab, la_vocab=la_vocab
+        )
+        default_cats = {(h.node_id, h.category) for h in default_hits}
+        self.assertIn(("roman-missal:sample_temp.collect", "mid-sentence-80"), default_cats)
+        self.assertNotIn(("roman-missal:sample_temp.collect", "period-lowercase"), default_cats)
+        self.assertIn(("roman-missal:sancti.02_12_test.collect", "period-lowercase"), default_cats)
+        self.assertIn(("roman-missal:sancti.02_12_test.collect", "comma-missing-space"), default_cats)
+        self.assertIn(("roman-missal:sancti.02_12_test.collect", "repeated-word"), default_cats)
+        self.assertIn(("roman-missal:sancti.02_12_test.collect", "invalid-hyphen"), default_cats)
+
+        opted_in = missal_page_helper.audit_strict_findings(
+            payloads,
+            include_earlier_ocr_glitches=True,
+            en_vocab=en_vocab,
+            la_vocab=la_vocab,
+        )
+        opted_cats = {(h.node_id, h.category) for h in opted_in}
+        self.assertIn(("roman-missal:sample_temp.collect", "period-lowercase"), opted_cats)
+        self.assertIn(("roman-missal:sample_temp.collect", "comma-missing-space"), opted_cats)
+        self.assertIn(("roman-missal:sample_temp.collect", "repeated-word"), opted_cats)
+
     def test_diff_against_washbourne_text_flags_ocr_word_and_digit_swaps(self) -> None:
         washbourne = (
             "O God, who to the Three Children didst render harmless the flames of fire graciously grant. "

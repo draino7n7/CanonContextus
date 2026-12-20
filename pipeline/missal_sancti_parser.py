@@ -642,22 +642,36 @@ def parts_to_nodes(
             text = _finish_punct(missal_sancti_repairs.apply_node_errata(local_id, text))
             sources = [missal_sancti_repairs.normalize_cue(text)] + cue_sources
         elif part.reading:
-            sources = cue_sources + [raw_en[:200]]
-            probe = build_node_fn(
-                local_id=local_id, mass_id=spec.mass_id, title=title, text=raw_en, citation_parser=citation_parser,
-                valid_dr_nodes=valid_dr_nodes, citation_sources=sources,
-            )
-            aligned = mtp._align_reading_citations_with_douay_rheims(
-                part_key=base, eng_text=probe["text"], cues=[" ".join(cue_sources)],
-                existing_cits=list(probe.get("citations", [])), valid_dr_nodes=valid_dr_nodes,
-            )
-            citations = list(aligned or probe.get("citations", []))
-            text = restorer.restore_english(raw_en, dr_targets=_dr_targets(citations))
-            text = _finish_punct(missal_sancti_repairs.apply_node_errata(local_id, text))
-            dr_labels = [str(c["label"]) for c in citations if str(c.get("target", "")).startswith("douay-rheims:") and c.get("label")]
-            if dr_labels:
-                notes = [f"{title}: {'; '.join(dr_labels)}"]
-            sources = ()
+            if part.manual and raw_en.startswith("dr:"):
+                cue_text = raw_en[3:].strip()
+                probe = build_node_fn(
+                    local_id=local_id, mass_id=spec.mass_id, title=title, text=cue_text, citation_parser=citation_parser,
+                    valid_dr_nodes=valid_dr_nodes, citation_sources=[cue_text],
+                )
+                citations = list(probe.get("citations", []))
+                text = aligner.dr_reference_text(restorer.corpus, _dr_targets(citations), pad=0)
+                text = _finish_punct(missal_sancti_repairs.apply_node_errata(local_id, text))
+                dr_labels = [str(c["label"]) for c in citations if str(c.get("target", "")).startswith("douay-rheims:") and c.get("label")]
+                if dr_labels:
+                    notes = [f"{title}: {'; '.join(dr_labels)}"]
+                sources = ()
+            else:
+                sources = cue_sources + [raw_en[:200]]
+                probe = build_node_fn(
+                    local_id=local_id, mass_id=spec.mass_id, title=title, text=raw_en, citation_parser=citation_parser,
+                    valid_dr_nodes=valid_dr_nodes, citation_sources=sources,
+                )
+                aligned = mtp._align_reading_citations_with_douay_rheims(
+                    part_key=base, eng_text=probe["text"], cues=[" ".join(cue_sources)],
+                    existing_cits=list(probe.get("citations", [])), valid_dr_nodes=valid_dr_nodes,
+                )
+                citations = list(aligned or probe.get("citations", []))
+                text = restorer.restore_english(raw_en, dr_targets=_dr_targets(citations))
+                text = _finish_punct(missal_sancti_repairs.apply_node_errata(local_id, text))
+                dr_labels = [str(c["label"]) for c in citations if str(c.get("target", "")).startswith("douay-rheims:") and c.get("label")]
+                if dr_labels:
+                    notes = [f"{title}: {'; '.join(dr_labels)}"]
+                sources = ()
         elif part.chant:
             text = _override(local_id) or (restorer.restore_english(raw_en) if raw_en else "")
             text = _finish_punct(missal_sancti_repairs.apply_node_errata(local_id, text)) if text else ""

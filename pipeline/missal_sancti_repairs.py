@@ -404,6 +404,76 @@ ALL => I have found David my servant, with my holy oil have I anointed him: for 
 # ---- Global fixes ----
 [*]
 onto => unto
+# ---- Slice 2b (February) Westminster wording diffs on `dr:` Scripture readings ----
+[sancti.02_01_st_ignatius_of_antioch.epistle]
+Who then shall => BRETHREN, Who shall
+(As it is written: For thy sake => (As it is written, For Thy sake
+all the day long. We => all the day long: we
+overcome, because of him => overcome because of Him
+nor might, Nor height, nor depth, nor any other creature, shall => nor might, nor height, nor depth, nor any other creature shall
+
+[sancti.02_02_purification_bvm.lesson]
+Behold I send my angel => THUS saith the Lord God, Behold I send mine Angel
+whom you seek, and the angel of the testament, whom you desire, shall come to his temple. => whom ye seek, and the Angel of the Testament, whom ye desire, shall come to His Temple.
+Behold he cometh, saith the Lord of hosts. And => Behold, He cometh, saith the Lord of Hosts; and
+day of his coming? => day of His coming?
+see him? for he is => see Him? For He is
+fuller’s herb: And he shall => fullers' herb; and He shall
+and he shall purify the sons of Levi, => and shall purify the sons of Levi,
+and shall refine them as gold, and as silver, => and refine them as gold and as silver,
+in the ancient years. => in the ancient years; saith the Lord Almighty.
+
+[sancti.02_02_purification_bvm.gospel]
+And after the days of her purification, according to the law of Moses, were accomplished, they carried him to Jerusalem, to present him to the Lord: As => AT that time: After the days of Mary's purification, according to the law of Moses, were accomplished, they carried Jesus to Jerusalem, to present Him to the Lord; as
+in the law of the Lord: Every male opening the womb shall be called holy to the Lord: And => in the Law of the Lord, Every male opening the womb shall be called holy to the Lord; and
+in the law of the Lord, a pair of turtledoves, or two young pigeons: And behold there was => in the Law of the Lord, A pair of turtle doves, or two young pigeons. And behold, there was
+consolation of Israel; and the Holy Ghost => consolation of Israel, and the Holy Ghost
+seen the Christ of the Lord. => seen the Lord's Christ.
+when his parents brought in the child Jesus, to do for him according to the custom of the law, He also took him => when His parents brought in the child Jesus, to do for Him according to the custom of the Law, he also took Him
+and said: Now thou dost dismiss thy servant, O Lord, according to thy word in peace; Because my eyes have seen thy salvation, Which thou hast prepared before the face of all peoples: A light to the revelation of the Gentiles, and the glory of thy people Israel. => and said, Now lettest Thou Thy servant depart, O Lord, in peace, according to Thy word; because mine eyes have seen Thy salvation, which Thou hast prepared before the face of all peoples; a light to enlighten the Gentiles, and the glory of Thy people Israel.
+
+[sancti.02_05_st_agatha.epistle]
+For see your vocation, brethren, that there => BRETHREN: See your vocation, how there
+But the foolish => but the foolish
+that he may confound => that He may confound
+the strong. And the base things of the world, and the things that are contemptible, hath God chosen, and things that are not, that he might bring to nought things that are: That no flesh should glory in his sight. => the strong: and the base things of the world, and those that are contemptible hath God chosen, and things that are not, that He might bring to nought the things that are: that no flesh should glory in His sight.
+But of him are you in Christ Jesus, who of God => But of Him are ye in Christ Jesus, Who from God
+and redemption: That, as it is written: => and redemption: that, as it is written,
+
+[sancti.02_05_st_agatha.gospel]
+And there came to him the Pharisees tempting him, and saying: => AT that time: The Pharisees came to Jesus, tempting Him, and saying,
+Who answering, said to them: => Who answering said to them,
+said to them: => said to them,
+that he who made man from the beginning, Made them male and female? And he said: => that He who made man from the beginning, made them male and female? And that He said,
+let no man put asunder. => let not man put asunder.
+They say to him: => They say to Him,
+He saith to them: => He saith to them,
+your wives: but from => your wives; but from
+say unto him: => say unto Him,
+Who said to them: => Who said to them,
+mother’s womb => mother's womb
+for the kingdom of heaven. => for the Kingdom of Heaven.
+
+[sancti.02_12_seven_holy_founders.gospel]
+Then Peter answering, said to him: => AT that time Peter said to Jesus,
+and have followed thee: what therefore shall we have? => and have followed Thee: what, therefore, shall we have?
+And Jesus said to them: Amen, I say to you, that you, who have followed me, => And Jesus said unto them, Amen I say unto you, That ye who have followed me,
+Son of man shall sit on the seat of his majesty, you also shall sit on twelve seats => Son of Man shall sit on the throne of His Majesty, ye also shall sit on twelve thrones,
+or lands for my name’s sake, => or lands, for my Name's sake,
+for my name’s sake, => for my Name's sake,
+and shall possess life everlasting. => and possess everlasting life.
+
+[sancti.02_24_st_matthias.lesson]
+In those days Peter rising up in the midst of the brethren, said: (now the number of persons together was about an hundred and twenty:) Men, brethren, the scripture must needs be fulfilled, which the Holy Ghost spoke before by the mouth of David concerning Judas, => IN those days: Peter rising in the midst of the brethren, said (now the number of persons together was about an hundred and twenty), Men and Brethren, the Scripture must needs be fulfilled which the Holy Ghost, by the mouth of David, spoke before concerning Judas,
+Who was numbered with us, => who was numbered with us,
+And he indeed hath possessed a field of the reward of iniquity, and being hanged, burst asunder in the midst: and all his bowels gushed out. And it became known to all the inhabitants of Jerusalem: so that the same field was called in their tongue, Haceldama, that is to say, The field of blood. => And he indeed possessed a field of the reward of iniquity: and, being hanged, burst asunder in the midst, and all his bowels gushed out. And it was known to all the inhabitants of Jerusalem, so that the same field was called in their tongue, Haceldama, that is to say, the Field of Blood.
+book of Psalms: Let their habitation become desolate, and let there be none to dwell therein. And his bishopric let another take. => Book of Psalms, Let their habitation become desolate, and let there be none to dwell therein: and his bishopric, let another take.
+Wherefore of these men who have companied => Wherefore, of these men that have companied
+Beginning from the baptism of John, until the day wherein he was taken up from us, one of these must be made a witness with us of his resurrection. => beginning from the baptism of John, until the day wherein He was taken up from us, must one of these be made a witness with us of His Resurrection.
+they said: Thou, Lord, who knowest the hearts of all men, shew whether of these two thou hast chosen, To take the place of this ministry and apostleship, from which Judas hath by transgression fallen, => they said, Thou, Lord, that knowest the hearts of all men, show whether of these two Thou hast chosen to take the place of this ministry and apostleship, from which Judas by transgression fell,
+And they gave them lots, and => And they gave them lots: and
+eleven apostles. => eleven Apostles.
+
 """
 
 
@@ -622,6 +692,130 @@ mass_reference | ref | Mass, Loquebar, page 339.
 [sancti.01_31_st_peter_nolasco]
 mass_reference | ref | Mass, Justus ut palma, page 335, except:
 collect | text | O GOD, Who didst divinely inspire blessed Peter that, following the example of Thy charity, he should, for the ransoming of the faithful, enrich Thy Church with a new Offspring: grant, by his intercession, that we, set free from the thraldom of sin, may enjoy never-ending liberty in our heavenly home. O Thou that livest &c.
+
+[sancti.02_01_st_ignatius_of_antioch]
+introit | chant | FAR be it that I should glory save in the Cross of our Lord Jesus Christ: by Whom the world is crucified to me, and I to the world. Ps. O Lord, remember David: and all his meekness. | MIHI autem absit gloriari, nisi in Cruce Domini nostri Jesu Christi: per quem mihi mundus crucifixus est, et ego mundo. Ps. Memento, Domine, David: et omnis mansuetudinis ejus.
+collect | ref | Collect, Secret, and P. Com. from the Mass, Statuit, page 298.
+epistle | reading | dr:Rom. 8:35-39
+gradual | chant | Behold a great Priest, who in his days pleased God. There was not found one like him, who kept the law of the Most High. Alleluia, alleluia. With Christ I am nailed to the Cross: I live, yet now, not I, but Christ liveth in me. Alleluia. | Ecce Sacerdos magnus qui in diebus suis placuit Deo. Non est inventus similis illi, qui conservaret legem Excelsi. Alleluia, allel. Christo confixus sum Cruci: vivo ego, jam non ego, vivit vero in me Christus. Alleluia. | After Septuagesima the following Gradual is said up to the asterisk, and then the Tract, Desiderium animae ejus, page 299.
+gospel | ref | Gospel, John 12. Amen, Amen I say to you &c., page 496.
+offertory | chant | With glory and honour hast Thou crowned him, O Lord: and hast set him over the works of Thy hands. | Gloria et honore coronasti eum: et constituisti eum super opera manuum tuarum, Domine.
+communion | chant | I am the wheat of Christ: O that I may be ground by the teeth of beasts, so that I be found pure bread. | Frumentum Christi sum, dentibus bestiarum molar, ut panis mundus inveniar.
+
+[sancti.02_02_purification_bvm]
+blessing_intro | text | P. The Lord be with you: R. And with thy spirit. |  | If this Feast fall either on Septuagesima, Sexagesima or Quinquagesima Sunday, only the Blessing and Distribution of the Candles and the Procession take place, and Mass is said of the Sunday; the Mass of the Feast being transferred to the next day, provided no greater feast occur thereon.¶After Terce, the Priest, vested in a violet cope, blesses the Candles (which are placed by the Altar) as follows:
+blessing_prayer_01 | text | Let us pray. O HOLY Lord, Father Almighty, Everlasting God, Who didst create all things out of nothing, and by Thy command hast caused this liquid to come by the labour of bees to the perfection of wax, and who on this day didst fulfil the prayer of the just Simeon: Thee we humbly entreat, that by the invocation of Thy most holy Name, and the intercession of blessed Mary ever Virgin, whose festival we this day devoutly celebrate, and the prayers of all Thy Saints, Thou wouldest vouchsafe to bless and sanctify these Candles for the use of men, and the good of their bodies and souls, whether by land or by water: and that from Thy holy heaven, and from the seat of Thy Majesty, Thou wouldest hear the prayers of these, Thy people, who desire to bear them reverently in their hands, and to praise Thee with their hymns: and that Thou wouldest be propitious to all that call upon Thee, whom Thou hast redeemed with the precious Blood of Thy Son, Who with Thee liveth and reigneth in the unity &c. R. Amen.
+blessing_prayer_02 | text | Let us pray. ALMIGHTY and Everlasting God, Who on this day didst present Thine only-begotten Son, in Thy holy temple, to be received in the arms of blessed Simeon: we suppliantly entreat Thy clemency that Thou wouldest vouchsafe to bless and sanctify, and kindle with the light of a heavenly blessing, these Candles, which we Thy servants, receiving, desire to bear lighted in honour of Thy Name, that offering them unto Thee, our Lord and God, we, made worthy and kindled with the holy light of Thy most sweet charity, may deserve to be presented in the holy temple of Thy glory. Through the same our Lord &c.
+blessing_prayer_03 | text | Let us pray. O LORD JESUS CHRIST, True Light, that enlightenest every man that cometh into this world pour forth Thy blessing upon these Candles, and sanctify them with the light of Thy grace; and mercifully grant, that even as these lights, kindled with a visible flame, dispel the gloom of night, so also our hearts made bright by an invisible fire (that is, by the splendour of the Holy Ghost) may be freed from the blindness of all vices; that the eyes of our minds being purified, we may be enabled to see such things as are pleasing to Thee and profitable to our salvation: that so, after the dark perils of this life, we may attain to reach light unfading: through Thee, Christ Jesu, Saviour of the world, Who in the perfect Trinity, livest and reignest God, world without end. R. Amen.
+blessing_prayer_04 | text | Let us pray. ALMIGHTY and everlasting God, Who through Moses Thy servant didst command that the purest juice of the olive should be prepared for the continual entertainment of the lamps burning in Thy sight, graciously pour out upon these Candles the grace of Thy blessing: that they may so provide an outward light, that inwardly, by Thy gift, the light of Thy Spirit may not be wanting to our minds. Through our Lord &c. in the unity of the same &c. R. Amen.
+blessing_prayer_05 | text | Let us pray. O LORD JESUS CHRIST, Thou Who, when this day appearing among men in the substance of our flesh, wast presented in the Temple by Thy parents: and Whom Simeon, that venerable old man, illumined by the light of Thy Spirit, recognised, took into his arms, and blessed: do Thou graciously grant that we, enlightened and taught by the grace of that same Holy Ghost, may truly acknowledge and faithfully love Thee, Who with God the Father, in the unity of the same Holy Ghost, livest and reignest God, world without end. R. Amen.
+distribution_antiphon | chant | A light to enlighten the Gentiles: and the glory of Thy people Israel. | Lumen ad revelationem Gentium: et gloriam plebis tuae Israel. | Having ended these prayers, the Celebrant sprinkles the Candles with Holy Water (saying the Asperges) and then incenses them. Afterwards the Candles are distributed; the Celebrant first taking one from the Clergyman who is highest in rank, and then himself giving others, first to the clergy, and then to the laity: all, Prelates excepted, kneeling and kissing both the Candle and the Celebrant's hand. The following Anthems are sung during the distribution:
+distribution_canticle | chant | NOW lettest Thou Thy servant depart, O Lord: in peace, according to Thy word. The Anth. A light &c. is here repeated. Because mine eyes have seen: Thy salvation. A light &c. Which Thou hast prepared: before the face of all people. A light &c. Glory be to the Father, and to the Son, and to the Holy Ghost. A light &c. As it was &c. A light &c. | NUNC dimittis servum tuum, Domine: secundum verbum tuum in pace. Quia viderunt oculi mei: salutare tuum. Lumen &c. Quod parasti: ante faciem omnium populorum. Lumen &c. Gloria Patri, et Filio, et Spiritui Sancto. Lumen &c. Sicut erat &c. Lumen &c. | Cant. Luke 2.
+distribution_antiphon_02 | chant | Arise, O Lord, and help us: and for Thy Name's sake, deliver us. Ps. O God, we have heard it with our ears: our fathers have declared it unto us. Glory &c. | Exurge, Domine, adjuva nos: et libera nos propter Nomen tuum. Ps. Deus, auribus nostris audivimus: patres nostri annuntiaverunt nobis. Gloria Patri &c. | The Anth. Arise, is then repeated.
+procession_prayer | text | HEARKEN unto Thy people, we beseech Thee, O Lord, and vouchsafe that, inwardly, by the light of Thy grace, they may attain unto that which outwardly, by Thy good pleasure, they year by year do venerate. Through Christ our Lord. R. Amen. |  | Then the Priest says, Oremus, Let us pray, (and if after Septuagesima, and not on a Sunday, there is added, Flectamus genua: R. Levate, Let us kneel down: R. Rise up).
+procession_antiphon_01 | chant | Do thou, O Sion, deck out thy chamber, and welcome Christ the King: greet Mary who is Heaven's Gate: for she beareth the King of Glory of the new light: she cometh, a virgin bringing in her arms the Son begotten before the day-star: whom Simeon, taking into his arms, proclaimed to the people to be the Lord of life and death, and the Saviour of the world. | Adorna thalamum tuam, Sion, et suscipe Regem Christum: amplectere Mariam quae est coelestis porta: ipsa enim portat Regem gloriae novi luminis: subsistit Virgo, adducens manibus Filium ante luciferum genitum: quem accipiens Simeon in ulnas suas praedicavit populis Dominum eum esse vitae et mortis et Salvatorem mundi. | After which the Procession takes place, the Celebrant first putting incense into the thurible, and the Deacon then saying, Procedamus in pace, Let us proceed in peace; to which the Choir respond, In nomine Christi: Amen, In Christ's Name: Amen.¶The Procession takes place in the usual order, all bearing the lighted Candles: the following Anthems being sung the while.
+procession_antiphon_02 | chant | Simeon received an answer from the Holy Ghost that he should not see death before he had seen the Lord's Christ: and when they brought the child into the temple, he took Him into his arms, and blessed God; and said, Now lettest Thou Thy servant depart, O Lord, in peace. When His parents brought in the child Jesus, to do for Him according to the custom of the law, he took Him into his arms. | Responsum accepit Simeon a Spiritu Sancto non visurum se mortem nisi videret Christum Domini: et cum inducerent puerum in templum, accepit eum in ulnas suas, et benedixit Deum: et dixit, Nunc dimittis servum tuum, Domine, in pace. Cum inducerent puerum Jesum parentes ejus, ut facerent secundum consuetudinem legis pro eo: ipse accepit eum in ulnas suas.
+procession_responsory | chant | They offered for Him unto the Lord a pair of turtle doves, or two young pigeons: As it is written in the law of the Lord. After the days of the purification of Mary, according to the law of Moses, were fulfilled, they brought Jesus to Jerusalem, to present Him to the Lord: As it is &c. Glory be to the Father, and to the Son, and to the Holy Ghost. As it is &c. | Obtulerunt pro eo Domino par turturum aut duos pullos columbarum: sicut scriptum est in lege Domini. Postquam impleti sunt dies purgationis Mariae secundum legem Moysi, tulerunt Jesum in Jerusalem, ut sisterent eum Domino: Sicut scriptum est in lege Domini. Gloria Patri, et Filio, et Spiritui Sancto. Sicut scriptum est in lege Domini. | And as the Church is re-entered, is sung the Responsory,
+introit | chant | WE have received Thy mercy, O God, in the midst of Thy Temple: according to Thy Name, O God, so also is Thy praise, unto the ends of the earth: Thy right hand is full of justice. Ps. Great is the Lord, and exceedingly to be praised: in the city of our God, in His holy mountain. | SUSCEPIMUS, Deus, misericordiam tuam in medio templi tui: secundum nomen tuum, Deus, ita et laus tua in fines terrae: justitia plena est dextera tua. Ps. Magnus Dominus, et laudabilis nimis: in civitate Dei nostri, in monte sancto ejus. | At Mass.¶After the Procession, Mass is said, in white vestments; the Candles being held lighted during the Gospel, and from the Elevation to the Communion (but not if Mass is of the Sunday).
+collect | text | ALMIGHTY and everlasting God, we suppliantly beseech Thy Majesty, that as Thine only-begotten Son was this day presented in the Temple in the substance of our flesh, so also Thou wouldest cause us to be presented unto Thee with purified minds. Through the same.
+lesson | reading | dr:Mal. 3:1-4
+gradual | chant | We have received Thy mercy, O God, in the midst of Thy Temple: according to Thy Name, O God, so also is Thy praise unto the ends of the earth. As we have heard, so also have we seen in the city of our God, in His holy mountain. Alleluia, alleluia. The old man carried the Child: but the Child governed the old man. Alleluia. | Suscepimus, Deus, misericordiam tuam in medio templi tui: secundum nomen tuum, Deus, ita et laus tua in fines terrae. Sicut audivimus, ita et vidimus in civitate Dei nostri, in monte sancto ejus. Alleluia, alleluia. Senex puerum portabat: puer autem senem regebat. Alleluia.
+tract | chant | Now lettest Thou Thy servant depart, O Lord, in peace, according to Thy word. For mine eyes have seen Thy salvation. Which Thou hast prepared before the face of all people. A light to enlighten the Gentiles, and the glory of Thy people Israel. | Nunc dimittis servum tuum Domine, secundum verbum tuum in pace. Quia viderunt oculi mei salutare tuum. Quod parasti ante faciem omnium populorum. Lumen ad revelationem Gentium, et gloriam plebis tuae Israel. | After Septuagesima the Gradual is said up to the asterisk only, and then,
+gospel | reading | dr:Luke 2:22-32
+offertory | chant | Grace is poured abroad in Thy lips; therefore hath God blessed Thee for ever, and for ages of ages. | Diffusa est gratia in labiis tuis: propterea benedixit te Deus in aeternum, et in saeculum saeculi.
+secret | text | GRACIOUSLY hear our prayers, O Lord: and in order that the Gifts which we lay before the eyes of Thy Majesty may be made worthy, do Thou expend upon us the help of Thy goodness. Through &c.
+preface | ref | Preface of the Nativity, No. 3, page 16.
+communion | chant | Simeon received an answer from the Holy Ghost that he should not see death before he had seen the Lord's Anointed. | Responsum accepit Simeon a Spiritu Sancto non visurum se mortem nisi videret Christum Domini.
+postcommunion | text | WE beseech Thee, O Lord our God, that through the intercession of blessed Mary ever Virgin, Thou wouldest make the most holy Mysteries which Thou hast bestowed upon us as a protection of our restored nature, both a present and a future remedy. Through &c.
+
+[sancti.02_03_st_blase]
+mass_reference | ref | Mass, Sacerdotes, page 301. |  | (In England, St. Laurence of Canterbury: see Appendix, page 607.)
+
+[sancti.02_04_st_andrew_corsini]
+mass_reference | ref | Mass, Statuit, page 323, excepting the Collect.
+collect | text | O GOD, Who art ever raising up in Thy Church fresh examples of virtue, grant unto Thy people so to follow the footsteps of blessed Andrew Thy Confessor and Pontiff, as also to reap the same rewards. Through &c.
+
+[sancti.02_05_st_agatha]
+introit | chant | LET us all rejoice in the Lord, whilst we keep this day in honour of blessed Agatha, the Virgin and Martyr: at whose martyrdom the Angels rejoice, and praise the Son of God. Ps. My heart hath uttered a good word: I speak of my works to the King. | GAUDEAMUS omnes in Domino, diem festum celebrantes sub honore beatae Agathae Virginis et Martyris: de cujus passione gaudent Angeli, et collaudant Filium Dei. Ps. Eructavit cor meum verbum bonum: dico ego opera mea Regi.
+collect | text | O GOD, Who among the other marvels of Thy power hast, even on the weaker sex, conferred the victory of martyrdom: mercifully grant that we who celebrate the heavenly birthday of blessed Agatha Thy Virgin and Martyr, may by her example advance unto Thee. Through &c.
+epistle | reading | dr:1 Cor. 1:26-31
+gradual | chant | God will help her with His countenance: God is in her midst, she shall not be moved. The stream of the river gladdeneth the city of God: the Most High hath sanctified His tabernacle. Allel., allel. I spoke of Thy testimonies before kings, and was not put to shame. Allel. | Adjuvabit eam Deus vultu suo: Deus in medio ejus, non commovebitur. Fluminis impetus laetificat civitatem Dei: sanctificavit tabernaculum suum Altissimus. Alleluia, alleluia. Loquebar de testimoniis tuis in conspectu regum, et non confundebar. Alleluia. | After Septuagesima the Gradual is said to the asterisk only, and then the Tract, Qui seminant, page 311.
+gospel | reading | dr:Matt. 19:3-12
+offertory | chant | After her shall Virgins be brought unto the King: her neighbours shall be brought unto Thee. | Afferentur Regi Virgines post eam: proximae ejus afferentur tibi.
+secret | text | RECEIVE, O Lord, the Gifts which we bring on this solemnity of blessed Agatha Thy Virgin and Martyr, through whose patronage we hope for deliverance. Through &c.
+communion | chant | Him invoke I, the Living God, Who deigned to heal my every wound, and to restore my breast unto my body. | Qui me dignatus est ab omni plaga curare, et mamillam meam meo pectori restituere, ipsum invoco Deum vivum.
+postcommunion | text | MAY the Mysteries which we have received come to our help, O Lord: and blessed Agatha Thy Virgin and Martyr interceding, confirm us in Thine everlasting protection. Through &c.
+
+[sancti.02_06_st_titus]
+mass_reference | ref | Mass, Statuit, page 323, the Collect and Gospel excepted.
+collect | text | O GOD, Who with apostolic virtues didst adorn blessed Titus Thy Confessor and Pontiff, grant, through his merits and intercession, that we, living justly and godly in this life, may deserve to reach our heavenly home. Through &c. |  | In Lent, a Commemoration thereof.
+commemoration_collect | ref | Commemoration of St. Dorothy, Virgin and Martyr, from the Mass, Me expectaverunt, page 341.
+gospel | ref | Gospel, At that time: The Lord appointed &c., page 297.
+
+[sancti.02_07_st_romuald]
+mass_reference | ref | Mass, Os justi, page 337.
+
+[sancti.02_08_st_john_of_matha]
+mass_reference | ref | Mass, Os justi, page 331, excepting the Collect.
+collect | text | O GOD, Who wert pleased, by a heavenly direction through blessed John to establish the Order of the most Holy Trinity for the ransom of captives from the power of the Saracens: grant, we beseech Thee, that through his interceding merits, we may by Thy help, be delivered from the captivity of soul and body. Through &c. |  | In Lent, Commemoration thereof.
+
+[sancti.02_09_st_cyril_of_alexandria]
+mass_reference | ref | Mass (the Prayers excepted), In medio, page 327 (Epistle, No. 3; Gradual, Offert., and Comm. as given in the first places).
+collect | text | O GOD, Who didst make blessed Cyril Thy Confessor and Pontiff an invincible champion of the most blessed Virgin Mary's divine Motherhood: grant, by his intercession, that we, who believe her to be truly the Mother of God, may be saved through her maternal protection. Through the same &c. |  | In Lent, Commem. thereof.
+commemoration_collect | ref | Commem. of St. Apollonia, Virgin and Martyr, from Mass, Loquebar, page 339.
+secret | text | DO Thou, Almighty God, graciously look upon our Gifts: and, through the intercession of blessed Cyril, grant that we may attain to receive worthily in our hearts Thine only-begotten Son, Jesus Christ our Lord: Who is co-eternal with Thee in Thy glory, and with Thee liveth &c. |  | Commem., page 341.
+postcommunion | text | REFRESHED by these Divine Mysteries, we suppliantly beseech Thee, O Lord, that, helped by the example and merits of the blessed Pontiff Cyril, we may attain to be worthy servants of the most holy Mother of Thine only-begotten Son: Who with Thee liveth &c. |  | Commem., page 341.
+
+[sancti.02_10_st_scholastica]
+mass_reference | ref | Mass, Dilexisti, page 344. |  | (In Benedictine Churches, a special Mass: see Appendix.)
+collect | text | O GOD, Who to make known the way of innocence, wert pleased that the soul of blessed Scholastica Thy Virgin should enter heaven under the appearance of a dove: grant, through her merits and prayers, that we may live with such innocence, as to be worthy to reach the everlasting joys. Through. |  | In Lent, Comm. thereof.
+
+[sancti.02_11_apparition_bvm_lourdes]
+mass_reference | ref | Apparition of the B.V. Mary at Lourdes. Page 570c.
+
+[sancti.02_12_seven_holy_founders]
+introit | chant | THE Just, O Lord, have praised Thy holy Name, and have magnified with one accord Thy victorious hand: for wisdom hath opened the mouth of the dumb, and made the tongues of infants eloquent. Ps. O Lord our Lord: how admirable is Thy Name in all the earth. | JUSTI decantaverunt, Domine, nomen sanctum tuum, et victricem manum tuam laudaverunt pariter: quoniam sapientia aperuit os mutum, et linguas infantium fecit disertas. Ps. Domine Dominus noster: quam admirabile est nomen tuum in universa terra. | (In England, St. Benedict Biscop, page 608.)
+collect | text | O LORD JESUS CHRIST, Who to continue the remembrance of the sufferings of Thy most holy Mother, didst, through these Seven holy Fathers, enrich Thy Church with a new household of her Servants; grant graciously that we may so join in their tears, as likewise to share in their joys. O Thou that livest &c.
+lesson | ref | Lesson, Ecclus. 44, page 445, Let us praise &c.
+gradual | chant | Mine elect shall not labour in vain, nor bring forth in trouble: for they are the seed of the blessed of the Lord, and their offspring with them. Their bodies are buried in peace: and their name liveth unto generation and generation. Alleluia, alleluia. Their wisdom let the people tell forth: and the Church declare their praise. Alleluia. | Electi mei non laborabunt frustra, neque germinabunt in conturbatione: quia semen benedictorum Domini est, et nepotes eorum cum eis. Corpora ipsorum in pace sepulta sunt: et nomen eorum vivit in generationem et generationem. Alleluia, alleluia. Sapientiam ipsorum narrent populi: et laudem eorum nuntiet Ecclesia. Alleluia. | 1. From Trinity to Septuagesima.
+tract | chant | They that sow in tears shall reap with joy. Going, they went and wept, casting their seeds. But coming, they shall come with great joy: bearing their sheaves. | Qui seminant in lacrimis in exultatione metent. Euntes ibant et flebant, mittentes semina sua. Venientes autem venient cum exultatione: portantes manipulos suos. | 2. From Septuagesima to Palm Sunday, the preceding Gradual is said up to the asterisk, then the following Tract.
+alleluia | chant | The Lord will not forsake His Saints: they shall be preserved for ever. Alleluia. | Non derelinquet Dominus Sanctos suos: in aeternum conservabuntur. Alleluia. | 3. During Easter-time the Gradual No. 1 is said from the asterisk, and then,
+gospel | reading | dr:Matt. 19:27-29
+offertory | chant | I will bring them on to my holy mount, and make them joyful in my house of prayer: their burnt offerings and their sacrifices shall please me upon mine altar. | Adducam eos in montem sanctum meum, et laetificabo eos in domo orationis meae: holocausta eorum et victimae eorum placebunt mihi super altare meum.
+secret | text | ACCEPT, we beseech Thee, O Lord, the Sacrifice which we offer unto Thee; and grant that, by the intercession of Thy Saints, we may serve Thee with free minds, and be inflamed with the love of the most Sorrowing Virgin Mother of Thy Son. Through the same our Lord &c.
+communion | chant | I have chosen you from out of the world that ye may go and bring forth fruit: and that your fruit may endure. | Ego vos elegi de mundo ut eatis et fructum afferatis: et fructus vester maneat.
+postcommunion | text | REFRESHED by this Heavenly Mystery, we beseech Thee, O Lord, that imitating the example set to us by those whose festival we celebrate, we may faithfully stand by the Cross of Jesus with Mary His Mother, and attain to reap the fruit of His Redemption. Through the same &c.
+
+[sancti.02_14_st_valentine]
+mass_reference | ref | Mass, In virtute, p. 302. |  | In Lent, this feast is only commemorated.
+collect | text | GRANT, we beseech Thee, Almighty God, that we who celebrate the heavenly birthday of blessed Valentine Thy Martyr, may by his intercession be delivered from all impending evils. Through &c.
+secret | text | BE Thou appeased, we beseech Thee, O Lord, by the Gifts which we offer: and blessed Valentine Thy Martyr interceding, preserve us from all dangers. Through &c.
+postcommunion | text | MAY this heavenly Mystery be unto us, O Lord, a restorative to mind and body: that, by the intercession of blessed Valentine Thy Martyr, we may feel the effect of the worship which we have performed. Through.
+
+[sancti.02_15_sts_faustinus_and_jovita]
+mass_reference | ref | Mass, Salus, p. 313. |  | In Lent this feast is only commemorated.
+
+[sancti.02_18_st_simeon]
+mass_reference | ref | Mass, Statuit, p. 298. |  | In Lent, this feast is only commemorated.
+
+[sancti.02_22_st_peters_chair_at_antioch]
+mass_reference | ref | Mass as on Jan. 18th, page 390, but without the Commem. of St. Prisca. |  | In Lent, Commem. thereof.
+
+[sancti.02_23_st_peter_damian]
+mass_reference | ref | Mass, In medio, p. 327 (3rd Epistle, 1st Grad., Offert., and Comm.).
+collect | text | GRANT us, we beseech Thee, Almighty God, to follow the teaching and example of blessed Peter Thy Confessor and Pontiff: that by a contempt of earthly things we may attain unto the joys that are eternal. Through. |  | In Lent, Commem. thereof. Also, when proper, of the Vigil: see below.¶The last Gospel, in Lent, is of the Lenten week day; out of Lent, either of the Vigil, or as usual.¶The Vigil of St. Matthias the Apostle, in Leap Years, is on the 24th Feb. but in other years on the 23rd. See Notes V. 4, p. xiii; VI. 2, p. xv; VIII. p. xvii. In Lent the Vigil is only commemorated. Mass, Ego autem, page 293.
+
+[sancti.02_24_st_matthias]
+introit | ref | Introit, Mihi autem, page 295. |  | See Note VII. Cl. 4, p. xvi.
+collect | text | O GOD, Who didst associate blessed Matthias to the company of Thine Apostles, grant, we beseech Thee, that, through his intercession, we may ever feel ourselves encompassed by Thy tender mercy. Through &c. |  | In Lent, Commemoration thereof.
+lesson | reading | dr:Acts 1:15-26
+gradual | ref | Gradual, No. 2, page 296, Nimis honorati, with the Tract for St. Matthias's Day.
+gospel | ref | Gospel, At that time Jesus answering said, page 320.
+offertory | ref | Offert., No. 3, page 297, Constitues eos.
+secret | text | MAY the prayer of blessed Matthias Thine Apostle, O Lord, accompany the Sacrifice which we offer for consecration unto Thy Name: and grant that through that prayer we may be both cleansed and defended. Through &c. |  | (Comm. of Lent.)
+preface | ref | Preface, No. 11, page 18.
+communion | ref | Comm., Vos qui secuti, page 298.
+postcommunion | text | GRANT, we beseech Thee, Almighty God, that by means of this holy Sacrament which we have received, we may, through the intercession of blessed Matthias Thine Apostle, obtain both pardon and peace. Through &c. |  | (Comm. of Lent.)
 """
 
 _MANUAL = _parse_manual(MANUAL_MASSES_TEXT)

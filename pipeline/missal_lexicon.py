@@ -6569,6 +6569,23 @@ SANCTI_LATIN_WORDS = frozenset(
        "probasti", "cognovisti", "sessionem", "resurrectionem", "justus", "judex", "potens", "credidi",
        "illum", "diem", "multitudo", "sanabat", "exibat", "virtus", "veniebant", "recti", "corde", "gloriamini"}
 )
+# Proper of the Saints (Winter-Spring, slice 2b, February): verified printed words.
+SANCTI_ENGLISH_WORDS = frozenset(
+    SANCTI_ENGLISH_WORDS
+    | {"biscop", "chad", "clergyman", "elred", "ethelbert", "expend", "feb", "fullers", "intro", "juice",
+       "lettest", "motherhood", "recognised", "respond", "restorative", "saracens", "secuti"}
+)
+SANCTI_LATIN_WORDS = frozenset(
+    SANCTI_LATIN_WORDS
+    | {"absit", "adducam", "adducens", "adorna", "agathae", "allel", "amplectere", "annuntiaverunt",
+       "audivimus", "benedictorum", "bestiarum", "columbarum", "confixus", "conservabuntur", "consuetudinem",
+       "conturbatione", "cruci", "curare", "decantaverunt", "dentibus", "derelinquet", "dimittis", "disertas",
+       "facerent", "frumentum", "frustra", "germinabunt", "inducerent", "inveniar", "invoco", "laborabunt",
+       "lacrimis", "laetificabo", "laudaverunt", "mamillam", "molar", "moysi", "mutum", "nepotes", "obtulerunt",
+       "parentes", "pectori", "placebunt", "plaga", "populis", "portabat", "portat", "praedicavit", "purgationis",
+       "regebat", "responsum", "restituere", "revelationem", "sapientia", "senem", "senex", "simeon",
+       "sisterent", "subsistit", "thalamum", "tulerunt", "turturum", "ulnas", "victricem", "videret", "visurum"}
+)
 MISSAL_ENGLISH_WORDS = frozenset(MISSAL_ENGLISH_WORDS | SANCTI_ENGLISH_WORDS)
 ENGLISH_EMBEDDED_LATIN_RUBRICS = frozenset(ENGLISH_EMBEDDED_LATIN_RUBRICS | SANCTI_EMBEDDED_LATIN_RUBRICS)
 MISSAL_LATIN_WORDS = frozenset(MISSAL_LATIN_WORDS | SANCTI_LATIN_WORDS)
