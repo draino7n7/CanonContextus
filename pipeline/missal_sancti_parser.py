@@ -622,9 +622,9 @@ def parts_to_nodes(
                     if cl.strip()
                 ]
                 scripture_refs = [
-                    missal_sancti_repairs.normalize_cue(f"{m.group(1)}.")
+                    missal_sancti_repairs.normalize_cue(f"{re.sub(r'^Wisdom\b', 'Wisd.', m.group(1))}.")
                     for m in re.finditer(
-                        r"\b((?:[12]\s*)?(?:Matt|Mark|Luke|John|Acts|Rom|Cor|Gal|Eph|Phil|Col|Thess|Tim|Titus|Heb|Jas|Pet(?:er)?|Ecclus|Prov|Wis|Isa)\.?[ \t]+\d{1,3})\b",
+                        r"\b((?:[12]\s*)?(?:Matt|Mark|Luke|John|Acts|Rom|Cor|Gal|Eph|Phil|Col|Thess|Tim|Titus|Heb|Jas|Pet(?:er)?|Ecclus|Prov|Wisd?(?:om)?|Isa)\.?[ \t]+\d{1,3})\b",
                         text,
                     )
                 ]
@@ -910,6 +910,19 @@ def resolve_sancti_cross_references(
                 if pkey == "331" and "luke 12" in prefix_ctx.lower() and "roman-missal:commune.confessor_not_bishop_1.gospel" in all_node_targets:
                     _add("roman-missal:commune.confessor_not_bishop_1.gospel", f"Roman Missal p. {m.group(1)}")
                     continue
+                if nid.startswith("roman-missal:sancti.03_"):
+                    if pkey == "323" and "statuit" in prefix_ctx.lower() and "roman-missal:commune.confessor_bishop_1.introit" in all_node_targets:
+                        _add("roman-missal:commune.confessor_bishop_1.introit", f"Roman Missal p. {m.group(1)}")
+                        continue
+                    if pkey == "327" and "in medio" in prefix_ctx.lower() and "roman-missal:commune.doctors.introit" in all_node_targets:
+                        _add("roman-missal:commune.doctors.introit", f"Roman Missal p. {m.group(1)}")
+                        continue
+                    if pkey == "331" and "os justi" in prefix_ctx.lower() and "roman-missal:commune.confessor_not_bishop_1.introit" in all_node_targets:
+                        _add("roman-missal:commune.confessor_not_bishop_1.introit", f"Roman Missal p. {m.group(1)}")
+                        continue
+                    if pkey == "347" and node.get("mass_id") == "sancti.03_06_sts_perpetua_and_felicitas" and "roman-missal:commune.holy_woman_martyr_not_virgin.introit" in all_node_targets:
+                        _add("roman-missal:commune.holy_woman_martyr_not_virgin.introit", f"Roman Missal p. {m.group(1)}")
+                        continue
                 cv_mass = cvs.resolve_commune_votive_page_to_mass(pkey, context=prefix_ctx)
                 if cv_mass:
                     cand = _match_sancti_specific_part(prefix_ctx, cv_mass)

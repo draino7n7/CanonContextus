@@ -302,7 +302,7 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
 
         self.assertEqual(self.manifest["work_title"], entry["work_title"])
         self.assertEqual(self.manifest["division_count"], 7)
-        self.assertEqual(self.manifest["mass_count"], 224 + 21 + 22 + 18)
+        self.assertEqual(self.manifest["mass_count"], 224 + 21 + 22 + 18 + 15)
         self.assertEqual(self.manifest["node_count"], 2307 + len(self.sancti["nodes"]))
         self.assertEqual(entry["node_count"], self.manifest["node_count"])
         self.assertEqual(entry["division_count"], 7)
@@ -998,10 +998,11 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         self.assertEqual(payload["work_title"], self.manifest["work_title"])
         expected = [s.mass_id for s in missal_sancti_spec.specs_for_slice(1)]
         expected += [s.mass_id for s in missal_sancti_spec.specs_for_slice(2)]
+        expected += [s.mass_id for s in missal_sancti_spec.specs_for_slice(3, ("03",))]
         self.assertEqual([m["mass_id"] for m in payload["mass_index"]], expected)
-        self.assertEqual(len(expected), 21 + 22 + 18)
+        self.assertEqual(len(expected), 21 + 22 + 18 + 15)
         self.assertEqual(len(set(expected)), len(expected))
-        self.assertTrue(all(m["feast_date"][:2] in {"11", "12", "01", "02"} for m in payload["mass_index"]))
+        self.assertTrue(all(m["feast_date"][:2] in {"11", "12", "01", "02", "03"} for m in payload["mass_index"]))
 
         by_mass: dict[str, list[dict]] = {}
         for node in payload["nodes"]:
@@ -1162,6 +1163,74 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         self.assertIn("to follow the teaching and example of blessed Peter", damian_c["text"])
         self.assertIn("And they gave them lots: and the lot fell upon Matthias,", matthias["lesson"]["text"])
 
+    def test_sancti_march_slice_complete_and_verified(self) -> None:
+        mar = [s.mass_id for s in missal_sancti_spec.specs_for_slice(3, ("03",))]
+        self.assertEqual(len(mar), 15)
+        self.assertEqual(len(set(mar)), 15)
+        emitted_ids = [m["mass_id"] for m in self.sancti["mass_index"] if m["feast_date"].startswith("03-")]
+        self.assertEqual(emitted_ids, mar)
+
+        by_mass: dict[str, list[dict]] = {}
+        for node in self.sancti["nodes"]:
+            by_mass.setdefault(node["mass_id"], []).append(node)
+        for mass_id in mar:
+            self.assertIn(mass_id, by_mass, mass_id)
+            self.assertTrue(all(n["text"] for n in by_mass[mass_id]), mass_id)
+            self.assertFalse([n["id"] for n in by_mass[mass_id] if n["id"].endswith(".intro")])
+
+        # Spec check: both St. Gabriel and St. Cyril stand on 03-18 in this pre-1921 Westminster printing.
+        idx_map = {m["mass_id"]: m for m in self.sancti["mass_index"]}
+        self.assertEqual(idx_map["sancti.03_18_st_gabriel"]["feast_date"], "03-18")
+        self.assertEqual(idx_map["sancti.03_18_st_cyril_of_jerusalem"]["feast_date"], "03-18")
+
+        # Mar. 19 St. Joseph, Spouse of the B.V. Mary
+        joseph = {n["id"].split(".")[-1]: n for n in by_mass["sancti.03_19_st_joseph"]}
+        for part in ("introit", "collect", "lesson", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"):
+            self.assertIn(part, joseph, part)
+        self.assertTrue(joseph["introit"]["latin_text"].startswith("JUSTUS ut palma"))
+        self.assertIn("Veritas mea", joseph["offertory"]["latin_text"])
+        self.assertIn("exaltabitur", joseph["offertory"]["latin_text"])
+        self.assertIn("Joseph, fili David", joseph["communion"]["latin_text"])
+        self.assertIn("roman-missal:christmas_vigil.gospel", {c["target"] for c in joseph["gospel"]["citations"]})
+        self.assertIn("roman-missal:commune.abbots.gradual", {c["target"] for c in joseph["gospel"]["citations"]})
+        self.assertIn("Mar. 20", " ".join(joseph["introit"].get("notes", [])))
+        self.assertIn("St. Cuthbert", " ".join(joseph["introit"].get("notes", [])))
+
+        # Forward link activation from Jan. 23 Espousal B.V.M. to Mar. 19 St. Joseph
+        espousal_ref = next(n for n in by_mass["sancti.01_23_espousal_bvm"] if n["id"].endswith(".mass_reference"))
+        self.assertIn("roman-missal:sancti.03_19_st_joseph.collect", {c["target"] for c in espousal_ref["citations"]})
+
+        # Mar. 25 Annunciation of the B.V. Mary
+        ann = {n["id"].split(".")[-1]: n for n in by_mass["sancti.03_25_annunciation"]}
+        for part in ("introit", "mass_reference", "gradual", "tract", "alleluia"):
+            self.assertIn(part, ann, part)
+        self.assertTrue(ann["introit"]["latin_text"].startswith("VULTUM tuum"))
+        self.assertTrue(ann["introit"]["text"].startswith("THY countenance shall all"))
+        self.assertIn("roman-missal:commune.bvm_advent.gradual", {c["target"] for c in ann["mass_reference"]["citations"]})
+        self.assertIn("Adducentur in laetitia", ann["tract"]["latin_text"])
+        self.assertLess(ann["alleluia"]["latin_text"].find("Ave Maria"), ann["alleluia"]["latin_text"].find("Virga Jesse"))
+
+        # Scripture readings & cross-reference disambiguations across March
+        gabriel_l = next(n for n in by_mass["sancti.03_18_st_gabriel"] if n["id"].endswith(".lesson"))
+        self.assertIn("douay-rheims:Dan.9.21", {t for c in gabriel_l["citations"] for t in c.get("targets", [])})
+        dam_g = next(n for n in by_mass["sancti.03_27_st_john_damascene"] if n["id"].endswith(".gospel"))
+        self.assertIn("douay-rheims:Luke.6.6", {t for c in dam_g["citations"] for t in c.get("targets", [])})
+        cap_l = next(n for n in by_mass["sancti.03_28_st_john_of_capistran"] if n["id"].endswith(".lesson"))
+        self.assertIn("douay-rheims:Wis.10", {c["target"] for c in cap_l["citations"]})
+        cap_g = next(n for n in by_mass["sancti.03_28_st_john_of_capistran"] if n["id"].endswith(".gospel"))
+        self.assertIn("douay-rheims:Luke.9.1", {t for c in cap_g["citations"] for t in c.get("targets", [])})
+        self.assertIn("And He sent them", cap_g["text"])
+        self.assertIn("dust of your feet for a testimony", cap_g["text"])
+
+        patrick = next(n for n in by_mass["sancti.03_17_st_patrick"] if n["id"].endswith(".mass_reference"))
+        self.assertIn("roman-missal:commune.confessor_bishop_1.introit", {c["target"] for c in patrick["citations"]})
+        aquinas = next(n for n in by_mass["sancti.03_07_st_thomas_aquinas"] if n["id"].endswith(".mass_reference"))
+        self.assertIn("roman-missal:commune.doctors.introit", {c["target"] for c in aquinas["citations"]})
+        casimir = next(n for n in by_mass["sancti.03_04_st_casimir"] if n["id"].endswith(".mass_reference"))
+        self.assertIn("roman-missal:commune.confessor_not_bishop_1.introit", {c["target"] for c in casimir["citations"]})
+        perpetua = next(n for n in by_mass["sancti.03_06_sts_perpetua_and_felicitas"] if n["id"].endswith(".mass_reference"))
+        self.assertIn("roman-missal:commune.holy_woman_martyr_not_virgin.introit", {c["target"] for c in perpetua["citations"]})
+
     def test_sancti_manual_part_and_node_override_mechanism(self) -> None:
         import missal_sancti_repairs as repairs
 
@@ -1229,7 +1298,8 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         self.assertTrue(any(t.startswith("roman-missal:ordo.prefaces.") for t in internal))
         self.assertTrue(any(t.startswith("roman-missal:ordo.preparatory.") for t in internal))
         # forward links to later slices stay inactive until those Masses are emitted
-        self.assertFalse([t for t in internal if t.startswith("roman-missal:sancti.03_")])
+        self.assertTrue([t for t in internal if t.startswith("roman-missal:sancti.03_")])
+        self.assertFalse([t for t in internal if t.startswith("roman-missal:sancti.04_")])
         thomas = [n for n in self.sancti["nodes"] if n["id"] == "roman-missal:sancti.12_21_st_thomas.postcommunion"][0]
         targets = {c["target"] for c in thomas["citations"]}
         self.assertTrue(any(t.startswith("roman-missal:christmas_vigil.") for t in targets))
