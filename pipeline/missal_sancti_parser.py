@@ -1050,7 +1050,7 @@ def resolve_sancti_cross_references(
                         ("298", "statuit" in low_ctx, "roman-missal:commune.one_martyr_bishop_1.introit"),
                         ("299", "luke 14" in low_ctx, "roman-missal:commune.one_martyr_bishop_1.gospel"),
                         ("300", "veritas" in low_ctx, "roman-missal:commune.one_martyr_bishop_1.offertory"),
-                        ("301", "fidelis" in low_ctx, "roman-missal:commune.confessor_bishop_1.communion"),
+                        ("321", "fidelis" in low_ctx, "roman-missal:commune.confessor_bishop_1.communion"),
                         ("309", "intret" in low_ctx, "roman-missal:commune.many_martyrs_1.introit"),
                         ("310", "wisd. 3" in low_ctx, "roman-missal:commune.many_martyrs_1.lesson"),
                         ("310", "gloriosus" in low_ctx, "roman-missal:commune.many_martyrs_1.gradual"),

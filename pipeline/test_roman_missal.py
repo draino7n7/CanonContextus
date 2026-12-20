@@ -1490,6 +1490,49 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         vigil_g = next(n for n in by_mass["sancti.06_28_vigil_of_sts_peter_and_paul"] if n["id"].endswith(".gospel"))
         self.assertNotIn("Follow me.", vigil_g["text"])
 
+        # PR #73 review regression assertions (verified against leaf_0548.jpg through leaf_0569.jpg)
+        francis_l = next(n for n in by_mass["sancti.06_04_st_francis_caracciolo"] if n["id"].endswith(".lesson"))
+        self.assertIn("nor that counted by the number of years;", francis_l["text"])
+        francis_c = next(n for n in by_mass["sancti.06_04_st_francis_caracciolo"] if n["id"].endswith(".communion"))
+        self.assertEqual(
+            francis_c["latin_text"],
+            "Quam magna multitudo dulcedinis tuae, Domine, quam abscondisti timentibus te!",
+        )
+        bonif_i = next(n for n in by_mass["sancti.06_05_st_boniface_of_mainz"] if n["id"].endswith(".introit"))
+        self.assertTrue(bonif_i["text"].startswith("I WILL exult in Jerusalem,"))
+        self.assertIn("[Allel., allel.] Ps. O God, we have heard it with our ears:", bonif_i["text"])
+        bonif_a = next(n for n in by_mass["sancti.06_05_st_boniface_of_mainz"] if n["id"].endswith(".alleluia"))
+        self.assertIn("Alleluia. Ye shall see,", bonif_a["text"])
+        self.assertIn("continue in the Lord: for he was a good man,", barnabas_l["text"])
+        barnabas_p = next(n for n in by_mass["sancti.06_11_st_barnabas"] if n["id"].endswith(".postcommunion"))
+        self.assertTrue(barnabas_p["text"].endswith("pleasing unto Thee. Through &c."))
+        self.assertIn("Comm. Fidelis. p. 321.", basil["text"])
+        marcus_p = next(n for n in by_mass["sancti.06_18_sts_marcus_and_marcellianus"] if n["id"].endswith(".postcommunion"))
+        self.assertIn("whilst delighting in", marcus_p["text"])
+        aloys_g = next(n for n in by_mass["sancti.06_21_st_aloysius_gonzaga"] if n["id"].endswith(".gradual"))
+        self.assertIn("protector meus. Me autem", aloys_g["latin_text"])
+        self.assertIn("for ever. Allel., all.", aloys_g["text"])
+        vigil_jb_gr = next(n for n in by_mass["sancti.06_23_vigil_of_st_john_the_baptist"] if n["id"].endswith(".gradual"))
+        self.assertTrue(vigil_jb_gr["text"].startswith("There was a man sent from God, whose name was John."))
+        vigil_jb_go = next(n for n in by_mass["sancti.06_23_vigil_of_st_john_the_baptist"] if n["id"].endswith(".gospel"))
+        self.assertTrue(vigil_jb_go["text"].startswith("THERE was, in the days of Herod,"))
+        self.assertEqual(
+            nat_john["offertory"]["text"],
+            "The just man shall flourish like a palm-tree: as a cedar of Libanus shall he be multiplied.",
+        )
+        self.assertEqual(
+            nat_john["offertory"]["latin_text"],
+            "Justus ut palma florebit: sicut cedrus quae in Libano est, multiplicabitur.",
+        )
+        self.assertIn("misit Dominus Angelum suum", pp["introit"]["latin_text"])
+        paul_col = next(n for n in by_mass["sancti.06_30_commem_of_st_paul"] if n["id"].endswith(".collect"))
+        self.assertTrue(any("Commem. of St. Peter," in r for r in paul_col.get("rubrics", [])))
+        paul_gr = next(n for n in by_mass["sancti.06_30_commem_of_st_paul"] if n["id"].endswith(".gradual"))
+        self.assertIn("data est mihi. Gratia Dei", paul_gr["latin_text"])
+        self.assertIn("me manet. Alleluia", paul_gr["latin_text"])
+        self.assertIn("given to me. The grace", paul_gr["text"])
+        self.assertIn("always in me. Allel., allel.", paul_gr["text"])
+
     def test_sancti_manual_part_and_node_override_mechanism(self) -> None:
         import missal_sancti_repairs as repairs
 
