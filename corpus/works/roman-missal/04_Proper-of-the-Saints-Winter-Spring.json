@@ -3529,7 +3529,7 @@
       "rubrics": [
         "After Septuagesima the following Gradual is said up to the asterisk, and then the Tract, Desiderium animae ejus, page 299."
       ],
-      "latin_text": "Ecce Sacerdos magnus qui in diebus suis placuit Deo. Non est inventus similis illi, qui conservaret legem Excelsi Alleluia, allel. Christo confixus sum Cruci: vivo ego, jam non ego, vivit vero in me Christus. Alleluia.",
+      "latin_text": "Ecce Sacerdos magnus qui in diebus suis placuit Deo. Non est inventus similis illi, qui conservaret legem Excelsi. Alleluia, allel. Christo confixus sum Cruci: vivo ego, jam non ego, vivit vero in me Christus. Alleluia.",
       "text": "Behold a great Priest, who in his days pleased God. There was not found one like him, who kept the law of the Most High. Alleluia, alleluia. With Christ I am nailed to the Cross: I live, yet now, not I, but Christ liveth in me. Alleluia.",
       "citations": [
         {
@@ -3588,7 +3588,7 @@
       "id": "roman-missal:sancti.02_02_purification_bvm.blessing_prayer_01",
       "mass_id": "sancti.02_02_purification_bvm",
       "title": "Blessing Prayer",
-      "text": "Let us pray. O HOLY Lord, Father Almighty, Everlasting God, Who didst create all things out of nothing, and by Thy command hast caused this liquid to come by the labour of bees to the perfection of wax, and who on this day didst fulfil the prayer of the just Simeon: Thee we humbly entreat, that by the invocation of Thy most holy Name, and the intercession of blessed Mary ever Virgin, whose festival we this day devoutly celebrate, and the prayers of all Thy Saints, Thou wouldest vouchsafe to bless and sanctify these Candles for the use of men, and the good of their bodies and souls, whether by land or by water: and that from Thy holy heaven, and from the seat of Thy Majesty, Thou wouldest hear the prayers of these, Thy people, who desire to bear them reverently in their hands, a to praise Thee with their hymns: and that Thou wouldest be propitious to all that call upon Thee, whom Thou hast redeemed with the precious Blood of Thy Son, Who with Thee liveth and reigneth in the unity &c. R. Amen."
+      "text": "Let us pray. O HOLY Lord, Father Almighty, Everlasting God, Who didst create all things out of nothing, and by Thy command hast caused this liquid to come by the labour of bees to the perfection of wax, and who on this day didst fulfil the prayer of the just Simeon: Thee we humbly entreat, that by the invocation of Thy most holy Name, and the intercession of blessed Mary ever Virgin, whose festival we this day devoutly celebrate, and the prayers of all Thy Saints, Thou wouldest vouchsafe to bless and sanctify these Candles for the use of men, and the good of their bodies and souls, whether by land or by water: and that from Thy holy heaven, and from the seat of Thy Majesty, Thou wouldest hear the prayers of these, Thy people, who desire to bear them reverently in their hands, and to praise Thee with their hymns: and that Thou wouldest be propitious to all that call upon Thee, whom Thou hast redeemed with the precious Blood of Thy Son, Who with Thee liveth and reigneth in the unity &c. R. Amen."
     },
     {
       "id": "roman-missal:sancti.02_02_purification_bvm.blessing_prayer_02",
@@ -3620,7 +3620,7 @@
       "title": "Distribution Antiphon",
       "latin_incipit": "Lumen ad revelationem Gentium",
       "rubrics": [
-        "Having ended these prayers, the Celebrant sprinkles the Candles with Holy Water (saying the Asperges) and then incenses them. After wards the Candles are distributed; the Celebrant first taking one from the Clergyman who is highest in rank, and then himself giving others, first to the clergy, and then to the laity: all, Prelates excepted, kneeling and kissing both the Candle and the Celebrant's hand. The following Anthems are sung during the distribution:"
+        "Having ended these prayers, the Celebrant sprinkles the Candles with Holy Water (saying the Asperges) and then incenses them. Afterwards the Candles are distributed; the Celebrant first taking one from the Clergyman who is highest in rank, and then himself giving others, first to the clergy, and then to the laity: all, Prelates excepted, kneeling and kissing both the Candle and the Celebrant's hand. The following Anthems are sung during the distribution:"
       ],
       "latin_text": "Lumen ad revelationem Gentium: et gloriam plebis tuae Israel.",
       "text": "A light to enlighten the Gentiles: and the glory of Thy people Israel."
@@ -3673,7 +3673,7 @@
       "mass_id": "sancti.02_02_purification_bvm",
       "title": "Procession Antiphon (2)",
       "latin_incipit": "Responsum accepit Simeon a",
-      "latin_text": "Responsum accepit Simeon a Spiritu Sancto non visurum se mortem nisi videret Christum Domini: et cum inducerent puerum in templum, accepit eum in ulnas suas, et benedixit Deum: et dixit, Nunc dimittis servum tuum, Domine, in pace. Cum inducerent puerum Jesum parentes ejus, ut facerent secundum consuetudinem legis pro eo: ipse accepit eum in ulnas suas,",
+      "latin_text": "Responsum accepit Simeon a Spiritu Sancto non visurum se mortem nisi videret Christum Domini: et cum inducerent puerum in templum, accepit eum in ulnas suas, et benedixit Deum: et dixit, Nunc dimittis servum tuum, Domine, in pace. Cum inducerent puerum Jesum parentes ejus, ut facerent secundum consuetudinem legis pro eo: ipse accepit eum in ulnas suas.",
       "text": "Simeon received an answer from the Holy Ghost that he should not see death before he had seen the Lord's Christ: and when they brought the child into the temple, he took Him into his arms, and blessed God; and said, Now lettest Thou Thy servant depart, O Lord, in peace. When His parents brought in the child Jesus, to do for Him according to the custom of the law, he took Him into his arms."
     },
     {
@@ -3684,7 +3684,7 @@
       "rubrics": [
         "And as the Church is re-entered, is sung the Responsory,"
       ],
-      "latin_text": "Obtulerunt pro eo Domino par turturum aut duos pullos columbarum: sicut scriptum est in lege Domini Postquam impleti sunt dies purgationis Mariae secundum legem Moysi, tulerunt Jesum in Jerusalem, ut sisterent eum Domino: Sicut scriptum est in lege Domini. Gloria Patri, et Filio, et Spiritui Sancto. Sicut scriptum est in lege Domini.",
+      "latin_text": "Obtulerunt pro eo Domino par turturum aut duos pullos columbarum: sicut scriptum est in lege Domini. Postquam impleti sunt dies purgationis Mariae secundum legem Moysi, tulerunt Jesum in Jerusalem, ut sisterent eum Domino: Sicut scriptum est in lege Domini. Gloria Patri, et Filio, et Spiritui Sancto. Sicut scriptum est in lege Domini.",
       "text": "They offered for Him unto the Lord a pair of turtle doves, or two young pigeons: As it is written in the law of the Lord. After the days of the purification of Mary, according to the law of Moses, were fulfilled, they brought Jesus to Jerusalem, to present Him to the Lord: As it is &c. Glory be to the Father, and to the Son, and to the Holy Ghost. As it is &c."
     },
     {
@@ -3696,20 +3696,20 @@
         "At Mass.",
         "After the Procession, Mass is said, in white vestments; the Candles being held lighted during the Gospel, and from the Elevation to the Communion (but not if Mass is of the Sunday)."
       ],
-      "latin_text": "SUSCEPIMUS, Deus, misericordiam tuam in medio templi tui: secundum nomen tuum, Deus, ita et laus tua in fines terrae: justitia plena est dextera tua. Ps. Magnus Dominus, et laudabilis nimis: in civitate Dei nostri,in monte sancto ejus.",
+      "latin_text": "SUSCEPIMUS, Deus, misericordiam tuam in medio templi tui: secundum nomen tuum, Deus, ita et laus tua in fines terrae: justitia plena est dextera tua. Ps. Magnus Dominus, et laudabilis nimis: in civitate Dei nostri, in monte sancto ejus.",
       "text": "WE have received Thy mercy, O God, in the midst of Thy Temple: according to Thy Name, O God, so also is Thy praise, unto the ends of the earth: Thy right hand is full of justice. Ps. Great is the Lord, and exceedingly to be praised: in the city of our God, in His holy mountain."
     },
     {
       "id": "roman-missal:sancti.02_02_purification_bvm.collect",
       "mass_id": "sancti.02_02_purification_bvm",
       "title": "Collect",
-      "text": "ALMIGHTY and everlasting God, we suppliantly beseech Thy Majesty, that as Thine only-begotten Son was this day presented in the Temple in the sub substance of our flesh, so also Thou wouldest cause us to be presented unto Thee with purified minds. Through the same."
+      "text": "ALMIGHTY and everlasting God, we suppliantly beseech Thy Majesty, that as Thine only-begotten Son was this day presented in the Temple in the substance of our flesh, so also Thou wouldest cause us to be presented unto Thee with purified minds. Through the same."
     },
     {
       "id": "roman-missal:sancti.02_02_purification_bvm.lesson",
       "mass_id": "sancti.02_02_purification_bvm",
       "title": "Lesson",
-      "text": "THUS saith the Lord God, Behold I send mine Angel, and he shall prepare the way before my face. And presently the Lord, whom ye seek, and the Angel of the Testament, whom ye desire, shall come to His Temple. Behold, He cometh, saith the Lord of Hosts; and who shall be able to think of the day of His coming? and who shall stand to see Him? For He is like a refining fire, and like the fullers' herb; and He shall sit refining and cleansing the silver, and he shall purify the sons of Levi, and refine them as gold and as silver, and they shall offer sacrifices to the Lord in justice. And the sacrifice of Juda and of Jerusalem shall please the Lord, as in the days of old, and in the ancient years; saith the Lord Almighty.",
+      "text": "THUS saith the Lord God, Behold I send mine Angel, and he shall prepare the way before my face. And presently the Lord, whom ye seek, and the Angel of the Testament, whom ye desire, shall come to His Temple. Behold, He cometh, saith the Lord of Hosts; and who shall be able to think of the day of His coming? and who shall stand to see Him? For He is like a refining fire, and like the fullers' herb; and He shall sit refining and cleansing the silver, and shall purify the sons of Levi, and refine them as gold and as silver, and they shall offer sacrifices to the Lord in justice. And the sacrifice of Juda and of Jerusalem shall please the Lord, as in the days of old, and in the ancient years; saith the Lord Almighty.",
       "notes": [
         "Lesson: Malachias 3:1-4"
       ],
@@ -3737,8 +3737,8 @@
       "mass_id": "sancti.02_02_purification_bvm",
       "title": "Gradual",
       "latin_incipit": "Suscepimus Deus misericordiam tuam",
-      "latin_text": "Suscepimus, Deus, misericordiam tuam in medio templi tui: secundum nomen tuum, Deus, ita et laus tua in fines terrae. Sicut audivimus, ita et vidimus in civitate Det. nostri, in monte sancto ejus. Alleluia, alleluia. Senex puerum portabat: puer autem senem regebat. Alleluia.",
-      "text": "We have received Thy mercy, O God, in the midst cf Thy Temple: according to Thy Name, O God, so also is Thy praise unto the ends of the earth. As we have heard, so also have we seen in the city of our God, in His holy mountain. Alleluia, alleluia. The old man carried the Child: but the Child governed the old man. Alleluia."
+      "latin_text": "Suscepimus, Deus, misericordiam tuam in medio templi tui: secundum nomen tuum, Deus, ita et laus tua in fines terrae. Sicut audivimus, ita et vidimus in civitate Dei nostri, in monte sancto ejus. Alleluia, alleluia. Senex puerum portabat: puer autem senem regebat. Alleluia.",
+      "text": "We have received Thy mercy, O God, in the midst of Thy Temple: according to Thy Name, O God, so also is Thy praise unto the ends of the earth. As we have heard, so also have we seen in the city of our God, in His holy mountain. Alleluia, alleluia. The old man carried the Child: but the Child governed the old man. Alleluia."
     },
     {
       "id": "roman-missal:sancti.02_02_purification_bvm.tract",
@@ -3823,7 +3823,7 @@
       "id": "roman-missal:sancti.02_02_purification_bvm.postcommunion",
       "mass_id": "sancti.02_02_purification_bvm",
       "title": "Post-Communion",
-      "text": "WE beseech Thee, O Lord our God, that through the intercession of blessed Mary ever Virgin, Thou wouldest make the most holy Mysteries which Thou hast bestowed upon us as a protection of our restored nature. both a present and a future remedy. Through &c."
+      "text": "WE beseech Thee, O Lord our God, that through the intercession of blessed Mary ever Virgin, Thou wouldest make the most holy Mysteries which Thou hast bestowed upon us as a protection of our restored nature, both a present and a future remedy. Through &c."
     },
     {
       "id": "roman-missal:sancti.02_03_st_blase.mass_reference",
@@ -3856,7 +3856,7 @@
       "id": "roman-missal:sancti.02_04_st_andrew_corsini.collect",
       "mass_id": "sancti.02_04_st_andrew_corsini",
       "title": "Collect",
-      "text": "O GOD, Who art ever raising up in Thy Church fresh examples of virtue, grant unto Thy people 80 to follow the footsteps of blessed Andrew Thy Confessor and Pontiff, as also to reap the same rewards. Through &c."
+      "text": "O GOD, Who art ever raising up in Thy Church fresh examples of virtue, grant unto Thy people so to follow the footsteps of blessed Andrew Thy Confessor and Pontiff, as also to reap the same rewards. Through &c."
     },
     {
       "id": "roman-missal:sancti.02_05_st_agatha.introit",
@@ -3876,7 +3876,7 @@
       "id": "roman-missal:sancti.02_05_st_agatha.epistle",
       "mass_id": "sancti.02_05_st_agatha",
       "title": "Epistle",
-      "text": "BRETHREN: See your vocation, how there are not many wise according to the flesh, not many mighty, not many noble: but the foolish things of the world hath God chosen, that He may confound the wise; and the weak things of the world hath God chosen, that He may confound the strong: and the base things of the world, and those that are contemptible hath God chosen, and things that are not, that He might bring to nought the things that are: that no flesh should glory in His sight. But of Him are ye in Christ Jesus, Who from God is made unto us wisdom, and justice, and sanctification, and redemption. that, as it is written, He that glorieth, may glory in the Lord.",
+      "text": "BRETHREN: See your vocation, how there are not many wise according to the flesh, not many mighty, not many noble: but the foolish things of the world hath God chosen, that He may confound the wise; and the weak things of the world hath God chosen, that He may confound the strong: and the base things of the world, and those that are contemptible hath God chosen, and things that are not, that He might bring to nought the things that are: that no flesh should glory in His sight. But of Him are ye in Christ Jesus, Who from God is made unto us wisdom, and justice, and sanctification, and redemption: that, as it is written, He that glorieth, may glory in the Lord.",
       "notes": [
         "Epistle: 1 Corinthians 1:26-31"
       ],
@@ -3909,8 +3909,8 @@
       "rubrics": [
         "After Septuagesima the Gradual is said to the asterisk only, and then the Tract, Qui seminant, page 311."
       ],
-      "latin_text": "Adjuvabit eam Deus vultu suo: Deus in medio ejus, non commovebitur. Fluminis ejus potus laetificat civitatem Dei: sanctificavit tabernaculum suum Altissimus. Alleluia, alleluia. Loquebar de testimoniis tuis in conspectu regum, et non confundebar. Alleluia.",
-      "text": "God will help her with His countenance: God is in her midst, she shall not be moved. The stream of the river gladdeneth the city of God. the Most High hath sanctified His tabernacle. Allel. allel. I spoke of Thy testimonies before kings, and was not put to shame. Allel.",
+      "latin_text": "Adjuvabit eam Deus vultu suo: Deus in medio ejus, non commovebitur. Fluminis impetus laetificat civitatem Dei: sanctificavit tabernaculum suum Altissimus. Alleluia, alleluia. Loquebar de testimoniis tuis in conspectu regum, et non confundebar. Alleluia.",
+      "text": "God will help her with His countenance: God is in her midst, she shall not be moved. The stream of the river gladdeneth the city of God: the Most High hath sanctified His tabernacle. Allel., allel. I spoke of Thy testimonies before kings, and was not put to shame. Allel.",
       "citations": [
         {
           "target": "roman-missal:commune.many_martyrs_1.gradual",
@@ -3922,7 +3922,7 @@
       "id": "roman-missal:sancti.02_05_st_agatha.gospel",
       "mass_id": "sancti.02_05_st_agatha",
       "title": "Gospel",
-      "text": "AT that time: The Pharisees came to Jesus, tempting Him, and saying, Is it lawful for a man to put away his wife for every cause? Who answering, said to them, Have ye not read, that He who made man from the beginning, made them male and female? And that He said, For this cause shall a man leave father and mother, and shall cleave to his wife, and they two shall be in one flesh. Therefore now they are not two, but one flesh. What therefore God hath joined together, let not man put asunder. They say to Him, Why then did Moses command to give a bill of divorce, and to put away? He saith to them, Because Moses by reason of the hardness of your heart permitted you to put away your wives; but from the beginning it was not so. And I say to you, that whosoever shall put away his wife, except it be for fornication, and shall marry another, committeth adultery: and he that shall marry her that is put away, committeth adultery. His disciples say unto Him, If the case of a man with his wife be so, it is not expedient to marry. Who said to them, All men take not this word, but they to whom it is given. For there are eunuchs, who were born so from their mother's womb: and there are eunuchs, who were made so by men: and there are eunuchs, who have made themselves eunuchs for the Kingdom of Heaven. He that can take, let him take it.",
+      "text": "AT that time: The Pharisees came to Jesus, tempting Him, and saying, Is it lawful for a man to put away his wife for every cause? Who answering said to them, Have ye not read, that He who made man from the beginning, made them male and female? And that He said, For this cause shall a man leave father and mother, and shall cleave to his wife, and they two shall be in one flesh. Therefore now they are not two, but one flesh. What therefore God hath joined together, let not man put asunder. They say to Him, Why then did Moses command to give a bill of divorce, and to put away? He saith to them, Because Moses by reason of the hardness of your heart permitted you to put away your wives; but from the beginning it was not so. And I say to you, that whosoever shall put away his wife, except it be for fornication, and shall marry another, committeth adultery: and he that shall marry her that is put away, committeth adultery. His disciples say unto Him, If the case of a man with his wife be so, it is not expedient to marry. Who said to them, All men take not this word, but they to whom it is given. For there are eunuchs, who were born so from their mother's womb: and there are eunuchs, who were made so by men: and there are eunuchs, who have made themselves eunuchs for the Kingdom of Heaven. He that can take, let him take it.",
       "notes": [
         "Gospel: Matthew 19:3-12"
       ],
@@ -4055,7 +4055,7 @@
       "rubrics": [
         "In Lent, Commemoration thereof."
       ],
-      "text": "O GOD, Who wert pleased, by a heavenly direction through blessed John to establish the Order the most Holy Trinity for the ransom of cap-es from the power of the Saracens: grant, we beseech Thee, that through his interceding merits, we may by Thy help, be delivered from the captivity of soul and body. Through &c."
+      "text": "O GOD, Who wert pleased, by a heavenly direction through blessed John to establish the Order of the most Holy Trinity for the ransom of captives from the power of the Saracens: grant, we beseech Thee, that through his interceding merits, we may by Thy help, be delivered from the captivity of soul and body. Through &c."
     },
     {
       "id": "roman-missal:sancti.02_09_st_cyril_of_alexandria.mass_reference",
@@ -4142,7 +4142,7 @@
       "rubrics": [
         "In Lent, Comm. thereof."
       ],
-      "text": "O GOD, Who to make known the way of innocence, wert pleased that the soul of blessed Scholastica Thy Virgin should enter heaven under the ap appearance of a dove: grant, through her merits and prayers, that we may live with such innocence, as to be worthy to reach the everlasting joys. Through."
+      "text": "O GOD, Who to make known the way of innocence, wert pleased that the soul of blessed Scholastica Thy Virgin should enter heaven under the appearance of a dove: grant, through her merits and prayers, that we may live with such innocence, as to be worthy to reach the everlasting joys. Through."
     },
     {
       "id": "roman-missal:sancti.02_11_apparition_bvm_lourdes.mass_reference",
@@ -4158,14 +4158,14 @@
       "rubrics": [
         "(In England, St. Benedict Biscop, page 608.)"
       ],
-      "latin_text": "JUSTI decantaverunt, Domine, nomen sanctum tuum, et victricem manum tuam laudaverunt pariter: quoniam sapientia aperuit os mutum, et linguas infantium fecit disertas. Ps. Dominet Dominus noster: quam admirabile est nomen tuum in universa terra.",
-      "text": "THE Just, O Lord, have praised Thy holy Name, and have magnified with one accord Thy victorious hand: for wisdom hath, opened the mouth of the dumb, and made the tongues of infants eloquent. Ps. O Lord our Lord: how admirable is Thy Name in all the earth."
+      "latin_text": "JUSTI decantaverunt, Domine, nomen sanctum tuum, et victricem manum tuam laudaverunt pariter: quoniam sapientia aperuit os mutum, et linguas infantium fecit disertas. Ps. Domine Dominus noster: quam admirabile est nomen tuum in universa terra.",
+      "text": "THE Just, O Lord, have praised Thy holy Name, and have magnified with one accord Thy victorious hand: for wisdom hath opened the mouth of the dumb, and made the tongues of infants eloquent. Ps. O Lord our Lord: how admirable is Thy Name in all the earth."
     },
     {
       "id": "roman-missal:sancti.02_12_seven_holy_founders.collect",
       "mass_id": "sancti.02_12_seven_holy_founders",
       "title": "Collect",
-      "text": "O LORD JESUS CHRIST, Who to continue the remembrance of the sufferings of Thy most holy Mother, didst, through these Seven holy Fathers, enrich Thy Church with a new household of her Servants; grant graciously that we may so join in their tears, as like. wise to share in their joys. O Thou that livest &c."
+      "text": "O LORD JESUS CHRIST, Who to continue the remembrance of the sufferings of Thy most holy Mother, didst, through these Seven holy Fathers, enrich Thy Church with a new household of her Servants; grant graciously that we may so join in their tears, as likewise to share in their joys. O Thou that livest &c."
     },
     {
       "id": "roman-missal:sancti.02_12_seven_holy_founders.lesson",
@@ -4195,8 +4195,8 @@
       "rubrics": [
         "1. From Trinity to Septuagesima."
       ],
-      "latin_text": "Electi mei non laborabunt frustra, neque germinabunt in conturbatione: quia semen benedictorum Domini est, et nepotes eorum cum eis. Corpora ipsorum in pace sepulta sunt: et nomen eorum vivit in generationem et generationem. Alleluia, alleluia. Alleluia, alleluia. Sapientiam ipsorum narrent populi: et laudem eorum nuntiet Ecclesia. Alleluia.",
-      "text": "Mine elect shall not labour in vain, nor bring forth in trouble: for they are the seed of the blessed of the Lord, and their offspring with them. Their bodies are buried in peace: and their name liveth unto generation and generation. Alleluia, alleluia. Their Their wisdom let the people tell forth: and the Church declare their praise. Alleluia."
+      "latin_text": "Electi mei non laborabunt frustra, neque germinabunt in conturbatione: quia semen benedictorum Domini est, et nepotes eorum cum eis. Corpora ipsorum in pace sepulta sunt: et nomen eorum vivit in generationem et generationem. Alleluia, alleluia. Sapientiam ipsorum narrent populi: et laudem eorum nuntiet Ecclesia. Alleluia.",
+      "text": "Mine elect shall not labour in vain, nor bring forth in trouble: for they are the seed of the blessed of the Lord, and their offspring with them. Their bodies are buried in peace: and their name liveth unto generation and generation. Alleluia, alleluia. Their wisdom let the people tell forth: and the Church declare their praise. Alleluia."
     },
     {
       "id": "roman-missal:sancti.02_12_seven_holy_founders.tract",
@@ -4224,7 +4224,7 @@
       "id": "roman-missal:sancti.02_12_seven_holy_founders.gospel",
       "mass_id": "sancti.02_12_seven_holy_founders",
       "title": "Gospel",
-      "text": "AT that time Peter said to Jesus, Behold we have left all things, and have followed thee: what therefore shall we have? And Jesus said unto them, Amen I say to you, That ye who have followed me, in the regeneration, when the Son of Man shall sit on the throne of His Majesty, ye also shall sit on twelve thrones, judging the twelve tribes of Israel. And every one that hath left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands for my Name's sake, shall receive an hundredfold, and possess everlasting life.",
+      "text": "AT that time Peter said to Jesus, Behold we have left all things, and have followed Thee: what, therefore, shall we have? And Jesus said unto them, Amen I say unto you, That ye who have followed me, in the regeneration, when the Son of Man shall sit on the throne of His Majesty, ye also shall sit on twelve thrones, judging the twelve tribes of Israel. And every one that hath left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands, for my Name's sake, shall receive an hundredfold, and possess everlasting life.",
       "notes": [
         "Gospel: Matthew 19:27-29"
       ],
@@ -4258,7 +4258,7 @@
       "id": "roman-missal:sancti.02_12_seven_holy_founders.secret",
       "mass_id": "sancti.02_12_seven_holy_founders",
       "title": "Secret",
-      "text": "ACCEPT, we beseech Thee, O Lord, the Sacrifice which we offer unto Thee; and grant that, the intercession of Thy Saints, we may serve Thee b Borrowing Virgin Mother of Thy Son. Through the same our Lord &c."
+      "text": "ACCEPT, we beseech Thee, O Lord, the Sacrifice which we offer unto Thee; and grant that, by the intercession of Thy Saints, we may serve Thee with free minds, and be inflamed with the love of the most Sorrowing Virgin Mother of Thy Son. Through the same our Lord &c."
     },
     {
       "id": "roman-missal:sancti.02_12_seven_holy_founders.communion",
@@ -4272,7 +4272,7 @@
       "id": "roman-missal:sancti.02_12_seven_holy_founders.postcommunion",
       "mass_id": "sancti.02_12_seven_holy_founders",
       "title": "Post-Communion",
-      "text": "REFRESHED by this Heavenly Mystery, we; beseech Thee, O Lord, that imitating the example set to us by those whose festival we celebrate, we may faithfully stand by the Cross of Jesus with Mary His Mother, and attain to reap the fruit of His Redemption. Through the same &c."
+      "text": "REFRESHED by this Heavenly Mystery, we beseech Thee, O Lord, that imitating the example set to us by those whose festival we celebrate, we may faithfully stand by the Cross of Jesus with Mary His Mother, and attain to reap the fruit of His Redemption. Through the same &c."
     },
     {
       "id": "roman-missal:sancti.02_14_st_valentine.mass_reference",
@@ -4373,7 +4373,7 @@
         "The last Gospel, in Lent, is of the Lenten week day; out of Lent, either of the Vigil, or as usual.",
         "The Vigil of St. Matthias the Apostle, in Leap Years, is on the 24th Feb. but in other years on the 23rd. See Notes V. 4, p. xiii; VI. 2, p. xv; VIII. p. xvii. In Lent the Vigil is only commemorated. Mass, Ego autem, page 293."
       ],
-      "text": "GRANT us, we beseech Thee, Almighty God, to follow the ing and example of blessed Peter Thy Confessor and Pontiff: that by a contempt of earthly things we may attain unto the joys that are eternal. Through.",
+      "text": "GRANT us, we beseech Thee, Almighty God, to follow the teaching and example of blessed Peter Thy Confessor and Pontiff: that by a contempt of earthly things we may attain unto the joys that are eternal. Through.",
       "citations": [
         {
           "target": "roman-missal:commune.bvm_pentecost_to_advent.collect",
@@ -4412,7 +4412,7 @@
       "id": "roman-missal:sancti.02_24_st_matthias.lesson",
       "mass_id": "sancti.02_24_st_matthias",
       "title": "Lesson",
-      "text": "IN those days: Peter rising in the midst of the brethren, said (now the number of persons together was about an hundred and twenty), Men and Brethren, the Scripture must needs be fulfilled which the Holy Ghost, by the mouth of David, spoke before concerning Judas, who was the leader of them that apprehended Jesus: who was numbered with us, and had obtained part of this ministry. And he indeed possessed a field of the reward of iniquity: and, being hanged, burst asunder in the midst, and all his bowels gushed out. And it was known to all the inhabitants of Jerusalem, so that the same field was called in their tongue, Haceldama, that is to say, the Field of Blood. For it is written in the Book of Psalms, Let their habitation become desolate, and let there be none to dwell therein: and his bishopric, let another take. Wherefore, of these men that have companied with us all the time that the Lord Jesus came in and went out among us, beginning from the baptism of John, until the day wherein He was taken up from us, must one of these be made a witness with us of His Resurrection. And they appointed two, Joseph, called Barsabas, who was surnamed Justus, and Matthias. And praying, they said, Thou, Lord, that knowest the hearts of all men, show whether of these two Thou hast chosen to take the place of this ministry and apostleship, from which Judas by transgression fell, that he might go to his own place. And they gave them lots, and the lot fell upon Matthias, and he was numbered with the eleven Apostles.",
+      "text": "IN those days: Peter rising in the midst of the brethren, said (now the number of persons together was about an hundred and twenty), Men and Brethren, the Scripture must needs be fulfilled which the Holy Ghost, by the mouth of David, spoke before concerning Judas, who was the leader of them that apprehended Jesus: who was numbered with us, and had obtained part of this ministry. And he indeed possessed a field of the reward of iniquity: and, being hanged, burst asunder in the midst, and all his bowels gushed out. And it was known to all the inhabitants of Jerusalem, so that the same field was called in their tongue, Haceldama, that is to say, the Field of Blood. For it is written in the Book of Psalms, Let their habitation become desolate, and let there be none to dwell therein: and his bishopric, let another take. Wherefore, of these men that have companied with us all the time that the Lord Jesus came in and went out among us, beginning from the baptism of John, until the day wherein He was taken up from us, must one of these be made a witness with us of His Resurrection. And they appointed two, Joseph, called Barsabas, who was surnamed Justus, and Matthias. And praying, they said, Thou, Lord, that knowest the hearts of all men, show whether of these two Thou hast chosen to take the place of this ministry and apostleship, from which Judas by transgression fell, that he might go to his own place. And they gave them lots: and the lot fell upon Matthias, and he was numbered with the eleven Apostles.",
       "notes": [
         "Lesson: Acts of the Apostles 1:15-26"
       ],

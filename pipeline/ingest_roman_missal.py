@@ -1642,7 +1642,15 @@ def run_ocr_audit(
                                     f"{nid} [{fld}] unknown-english: {tok!r} in {s[max(0, m.start() - 12):m.end() + 12]!r}"
                                 )
     if strict_dropcaps:
-        issues.extend(missal_page_helper.audit_strict_defects(division_payloads))
+        issues.extend(
+            missal_page_helper.audit_strict_defects(
+                division_payloads,
+                en_vocab=en_vocab,
+                la_vocab=la_vocab,
+                ordo_la_vocab=ordo_la_vocab,
+                embedded_la_vocab=temporal_en_latin_vocab,
+            )
+        )
     return issues
 
 
