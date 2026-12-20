@@ -5949,6 +5949,10 @@
       ],
       "citations": [
         {
+          "target": "roman-missal:sancti.09_29_st_michael.introit",
+          "label": "Proper of the Saints p. 523"
+        },
+        {
           "target": "roman-missal:sancti.03_18_st_cyril_of_jerusalem.mass_reference",
           "label": "Proper of the Saints p. 418"
         }
@@ -6041,7 +6045,13 @@
       "rubrics": [
         "(Alleluia, only in Easter.)"
       ],
-      "text": "Offert., Stetit Angelus, page 525."
+      "text": "Offert., Stetit Angelus, page 525.",
+      "citations": [
+        {
+          "target": "roman-missal:sancti.09_29_st_michael.offertory",
+          "label": "Proper of the Saints p. 525"
+        }
+      ]
     },
     {
       "id": "roman-missal:sancti.03_18_st_gabriel.secret",
@@ -6059,7 +6069,13 @@
       "rubrics": [
         "(Alleluia, only in Easter.)"
       ],
-      "text": "Comm., Benedicite, page 525."
+      "text": "Comm., Benedicite, page 525.",
+      "citations": [
+        {
+          "target": "roman-missal:sancti.09_29_st_michael.communion",
+          "label": "Proper of the Saints p. 525"
+        }
+      ]
     },
     {
       "id": "roman-missal:sancti.03_18_st_gabriel.postcommunion",
@@ -7874,7 +7890,13 @@
       "id": "roman-missal:sancti.05_03_finding_of_holy_cross.gradual",
       "mass_id": "sancti.05_03_finding_of_holy_cross",
       "title": "Gradual (Reference)",
-      "text": "Out of Easter: Gradual as on the 14th of September, page 512."
+      "text": "Out of Easter: Gradual as on the 14th of September, page 512.",
+      "citations": [
+        {
+          "target": "roman-missal:sancti.09_14_exaltation_of_holy_cross.gradual",
+          "label": "Proper of the Saints p. 512"
+        }
+      ]
     },
     {
       "id": "roman-missal:sancti.05_03_finding_of_holy_cross.gospel",
@@ -8193,7 +8215,13 @@
       "id": "roman-missal:sancti.05_08_apparition_of_st_michael.mass_reference",
       "mass_id": "sancti.05_08_apparition_of_st_michael",
       "title": "Mass Reference",
-      "text": "Mass as on Michaelmas-day, page 523, but with the changes proper to the Paschal Season."
+      "text": "Mass as on Michaelmas-day, page 523, but with the changes proper to the Paschal Season.",
+      "citations": [
+        {
+          "target": "roman-missal:sancti.09_29_st_michael.introit",
+          "label": "Proper of the Saints p. 523"
+        }
+      ]
     },
     {
       "id": "roman-missal:sancti.05_09_st_gregory_nazianzen.mass_reference",

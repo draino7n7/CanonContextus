@@ -41,6 +41,13 @@ PROTECTED_WORDS = frozenset(
         "befals", "befel", "sta", "dr", "ch", "cl", "fagondez", "laurence", "processus",
         "martinian", "nabor", "felix", "simplicius", "faustinus", "beatrice", "adrian",
         "paul", "peter", "james", "anne", "martha", "clare", "rose", "lima", "stephen",
+        "giles", "giustiniani", "venice", "hungary", "gorgonius", "tolentino", "protus",
+        "nicomedes", "cornelius", "cyprian", "carthage", "euphemia", "geminianus",
+        "cupertino", "januarius", "benevento", "eustace", "villanova", "valencia",
+        "mauritius", "linus", "thecla", "justina", "cosmas", "damian", "wenceslas",
+        "bohemia", "michaelmas", "michael", "stabat", "transfixion", "scandalise",
+        "cleophas", "salome", "simeon", "jerome", "seraphic", "judith", "dolorosa",
+        "vi", "vii", "viii", "xi", "xii",
     }
 )
 
@@ -334,6 +341,57 @@ For Herod himself had sent => AT that time: Herod sent
 I will that forthwith => I wish that forthwith
 was struck sad. => was saddened:
 struck sad: => saddened:
+
+# ---- September DR Reading adjustments (verified against cached Tesseract 5 .txt + IIIF JPEGs) ----
+[sancti.09_14_exaltation_of_holy_cross.gospel]
+Now is the judgment => AT that time: Jesus said to the multitudes of the Jews, Now is the judgment
+all things to myself. => all things unto myself:
+signifying what death he => signifying by what death He
+answered him: We have heard out of the law, => answered Him, We have heard out of the Law,
+how sayest thou: The Son of man => how sayest thou, The Son of Man
+Who is this Son of man? => Who is this Son of Man?
+said to them: Yet => said to them, Yet
+whilst you have => whilst ye have
+that you may be => that ye may be
+These things Jesus spoke; and he went away, and hid himself from them. =>
+
+[sancti.09_15_seven_sorrows_bvm.lesson]
+And they all adored the Lord, and said to her: The Lord => THE Lord
+And Ozias the prince of the people of Israel, said to her: Blessed => Blessed
+who hath directed thee to the cutting off the head of the prince of our enemies. Because => because
+for that thou hast not spared thy life, => for whom thou hast not spared thy life
+
+[sancti.09_15_seven_sorrows_bvm.gospel]
+Now there stood by the cross of Jesus, his mother, and his mother's sister, => AT that time: There stood by the Cross of Jesus, His Mother, and His Mother's sister
+Mary Magdalen. => Mary Magdalene.
+After that, he saith => After that He saith
+
+[sancti.09_20_sts_eustace_and_companions.gospel]
+And after these things he went forth, and saw a publican named Levi, => AT that time: Jesus saw a publican named Levi
+receipt of custom, => Receipt of Custom;
+But the Pharisees and scribes murmured, => And their Pharisees and Scribes murmured,
+Why do you eat => Why do ye eat
+
+[sancti.09_21_st_matthew.gospel]
+And when Jesus passed on from hence, he saw a man sitting in the custom house, named Matthew; => AT that time: Jesus saw a man sitting in the custom-house, named Matthew.
+But Jesus hearing it, said: => But Jesus hearing it, said,
+Go then and learn what this meaneth, I will have mercy and not sacrifice. => Go, then, and learn what this meaneth, 'I will have mercy, and not sacrifice.'
+just, but sinners. => just, but the sinners.
+
+[sancti.09_29_st_michael.lesson]
+The Revelation of Jesus Christ, which God gave unto him, to make known to his servants the things which must shortly come to pass: and signified, sending by his angel => IN those days: God signified the things which must shortly come to pass, sending by His Angel
+and washed us from our sins in his own blood. => and hath washed us from our sins in His own Blood.
+
+[sancti.09_29_st_michael.gospel]
+At that hour the disciples came to Jesus, saying: => AT that time: The disciples came to Jesus, saying,
+unless you be converted, => unless ye be converted,
+children, you shall not enter => children, ye shall not enter
+scandalize => scandalise
+millstone => mill-stone
+woe to that man => woe unto that man
+And if thy eye => And if thine eye
+See that you despise not => Take heed that ye despise not
+I say to you, => I say unto you,
 """
 
 SUMMER_MANUAL_MASSES_TEXT = r"""
@@ -812,6 +870,175 @@ commemoration_postcommunion | text | FILLED with these sacred Gifts, we beseech 
 [sancti.08_31_st_raymund_nonnatus]
 mass_reference | ref | Mass, Os justi, page 331, the Collect excepted. |  | (In England, St. Aidan: see Appendix.)
 collect | text | O GOD, Who unto blessed Raymund Thy Confessor didst give a wondrous zeal for the liberation of Thy faithful people from the captivity of the wicked: grant, through his intercession, that, delivered from the bonds of our sins, we may with free minds accomplish the things that are pleasing unto Thee. Through &c.
+
+# ================= SEPTEMBER (Slice 7, L0617..L0633, pp. 510..526) =================
+
+[sancti.09_01_st_giles]
+mass_reference | ref | Mass, Os justi, page 337.
+commemoration_collect | ref | Prayers as for the Holy Machabees, August 1, page 487. When Mass is of the Holy Twelve Brothers, it is as for the feast of St. Symphorosa, July 18, page 477, the Prayers excepted, which are as for the Holy Machabees, Aug. 1, page 487. |  | Commem. of the Holy Twelve Brothers, Martyrs.
+
+[sancti.09_02_st_stephen_of_hungary]
+mass_reference | ref | Mass, Os justi, page 331, the Prayers and Gospel excepted.
+collect | text | GRANT unto Thy Church, we beseech Thee, Almighty God, that having had a zealous champion in blessed Stephen Thy Confessor whilst he reigned on earth, she may have him as a protector now that he is glorious in heaven. Through &c.
+gospel | ref | Gospel, Luke 19, page 334.
+secret | text | DO Thou, Almighty God, regard the Sacrifice which we offer; and grant that we, who celebrate the Mysteries of the Lord's Passion, may imitate that which we commemorate. Through the same &c.
+postcommunion | text | GRANT, we beseech Thee, Almighty God, that we may with fitting devotion imitate the faith of blessed Stephen Thy Confessor: he who for his zeal in extending that faith, deserved to pass from an earthly realm into the glory of the Kingdom of Heaven. Through &c.
+
+[sancti.09_05_st_laurence_giustiniani]
+mass_reference | ref | Mass, Statuit, page 323.
+
+[sancti.09_08_nativity_bvm]
+mass_reference | ref | Mass as on the Visitation, p. 467, but with the changes and Commemoration (in private Masses) of St. Adrian, Mart., there indicated. When Mass is of St. Adrian, it is In virtute, p. 302.
+
+[sancti.09_09_st_gorgonius]
+mass_reference | ref | The Mass is Laetabitur, p. 304, the Prayers excepted.
+collect | text | MAY Thy Saint Gorgonius, O Lord, gladden us by his intercession: and give us joy on this sacred solemnity.
+secret | text | MAY the Offering of our service be pleasing to Thee, O Lord: in respect of which may the blessed Martyr Gorgonius intercede.
+postcommunion | text | MAY Thine household, O God, taste and live upon this eternal Sweetness: and through Thy Martyr Gorgonius ever be refreshed by the good odour of Christ Thy Son.
+
+[sancti.09_10_st_nicholas_of_tolentino]
+mass_reference | ref | Mass, Justus ut palma, page 335.
+
+[sancti.09_11_sts_protus_and_hyacinth]
+mass_reference | ref | The Mass is Salus, page 313, the Prayers excepted.
+collect | text | MAY the precious Confession of Thy blessed Martyrs Protus and Hyacinth encourage us, O Lord: and their pious intercession ever protect us.
+secret | text | ON this Commemoration of Thy holy Martyrs Protus and Hyacinth, we offer unto Thee, O Lord, the Gifts which are Thy due: grant, we beseech Thee, that they may work as a remedy unto our everlasting salvation.
+postcommunion | text | MAY the prayer of Thy blessed Martyrs Protus and Hyacinth, we beseech Thee, O Lord, obtain for us that the Sacraments of which we have partaken, may purify us.
+
+[sancti.09_12_holy_name_of_mary]
+introit | ref | Introit, Vultum tuum, page 419.
+collect | text | GRANT, we beseech Thee, Almighty God, that Thy faithful people, who rejoice in the name and protection of the most holy Virgin Mary, may, by her loving intercession, be delivered from all evils on earth, and be worthy to reach the everlasting joys of heaven. Through &c.
+mass_reference | ref | Lesson, Ecclus. 24, p. 474; Gradual, Benedicta, and the remainder of the Mass (except the Gospel) from Mass V., p. 292; Gospel, Luke 1, p. 287; Preface, No. 10, p. 17. |  | The Autumn Ember days (Wednesday, Friday, and Saturday) begin on the Wednesday after Sept. 14. See Notes VI. 2, p. xv, and VIII., p. xvii.
+
+[sancti.09_14_exaltation_of_holy_cross]
+introit | ref | Introit, Nos autem, page 432 (omitting the alleluias).
+collect | text | O GOD, Who on this day dost gladden us by the yearly solemnity of the Exaltation of the Holy Cross: grant, we beseech Thee, that we, who on earth acknowledge the Mystery of the Cross of Christ, may attain unto the rewards of His Redemption in heaven. Through the same &c.
+epistle | ref | Epistle, Brethren, Let this mind, page 135.
+gradual | chant | Christ became obedient for us unto death: even the death of the Cross. Wherefore God also hath exalted Him, and hath given Him a Name, which is above every name. Alleluia, alleluia. O sweet Wood, that bearest such sweet nails, so sweet a burden: thou that wast alone worthy to bear the King and Lord of Heaven. Alleluia. | Christus factus est pro nobis obediens usque ad mortem: mortem autem Crucis. Propter quod et Deus exaltavit illum : et dedit illi Nomen, quod est super omne nomen. Alleluia, alleluia. Dulce lignum, dulces clavos, dulcia ferens pondera: quae sola fuisti digna sustinere Regem coelorum et Dominum. Alleluia.
+gospel | reading | dr:John. 12:31-36
+offertory | chant | Protect Thy people, O Lord, by the sign of the holy Cross, from the snares of all enemies: that we may exhibit to Thee a pleasing service, and that our sacrifice may be acceptable. Allel. | Protege, Domine, plebem tuam per signum sanctae Crucis ab insidiis inimicorum omnium: ut tibi gratam exhibeamus servitutem, et acceptabile fiat sacrificium nostrum. Alleluia.
+secret | text | WE, who are about to be fed with the Body and Blood of Jesus Christ our Lord, by Whom the standard of the Cross was sanctified, beseech Thee, O Lord our God, that as we have been accounted worthy to worship Him, so we may for ever enjoy the effect of His salutary glory. Through the same &c. |  | Preface, No. 6, page 16.
+communion | chant | By the sign of the Cross deliver us from our enemies, O Thou our God. | Per signum Crucis de inimicis nostris libera nos, Deus noster.
+postcommunion | text | BE present with us, O Lord our God, and ever protect with the defence of the holy Cross those whom Thou makest Through &c. to rejoice in its honour.
+
+[sancti.09_15_seven_sorrows_bvm]
+introit | chant | THERE stood by the Cross of Jesus, His Mother and His Mother's sister Mary of Cleophas, and Salome, and Mary Magdalene. V. Woman, behold thy son, said Jesus: and to the disciple, Behold thy Mother. | STABANT juxta Crucem Jesu Mater ejus, et soror Matris ejus Maria Cleophas, et Salome, et Maria Magdalene. V. Mulier, ecce filius tuus, dixit Jesus: ad discipulum autem, Ecce mater tua. | On September 15 there is made in Low Masses a Commemoration of St. Nicomedes, as at the foot of p. 513.
+collect | text | O GOD, at Whose Passion, according to Simeon's prophecy, a sword of sorrow did pierce through the most sweet soul of Mary, that glorious Virgin and Mother: mercifully grant that we, who devoutly celebrate the memory of her Sorrows, may obtain the happy effect of Thy Passion. O Thou that livest &c. |  | Collect for Sept. 15.
+collect_02 | text | O GOD, at Whose Passion, according to Simeon's prophecy, a sword of sorrow did pierce through the most sweet soul of Mary, that glorious Virgin and Mother: mercifully grant, that we, who devoutly celebrate her Transfixion and Suffering, may, through the glorious merits and prayers of all the Saints who stood faithfully beneath the Cross, obtain the happy effect of Thy Passion. O Thou that livest &c. |  | Collect for Passion Friday. Commemoration of the Lenten week-day, and its Gospel as last Gospel.
+collect_03 | text | WE beseech Thee, O Lord Jesu Christ, that both now, and at the hour of our death, the blessed Virgin Mary Thy Mother may intercede for us with Thy Clemency: she whose most holy soul was, in the hour of Thy Passion, pierced by a sword of sorrow. O Thou that livest &c. |  | Collect for Votive Masses.
+lesson | reading | dr:Jdt. 13:22-25
+gradual | chant | Sad and to be pitied art thou, O Virgin Mary, standing by the Cross of the Redeemer, the Lord Jesus thy Son. Virgin Mother of God, He Whom the whole world cannot take, the Author of life made man, endureth this torture of the Cross. † Allel., all. Blessed Mary, the Queen of heaven, and Lady of the world, stood sorrowful by the Cross of our Lord Jesus Christ. O all ye that pass by the way attend and see: if there be sorrow like unto my sorrow. | Dolorosa et lacrymabilis es, Virgo Maria, stans juxta Crucem Domini Jesu Filii tui Redemptoris. Virgo Dei genitrix, quem totus non capit orbis, hoc Crucis fert supplicium auctor vitae factus homo. † Alleluia, alleluia. (Tract.) Stabat sancta Maria, coeli Regina, et mundi Domina, juxta Crucem Domini nostri Jesu Christi dolorosa. O vos omnes, qui transitis per viam, attendite et videte: si est dolor, sicut dolor meus. | 1. From Trinity Sunday to Septuagesima the following Verses are said as a Gradual.¶2. From Septuagesima to Palm-Sunday they are said as a Gradual and Tract: all the alleluias being omitted.¶3. During Easter-time, they are said from † only (adding alleluia before 'O vos omnes' / 'O all ye').
+sequence_01 | chant | At the Cross her station keeping, // Stood the mournful Mother weeping // Close to Jesus to the last. // Through her soul His sorrow sharing, // All His bitter anguish bearing, // Now at length the sword had pass'd. | STABAT Mater dolorosa // Juxta Crucem lacrymosa, // Dum pendebat Filius. // Cujus animam gementem, // Contristatam et dolentem, // Pertransivit gladius. | In Votive Masses the following Sequence is omitted: and then, if outside Septuagesima &c., an alleluia is said at the end of the Gradual.
+sequence_02 | chant | Oh, how sad and sore distressed // Was that Mother highly blessed // Of the sole-begotten One! // Christ above in torment hangs; // She beneath beholds the pangs // Of her dying glorious Son. | O quam tristis et afflicta // Fuit illa benedicta // Mater Unigeniti. // Quae moerebat et dolebat, // Pia Mater, dum videbat // Nati poenas inclyti.
+sequence_03 | chant | Is there one who would not weep, // Whelm'd in miseries so deep, // Christ's dear Mother to behold? // Can the human heart refrain // From partaking in her pain, // In that Mother's pain untold? | Quis est homo qui non fleret, // Matrem Christi si videret // In tanto supplicio ? // Quis non posset contristari, // Christi Matrem contemplari // Dolentem cum Filio!
+sequence_04 | chant | Bruis'd, derided, curs'd, defil'd, // She beheld her tender Child // With the cruel scourges rent. // Saw Him hang in desolation, // For the sins of His own nation, // Till His spirit forth He sent. | Pro peccatis suae gentis // Vidit Jesum in tormentis, // Et flagellis subditum. // Vidit suum dulcem Natum // Moriendo desolatum, // Dum emisit spiritum.
+sequence_05 | chant | O thou Mother, fount of love, // Touch my spirit from above, // Make my heart with thine accord. // Make me feel as thou hast felt: // Make my soul to glow and melt // With the love of Christ my Lord. | Eia, Mater, fons amoris, // Me sentire vim doloris // Fac, ut tecum lugeam. // Fac ut ardeat cor meum // In amando Christum Deum, // Ut sibi complaceam.
+sequence_06 | chant | Holy Mother, pierce me through, // In my heart each wound renew // Of my Saviour crucified. // Let me share with thee His pain, // Who for love of me was slain, // Who for me in torments died. | Sancta Mater, istud agas, // Crucifixi fige plagas // Cordi meo valide. // Tui Nati vulnerati, // Tam dignati pro me pati, // Poenas mecum divide.
+sequence_07 | chant | Let me mingle tears with thee, // Mourning Him Who died for me, // All the days that I may live. // By the Cross with thee to stay, // There with thee to weep and pray, // This, I thee entreat to give. | Fac me tecum pie flere, // Crucifixo condolere, // Donec ego vixero. // Juxta Crucem tecum stare, // Et me tibi sociare // In planctu desidero.
+sequence_08 | chant | Virgin of all virgins best, // Listen to my fond request, // Let me share that grief of thine. // Let me, to my latest breath, // In my body bear the death // Of the Son, the Lord divine. | Virgo virginum praeclara, // Mihi jam non sis amara; // Fac me tecum plangere. // Fac ut portem Christi mortem, // Passionis fac consortem, // Et plagas recolere.
+sequence_09 | chant | Wounded with His every wound, // Steep my soul till it hath swoon'd // In His very blood away. // To my prayer, O Virgin, turn // Lest in cruel flames I burn, // Doomed on that great Judgment day. | Fac me plagis vulnerari, // Fac me Cruce inebriari, // Et cruore Filii. // Flammis ne urar succensus, // Per te, Virgo, sim defensus // In die judicii.
+sequence_10 | chant | Christ, when I am summoned hence // Be Thy Mother my defence, // Be Thy Cross my victory. // While my body here decays, // May my soul Thy goodness praise, // Safe in Paradise with Thee. Amen. | Christe, cum sit hinc exire, // Da per Matrem me venire // Ad palmam victoriae. // Quando corpus morietur, // Fac ut animae donetur // Paradisi gloria. Amen.
+gospel | reading | dr:John. 19:25-27 |  | Alleluia: if not between Septuagesima and Palm-Sunday.
+offertory | chant | Be mindful, O Virgin, Mother of God when standing in the sight of the Lord, to speak good things for us: that He may turn away His anger from us. | Recordare, Virgo Mater Dei, dum steteris conspectu Domini, ut loquaris pro nobis bona: et avertat indignationem suam a nobis.
+secret | text | WE offer unto Thee, O Lord Jesu Christ, our prayers and Sacrifices: humbly entreating that we who, with prayer, celebrate the Transfixion of the most sweet soul of blessed Mary Thy Mother, may, by the multiplied and most loving intercession of her and of the Saints who with her gathered under the Cross, have our reward with the Blessed: through the merits of Thy Death, Who livest and reignest &c. |  | Preface, No. 10, page 17 ('on the Transfixion').
+communion | chant | Happy the senses of the blessed Virgin Mary: she who beneath the Lord's Cross, obtained, without dying, the palm of martyrdom. | Felices sensus beatae Mariae Virginis: qui sine morte meruerunt martyrii palmam sub Cruce Domini.
+postcommunion | text | MAY the Sacrifice of which we have partaken in devout celebration of the Transfixion of Thy Virgin-Mother, obtain for us from Thy clemency, O Lord Jesu Christ, the effect of all salutary good. O Thou that livest &c.
+commemoration_collect | text | BE present with Thy people, O Lord: and grant that they who celebrate the splendid merits of blessed Nicomedes Thy Martyr, may ever have his help in imploring Thy mercy. Through &c. |  | Commemoration of St. Nicomedes, Martyr (Sept. 15).
+commemoration_secret | text | GRACIOUSLY accept, O Lord, the Gifts which we offer: and may the prayer of the blessed Martyr Nicomedes commend them unto Thy Majesty. Through &c.
+commemoration_postcommunion | text | MAY the Sacraments of which we have partaken purify us, O Lord: and blessed Nicomedes Thy Martyr interceding, render us free from all vices. Through &c. |  | The Mass of St. Nicomedes is In virtute, page 302, with the above Prayers.
+
+[sancti.09_16_sts_cornelius_and_cyprian]
+mass_reference | ref | See Notes VI., Cl. 2, p. xv; VIII., p. xvii. Mass, Intret, p. 309. |  | The one Pope, the other Bishop of Carthage.
+commemoration_collect | text | GRANT, O Lord, a glad effect to our prayers: that we who year by year devoutly celebrate the day of the passion of Thy holy Martyrs Euphemia, Lucy and Geminianus, may also imitate the constancy of their faith. |  | Commem. of Sts. Euphemia, Lucy and Geminianus, Marts.¶3rd Collect, No. 6, page 6.
+commemoration_secret | text | GRACIOUSLY hearken, we beseech Thee, O Lord, unto the vows of Thy people: and make us to be gladdened by the suffrages of those whose festival Thou grantest us to celebrate. |  | 3rd Secret, No. 6, page 13.
+commemoration_postcommunion | text | HEAR our prayers, O Lord, and grant that we may be encouraged by the continual help of Thy holy Martyrs Euphemia, Lucy and Geminianus, whose feast we solemnly celebrate. |  | 3rd P. Com., No. 6, page 29.¶The Mass of Sts. Euphemia &c. is likewise Intret, page 309, but with the Prayers as above, and the Gospel, Luke 6, page 313.
+
+[sancti.09_17_stigmata_of_st_francis]
+introit | ref | Introit, Mihi autem, page 527. |  | See Notes VI., Cl. 2, p. xv; VIII., p. xvii.
+collect | text | O LORD JESUS CHRIST, Who, when the world was growing cold, in order to inflame our hearts with the fire of Thy love, didst in the body of the most blessed Francis renew the sacred marks of Thy Passion: grant graciously that by his merits and prayers, we may ever bear our Cross, and bring forth worthy fruits of penitence. O Thou that livest &c.
+mass_reference | ref | Epistle and Gradual as on Oct. 4, p. 528. Gospel, Matt. 16, p. 302. Offert., Secret and Com., as on Oct. 4, page 528.
+postcommunion | text | O GOD, Who didst in many ways shew forth the wondrous Mysteries of the Cross in blessed Francis Thy Confessor: grant us, we beseech Thee, ever to follow the example of his devotion, and to find protection in an assiduous meditation of that Cross. Through &c.
+
+[sancti.09_18_st_joseph_of_cupertino]
+introit | chant | THE love of God is honourable wisdom: and they to whom she shall shew herself, love her by the sight and by the knowledge of her great works. Ps. How lovely are Thy tabernacles, O Lord of hosts! my soul longeth and fainteth for the courts of the Lord. | DILECTIO Dei honorabilis sapientia: quibus autem apparuerit in visu, diligunt eam in visione, et in agnitione magnalium suorum. Ps. Quam dilecta tabernacula tua, Domine virtutum! concupiscit et deficit anima mea in atria Domini. | See Notes VI., Cl. 2, p. xv; VIII., p. xvii.
+collect | text | O GOD, Who, when Thine only-begotten Son was lifted up from the earth, wert pleased that all things should be drawn unto Him: graciously grant that, by the merits and example of Thy seraphic Confessor Joseph, we, soaring above all earthly lusts, may be made worthy to attain unto Him Who with Thee liveth &c.
+epistle | ref | Epistle, 1 Cor. 13, page 94, Brethren, if I speak, as far as the words 'or knowledge be destroyed,' in the 6th line, page 95.
+gradual | ref | Gradual, Domine, praevenisti, page 337, altering the V. at dagger to Oculus Dei.
+gospel | ref | Gospel, Matt. 22, as on 19th Sunday after Pentecost, page 273.
+offertory | chant | As for me, when they were troublesome to me, I clothed myself with sackcloth: I humbled my soul in fasting: and my my prayer shall be turned into my bosom. | Ego autem cum mihi molesti essent, induebar cilicio: humiliabam in jejunio animam meam; et oratio mea in sinu meo convertetur.
+secret | ref | Secret, We offer unto Thee, page 333.
+communion | chant | I am poor and suffering: Thy salvation, O God, hath set me up. I will praise the Name of God with song: and magnify Him with praise. | Ego sum pauper et dolens: salus tua, Deus, suscepit me. Laudabo nomen Dei cum cantico, et magnificabo eum in laude.
+postcommunion | ref | P. Com., Refreshed, page 333.
+
+[sancti.09_19_sts_januarius_and_companions]
+mass_reference | ref | Mass, Salus, p. 313. |  | See Notes VI., Cl. 2, p. xv; VIII., p. xvii.
+
+[sancti.09_20_sts_eustace_and_companions]
+mass_reference | ref | Mass, Sapientiam, p. 312. Commem. of Vigil from the Mass, Ego autem, page 293. Gospel of Vigil as Last Gospel. Mass of the Vigil: Ego autem, page 293, the Gospel excepted. For 2nd and 3rd Prayers, see page 5. |  | See Notes V., Cl. 4, p. xiii; VI., Cl. 2, p. xv; VIII., p. xvii.
+gospel | reading | dr:Luke. 5:27-32
+
+[sancti.09_21_st_matthew]
+introit | chant | THE mouth of the Just shall meditate wisdom, and his tongue shall speak judgment: the law of his God is in his heart. Ps. Be not covetous of evil-doers: nor envy them that work iniquity. | OS Justi meditabitur sapientiam, et lingua ejus loquetur judicium: lex Dei ejus in corde ipsius. Ps. Noli aemulari in malignantibus; neque zelaveris facientes iniquitatem.
+collect | text | GRANT us, O Lord, the help of the prayers of blessed Matthew, the Apostle and Evangelist that what of ourselves we are not able to obtain, may be granted to us through his intercession. Through &c.
+lesson | ref | Lesson, Ezech. 1, As for the likeness &c., page 295.
+gradual | chant | Blessed is the man that feareth the Lord: in His commandments he hath great delight. Mighty on earth shall be his seed: the generation of the upright shall be blessed. Allel., allel. The Apostles glorious choir doth praise Thee, O Lord. Alleluia. | Beatus vir qui timet Dominum: in mandatis ejus cupit nimis. Potens in terra erit semen ejus: generatio rectorum benedicetur. Alleluia, alleluia. Te gloriosus Apostolorum chorus laudat, Domine. Alleluia.
+gospel | reading | dr:Matt. 9:9-13
+offertory | chant | Thou hast set on his head, O Lord, a crown of precious stones: life he asked of Thee, and Thou didst grant it to him. Alleluia. | Posuisti, Domine, in capite ejus coronam de lapide pretioso: vitam petiit a te, et tribuisti ei. Alleluia.
+secret | text | MAY the Oblation of Thy Church, we beseech Thee, O Lord, be commended unto Thee through the supplication of blessed Matthew the Apostle and Evangelist, by whose splendid teaching she is instructed. Through &c. |  | Preface, No. 11, page 18.
+communion | chant | Great is his glory in Thy salvation; glory and great beauty shalt Thou lay upon him, O Lord. | Magna est gloria ejus in salutari tuo: gloriam et magnum decorem impones super eum, Domine.
+postcommunion | text | WE who have received these Sacraments, beseech Thee, O Lord, that by the help of blessed Matthew, Thine Apostle and Evangelist, the Mysteries which we have celebrated in his honour, may profit us as a remedy. Through &c.
+
+[sancti.09_22_st_thomas_of_villanova]
+mass_reference | ref | Mass, Statuit, page 323; the Collect excepted.
+collect | text | O GOD, Who didst adorn the blessed Pontiff Thomas with the virtue of a most lively compassion for the poor: we beseech Thee, through his intercession, graciously to expend upon all who invoke Thee, the wealth of Thy compassion. Through &c.
+commemoration_collect | text | GRANT us, we beseech Thee, Almighty God, to be gladdened by the joyful solemnity of Thy holy Martyrs Mauritius and his Companions; that we, who rely on their helping prayers, may glory in their martyrdom. Through &c. |  | Commemoration of St. Mauritius and his Companions, Martyrs.
+commemoration_secret | text | REGARD, we beseech Thee, O Lord, the Gifts which we lay before Thee in remembrance of Thy holy Martyrs Mauritius and his Companions; and grant that by the prayers of those in honour of whom they are pleasing unto Thee, their effect may ever endure with us. Through &c.
+commemoration_postcommunion | text | REFRESHED by these heavenly Sacraments and joys, we suppliantly beseech Thee, O Lord, that we may be protected by the help of those in whose triumphs we glory. Through &c. |  | The Mass of Sts. Mauritius &c. is Intret, page 309, but the Prayers are as above, and the Epistle, Apoc. 7, No. 4, page 317.
+
+[sancti.09_23_st_linus]
+mass_reference | ref | Mass, Statuit, page 298, all except the Prayers, which are taken from the Mass, Sacerdotes, page 301.
+commemoration_collect | text | GRANT, we beseech Thee, Almighty God, that we who honour the heavenly birthday of blessed Thecla, Thy Virgin and Martyr, may both rejoice in this yearly solemnity, and also profit by the example of so great a faith. |  | Commemoration of St. Thecla, Virgin and Martyr.
+commemoration_secret | ref | Secret, Receive, and P. Com., May the Mysteries, page 341. |  | The Mass of St. Thecla is Loquebar, p. 339, with the above Collect.
+
+[sancti.09_24_our_lady_of_ransom]
+mass_reference | ref | Mass, Salve, No. V., page 290, but with the special Collect.
+
+[sancti.09_26_sts_cyprian_and_justina]
+mass_reference | ref | Mass, Salus autem, page 313, the Prayers excepted.
+collect | text | MAY the help of the blessed Martyrs Cyprian and Justina continue to protect us, O Lord: since Thou ceasest not to look mercifully on those to whom Thou grantest the aid of such help. Through &c.
+secret | ref | Secret, We offer, and P. Com., Grant us, page 313.
+
+[sancti.09_27_sts_cosmas_and_damian]
+mass_reference | ref | Introit, Lesson and Gospel, from the Mass, Sapientiam, p. 312.
+collect | text | GRANT, we beseech Thee, Almighty God, that we who celebrate the heavenly birthday of Thy holy Martyrs Cosmas and Damian, may, by their intercession, be delivered from all impending evils. Through &c.
+gradual | ref | Gradual, Clamaverunt, p. 314, changing the V. at dagger to Haec est.
+offertory | ref | Offertory, No. 5, page 322, Gloriabuntur.
+secret | text | MAY the loving prayer of Thy Saints not be wanting to us, O Lord: and both commend our Gifts, and ever obtain for us Thy pardon. Through &c.
+communion | ref | Comm., No. 6, page 323, Posuerunt.
+postcommunion | text | WE beseech Thee, O Lord, that the participation vouchsafed to them in this heavenly Banquet, as also the intercession granted to them of the Saints, may protect Thy people. Through &c.
+
+[sancti.09_28_st_wenceslas]
+mass_reference | ref | Mass, In virtute, page 302, the Collect and Gospel excepted.
+collect | text | O GOD, Who by the victory of martyrdom didst transfer blessed Wenceslas from an earthly princedom to the glory of Heaven: do Thou, through his prayers, preserve us from every adversity, and grant us the enjoyment of his fellowship. Through &c.
+gospel | ref | Gospel, Matt. 16, page 302.
+
+[sancti.09_29_st_michael]
+introit | chant | BLESS the Lord, all ye His Angels: ye that are mighty in strength, and execute His word, hearkening unto the voice of His bidding. (Alleluia, alleluia.) Ps. Bless the Lord, O my soul: and all that is within me, bless His holy Name. | BENEDICITE Dominum, omnes Angeli ejus: potentes virtute, qui facitis verbum ejus, ad audiendam vocem sermonum ejus. (Alleluia, alleluia.) Ps. Benedic, anima mea, Domino: et omnia quae intra me sunt, nomini sancto ejus. | The following Mass is also said on the feast of the Apparition (8th May), and in Votive Masses of St. Michael: the Alleluias in brackets being added during Easter-time only.
+collect | text | O GOD, Who in a wondrous order disposest the ministry of Angels and of men: mercifully grant that they who, ministering, ever stand before Thee in heaven, may protect our lives upon earth. Through &c.
+lesson | reading | dr:Rev. 1:1-5
+gradual | chant | Bless the Lord, all ye His Angels: ye that are mighty in strength, that do His will. Bless the Lord, O my soul: and all that is within me, bless His holy Name. † Alleluia, alleluia. Holy Archangel Michael, defend us in the battle: that we may not perish in the tremendous judgment. Alleluia. | Benedicite Dominum, omnes Angeli ejus: potentes virtute, qui facitis verbum ejus. Benedic, anima mea, Dominum: et omnia interiora mea, nomen sanctum ejus. † Alleluia, alleluia. Sancte Michael Archangele, defende nos in proelio: ut non pereamus in tremendo judicio. Alleluia. | During Easter-time the Gradual is said from † only.
+alleluia | chant | The sea was moved, and the earth trembled: when the Archangel Michael descended from heaven. Allel. | Concussum est mare, et contremuit terra: ubi Archangelus Michael descendit de coelo. Alleluia. | During Easter-time the following Verse is added.
+gospel | reading | dr:Matt. 18:1-10
+offertory | chant | The Angel stood near the Altar of the Temple, having a golden censer in his hand; and there was given to him much incense, and the smoke of the perfume ascended before God. Alleluia. | Stetit Angelus juxta aram templi, habens thuribulum aureum in manu sua: et data sunt ei incensa multa, et ascendit fumus aromatum in conspectu Dei Alleluia.
+secret | text | WE offer Thee, O Lord, this Sacrifice of Praise, humbly beseeching, that by the suffrages of the Angels interceding for us, Thou wouldest both graciously accept it, and grant that it may conduce to our salvation. Through &c.
+communion | chant | All ye Angels of the Lord, bless ye the Lord: sing ye a hymn, and highly exalt Him for ever. (Allel.) | Benedicite, omnes Angeli Domini, Dominum: hymnum dicite et superexaltate eum in saecula. (Allel.)
+postcommunion | text | TRUSTING in the intercession of Thy blessed Archangel Michael, we humbly beseech Thee, O Lord, that what we have touched with our mouths, we may also receive into our souls. Through &c.
+
+[sancti.09_30_st_jerome]
+mass_reference | ref | Mass, In medio, page 327 (Epistle, No. 3, and Gradual, No. 1), the Prayers excepted.
+collect | text | O GOD, Who in blessed Jerome Thy Confessor wert pleased to endow Thy Church with a most eminent Teacher for the expounding of Holy Writ: grant, we beseech Thee, that, his merits interceding, that which he both by word and work did teach, we, by Thy help, may be able to put into practice. Through &c.
+secret | text | GRANT, we beseech Thee, O Lord, that by means of these Thy heavenly Gifts, we may render Thee the ready service of our minds: that the presents which we bring, may, blessed Jerome Thy Confessor interceding, work out for us both health and glory. Through &c.
+postcommunion | text | FILLED with this heavenly Food, we beseech Thee, O Lord, that, blessed Jerome Thy Confessor interceding, we may deserve to obtain the grace of Thy mercy. Through &c. |  | For October 1 to 7 see pages 526B to 529.
 
 """
 

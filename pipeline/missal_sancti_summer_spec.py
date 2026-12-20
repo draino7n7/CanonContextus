@@ -4,11 +4,12 @@ Structural specification of the Summer portion (July 1 to August 31) of Part II
 (Summer-Autumn) of the Proper of the Saints (`05_Proper-of-the-Saints-Summer-Autumn.json`,
 `division: "sancti"`) for the pre-1931 Westminster Roman Missal (`romanmissaladapt00unknuoft`).
 
-Covers leaves 570..617 (printed pages 465..510, including tipped-in pages 470a and 470b),
-containing all 62 printed Masses from the Feast of the Most Precious Blood (July 1) through
-St. Raymund Nonnatus (August 31). Both August 2 (St. Alphonsus Liguori and St. Stephen I)
-and August 17 (St. Hyacinth and Octave-day of St. Lawrence) carry two separately headed
-Masses with unique `mass_id` values, matching the June 28 precedent in Winter-Spring.
+Covers leaves 570..633 (printed pages 465..526, including tipped-in pages 470a and 470b),
+containing all 86 printed Masses from the Feast of the Most Precious Blood (July 1) through
+St. Jerome (September 30): 29 July, 33 August, and 24 September Masses. Both August 2
+(St. Alphonsus Liguori and St. Stephen I) and August 17 (St. Hyacinth and Octave-day of
+St. Lawrence) carry two separately headed Masses with unique `mass_id` values, matching the
+June 28 precedent in Winter-Spring.
 """
 
 from __future__ import annotations
@@ -19,12 +20,12 @@ from typing import Dict, Optional, Sequence, Tuple
 from missal_sancti_spec import SanctiMassSpec
 from missal_tempora_spec import LeafSlice
 
-# Printed book page -> hOCR raw_pages leaf index for July-August Sanctoral cycle.
+# Printed book page -> hOCR raw_pages leaf index for July-September Sanctoral cycle.
 SANCTI_SA_PAGE_TO_LEAF: Dict[str, int] = {
     **{str(p): p + 105 for p in range(465, 471)},
     "470a": 576,
     "470b": 577,
-    **{str(p): p + 107 for p in range(471, 511)},
+    **{str(p): p + 107 for p in range(471, 527)},
 }
 
 
@@ -530,6 +531,206 @@ SANCTI_SUMMER_AUTUMN_SPECS: Tuple[SanctiMassSpec, ...] = (
         liturgical_color="White",
         slices=(LeafSlice(617, 170, 680),),
     ),
+    # ================= SEPTEMBER =================
+    SanctiMassSpec(
+        mass_id="sancti.09_01_st_giles",
+        feast_date="09-01",
+        slice=7,
+        mass_title="St. Giles, Abbot",
+        liturgical_color="White",
+        slices=(LeafSlice(617, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_02_st_stephen_of_hungary",
+        feast_date="09-02",
+        slice=7,
+        mass_title="St. Stephen, King of Hungary",
+        liturgical_color="White",
+        slices=(LeafSlice(617, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_05_st_laurence_giustiniani",
+        feast_date="09-05",
+        slice=7,
+        mass_title="St. Laurence Giustiniani, Bishop of Venice",
+        liturgical_color="White",
+        slices=(LeafSlice(617, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_08_nativity_bvm",
+        feast_date="09-08",
+        slice=7,
+        mass_title="The Nativity of the B. V. Mary",
+        liturgical_color="White",
+        slices=(LeafSlice(618, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_09_st_gorgonius",
+        feast_date="09-09",
+        slice=7,
+        mass_title="St. Gorgonius, Martyr",
+        liturgical_color="Red",
+        slices=(LeafSlice(618, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_10_st_nicholas_of_tolentino",
+        feast_date="09-10",
+        slice=7,
+        mass_title="St. Nicholas of Tolentino, Priest",
+        liturgical_color="White",
+        slices=(LeafSlice(618, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_11_sts_protus_and_hyacinth",
+        feast_date="09-11",
+        slice=7,
+        mass_title="Sts. Protus and Hyacinth, Martyrs",
+        liturgical_color="Red",
+        slices=(LeafSlice(618, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_12_holy_name_of_mary",
+        feast_date="09-12",
+        slice=7,
+        mass_title="The Most Holy Name of Mary",
+        liturgical_color="White",
+        slices=(LeafSlice(619, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_14_exaltation_of_holy_cross",
+        feast_date="09-14",
+        slice=7,
+        mass_title="The Exaltation of the Holy Cross",
+        liturgical_color="Red",
+        slices=(LeafSlice(619, 0, None), LeafSlice(620, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_15_seven_sorrows_bvm",
+        feast_date="09-15",
+        slice=7,
+        mass_title="The Seven Sorrows of the B. V. Mary",
+        liturgical_color="White",
+        slices=(
+            LeafSlice(620, 0, None),
+            LeafSlice(621, 0, None),
+            LeafSlice(622, 0, None),
+            LeafSlice(623, 0, None),
+            LeafSlice(624, 0, None),
+            LeafSlice(625, 0, None),
+        ),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_16_sts_cornelius_and_cyprian",
+        feast_date="09-16",
+        slice=7,
+        mass_title="Sts. Cornelius and Cyprian, Marts.",
+        liturgical_color="Red",
+        slices=(LeafSlice(625, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_17_stigmata_of_st_francis",
+        feast_date="09-17",
+        slice=7,
+        mass_title="The Impression on the Body of Blessed Francis of the Sacred Marks of the Lord's Wounds",
+        liturgical_color="White",
+        slices=(LeafSlice(625, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_18_st_joseph_of_cupertino",
+        feast_date="09-18",
+        slice=7,
+        mass_title="St. Joseph of Cupertino, Priest",
+        liturgical_color="White",
+        slices=(LeafSlice(626, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_19_sts_januarius_and_companions",
+        feast_date="09-19",
+        slice=7,
+        mass_title="St. Januarius, Bishop of Benevento and his Companions, all Martyrs",
+        liturgical_color="Red",
+        slices=(LeafSlice(626, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_20_sts_eustace_and_companions",
+        feast_date="09-20",
+        slice=7,
+        mass_title="Sts. Eustace and Companions, Marts. (Also Vigil of St. Matthew, the Apostle and Evang.)",
+        liturgical_color="Red",
+        slices=(LeafSlice(627, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_21_st_matthew",
+        feast_date="09-21",
+        slice=7,
+        mass_title="St. Matthew, the Apostle and Evangelist",
+        liturgical_color="Red",
+        slices=(LeafSlice(627, 0, None), LeafSlice(628, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_22_st_thomas_of_villanova",
+        feast_date="09-22",
+        slice=7,
+        mass_title="St. Thomas of Villanova, Bishop of Valencia in Spain",
+        liturgical_color="White",
+        slices=(LeafSlice(628, 0, None), LeafSlice(629, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_23_st_linus",
+        feast_date="09-23",
+        slice=7,
+        mass_title="St. Linus, Pope and Martyr",
+        liturgical_color="Red",
+        slices=(LeafSlice(629, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_24_our_lady_of_ransom",
+        feast_date="09-24",
+        slice=7,
+        mass_title="Our Lady of Ransom (or 'Mercy')",
+        liturgical_color="White",
+        slices=(LeafSlice(629, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_26_sts_cyprian_and_justina",
+        feast_date="09-26",
+        slice=7,
+        mass_title="Sts. Cyprian and Justina, Martyrs",
+        liturgical_color="Red",
+        slices=(LeafSlice(629, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_27_sts_cosmas_and_damian",
+        feast_date="09-27",
+        slice=7,
+        mass_title="Sts. Cosmas and Damian, Martyrs",
+        liturgical_color="Red",
+        slices=(LeafSlice(629, 0, None), LeafSlice(630, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_28_st_wenceslas",
+        feast_date="09-28",
+        slice=7,
+        mass_title="St. Wenceslas, Duke of Bohemia, Martyr",
+        liturgical_color="Red",
+        slices=(LeafSlice(630, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_29_st_michael",
+        feast_date="09-29",
+        slice=7,
+        mass_title="Michaelmas Day: The Dedication of the Church of St. Michael the Archangel, and Feast of St. Michael and All Angels",
+        liturgical_color="White",
+        slices=(LeafSlice(630, 0, None), LeafSlice(631, 0, None), LeafSlice(632, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.09_30_st_jerome",
+        feast_date="09-30",
+        slice=7,
+        mass_title="St. Jerome, Priest, and a Dr. of the Church",
+        liturgical_color="White",
+        slices=(LeafSlice(632, 0, None), LeafSlice(633, 0, None)),
+    ),
 )
 
 _SA_PAGE_CANDIDATE_RULES: Dict[str, Tuple[Tuple[Optional[str], str], ...]] = {
@@ -698,12 +899,70 @@ _SA_PAGE_CANDIDATE_RULES: Dict[str, Tuple[Tuple[Optional[str], str], ...]] = {
         (r"rose|30|felix|adauctus", "sancti.08_30_st_rose_of_lima"),
         (None, "sancti.08_29_beheading_of_st_john_the_baptist"),
     ),
-    "510": ((None, "sancti.08_31_st_raymund_nonnatus"),),
+    "510": (
+        (r"giles|twelve brothers", "sancti.09_01_st_giles"),
+        (r"stephen.*hungary|king of hungary", "sancti.09_02_st_stephen_of_hungary"),
+        (r"giustiniani|venice", "sancti.09_05_st_laurence_giustiniani"),
+        (None, "sancti.08_31_st_raymund_nonnatus"),
+    ),
+    "511": (
+        (r"gorgonius", "sancti.09_09_st_gorgonius"),
+        (r"tolentino|nicholas", "sancti.09_10_st_nicholas_of_tolentino"),
+        (r"protus|hyacinth", "sancti.09_11_sts_protus_and_hyacinth"),
+        (None, "sancti.09_08_nativity_bvm"),
+    ),
+    "512": (
+        (r"exaltation|cross|nos autem|gradual", "sancti.09_14_exaltation_of_holy_cross"),
+        (None, "sancti.09_12_holy_name_of_mary"),
+    ),
+    "513": (
+        (r"nicomedes|seven sorrows|15", "sancti.09_15_seven_sorrows_bvm"),
+        (None, "sancti.09_14_exaltation_of_holy_cross"),
+    ),
+    "514": ((None, "sancti.09_15_seven_sorrows_bvm"),),
+    "515": ((None, "sancti.09_15_seven_sorrows_bvm"),),
+    "516": ((None, "sancti.09_15_seven_sorrows_bvm"),),
+    "517": ((None, "sancti.09_15_seven_sorrows_bvm"),),
+    "518": (
+        (r"cornelius|cyprian|euphemia", "sancti.09_16_sts_cornelius_and_cyprian"),
+        (r"francis|wounds|stigmata", "sancti.09_17_stigmata_of_st_francis"),
+        (None, "sancti.09_15_seven_sorrows_bvm"),
+    ),
+    "519": (
+        (r"januarius|benevento", "sancti.09_19_sts_januarius_and_companions"),
+        (None, "sancti.09_18_st_joseph_of_cupertino"),
+    ),
+    "520": (
+        (r"matthew|os justi", "sancti.09_21_st_matthew"),
+        (None, "sancti.09_20_sts_eustace_and_companions"),
+    ),
+    "521": (
+        (r"villanova|thomas", "sancti.09_22_st_thomas_of_villanova"),
+        (None, "sancti.09_21_st_matthew"),
+    ),
+    "522": (
+        (r"linus|thecla", "sancti.09_23_st_linus"),
+        (r"ransom|mercy", "sancti.09_24_our_lady_of_ransom"),
+        (r"justina|cyprian", "sancti.09_26_sts_cyprian_and_justina"),
+        (r"cosmas|damian", "sancti.09_27_sts_cosmas_and_damian"),
+        (None, "sancti.09_22_st_thomas_of_villanova"),
+    ),
+    "523": (
+        (r"wenceslas|bohemia", "sancti.09_28_st_wenceslas"),
+        (r"michael|michaelmas|benedicite|angel|523", "sancti.09_29_st_michael"),
+        (None, "sancti.09_27_sts_cosmas_and_damian"),
+    ),
+    "524": ((None, "sancti.09_29_st_michael"),),
+    "525": (
+        (r"jerome|30", "sancti.09_30_st_jerome"),
+        (None, "sancti.09_29_st_michael"),
+    ),
+    "526": ((None, "sancti.09_30_st_jerome"),),
 }
 
 
 def resolve_sancti_summer_page_to_mass(page_key: str, context: str = "") -> Optional[str]:
-    """Resolve a printed Summer Sanctoral page reference (`465`..`510`, `470a/b`) to `mass_id`."""
+    """Resolve a printed Summer-Autumn Sanctoral page reference (`465`..`526`, `470a/b`) to `mass_id`."""
     norm = re.sub(r"\s+", "", str(page_key or "").strip().lower())
     cands = _SA_PAGE_CANDIDATE_RULES.get(norm)
     if not cands:
@@ -718,7 +977,7 @@ def resolve_sancti_summer_page_to_mass(page_key: str, context: str = "") -> Opti
 
 
 def specs_for_slice(slice_no: int, months: Optional[Sequence[str]] = None) -> Tuple[SanctiMassSpec, ...]:
-    """Return the Summer-Autumn Masses assigned to one calendar slice (5 = July, 6 = August)."""
+    """Return the Summer-Autumn Masses assigned to one calendar slice (5 = July, 6 = August, 7 = September)."""
     return tuple(
         s for s in SANCTI_SUMMER_AUTUMN_SPECS
         if s.slice == slice_no and (months is None or s.feast_date[:2] in months)

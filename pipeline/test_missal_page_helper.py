@@ -84,10 +84,16 @@ class TestIiifAndSanctiLeafMapping(unittest.TestCase):
         self.assertEqual(aug_leaves[0], 594)
         self.assertEqual(aug_leaves[-1], 617)
 
+        sep_leaves, sep_specs = missal_page_helper.resolve_sancti_leaves(slice_no=7, month="9")
+        self.assertTrue(all(s.feast_date.startswith("09-") for s in sep_specs))
+        self.assertEqual(len(sep_specs), 24)
+        self.assertEqual(sep_leaves[0], 617)
+        self.assertEqual(sep_leaves[-1], 633)
+
         with self.assertRaises(ValueError):
-            missal_page_helper.resolve_sancti_leaves(month="09")
+            missal_page_helper.resolve_sancti_leaves(month="10")
         with self.assertRaises(ValueError):
-            missal_page_helper.resolve_sancti_leaves(slice_no=7)
+            missal_page_helper.resolve_sancti_leaves(slice_no=8)
         with self.assertRaises(ValueError):
             missal_page_helper.resolve_sancti_leaves()
 
