@@ -43,8 +43,8 @@ WORK_SLUG = "roman-missal"
 REPO_ROOT = Path(__file__).resolve().parent.parent  # overridden by --repo-root in main()
 # All 4 Winter-Spring slices (Nov 29 to Jun 30, 143 Masses).
 SANCTI_EMITTED_SLICES: Tuple[Tuple[int, Optional[Tuple[str, ...]]], ...] = ((1, None), (2, None), (3, None), (4, None))
-# Summer-Autumn portion of Part II (Jul 1 to Sep 30, 86 printed Masses).
-SANCTI_SUMMER_EMITTED_SLICES: Tuple[Tuple[int, Optional[Tuple[str, ...]]], ...] = ((5, None), (6, None), (7, None))
+# Summer-Autumn Part II (Jul 1 to Nov 28, 133 printed Masses).
+SANCTI_SUMMER_EMITTED_SLICES: Tuple[Tuple[int, Optional[Tuple[str, ...]]], ...] = ((5, None), (6, None), (7, None), (8, None), (9, None))
 WORK_TITLE = "The Roman Missal (1913/1920 Westminster Edition)"
 EDITION_DESC = (
     "The Roman Missal Adapted to the Use of the Laity from the Missale Romanum, "
@@ -59,6 +59,7 @@ PRIMARY_SOURCES: Tuple[str, ...] = (
     "https://archive.org/details/romanmissaladapt00unknuoft",
     "https://archive.org/download/romanmissaladapt00unknuoft/romanmissaladapt00unknuoft_chocr.html.gz",
     "https://archive.org/download/romanmissaladapt00unknuoft/romanmissaladapt00unknuoft_page_numbers.json",
+    "https://archive.org/details/bwb_T5-CWQ-190",
 )
 CHOCR_FILENAME = "romanmissaladapt00unknuoft_chocr.html.gz"
 PAGE_NUMBERS_FILENAME = "romanmissaladapt00unknuoft_page_numbers.json"
@@ -1165,7 +1166,7 @@ def ingest_sancti_summer_autumn(
     valid_dr_nodes: Set[str],
 ) -> Dict[str, Any]:
     """Ingest `05_Proper-of-the-Saints-Summer-Autumn.json` (`division="sancti"`)."""
-    return missal_sancti_parser.build_sancti_division(
+    division = missal_sancti_parser.build_sancti_division(
         specs=tuple(
             spec
             for n, months in SANCTI_SUMMER_EMITTED_SLICES
@@ -1176,11 +1177,41 @@ def ingest_sancti_summer_autumn(
         valid_dr_nodes=valid_dr_nodes,
         work_slug=WORK_SLUG,
         work_title=WORK_TITLE,
-        division_title="Proper of the Saints (Summer-Autumn: July 1 to September 30)",
+        division_title="Proper of the Saints (Summer-Autumn: July 1 to November 28)",
         division_file_id="sancti_summer_autumn",
         build_node_fn=_build_node,
         repo_root=REPO_ROOT,
     )
+    # Document the single camera-skipped spread (pp. 552 and 552A) supplemented from
+    # the pre-1931 1910 Fifteenth Edition R. and T. Washbourne sibling scan.
+    note_p552 = (
+        "Transcribed from the 1910 Fifteenth Edition R. and T. Washbourne sibling scan "
+        "(p. 552) for the single spread omitted by the Twenty-first Edition camera scan."
+    )
+    note_p552a = (
+        "Transcribed from the 1910 Fifteenth Edition R. and T. Washbourne sibling scan "
+        "(p. 552A) for the single spread omitted by the Twenty-first Edition camera scan."
+    )
+    p552_ids = {
+        "roman-missal:sancti.11_24_st_john_of_the_cross.commemoration_secret",
+        "roman-missal:sancti.11_24_st_john_of_the_cross.commemoration_postcommunion",
+        "roman-missal:sancti.11_25_st_catherine.mass_reference",
+        "roman-missal:sancti.11_25_st_catherine.collect",
+        "roman-missal:sancti.11_26_st_silvester_abbot.mass_reference",
+        "roman-missal:sancti.11_26_st_silvester_abbot.collect",
+        "roman-missal:sancti.11_26_st_silvester_abbot.commemoration_collect",
+        "roman-missal:sancti.11_26_st_silvester_abbot.secret",
+    }
+    p552a_ids = {
+        "roman-missal:sancti.11_26_st_silvester_abbot.postcommunion",
+    }
+    for node in division["nodes"]:
+        nid = node["id"]
+        if nid in p552_ids:
+            node["notes"] = [note_p552]
+        elif nid in p552a_ids:
+            node["notes"] = [note_p552a]
+    return division
 
 
 def ingest_common_of_saints(
@@ -1435,7 +1466,7 @@ def run_ocr_audit(
     issues: List[str] = []
     suspicious_chars = re.compile(r"[\u2014\u2013<>\\|^~•»«_\ufffd#$£äöüÄÖÜ¢¶éèêëàâïîôùûç]")
     digit_noise = re.compile(
-        r"\b(?!(?:[1-9]\d*(?:st|nd|rd|th)|[12]d|d[12][ao]?|d2a|n\d+|628a|192a|470b|526b|552[ab]|570c|588c|596d|607a|607b|613[ab]|616a|623c|romanmissaladapt00unknuoft))\w*\d\w*\b",
+        r"\b(?!(?:[1-9]\d*(?:st|nd|rd|th)|[12]d|d[12][ao]?|d2a|n\d+|628a|192a|470b|526b|552[ab]|565a|570c|588c|596d|601a|607a|607b|613[ab]|616a|623c|romanmissaladapt00unknuoft))\w*\d\w*\b",
         re.IGNORECASE,
     )
     roman_page_ref_re = re.compile(

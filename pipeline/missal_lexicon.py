@@ -6786,6 +6786,41 @@ SANCTI_LATIN_WORDS = frozenset(
         "vulnerati",
     }
 )
+# October-November Sanctoral Cycle (slices 8-9, pp. 526-552A) verified English & Latin words.
+SANCTI_ENGLISH_WORDS = frozenset(
+    SANCTI_ENGLISH_WORDS
+    | {
+        "agricola", "apuleius", "arduous", "beverley", "camera", "carpophorus", "flowered",
+        "fructify", "haply", "hereford", "hindrances", "hugh", "intercessors", "lineage", "lincoln", "loftiest",
+        "metropolitan", "nympha", "respecting", "respicius", "reuben", "righteously",
+        "rusticus", "severianus", "severus", "sibling", "summit", "thro", "transcribed", "victorinus",
+        "washbourne", "wilfrid", "winefride",
+    }
+)
+SANCTI_EMBEDDED_LATIN_RUBRICS = frozenset(
+    SANCTI_EMBEDDED_LATIN_RUBRICS
+    | {"laetabitur", "perpetuum", "vindica", "hic", "amavit", "pretiosa"}
+)
+SANCTI_LATIN_WORDS = frozenset(
+    SANCTI_LATIN_WORDS
+    | {
+        "abiit", "abraham", "abrahae", "apprehendit", "caritatem", "circa", "claudo",
+        "coagitatam", "collaudate", "confertam", "dabitur", "dabunt", "diademate", "dives",
+        "dominantur", "erudit", "esurientem", "extendit", "florete", "flores", "franciscus",
+        "frondete", "fructificavi", "gloriosae", "honoratur", "impiorum", "inanem", "inopi",
+        "josaphat", "juda", "laboratis", "martinus", "pacifici", "patiuntur", "persecutionem",
+        "pestilentiae", "plantata", "proximum", "pulchritudine", "quascumque", "raphael",
+        "reficiam", "requievit", "rivos", "rosam", "satiavit", "sinum", "solemnitas", "stirpe",
+        "supereffluentem", "susceperunt", "tribu", "turonis", "urbis", "vestimento", "vestivi",
+        "videbunt", "vocabuntur", "rosa", "vias", "dominationes", "coelestibus",
+        "coelum", "saecula", "operibus", "ortam", "orta", "ortae", "clara", "exaltabitur", "cornu",
+        "melchisedech", "sed", "non", "est", "quos", "munera", "accepta", "altare", "meum",
+        "deficient", "sermones", "omnis", "spes", "vitae", "virtutis", "viae", "gratia",
+        "veritatis", "quasi", "liliis", "lilium", "odorem", "date", "et", "in", "suis",
+        "ingreditur", "ligavit", "daemonem", "onerati", "episcopus", "judicant",
+        "miseratio", "caeco",
+    }
+)
 MISSAL_ENGLISH_WORDS = frozenset(MISSAL_ENGLISH_WORDS | SANCTI_ENGLISH_WORDS)
 ENGLISH_EMBEDDED_LATIN_RUBRICS = frozenset(ENGLISH_EMBEDDED_LATIN_RUBRICS | SANCTI_EMBEDDED_LATIN_RUBRICS)
 MISSAL_LATIN_WORDS = frozenset(MISSAL_LATIN_WORDS | SANCTI_LATIN_WORDS)

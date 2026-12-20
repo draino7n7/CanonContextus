@@ -10,12 +10,13 @@
   "primary_sources": [
     "https://archive.org/details/romanmissaladapt00unknuoft",
     "https://archive.org/download/romanmissaladapt00unknuoft/romanmissaladapt00unknuoft_chocr.html.gz",
-    "https://archive.org/download/romanmissaladapt00unknuoft/romanmissaladapt00unknuoft_page_numbers.json"
+    "https://archive.org/download/romanmissaladapt00unknuoft/romanmissaladapt00unknuoft_page_numbers.json",
+    "https://archive.org/details/bwb_T5-CWQ-190"
   ],
   "division_count": 8,
-  "mass_count": 453,
-  "node_count": 3529,
-  "citation_count": 1808,
+  "mass_count": 500,
+  "node_count": 3744,
+  "citation_count": 1996,
   "files": [
     "00_Introductory-and-Calendar.json",
     "01_Ordinary-of-the-Mass.json",
