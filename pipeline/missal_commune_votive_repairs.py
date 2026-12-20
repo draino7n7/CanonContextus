@@ -22,6 +22,9 @@ import missal_tempora_repairs
 # Every replacement corrects verified chOCR noise from `romanmissaladapt00unknuoft`
 # without fabricating external text.
 COMMUNE_VOTIVE_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
+    "commune.virgin_not_martyr_2.gospel": (
+        ("Gospel: Matt. 13, page 842.", "Gospel: Matt. 13, page 342."),
+    ),
     "commune.bvm_advent.introit": (
         ("TBOP down dew, ye heavens, 1J from above", "DROP down dew, ye heavens, from above"),
         ("P.\" Lord, Thou hast blessed Thy land:", "Ps. Lord, Thou hast blessed Thy land:"),
@@ -425,6 +428,7 @@ COMMUNE_VOTIVE_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ("exhortation and aalratipu, which worketh", "exhortation and salvation, which worketh"),
         ("hope for you maybe teadfast:", "hope for you may be steadfast:"),
         ("Christ JeHns our Lord.", "Christ Jesus our Lord."),
+        ("abound in OH, so also", "abound in us, so also"),
     ),
     "commune.one_martyr_bishop_2.gradual": (
         ("With glory and honour hast Thou crowned him:, And hast set him over the works of Thy hands, O Lord Alleluia", "With glory and honour hast Thou crowned him, and hast set him over the works of Thy hands, O Lord. Alleluia"),
@@ -438,6 +442,7 @@ COMMUNE_VOTIVE_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ("Gloria et divitise in domo ejus; et justiti* jus manet in saeculum sseciuL", "Gloria et divitiae in domo ejus; et justitia ejus manet in saeculum saeculi."),
         ("Seattle vir qui timet", "Beatus vir qui timet"),
         ("u *aU up to the asterisk, **4", "From Septuagesima to Easter the Gradual is said up to the asterisk, and then:"),
+        ("Glory and wealth in hit house,", "Glory and wealth in his house,"),
     ),
     "commune.one_martyr_bishop_2.offertory": (
         ("for my haud shall help", "for my hand shall help"),
@@ -736,8 +741,8 @@ COMMUNE_VOTIVE_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ("NAHTS autem JnsO tortun", "SALUS autem Justorum"),
     ),
     "commune.many_martyrs_3.collect": (
-        ("GOD, Who year by year gladdenest us", "O GOD, Who year by year gladdenest us"),
         ("gladdenest Ui with UM U Solemnity of Thy holy Martyrs JN. and N. (or, Ar. and his companions): mercifully grant that we, who re voice in their merits,", "gladdenest us with the Solemnity of Thy holy Martyrs N. and N. (or, N. and his companions): mercifully grant that we, who rejoice in their merits,"),
+        ("GOD, Who year by year gladdenest us", "O GOD, Who year by year gladdenest us"),
     ),
     "commune.many_martyrs_3.epistle": (
         ("and, oil the other,", "and, on the other,"),
@@ -1130,8 +1135,8 @@ COMMUNE_VOTIVE_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ("Rv Justi meditmbi' tur", "OS Justi meditabitur"),
     ),
     "commune.confessor_not_bishop_1.collect": (
-        ("GOD, Who year by year dost gladden us", "O GOD, Who year by year dost gladden us"),
         ("dost gladden as with U the solemnity of blessed N. Thy Confessor mercifully grant, that we* who celebrate his heavenly birth day, may sleo imitate his actions.", "dost gladden us with the solemnity of blessed N. Thy Confessor; mercifully grant, that we who celebrate his heavenly birthday, may also imitate his actions."),
+        ("GOD, Who year by year dost gladden us", "O GOD, Who year by year dost gladden us"),
     ),
     "commune.confessor_not_bishop_1.lesson": (
         ('"BLESSED is the raau that is found without spot. and that hath not gone after gold, nor pat his trust in money,', "BLESSED is the man that is found without spot, and that hath not gone after gold, nor put his trust in money,"),
@@ -2944,10 +2949,10 @@ COMMUNE_VOTIVE_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ("make UBC of the Gift of Thy loving-kindness. Through &c.e.", "make use of the Gift of Thy loving-kindness. Through &c."),
     ),
     "votive.occasional_prayers.prayer_09_collect": (
-        ("GOD, Who even from the dumb animals", "O GOD, Who even from the dumb animals"),
         ("from the dumb anhivUs hart raised a comfort to the labours of man,", "from the dumb animals hast raised a comfort to the labours of man,"),
         ("suffer to perixh uselessly,", "suffer to perish uselessly,"),
         ("Through ttc.", "Through &c."),
+        ("GOD, Who even from the dumb animals", "O GOD, Who even from the dumb animals"),
     ),
     "votive.occasional_prayers.prayer_09_secret": (
         ("wrst pACIFIED. O Lord, by the Sacrifice which we 1 offer, grncionsly grant as Thy help in our difficulties.", "Secret. PACIFIED, O Lord, by the Sacrifice which we offer, graciously grant us Thy help in our difficulties."),
@@ -3003,7 +3008,6 @@ COMMUNE_VOTIVE_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ("ftmnine, or plural, at the uroturu/in may rtquirt.", "feminine, or plural, as the occasion may require."),
     ),
     "votive.requiem.collect_2_pope": (
-        ("GOD, Who with ineffable providence", "O GOD, Who with ineffable providence"),
         ("provideuco wert phased to nuraJwr Thy servant.V.", "providence wert pleased to number Thy servant N."),
         ("Ilih JViestB:", "High Priests:"),
         ("we besei rh Thee,", "we beseech Thee,"),
@@ -3011,6 +3015,7 @@ COMMUNE_VOTIVE_NODE_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
         ("fellowJiip of Thy holy Pontiff*.", "fellowship of Thy holy Pontiffs."),
         ("1. CA* (ta d*,j of d-. eatt *r liurml of a Popt. and on the", "2. On the day of decease or burial of a Pope, and on the"),
         ("nnir/Ory thfTt&c.", "anniversary thereof."),
+        ("GOD, Who with ineffable providence", "O GOD, Who with ineffable providence"),
     ),
     "votive.requiem.collect_2_clergy": (
         ("Collect GOD.", "Collect. O GOD,"),

@@ -2417,6 +2417,7 @@ MISSAL_LATIN_WORDS: frozenset[str] = frozenset(
         "habeas",
         "habemus",
         "habere",
+        "haberet",
         "habitaculo",
         "habitantes",
         "habitatio",

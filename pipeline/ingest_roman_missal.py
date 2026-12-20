@@ -1351,7 +1351,7 @@ def run_ocr_audit(
     repo_root: Path,
     division_payloads: Sequence[Dict[str, Any]],
     *,
-    strict_dropcaps: bool = False,
+    strict_dropcaps: bool = True,
 ) -> List[str]:
     """
     Audit emitted JSON nodes against clean public-domain Catholic lexicons
@@ -1658,8 +1658,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         "--strict-dropcaps",
         action="store_true",
         help=(
-            "Enable extended missing-dropcap, inline-dropcap-bleed, body page-8xx, and "
-            "reconstruction-note checks during --audit-ocr (implies --audit-ocr)."
+            "Retained compatibility flag (implied by --audit-ocr since issue #65): enforces "
+            "missing-dropcap, inline-dropcap-bleed, body page-8xx, and reconstruction-note checks."
         ),
     )
     args = parser.parse_args(argv)
@@ -1736,7 +1736,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
 
     print(f"Ingested {WORK_SLUG}: {total_nodes} nodes across {len(files_meta)} divisions, {total_citations} Vulgate citations.")
     if args.audit_ocr or args.strict_dropcaps:
-        audit_hits = run_ocr_audit(repo_root, payloads, strict_dropcaps=args.strict_dropcaps)
+        audit_hits = run_ocr_audit(repo_root, payloads, strict_dropcaps=True)
         print(f"OCR audit hits: {len(audit_hits)}")
         for hit in audit_hits[:120]:
             print("  AUDIT:", hit)

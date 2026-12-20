@@ -927,6 +927,11 @@ def _align_reading_citations_with_douay_rheims(
         if isa7:
             non_dr = [c for c in existing_cits if not str(c.get("target", "")).startswith("douay-rheims:")]
             return [isa7, *non_dr]
+    if part_key.startswith("lesson") and re.search(r"I\s+will\s+sanctify\s+my\s+great\s+Name", eng_text, re.I):
+        ez36 = _make_dr_citation_dict("Ezek", 36, 23, 28, valid_dr_nodes)
+        if ez36:
+            non_dr = [c for c in existing_cits if not str(c.get("target", "")).startswith("douay-rheims:")]
+            return [ez36, *non_dr]
 
     dr_cits_pre = [c for c in existing_cits if str(c.get("target", "")).startswith("douay-rheims:")]
     if dr_cits_pre and re.search(r"&c\.,?\s*(?:page|p\.)", eng_text[:150], re.IGNORECASE):
