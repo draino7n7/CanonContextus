@@ -474,6 +474,44 @@ they said: Thou, Lord, who knowest the hearts of all men, shew whether of these 
 And they gave them lots, and => And they gave them lots: and
 eleven apostles. => eleven Apostles.
 
+
+# ---- Slice 3a (March): Westminster-vs-DR diff errata for `dr:` readings ----
+[sancti.03_18_st_gabriel.lesson]
+As I was yet speaking in prayer, behold => IN those days: Behold
+swiftly touched me => swiftly, touched me
+and said: O Daniel, => and said, O Daniel,
+came forth: and I am come => came forth; and I am come
+to shew it to thee => to shew it unto thee
+therefore do thou mark => do thou therefore mark
+and sin may have an end, and iniquity may be abolished; and everlasting justice may be brought; and vision and prophecy may be fulfilled; and the saint of saints may be anointed. => and sin have an end, and iniquity be abolished, and everlasting justice may be brought, and vision and prophecy be fulfilled, and the Saint of Saints be anointed.
+Christ the prince, there shall be seven weeks, and sixty-two weeks: => Christ the Prince, there shall be seven weeks, and threescore and two weeks:
+And after sixty-two weeks Christ shall be slain: and the people that shall deny him shall not be his. => And after threescore and two weeks shall Christ be slain: and the people that shall deny Him shall not be His.
+destroy the city and the sanctuary: => destroy the City and the Sanctuary:
+end of the war the appointed desolation. => end of the war, the appointed desolation.
+
+[sancti.03_27_st_john_damascene.gospel]
+And it came to pass => AT that time: It came to pass
+on another sabbath, that he entered into the synagogue, => on another Sabbath, that He entered into the Synagogue,
+And there was a man, => And a man was there,
+the scribes and Pharisees watched if he would heal on the sabbath; => the Scribes and Pharisees watched if He would heal on the Sabbath:
+against him. But he knew => against Him. But He knew
+withered hand: Arise, => withered hand, Arise,
+said to them: I ask => said to them, I ask
+on the sabbath days => on the Sabbath-days
+to destroy? And => to destroy. And
+he said to the man: Stretch => He said to the man, Stretch
+and they talked one with another, => and talked one with another,
+
+[sancti.03_28_st_john_of_capistran.gospel]
+Then calling together the twelve apostles, he gave => AT that time: Calling together the twelve Apostles, Jesus gave
+And he sent them => And He sent them
+kingdom of God, => Kingdom of God
+And he said to them: Take => And He said to them, Take
+journey; neither => journey, neither
+And whatsoever house you shall enter into, abide there, => And into whatsoever house ye shall enter, there abide,
+dust of your feet, for a testimony => dust of your feet for a testimony
+And going out, they => And going out they
+preaching the gospel, and healing every where. => preaching the Gospel and healing everywhere.
 """
 
 
@@ -816,6 +854,127 @@ secret | text | MAY the prayer of blessed Matthias Thine Apostle, O Lord, accomp
 preface | ref | Preface, No. 11, page 18.
 communion | ref | Comm., Vos qui secuti, page 298.
 postcommunion | text | GRANT, we beseech Thee, Almighty God, that by means of this holy Sacrament which we have received, we may, through the intercession of blessed Matthias Thine Apostle, obtain both pardon and peace. Through &c. |  | (Comm. of Lent.)
+
+# ---- Slice 3a: March ----
+[sancti.03_04_st_casimir]
+mass_reference | ref | Mass, Os justi, page 331.
+collect | text | O GOD, Who didst so strengthen blessed Casimir that, amid the surrounding pleasures of a royal court, and the enticements of the world, he remained steadfast in virtue: we beseech Thee, that through his intercession, Thy faithful people may despise earthly things, and ever aspire after those of heaven. Through &c. |  | In Lent, Commemoration thereof.
+commemoration_collect | ref | Commem. of St. Lucius, Pope and Martyr, from Mass, Sacerdotes, page 301. |  | Out of Lent, 3rd Collect &c., page 5.
+
+[sancti.03_06_sts_perpetua_and_felicitas]
+mass_reference | ref | Mass of the Common, p. 347. |  | With Sts. Satyrus, Saturninus, Revocatus, and Secundulus, Martyrs.
+
+[sancti.03_07_st_thomas_aquinas]
+mass_reference | ref | Mass, In medio, page 327 (2nd Lesson, I desired; 1st Gradual, Offert., and Comm.).
+collect | text | O GOD, Who dost shed great lustre upon Thy Church by the admirable learning of blessed Thomas Thy Confessor, and enrichest her through his holy labours: grant, we beseech Thee, that we may in mind understand the things which he taught, and in action imitate those which he accomplished. Through &c. |  | In Lent, Commemoration thereof.
+
+[sancti.03_08_st_john_of_god]
+mass_reference | ref | Mass, Os justi, page 331, the Collect and Gospel excepted. |  | (In England, St. Felix: see Appendix.)
+collect | text | O GOD, Who didst enable blessed John, kindled as he was with the fire of Thy love, to pass unhurt through the midst of flames, and, by means of him didst enrich Thy Church with a new Offspring: grant, by the help of his merits, that our vices may be healed by the fire of Thy charity, and that we may obtain the everlasting remedies. Through &c. |  | In Lent, Commemoration thereof.
+gospel | ref | Gospel, The Pharisees came to Jesus, page 261.
+
+[sancti.03_09_st_frances_of_rome]
+mass_reference | ref | Mass, Cognovi, page 348.
+collect | text | O GOD, Who among other gifts of Thy grace, didst favour Thy servant blessed Frances with the intimate company of an Angel: grant, we beseech Thee, that through the help of her intercession, we may become worthy to attain unto the fellowship of the Angels. Through &c. |  | In Lent, Commemoration thereof.
+
+[sancti.03_10_forty_martyrs]
+introit | ref | Introit, No. 5, page 316, Clamaverunt.
+collect | text | GRANT, we beseech Thee, Almighty God, that we, who know these glorious Martyrs to have been valiant in the confession of Thy faith, may now feel them compassionate in interceding for us with Thee. Through &c. |  | (Commem. of Lent.)
+epistle | ref | Epistle, No. 1, page 316, Brethren, The Saints by faith.
+gradual | ref | Gradual, No. 1, page 319, Ecce quam, and Tract, Qui seminant.
+gospel | ref | Gospel, Luke 6, page 313.
+offertory | ref | Offert., No. 2, page 322, Laetamini.
+secret | text | LOOK down, we beseech Thee, O Lord, and be appeased by this Sacrifice: that, Thy holy Martyrs interceding, it may profit us both unto devotion and salvation. Through &c. |  | (Comm. of Lent.)
+communion | ref | Comm., No. 3, page 322, Quicumque.
+postcommunion | text | GRANT, we beseech Thee, Almighty God, that we may obtain the effect of that salvation, of which, in these Mysteries, we have received the pledge. Through &c. |  | (Comm. of Lent.)
+
+[sancti.03_12_st_gregory_i]
+introit | ref | Introit, Sacerdotes Dei, page 301.
+collect | text | O GOD, Who upon the soul of Thy servant Gregory didst confer the rewards of everlasting blessedness, graciously grant that we, who are pressed down by the weight of our sins, may obtain relief through his prayers with Thee. Through &c. |  | (Commem. of Lent.)
+epistle | ref | Epistle, Dearly beloved, I charge thee, No. 3, page 328.
+gradual | chant | The Lord hath sworn, and will not repent: Thou art a Priest for ever, after the order of Melchisedech. The Lord said unto my Lord: Sit Thou at my right hand. | Juravit Dominus, et non poenitebit eum: Tu es Sacerdos in aeternum, secundum ordinem Melchisedech. Dixit Dominus Domino meo: Sede a dextris meis.
+tract | ref | Then the Tract, Beatus vir, No. 3, page 330.
+gospel | ref | Gospel, Matt. 5, Ye are the salt, p. 330.
+offertory | ref | Offert., Veritas mea, p. 331.
+secret | text | GRANT, we beseech Thee, O Lord, that by the intercession of blessed Gregory, we may derive benefit from this Oblation: through the immolation of which it pleased Thee to remit the sins of the whole world. Through &c. |  | (Commem. of Lent.)
+communion | ref | Comm., Fidelis servus, page 331.
+postcommunion | text | O GOD, Who for his merits didst raise the blessed Pontiff Gregory to the fellowship of Thy Saints: grant graciously that we who celebrate this festival in remembrance of him, may likewise imitate the examples set us in his life. Through &c. |  | (Commem. of Lent.)
+
+[sancti.03_17_st_patrick]
+mass_reference | ref | Mass, Statuit, page 323, the Collect excepted.
+collect | text | O GOD, Who for the preaching of Thy glory among the Gentiles, wert pleased to send forth blessed Patrick Thy Confessor and Pontiff: do Thou through his merits and intercession grant, that what Thou commandest us to do, the same we may by Thy mercy accomplish. Through &c. |  | (Commem. of Lent.)
+
+[sancti.03_18_st_gabriel]
+introit | ref | Introit, Benedicite, page 523. |  | March 18. St. Cyril of Jerusalem: see March 18, p. 418.¶Where specially authorized.
+collect | text | O GOD, Who, to announce the mystery of Thine Incarnation, didst from among other Angels choose the Archangel Gabriel: grant graciously, that we who on earth celebrate his festival, may feel the benefit of his patronage in heaven. O Thou that livest &c. |  | In Lent, Commemoration thereof.
+lesson | reading | dr:Dan. 9:21-26
+gradual | chant | Bless the Lord, all ye His Angels: ye that are mighty in strength to do His word. Bless the Lord, O my soul: and all that is within me, bless His holy Name. | Benedicite Dominum omnes Angeli ejus: potentes virtute, qui facitis verbum ejus. Benedic anima mea Dominum: et omnia interiora mea nomen sanctum ejus. | 1. In Lent.
+tract | chant | Hail, Mary, full of grace: the Lord is with thee. Blessed art thou among women: and blessed is the fruit of thy womb. Behold, thou shalt conceive, and bring forth a son, and call his name Emmanuel. The Holy Ghost shall come upon thee: and the power of the Most High overshadow thee. And therefore also the Holy One that shall be born of thee, shall be called the Son of God. | Ave, Maria, gratia plena: Dominus tecum. Benedicta tu in mulieribus: et benedictus fructus ventris tui. Ecce concipies et paries filium: et vocabis nomen ejus Emmanuel. Spiritus sanctus superveniet in te: et virtus Altissimi obumbrabit tibi. Ideoque et quod nascetur ex te sanctum, vocabitur Filius Dei.
+alleluia | chant | Alleluia, alleluia. Who maketh His Angels spirits: and His ministers a flame of fire. Alleluia. Hail, Mary, full of grace, the Lord is with thee: blessed art thou among women. Alleluia. | Alleluia, alleluia. Qui facit Angelos suos spiritus: et ministros suos flammam ignis. Alleluia. Ave, Maria, gratia plena, Dominus tecum: benedicta tu in mulieribus. Alleluia. | 2. If the feast be transferred to Easter-time, the following is said instead of the Gradual and Tract.
+gospel | ref | Gospel, At that time, The Angel Gabriel, page 287.
+offertory | ref | Offert., Stetit Angelus, page 525. |  | (Alleluia, only in Easter.)
+secret | text | MAY the Offering of our service, and the prayer of blessed Gabriel the Archangel, be accepted in Thy sight, O Lord: that he who is venerated by us on earth, may be an advocate for us with Thee in heaven. Through &c. |  | (Commem. in Lent.)
+communion | ref | Comm., Benedicite, page 525. |  | (Alleluia, only in Easter.)
+postcommunion | text | HAVING partaken of the Mysteries of Thy Body and Blood, we entreat Thy clemency, O Lord our God, that we to whom Thine Incarnation was made known through Gabriel's message, may, through his help, likewise obtain the benefits of that Incarnation. O Thou that livest &c. |  | (Commem. of Lent.)
+
+[sancti.03_19_st_joseph]
+introit | chant | THE Just man shall flourish like a palm-tree; as a cedar of Libanus shall he be multiplied: planted in the house of the Lord, in the courts of the house of our God. [Allel., allel.] Ps. It is good to give praise to the Lord: and to make melody unto Thy Name, O Most High. | JUSTUS ut palma florebit sicut cedrus Libani multiplicabitur: plantatus in domo Domini, in atriis domus Dei nostri. [Alleluia, alleluia.] Ps. Bonum est confiteri Domino: et psallere nomini tuo, Altissime. | See Note VII., Cl. 4, p. xvi.
+collect | text | WE beseech Thee, O Lord, to help us through the merits of the Spouse of Thy most holy Mother and what our own efforts cannot obtain, do Thou grant us through his intercession: O Thou that livest &c. |  | In Lent, Commem. thereof.
+lesson | ref | Lesson, Beloved of God, page 337, with the Gradual, Domine praevenisti, and the Tract, Beatus vir.
+alleluia | chant | Alleluia, allel. The Lord loved him and adorned him: with a robe of glory hath He invested him. Allel. The just man shall bud forth like a lily: and flourish for ever before the Lord. Alleluia. | Allel., allel. Amavit eum Dominus et ornavit eum: stolam gloriae induit eum. Alleluia. Justus germinabit sicut lilium: et florebit in aeternum ante Dominum. Alleluia. | But in Easter-time, instead of the above Gradual, is said,
+gospel | ref | Gospel, When Mary the Mother of Jesus, page 49. |  | In Votive Masses said between Trinity Sunday and Septuagesima, the Gradual, Domine praevenisti, page 337, is said to the asterisk, and then the preceding verse, Allel., allel. Amavit &c. to the asterisk.
+offertory | chant | My truth and my mercy are with him: and in my Name shall his horn be exalted. | Veritas mea et misericordia mea cum ipso: et in nomine meo exaltabitur cornu ejus.
+secret | text | WE render unto Thee, O Lord, the duty of our service, and suppliantly entreat Thee to guard Thy Gifts within us, through the intercession of blessed Joseph, the Spouse of the Mother of Thy Son our Lord Jesus Christ: on whose venerated feast we offer unto Thee this Sacrifice of Praise. Through the same &c. |  | In Lent, Commem. thereof.
+communion | chant | Joseph, Son of David, fear not to take unto thee Mary thy wife: for that which is born in her, is of the Holy Ghost. | Joseph, fili David, noli timere accipere Mariam conjugem tuam: quod enim in ea natum est, de Spiritu Sancto est.
+postcommunion | text | HEAR us, we beseech Thee, O merciful God: and by the intercession of blessed Joseph Thy Confessor, graciously protect the Gifts with which Thou hast surrounded us. Through &c. |  | In Lent, Commem. thereof.
+
+[sancti.03_21_st_benedict]
+mass_reference | ref | Mass, Os justi, page 337. |  | (In Benedictine Churches, a special Mass: see Appendix.)
+
+[sancti.03_18_st_cyril_of_jerusalem]
+mass_reference | ref | Mass, In medio, page 327, the Prayers and Gospel excepted.
+collect | text | GRANT us, we beseech Thee, Almighty God, by the intercession of the blessed Pontiff Cyril, so to know Thee, the one true God, and Jesus Christ Whom Thou hast sent, as to be found worthy to be numbered for evermore among the sheep who hear His voice. Through the same &c. |  | (In Lent, Commem. thereof.)
+lesson | ref | Lesson, The Just shall give, No. 1, page 328, with the Gradual, No. 1, Os justi, page 329: or, in Easter-time, No. 4, page 330.
+gospel | ref | Gospel, Matt. 10, When they shall persecute you, as on May 2, page 431.
+offertory | ref | Offert., Justus ut palma, page 331.
+secret | text | LOOK down upon the spotless Victim which we offer unto Thee, O Lord: and by the merits of blessed Cyril Thy Confessor and Pontiff, grant that we may apply ourselves to receive it with clean hearts. Through &c. |  | (Commem. of Lent.)
+communion | ref | Comm., Fidelis, page 331.
+postcommunion | text | THROUGH the prayers of the blessed Pontiff Cyril, may the Sacrament of Thy Body and Blood which we have received, sanctify our minds and hearts, O Lord Jesu Christ: that we may be worthy to become fellow sharers of Thy Divine nature, O Thou that livest &c. |  | (Commem. of Lent.)
+
+[sancti.03_25_annunciation]
+introit | chant | THY countenance shall all the rich among the people entreat: after her shall virgins be brought to the King: her neighbours shall be brought unto thee in joy and gladness. [Allel., allel.] Ps. My heart hath uttered a good word: I speak of my works to the King. | VULTUM tuum deprecabuntur omnes divites plebis: adducentur Regi virgines post eam: proximae ejus adducentur tibi in laetitia et exultatione. [Alleluia, alleluia.] Ps. Eructavit cor meum verbum bonum: dico ego opera mea Regi. | See Note VII., Cl. 4, p. xvi.
+mass_reference | ref | The rest of the Mass, the Gradual excepted, is taken from the Mass Rorate, page 286. |  | In Lent, Commem. thereof.
+gradual | chant | Grace is poured abroad in thy lips: therefore hath God blessed thee for ever. Because of truth, and meekness, and justice: and thy right hand shall lead thee marvellously. | Diffusa est gratia in labiis tuis: propterea benedixit te Deus in aeternum. Propter veritatem et mansuetudinem et justitiam: et deducet te mirabiliter dextera tua. | 1. In Lent.
+tract | chant | Hearken, O daughter, and see, and incline thine ear; for the King hath greatly desired thy beauty. Thy countenance shall all the rich among the people entreat: the daughters of kings are in thine honour. After her shall virgins be brought to the King: her neighbours shall be brought to thee. They shall be brought with joy and gladness: they shall be brought into the temple of the King. | Audi, filia, et vide, et inclina aurem tuam: quia concupivit Rex speciem tuam. Vultum tuum deprecabuntur omnes divites plebis: filiae regum in honore tuo. Adducentur Regi virgines post eam: proximae ejus afferentur tibi. Adducentur in laetitia et exultatione: adducentur in templum Regis.
+alleluia | chant | Allel., allel. Hail Mary, full of grace, the Lord is with thee: blessed art thou among women. Allel. The rod of Jesse hath blossomed: the Virgin hath brought forth Him Who is God and Man: God hath restored peace, reconciling in Himself the lowest with the highest. Alleluia. | Alleluia, alleluia. Ave Maria, gratia plena, Dominus tecum: benedicta tu in mulieribus. Allel. Virga Jesse floruit: Virgo Deum et Hominem genuit: pacem Deus reddidit, in se reconcilians ima summis. Alleluia. | 2. In Easter-time.
+
+[sancti.03_27_st_john_damascene]
+introit | chant | THOU hast holden me by my right hand, and hast guided me by Thy will: and with glory hast Thou received me. Ps. How good is God unto Israel: unto them that are of a right heart! | TENUISTI manum dexteram meam, et in voluntate tua deduxisti me: et cum gloria suscepisti me. Ps. Quam bonus Israel Deus: his qui recto sunt corde!
+collect | text | ALMIGHTY and everlasting God: Who, that the rightfulness of the veneration of Holy Images might be maintained, didst imbue blessed John with a heavenly doctrine and a wondrous strength of spirit: do Thou grant, that, by his intercession, we, following his example, may imitate the virtues of the Saints whose Images we venerate, and so feel their patronage. Through &c. |  | In Lent, commemoration thereof.
+lesson | ref | Lesson, Wisd. 10, page 303, but at the end, after the words and showed them to be liars that had maligned him, add and gave him everlasting glory. She delivered the just people, and the blameless seed from the nations that oppressed them. She entered into the soul of the servant of God, and stood against dreadful kings in wonders and signs. And she rendered to the just the wages of their labours.
+gradual | chant | God Who hath girt me with strength: and made my way blameless. Who teacheth my hands to fight: and Thou hast made mine arms like a brazen bow. | Deus qui praecinxit me virtute: et posuit immaculatam viam meam. Qui docet manus meas ad praelium: et posuisti ut arcum aereum brachia mea. | Gradual &c., No. 1, is said from Septuagesima to Easter; No. 2, during Easter-time; No. 3, from Trinity to Septuagesima.¶1. Septuagesima.
+tract | chant | I will pursue mine enemies, and overtake them. I will break them, and they shall not be able to stand: they shall fall under my feet. Therefore will I give glory unto Thee among the nations, O Lord: and sing a melody unto Thy Name. | Persequar inimicos meos, et comprehendam illos. Confringam illos, nec poterunt stare: cadent subtus pedes meos. Propterea confitebor in nationibus, Domine: et nomini tuo psalmum dicam.
+alleluia | chant | Alleluia, alleluia. The Lord hath saved thine hand unto thee: because thou fightest the battles of the Lord. Alleluia. Blessed be the Lord my God Who teacheth mine hands to fight: and my fingers to war. Alleluia. | Alleluia, alleluia. Dominus salvavit manum tuam tibi: quia praelia Domini tu praeliaris. Alleluia. Benedictus Dominus Deus meus qui docet manus meas ad praelium: et digitos meos ad bellum. Alleluia. | 2. Easter.
+gradual_02 | chant | Alleluia, alleluia. Thou hast given me the protection of Thy salvation: and Thy right hand hath upheld me. Alleluia. | Alleluia, alleluia. Dedisti mihi protectionem salutis tuae: et dextera tua suscepit me. Alleluia. | 3. Trinity. God Who, as at No. 1, but for the Tract substitute:
+gospel | reading | dr:Luke 6:6-11
+offertory | chant | A tree hath hope: if it be cut, it groweth up again, and the boughs thereof sprout. | Lignum habet spem: si praecisum fuerit, rursum virescit, et rami ejus pullulant.
+secret | text | IN order, O Lord, that the Gifts which we offer may be worthy of Thy regard, we ask for the pious suffrage of Saint John, as also for that of the Saints whose Images we, through his zeal, now honour exposed in our churches. Through &c.
+communion | chant | The arms of the wicked shall be broken in pieces: but the Lord strengtheneth the just. | Brachia peccatorum conterentur, confirmat autem justos Dominus.
+postcommunion | text | MAY the Gift of which we have partaken, O Lord, protect us as with heavenly arms; and to the intercession of blessed John may there be added the united suffrages of the Saints, for the veneration of whose Images in the Church he so successfully contended. Through &c.
+
+[sancti.03_28_st_john_of_capistran]
+introit | chant | FOR me, I will rejoice in the Lord, and exult in God my Jesus: the Lord God is my strength. Ps. O rejoice unto God our helper: sing aloud unto the God of Israel. | EGO autem in Domino gaudebo, et exsultabo in Deo Jesu meo: Deus Dominus fortitudo mea. Ps. Exsultate Deo adjutori nostro: jubilate Deo Jacob.
+collect | text | O GOD, Who wert pleased that by means of blessed John Thy faithful people should, through the power of the most holy Name of Jesus, triumph over the enemies of the Cross: grant, we beseech, that, by his intercession, we may defeat the snares of our spiritual foes, and deserve to receive the Crown of Justice from Thee. Through the same our Lord &c. |  | In Lent, commemoration thereof.
+lesson | ref | Lesson, Wisdom 10. The Lord led the just man, page 303, but only to the words, and in bonds forsook him not, inclusively.
+gradual | chant | O ye that fear the Lord, praise Him: all ye the seed of Jacob, glorify Him. Let all the seed of Israel fear Him: because He hath not slighted nor disregarded the prayer of the poor. | Qui timetis Dominum, laudate eum: universum semen Jacob glorificate eum. Timeat eum omne semen Israel: quoniam non sprevit neque despexit deprecationem pauperis. | Gradual. No. 1 is said from Septuagesima to Easter; No. 2, during Easter-time; No. 3 from Trinity to Septuagesima.¶1. Septuagesima.
+tract | chant | The Lord is my strength, and my praise, and He is become my salvation: He is my God, and I will glorify Him. The Lord is like unto a man of war: the Almighty is His name. The Lord crusheth out wars: the Lord is His name. | Fortitudo mea, et laus mea Dominus, et factus est mihi in salutem: iste Deus meus, et glorificabo eum. Dominus quasi vir pugnator: Omnipotens nomen ejus. Dominus conterens bella: Dominus nomen est illi.
+alleluia | chant | Alleluia, alleluia. As for me, I will sing of Thy strength: and in the morning extol Thy mercy. Alleluia. For Thou art become my support: and my refuge in the day of my trouble. Alleluia. | Alleluia, alleluia. Ego autem cantabo fortitudinem tuam: et exsultabo mane misericordiam tuam. Alleluia. Quia factus es susceptor meus: et refugium meum in die tribulationis meae. Alleluia. | 2. Easter.
+gradual_02 | chant | Alleluia, alleluia. As for me, I will sing of Thy strength: and in the morning extol Thy mercy. Alleluia. | Alleluia, alleluia. Ego autem cantabo fortitudinem tuam: et exsultabo mane misericordiam tuam. Alleluia. | 3. Trinity. O ye that fear, as at No. 1, but for the Tract substitute:
+gospel | reading | dr:Luke 9:1-6
+offertory | chant | He called upon the Most High, mighty to fight against the enemies on all sides, and the great and holy God heard him. | Invocavit Altissimum potentem in oppugnando inimicos undique, et audivit illum magnus et sanctus Deus.
+secret | text | LOOK down, O Lord, graciously on the Sacrifice which we offer: that, by the intercession of blessed John Thy Confessor, it may establish us in Thy secure protection, so that we may safely defeat the snares of our enemies. Through &c.
+communion | chant | They sang Thy Holy Name, O Lord, and praised Thy victorious hand. | Decantaverunt, Domine, nomen sanctum tuum, et victricem manum tuam laudaverunt.
+postcommunion | text | FILLED with this heavenly Food, and refreshed by this spiritual Cup, we beseech Thee, Almighty God; that, blessed John Thy Confessor interceding, Thou wouldest both defend us from the malignant foe, and keep Thy Church in perpetual peace. Through &c.
 """
 
 _MANUAL = _parse_manual(MANUAL_MASSES_TEXT)

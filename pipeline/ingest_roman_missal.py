@@ -40,9 +40,9 @@ from versification import VersificationCatalog  # noqa: E402
 
 WORK_SLUG = "roman-missal"
 REPO_ROOT = Path(__file__).resolve().parent.parent  # overridden by --repo-root in main()
-# (slice, months) pairs emitted so far; None means the whole slice. Slices 3 and 4
-# (Mar to Jun) are ingested by follow-up issues.
-SANCTI_EMITTED_SLICES: Tuple[Tuple[int, Optional[Tuple[str, ...]]], ...] = ((1, None), (2, None))
+# (slice, months) pairs emitted so far; None means the whole slice. Slices 3b (Apr)
+# and 4 (May to Jun) are ingested by follow-up issues.
+SANCTI_EMITTED_SLICES: Tuple[Tuple[int, Optional[Tuple[str, ...]]], ...] = ((1, None), (2, None), (3, ("03",)))
 WORK_TITLE = "The Roman Missal (1913/1920 Westminster Edition)"
 EDITION_DESC = (
     "The Roman Missal Adapted to the Use of the Laity from the Missale Romanum, "

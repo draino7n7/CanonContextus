@@ -696,6 +696,10 @@ SANCTI_WINTER_SPRING_SPECS: Tuple[SanctiMassSpec, ...] = (
         liturgical_rank="Double",
         liturgical_color="White",
         slices=(LeafSlice(514, 945, None), LeafSlice(515, 0, None), LeafSlice(518, 0, 430)),
+        notes=(
+            "Printed date note: In this pre-1921 Westminster edition, both St. Gabriel (where specially authorized, p. 415) "
+            "and St. Cyril of Jerusalem (p. 418) stand under March 18.",
+        ),
     ),
     SanctiMassSpec(
         mass_id="sancti.03_19_st_joseph",
@@ -705,9 +709,12 @@ SANCTI_WINTER_SPRING_SPECS: Tuple[SanctiMassSpec, ...] = (
         liturgical_rank="Double of the 2nd Class",
         liturgical_color="White",
         slices=(LeafSlice(518, 460, None), LeafSlice(519, 0, 925)),
+        # Tipped-in leaf 516 (p. 416A) carries the 1919 Preface of St. Joseph (ordo.prefaces.12_st_joseph).
+        # On p. 417 (leaf 518), a faint vertical ink defect obscures "49" after "Gospel, When Mary the
+        # Mother of Jesus, page" (cross-checked against christmas_vigil.gospel and Jan. 23 p. 49).
         notes=(
-            "Regional Calendar Notes: Mar. 20 (In Rome and other places, St. Cyril of Jerusalem); "
-            "Mar. 22 (In England, St. Cuthbert: see Appendix).",
+            "Regional Calendar Notes (Mar. 20): In Rome and other places, St. Cyril of Jerusalem, see March 22. "
+            "In England, St. Cuthbert, see Appendix.",
         ),
     ),
     SanctiMassSpec(
