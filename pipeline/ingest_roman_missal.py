@@ -34,6 +34,7 @@ import missal_page_helper  # noqa: E402
 import missal_repairs  # noqa: E402
 import missal_sancti_parser  # noqa: E402
 import missal_sancti_spec  # noqa: E402
+import missal_sancti_summer_spec  # noqa: E402
 import missal_tempora_parser  # noqa: E402
 import missal_tempora_spec  # noqa: E402
 from versification import VersificationCatalog  # noqa: E402
@@ -42,6 +43,8 @@ WORK_SLUG = "roman-missal"
 REPO_ROOT = Path(__file__).resolve().parent.parent  # overridden by --repo-root in main()
 # All 4 Winter-Spring slices (Nov 29 to Jun 30, 143 Masses).
 SANCTI_EMITTED_SLICES: Tuple[Tuple[int, Optional[Tuple[str, ...]]], ...] = ((1, None), (2, None), (3, None), (4, None))
+# Summer portion of Part II (Jul 1 to Aug 31, 62 printed Masses).
+SANCTI_SUMMER_EMITTED_SLICES: Tuple[Tuple[int, Optional[Tuple[str, ...]]], ...] = ((5, None), (6, None))
 WORK_TITLE = "The Roman Missal (1913/1920 Westminster Edition)"
 EDITION_DESC = (
     "The Roman Missal Adapted to the Use of the Laity from the Missale Romanum, "
@@ -1155,6 +1158,31 @@ def ingest_sancti_winter_spring(
     )
 
 
+def ingest_sancti_summer_autumn(
+    raw_pages: Sequence[str],
+    page_numbers: Dict[int, str],
+    citation_parser: CitationParser,
+    valid_dr_nodes: Set[str],
+) -> Dict[str, Any]:
+    """Ingest `05_Proper-of-the-Saints-Summer-Autumn.json` (`division="sancti"`)."""
+    return missal_sancti_parser.build_sancti_division(
+        specs=tuple(
+            spec
+            for n, months in SANCTI_SUMMER_EMITTED_SLICES
+            for spec in missal_sancti_summer_spec.specs_for_slice(n, months)
+        ),
+        raw_pages=raw_pages,
+        citation_parser=citation_parser,
+        valid_dr_nodes=valid_dr_nodes,
+        work_slug=WORK_SLUG,
+        work_title=WORK_TITLE,
+        division_title="Proper of the Saints (Summer-Autumn: July 1 to August 31)",
+        division_file_id="sancti_summer_autumn",
+        build_node_fn=_build_node,
+        repo_root=REPO_ROOT,
+    )
+
+
 def ingest_common_of_saints(
     raw_pages: Sequence[str],
     page_numbers: Dict[int, str],
@@ -1301,6 +1329,7 @@ DIVISION_INGESTERS: Dict[
     "tempora_advent_lent": ("02_Proper-of-the-Season-Advent-to-Holy-Saturday.json", ingest_tempora_advent_lent),
     "tempora_easter_pentecost": ("03_Proper-of-the-Season-Easter-to-Pentecost-24.json", ingest_tempora_easter_pentecost),
     "sancti_winter_spring": ("04_Proper-of-the-Saints-Winter-Spring.json", ingest_sancti_winter_spring),
+    "sancti_summer_autumn": ("05_Proper-of-the-Saints-Summer-Autumn.json", ingest_sancti_summer_autumn),
     "commune": ("06_Common-of-the-Saints.json", ingest_common_of_saints),
     "votive": ("07_Votive-Masses-and-Masses-for-the-Dead.json", ingest_votive_and_dead),
 }
@@ -1406,7 +1435,7 @@ def run_ocr_audit(
     issues: List[str] = []
     suspicious_chars = re.compile(r"[\u2014\u2013<>\\|^~•»«_\ufffd#$£]")
     digit_noise = re.compile(
-        r"\b(?!(?:[1-9]\d*(?:st|nd|rd|th)|[12]d|d[12][ao]?|d2a|n\d+|628a|192a|470b|552[ab]|570c|588c|607a|607b|616a|623c|romanmissaladapt00unknuoft))\w*\d\w*\b",
+        r"\b(?!(?:[1-9]\d*(?:st|nd|rd|th)|[12]d|d[12][ao]?|d2a|n\d+|628a|192a|470b|552[ab]|570c|588c|596d|607a|607b|613[ab]|616a|623c|romanmissaladapt00unknuoft))\w*\d\w*\b",
         re.IGNORECASE,
     )
     roman_page_ref_re = re.compile(
@@ -1680,7 +1709,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         if item == "tempora":
             expanded = ["tempora_advent_lent", "tempora_easter_pentecost"]
         elif item == "sancti":
-            expanded = ["sancti_winter_spring"]
+            expanded = ["sancti_winter_spring", "sancti_summer_autumn"]
         else:
             expanded = [item]
         for key in expanded:

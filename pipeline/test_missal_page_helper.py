@@ -70,10 +70,24 @@ class TestIiifAndSanctiLeafMapping(unittest.TestCase):
         self.assertEqual(feb_leaves[0], 497)
         self.assertEqual(feb_leaves[-1], 511)
 
+        jul_leaves, jul_specs = missal_page_helper.resolve_sancti_leaves(month="07")
+        self.assertTrue(all(s.feast_date.startswith("07-") for s in jul_specs))
+        self.assertEqual(jul_leaves[0], 570)
+        self.assertEqual(jul_leaves[-1], 594)
+
+        slice5_leaves, slice5_specs = missal_page_helper.resolve_sancti_leaves(slice_no=5)
+        self.assertEqual(len(slice5_specs), len(jul_specs))
+        self.assertEqual(slice5_leaves, jul_leaves)
+
+        aug_leaves, aug_specs = missal_page_helper.resolve_sancti_leaves(slice_no=6, month="8")
+        self.assertTrue(all(s.feast_date.startswith("08-") for s in aug_specs))
+        self.assertEqual(aug_leaves[0], 594)
+        self.assertEqual(aug_leaves[-1], 617)
+
         with self.assertRaises(ValueError):
-            missal_page_helper.resolve_sancti_leaves(month="07")
+            missal_page_helper.resolve_sancti_leaves(month="09")
         with self.assertRaises(ValueError):
-            missal_page_helper.resolve_sancti_leaves(slice_no=5)
+            missal_page_helper.resolve_sancti_leaves(slice_no=7)
         with self.assertRaises(ValueError):
             missal_page_helper.resolve_sancti_leaves()
 

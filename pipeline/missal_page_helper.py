@@ -30,6 +30,7 @@ if str(PIPELINE_DIR) not in sys.path:
 
 import missal_hocr  # noqa: E402
 import missal_sancti_spec  # noqa: E402
+import missal_sancti_summer_spec  # noqa: E402
 
 WORK_SLUG = "roman-missal"
 IIIF_ITEM_ID = "romanmissaladapt00unknuoft"
@@ -50,6 +51,7 @@ DIVISION_KEY_TO_FILENAME: Dict[str, str] = {
     "tempora_advent_lent": "02_Proper-of-the-Season-Advent-to-Holy-Saturday.json",
     "tempora_easter_pentecost": "03_Proper-of-the-Season-Easter-to-Pentecost-24.json",
     "sancti_winter_spring": "04_Proper-of-the-Saints-Winter-Spring.json",
+    "sancti_summer_autumn": "05_Proper-of-the-Saints-Summer-Autumn.json",
     "commune": "06_Common-of-the-Saints.json",
     "votive": "07_Votive-Masses-and-Masses-for-the-Dead.json",
 }
@@ -239,29 +241,32 @@ def resolve_sancti_leaves(
     month: Optional[str] = None,
 ) -> Tuple[List[int], List[missal_sancti_spec.SanctiMassSpec]]:
     """
-    Resolve a Winter-Spring Sanctoral slice (`1..4`) and/or calendar month
-    (`11`, `12`, `01`..`06`) to sorted unique 0-based `chocr` leaf indices and
-    matching `SanctiMassSpec` records from `missal_sancti_spec`.
+    Resolve a Sanctoral slice (`1..6`) and/or calendar month
+    (`11`, `12`, `01`..`08`) to sorted unique 0-based `chocr` leaf indices and
+    matching `SanctiMassSpec` records from `missal_sancti_spec` / `missal_sancti_summer_spec`.
     """
     if slice_no is None and month is None:
         raise ValueError("Provide at least one of slice_no or month.")
     norm_month: Optional[str] = normalize_month(month) if month is not None else None
     if slice_no is not None:
-        if slice_no not in (1, 2, 3, 4):
-            raise ValueError(f"Sanctoral slice must be 1, 2, 3, or 4, got {slice_no!r}.")
+        if slice_no not in (1, 2, 3, 4, 5, 6):
+            raise ValueError(f"Sanctoral slice must be 1 to 6, got {slice_no!r}.")
         months_filter = (norm_month,) if norm_month is not None else None
-        specs = list(missal_sancti_spec.specs_for_slice(slice_no, months=months_filter))
+        if slice_no <= 4:
+            specs = list(missal_sancti_spec.specs_for_slice(slice_no, months=months_filter))
+        else:
+            specs = list(missal_sancti_summer_spec.specs_for_slice(slice_no, months=months_filter))
     else:
         assert norm_month is not None
-        specs = [
-            s
-            for s in missal_sancti_spec.SANCTI_WINTER_SPRING_SPECS
-            if s.feast_date[:2] == norm_month
-        ]
+        all_specs = (
+            *missal_sancti_spec.SANCTI_WINTER_SPRING_SPECS,
+            *missal_sancti_summer_spec.SANCTI_SUMMER_AUTUMN_SPECS,
+        )
+        specs = [s for s in all_specs if s.feast_date[:2] == norm_month]
     if not specs:
         raise ValueError(
-            f"No Winter-Spring Sanctoral specs matched slice={slice_no!r}, month={norm_month!r}. "
-            "Available months in missal_sancti_spec: 11, 12, 01, 02, 03, 04, 05, 06."
+            f"No Sanctoral specs matched slice={slice_no!r}, month={norm_month!r}. "
+            "Available months: 11, 12, 01, 02, 03, 04, 05, 06, 07, 08."
         )
     leaves = sorted({ls.leaf for s in specs for ls in s.slices})
     return leaves, specs
@@ -1136,7 +1141,7 @@ def load_division_payloads(
             if item == "tempora":
                 expanded = ["tempora_advent_lent", "tempora_easter_pentecost"]
             elif item == "sancti":
-                expanded = ["sancti_winter_spring"]
+                expanded = ["sancti_winter_spring", "sancti_summer_autumn"]
             else:
                 expanded = [item]
             for k in expanded:
@@ -1174,8 +1179,8 @@ def _build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--cache-dir", type=Path, default=None)
     parser.add_argument("--source-dir", type=Path, default=None)
     parser.add_argument("--leaves", default=None, help="0-based leaf list/range, e.g. 475-496 or 483,486.")
-    parser.add_argument("--sancti-slice", type=int, default=None, choices=(1, 2, 3, 4))
-    parser.add_argument("--sancti-month", default=None, help="Winter-Spring Sanctoral month (11,12,01..06).")
+    parser.add_argument("--sancti-slice", type=int, default=None, choices=(1, 2, 3, 4, 5, 6))
+    parser.add_argument("--sancti-month", default=None, help="Sanctoral month (11,12,01..08).")
     parser.add_argument("--skip-download", action="store_true")
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--ocr", action="store_true", help="Run local Tesseract 5 OCR on requested leaves.")

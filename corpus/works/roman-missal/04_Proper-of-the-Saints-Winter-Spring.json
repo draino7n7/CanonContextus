@@ -2470,6 +2470,10 @@
           "targets": [
             "douay-rheims:Matt.1"
           ]
+        },
+        {
+          "target": "roman-missal:sancti.07_02_visitation_bvm.gospel_nativity",
+          "label": "Proper of the Saints p. 469"
         }
       ]
     },
@@ -3954,6 +3958,10 @@
           "label": "Proper of the Saints p. 399"
         },
         {
+          "target": "roman-missal:sancti.07_02_visitation_bvm.introit",
+          "label": "Proper of the Saints p. 467"
+        },
+        {
           "target": "roman-missal:sancti.03_19_st_joseph.collect",
           "label": "Proper of the Saints p. 417"
         },
@@ -4569,6 +4577,10 @@
           "targets": [
             "douay-rheims:John.12"
           ]
+        },
+        {
+          "target": "roman-missal:sancti.08_10_st_lawrence.gospel",
+          "label": "Proper of the Saints p. 496"
         }
       ]
     },
@@ -8105,6 +8117,10 @@
           "targets": [
             "douay-rheims:Matt.20"
           ]
+        },
+        {
+          "target": "roman-missal:sancti.07_25_st_james.gospel",
+          "label": "Proper of the Saints p. 483"
         }
       ]
     },
