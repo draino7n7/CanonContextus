@@ -1063,6 +1063,95 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         )
         self.assertEqual(text, "Ecce sacerdos, page 324.")
 
+    def test_zero_placeholder_or_unverified_notes_across_roman_missal(self) -> None:
+        for payload in (
+            self.intro,
+            self.ordo,
+            self.tempora_early,
+            self.tempora_late,
+            self.sancti,
+            self.commune,
+            self.votive,
+        ):
+            for node in payload["nodes"]:
+                for note in node.get("notes") or ():
+                    low = note.lower()
+                    self.assertNotIn("placeholder", low, f"Placeholder note left on {node['id']}")
+                    self.assertNotIn(
+                        "not a verified transcription",
+                        low,
+                        f"Unverified transcription note left on {node['id']}",
+                    )
+
+    def test_sancti_iiif_page_verified_regressions_dec_and_jan(self) -> None:
+        nodes = {n["id"].split(":", 1)[1]: n for n in self.sancti["nodes"]}
+
+        # Dec. 11 St. Damasus: verified printed page references (325 and 345)
+        self.assertEqual(nodes["sancti.12_11_st_damasus.offertory"]["text"], "Inveni David, page 325.")
+        self.assertEqual(
+            {c["target"] for c in nodes["sancti.12_11_st_damasus.offertory"]["citations"]},
+            {"roman-missal:commune.confessor_bishop_1.offertory"},
+        )
+        self.assertEqual(nodes["sancti.12_11_st_damasus.secret"]["text"], "May the offering &c., page 345.")
+        self.assertEqual(
+            {c["target"] for c in nodes["sancti.12_11_st_damasus.secret"]["citations"]},
+            {"roman-missal:commune.virgin_not_martyr_1.secret"},
+        )
+
+        # Dec. 21 St. Thomas: verified Eph. 2 wording and calendar pointer ranges
+        self.assertIn("fellow-citizens with the Saints", nodes["sancti.12_21_st_thomas.epistle"]["text"])
+        self.assertNotIn("Alleluia", nodes["sancti.12_21_st_thomas.communion"]["text"])
+        self.assertIn("Dec. 24 to 31. See pages 48 to 67.", nodes["sancti.12_21_st_thomas.postcommunion"]["rubrics"])
+        self.assertIn("Jan. 1 to 10. See pages 68 to 72.", nodes["sancti.12_21_st_thomas.postcommunion"]["rubrics"])
+
+        # Dec. 5 St. Birinus (not Eirinus) and Dec. 3 Communion Beatus servus
+        self.assertIn("St. Birinus", nodes["sancti.12_05_commem_st_sabbas.mass_reference"]["text"])
+        self.assertEqual(nodes["sancti.12_03_st_francis_xavier.communion"]["text"], "Beatus servus &c., page 333.")
+
+        # Nov. 30 St. Andrew Post-Communion stays a single merged prayer
+        self.assertNotIn("sancti.11_30_st_andrew.commemoration_postcommunion", nodes)
+        self.assertIn(
+            "rejoicing in the festival of blessed Andrew: and, we beseech Thee",
+            nodes["sancti.11_30_st_andrew.postcommunion"]["text"],
+        )
+
+        # Jan. 15 St. Paul the First Hermit: Collect ref p. 332 and Commem. of St. Maurus
+        self.assertEqual(
+            nodes["sancti.01_15_st_paul_first_hermit.collect"]["text"],
+            "Collect, O God, Who year by year &c., with the corresponding Secret and P. Com., page 332.",
+        )
+        maurus = nodes["sancti.01_15_st_paul_first_hermit.commemoration_collect"]
+        self.assertEqual(maurus["text"], "From the Mass, page 337; but Secret, Grant us, page 336.")
+        self.assertEqual(maurus["rubrics"], ["Commemoration of St. Maurus, Abbot."])
+        self.assertEqual(
+            {c["target"] for c in maurus["citations"]},
+            {"roman-missal:commune.abbots.collect", "roman-missal:commune.confessor_not_bishop_2.secret"},
+        )
+
+        # Jan. 16 St. Marcellus: Matt. 16 p. 302 and exact Postcommunion wording
+        marcellus_gospel = nodes["sancti.01_16_st_marcellus.gospel"]
+        self.assertEqual(marcellus_gospel["text"], "Gospel, Matt. 16. If any man will come, page 302.")
+        self.assertEqual(
+            {c["target"] for c in marcellus_gospel["citations"]},
+            {"douay-rheims:Matt.16", "roman-missal:commune.one_martyr_bishop_2.gospel"},
+        )
+        self.assertEqual(
+            nodes["sancti.01_16_st_marcellus.postcommunion"]["text"],
+            "HAVING satisfied Thy household, O Lord, with sacred Gifts, do Thou ever comfort us, we beseech Thee, by his intercession whose festival we celebrate. Through &c.",
+        )
+
+        # Jan. 17 St. Antony: printed rubric reference and resolved citations
+        antony = nodes["sancti.01_17_st_antony.mass_reference"]
+        self.assertEqual(antony["text"], "Mass, Os Justi, page 337; but with Gospel, Luke 12, page 331.")
+        self.assertEqual(
+            {c["target"] for c in antony["citations"]},
+            {
+                "douay-rheims:Luke.12",
+                "roman-missal:commune.abbots.introit",
+                "roman-missal:commune.confessor_not_bishop_1.gospel",
+            },
+        )
+
     @unittest.skipUnless(
         (REPO_ROOT / ".cache" / "roman-missal" / "romanmissaladapt00unknuoft_chocr.html.gz").is_file(),
         "scan cache not present",

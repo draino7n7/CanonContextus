@@ -6531,10 +6531,10 @@ MISSAL_LATIN_WORDS: frozenset[str] = frozenset(
 
 # Proper of the Saints (Winter-Spring, slice 1): verified printed words absent from the earlier divisions.
 SANCTI_ENGLISH_WORDS: frozenset[str] = frozenset(
-    {"seaside", "edmund", "campion", "indies", "modified", "eirinus", "dorchester", "oxfordshire", "sported"}
+    {"seaside", "edmund", "campion", "indies", "modified", "birinus", "dorchester", "oxfordshire", "sported"}
 )
 SANCTI_EMBEDDED_LATIN_RUBRICS: frozenset[str] = frozenset(
-    {"honore", "veritas", "quinque", "laetabitur", "offerentur", "ecce", "sacerdos", "palma", "medio", "justi", "semel", "juravi", "principes", "inveni", "autem", "mihi", "nimis", "honorati", "constitues", "exspectaverunt", "dilexisti", "rorate", "loquebar", "justus", "domine", "statuit", "sacerdotes", "ego", "os", "gloria", "et", "mea", "ut", "in", "omnem"}
+    {"honore", "veritas", "quinque", "laetabitur", "offerentur", "ecce", "sacerdos", "palma", "medio", "justi", "semel", "juravi", "principes", "inveni", "autem", "mihi", "nimis", "honorati", "constitues", "exspectaverunt", "dilexisti", "rorate", "loquebar", "justus", "domine", "statuit", "sacerdotes", "ego", "os", "gloria", "et", "mea", "ut", "in", "omnem", "germinabit", "gloriosus", "simile", "regnum"}
 )
 SANCTI_LATIN_WORDS: frozenset[str] = frozenset(
     {
@@ -6558,7 +6558,7 @@ SANCTI_LATIN_WORDS = frozenset(
     SANCTI_LATIN_WORDS
     | {"aedificabo", "praevalebunt", "claves", "quodcumque", "ligaveris", "ligatum", "solveris", "solutum",
        "exsultate", "languentium", "vexabantur", "spiritibus", "immundis", "certus", "depositum", "servare",
-       "scio", "apostolatum", "gratiam", "vacua", "paulus", "vas", "electionis", "gloriificari", "meruit",
+       "scio", "apostolatum", "gratiam", "vacua", "paulus", "vas", "electionis", "glorificandus", "at", "meruit",
        "duodecimum", "possidere", "paule", "apostole", "praedicator", "laetamini", "exaltent", "plebis",
        "seniorum", "mansuetudinem", "mirabiliter", "dextera", "prudentes", "virgines", "acceperunt", "oleum",
        "vasis", "lampadibus", "sponsus", "obviam", "diffusa", "labiis", "benedixit", "veritatem", "justitiam",

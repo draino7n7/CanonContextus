@@ -30,7 +30,7 @@
       "latin_incipit": "Venite post me faciam",
       "liturgical_rank": "Double of the 2nd Class",
       "start_node": "roman-missal:sancti.11_30_st_andrew.mass_reference",
-      "node_count": 12
+      "node_count": 11
     },
     {
       "mass_id": "sancti.12_02_st_bibiana",
@@ -55,7 +55,7 @@
       "latin_incipit": "Loquebar de testimoniis tuis",
       "liturgical_rank": "Greater Double",
       "start_node": "roman-missal:sancti.12_03_st_francis_xavier.introit",
-      "node_count": 8
+      "node_count": 9
     },
     {
       "mass_id": "sancti.12_04_st_peter_chrysologus",
@@ -129,7 +129,7 @@
       "latin_incipit": "GAUDENS gaudebo in Domino",
       "liturgical_rank": "Double of the 1st Class",
       "start_node": "roman-missal:sancti.12_08_immaculate_conception.introit",
-      "node_count": 11
+      "node_count": 12
     },
     {
       "mass_id": "sancti.12_09_octave_immaculate_conception_day2",
@@ -310,7 +310,7 @@
       "liturgical_color": "White",
       "latin_incipit": "Laetabitur justus in Domino",
       "liturgical_rank": "Double",
-      "start_node": "roman-missal:sancti.01_15_st_paul_first_hermit.mass_reference",
+      "start_node": "roman-missal:sancti.01_15_st_paul_first_hermit.introit",
       "node_count": 8
     },
     {
@@ -409,7 +409,7 @@
       "feast_date": "01-22",
       "liturgical_color": "Red",
       "liturgical_rank": "Semidouble",
-      "start_node": "roman-missal:sancti.01_22_sts_vincent_and_anastasius.introit",
+      "start_node": "roman-missal:sancti.01_22_sts_vincent_and_anastasius.mass_reference",
       "node_count": 4
     },
     {
@@ -459,7 +459,7 @@
       "liturgical_color": "Red",
       "liturgical_rank": "Double",
       "start_node": "roman-missal:sancti.01_26_st_polycarp.mass_reference",
-      "node_count": 3
+      "node_count": 4
     },
     {
       "mass_id": "sancti.01_27_st_john_chrysostom",
@@ -471,7 +471,7 @@
       "liturgical_color": "White",
       "liturgical_rank": "Double",
       "start_node": "roman-missal:sancti.01_27_st_john_chrysostom.mass_reference",
-      "node_count": 4
+      "node_count": 5
     },
     {
       "mass_id": "sancti.01_23_st_raymund_of_pennafort",
@@ -495,7 +495,7 @@
       "liturgical_color": "Red",
       "liturgical_rank": "Simple",
       "start_node": "roman-missal:sancti.01_28_second_feast_of_st_agnes.mass_reference",
-      "node_count": 7
+      "node_count": 8
     },
     {
       "mass_id": "sancti.01_29_st_francis_of_sales",
@@ -539,7 +539,7 @@
       "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.mass_reference",
       "mass_id": "sancti.11_29_vigil_of_st_andrew",
       "title": "Mass Reference",
-      "text": "See Note V., Cl. 4, p. xiii; IV., 2, p. xv; VIII., p. xvii."
+      "text": "See Note V., Cl. 4, p. xiii; VI., 2, p. xv; VIII., p. xvii."
     },
     {
       "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.introit",
@@ -575,11 +575,11 @@
       "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.lesson",
       "mass_id": "sancti.11_29_vigil_of_st_andrew",
       "title": "Lesson (Reference)",
-      "text": "The blessing of the Lord &c., page 295.",
+      "text": "The blessing of the Lord &c., page 293.",
       "citations": [
         {
-          "target": "roman-missal:commune.apostles.introit",
-          "label": "Roman Missal p. 295"
+          "target": "roman-missal:commune.bvm_pentecost_to_advent.introit",
+          "label": "Roman Missal p. 293"
         }
       ]
     },
@@ -587,7 +587,7 @@
       "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.gradual",
       "mass_id": "sancti.11_29_vigil_of_st_andrew",
       "title": "Gradual (Reference)",
-      "text": "No. 2, page 296, Nimis honorati &c., without a special verse.",
+      "text": "No. 2, page 296, Nimis honorati &c., without a 3rd verse.",
       "citations": [
         {
           "target": "roman-missal:commune.apostles.introit",
@@ -599,7 +599,7 @@
       "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.gospel",
       "mass_id": "sancti.11_29_vigil_of_st_andrew",
       "title": "Gospel",
-      "text": "AT that time: John stood, and two of his disciples. And beholding Jesus walking, he saith, Behold the Lamb of God. And the two disciples heard him speak, and they followed Jesus. And Jesus turning, and seeing them following Him, saith to them, What seek ye? Who said to Him, Rabbi (which is to say, being interpreted, Master), where dwellest Thou? He saith to them, Come and see. They came, and saw where He abode, and they abode with Him that day: now it was about the tenth hour. And Andrew, the brother of Simon Peter, was one of the two who had heard from John, and followed Him. He findeth first his brother Simon, and saith to him, We have found the Messias, which is, being interpreted, the Christ. And he brought him to Jesus. And Jesus looking upon him, said, Thou art Simon, the son of Jona: thou shalt be called Cephas: which is interpreted, Peter. On the following day He would go forth into Galilee, and He findeth Philip. And Jesus saith to him, Follow me. Now Philip was of Bethsaida, the city of Andrew and Peter. Philip findeth Nathanael, and saith to him, We have found him of whom Moses in the Law, and the Prophets did write, Jesus the son of Joseph of Nazareth. And Nathanael said to him, Can any thing good come from Nazareth? Philip saith to him, Come and see. Jesus saw Nathanael coming to Him, and He saith to him, Behold an Israelite indeed, in whom there is no guile. Nathanael saith to Him, Whence knowest Thou me? Jesus answered and said to him, Before that Philip called thee, when thou wast under the fig tree, I saw thee. Nathanael answered Him, and said, Rabbi, Thou art the Son of God, Thou art the King of Israel. Jesus answered, and said to him, Because I said unto thee, I saw thee under the fig-tree, thou believest: greater things than these shalt thou see. And He saith to him. Amen, amen I say to you, ye shall see the heaven opened, and the Angels of God ascending and descending upon the Son of Man.",
+      "text": "AT that time: John stood, and two of his disciples. And beholding Jesus walking, he saith, Behold the Lamb of God. And the two disciples heard him speak, and they followed Jesus. And Jesus turning, and seeing them following Him, saith to them, What seek ye? Who said to Him, Rabbi (which is to say, being interpreted, Master), where dwellest Thou? He saith to them, Come and see. They came, and saw where He abode, and they abode with Him that day: now it was about the tenth hour. And Andrew, the brother of Simon Peter, was one of the two who had heard from John, and followed Him. He findeth first his brother Simon, and saith to him, We have found the Messias, which is, being interpreted, the Christ. And he brought him to Jesus. And Jesus looking upon him, said, Thou art Simon, the son of Jona: thou shalt be called Cephas: which is interpreted, Peter. On the following day He would go forth into Galilee, and He findeth Philip. And Jesus saith to him, Follow me. Now Philip was of Bethsaida, the city of Andrew and Peter. Philip findeth Nathanael, and saith to him, We have found him of whom Moses in the Law, and the Prophets did write, Jesus the son of Joseph of Nazareth. And Nathanael said to him, Can any thing good come from Nazareth? Philip saith to him, Come and see. Jesus saw Nathanael coming to Him, and He saith to him, Behold an Israelite indeed, in whom there is no guile. Nathanael saith to Him, Whence knowest Thou me? Jesus answered and said to him, Before that Philip called thee, when thou wast under the fig tree, I saw thee. Nathanael answered Him, and said, Rabbi, Thou art the Son of God, Thou art the King of Israel. Jesus answered, and said to him, Because I said unto thee, I saw thee under the fig-tree, thou believest: greater things than these shalt thou see. And He saith to him, Amen, amen I say to you, ye shall see the heaven opened, and the Angels of God ascending and descending upon the Son of Man.",
       "notes": [
         "Gospel: John 1:35-51"
       ],
@@ -652,19 +652,19 @@
       "mass_id": "sancti.11_29_vigil_of_st_andrew",
       "title": "Secret",
       "rubrics": [
-        "For Commemoration of St. Saturninus, &c."
+        "For Commemoration of St. Saturninus, the"
       ],
-      "text": "WE offer, O Lord, a Gift to be made holy unto Thee: and thereby keeping the festival of the blessed Apostle Andrew, we likewise implore that our minds may be purified. Through &c."
+      "text": "WE offer, O Lord, a Gift to be made holy unto Thee, and thereby keeping the festival of the blessed Apostle Andrew, we likewise implore that our minds may be purified. Through &c."
     },
     {
       "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.commemoration_secret",
       "mass_id": "sancti.11_29_vigil_of_st_andrew",
       "title": "Commemoration Secret (Reference)",
-      "text": "Sanctify, page 303, omitting the words and Pontiff.",
+      "text": "Sanctify, page 302, omitting the words and Pontiff.",
       "citations": [
         {
-          "target": "roman-missal:commune.one_martyr_not_bishop_1.secret",
-          "label": "Roman Missal p. 303"
+          "target": "roman-missal:commune.one_martyr_bishop_2.secret",
+          "label": "Roman Missal p. 302"
         }
       ]
     },
@@ -672,7 +672,7 @@
       "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.communion",
       "mass_id": "sancti.11_29_vigil_of_st_andrew",
       "title": "Communion",
-      "text": "Saith Andrew to Simon his brother, We have found the Messias, who is called Christ: and he brought him to Jesus."
+      "text": "Saith Andrew to Simon his brother, We have found the Messias, who is called Christ; and he brought him to Jesus."
     },
     {
       "id": "roman-missal:sancti.11_29_vigil_of_st_andrew.postcommunion",
@@ -685,13 +685,13 @@
       "mass_id": "sancti.11_29_vigil_of_st_andrew",
       "title": "Commemoration Post-Communion",
       "rubrics": [
-        "Where Mass is of St. Saturninus, as Laetabitur, page 301."
+        "Where Mass is of St. Saturninus it is Laetabitur, page 304, with Prayers as above."
       ],
       "text": "Commemoration of St. Saturninus. MAY the reception of Thy Sacrament sanctify us, we beseech Thee, O Lord: and by the intercession of Thy Saints, render us acceptable unto Thee.",
       "citations": [
         {
-          "target": "roman-missal:commune.one_martyr_bishop_2.introit",
-          "label": "Roman Missal p. 301"
+          "target": "roman-missal:commune.one_martyr_not_bishop_1.collect",
+          "label": "Roman Missal p. 304"
         }
       ]
     },
@@ -729,7 +729,7 @@
       "id": "roman-missal:sancti.11_30_st_andrew.epistle",
       "mass_id": "sancti.11_30_st_andrew",
       "title": "Epistle",
-      "text": "Rom. 10. BRETHREN, With the heart we believe unto justice, but with the mouth confession is made unto salvation. For the Scripture saith. Whosoever believeth in Him shall not be confounded. For there is no distinction of Jew and Greek; for the same is Lord over all, rich unto all that call upon Him. For, Whosoever shall call upon the Name of the Lord shall be saved. How then shall they call on Him, in Whom they have not believed? Or how shall they believe Him, of Whom they have not heard? And how shall they hear without a preacher? And, how shall they preach, unless they be sent? as it is written, How beautiful are the feet of them that preach the gospel of peace, of them that bring glad tidings of good things! But all do not obey the Gospel. For Isaias saith, Lord, who hath believed our report? Faith then cometh by hearing; and hearing by the word of Christ. But I say, Have they not heard? Yes, verily, their sound hath gone forth into all the earth, and their words unto the ends of the world.",
+      "text": "Rom. 10. BRETHREN, With the heart we believe unto justice, but with the mouth confession is made unto salvation. For the Scripture saith, Whosoever believeth in Him shall not be confounded. For there is no distinction of Jew and Greek; for the same is Lord over all, rich unto all that call upon Him. For, Whosoever shall call upon the Name of the Lord shall be saved. How, then, shall they call on Him, in Whom they have not believed? Or how shall they believe Him, of Whom they have not heard? And how shall they hear without a preacher? And, how shall they preach, unless they be sent? as it is written, How beautiful are the feet of them that preach the gospel of peace, of them that bring glad tidings of good things! But all do not obey the Gospel. For Isaias saith, Lord, who hath believed our report? Faith then cometh by hearing; and hearing by the word of Christ. But I say, Have they not heard? Yes, verily, their sound hath gone forth into all the earth, and their words unto the ends of the world.",
       "notes": [
         "Epistle: Romans 10:10-18"
       ],
@@ -835,23 +835,17 @@
       "mass_id": "sancti.11_30_st_andrew",
       "title": "Communion",
       "latin_incipit": "Venite post me faciam",
-      "latin_text": "Venite post me, faciam vos fieri piscatores hominum; et illi continuo, relictis retibus, secuti sunt Dominum.",
+      "latin_text": "Venite post me, faciam vos fieri piscatores hominum; at illi continuo, relictis retibus, secuti sunt Dominum.",
       "text": "Come ye after me, I will make you fishers of men: and they straightway leaving their nets, followed the Lord."
     },
     {
       "id": "roman-missal:sancti.11_30_st_andrew.postcommunion",
       "mass_id": "sancti.11_30_st_andrew",
       "title": "Post-Communion",
-      "text": "WE have received the Divine Mysteries, O Lord, rejoicing in the festival of blessed Andrew:"
-    },
-    {
-      "id": "roman-missal:sancti.11_30_st_andrew.commemoration_postcommunion",
-      "mass_id": "sancti.11_30_st_andrew",
-      "title": "Commemoration Post-Communion",
       "rubrics": [
         "Commemoration of Advent."
       ],
-      "text": "we beseech Thee, that as unto Thy Saints Thou makest them a source of glory, so unto us Thou wouldest make them a source of pardon. Through &c."
+      "text": "WE have received the Divine Mysteries, O Lord, rejoicing in the festival of blessed Andrew: and, we beseech Thee, that as unto Thy Saints Thou makest them a source of glory, so unto us Thou wouldest make them a source of pardon. Through &c."
     },
     {
       "id": "roman-missal:sancti.12_02_st_bibiana.mass_reference",
@@ -869,7 +863,7 @@
       "id": "roman-missal:sancti.12_02_st_bibiana.collect",
       "mass_id": "sancti.12_02_st_bibiana",
       "title": "Collect",
-      "text": "O GOD, lover of good things, Who in Thy servant Bibiana didst, to the flower of virginity, join the palm of martyrdom: do Thou by her intercession join our minds unto Thee by charity, that through the removal of dangers we may obtain the everlasting rewards. Through &c."
+      "text": "O GOD, the giver of all good things, Who in Thy servant Bibiana didst, to the flower of virginity, join the palm of martyrdom: do Thou by her intercession join our minds unto Thee by charity, that through the removal of dangers we may obtain the everlasting rewards. Through &c. (Commemoration of Advent.) Through &c."
     },
     {
       "id": "roman-missal:sancti.12_03_st_francis_xavier.introit",
@@ -877,7 +871,7 @@
       "title": "Introit",
       "latin_incipit": "Loquebar de testimoniis tuis",
       "latin_text": "Loquebar de testimoniis tuis in conspectu regum, et non confundebar: et meditabar in mandatis tuis, quae dilexi nimis. Ps. Laudate Dominum, omnes gentes: laudate eum omnes populi: quoniam confirmata est super nos misericordia ejus, et veritas Domini manet in aeternum.",
-      "text": "I spoke of Thy testimonies in the sight of kings, and was not put to shame: and I meditated on Thy commandments, which I loved exceedingly. Ps. Praise the Lord, all ye nations: praise Him, all ye people: because His mercy is confirmed upon us, and the truth of the Lord endureth for ever."
+      "text": "I spoke of Thy testimonies before kings, and was not put to shame: and I meditated on Thy commandments, which I loved exceedingly. Ps. Praise the Lord, all ye nations: praise Him, all ye people: because His mercy is confirmed upon us, and the truth of the Lord endureth for ever."
     },
     {
       "id": "roman-missal:sancti.12_03_st_francis_xavier.collect",
@@ -886,7 +880,7 @@
       "rubrics": [
         "Commemoration of Advent."
       ],
-      "text": "O GOD, Who by the preaching and miracles of blessed Francis wert pleased to add unto Thy Church the nations of the Indies: mercifully grant, that we who venerate his glorious merits, may also follow the example of his virtues. Through &c."
+      "text": "O GOD, Who by the preaching and miracles of blessed Francis, wast pleased to add unto Thy Church the nations of the Indies: mercifully grant, that we who venerate his glorious merits, may also follow the example of his virtues. Through &c."
     },
     {
       "id": "roman-missal:sancti.12_03_st_francis_xavier.epistle",
@@ -904,11 +898,11 @@
       "id": "roman-missal:sancti.12_03_st_francis_xavier.gradual",
       "mass_id": "sancti.12_03_st_francis_xavier",
       "title": "Gradual (Reference)",
-      "text": "Justus ut palma &c., page 331.",
+      "text": "Justus ut palma &c., page 332.",
       "citations": [
         {
-          "target": "roman-missal:commune.doctors.introit",
-          "label": "Roman Missal p. 331"
+          "target": "roman-missal:commune.confessor_not_bishop_1.gradual",
+          "label": "Roman Missal p. 332"
         }
       ]
     },
@@ -955,12 +949,30 @@
       "id": "roman-missal:sancti.12_03_st_francis_xavier.secret",
       "mass_id": "sancti.12_03_st_francis_xavier",
       "title": "Secret",
+      "rubrics": [
+        "Commemoration of Advent."
+      ],
       "text": "GRANT us, we beseech Thee, Almighty God, that the Offering of our humility may both be pleasing unto Thee in honour of Thy Saints, and also purify us both in body and in mind. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.12_03_st_francis_xavier.communion",
+      "mass_id": "sancti.12_03_st_francis_xavier",
+      "title": "Communion (Reference)",
+      "text": "Beatus servus &c., page 333.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_not_bishop_1.communion",
+          "label": "Roman Missal p. 333"
+        }
+      ]
     },
     {
       "id": "roman-missal:sancti.12_03_st_francis_xavier.postcommunion",
       "mass_id": "sancti.12_03_st_francis_xavier",
       "title": "Post-Communion",
+      "rubrics": [
+        "Commemoration of Advent."
+      ],
       "text": "WE beseech Thee, Almighty God, that we, who have received a heavenly food, may, blessed Francis Thy Confessor interceding, thereby be protected from all adversity. Through &c."
     },
     {
@@ -1006,7 +1018,7 @@
       "id": "roman-missal:sancti.12_04_st_peter_chrysologus.gradual",
       "mass_id": "sancti.12_04_st_peter_chrysologus",
       "title": "Gradual (Reference)",
-      "text": "Ecce sacerdos &c., page 329, No. 1, with special verse.",
+      "text": "Ecce sacerdos &c., page 329, No. 2, with special verse at dagger.",
       "citations": [
         {
           "target": "roman-missal:commune.doctors.introit",
@@ -1037,7 +1049,7 @@
       "id": "roman-missal:sancti.12_05_commem_st_sabbas.mass_reference",
       "mass_id": "sancti.12_05_commem_st_sabbas",
       "title": "Mass Reference",
-      "text": "Of the week-day, with Commemoration of St. Sabbas, Abbot, from the Mass, Os justi, p. 337; 3rd Prayer, No. 1, p. 5. In England, St. Eirinus, Bp. of Dorchester, Oxfordshire. Mass, Statuit, p. 323, with Commemoration of Advent, and of St. Sabbas, as above.",
+      "text": "Of the week-day, with Commem. of St. Sabbas, Abbot, from the Mass, Os justi, p. 337; 3rd Prayer, No. 1, p. 5. In England, St. Birinus, Bp. of Dorchester, Oxfordshire. Mass, Statuit, p. 323, with Commem. of Advent, and of St. Sabbas, as above.",
       "citations": [
         {
           "target": "roman-missal:commune.abbots.collect",
@@ -1113,8 +1125,8 @@
       "mass_id": "sancti.12_06_st_nicholas",
       "title": "Gradual",
       "latin_incipit": "Inveni David servum meum",
-      "latin_text": "Inveni David servum meum, oleo sancto unxi eum: manus enim mea auxiliabitur ei, et brachium meum confortabit eum. Nihil proficiet inimicus in eo, et filius iniquitatis non nocebit ei. Alleluia, alleluia. Justus ut palma florebit: sicut cedrus Libani multiplicabitur. Alleluia.",
-      "text": "I have found David my servant, with my holy oil have I anointed him: for my hand shall help him, and mine arm shall strengthen him. The enemy shall not prevail against him, nor the son of iniquity hurt him. Alleluia, alleluia. The Just man shall flourish like a palm-tree: as a cedar of Libanus shall he be multiplied. Alleluia."
+      "latin_text": "Inveni David servum meum, oleo sancto meo unxi eum: manus enim mea auxiliabitur ei, et brachium meum confortabit eum. Nihil proficiet inimicus in eo, et filius iniquitatis non nocebit ei. Alleluia, alleluia. Justus ut palma florebit: sicut cedrus Libani multiplicabitur. Alleluia.",
+      "text": "I have found David my servant, with my holy oil have I anointed him: for my hand shall help him, and mine arm shall strengthen him. The enemy shall not prevail against him, nor the son of iniquity hurt him. Alleluia, alleluia. The just man shall flourish like a palm-tree: as a cedar of Libanus shall he be multiplied. Alleluia."
     },
     {
       "id": "roman-missal:sancti.12_06_st_nicholas.gospel",
@@ -1177,16 +1189,19 @@
       "id": "roman-missal:sancti.12_06_st_nicholas.postcommunion",
       "mass_id": "sancti.12_06_st_nicholas",
       "title": "Post-Communion",
+      "rubrics": [
+        "Commemoration of Advent."
+      ],
       "text": "MAY the Sacrifice which we have received on the festival of Thy holy Pontiff Nicholas, preserve us with an everlasting protection. Through &c."
     },
     {
       "id": "roman-missal:sancti.12_07_st_ambrose.mass_reference",
       "mass_id": "sancti.12_07_st_ambrose",
       "title": "Mass Reference",
-      "text": "Mass, except Secret and P. Com., In medio, page 327, No. 2; Gradual, No. 1; and Offertory, Veritas mea. Commemoration of Advent, also of the Vigil of the Immaculate Conception of B. V. Mary, as on the next page.",
+      "text": "Mass, except Secret and P. Com., In medio, page 327 (Epistle, No. 3; Gradual, No. 2; and Offertory, Veritas mea). Commemoration of Advent: also of the Vigil, see next page.",
       "citations": [
         {
-          "target": "roman-missal:commune.confessor_bishop_2.gradual",
+          "target": "roman-missal:commune.confessor_bishop_2.epistle",
           "label": "Roman Missal p. 327"
         }
       ]
@@ -1214,7 +1229,7 @@
       "mass_id": "sancti.12_07_st_ambrose",
       "title": "Post-Communion",
       "rubrics": [
-        "For the Vigil, Gospel, Matt. 1, The Book &c."
+        "Last Gospel, of the Vigil, viz., Matt. 1. The Book &c., page 469."
       ],
       "text": "GRANT, we beseech Thee, Almighty God, that we, who have received the Sacrament of our salvation, may everywhere be helped by the prayers of blessed Ambrose Thy Confessor and Pontiff, in honour of whom we have made these Offerings unto Thy Majesty. Through &c.",
       "citations": [
@@ -1271,7 +1286,7 @@
       "id": "roman-missal:sancti.12_08_immaculate_conception.lesson",
       "mass_id": "sancti.12_08_immaculate_conception",
       "title": "Lesson",
-      "text": "Prov. 8. THE Lord possessed me from the beginning of His ways, before He made any thing, from the beginning. From eternity was I established, and of old, before the earth was made. The depths were not as yet, and I was already conceived; neither as yet had the fountains of water sprang forth; nor yet were the mountains established with their huge bulk; before the hills was I brought forth: while as yet He had not made earth, nor the rivers, nor the poles of the world. When He prepared the heavens, I was present: when, with a certain law and compass, He enclosed the depths; when He established the sky above, and poised the fountains of waters; when He compassed the sea with its bounds, and set a law to the waters that they should not pass their limits; when He balanced the foundations of the earth: I was with Him, forming all things, and I sported day by day, playing before Him at all times, playing on the face of the earth: and my delight is to be with the children of men. Now, therefore, O ye children, hearken unto me: Blessed are they that keep my ways. Hear instruction, and be wise, and refuse it not. Blessed is the man that heareth me. and that watcheth daily at my gates, and waiteth at the posts of my doors. He that shall find me, shall find life; and shall draw salvation from the Lord.",
+      "text": "Prov. 8. THE Lord possessed me from the beginning of His ways, before He made any thing, from the beginning. From eternity was I established, and of old, before the earth was made. The depths were not as yet, and I was already conceived; neither as yet had the fountains of waters sprang forth; nor yet were the mountains established with their huge bulk; before the hills was I brought forth: while as yet He had not made earth, nor the rivers, nor the poles of the world. When He prepared the heavens, I was present: when, with a certain law and compass, He enclosed the depths; when He established the sky above, and poised the fountains of waters; when He compassed the sea with its bounds, and set a law to the waters that they should not pass their limits; when He balanced the foundations of the earth: I was with Him, forming all things, and I sported day by day, playing before Him at all times, playing on the face of the earth: and my delight is to be with the children of men. Now, therefore, O ye children, hearken unto me: Blessed are they that keep my ways. Hear instruction, and be wise, and refuse it not. Blessed is the man that heareth me, and that watcheth daily at my gates, and waiteth at the posts of my doors. He that shall find me, shall find life; and shall draw salvation from the Lord.",
       "notes": [
         "Lesson: Proverbs 8:22-35"
       ],
@@ -1309,9 +1324,6 @@
       "mass_id": "sancti.12_08_immaculate_conception",
       "title": "Gradual",
       "latin_incipit": "Benedicta es tu Virgo",
-      "rubrics": [
-        "In Votive Masses the Gradual and Alleluia are as follows:"
-      ],
       "latin_text": "Benedicta es tu, Virgo Maria, a Domino Deo excelso, prae omnibus mulieribus super terram. Tu gloria Jerusalem, tu laetitia Israel, tu honorificentia populi nostri. Alleluia, alleluia. Tota pulchra es, Maria: et macula originalis non est in te. Alleluia.",
       "text": "Blessed art thou, O Virgin Mary, by the Lord the most high God above all women upon the earth. Thou art the glory of Jerusalem, thou the joy of Israel, thou the honour of our people. Alleluia, alleluia. All fair art thou, O Mary: and the first stain is not in thee. Alleluia."
     },
@@ -1320,8 +1332,22 @@
       "mass_id": "sancti.12_08_immaculate_conception",
       "title": "Gradual (2)",
       "latin_incipit": "Fundamenta ejus in montibus",
-      "latin_text": "Fundamenta ejus in montibus sanctis: diligit Dominus portas Sion super omnia tabernacula Jacob. Gloriosa dicta sunt de te, civitas Dei. Homo natus est in ea, et ipse fundavit eam Altissimus. Alleluia, alleluia. Tu gloria Jerusalem, tu laetitia Israel, tu honorificentia populi nostri. Alleluia. Tota pulchra es, Maria, et macula originalis non est in te. Alleluia.",
-      "text": "Her foundations are in the holy mountains: the Lord loveth the gates of Sion above all the tabernacles of Jacob. Glorious things are said of thee, O City of God. A man is born in her, and the Most High Himself hath founded her. Alleluia, alleluia. Thou art the glory of Jerusalem, thou the joy of Israel, thou the honour of our people. Alleluia. All fair art thou, O Mary: and the first stain is not in thee. Alleluia."
+      "rubrics": [
+        "In Votive Masses the Gradual is said as above: but after Septuagesima it is said up to the asterisk only, then:"
+      ],
+      "latin_text": "Fundamenta ejus in montibus sanctis: diligit Dominus portas Sion super omnia tabernacula Jacob. Gloriosa dicta sunt de te, Civitas Dei. Homo natus est in ea, et ipse fundavit eam Altissimus.",
+      "text": "Her foundations are in the holy mountains: the Lord loveth the gates of Sion above all the tabernacles of Jacob. Glorious things are said of thee, O City of God. A man is born in her, and the Most High Himself hath founded her."
+    },
+    {
+      "id": "roman-missal:sancti.12_08_immaculate_conception.alleluia",
+      "mass_id": "sancti.12_08_immaculate_conception",
+      "title": "Alleluia",
+      "latin_incipit": "Alleluia alleluia Tu gloria",
+      "rubrics": [
+        "In Easter-time instead of the Gradual is said:"
+      ],
+      "latin_text": "Alleluia, alleluia. Tu gloria Jerusalem, tu laetitia Israel, tu honorificentia populi nostri. Alleluia. Tota pulchra es, Maria, et macula originalis non est in te. Alleluia.",
+      "text": "Alleluia, alleluia. Thou art the glory of Jerusalem, thou the joy of Israel, thou the honour of our people. Allel. All fair art thou, O Mary, and the first stain is not in thee. Alleluia."
     },
     {
       "id": "roman-missal:sancti.12_08_immaculate_conception.gospel",
@@ -1402,7 +1428,7 @@
       "text": "Of the Octave of the Immaculate Conception. Mass as on the Feast, page 384; 2nd Prayer of Advent, and 3rd of the Holy Ghost, page 6.",
       "citations": [
         {
-          "target": "roman-missal:sancti.12_08_immaculate_conception.collect",
+          "target": "roman-missal:sancti.12_08_immaculate_conception.introit",
           "label": "Proper of the Saints p. 384"
         },
         {
@@ -1418,7 +1444,7 @@
       "text": "Of the Octave. Mass, page 384; Commemoration of Advent and of St. Melchiades, Pope and Martyr, from the Mass, Statuit, page 298.",
       "citations": [
         {
-          "target": "roman-missal:sancti.12_08_immaculate_conception.collect",
+          "target": "roman-missal:sancti.12_08_immaculate_conception.introit",
           "label": "Proper of the Saints p. 384"
         },
         {
@@ -1512,11 +1538,11 @@
       "id": "roman-missal:sancti.12_11_st_damasus.offertory",
       "mass_id": "sancti.12_11_st_damasus",
       "title": "Offertory (Reference)",
-      "text": "Inveni David, page 326.",
+      "text": "Inveni David, page 325.",
       "citations": [
         {
-          "target": "roman-missal:commune.confessor_bishop_2.offertory",
-          "label": "Roman Missal p. 326"
+          "target": "roman-missal:commune.confessor_bishop_1.offertory",
+          "label": "Roman Missal p. 325"
         }
       ]
     },
@@ -1524,11 +1550,11 @@
       "id": "roman-missal:sancti.12_11_st_damasus.secret",
       "mass_id": "sancti.12_11_st_damasus",
       "title": "Secret (Reference)",
-      "text": "May the offering &c., page 325.",
+      "text": "May the offering &c., page 345.",
       "citations": [
         {
-          "target": "roman-missal:commune.confessor_bishop_1.secret",
-          "label": "Roman Missal p. 325"
+          "target": "roman-missal:commune.virgin_not_martyr_1.secret",
+          "label": "Roman Missal p. 345"
         }
       ]
     },
@@ -1554,13 +1580,13 @@
       "id": "roman-missal:sancti.12_12_octave_immaculate_conception_day5.mass_reference",
       "mass_id": "sancti.12_12_octave_immaculate_conception_day5",
       "title": "Mass Reference",
-      "text": "Of the Octave. Mass as on the Feast."
+      "text": "Of the Octave. Mass as on Dec. 9."
     },
     {
       "id": "roman-missal:sancti.12_13_st_lucy.mass_reference",
       "mass_id": "sancti.12_13_st_lucy",
       "title": "Mass Reference",
-      "text": "Mass, Dilexisti (in Collect, add 'Martyr'), page 344; Commem. of the Octave and of Advent.",
+      "text": "Mass, Dilexisti (in Collect, add 'Martyr'), page 344, except as below. Commem. of the Octave and of Advent.",
       "citations": [
         {
           "target": "roman-missal:commune.virgin_not_martyr_1.collect",
@@ -1572,7 +1598,7 @@
       "id": "roman-missal:sancti.12_13_st_lucy.gradual",
       "mass_id": "sancti.12_13_st_lucy",
       "title": "Gradual (Reference)",
-      "text": "Dilexisti, page 339.",
+      "text": "Dilexisti, page 339, altering the verse at the dagger to Diffusa &c.",
       "citations": [
         {
           "target": "roman-missal:commune.virgin_martyr_1.gradual",
@@ -1584,7 +1610,7 @@
       "id": "roman-missal:sancti.12_13_st_lucy.gospel",
       "mass_id": "sancti.12_13_st_lucy",
       "title": "Gospel (Reference)",
-      "text": "Matt. 13, page 345.",
+      "text": "Matt. 13, page 342.",
       "citations": [
         {
           "raw": "Matt. 13",
@@ -1599,8 +1625,8 @@
           ]
         },
         {
-          "target": "roman-missal:commune.virgin_not_martyr_1.gospel",
-          "label": "Roman Missal p. 345"
+          "target": "roman-missal:commune.virgin_martyr_2.gospel",
+          "label": "Roman Missal p. 342"
         }
       ]
     },
@@ -1620,13 +1646,13 @@
       "id": "roman-missal:sancti.12_14_octave_immaculate_conception_day7.mass_reference",
       "mass_id": "sancti.12_14_octave_immaculate_conception_day7",
       "title": "Mass Reference",
-      "text": "Of the Octave. Mass of the day, the Mass of the Ember-day, with a Commemoration of the Octave and 3rd Prayer of the Holy Ghost. See 'Notes and Directions,' page xvii."
+      "text": "Of the Octave, as on Dec. 9. But if Ember-Wednesday fall on this day, the Mass is of the Ember-day, with a Commemoration of the Octave and 3rd Prayer of the Holy Ghost. See also paragraph 8, 'Notes and Directions,' page xvii."
     },
     {
       "id": "roman-missal:sancti.12_15_octave_day_immaculate_conception.mass_reference",
       "mass_id": "sancti.12_15_octave_day_immaculate_conception",
       "title": "Mass Reference",
-      "text": "Octave of the Immaculate Conception of the B. V. M. Mass as on the Feast, page 384, with Commemoration of Advent. When this is Ember-Wednesday, see paragraph 8, 'Notes and Directions,' page xvii.",
+      "text": "Octave of the Immaculate Conception of the B. V. M. Mass as on the Feast, page 384, with Commemoration of Advent. When Ember-Wednesday falls on this day, see paragraph 8, 'Notes and Directions,' page xvii.",
       "citations": [
         {
           "target": "roman-missal:sancti.12_08_immaculate_conception.collect",
@@ -1650,7 +1676,7 @@
       "id": "roman-missal:sancti.12_18_expectation_bvm.mass_reference",
       "mass_id": "sancti.12_18_expectation_bvm",
       "title": "Mass Reference",
-      "text": "Where specially authorised. Mass, Rorate, page 286; with the alterations in the Introit and Gradual there noted. Commemoration of Advent.",
+      "text": "Where specially authorized. Mass, Rorate, page 286; with the alterations in the Introit and Gradual there notified. Commemoration of Advent.",
       "citations": [
         {
           "target": "roman-missal:commune.bvm_advent.introit",
@@ -1662,7 +1688,7 @@
       "id": "roman-missal:sancti.12_20_vigil_of_st_thomas.mass_reference",
       "mass_id": "sancti.12_20_vigil_of_st_thomas",
       "title": "Mass Reference",
-      "text": "Mass, Ego autem, page 293, with Commemoration of Advent. If, however, the Vigil falls on an Ember-day, the Vigil is only commemorated. See Note V., Cl. 4, p. xiii; VI., 2, 8, p. xv; VIII., p. xvii.",
+      "text": "Mass, Ego autem, page 293, with Commemoration of Advent. If, however, the Vigil falls on an Ember-day, the Vigil is only commemorated. See Note V., Cl. 4, p. xiii; VI., 2, 3, p. xv; VIII., p. xvii.",
       "citations": [
         {
           "target": "roman-missal:commune.bvm_pentecost_to_advent.collect",
@@ -1674,13 +1700,13 @@
       "id": "roman-missal:sancti.12_21_st_thomas.mass_reference",
       "mass_id": "sancti.12_21_st_thomas",
       "title": "Mass Reference",
-      "text": "See Note II., 4, p. xvi."
+      "text": "See Note VII., 4, p. xvi."
     },
     {
       "id": "roman-missal:sancti.12_21_st_thomas.introit",
       "mass_id": "sancti.12_21_st_thomas",
       "title": "Introit (Reference)",
-      "text": "Mihi autem, page 295.",
+      "text": "Introit, Gradual &c., from the Mass, Mihi autem, page 295.",
       "citations": [
         {
           "target": "roman-missal:commune.apostles.introit",
@@ -1695,13 +1721,13 @@
       "rubrics": [
         "Commemoration of Advent."
       ],
-      "text": "GRANT us, we beseech Thee, O Lord, to glory in the solemnity of Thy blessed Apostle Thomas, that we may ever both be helped by his patronage, and imitate his faith with due devotion. Through &c."
+      "text": "GRANT us, we beseech Thee, O Lord, to glory in the solemnity of Thy blessed Apostle Thomas, that we may ever both be helped by his patronage, and also imitate his faith with due devotion. Through &c."
     },
     {
       "id": "roman-missal:sancti.12_21_st_thomas.epistle",
       "mass_id": "sancti.12_21_st_thomas",
       "title": "Epistle",
-      "text": "Eph. 2. BRETHREN: Ye are now no more guests and strangers, but fellow citizens with the saints, and members of the household of God, being built upon the foundation of the Apostles and Prophets, Jesus Christ Himself being the chief corner-stone: in Whom all the building, being framed together, groweth up into a holy temple in the Lord, in Whom ye also are built together into a habitation of God in the Spirit.",
+      "text": "Eph. 2. BRETHREN: Ye are now no more guests and strangers, but fellow-citizens with the Saints, and members of the household of God, being built upon the foundation of the Apostles and Prophets, Jesus Christ Himself being the chief corner-stone: in Whom all the building, being framed together, groweth up into a holy temple in the Lord, in Whom ye also are built together into a habitation of God in the Spirit.",
       "notes": [
         "Epistle: Ephesians 2:19-22"
       ],
@@ -1728,7 +1754,7 @@
       "id": "roman-missal:sancti.12_21_st_thomas.gradual",
       "mass_id": "sancti.12_21_st_thomas",
       "title": "Gradual (Reference)",
-      "text": "Nimis honorati, No. 2, p. 296, with special 3rd verse.",
+      "text": "Nimis honorati, No. 2, p. 296, with the special 3rd verse.",
       "citations": [
         {
           "target": "roman-missal:commune.apostles.introit",
@@ -1740,7 +1766,7 @@
       "id": "roman-missal:sancti.12_21_st_thomas.gospel",
       "mass_id": "sancti.12_21_st_thomas",
       "title": "Gospel (Reference)",
-      "text": "John 20. At that time, Thomas, one of the Twelve, who is called Didymus, &c., as in the Gospel at page 188.",
+      "text": "John 20. At that time, Thomas, one of the Twelve, who is called Didymus &c., as in the 14th line of the Gospel at page 188, and as far as the mark asterisk.",
       "citations": [
         {
           "raw": "John chap. 20",
@@ -1798,35 +1824,31 @@
       "mass_id": "sancti.12_21_st_thomas",
       "title": "Communion",
       "latin_incipit": "Mitte manum tuam et",
-      "latin_text": "Mitte manum tuam et cognosce loca clavorum, et noli esse incredulus sed fidelis. Alleluia.",
-      "text": "Put in thy hand, and know the place of the nails, and be not faithless but believing. Alleluia."
+      "latin_text": "Mitte manum tuam et cognosce loca clavorum, et noli esse incredulus sed fidelis.",
+      "text": "Put in thy hand, and know the place of the nails, and be not faithless but believing."
     },
     {
       "id": "roman-missal:sancti.12_21_st_thomas.postcommunion",
       "mass_id": "sancti.12_21_st_thomas",
       "title": "Post-Communion",
       "rubrics": [
-        "Dec. 24 to 31. See pages 46 to 67.",
-        "Jan. 1 to 10. See pages 68 to 74.",
+        "Dec. 24 to 31. See pages 48 to 67.",
+        "Jan. 1 to 10. See pages 68 to 72.",
         "Commemoration of Advent."
       ],
       "text": "BE with us, O merciful God: and blessed Thomas the Apostle interceding for us, mercifully guard Thy gifts around us. Through &c.",
       "citations": [
         {
-          "target": "roman-missal:advent_4.intro",
-          "label": "Proper of the Season p. 46"
+          "target": "roman-missal:christmas_vigil.intro",
+          "label": "Proper of the Season p. 48"
         },
         {
           "target": "roman-missal:circumcision.collect",
           "label": "Proper of the Season p. 68"
         },
         {
-          "target": "roman-missal:christmas_vigil.intro",
-          "label": "Proper of the Season pp. 46-67 (Christmas Octave)"
-        },
-        {
           "target": "roman-missal:circumcision.intro",
-          "label": "Proper of the Season pp. 68-74 (Octave of Epiphany)"
+          "label": "Proper of the Season pp. 68-72 (Octave of Epiphany)"
         }
       ]
     },
@@ -1834,10 +1856,7 @@
       "id": "roman-missal:sancti.01_11_octave_of_epiphany_commem_st_hyginus.mass_reference",
       "mass_id": "sancti.01_11_octave_of_epiphany_commem_st_hyginus",
       "title": "Mass Reference",
-      "text": "Mass of the Octave of the Epiphany, with Commemoration of St. Hyginus, Pope and Martyr, from the Mass Statuit, page 298.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Mass of the Octave of the Epiphany, with commemoration of St. Hyginus, Pope and Martyr, from the Mass, Statuit, page 298.",
       "citations": [
         {
           "target": "roman-missal:commune.one_martyr_bishop_1.collect",
@@ -1849,10 +1868,7 @@
       "id": "roman-missal:sancti.01_13_octave_day_of_epiphany.mass_reference",
       "mass_id": "sancti.01_13_octave_day_of_epiphany",
       "title": "Mass Reference",
-      "text": "Octave Day of the Epiphany. See page 74.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Octave of the Epiphany. See page 74.",
       "citations": [
         {
           "target": "roman-missal:epiphany_octave.intro",
@@ -1864,10 +1880,7 @@
       "id": "roman-missal:sancti.01_14_st_hilary.mass_reference",
       "mass_id": "sancti.01_14_st_hilary",
       "title": "Mass Reference",
-      "text": "Mass, In medio, page 327 (Epistle, No. 3, and Gradual, No. 1). Commemoration of St. Felix, Priest and Martyr. (When the Mass of St. Felix is said, it is Laetabitur, page 304, with the following Prayers.)",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Mass, In medio, page 327 (Epistle, No. 3, and Gradual, No. 1). Commem. of St. Felix, Priest and Martyr. (Where the Mass is of St. Felix, it is Laetabitur, page 304, with the following Prayers.)",
       "citations": [
         {
           "target": "roman-missal:commune.confessor_bishop_2.epistle",
@@ -1886,115 +1899,108 @@
       "rubrics": [
         "Commemoration of St. Felix, Priest and Martyr."
       ],
-      "text": "GRANT, we beseech Thee, Almighty God, that the examples of Thy Saints may stir us up to a better life, to the end that we may also imitate their actions, whose festival we celebrate. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "GRANT, we beseech Thee, Almighty God, that the examples of Thy Saints may stir us up to a better life, to the end that we may also imitate their actions, whose festival we celebrate."
     },
     {
       "id": "roman-missal:sancti.01_14_st_hilary.commemoration_secret",
       "mass_id": "sancti.01_14_st_hilary",
       "title": "Commemoration Secret",
-      "text": "RECEIVE graciously, O Lord, the Offering dedicated unto Thee through the merits of blessed Felix Thy Martyr, and grant that they may turn to our perpetual support. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "RECEIVE graciously, O Lord, the Offerings dedicated unto Thee through the merits of blessed Felix Thy Martyr, and grant that they may turn to our perpetual support."
     },
     {
       "id": "roman-missal:sancti.01_14_st_hilary.commemoration_postcommunion",
       "mass_id": "sancti.01_14_st_hilary",
       "title": "Commemoration Post-Communion",
-      "text": "REPLENISHED with the salutary Mysteries, we beseech Thee, O Lord, that we may be helped by the prayers of blessed Felix Thy Martyr, whose festival we celebrate. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "REPLENISHED with these salutary Mysteries, we beseech Thee, O Lord, that we may be helped by the prayers of blessed Felix Thy Martyr, whose festival we celebrate."
     },
     {
-      "id": "roman-missal:sancti.01_15_st_paul_first_hermit.mass_reference",
+      "id": "roman-missal:sancti.01_15_st_paul_first_hermit.introit",
       "mass_id": "sancti.01_15_st_paul_first_hermit",
-      "title": "Mass Reference",
-      "text": "Mass, Justus ut palma, page 334, excepting as follows:",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "title": "Introit (Reference)",
+      "text": "Introit, Justus ut palma, page 335.",
       "citations": [
         {
-          "target": "roman-missal:commune.confessor_not_bishop_1.introit",
-          "label": "Roman Missal p. 334"
+          "target": "roman-missal:commune.confessor_not_bishop_2.introit",
+          "label": "Roman Missal p. 335"
         }
       ]
     },
     {
       "id": "roman-missal:sancti.01_15_st_paul_first_hermit.collect",
       "mass_id": "sancti.01_15_st_paul_first_hermit",
-      "title": "Collect",
-      "text": "O GOD, Who year by year makest us glad by the festival of blessed Paul Thy Confessor: mercifully grant that, as we keep his birthday, we may also imitate his deeds. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+      "title": "Collect (Reference)",
+      "text": "Collect, O God, Who year by year &c., with the corresponding Secret and P. Com., page 332.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_not_bishop_1.secret",
+          "label": "Roman Missal p. 332"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.01_15_st_paul_first_hermit.commemoration_collect",
+      "mass_id": "sancti.01_15_st_paul_first_hermit",
+      "title": "Commemoration Collect (Reference)",
+      "rubrics": [
+        "Commemoration of St. Maurus, Abbot."
+      ],
+      "text": "From the Mass, page 337; but Secret, Grant us, page 336.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.abbots.collect",
+          "label": "Roman Missal p. 337"
+        },
+        {
+          "target": "roman-missal:commune.confessor_not_bishop_2.secret",
+          "label": "Roman Missal p. 336"
+        }
       ]
     },
     {
       "id": "roman-missal:sancti.01_15_st_paul_first_hermit.epistle",
       "mass_id": "sancti.01_15_st_paul_first_hermit",
       "title": "Epistle (Reference)",
-      "text": "Epistle, Phil. 3. Brethren, the things that were gain to me, &c.",
+      "text": "Epistle, Brethren, the things that were gain, page 334.",
       "citations": [
         {
-          "raw": "Phil chap. 3",
-          "label": "Philippians 3",
-          "scheme": "vulgate",
-          "osis": "Phil",
-          "chapter": 3,
-          "granularity": "chapter",
-          "target": "douay-rheims:Phil.3",
-          "targets": [
-            "douay-rheims:Phil.3"
-          ]
+          "target": "roman-missal:commune.confessor_not_bishop_1.lesson",
+          "label": "Roman Missal p. 334"
         }
-      ],
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
       ]
     },
     {
       "id": "roman-missal:sancti.01_15_st_paul_first_hermit.gradual",
       "mass_id": "sancti.01_15_st_paul_first_hermit",
       "title": "Gradual (Reference)",
-      "text": "Gradual, Justus ut palma; or, if after Septuagesima, Tract, Beatus vir.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+      "text": "Gradual, Justus ut palma, p. 332, but V. at the dagger either Justus germinabit, or, if after Septuagesima, Tract, Beatus vir.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_not_bishop_1.gradual",
+          "label": "Roman Missal p. 332"
+        }
       ]
     },
     {
       "id": "roman-missal:sancti.01_15_st_paul_first_hermit.gospel",
       "mass_id": "sancti.01_15_st_paul_first_hermit",
       "title": "Gospel (Reference)",
-      "text": "Gospel, Jesus answering said, &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+      "text": "Gospel, Jesus answering said, p. 320.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.many_martyrs_supplements.introit_1",
+          "label": "Roman Missal p. 320"
+        }
       ]
     },
     {
       "id": "roman-missal:sancti.01_15_st_paul_first_hermit.offertory",
       "mass_id": "sancti.01_15_st_paul_first_hermit",
       "title": "Offertory (Reference)",
-      "text": "Offertory, In virtute.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
-    },
-    {
-      "id": "roman-missal:sancti.01_15_st_paul_first_hermit.secret",
-      "mass_id": "sancti.01_15_st_paul_first_hermit",
-      "title": "Secret (Reference)",
-      "text": "Secret and P. Com., page 332.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Offert., In virtute, p. 336.",
       "citations": [
         {
-          "target": "roman-missal:commune.confessor_not_bishop_1.secret",
-          "label": "Roman Missal p. 332"
+          "target": "roman-missal:commune.confessor_not_bishop_2.offertory",
+          "label": "Roman Missal p. 336"
         }
       ]
     },
@@ -2004,19 +2010,13 @@
       "title": "Communion",
       "latin_incipit": "Laetabitur justus in Domino",
       "latin_text": "Laetabitur justus in Domino, et sperabit in eo: et laudabuntur omnes recti corde.",
-      "text": "The just shall rejoice in the Lord, and hope in Him: and all they that are right of heart shall be praised.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "The just shall rejoice in the Lord, and hope in Him: and all they that are right of heart shall be praised."
     },
     {
       "id": "roman-missal:sancti.01_16_st_marcellus.introit",
       "mass_id": "sancti.01_16_st_marcellus",
       "title": "Introit (Reference)",
-      "text": "Introit, Statuit, page 298.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Introit, Gradual &c., from the Mass Statuit, page 298.",
       "citations": [
         {
           "target": "roman-missal:commune.one_martyr_bishop_1.introit",
@@ -2028,19 +2028,13 @@
       "id": "roman-missal:sancti.01_16_st_marcellus.collect",
       "mass_id": "sancti.01_16_st_marcellus",
       "title": "Collect",
-      "text": "MERCIFULLY hearken to the prayers of Thy people, we beseech Thee, O Lord: that we may be helped by the merits of blessed Marcellus Thy Martyr and Pontiff, in whose martyrdom we rejoice. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "MERCIFULLY hearken to the prayers of Thy people, we beseech Thee, O Lord: that we may be helped by the merits of blessed Marcellus Thy Martyr and Pontiff, in whose martyrdom we rejoice. Through &c."
     },
     {
       "id": "roman-missal:sancti.01_16_st_marcellus.epistle",
       "mass_id": "sancti.01_16_st_marcellus",
       "title": "Epistle (Reference)",
       "text": "Epistle, Brethren, Blessed be the God, page 301.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
       "citations": [
         {
           "target": "roman-missal:commune.one_martyr_bishop_2.epistle",
@@ -2053,9 +2047,6 @@
       "mass_id": "sancti.01_16_st_marcellus",
       "title": "Gradual (Reference)",
       "text": "Gradual, Inveni David, page 299.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
       "citations": [
         {
           "target": "roman-missal:commune.one_martyr_bishop_1.gradual",
@@ -2067,37 +2058,31 @@
       "id": "roman-missal:sancti.01_16_st_marcellus.gospel",
       "mass_id": "sancti.01_16_st_marcellus",
       "title": "Gospel (Reference)",
-      "text": "Gospel, Matt. 10. If any man will come, page 303.",
+      "text": "Gospel, Matt. 16. If any man will come, page 302.",
       "citations": [
         {
-          "raw": "Matt chap. 10",
-          "label": "Matthew 10",
+          "raw": "Matt chap. 16",
+          "label": "Matthew 16",
           "scheme": "vulgate",
           "osis": "Matt",
-          "chapter": 10,
+          "chapter": 16,
           "granularity": "chapter",
-          "target": "douay-rheims:Matt.10",
+          "target": "douay-rheims:Matt.16",
           "targets": [
-            "douay-rheims:Matt.10"
+            "douay-rheims:Matt.16"
           ]
         },
         {
-          "target": "roman-missal:commune.one_martyr_not_bishop_1.gospel",
-          "label": "Roman Missal p. 303"
+          "target": "roman-missal:commune.one_martyr_bishop_2.gospel",
+          "label": "Roman Missal p. 302"
         }
-      ],
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
       ]
     },
     {
       "id": "roman-missal:sancti.01_16_st_marcellus.offertory",
       "mass_id": "sancti.01_16_st_marcellus",
       "title": "Offertory (Reference)",
-      "text": "Offertory, Veritas mea, page 300.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Offert., Veritas mea, page 300.",
       "citations": [
         {
           "target": "roman-missal:commune.one_martyr_bishop_1.offertory",
@@ -2109,19 +2094,13 @@
       "id": "roman-missal:sancti.01_16_st_marcellus.secret",
       "mass_id": "sancti.01_16_st_marcellus",
       "title": "Secret",
-      "text": "RECEIVE graciously, we beseech Thee, O Lord, the Gifts which we offer, and, the merits of blessed Marcellus Thy Martyr and Pontiff interceding, grant that they may become a help to our salvation. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "RECEIVE graciously, we beseech Thee, O Lord, the Gifts which we offer; and the merits of blessed Marcellus Thy Martyr and Pontiff interceding, grant that they may become a help to our salvation. Through &c."
     },
     {
       "id": "roman-missal:sancti.01_16_st_marcellus.communion",
       "mass_id": "sancti.01_16_st_marcellus",
       "title": "Communion (Reference)",
-      "text": "Communion, Domine, quinque talenta, page 300.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Comm., Domine, quinque talenta, page 300.",
       "citations": [
         {
           "target": "roman-missal:commune.one_martyr_bishop_1.communion",
@@ -2133,23 +2112,33 @@
       "id": "roman-missal:sancti.01_16_st_marcellus.postcommunion",
       "mass_id": "sancti.01_16_st_marcellus",
       "title": "Post-Communion",
-      "text": "HAVING satisfied Thy household, O Lord, with Thy sacred Gifts, do Thou ever comfort us, we beseech Thee, by the intercession of him whose festival we celebrate. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "HAVING satisfied Thy household, O Lord, with sacred Gifts, do Thou ever comfort us, we beseech Thee, by his intercession whose festival we celebrate. Through &c."
     },
     {
       "id": "roman-missal:sancti.01_17_st_antony.mass_reference",
       "mass_id": "sancti.01_17_st_antony",
       "title": "Mass Reference",
-      "text": "Mass of an Abbot, from the Common, with the exceptions printed in the Missal, page 337.",
-      "notes": [
-        "Transcription status: placeholder. The printed text of this entry is illegible in the scan text layer; this line is a conservative stand-in, not a transcription. Proofread against the page images."
-      ],
+      "text": "Mass, Os Justi, page 337; but with Gospel, Luke 12, page 331.",
       "citations": [
+        {
+          "raw": "Luke chap. 12",
+          "label": "Luke 12",
+          "scheme": "vulgate",
+          "osis": "Luke",
+          "chapter": 12,
+          "granularity": "chapter",
+          "target": "douay-rheims:Luke.12",
+          "targets": [
+            "douay-rheims:Luke.12"
+          ]
+        },
         {
           "target": "roman-missal:commune.abbots.introit",
           "label": "Roman Missal p. 337"
+        },
+        {
+          "target": "roman-missal:commune.confessor_not_bishop_1.gospel",
+          "label": "Roman Missal p. 331"
         }
       ]
     },
@@ -2158,20 +2147,14 @@
       "mass_id": "sancti.01_18_st_peters_chair_at_rome",
       "title": "Introit",
       "latin_incipit": "STATUIT ei Dominus testamentum",
-      "latin_text": "STATUIT ei Dominus testamentum pacis, et principem fecit eum: ut sit illi sacerdotii dignitas in aeternum. Ps. Memento, Domine, David: et omnis mansuetudinis ejus.",
-      "text": "THE Lord established for him a covenant of peace, and made him a prince; that he should have the dignity of the priesthood for ever. Ps. O Lord, remember David, and all his meekness.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "latin_text": "STATUIT ei Dominus testamentum pacis, et principem fecit eum; ut sit illi sacerdotii dignitas in aeternum. Ps. Memento, Domine, David: et omnis mansuetudinis ejus.",
+      "text": "THE Lord established for him a covenant of peace, and made him a prince; that he should have the dignity of the priesthood for ever. Ps. O Lord, remember David: and all his meekness."
     },
     {
       "id": "roman-missal:sancti.01_18_st_peters_chair_at_rome.collect",
       "mass_id": "sancti.01_18_st_peters_chair_at_rome",
       "title": "Collect",
-      "text": "O GOD, Who in delivering unto blessed Peter Thine Apostle the keys of the Kingdom of Heaven, didst confer upon him the High Priesthood of binding and of loosing: grant, that by the help of his prayers, we may be delivered from the bonds of our sins. Who livest &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "O GOD, Who in delivering unto blessed Peter Thine Apostle the keys of the Kingdom of Heaven, didst confer upon him the High Priesthood of binding and of loosing: grant, that by the help of his prayers, we may be delivered from the bonds of our sins. O Thou that livest &c."
     },
     {
       "id": "roman-missal:sancti.01_18_st_peters_chair_at_rome.commemoration_collect",
@@ -2180,10 +2163,7 @@
       "rubrics": [
         "Commemoration of St. Paul."
       ],
-      "text": "O GOD, Who by the preaching of the blessed Apostle Paul didst teach the multitude of the Gentiles: grant, we beseech Thee, that we who venerate his memory, may feel his patronage with Thee. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "O GOD, Who by the preaching of the blessed Apostle Paul didst teach the multitude of the Gentiles: grant, we beseech Thee, that we who venerate his memory, may feel his patronage with Thee."
     },
     {
       "id": "roman-missal:sancti.01_18_st_peters_chair_at_rome.commemoration_collect_02",
@@ -2192,10 +2172,7 @@
       "rubrics": [
         "Commemoration of St. Prisca."
       ],
-      "text": "GRANT, we beseech Thee, Almighty God, that we who celebrate the heavenly birthday of blessed Prisca Thy Virgin and Martyr, may both rejoice in this yearly festival, and profit by the example of so great a faith. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "GRANT, we beseech Thee, Almighty God, that we who celebrate the heavenly birthday of blessed Prisca Thy Virgin and Martyr, may both rejoice in this yearly festival, and profit by the example of so great a faith. Through &c."
     },
     {
       "id": "roman-missal:sancti.01_18_st_peters_chair_at_rome.epistle",
@@ -2203,8 +2180,7 @@
       "title": "Epistle",
       "text": "1 Peter 1. PETER, an Apostle of Jesus Christ, to the strangers dispersed through Pontus, Galatia, Cappadocia, Asia, and Bithynia, elect according to the foreknowledge of God the Father, unto the sanctification of the Spirit, unto obedience, and sprinkling of the blood of Jesus Christ; grace unto you and peace be multiplied. Blessed be the God and Father of our Lord Jesus Christ, Who according to His great mercy hath regenerated us unto a lively hope, by the resurrection of Jesus Christ from the dead, unto an inheritance incorruptible and undefiled, and that cannot fade, reserved in heaven for you, who by the power of God are kept by faith unto salvation, ready to be revealed in the last time. Wherein ye shall greatly rejoice, if now ye must be for a little time made sorrowful in divers temptations; that the trial of your faith, much more precious than gold (which is tried by the fire), may be found unto praise, and glory, and honour, at the appearing of Jesus Christ our Lord.",
       "notes": [
-        "Epistle: 1 Peter 1:1-7",
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+        "Epistle: 1 Peter 1:1-7"
       ],
       "citations": [
         {
@@ -2233,11 +2209,8 @@
       "mass_id": "sancti.01_18_st_peters_chair_at_rome",
       "title": "Gradual",
       "latin_incipit": "Exaltent eum in ecclesia",
-      "latin_text": "Exaltent eum in ecclesia plebis: et in cathedra seniorum laudent eum. V. Confiteantur Domino misericordiae ejus: et mirabilia ejus filiis hominum. Alleluia, alleluia. V. Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam. Alleluia.",
-      "text": "Let them exalt him in the church of the people: and praise him in the chair of the ancients. V. Let the mercies of the Lord give glory unto Him; and His wondrous works to the children of men. Alleluia, alleluia. V. Thou art Peter, and upon this rock I will build my Church. Alleluia.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "latin_text": "Exaltent eum in ecclesia plebis: et in cathedra seniorum laudent eum. Confiteantur Domino misericordiae ejus: et mirabilia ejus filiis hominum. Alleluia, alleluia. Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam. Alleluia.",
+      "text": "Let them exalt him in the church of the people: and praise him in the chair of the elders. Let the mercies of the Lord give glory unto Him; and His wondrous works to the children of men. Alleluia, alleluia. Thou art Peter, and upon this rock I will build my Church. Alleluia."
     },
     {
       "id": "roman-missal:sancti.01_18_st_peters_chair_at_rome.tract",
@@ -2245,19 +2218,16 @@
       "title": "Tract",
       "latin_incipit": "Tu es Petrus et",
       "rubrics": [
-        "After Septuagesima the Tract is said instead of the Gradual verse and Alleluia."
+        "From Septuagesima to Easter the Gradual is said up to the asterisk, then the Tract."
       ],
-      "latin_text": "Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam. V. Et portae inferi non praevalebunt adversus eam: et tibi dabo claves regni caelorum. V. Quodcumque ligaveris super terram, erit ligatum et in caelis. V. Et quodcumque solveris super terram, erit solutum et in caelis.",
-      "text": "Thou art Peter, and upon this rock I will build my Church. V. And the gates of hell shall not prevail against it; and I will give unto thee the keys of the Kingdom of Heaven. V. Whatsoever thou shalt bind upon earth, shall be bound also in heaven. V. And whatsoever thou shalt loose upon earth, shall be loosed also in heaven.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "latin_text": "Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam. Et portae inferi non praevalebunt adversus eam: et tibi dabo claves regni caelorum. Quodcumque ligaveris super terram, erit ligatum et in caelis. Et quodcumque solveris super terram, erit solutum et in caelis.",
+      "text": "Thou art Peter, and upon this rock I will build my Church. And the gates of hell shall not prevail against it; and I will give unto thee the keys of the Kingdom of Heaven. Whatsoever thou shalt bind upon earth, shall be bound also in heaven. And whatsoever thou shalt loose upon earth, shall be loosed also in heaven."
     },
     {
       "id": "roman-missal:sancti.01_18_st_peters_chair_at_rome.gospel",
       "mass_id": "sancti.01_18_st_peters_chair_at_rome",
       "title": "Gospel (Reference)",
-      "text": "Gospel, Matt. 16. At that time Jesus came, &c.",
+      "text": "Gospel, Matt. 16. At that time Jesus came &c., page 462.",
       "citations": [
         {
           "raw": "Matt chap. 16",
@@ -2271,9 +2241,6 @@
             "douay-rheims:Matt.16"
           ]
         }
-      ],
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
       ]
     },
     {
@@ -2281,20 +2248,14 @@
       "mass_id": "sancti.01_18_st_peters_chair_at_rome",
       "title": "Offertory",
       "latin_incipit": "Tu es Petrus et",
-      "latin_text": "Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam: et portae inferi non praevalebunt adversus eam: et tibi dabo claves regni caelorum.",
-      "text": "Thou art Peter, and upon this rock I will build my Church: and the gates of hell shall not prevail against it; and I will give unto thee the keys of the Kingdom of Heaven.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "latin_text": "Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam, et portae inferi non praevalebunt adversus eam: et tibi dabo claves regni caelorum.",
+      "text": "Thou art Peter, and upon this rock I will build my Church, and the gates of hell shall not prevail against it: and I will give unto thee the keys of the Kingdom of Heaven."
     },
     {
       "id": "roman-missal:sancti.01_18_st_peters_chair_at_rome.secret",
       "mass_id": "sancti.01_18_st_peters_chair_at_rome",
       "title": "Secret",
-      "text": "MAY the prayer of the blessed Apostle Peter, we beseech Thee, O Lord, commend unto Thee the prayers and sacrifices of Thy Church: that what we celebrate in his honour, may profit us unto forgiveness. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "MAY the prayer of the blessed Apostle Peter, we beseech Thee, O Lord, commend unto Thee the prayers and sacrifice of Thy Church: that what we celebrate in his honour, may profit us unto forgiveness. Through &c."
     },
     {
       "id": "roman-missal:sancti.01_18_st_peters_chair_at_rome.commemoration_secret",
@@ -2303,10 +2264,7 @@
       "rubrics": [
         "Commemoration of St. Paul."
       ],
-      "text": "SANCTIFY, O Lord, through the prayers of Thine Apostle Paul, the gifts of Thy people: that those which, through Thine ordaining, are already pleasing unto Thee, may become more pleasing by his intercession.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "SANCTIFY, O Lord, through the prayers of Thine Apostle Paul, the Gifts of Thy people: that the things which, through Thine ordaining, are already pleasing unto Thee, may become more pleasing by his intercession."
     },
     {
       "id": "roman-missal:sancti.01_18_st_peters_chair_at_rome.commemoration_secret_02",
@@ -2315,10 +2273,7 @@
       "rubrics": [
         "Commemoration of St. Prisca. Preface of the Apostles, No. 11, page 18."
       ],
-      "text": "MAY this Sacrifice, we beseech Thee, O Lord, which we, commemorating the heavenly birthday of Thy Saint, offer unto Thee, both loosen the bonds of our iniquities, and obtain for us the gifts of Thy mercy. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "MAY this Sacrifice, we beseech Thee, O Lord, which we, commemorating the heavenly birthday of Thy Saints, offer unto Thee, both loosen the bonds of our wickedness, and obtain for us the gifts of Thy mercy. Through &c.",
       "citations": [
         {
           "target": "roman-missal:ordo.prefaces.11_apostles",
@@ -2332,19 +2287,13 @@
       "title": "Communion",
       "latin_incipit": "Tu es Petrus et",
       "latin_text": "Tu es Petrus, et super hanc petram aedificabo Ecclesiam meam.",
-      "text": "Thou art Peter, and upon this rock I will build my Church.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "Thou art Peter, and upon this rock I will build my Church."
     },
     {
       "id": "roman-missal:sancti.01_18_st_peters_chair_at_rome.postcommunion",
       "mass_id": "sancti.01_18_st_peters_chair_at_rome",
       "title": "Post-Communion",
-      "text": "MAY the Gifts which we have offered be a cause of joy to us, O Lord; that as we proclaim Thee marvellous in Thine Apostle Peter, we may through him receive the abundance of Thy pardon. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "MAY the Gift which we have offered be a cause of joy to us, O Lord; that as we proclaim Thee marvellous in Thine Apostle Peter, we may through him receive the abundance of Thy pardon. Through &c."
     },
     {
       "id": "roman-missal:sancti.01_18_st_peters_chair_at_rome.commemoration_postcommunion",
@@ -2353,25 +2302,19 @@
       "rubrics": [
         "Commemoration of St. Paul."
       ],
-      "text": "SANCTIFIED, O Lord, by this Mystery of salvation, we beseech Thee, that he, under whose patronage Thou hast vouchsafed to place us, may not fail to pray for us.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "SANCTIFIED, O Lord, by this Mystery of salvation, we beseech Thee, that he, under whose patronage Thou hast vouchsafed to place us, may not fail to pray for us."
     },
     {
       "id": "roman-missal:sancti.01_18_st_peters_chair_at_rome.commemoration_postcommunion_02",
       "mass_id": "sancti.01_18_st_peters_chair_at_rome",
       "title": "Commemoration Post-Communion (2)",
       "rubrics": [
-        "Commemoration of St. Prisca. The Mass of St. Prisca, when it is said, is Me expectaverunt, page 341, but with the Prayers as above."
+        "Commemoration of St. Prisca. The Mass of St. Prisca is Me expectaverunt, page 341, but Prayers as above."
       ],
       "text": "REPLENISHED with this salutary Mystery, we beseech Thee, O Lord, that we may be helped by her prayers, whose festival we celebrate. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
       "citations": [
         {
-          "target": "roman-missal:commune.virgin_martyr_1.introit",
+          "target": "roman-missal:commune.virgin_martyr_1.collect",
           "label": "Roman Missal p. 341"
         }
       ]
@@ -2384,9 +2327,6 @@
         "For Commemoration of St. Canute, see below."
       ],
       "text": "Introit, Justi epulentur, page 315.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
       "citations": [
         {
           "target": "roman-missal:commune.many_martyrs_3.introit",
@@ -2398,10 +2338,7 @@
       "id": "roman-missal:sancti.01_19_sts_marius_and_companions.collect",
       "mass_id": "sancti.01_19_sts_marius_and_companions",
       "title": "Collect",
-      "text": "HEAR Thy people, O Lord, making supplication under the patronage of Thy Saints: that Thou wouldest grant us both to rejoice in the peace of this life, and to find in it that which will help us unto life everlasting. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "HEAR Thy people, O Lord, making supplication under the patronage of Thy Saints: that Thou wouldest grant us both to rejoice in the peace of this life, and to find in it that which will help us unto life everlasting."
     },
     {
       "id": "roman-missal:sancti.01_19_sts_marius_and_companions.epistle",
@@ -2425,9 +2362,6 @@
           "target": "roman-missal:commune.many_martyrs_3.epistle",
           "label": "Roman Missal p. 314"
         }
-      ],
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
       ]
     },
     {
@@ -2435,9 +2369,6 @@
       "mass_id": "sancti.01_19_sts_marius_and_companions",
       "title": "Gradual (Reference)",
       "text": "Gradual, Justorum, No. 2, p. 319.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
       "citations": [
         {
           "target": "roman-missal:commune.many_martyrs_supplements.introit_1",
@@ -2467,19 +2398,13 @@
           "target": "roman-missal:commune.many_martyrs_3.gospel",
           "label": "Roman Missal p. 314"
         }
-      ],
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
       ]
     },
     {
       "id": "roman-missal:sancti.01_19_sts_marius_and_companions.offertory",
       "mass_id": "sancti.01_19_sts_marius_and_companions",
       "title": "Offertory (Reference)",
-      "text": "Offertory, Anima nostra, No. 1, p. 322.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Offert., Anima nostra, No. 1, p. 322.",
       "citations": [
         {
           "target": "roman-missal:commune.many_martyrs_supplements.introit_1",
@@ -2491,19 +2416,13 @@
       "id": "roman-missal:sancti.01_19_sts_marius_and_companions.secret",
       "mass_id": "sancti.01_19_sts_marius_and_companions",
       "title": "Secret",
-      "text": "REGARD the prayers and offerings of Thy faithful people, O Lord: that they may both please Thee as doing honour to Thy Saints, and confer upon us the help of Thy propitiation. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "REGARD the prayers and offerings of Thy faithful people, O Lord: that they may both please Thee as doing honour to Thy Saints, and confer upon us the help of Thy propitiation."
     },
     {
       "id": "roman-missal:sancti.01_19_sts_marius_and_companions.communion",
       "mass_id": "sancti.01_19_sts_marius_and_companions",
       "title": "Communion (Reference)",
       "text": "Communion, Dico autem, No. 1, page 322.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
       "citations": [
         {
           "target": "roman-missal:commune.many_martyrs_supplements.introit_1",
@@ -2515,19 +2434,13 @@
       "id": "roman-missal:sancti.01_19_sts_marius_and_companions.postcommunion",
       "mass_id": "sancti.01_19_sts_marius_and_companions",
       "title": "Post-Communion",
-      "text": "APPEASED, O Lord, by the intercession of Thy Saints, grant, we beseech Thee, that what we celebrate by a temporal action, we may receive for our eternal salvation. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "APPEASED, O Lord, by the intercession of Thy Saints, grant, we beseech Thee, that what we celebrate by a temporal action, we may receive for our eternal salvation."
     },
     {
       "id": "roman-missal:sancti.01_19_st_canute.mass_reference",
       "mass_id": "sancti.01_19_st_canute",
       "title": "Mass Reference",
       "text": "Mass, In virtute, page 302, the Collect and Gospel excepted.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
       "citations": [
         {
           "target": "roman-missal:commune.one_martyr_bishop_2.collect",
@@ -2539,10 +2452,7 @@
       "id": "roman-missal:sancti.01_19_st_canute.collect",
       "mass_id": "sancti.01_19_st_canute",
       "title": "Collect",
-      "text": "O GOD, Who, for the honour of Thy Church, wast pleased to adorn the blessed King Canute with the palm of martyrdom and with glorious miracles: graciously grant, that, by treading in the footsteps of one who followed the Lord in His sufferings, we also may be worthy to reach the everlasting joys. Through the same &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "O GOD, Who, for the honour of Thy Church, wast pleased to adorn the blessed King Canute with the palm of martyrdom and with glorious miracles: graciously grant, that, by treading in the footsteps of one who followed the Lord in His sufferings, we also may be worthy to reach the everlasting joys. Through the same &c."
     },
     {
       "id": "roman-missal:sancti.01_19_st_canute.gospel",
@@ -2566,37 +2476,33 @@
           "target": "roman-missal:commune.one_martyr_bishop_2.gospel",
           "label": "Roman Missal p. 302"
         }
-      ],
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
       ]
     },
     {
       "id": "roman-missal:sancti.01_20_sts_fabian_and_sebastian.mass_reference",
       "mass_id": "sancti.01_20_sts_fabian_and_sebastian",
       "title": "Mass Reference",
-      "text": "Introit and Gradual from the Mass Intret, in the Common of Several Martyrs.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+      "text": "Introit, Gradual &c., from the Mass, Intret, page 309.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.many_martyrs_easter.introit",
+          "label": "Roman Missal p. 309"
+        }
       ]
     },
     {
       "id": "roman-missal:sancti.01_20_sts_fabian_and_sebastian.collect",
       "mass_id": "sancti.01_20_sts_fabian_and_sebastian",
       "title": "Collect",
-      "text": "O THOU, Almighty God, have regard to our frailty: and since the weight of our own actions bears us down, may the glorious intercession of Thy blessed Martyrs Fabian and Sebastian protect us. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "DO Thou, Almighty God, have regard to our frailty; and since the weight of our own actions beareth us down, may the glorious intercession of Thy blessed Martyrs Fabian and Sebastian, protect us. Through &c."
     },
     {
       "id": "roman-missal:sancti.01_20_sts_fabian_and_sebastian.epistle",
       "mass_id": "sancti.01_20_sts_fabian_and_sebastian",
       "title": "Epistle",
-      "text": "Heb. 11. BRETHREN: The Saints by faith conquered kingdoms, wrought justice, obtained promises, stopped the mouths of lions; quenched the violence of fire, escaped the edge of the sword, recovered strength from weakness, became valiant in war, put to flight the armies of foreigners: women received their dead raised to life again: but others were racked, not accepting deliverance, that they might find a better resurrection. And others had trial of mockeries and stripes, moreover also of bands and prisons: they were stoned, they were sawn asunder, they were tempted, they were put to death by the sword; they wandered about in sheep skins, in goat skins, in want, distressed, afflicted: of whom the world was not worthy; wandering in.-Her, in mountains, and in dens, and in caves of the earth. And all these were approved by the testimony of faith in Christ Jesus our Lord.",
+      "text": "Heb. 11. BRETHREN: The Saints by faith conquered kingdoms, wrought justice, obtained promises, stopped the mouths of lions; quenched the violence of fire, escaped the edge of the sword, recovered strength from weakness, became valiant in war, put to flight the armies of foreigners: women received their dead raised to life again. But others were racked, not accepting deliverance, that they might find a better resurrection. And others had trial of mockeries and stripes, moreover also of bands and prisons: they were stoned, they were sawn asunder, they were tempted, they were put to death by the sword; they wandered about in sheep-skins, in goat-skins, in want, distressed, afflicted: of whom the world was not worthy; wandering in deserts, in mountains, and in dens, and in caves of the earth. And all these were approved by the testimony of faith in Christ Jesus our Lord.",
       "notes": [
-        "Epistle: Hebrews 11:33-39",
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+        "Epistle: Hebrews 11:33-39"
       ],
       "citations": [
         {
@@ -2624,14 +2530,15 @@
       "id": "roman-missal:sancti.01_20_sts_fabian_and_sebastian.gradual",
       "mass_id": "sancti.01_20_sts_fabian_and_sebastian",
       "title": "Gradual (Reference)",
-      "text": "Gradual, Clamaverunt, page 310; Alleluia, V. Exsultabunt Sancti; but after Septuagesima, the Tract Qui seminant.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Gradual, Gloriosus Deus, page 310; if not after Septuagesima, the V. at the dagger is changed to Sancti tui; but after Septuagesima, substitute at the asterisk the Tract, Qui seminant, page 311.",
       "citations": [
         {
           "target": "roman-missal:commune.many_martyrs_1.gradual",
           "label": "Roman Missal p. 310"
+        },
+        {
+          "target": "roman-missal:commune.many_martyrs_1.tract",
+          "label": "Roman Missal p. 311"
         }
       ]
     },
@@ -2639,23 +2546,12 @@
       "id": "roman-missal:sancti.01_20_sts_fabian_and_sebastian.gospel",
       "mass_id": "sancti.01_20_sts_fabian_and_sebastian",
       "title": "Gospel (Reference)",
-      "text": "Gospel, Luke 6. At that time, Jesus coming down, &c.",
+      "text": "Gospel, At that time, Jesus coming down &c., page 313.",
       "citations": [
         {
-          "raw": "Luke chap. 6",
-          "label": "Luke 6",
-          "scheme": "vulgate",
-          "osis": "Luke",
-          "chapter": 6,
-          "granularity": "chapter",
-          "target": "douay-rheims:Luke.6",
-          "targets": [
-            "douay-rheims:Luke.6"
-          ]
+          "target": "roman-missal:commune.many_martyrs_2.gospel",
+          "label": "Roman Missal p. 313"
         }
-      ],
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
       ]
     },
     {
@@ -2663,20 +2559,14 @@
       "mass_id": "sancti.01_20_sts_fabian_and_sebastian",
       "title": "Offertory",
       "latin_incipit": "Laetamini in Domino et",
-      "latin_text": "Laetamini in Domino, et exsultate justi: et gloriamini omnes recti corde.",
-      "text": "Rejoice in the Lord, ye just: and glory, all ye right of heart.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "latin_text": "Laetamini in Domino, et exultate justi: et gloriamini omnes recti corde.",
+      "text": "Rejoice in the Lord, and exult, ye Just: and glory, all ye right of heart."
     },
     {
       "id": "roman-missal:sancti.01_20_sts_fabian_and_sebastian.secret",
       "mass_id": "sancti.01_20_sts_fabian_and_sebastian",
       "title": "Secret",
-      "text": "GRACIOUSLY receive, O Lord, the Offerings dedicated unto Thee through the merits of Thy blessed Martyrs Fabian and Sebastian: and grant that they may turn to our perpetual support. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "GRACIOUSLY receive, O Lord, the Offerings dedicated unto Thee through the merits of Thy blessed Martyrs Fabian and Sebastian: and grant that they may turn to our perpetual support. Through &c."
     },
     {
       "id": "roman-missal:sancti.01_20_sts_fabian_and_sebastian.communion",
@@ -2684,59 +2574,42 @@
       "title": "Communion",
       "latin_incipit": "Multitudo languentium et qui",
       "latin_text": "Multitudo languentium, et qui vexabantur a spiritibus immundis, veniebant ad eum: quia virtus de illo exibat, et sanabat omnes.",
-      "text": "A multitude of the sick, and they that were vexed by unclean spirits, came to Him: for virtue went out from Him, and healed all.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "A crowd of sick, and they that were vexed by unclean spirits came to Him: for there went virtue out from Him, and healed all."
     },
     {
       "id": "roman-missal:sancti.01_20_sts_fabian_and_sebastian.postcommunion",
       "mass_id": "sancti.01_20_sts_fabian_and_sebastian",
       "title": "Post-Communion",
-      "text": "REFRESHED by participation in the sacred Gift, we beseech Thee, O Lord our God, that, Thy blessed Martyrs Fabian and Sebastian interceding, we may feel the effect of the worship which we render. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "REFRESHED by participation in the sacred Gift, we beseech Thee, O Lord our God, that Thy blessed Martyrs Fabian and Sebastian interceding, we may experience the effect of the worship which we perform. Through &c."
     },
     {
       "id": "roman-missal:sancti.01_21_st_agnes.introit",
       "mass_id": "sancti.01_21_st_agnes",
       "title": "Introit (Reference)",
-      "text": "Introit, Me expectaverunt.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+      "text": "Introit, Me expectaverunt, page 341.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.virgin_martyr_1.introit",
+          "label": "Roman Missal p. 341"
+        }
       ]
     },
     {
       "id": "roman-missal:sancti.01_21_st_agnes.collect",
       "mass_id": "sancti.01_21_st_agnes",
       "title": "Collect",
-      "text": "ALMIGHTY and everlasting God, Who choosest the frail things of the world to confound those that are strong: mercifully grant that we who celebrate the festival of blessed Agnes Thy Virgin and Martyr, may feel the benefit of her advocacy with Thee. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "ALMIGHTY and everlasting God, Who choosest the frail things of the world to confound those that are strong: mercifully grant that we who celebrate the festival of blessed Agnes Thy Virgin and Martyr, may feel the benefit of her advocacy with Thee. Through &c."
     },
     {
-      "id": "roman-missal:sancti.01_21_st_agnes.epistle",
+      "id": "roman-missal:sancti.01_21_st_agnes.lesson",
       "mass_id": "sancti.01_21_st_agnes",
-      "title": "Epistle (Reference)",
-      "text": "Epistle, Ecclus. 51. I will give glory to Thee, O Lord, King, &c.",
+      "title": "Lesson (Reference)",
+      "text": "Lesson, I will give glory &c., page 339.",
       "citations": [
         {
-          "raw": "Sir chap. 51",
-          "label": "Ecclesiasticus 51",
-          "scheme": "vulgate",
-          "osis": "Sir",
-          "chapter": 51,
-          "granularity": "chapter",
-          "target": "douay-rheims:Sir.51",
-          "targets": [
-            "douay-rheims:Sir.51"
-          ]
+          "target": "roman-missal:commune.virgin_martyr_1.introit",
+          "label": "Roman Missal p. 339"
         }
-      ],
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
       ]
     },
     {
@@ -2745,17 +2618,14 @@
       "title": "Gradual",
       "latin_incipit": "Diffusa est gratia in",
       "rubrics": [
-        "From Septuagesima to Easter the Gradual is omitted and the Tract, Veni sponsa Christi, &c., is said, page 341."
+        "From Septuagesima to Easter the following Gradual is said up to the asterisk, and then the Tract, Veni sponsa &c., page 340."
       ],
-      "latin_text": "Diffusa est gratia in labiis tuis: propterea benedixit te Deus in aeternum. V. Propter veritatem, et mansuetudinem, et justitiam: et deducet te mirabiliter dextera tua. Alleluia, alleluia. V. Quinque prudentes virgines acceperunt oleum in vasis suis cum lampadibus: media autem nocte clamor factus est: Ecce Sponsus venit: exite obviam Christo Domino. Alleluia.",
-      "text": "Grace is poured abroad in thy lips: therefore hath God blessed thee for ever. V. Because of truth, and meekness, and justice: and thy right hand shall lead thee wonderfully. Alleluia, alleluia. V. The five prudent virgins took oil in their vessels with the lamps: and at midnight there was a cry made, Behold the Bridegroom cometh: go forth to meet Christ the Lord. Alleluia.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "latin_text": "Diffusa est gratia in labiis tuis: propterea benedixit te Deus in aeternum. Propter veritatem, et mansuetudinem, et justitiam: et deducet te mirabiliter dextera tua. Alleluia, alleluia. Quinque prudentes virgines acceperunt oleum in vasis suis cum lampadibus: media autem nocte clamor factus est: Ecce Sponsus venit: exite obviam Christo Domino. Alleluia.",
+      "text": "Grace is poured abroad in thy lips: therefore hath God blessed thee for ever. Because of truth, and meekness, and justice: and thy right hand shall lead thee marvellously. Alleluia, alleluia. The five prudent virgins took oil in their vessels with the lamps: and at midnight there was a cry made, Behold the Bridegroom cometh: go forth to meet Christ the Lord. Alleluia.",
       "citations": [
         {
           "target": "roman-missal:commune.virgin_martyr_1.gradual",
-          "label": "Roman Missal p. 341"
+          "label": "Roman Missal p. 340"
         }
       ]
     },
@@ -2781,19 +2651,13 @@
           "target": "roman-missal:commune.virgin_martyr_1.gospel",
           "label": "Roman Missal p. 340"
         }
-      ],
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
       ]
     },
     {
       "id": "roman-missal:sancti.01_21_st_agnes.offertory",
       "mass_id": "sancti.01_21_st_agnes",
       "title": "Offertory (Reference)",
-      "text": "Offertory, Afferentur, page 341.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Offert., Afferentur, page 341.",
       "citations": [
         {
           "target": "roman-missal:commune.virgin_martyr_1.offertory",
@@ -2805,77 +2669,59 @@
       "id": "roman-missal:sancti.01_21_st_agnes.secret",
       "mass_id": "sancti.01_21_st_agnes",
       "title": "Secret",
-      "text": "RECEIVE graciously, O Lord, the Sacrifice which we offer unto Thee: and, blessed Agnes Thy Virgin and Martyr interceding, loosen the bonds of our sins. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "RECEIVE graciously, O Lord, the Sacrifice which we offer unto Thee: and blessed Agnes Thy Virgin and Martyr interceding, loosen the bonds of our sins. Through &c."
     },
     {
       "id": "roman-missal:sancti.01_21_st_agnes.communion",
       "mass_id": "sancti.01_21_st_agnes",
       "title": "Communion (Reference)",
-      "text": "Communion, Quinque prudentes, without the Alleluia, as in the Gradual above.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "Comm., Quinque prudentes, as at the asterisk in the Gradual above, but without the alleluias."
     },
     {
       "id": "roman-missal:sancti.01_21_st_agnes.postcommunion",
       "mass_id": "sancti.01_21_st_agnes",
       "title": "Post-Communion",
-      "text": "REFRESHED by this heavenly meat and drink, we suppliantly entreat Thee, O Thou our God, that she in whose remembrance we have received this, may also help us by her prayers. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "REFRESHED by this heavenly meat and drink, we suppliantly entreat Thee, O Thou our God, that she in whose remembrance we have received this Sacrament, may also help us by her prayers. Through &c."
     },
     {
-      "id": "roman-missal:sancti.01_22_sts_vincent_and_anastasius.introit",
+      "id": "roman-missal:sancti.01_22_sts_vincent_and_anastasius.mass_reference",
       "mass_id": "sancti.01_22_sts_vincent_and_anastasius",
-      "title": "Introit (Reference)",
-      "text": "Introit, Intret.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+      "title": "Mass Reference",
+      "text": "Mass, Intret, page 309, with the following exceptions:",
+      "citations": [
+        {
+          "target": "roman-missal:commune.many_martyrs_easter.introit",
+          "label": "Roman Missal p. 309"
+        }
       ]
     },
     {
       "id": "roman-missal:sancti.01_22_sts_vincent_and_anastasius.collect",
       "mass_id": "sancti.01_22_sts_vincent_and_anastasius",
       "title": "Collect",
-      "text": "INCLINE Thine ear to our supplications, O Lord: that we who acknowledge the guilt of our sins, may be delivered by the intercession of Thy blessed Martyrs Vincent and Anastasius. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "GIVE ear to our supplications, O Lord: that we who acknowledge the guilt of our sins, may be delivered by the intercession of Thy blessed Martyrs Vincent and Anastasius. Through &c."
     },
     {
       "id": "roman-missal:sancti.01_22_sts_vincent_and_anastasius.secret",
       "mass_id": "sancti.01_22_sts_vincent_and_anastasius",
       "title": "Secret",
-      "text": "WE offer unto Thee, O Lord, the Gifts of our devotion: may they both be pleasing unto Thee for the honour of Thy Just Servants, and through Thy mercy also be rendered salutary unto us. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "WE offer unto Thee, O Lord, the Gifts of our devotion: may they both be pleasing unto Thee for the honour of Thy Just Servants, and through Thy mercy also be rendered salutary unto us. Through &c."
     },
     {
       "id": "roman-missal:sancti.01_22_sts_vincent_and_anastasius.postcommunion",
       "mass_id": "sancti.01_22_sts_vincent_and_anastasius",
       "title": "Post-Communion",
-      "text": "WE beseech Thee, Almighty God, that the heavenly Food of which we have partaken, may, Thy blessed Martyrs Vincent and Anastasius interceding, defend us from all adversity. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "WE beseech Thee, Almighty God, that the heavenly Food of which we have partaken, may, Thy blessed Martyrs Vincent and Anastasius interceding, defend us from all adversity. Through &c."
     },
     {
       "id": "roman-missal:sancti.01_23_espousal_bvm.mass_reference",
       "mass_id": "sancti.01_23_espousal_bvm",
       "title": "Mass Reference",
-      "text": "Jan. 23. St. Raymund of Pennafort: see page 390. Where authorized, there is kept on Jan. 23 the feast of the Espousal of the B. V. Mary to St. Joseph. Mass, page 407, the Epistle and Gospel excepted, as on the Feast of the Patronage, July 1; the Collect and Secret in the Mass of the Espousal. Commemorations are made of St. Joseph from the Mass, March 19, page 417, and of St. Emerentiana, Virgin and Martyr, from the Mass Me expectaverunt, page 341.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Jan. 23. St. Raymund of Pennafort: see page 399. Where authorized there is kept on Jan. 23 the feast of the Espousal of the B. V. Mary to St. Joseph. Mass (the Epistle and Gospel excepted) as on the Visitation, July 2, p. 467. In the Collect and Secret substitute Espousal for Visitation. Commemorations are made of St. Joseph from the Mass, March 19, page 417; and of St. Emerentiana, Virgin and Martyr, from the Mass, Me expectaverunt, page 341.",
       "citations": [
         {
-          "target": "roman-missal:sancti.01_18_st_peters_chair_at_rome.introit",
-          "label": "Proper of the Saints p. 390"
+          "target": "roman-missal:sancti.01_23_st_raymund_of_pennafort.mass_reference",
+          "label": "Proper of the Saints p. 399"
         },
         {
           "target": "roman-missal:commune.virgin_martyr_1.introit",
@@ -2887,55 +2733,43 @@
       "id": "roman-missal:sancti.01_23_espousal_bvm.epistle",
       "mass_id": "sancti.01_23_espousal_bvm",
       "title": "Epistle (Reference)",
-      "text": "Epistle, The Lord possessed me.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+      "text": "Epistle, The Lord possessed me, page 384.",
+      "citations": [
+        {
+          "target": "roman-missal:sancti.12_08_immaculate_conception.lesson",
+          "label": "Proper of the Saints p. 384"
+        }
       ]
     },
     {
-      "id": "roman-missal:sancti.01_23_espousal_bvm.introit",
+      "id": "roman-missal:sancti.01_23_espousal_bvm.gradual",
       "mass_id": "sancti.01_23_espousal_bvm",
-      "title": "Introit (Reference)",
-      "text": "Introit, Gaude Maria.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+      "title": "Gradual (Reference)",
+      "text": "The Gradual, if after Septuagesima, is said to the asterisk only, and then the Tract, Gaude Maria, page 289.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.bvm_christmas_to_candlemas.tract",
+          "label": "Roman Missal p. 289"
+        }
       ]
     },
     {
       "id": "roman-missal:sancti.01_23_espousal_bvm.gospel",
       "mass_id": "sancti.01_23_espousal_bvm",
       "title": "Gospel (Reference)",
-      "text": "Gospel, Matt. 1. When Mary the Mother of Jesus, page 49.",
+      "text": "Gospel, When Mary the Mother of Jesus, page 49.",
       "citations": [
-        {
-          "raw": "Matt chap. 1",
-          "label": "Matthew 1",
-          "scheme": "vulgate",
-          "osis": "Matt",
-          "chapter": 1,
-          "granularity": "chapter",
-          "target": "douay-rheims:Matt.1",
-          "targets": [
-            "douay-rheims:Matt.1"
-          ]
-        },
         {
           "target": "roman-missal:christmas_vigil.gospel",
           "label": "Proper of the Season p. 49"
         }
-      ],
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
       ]
     },
     {
       "id": "roman-missal:sancti.01_23_espousal_bvm.preface",
       "mass_id": "sancti.01_23_espousal_bvm",
       "title": "Preface (Reference)",
-      "text": "Preface, No. 10, page 17.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Preface, No. 10, page 17, substituting Espousal for festival.",
       "citations": [
         {
           "target": "roman-missal:ordo.prefaces.10_blessed_virgin",
@@ -2947,19 +2781,21 @@
       "id": "roman-missal:sancti.01_24_st_timothy.mass_reference",
       "mass_id": "sancti.01_24_st_timothy",
       "title": "Mass Reference",
-      "text": "Mass, Statuit, the Epistle excepted.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+      "text": "Mass, Statuit, page 298, the Epistle excepted.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_1.epistle",
+          "label": "Roman Missal p. 298"
+        }
       ]
     },
     {
       "id": "roman-missal:sancti.01_24_st_timothy.epistle",
       "mass_id": "sancti.01_24_st_timothy",
       "title": "Epistle",
-      "text": "1 Tim. 6. DEARLY beloved: Pursue justice, godliness, faith, charity, patience, mildness, Fight the good fight of faith: lay hold on eternal life whereunto thou art called, and hast confessed a good confession before many witnesses. I charge thee before God, Who quickeneth all things, arid before Christ Jesus Who gave testimony under Pontius Pilate, a good confession, that thou keep the commandment without spot, blameless, unto the coming of our Lord Jesus Christ, which in his times He shall shew, Who is Blessed and alone Mighty, the King of kings, the Lord of lords: Who alone hath immortality, and dwelleth in light Inaccessible: Whom no man hath seen, nor can see: to Whom be honour and empire everlasting.",
+      "text": "1 Tim. 6. DEARLY beloved: Pursue justice, godliness, faith, charity, patience, mildness. Fight the good fight of faith: lay hold on eternal life whereunto thou art called, and hast confessed a good confession before many witnesses. I charge thee before God, Who quickeneth all things, and before Christ Jesus Who gave testimony under Pontius Pilate, a good confession, that thou keep the commandment without spot, blameless, unto the coming of our Lord Jesus Christ, which in His times He shall shew, Who is Blessed and alone Mighty, the King of kings, the Lord of lords: Who alone hath immortality, and dwelleth in light inaccessible: Whom no man hath seen, nor can see: to Whom be honour and empire everlasting. Amen.",
       "notes": [
-        "Epistle: 1 Timothy 6:11-16",
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+        "Epistle: 1 Timothy 6:11-16"
       ],
       "citations": [
         {
@@ -2987,23 +2823,17 @@
       "mass_id": "sancti.01_25_conversion_of_st_paul",
       "title": "Introit",
       "latin_incipit": "SCIO cui credidi et",
-      "latin_text": "SCIO cui credidi, et certus sum quia potens est depositum meum servare in illum diem, justus Judex. Ps. Domine, probasti me, et cognovisti me: tu cognovisti sessionem meam, et resurrectionem meam.",
-      "text": "I KNOW Whom I have believed, and I am certain that He is able to keep that which I have committed to Him, against that day, He the just Judge. Ps. Lord, Thou hast proved me and known me: Thou hast known my sitting down and mine up-rising.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "latin_text": "SCIO cui credidi, et certus sum quia potens est depositum meum servare in illum diem, justus Judex. Ps. Domine, probasti me et cognovisti me: tu cognovisti sessionem meam, et resurrectionem meam.",
+      "text": "I KNOW Whom I have believed, and I am certain that He is able to keep that which I have committed to Him, against that day, He the just Judge. Ps. Lord, Thou hast proved me and known me: Thou hast known my down-sitting and mine up-rising."
     },
     {
       "id": "roman-missal:sancti.01_25_conversion_of_st_paul.collect",
       "mass_id": "sancti.01_25_conversion_of_st_paul",
       "title": "Collect",
       "rubrics": [
-        "Commemoration of St. Peter, O God, Who in delivering, &c., page 390."
+        "Commemoration of St. Peter, O God, Who in delivering &c., page 390."
       ],
-      "text": "O GOD, Who by the preaching of the blessed Apostle Paul didst teach the whole world, grant, we beseech Thee, that we, who this day celebrate his Conversion, may, by his example, advance unto Thee. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "O GOD, Who by the preaching of the blessed Apostle Paul didst teach the whole world, grant we beseech Thee, that we, who this day celebrate his Conversion, may, by his example, advance unto Thee. Through &c.",
       "citations": [
         {
           "target": "roman-missal:sancti.01_18_st_peters_chair_at_rome.collect",
@@ -3015,10 +2845,9 @@
       "id": "roman-missal:sancti.01_25_conversion_of_st_paul.epistle",
       "mass_id": "sancti.01_25_conversion_of_st_paul",
       "title": "Epistle",
-      "text": "Acts 9. IN those days, Saul, as yet breathing threatenings and slaughter against the disciples of the Lord, went to the High Priest, and asked of him letters to Damascus, to the synagogues, that if he found any men and women of this way, he might bring them bound to Jerusalem. And as he went on his journey, it came to pass that he drew nigh to Damascus: and suddenly a light from heaven shined round about him. And falling on the ground, he heard a voice saying to him, Saul, Saul, why persecutest thou me? Who said, Who art thou, Lord? And He said, I am Jesus, Whom thou persecutest: it is hard for thee to kick against the pricks. And he, trembling and astonished, said, Lord, what wilt Thou have me to do? And the Lord said to him, Arise, and go into the city, and there it shall be told thee what thou must do. Now the men who went in company with him, stood amazed, hearing indeed a voice, but seeing no man. And Saul arose from the ground, and when his eyes were opened, he saw nothing. But they, leading him by the hand, brought him to Damascus. And he was there three days without sight; and neither did eat nor drink. Now there was a certain disciple at Damascus, named Ananias: and the Lord said to him in a vision, Ananias. And he said, Behold, I am here, Lord. And the Lord said to him, Arise, and go into the street that is called Straight, and seek in the house of Judas one named Saul of Tarsus; for behold, he prayeth. (And he saw a man named Ananias coming in, and putting his hands upon him, that he might receive his sight.) But Ananias answered, Lord, I have heard by many of this man, how much evil he hath done to Thy saints in Jerusalem: and here be hath authority from the Chief priests to bind all that invoke Thy Name. And the Lord said to him, Go thy way; for this man is to me a chosen vessel, to carry my Name before the Gentiles, and kings, and the children of Israel. For I will shew him how great things he must suffer for my Name's sake. And Ananias went his way. and entered into the house, and laying bin hands upon him, said, Brother Saul, the Lord Jesus hath sent me. He that appeared to thee is the way as thou camest, that thou mayest receive thy sight, and be filled with the Holy Ghost. And immediately there fell from his eyes as it were scales, and he received his sight; and rising up, he was baptized. And when he had taken meat, he was strengthened. And he was with the disciples that were at Damascus for nome days. And immediately he preached Jesus in the synagogues, that He is the Son of God. And all that heard him were amazed, and said, Is not this he who persecuted in Jerusalem those that called upon this Name: and came hither for that intent, that he might carry them bound to the chief priests? But Saul increased much more in strength, and confounded the Jews that dwelt at Damascus, affirming that this is the Christ.",
+      "text": "Acts 9. IN those days, Saul, as yet breathing threatenings and slaughter against the disciples of the Lord, went to the High Priest, and asked of him letters to Damascus, to the synagogues, that if he found any men and women of this way, he might bring them bound to Jerusalem. And as he went on his journey, it came to pass that he drew nigh to Damascus: and suddenly a light from heaven shined round about him. And falling on the ground, he heard a voice saying to him, Saul, Saul, why persecutest thou me? Who said, Who art thou, Lord? And He said, I am Jesus, Whom thou persecutest: it is hard for thee to kick against the pricks. And he, trembling and astonished, said, Lord, what wilt Thou have me to do? And the Lord said to him, Arise, and go into the city, and there it shall be told thee what thou must do. Now the men who went in company with him, stood amazed, hearing indeed a voice, but seeing no man. And Saul arose from the ground, and when his eyes were opened, he saw nothing. But they, leading him by the hand, brought him to Damascus. And he was there three days without sight; and neither did eat nor drink. Now there was a certain disciple at Damascus, named Ananias: and the Lord said to him in a vision, Ananias. And he said, Behold, I am here, Lord. And the Lord said to him, Arise, and go into the street that is called Straight, and seek in the house of Judas one named Saul of Tarsus; for behold, he prayeth. (And he saw a man named Ananias coming in, and putting his hands upon him, that he might receive his sight.) But Ananias answered, Lord, I have heard by many of this man, how much evil he hath done to Thy saints in Jerusalem: and here he hath authority from the Chief Priests to bind all that invoke Thy Name. And the Lord said to him, Go thy way; for this man is to me a chosen vessel, to carry my Name before the Gentiles, and kings, and the children of Israel. For I will shew him how great things he must suffer for my Name's sake. And Ananias went his way, and entered into the house, and laying his hands upon him, said, Brother Saul, the Lord Jesus hath sent me, He that appeared to thee in the way as thou camest, that thou mayest receive thy sight, and be filled with the Holy Ghost. And immediately there fell from his eyes as it were scales, and he received his sight; and rising up, he was baptized. And when he had taken meat, he was strengthened. And he was with the disciples that were at Damascus for some days. And immediately he preached Jesus in the synagogues, that He is the Son of God. And all that heard him were amazed, and said, Is not this he who persecuted in Jerusalem those that called upon this Name: and came hither for that intent, that he might carry them bound to the Chief Priests? But Saul increased much more in strength, and confounded the Jews that dwelt at Damascus, affirming that this is the Christ.",
       "notes": [
-        "Epistle: Acts 9:1-22",
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+        "Epistle: Acts 9:1-22"
       ],
       "citations": [
         {
@@ -3062,11 +2891,8 @@
       "mass_id": "sancti.01_25_conversion_of_st_paul",
       "title": "Gradual",
       "latin_incipit": "Qui operatus est Petro",
-      "latin_text": "Qui operatus est Petro in apostolatum, operatus est et mihi inter gentes: et cognoverunt gratiam Dei, quae data est mihi. V. Gratia Dei in me vacua non fuit: sed gratia ejus semper in me manet. Alleluia, alleluia. V. Magnus sanctus Paulus, vas electionis, vere dignus est gloriificari, qui et meruit thronum duodecimum possidere. Alleluia.",
-      "text": "He that wrought in Peter to the apostleship, wrought in me also among the Gentiles, and they have known the grace of God which is given to me. V. The grace of God in me hath not been void: but His grace remaineth always in me. Alleluia, alleluia. V. Great is Saint Paul, a chosen vessel, truly to be worthily glorified, who also deserved to possess the twelfth throne. Alleluia.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "latin_text": "Qui operatus est Petro in apostolatum, operatus est et mihi inter Gentes, et cognoverunt gratiam Dei, quae data est mihi. Gratia Dei in me vacua non fuit: sed gratia ejus semper in me manet. Alleluia, alleluia. Magnus sanctus Paulus, vas electionis, vere digne est glorificandus, qui et meruit thronum duodecimum possidere. Alleluia.",
+      "text": "He that wrought in Peter to the apostleship, wrought in me also among the Gentiles, and they have known the grace of God which is given to me. The grace of God in me hath not been void: but His grace remaineth always in me. Alleluia, alleluia. Great is Saint Paul, a chosen vessel, truly is he to be worthily glorified, who also deserved to possess the twelfth throne. Alleluia."
     },
     {
       "id": "roman-missal:sancti.01_25_conversion_of_st_paul.tract",
@@ -3074,45 +2900,28 @@
       "title": "Tract",
       "latin_incipit": "Tu es vas electionis",
       "rubrics": [
-        "After Septuagesima the Tract is said instead of the Gradual verse and Alleluia."
+        "From Septuagesima to Easter the Gradual is said up to the asterisk, then the Tract."
       ],
-      "latin_text": "Tu es vas electionis, sancte Paule Apostole: vere dignus es gloriificari. V. Praedicator veritatis et Doctor gentium, in fide et veritate. V. Per te omnes gentes cognoverunt gratiam Dei. V. Intercede pro nobis ad Deum qui te elegit.",
-      "text": "Thou art a chosen vessel, O holy Apostle Paul: truly thou art worthy to be glorified. V. Preacher of truth, and Teacher of the Gentiles, in faith and truth. V. Through thee all the Gentiles have known the grace of God. V. Intercede for us to God Who chose thee.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "latin_text": "Tu es vas electionis, sancte Paule Apostole: vere digne es glorificandus. Praedicator veritatis et Doctor Gentium, in fide et veritate. Per te omnes Gentes cognoverunt gratiam Dei. Intercede pro nobis ad Deum qui te elegit.",
+      "text": "Thou art a chosen vessel, O holy Apostle Paul: truly art thou worthily to be glorified. Preacher of truth, and Teacher of the Gentiles, in faith and truth. Through thee have all the Gentiles known the grace of God. Intercede for us to God Who chose thee."
     },
     {
       "id": "roman-missal:sancti.01_25_conversion_of_st_paul.gospel",
       "mass_id": "sancti.01_25_conversion_of_st_paul",
       "title": "Gospel (Reference)",
-      "text": "Gospel, Matt. 19. At that time, Peter said to Jesus, &c.",
+      "text": "Gospel, At that time, Peter said to Jesus &c., page 338.",
       "citations": [
         {
-          "raw": "Matt chap. 19",
-          "label": "Matthew 19",
-          "scheme": "vulgate",
-          "osis": "Matt",
-          "chapter": 19,
-          "granularity": "chapter",
-          "target": "douay-rheims:Matt.19",
-          "targets": [
-            "douay-rheims:Matt.19"
-          ]
+          "target": "roman-missal:commune.abbots.gospel",
+          "label": "Roman Missal p. 338"
         }
-      ],
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
       ]
     },
     {
       "id": "roman-missal:sancti.01_25_conversion_of_st_paul.offertory",
       "mass_id": "sancti.01_25_conversion_of_st_paul",
       "title": "Offertory (Reference)",
-      "text": "Offertory, Mihi autem, &c., No. 1, page 297.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Offert., Mihi autem &c., No. 1, page 297.",
       "citations": [
         {
           "target": "roman-missal:commune.apostles.introit",
@@ -3123,14 +2932,8 @@
     {
       "id": "roman-missal:sancti.01_25_conversion_of_st_paul.secret",
       "mass_id": "sancti.01_25_conversion_of_st_paul",
-      "title": "Secret",
-      "rubrics": [
-        "Commemoration of St. Peter, May the prayer, &c., page 391. Preface, No. 11, page 18."
-      ],
-      "text": "SANCTIFY, O Lord, through the prayers of Thine Apostle Paul, the gifts of Thy people: that those which, through Thine ordaining, are already pleasing unto Thee, may become more pleasing by his intercession.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "title": "Secret (Reference)",
+      "text": "Secret, Sanctify, O Lord, followed by Commem. of St. Peter, May the prayer, both on page 391. Preface, No. 11, page 18.",
       "citations": [
         {
           "target": "roman-missal:sancti.01_18_st_peters_chair_at_rome.collect",
@@ -3148,40 +2951,39 @@
       "title": "Communion",
       "latin_incipit": "Amen dico vobis quod",
       "latin_text": "Amen dico vobis, quod vos qui reliquistis omnia, et secuti estis me, centuplum accipietis: et vitam aeternam possidebitis.",
-      "text": "Amen I say unto you, that ye who have left all things, and have followed Me, shall receive an hundredfold: and shall possess everlasting life.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "Amen I say unto you, that ye who have left all things, and have followed me, shall receive an hundredfold: and possess everlasting life."
     },
     {
       "id": "roman-missal:sancti.01_25_conversion_of_st_paul.postcommunion",
       "mass_id": "sancti.01_25_conversion_of_st_paul",
-      "title": "Post-Communion",
-      "rubrics": [
-        "Commemoration of St. Peter, May the Gifts, &c."
-      ],
-      "text": "SANCTIFIED, O Lord, by this Mystery of salvation, we beseech Thee, that he, under whose patronage Thou hast vouchsafed to place us, may not fail to pray for us.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+      "title": "Post-Communion (Reference)",
+      "text": "P. Com., Sanctified; followed by Commem. of St. Peter, May the Gift, both on page 392.",
+      "citations": [
+        {
+          "target": "roman-missal:sancti.01_18_st_peters_chair_at_rome.collect",
+          "label": "Proper of the Saints p. 392"
+        }
       ]
     },
     {
       "id": "roman-missal:sancti.01_26_st_polycarp.mass_reference",
       "mass_id": "sancti.01_26_st_polycarp",
       "title": "Mass Reference",
-      "text": "Mass, Sacerdotes, with the following exceptions:",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+      "text": "Mass, Sacerdotes, page 301, with the following exceptions:",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_2.introit",
+          "label": "Roman Missal p. 301"
+        }
       ]
     },
     {
       "id": "roman-missal:sancti.01_26_st_polycarp.epistle",
       "mass_id": "sancti.01_26_st_polycarp",
       "title": "Epistle",
-      "text": "1 John 3. DEARLY beloved: Whosoever is not just, is not./ of God, nor he that loveth not his brother. For this is the declaration, which ye have heard from the beginning, That ye should love one another. Not as Cain, who was of the wicked one, and slew his brother. And wherefore slew he him? Because his own works were wicked: and his brother's just. Wonder not, brethren, in the world hate you. We know that we have passed from death to life, because we love the brethren. He that loveth not, abideth in death. Whosoever hateth his brother, is a murderer. And ye know that no murderer hath eternal life abiding in himself. In this have we known the charity of God, because He hath laid down His life for us: and we ought to lay down our lives for the brethren.",
+      "text": "1 John 3. DEARLY beloved: Whosoever is not just, is not of God, nor he that loveth not his brother. For this is the declaration, which ye have heard from the beginning, That ye should love one another. Not as Cain, who was of the wicked one, and slew his brother. And wherefore slew he him? Because his own works were wicked: and his brother's just. Wonder not, brethren, if the world hate you. We know that we have passed from death to life, because we love the brethren. He that loveth not, abideth in death. Whosoever hateth his brother, is a murderer. And ye know that no murderer hath eternal life abiding in himself. In this have we known the charity of God, because He hath laid down His life for us: and we ought to lay down our lives for the brethren.",
       "notes": [
-        "Epistle: 1 John 3:10-19",
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+        "Epistle: 1 John 3:10-19"
       ],
       "citations": [
         {
@@ -3209,17 +3011,26 @@
       ]
     },
     {
-      "id": "roman-missal:sancti.01_26_st_polycarp.offertory",
+      "id": "roman-missal:sancti.01_26_st_polycarp.gospel",
       "mass_id": "sancti.01_26_st_polycarp",
-      "title": "Offertory (Reference)",
-      "text": "Offertory text beginning \"There is nothing\", page 306. Post-Communion, Refreshed.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "title": "Gospel (Reference)",
+      "text": "Gospel, There is nothing, p. 305.",
       "citations": [
         {
-          "target": "roman-missal:commune.one_martyr_easter.offertory",
-          "label": "Roman Missal p. 306"
+          "target": "roman-missal:commune.one_martyr_not_bishop_2.gospel",
+          "label": "Roman Missal p. 305"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.01_26_st_polycarp.postcommunion",
+      "mass_id": "sancti.01_26_st_polycarp",
+      "title": "Post-Communion (Reference)",
+      "text": "P. Com., Refreshed, p. 301.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_2.postcommunion",
+          "label": "Roman Missal p. 301"
         }
       ]
     },
@@ -3228,9 +3039,6 @@
       "mass_id": "sancti.01_27_st_john_chrysostom",
       "title": "Mass Reference",
       "text": "Mass, In medio, page 327; the following excepted:",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
       "citations": [
         {
           "target": "roman-missal:commune.confessor_bishop_2.introit",
@@ -3242,27 +3050,42 @@
       "id": "roman-missal:sancti.01_27_st_john_chrysostom.collect",
       "mass_id": "sancti.01_27_st_john_chrysostom",
       "title": "Collect",
-      "text": "MAY Thy heavenly grace, we beseech Thee, O Lord, expand Thy Church: that Church which Thou wert pleased to adorn by the glorious merits and teaching of blessed John Chrysostom, Thy Confessor and Pontiff. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+      "text": "MAY Thy heavenly grace, we beseech Thee, O Lord, expand Thy Church: that Church which Thou wert pleased to adorn by the glorious merits and teaching of blessed John Chrysostom, Thy Confessor and Pontiff. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.01_27_st_john_chrysostom.epistle",
+      "mass_id": "sancti.01_27_st_john_chrysostom",
+      "title": "Epistle (Reference)",
+      "text": "Epistle, No. 3, page 328.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.doctors.introit",
+          "label": "Roman Missal p. 328"
+        }
       ]
     },
     {
       "id": "roman-missal:sancti.01_27_st_john_chrysostom.gradual",
       "mass_id": "sancti.01_27_st_john_chrysostom",
       "title": "Gradual (Reference)",
-      "text": "Gradual, No. 2, with the verse before Septuagesima, and the Tract, Beatus vir, after.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+      "text": "Gradual, No. 2, page 329, with special 3rd verse if before Septuagesima, and Tract, Beatus vir, if after.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.doctors.introit",
+          "label": "Roman Missal p. 329"
+        }
       ]
     },
     {
       "id": "roman-missal:sancti.01_27_st_john_chrysostom.offertory",
       "mass_id": "sancti.01_27_st_john_chrysostom",
       "title": "Offertory (Reference)",
-      "text": "Offertory, Justus ut palma, and Communion, Fidelis.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+      "text": "Offert., Justus ut palma, and Comm., Fidelis, page 331.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.doctors.offertory",
+          "label": "Roman Missal p. 331"
+        }
       ]
     },
     {
@@ -3270,9 +3093,6 @@
       "mass_id": "sancti.01_23_st_raymund_of_pennafort",
       "title": "Mass Reference",
       "text": "Mass, Os justi, page 331, the Collect excepted.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
       "citations": [
         {
           "target": "roman-missal:commune.doctors.collect",
@@ -3285,15 +3105,12 @@
       "mass_id": "sancti.01_23_st_raymund_of_pennafort",
       "title": "Collect",
       "rubrics": [
-        "Jan. 24 to 27, see pp. 395 to 398."
+        "Jan. 24 to 27; see pp. 395 to 398."
       ],
       "text": "O GOD, Who didst choose blessed Raymund to be a distinguished minister of the Sacrament of Penance, and didst marvellously lead him through the waves of the sea: grant that we, through his intercession, may be enabled to bring forth worthy fruits of penance, and to reach the port of everlasting salvation. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
       "citations": [
         {
-          "target": "roman-missal:sancti.01_24_st_timothy.mass_reference",
+          "target": "roman-missal:sancti.01_22_sts_vincent_and_anastasius.mass_reference",
           "label": "Proper of the Saints p. 395"
         }
       ]
@@ -3302,10 +3119,7 @@
       "id": "roman-missal:sancti.01_28_second_feast_of_st_agnes.mass_reference",
       "mass_id": "sancti.01_28_second_feast_of_st_agnes",
       "title": "Mass Reference",
-      "text": "Where the feast on Jan. 28 is kept as the Second Feast of St. Agnes, the Mass is as follows: Vultum tuum, page 346.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Where the feast on Jan. 28 is kept as the Second Feast of St. Agnes, it is as follows: Introit, Vultum tuum, page 346.",
       "citations": [
         {
           "target": "roman-missal:commune.virgin_not_martyr_2.introit",
@@ -3317,19 +3131,13 @@
       "id": "roman-missal:sancti.01_28_second_feast_of_st_agnes.collect",
       "mass_id": "sancti.01_28_second_feast_of_st_agnes",
       "title": "Collect",
-      "text": "O GOD, Who year by year gladdenest us by the festival of blessed Agnes Thy Virgin and Martyr, grant that we, who venerate her by this Office, may likewise follow the example of her godly behaviour. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "O GOD, Who year by year gladdenest us by the festival of blessed Agnes Thy Virgin and Martyr, grant that we, who venerate her by this Office, may likewise follow the example of her godly behaviour. Through &c."
     },
     {
       "id": "roman-missal:sancti.01_28_second_feast_of_st_agnes.epistle",
       "mass_id": "sancti.01_28_second_feast_of_st_agnes",
       "title": "Epistle (Reference)",
-      "text": "Epistle, Brethren, He that glorieth, &c., and Gradual, Specie tua, &c., page 344.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Epistle, Brethren, He that glorieth &c., and Gradual, Specie tua &c., page 344.",
       "citations": [
         {
           "target": "roman-missal:commune.virgin_not_martyr_1.gradual",
@@ -3341,10 +3149,10 @@
       "id": "roman-missal:sancti.01_28_second_feast_of_st_agnes.gospel",
       "mass_id": "sancti.01_28_second_feast_of_st_agnes",
       "title": "Gospel (Reference)",
-      "text": "Gospel, Matt. 13.",
+      "text": "Gospel, Matt. 13, page 342.",
       "citations": [
         {
-          "raw": "Matt chap. 13",
+          "raw": "Matt. 13",
           "label": "Matthew 13",
           "scheme": "vulgate",
           "osis": "Matt",
@@ -3354,20 +3162,18 @@
           "targets": [
             "douay-rheims:Matt.13"
           ]
+        },
+        {
+          "target": "roman-missal:commune.virgin_martyr_2.gospel",
+          "label": "Roman Missal p. 342"
         }
-      ],
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
       ]
     },
     {
       "id": "roman-missal:sancti.01_28_second_feast_of_st_agnes.offertory",
       "mass_id": "sancti.01_28_second_feast_of_st_agnes",
       "title": "Offertory (Reference)",
-      "text": "Offertory, page 343.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Offert., Diffusa, page 343.",
       "citations": [
         {
           "target": "roman-missal:commune.virgin_martyr_2.offertory",
@@ -3379,28 +3185,31 @@
       "id": "roman-missal:sancti.01_28_second_feast_of_st_agnes.secret",
       "mass_id": "sancti.01_28_second_feast_of_st_agnes",
       "title": "Secret",
-      "text": "MAY an abundant blessing, we beseech Thee, O Lord, descend upon this Sacrifice; and both mercifully work out our sanctification, and give us joy on the festival of Thy Martyr. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
+      "text": "MAY an abundant blessing, we beseech Thee, O Lord, descend upon this Sacrifice; and both mercifully work out our sanctification, and give us joy on this festival of Thy Martyrs. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.01_28_second_feast_of_st_agnes.communion",
+      "mass_id": "sancti.01_28_second_feast_of_st_agnes",
+      "title": "Communion (Reference)",
+      "text": "Comm., Simile est regnum &c., page 347.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.virgin_not_martyr_2.communion",
+          "label": "Roman Missal p. 347"
+        }
       ]
     },
     {
       "id": "roman-missal:sancti.01_28_second_feast_of_st_agnes.postcommunion",
       "mass_id": "sancti.01_28_second_feast_of_st_agnes",
       "title": "Post-Communion",
-      "text": "WE have received, O Lord, the votive Sacraments of this yearly festival: grant, we beseech Thee, that they may confer upon us remedies both of this temporal life and of the life eternal. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "WE have received, O Lord, the Sacraments offered on this yearly festival: grant, we beseech Thee, that they may confer upon us the remedies both of this and of everlasting life. Through &c."
     },
     {
       "id": "roman-missal:sancti.01_29_st_francis_of_sales.mass_reference",
       "mass_id": "sancti.01_29_st_francis_of_sales",
       "title": "Mass Reference",
-      "text": "Mass, In medio, page 327; the following excepted:",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Mass, In medio, page 327; (Epistle, No. 3; Gradual, Offert., and Comm., as given in the first places).",
       "citations": [
         {
           "target": "roman-missal:commune.confessor_bishop_2.introit",
@@ -3412,23 +3221,17 @@
       "id": "roman-missal:sancti.01_29_st_francis_of_sales.collect",
       "mass_id": "sancti.01_29_st_francis_of_sales",
       "title": "Collect",
-      "text": "O GOD, Who for the salvation of souls wert pleased that blessed Francis Thy Confessor and Pontiff should become all things to all men: mercifully grant that we, filled with the sweetness of Thy love, may, by following his counsels, and by the help of his merits, attain unto everlasting joys. Through &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "O GOD, Who for the salvation of souls wert pleased that blessed Francis Thy Confessor and Pontiff should become all things to all men: grant mercifully, that we, filled by the sweetness of Thy love, may, by following his counsels, and by the help of his merits, attain unto everlasting joys. Through &c."
     },
     {
       "id": "roman-missal:sancti.01_30_st_martina.mass_reference",
       "mass_id": "sancti.01_30_st_martina",
       "title": "Mass Reference",
-      "text": "Mass, Loquebar, page 338.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Mass, Loquebar, page 339.",
       "citations": [
         {
-          "target": "roman-missal:commune.abbots.introit",
-          "label": "Roman Missal p. 338"
+          "target": "roman-missal:commune.virgin_martyr_1.introit",
+          "label": "Roman Missal p. 339"
         }
       ]
     },
@@ -3436,14 +3239,11 @@
       "id": "roman-missal:sancti.01_31_st_peter_nolasco.mass_reference",
       "mass_id": "sancti.01_31_st_peter_nolasco",
       "title": "Mass Reference",
-      "text": "Mass, Justus ut palma, page 334, excepting as follows:",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ],
+      "text": "Mass, Justus ut palma, page 335, except:",
       "citations": [
         {
-          "target": "roman-missal:commune.confessor_not_bishop_1.introit",
-          "label": "Roman Missal p. 334"
+          "target": "roman-missal:commune.confessor_not_bishop_2.introit",
+          "label": "Roman Missal p. 335"
         }
       ]
     },
@@ -3451,10 +3251,7 @@
       "id": "roman-missal:sancti.01_31_st_peter_nolasco.collect",
       "mass_id": "sancti.01_31_st_peter_nolasco",
       "title": "Collect",
-      "text": "O GOD, Who didst divinely inspire blessed Peter, that, following the example of Thy charity, he should, for the ransoming of the faithful, enrich Thy Church with a new Offspring: grant, by his intercession, that we, set free from the thraldom of sin, may enjoy never-ending liberty in our heavenly home. Who livest &c.",
-      "notes": [
-        "Transcription status: reconstructed. The scan text layer is too damaged here, so this text was rebuilt from surviving OCR tokens plus standard pre-1931 Roman Missal wording and is not a verified transcription. Proofread against the page images."
-      ]
+      "text": "O GOD, Who didst divinely inspire blessed Peter that, following the example of Thy charity, he should, for the ransoming of the faithful, enrich Thy Church with a new Offspring: grant, by his intercession, that we, set free from the thraldom of sin, may enjoy never-ending liberty in our heavenly home. O Thou that livest &c."
     }
   ]
 }
