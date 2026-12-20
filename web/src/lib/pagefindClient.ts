@@ -33,6 +33,7 @@ const PUBLIC_DOMAIN_WORK_TITLES: Record<string, string> = {
   "douay-rheims": "Douay-Rheims Catholic Bible (1899)",
   "baltimore-catechism": "Baltimore Catechism No. 3 (1885)",
   "catechism-of-trent": "Catechism of the Council of Trent (1923)",
+  "roman-missal": "The Roman Missal (1913/1920 Westminster Edition)",
 };
 
 export function getDefaultPagefindUrl(): string {

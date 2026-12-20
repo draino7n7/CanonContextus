@@ -1,5 +1,8 @@
+import { formatMissalFeastDate } from "../components/renderers/RomanMissalRenderer";
 import type { StaticDataClient } from "../data/client";
 import type {
+  NodeWorkTocData,
+  TocSectionEntry,
   VersificationBookEntry,
   VersificationBundleData,
   VersificationScheme,
@@ -9,8 +12,13 @@ import type {
   CatechismJumpContext,
   JumpCandidate,
   JumpSchemeMode,
+  MissalJumpContext,
 } from "../types/search";
 import { splitCanonicalNodeId } from "./hashRouter";
+import {
+  buildFeastDateSearchTokens,
+  normalizeMissalSearchText,
+} from "./missalToc";
 import { getWorkDisplayMeta } from "./workMeta";
 
 const ROMAN_PREFIX_MAP: Record<string, string> = {
@@ -1572,22 +1580,1030 @@ export function resolveCatechismJump(
   return [];
 }
 
+const ROMAN_MISSAL_WORK = "roman-missal";
+const ROMAN_MISSAL_DEFAULT_TITLE =
+  "The Roman Missal (1913/1920 Westminster Edition)";
+const MAX_MISSAL_CANDIDATES = 8;
+
+const MISSAL_PREFIX_RE =
+  /^(?:(?:roman\s+)?missal|(?:mass|feast)\s+(?:of|for)(?:\s+the)?)\s+(.+)$/i;
+const MISSAL_BARE_RE = /^(?:roman\s+)?missal$/i;
+const ORDO_PREFIX_RE =
+  /^(?:(?:roman\s+)?missal\s+)?(?:ordo(?:\s+missae)?|ordinary(?:\s+of\s+the\s+mass)?)(?:\s+(.+))?$/i;
+
+const MISSAL_STOP_WORDS = new Set(["of", "the", "in", "for", "and", "a", "an", "to"]);
+
+interface MissalNamedTarget {
+  phrases: readonly string[];
+  nodeId: string;
+  chunkId: string;
+  label: string;
+  subtitle: string;
+  note?: string;
+}
+
+const MISSAL_NAMED_ALIASES: readonly MissalNamedTarget[] = [
+  {
+    phrases: ["dies irae", "dies irae dies illa"],
+    nodeId: "roman-missal:votive.requiem.sequence_01",
+    chunkId: "votive.requiem",
+    label: "Dies irae (Requiem Sequence)",
+    subtitle: "Masses for the Dead",
+  },
+  {
+    phrases: ["stabat mater", "stabat mater dolorosa"],
+    nodeId: "roman-missal:sancti.09_15_seven_sorrows_bvm.sequence_01",
+    chunkId: "sancti.09_15_seven_sorrows_bvm",
+    label: "Stabat Mater dolorosa (Sequence)",
+    subtitle: "Seven Sorrows of the B. V. Mary (September 15)",
+  },
+  {
+    phrases: ["lauda sion", "lauda sion salvatorem"],
+    nodeId: "roman-missal:corpus_christi.sequence_01",
+    chunkId: "corpus_christi",
+    label: "Lauda, Sion, Salvatorem (Sequence)",
+    subtitle: "Feast of Corpus Christi",
+  },
+  {
+    phrases: ["veni sancte spiritus"],
+    nodeId: "roman-missal:pentecost.sequence_01",
+    chunkId: "pentecost",
+    label: "Veni, Sancte Spiritus (Sequence)",
+    subtitle: "Whit-Sunday (Pentecost)",
+  },
+  {
+    phrases: ["victimae paschali", "victimae paschali laudes"],
+    nodeId: "roman-missal:easter_sunday.sequence_01",
+    chunkId: "easter_sunday",
+    label: "Victimae paschali laudes (Sequence)",
+    subtitle: "Easter Sunday",
+  },
+];
+
+// Fixed Christmas/Epiphany feasts whose Temporal mass_index entries omit feast_date
+const MISSAL_FIXED_TEMPORAL_ALIASES: readonly MissalNamedTarget[] = [
+  {
+    phrases: ["christmas", "christmas day", "nativity", "dec 25", "december 25", "12 25"],
+    nodeId: "roman-missal:christmas_day.intro",
+    chunkId: "christmas_day",
+    label: "Christmas Day (Nativity of Our Lord, Third Mass)",
+    subtitle: "December 25",
+  },
+  {
+    phrases: ["christmas", "christmas midnight", "midnight mass", "dec 25", "december 25", "12 25"],
+    nodeId: "roman-missal:christmas_midnight.intro",
+    chunkId: "christmas_midnight",
+    label: "Christmas Midnight Mass (First Mass)",
+    subtitle: "December 25",
+  },
+  {
+    phrases: ["christmas", "christmas dawn", "dec 25", "december 25", "12 25"],
+    nodeId: "roman-missal:christmas_dawn.intro",
+    chunkId: "christmas_dawn",
+    label: "Christmas Dawn Mass (Second Mass)",
+    subtitle: "December 25",
+  },
+  {
+    phrases: ["jan 1", "january 1", "01 01", "1 1"],
+    nodeId: "roman-missal:circumcision.intro",
+    chunkId: "circumcision",
+    label: "The Circumcision and Octave-Day of the Nativity",
+    subtitle: "January 1",
+  },
+  {
+    phrases: ["jan 6", "january 6", "01 06", "1 6"],
+    nodeId: "roman-missal:epiphany.intro",
+    chunkId: "epiphany",
+    label: "Epiphany of the Lord",
+    subtitle: "January 6",
+  },
+];
+
+const MISSAL_DATE_MONTH_RE =
+  /^(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)$/i;
+
+function isDateLikeMissalQuery(rawSubQuery: string): boolean {
+  const cleaned = normalizeMissalSearchText(rawSubQuery).replace(/\.(\s|$)/g, "$1").trim();
+  if (/^\d{1,2}[-/]\d{1,2}$/.test(cleaned)) {
+    return true;
+  }
+  const monthFirst = /^([a-z]+)\s+(\d{1,2})$/.exec(cleaned);
+  if (monthFirst && MISSAL_DATE_MONTH_RE.test(monthFirst[1])) {
+    return true;
+  }
+  const dayFirst = /^(\d{1,2})\s+([a-z]+)$/.exec(cleaned);
+  if (dayFirst && MISSAL_DATE_MONTH_RE.test(dayFirst[2])) {
+    return true;
+  }
+  return false;
+}
+
+const ORDO_SUBSECTION_TARGETS: readonly MissalNamedTarget[] = [
+  {
+    phrases: ["asperges", "asperges me"],
+    nodeId: "roman-missal:ordo.asperges.01_asperges_me",
+    chunkId: "ordo.asperges",
+    label: "Asperges Me",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["vidi aquam"],
+    nodeId: "roman-missal:ordo.asperges.02_vidi_aquam",
+    chunkId: "ordo.asperges",
+    label: "Vidi Aquam (Paschaltide)",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: [
+      "preparatory",
+      "prayers at the foot of the altar",
+      "foot of the altar",
+      "introibo",
+      "judica me",
+    ],
+    nodeId: "roman-missal:ordo.preparatory.01_prayers_at_foot_of_altar",
+    chunkId: "ordo.preparatory",
+    label: "Prayers at the Foot of the Altar",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["confiteor", "absolution"],
+    nodeId: "roman-missal:ordo.preparatory.02_confiteor_and_absolution",
+    chunkId: "ordo.preparatory",
+    label: "Confiteor and Absolution",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["kyrie", "kyrie eleison", "introit"],
+    nodeId: "roman-missal:ordo.preparatory.03_introit_and_kyrie",
+    chunkId: "ordo.preparatory",
+    label: "Introit Rubrics and Kyrie Eleison",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["gloria", "gloria in excelsis", "gloria in excelsis deo"],
+    nodeId: "roman-missal:ordo.preparatory.04_gloria_in_excelsis",
+    chunkId: "ordo.preparatory",
+    label: "Gloria in Excelsis Deo",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["additional collects", "collects"],
+    nodeId: "roman-missal:ordo.preparatory.05_additional_collects",
+    chunkId: "ordo.preparatory",
+    label: "Additional Collects (1-13)",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["munda cor", "munda cor meum"],
+    nodeId: "roman-missal:ordo.preparatory.06_epistle_and_gospel_prayers",
+    chunkId: "ordo.preparatory",
+    label: "Epistle Rubrics, Munda Cor Meum, and Gospel",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["credo", "creed", "nicene creed"],
+    nodeId: "roman-missal:ordo.preparatory.07_nicene_creed",
+    chunkId: "ordo.preparatory",
+    label: "The Nicene Creed (Credo)",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["offertory", "suscipe sancte pater", "offering of the host"],
+    nodeId: "roman-missal:ordo.offertory.01_offertory_verse_and_host",
+    chunkId: "ordo.offertory",
+    label: "Offertory and Offering of the Host",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["lavabo", "washing of hands"],
+    nodeId: "roman-missal:ordo.offertory.04_lavabo",
+    chunkId: "ordo.offertory",
+    label: "At the Lavabo (Washing of Hands)",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["orate fratres", "suscipe sancta trinitas"],
+    nodeId:
+      "roman-missal:ordo.offertory.05_suscipe_sancta_trinitas_and_orate_fratres",
+    chunkId: "ordo.offertory",
+    label: "Suscipe, Sancta Trinitas and Orate, Fratres",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["additional secrets", "secrets", "secret"],
+    nodeId: "roman-missal:ordo.offertory.06_additional_secrets",
+    chunkId: "ordo.offertory",
+    label: "Secret Prayer Rubric and Additional Secrets (1-13)",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["preface", "prefaces", "sursum corda"],
+    nodeId: "roman-missal:ordo.prefaces.00_dialogue",
+    chunkId: "ordo.prefaces",
+    label: "The Prefaces (Sursum Corda Dialogue)",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["requiem preface", "preface for the dead", "preface dead"],
+    nodeId: "roman-missal:ordo.prefaces.13_requiem",
+    chunkId: "ordo.prefaces",
+    label: "Preface in Masses for the Dead",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["st joseph preface", "joseph preface"],
+    nodeId: "roman-missal:ordo.prefaces.12_st_joseph",
+    chunkId: "ordo.prefaces",
+    label: "Preface of St. Joseph",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["sanctus", "benedictus"],
+    nodeId: "roman-missal:ordo.prefaces.14_sanctus",
+    chunkId: "ordo.prefaces",
+    label: "Sanctus and Benedictus",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["canon", "canon of the mass", "te igitur"],
+    nodeId: "roman-missal:ordo.canon.01_te_igitur_and_memento_living",
+    chunkId: "ordo.canon",
+    label: "The Canon of the Mass (Te Igitur)",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["communicantes"],
+    nodeId: "roman-missal:ordo.canon.02_communicantes",
+    chunkId: "ordo.canon",
+    label: "Communicantes",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["hanc igitur", "quam oblationem"],
+    nodeId: "roman-missal:ordo.canon.03_hanc_igitur_and_quam_oblationem",
+    chunkId: "ordo.canon",
+    label: "Hanc Igitur and Quam Oblationem",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["consecration", "qui pridie"],
+    nodeId: "roman-missal:ordo.canon.04_consecration",
+    chunkId: "ordo.canon",
+    label: "Qui Pridie (The Consecration)",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["elevation", "o pie pellicane", "ave caro christi cara"],
+    nodeId: "roman-missal:ordo.canon.05_elevation_devotions",
+    chunkId: "ordo.canon",
+    label: "Private Devotions at the Elevation",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["unde et memores", "supra quae", "supplices"],
+    nodeId: "roman-missal:ordo.canon.06_unde_et_memores_to_supplices",
+    chunkId: "ordo.canon",
+    label: "Unde et Memores, Supra Quae, and Supplices",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["memento dead", "memento of the dead", "nobis quoque"],
+    nodeId: "roman-missal:ordo.canon.07_memento_dead_and_nobis_quoque",
+    chunkId: "ordo.canon",
+    label: "Memento of the Dead and Nobis Quoque",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["communion", "pater noster", "libera nos", "pax domini"],
+    nodeId: "roman-missal:ordo.communion.01_pater_noster_libera_and_pax",
+    chunkId: "ordo.communion",
+    label: "Pater Noster, Libera Nos, and Communion",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["agnus dei", "domine non sum dignus"],
+    nodeId: "roman-missal:ordo.communion.02_agnus_dei_and_prayers_before_communion",
+    chunkId: "ordo.communion",
+    label: "Agnus Dei and Prayers Before Communion",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["ave verum", "anima christi", "ave verum corpus"],
+    nodeId: "roman-missal:ordo.communion.04_ave_verum_and_anima_christi",
+    chunkId: "ordo.communion",
+    label: "Ave Verum Corpus and Anima Christi",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["concluding", "ablutions", "additional postcommunions"],
+    nodeId: "roman-missal:ordo.concluding.01_ablutions_and_additional_postcommunions",
+    chunkId: "ordo.concluding",
+    label: "Ablutions and Additional Post-Communions",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["dismissal", "ite missa est", "placeat", "final blessing"],
+    nodeId: "roman-missal:ordo.concluding.02_ite_missa_est_placeat_and_blessing",
+    chunkId: "ordo.concluding",
+    label: "Dismissal (Ite, Missa Est) and Final Blessing",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["last gospel", "john 1:1-14"],
+    nodeId: "roman-missal:ordo.concluding.03_last_gospel",
+    chunkId: "ordo.concluding",
+    label: "The Last Gospel (John 1:1-14)",
+    subtitle: "Ordinary of the Mass",
+  },
+  {
+    phrases: ["thanksgiving", "thanksgiving after mass"],
+    nodeId: "roman-missal:ordo.concluding.05_thanksgiving_after_mass",
+    chunkId: "ordo.concluding",
+    label: "Thanksgiving After Mass (Ps. 150)",
+    subtitle: "Ordinary of the Mass",
+  },
+];
+
+const MISSAL_PROPER_PART_QUALIFIERS: ReadonlyArray<{
+  pattern: RegExp;
+  label: string;
+  suffixes: readonly string[];
+}> = [
+  { pattern: /^post[\s-]?communion$/i, label: "Post-Communion", suffixes: ["postcommunion", "postcommunion_1"] },
+  { pattern: /^introit$/i, label: "Introit", suffixes: ["introit"] },
+  { pattern: /^collect$/i, label: "Collect", suffixes: ["collect"] },
+  { pattern: /^epistle$/i, label: "Epistle", suffixes: ["epistle", "lesson"] },
+  { pattern: /^lesson$/i, label: "Lesson", suffixes: ["lesson", "epistle"] },
+  { pattern: /^gradual$/i, label: "Gradual", suffixes: ["gradual"] },
+  { pattern: /^tract$/i, label: "Tract", suffixes: ["tract"] },
+  { pattern: /^alleluia$/i, label: "Alleluia", suffixes: ["alleluia"] },
+  { pattern: /^(?:sequence|seq\.?)$/i, label: "Sequence", suffixes: ["sequence_01", "sequence"] },
+  { pattern: /^gospel$/i, label: "Gospel", suffixes: ["gospel", "gospel_1"] },
+  { pattern: /^offertory$/i, label: "Offertory", suffixes: ["offertory"] },
+  { pattern: /^secret$/i, label: "Secret", suffixes: ["secret", "secret_1"] },
+  { pattern: /^preface$/i, label: "Preface", suffixes: ["preface"] },
+  { pattern: /^communion$/i, label: "Communion", suffixes: ["communion"] },
+  { pattern: /^(?:intro|rubrics)$/i, label: "Rubrics", suffixes: ["intro", "mass_reference"] },
+];
+
+const MISSAL_OVERVIEW_CHUNKS: readonly string[] = [
+  "intro.general_calendar",
+  "ordo.canon",
+  "easter_sunday",
+  "corpus_christi",
+  "votive.requiem",
+  "intro.front_matter",
+];
+
+function normalizeMissalPhrase(value: string): string {
+  return normalizeMissalSearchText(value)
+    .replace(/[^a-z0-9]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function cleanMissalMassTitle(sec: TocSectionEntry): string {
+  const raw = sec.mass_title?.trim() || sec.title.trim();
+  return raw.replace(/:\s*Rubrics(?:\s+and\s+Station)?$/i, "").trim() || raw;
+}
+
+function stripMissalTitlePrefixes(normalizedTitle: string): string {
+  return normalizedTitle
+    .replace(/^(?:the\s+)?feast\s+of\s+(?:the\s+)?/, "")
+    .replace(/^the\s+/, "")
+    .trim();
+}
+
+function formatMissalLocalPartLabel(localId: string, chunkId: string): string {
+  const prefix = `${chunkId}.`;
+  if (!localId.startsWith(prefix)) {
+    return localId;
+  }
+  const part = localId.slice(prefix.length).replace(/^\d+_/, "");
+  return part
+    .split("_")
+    .filter(Boolean)
+    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+    .join(" ");
+}
+
+function makeMissalCandidate(
+  nodeId: string,
+  label: string,
+  secondaryParts: readonly string[],
+  workTitle: string,
+  exact: boolean,
+  schemeNote?: string,
+): JumpCandidate {
+  const localId = nodeId.startsWith(`${ROMAN_MISSAL_WORK}:`)
+    ? nodeId.slice(ROMAN_MISSAL_WORK.length + 1)
+    : nodeId;
+  const cleanedParts = secondaryParts.filter((part) => part.trim().length > 0);
+  if (!cleanedParts.includes(localId)) {
+    cleanedParts.push(localId);
+  }
+  return {
+    id: `${nodeId}::liturgy`,
+    kind: "liturgy",
+    work: ROMAN_MISSAL_WORK,
+    workTitle,
+    nodeId,
+    label,
+    secondaryLabel: cleanedParts.join(" | "),
+    schemeNote,
+    matchedScheme: "liturgy",
+    exact,
+    isExternal: false,
+  };
+}
+
+function resolveNamedMissalTarget(
+  target: MissalNamedTarget,
+  context?: MissalJumpContext,
+): JumpCandidate | null {
+  const toc = context?.missalToc;
+  const routes = context?.missalRoutes;
+  const workTitle = toc?.work_title ?? ROMAN_MISSAL_DEFAULT_TITLE;
+  const hasNode = (id: string) =>
+    Boolean(routes && Object.prototype.hasOwnProperty.call(routes.nodes, id));
+
+  let resolvedNodeId: string | null = null;
+  let label = target.label;
+  if (routes) {
+    if (hasNode(target.nodeId)) {
+      resolvedNodeId = target.nodeId;
+    } else if (toc) {
+      const sec = toc.sections.find((s) => s.chunk_id === target.chunkId);
+      if (sec) {
+        resolvedNodeId = sec.first_node_id;
+        label = cleanMissalMassTitle(sec);
+      }
+    }
+  } else if (toc) {
+    const sec = toc.sections.find((s) => s.chunk_id === target.chunkId);
+    if (sec) {
+      resolvedNodeId = target.nodeId;
+    }
+  } else {
+    resolvedNodeId = target.nodeId;
+  }
+
+  if (!resolvedNodeId) {
+    return null;
+  }
+
+  return makeMissalCandidate(
+    resolvedNodeId,
+    label,
+    ["Roman Missal", target.subtitle],
+    workTitle,
+    true,
+    target.note,
+  );
+}
+
+function matchNamedMissalTargets(
+  normPhrase: string,
+  targets: readonly MissalNamedTarget[],
+  allowPrefix: boolean,
+): MissalNamedTarget[] {
+  const exact: MissalNamedTarget[] = [];
+  const prefix: MissalNamedTarget[] = [];
+  for (const target of targets) {
+    let matchedExact = false;
+    let matchedPrefix = false;
+    for (const phrase of target.phrases) {
+      if (phrase === normPhrase) {
+        matchedExact = true;
+        break;
+      }
+      if (allowPrefix && normPhrase.length >= 3 && phrase.startsWith(normPhrase)) {
+        matchedPrefix = true;
+      }
+    }
+    if (matchedExact) {
+      exact.push(target);
+    } else if (matchedPrefix) {
+      prefix.push(target);
+    }
+  }
+  return exact.length > 0 ? exact : prefix;
+}
+
+function buildMissalSectionCandidate(
+  sec: TocSectionEntry,
+  workTitle: string,
+  exact: boolean,
+  partMatch?: { label: string; suffixes: readonly string[] },
+  context?: MissalJumpContext,
+): JumpCandidate {
+  const routes = context?.missalRoutes;
+  let nodeId = sec.first_node_id;
+  let appliedPartLabel: string | undefined;
+
+  if (partMatch && routes) {
+    for (const suffix of partMatch.suffixes) {
+      const candidateId = `${ROMAN_MISSAL_WORK}:${sec.chunk_id}.${suffix}`;
+      if (Object.prototype.hasOwnProperty.call(routes.nodes, candidateId)) {
+        nodeId = candidateId;
+        appliedPartLabel = partMatch.label;
+        break;
+      }
+    }
+  }
+
+  const baseLabel = cleanMissalMassTitle(sec);
+  const label = appliedPartLabel ? `${baseLabel}: ${appliedPartLabel}` : baseLabel;
+  const secondaryParts: string[] = ["Roman Missal"];
+  const formattedDate = formatMissalFeastDate(sec.feast_date);
+  if (formattedDate) {
+    secondaryParts.push(formattedDate);
+  }
+  if (sec.latin_incipit) {
+    secondaryParts.push(sec.latin_incipit);
+  }
+
+  return makeMissalCandidate(
+    nodeId,
+    label,
+    secondaryParts,
+    workTitle,
+    exact,
+  );
+}
+
+function scoreMissalSection(
+  sec: TocSectionEntry,
+  rawSubQuery: string,
+  normPhrase: string,
+  divisionFilter?: string,
+): number {
+  const rawDateQuery = normalizeMissalSearchText(rawSubQuery);
+  const compactDateQuery = rawDateQuery
+    .replace(/\.(\s|$)/g, "$1")
+    .trim();
+
+  const dateTokens = buildFeastDateSearchTokens(sec.feast_date);
+  if (
+    rawDateQuery &&
+    (dateTokens.includes(rawDateQuery) || dateTokens.includes(compactDateQuery))
+  ) {
+    return 950;
+  }
+
+  // Strictly match feast dates when the user typed a date expression (avoids
+  // "11-02" matching "02-11" or "Nov 2" matching "canticum novum" + "24th").
+  if (isDateLikeMissalQuery(rawSubQuery)) {
+    return 0;
+  }
+
+  if (!normPhrase) {
+    return 0;
+  }
+
+  const rawTitle = cleanMissalMassTitle(sec);
+  const normTitle = normalizeMissalPhrase(rawTitle);
+  const normCoreTitle = stripMissalTitlePrefixes(normTitle);
+  const normMassTitle = sec.mass_title
+    ? normalizeMissalPhrase(sec.mass_title)
+    : "";
+  const normChunkId = normalizeMissalPhrase(sec.chunk_id);
+  const normIncipit = sec.latin_incipit
+    ? normalizeMissalPhrase(sec.latin_incipit)
+    : "";
+  // Exclude the shared division prefix ("The Ordinary and Canon of the Mass >")
+  // so Ordo Canon does not match unrelated Ordinary sections.
+  const leafBreadcrumb =
+    divisionFilter === "ordo" || sec.breadcrumb.includes(">")
+      ? sec.breadcrumb.slice(sec.breadcrumb.lastIndexOf(">") + 1).trim()
+      : sec.breadcrumb;
+  const normLeafBreadcrumb = normalizeMissalPhrase(leafBreadcrumb);
+
+  if (
+    normChunkId === normPhrase ||
+    normTitle === normPhrase ||
+    normCoreTitle === normPhrase ||
+    (normMassTitle && normMassTitle === normPhrase)
+  ) {
+    return 1000;
+  }
+
+  if (normIncipit && normIncipit === normPhrase) {
+    return 900;
+  }
+
+  if (
+    normCoreTitle.startsWith(normPhrase) ||
+    normTitle.startsWith(normPhrase) ||
+    (normMassTitle && normMassTitle.startsWith(normPhrase))
+  ) {
+    return 880;
+  }
+
+  if (normIncipit && normIncipit.startsWith(normPhrase)) {
+    return 860;
+  }
+
+  if (
+    normTitle.includes(normPhrase) ||
+    normCoreTitle.includes(normPhrase) ||
+    (normMassTitle && normMassTitle.includes(normPhrase))
+  ) {
+    return 800;
+  }
+
+  if (normIncipit && normIncipit.includes(normPhrase)) {
+    return 760;
+  }
+
+  const rawTokens = normPhrase.split(" ").filter(Boolean);
+  const tokens =
+    rawTokens.length > 1
+      ? rawTokens.filter((t) => !MISSAL_STOP_WORDS.has(t))
+      : rawTokens;
+  if (tokens.length > 0) {
+    const combinedNorm = normalizeMissalPhrase(
+      [
+        sec.title,
+        sec.mass_title ?? "",
+        sec.latin_incipit ?? "",
+        leafBreadcrumb,
+        sec.chunk_id,
+        sec.season ?? "",
+        sec.liturgical_rank ?? "",
+        sec.liturgical_color ?? "",
+        ...dateTokens,
+      ].join(" "),
+    );
+    const combinedWords = combinedNorm.split(" ").filter(Boolean);
+    const allMatchPrefix = tokens.every((tok) =>
+      combinedWords.some((word) => word.startsWith(tok)),
+    );
+    if (allMatchPrefix) {
+      return 650;
+    }
+  }
+
+  if (
+    normChunkId.includes(normPhrase) ||
+    normLeafBreadcrumb.includes(normPhrase) ||
+    normalizeMissalPhrase(sec.season ?? "").includes(normPhrase) ||
+    normalizeMissalPhrase(sec.liturgical_rank ?? "").includes(normPhrase) ||
+    normalizeMissalPhrase(sec.liturgical_color ?? "").includes(normPhrase)
+  ) {
+    return 500;
+  }
+
+  return 0;
+}
+
+function searchMissalSections(
+  rawSubQuery: string,
+  toc: NodeWorkTocData,
+  context?: MissalJumpContext,
+  partMatch?: { label: string; suffixes: readonly string[] },
+  divisionFilter?: string,
+): JumpCandidate[] {
+  const normPhrase = normalizeMissalPhrase(rawSubQuery);
+  const ranked: Array<{
+    sec: TocSectionEntry;
+    score: number;
+    isStub: boolean;
+    titleLen: number;
+    order: number;
+  }> = [];
+
+  for (const [order, sec] of toc.sections.entries()) {
+    if (divisionFilter && sec.division !== divisionFilter) {
+      continue;
+    }
+    const score = scoreMissalSection(sec, rawSubQuery, normPhrase, divisionFilter);
+    if (score <= 0) {
+      continue;
+    }
+    const isStub =
+      sec.node_count <= 1 || sec.first_node_id.endsWith(".mass_reference");
+    ranked.push({
+      sec,
+      score,
+      isStub,
+      titleLen: cleanMissalMassTitle(sec).length,
+      order,
+    });
+  }
+
+  ranked.sort((a, b) => {
+    if (b.score !== a.score) {
+      return b.score - a.score;
+    }
+    if (a.isStub !== b.isStub) {
+      return a.isStub ? 1 : -1;
+    }
+    if (a.titleLen !== b.titleLen) {
+      return a.titleLen - b.titleLen;
+    }
+    return a.order - b.order;
+  });
+
+  return ranked
+    .slice(0, MAX_MISSAL_CANDIDATES)
+    .map((entry) =>
+      buildMissalSectionCandidate(
+        entry.sec,
+        toc.work_title,
+        entry.score >= 880,
+        partMatch,
+        context,
+      ),
+    );
+}
+
+function splitTrailingProperPart(rawSubQuery: string): {
+  baseQuery: string;
+  partMatch: { label: string; suffixes: readonly string[] };
+} | null {
+  const trimmed = rawSubQuery.trim();
+  const postCommMatch = /^(.+?)\s+(post[\s-]?communion)$/i.exec(trimmed);
+  if (postCommMatch) {
+    return {
+      baseQuery: postCommMatch[1].trim(),
+      partMatch: MISSAL_PROPER_PART_QUALIFIERS[0],
+    };
+  }
+  const spaceIdx = trimmed.lastIndexOf(" ");
+  if (spaceIdx <= 0) {
+    return null;
+  }
+  const baseQuery = trimmed.slice(0, spaceIdx).trim();
+  const tail = trimmed.slice(spaceIdx + 1).trim();
+  if (!baseQuery || !tail) {
+    return null;
+  }
+  for (const qualifier of MISSAL_PROPER_PART_QUALIFIERS) {
+    if (qualifier.pattern.test(tail)) {
+      return { baseQuery, partMatch: qualifier };
+    }
+  }
+  return null;
+}
+
+function pushUniqueMissalCandidates(
+  out: JumpCandidate[],
+  seen: Set<string>,
+  candidates: readonly JumpCandidate[],
+): void {
+  for (const cand of candidates) {
+    if (seen.has(cand.nodeId)) {
+      continue;
+    }
+    seen.add(cand.nodeId);
+    out.push(cand);
+    if (out.length >= MAX_MISSAL_CANDIDATES) {
+      return;
+    }
+  }
+}
+
+export function resolveMissalJump(
+  query: string,
+  context?: MissalJumpContext,
+): JumpCandidate[] {
+  const trimmed = query.trim().replace(/\s+/g, " ");
+  if (!trimmed) {
+    return [];
+  }
+
+  const toc = context?.missalToc;
+  const routes = context?.missalRoutes;
+  const workTitle = toc?.work_title ?? ROMAN_MISSAL_DEFAULT_TITLE;
+
+  // 1. Direct canonical roman-missal:<local_id>
+  const canonical = splitCanonicalNodeId(trimmed);
+  if (canonical && canonical.work === ROMAN_MISSAL_WORK) {
+    const { canonicalId, localId } = canonical;
+    if (routes) {
+      if (!Object.prototype.hasOwnProperty.call(routes.nodes, canonicalId)) {
+        return [];
+      }
+      const chunkId = routes.nodes[canonicalId];
+      const sec = toc?.sections.find((s) => s.chunk_id === chunkId);
+      const partLabel = formatMissalLocalPartLabel(localId, chunkId);
+      const label = sec
+        ? `${cleanMissalMassTitle(sec)}${partLabel && partLabel !== localId ? `: ${partLabel}` : ""}`
+        : `Roman Missal: ${localId}`;
+      const secondaryParts: string[] = ["Roman Missal"];
+      const formattedDate = formatMissalFeastDate(sec?.feast_date);
+      if (formattedDate) {
+        secondaryParts.push(formattedDate);
+      }
+      if (sec?.latin_incipit) {
+        secondaryParts.push(sec.latin_incipit);
+      }
+      return [makeMissalCandidate(canonicalId, label, secondaryParts, workTitle, true)];
+    }
+
+    if (toc) {
+      const exactSec = toc.sections.find((s) => s.first_node_id === canonicalId);
+      if (exactSec) {
+        return [buildMissalSectionCandidate(exactSec, workTitle, true, undefined, context)];
+      }
+      const parentSec = toc.sections.find((s) =>
+        localId.startsWith(`${s.chunk_id}.`),
+      );
+      if (parentSec) {
+        const partLabel = formatMissalLocalPartLabel(localId, parentSec.chunk_id);
+        return [
+          makeMissalCandidate(
+            canonicalId,
+            `${cleanMissalMassTitle(parentSec)}: ${partLabel}`,
+            ["Roman Missal", formatMissalFeastDate(parentSec.feast_date) ?? ""],
+            workTitle,
+            true,
+          ),
+        ];
+      }
+    }
+    return [];
+  }
+
+  // 2. Ordinary of the Mass queries ("Ordo Canon", "Ordo Missae", "Ordinary Kyrie", "Ordo")
+  const ordoMatch = ORDO_PREFIX_RE.exec(trimmed);
+  if (ordoMatch) {
+    const rest = (ordoMatch[1] ?? "").trim();
+    const out: JumpCandidate[] = [];
+    const seen = new Set<string>();
+
+    if (!rest) {
+      if (toc) {
+        const ordoSections = toc.sections
+          .filter((sec) => sec.division === "ordo")
+          .slice(0, MAX_MISSAL_CANDIDATES);
+        for (const sec of ordoSections) {
+          pushUniqueMissalCandidates(out, seen, [
+            buildMissalSectionCandidate(sec, workTitle, true, undefined, context),
+          ]);
+        }
+      }
+      if (out.length === 0) {
+        const canonFallback = resolveNamedMissalTarget(
+          ORDO_SUBSECTION_TARGETS.find((t) => t.chunkId === "ordo.canon")!,
+          context,
+        );
+        if (canonFallback) {
+          out.push(canonFallback);
+        }
+      }
+      return out;
+    }
+
+    const normRest = normalizeMissalPhrase(rest);
+    const namedMatches = matchNamedMissalTargets(normRest, ORDO_SUBSECTION_TARGETS, true);
+    for (const target of namedMatches) {
+      const cand = resolveNamedMissalTarget(target, context);
+      if (cand) {
+        pushUniqueMissalCandidates(out, seen, [cand]);
+      }
+    }
+    if (toc) {
+      pushUniqueMissalCandidates(
+        out,
+        seen,
+        searchMissalSections(rest, toc, context, undefined, "ordo"),
+      );
+    }
+    return out;
+  }
+
+  // 3. Unprefixed famous liturgical sequences / Canon of the Mass
+  const normFull = normalizeMissalPhrase(trimmed);
+  const directSequenceMatch = MISSAL_NAMED_ALIASES.filter((target) =>
+    target.phrases.includes(normFull),
+  );
+  if (directSequenceMatch.length > 0) {
+    const out: JumpCandidate[] = [];
+    const seen = new Set<string>();
+    for (const target of directSequenceMatch) {
+      const cand = resolveNamedMissalTarget(target, context);
+      if (cand) {
+        pushUniqueMissalCandidates(out, seen, [cand]);
+      }
+    }
+    return out;
+  }
+  if (normFull === "ordinary of the mass" || normFull === "canon of the mass") {
+    const target = ORDO_SUBSECTION_TARGETS.find((t) => t.chunkId === "ordo.canon");
+    const cand = target ? resolveNamedMissalTarget(target, context) : null;
+    return cand ? [cand] : [];
+  }
+
+  // 4. Bare "Missal" / "Roman Missal"
+  if (MISSAL_BARE_RE.test(trimmed)) {
+    if (!toc) {
+      return [];
+    }
+    const out: JumpCandidate[] = [];
+    const seen = new Set<string>();
+    for (const chunkId of MISSAL_OVERVIEW_CHUNKS) {
+      const sec = toc.sections.find((s) => s.chunk_id === chunkId);
+      if (sec) {
+        pushUniqueMissalCandidates(out, seen, [
+          buildMissalSectionCandidate(sec, workTitle, false, undefined, context),
+        ]);
+      }
+    }
+    if (out.length === 0) {
+      for (const sec of toc.sections.slice(0, MAX_MISSAL_CANDIDATES)) {
+        pushUniqueMissalCandidates(out, seen, [
+          buildMissalSectionCandidate(sec, workTitle, false, undefined, context),
+        ]);
+      }
+    }
+    return out;
+  }
+
+  // 5. Prefixed Missal queries ("Missal Easter Sunday", "Missal Aug 15", "Mass of the Assumption", "Feast of Corpus Christi")
+  const prefixMatch = MISSAL_PREFIX_RE.exec(trimmed);
+  if (!prefixMatch) {
+    return [];
+  }
+  const subQuery = prefixMatch[1].trim();
+  if (!subQuery) {
+    return [];
+  }
+
+  const out: JumpCandidate[] = [];
+  const seen = new Set<string>();
+  const normSub = normalizeMissalPhrase(subQuery);
+
+  // Check named sequences & Ordo subsections first (e.g., "Missal Dies irae", "Missal Last Gospel")
+  const seqMatches = matchNamedMissalTargets(normSub, MISSAL_NAMED_ALIASES, true);
+  for (const target of seqMatches) {
+    const cand = resolveNamedMissalTarget(target, context);
+    if (cand) {
+      pushUniqueMissalCandidates(out, seen, [cand]);
+    }
+  }
+  const fixedTemporalMatches = matchNamedMissalTargets(
+    normSub,
+    MISSAL_FIXED_TEMPORAL_ALIASES,
+    false,
+  );
+  for (const target of fixedTemporalMatches) {
+    const cand = resolveNamedMissalTarget(target, context);
+    if (cand) {
+      pushUniqueMissalCandidates(out, seen, [cand]);
+    }
+  }
+  const ordoNamed = matchNamedMissalTargets(normSub, ORDO_SUBSECTION_TARGETS, false);
+  for (const target of ordoNamed) {
+    const cand = resolveNamedMissalTarget(target, context);
+    if (cand) {
+      pushUniqueMissalCandidates(out, seen, [cand]);
+    }
+  }
+
+  if (toc) {
+    const partSplit = splitTrailingProperPart(subQuery);
+    if (partSplit) {
+      const withPart = searchMissalSections(
+        partSplit.baseQuery,
+        toc,
+        context,
+        partSplit.partMatch,
+      );
+      if (withPart.length > 0) {
+        pushUniqueMissalCandidates(out, seen, withPart);
+      }
+    }
+    pushUniqueMissalCandidates(
+      out,
+      seen,
+      searchMissalSections(subQuery, toc, context),
+    );
+  }
+
+  return out;
+}
+
 export function resolveCitationJump(
   query: string,
   versification: VersificationBundleData | null,
   options: {
     schemeMode?: JumpSchemeMode;
     catechismContext?: CatechismJumpContext;
+    missalContext?: MissalJumpContext;
   } = {},
 ): JumpCandidate[] {
   const catechismHits = resolveCatechismJump(query, options.catechismContext);
+  const missalHits = resolveMissalJump(query, options.missalContext);
   const scriptureHits = versification
     ? resolveScriptureJump(query, versification, options.schemeMode ?? "auto")
     : [];
 
   const seen = new Set<string>();
   const combined: JumpCandidate[] = [];
-  for (const hit of [...catechismHits, ...scriptureHits]) {
+  for (const hit of [...catechismHits, ...missalHits, ...scriptureHits]) {
     if (seen.has(hit.id)) {
       continue;
     }
@@ -1595,6 +2611,28 @@ export function resolveCitationJump(
     combined.push(hit);
   }
   return combined;
+}
+
+function needsMissalContext(query: string): boolean {
+  const trimmed = query.trim().replace(/\s+/g, " ");
+  if (!trimmed) {
+    return false;
+  }
+  if (trimmed.toLowerCase().startsWith(`${ROMAN_MISSAL_WORK}:`)) {
+    return true;
+  }
+  if (
+    MISSAL_BARE_RE.test(trimmed) ||
+    MISSAL_PREFIX_RE.test(trimmed) ||
+    ORDO_PREFIX_RE.test(trimmed)
+  ) {
+    return true;
+  }
+  const norm = normalizeMissalPhrase(trimmed);
+  if (norm === "ordinary of the mass" || norm === "canon of the mass") {
+    return true;
+  }
+  return MISSAL_NAMED_ALIASES.some((target) => target.phrases.includes(norm));
 }
 
 function needsBaltimoreContext(query: string): boolean {
@@ -1644,22 +2682,36 @@ export async function resolveCitationJumpWithClient(
     return [];
   }
 
-  const [versification, baltimoreRoutes, baltimoreToc, trentRoutes, cccRoutes] =
-    await Promise.all([
-      safeFetchOptional(client.getVersification()),
-      needsBaltimoreContext(trimmed)
-        ? safeFetchOptional(client.getWorkMapRoutes("baltimore-catechism"))
-        : Promise.resolve(null),
-      needsBaltimoreContext(trimmed)
-        ? safeFetchOptional(client.getWorkToc("baltimore-catechism"))
-        : Promise.resolve(null),
-      needsTrentContext(trimmed)
-        ? safeFetchOptional(client.getWorkMapRoutes("catechism-of-trent"))
-        : Promise.resolve(null),
-      needsCccContext(trimmed)
-        ? safeFetchOptional(client.getWorkMapRoutes("catechism-ccc"))
-        : Promise.resolve(null),
-    ]);
+  const wantMissal = needsMissalContext(trimmed);
+  const [
+    versification,
+    baltimoreRoutes,
+    baltimoreToc,
+    trentRoutes,
+    cccRoutes,
+    missalToc,
+    missalRoutes,
+  ] = await Promise.all([
+    safeFetchOptional(client.getVersification()),
+    needsBaltimoreContext(trimmed)
+      ? safeFetchOptional(client.getWorkMapRoutes("baltimore-catechism"))
+      : Promise.resolve(null),
+    needsBaltimoreContext(trimmed)
+      ? safeFetchOptional(client.getWorkToc("baltimore-catechism"))
+      : Promise.resolve(null),
+    needsTrentContext(trimmed)
+      ? safeFetchOptional(client.getWorkMapRoutes("catechism-of-trent"))
+      : Promise.resolve(null),
+    needsCccContext(trimmed)
+      ? safeFetchOptional(client.getWorkMapRoutes("catechism-ccc"))
+      : Promise.resolve(null),
+    wantMissal
+      ? safeFetchOptional(client.getWorkToc(ROMAN_MISSAL_WORK))
+      : Promise.resolve(null),
+    wantMissal
+      ? safeFetchOptional(client.getWorkMapRoutes(ROMAN_MISSAL_WORK))
+      : Promise.resolve(null),
+  ]);
 
   const context: CatechismJumpContext = {
     baltimoreRoutes,
@@ -1669,8 +2721,14 @@ export async function resolveCitationJumpWithClient(
     cccRoutes,
   };
 
+  const missalContext: MissalJumpContext = {
+    missalToc: missalToc && "sections" in missalToc ? missalToc : null,
+    missalRoutes,
+  };
+
   return resolveCitationJump(trimmed, versification, {
     schemeMode,
     catechismContext: context,
+    missalContext,
   });
 }

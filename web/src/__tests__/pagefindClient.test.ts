@@ -105,6 +105,36 @@ describe("Pagefind static full-text search client", () => {
     expect(searchMock).toHaveBeenLastCalledWith("bread of life", {
       filters: { work: "baltimore-catechism" },
     });
+
+    await pf.search("cibavit", { workFilter: "roman-missal" });
+    expect(searchMock).toHaveBeenLastCalledWith("cibavit", {
+      filters: { work: "roman-missal" },
+    });
+  });
+
+  it("assigns canonical workTitle for Roman Missal Pagefind hits", () => {
+    const hits = normalizePagefindFragment({
+      url: "/roman-missal/corpus_christi.html",
+      filters: { work: ["roman-missal"] },
+      meta: {
+        title: "Feast of Corpus Christi",
+        work: "roman-missal",
+        chunk: "corpus_christi",
+      },
+      excerpt: "<mark>Cibavit</mark> eos ex adipe.",
+      sub_results: [
+        {
+          title: "Feast of Corpus Christi: Introit",
+          url: "/roman-missal/corpus_christi.html#roman-missal:corpus_christi.introit",
+          excerpt: "<mark>Cibavit</mark> eos ex adipe.",
+        },
+      ],
+    });
+    expect(hits).toHaveLength(1);
+    expect(hits[0].work).toBe("roman-missal");
+    expect(hits[0].workTitle).toBe(
+      "The Roman Missal (1913/1920 Westminster Edition)",
+    );
   });
 
   it("enforces REQ-ARCH-03 by rejecting any external_copyrighted catechism-ccc fragments", async () => {

@@ -2,7 +2,7 @@ import type { NodeWorkTocData, WorkMapRouteIndex } from "./corpus";
 
 export type JumpSchemeMode = "auto" | "modern" | "vulgate";
 
-export type JumpCandidateKind = "scripture" | "catechism";
+export type JumpCandidateKind = "scripture" | "catechism" | "liturgy";
 
 export interface JumpCandidate {
   id: string;
@@ -13,7 +13,7 @@ export interface JumpCandidate {
   label: string;
   secondaryLabel?: string;
   schemeNote?: string;
-  matchedScheme: "vulgate" | "modern" | "catechism";
+  matchedScheme: "vulgate" | "modern" | "catechism" | "liturgy";
   exact: boolean;
   isExternal: boolean;
 }
@@ -25,11 +25,17 @@ export interface CatechismJumpContext {
   cccRoutes?: WorkMapRouteIndex | null;
 }
 
+export interface MissalJumpContext {
+  missalToc?: NodeWorkTocData | null;
+  missalRoutes?: WorkMapRouteIndex | null;
+}
+
 export type PagefindWorkFilter =
   | "all"
   | "douay-rheims"
   | "baltimore-catechism"
-  | "catechism-of-trent";
+  | "catechism-of-trent"
+  | "roman-missal";
 
 export interface PagefindAnchor {
   element: string;

@@ -54,6 +54,7 @@ const WORK_FILTER_OPTIONS: ReadonlyArray<{
   { value: "douay-rheims", label: "Douay-Rheims Bible" },
   { value: "baltimore-catechism", label: "Baltimore Catechism" },
   { value: "catechism-of-trent", label: "Catechism of Trent" },
+  { value: "roman-missal", label: "Roman Missal" },
 ];
 
 function HighlightedExcerpt({ html }: { html: string }) {
@@ -472,6 +473,11 @@ export function JumpSearchBar({
                   <strong>Catechisms:</strong> <code>CCC 1384</code>,{" "}
                   <code>Trent 2.4.25</code>, <code>Baltimore Q. 845</code>,{" "}
                   <code>Baltimore P.1</code>
+                </li>
+                <li>
+                  <strong>Roman Missal:</strong>{" "}
+                  <code>Missal Easter Sunday</code>, <code>Missal Aug 15</code>,{" "}
+                  <code>Ordo Canon</code>, <code>Dies irae</code>
                 </li>
                 <li>
                   <strong>Full-Text Search:</strong> Enter keywords (such as{" "}
