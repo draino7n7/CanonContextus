@@ -148,6 +148,8 @@ describe("Theme CSS Tokens & Contrast Hygiene", () => {
     expect(requireToken(darkTokens, "--work-baltimore")).toBe("#7daea3");
     expect(requireToken(darkTokens, "--work-trent")).toBe("#d8a657");
     expect(requireToken(darkTokens, "--work-ccc")).toBe("#89b482");
+    expect(requireToken(darkTokens, "--work-missal")).toBe("#b49272");
+    expect(requireToken(darkTokens, "--missal-rubric")).toBe("#e67353");
     expect(requireToken(darkTokens, "--status-pd-text")).toBe("#a3c99c");
     expect(requireToken(darkTokens, "--status-ext-text")).toBe("#e8bf78");
     expect(requireToken(darkTokens, "--status-err-text")).toBe("#e58b73");
@@ -158,6 +160,8 @@ describe("Theme CSS Tokens & Contrast Hygiene", () => {
       "--accent-primary-hover",
       "--work-douay",
       "--work-trent",
+      "--work-missal",
+      "--missal-rubric",
       "--status-ext-text",
       "--status-err-text",
     ]) {
@@ -210,6 +214,8 @@ describe("Theme CSS Tokens & Contrast Hygiene", () => {
         "--work-baltimore",
         "--work-trent",
         "--work-ccc",
+        "--work-missal",
+        "--missal-rubric",
       ]) {
         const fg = parseHexColor(requireToken(tokens, uiToken));
         expect(

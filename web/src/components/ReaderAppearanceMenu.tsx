@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef, useState } from "react";
 import {
+  MISSAL_LANGUAGE_OPTIONS,
   READER_FONT_SIZE_OPTIONS,
   type ReaderSettings,
 } from "../lib/readerSettings";
@@ -17,6 +18,7 @@ export function ReaderAppearanceMenu({
   const containerRef = useRef<HTMLDivElement | null>(null);
   const popoverId = useId();
   const sizeGroupLabelId = useId();
+  const missalLanguageGroupLabelId = useId();
 
   useEffect(() => {
     if (!isOpen) {
@@ -97,6 +99,44 @@ export function ReaderAppearanceMenu({
                     aria-label={`Text size ${option.label}`}
                     onClick={() =>
                       onChangeSettings({ ...settings, fontSize: option.value })
+                    }
+                  >
+                    {option.shortLabel}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="reader-appearance__section reader-appearance__section--divided">
+            <span
+              className="reader-appearance__label"
+              id={missalLanguageGroupLabelId}
+            >
+              Missal Language
+            </span>
+            <div
+              className="reader-appearance__segments"
+              role="group"
+              aria-labelledby={missalLanguageGroupLabelId}
+            >
+              {MISSAL_LANGUAGE_OPTIONS.map((option) => {
+                const active = settings.missalLanguage === option.value;
+                return (
+                  <button
+                    key={option.value}
+                    type="button"
+                    className={`reader-appearance__segment-btn ${
+                      active ? "reader-appearance__segment-btn--active" : ""
+                    }`}
+                    aria-pressed={active}
+                    aria-label={`Missal language ${option.shortLabel}`}
+                    title={option.label}
+                    onClick={() =>
+                      onChangeSettings({
+                        ...settings,
+                        missalLanguage: option.value,
+                      })
                     }
                   >
                     {option.shortLabel}

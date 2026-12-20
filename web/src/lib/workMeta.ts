@@ -23,18 +23,25 @@ const WORK_META_MAP: Record<string, WorkDisplayMeta> = {
     priority: 1,
     isMagisterial: true,
   },
+  "roman-missal": {
+    shortLabel: "Roman Missal",
+    badgeLabel: "Roman Missal",
+    categoryLabel: "Liturgy",
+    priority: 2,
+    isMagisterial: true,
+  },
   "catechism-ccc": {
     shortLabel: "CCC Index",
     badgeLabel: "CCC Index",
     categoryLabel: "Citation Index",
-    priority: 2,
+    priority: 3,
     isMagisterial: true,
   },
   "douay-rheims": {
     shortLabel: "Douay-Rheims",
     badgeLabel: "Douay-Rheims",
     categoryLabel: "Scripture",
-    priority: 3,
+    priority: 4,
     isMagisterial: false,
   },
 };
@@ -52,13 +59,13 @@ export function getWorkDisplayMeta(
     shortLabel: fallback,
     badgeLabel: fallback,
     categoryLabel: "Work",
-    priority: 4,
+    priority: 5,
     isMagisterial: false,
   };
 }
 
 export function getWorkPriority(work: string): number {
-  return WORK_META_MAP[work]?.priority ?? 4;
+  return WORK_META_MAP[work]?.priority ?? 5;
 }
 
 export function isMagisterialWork(work: string): boolean {
@@ -97,6 +104,12 @@ export function formatCardSummaryFromChunk(
       ? focusNodeId.split(":", 2)[1]
       : chunk.chunk_id;
     passageLabel = local ? `CCC ${local}` : chunk.title;
+  } else if (chunk.work === "roman-missal") {
+    const massTitle =
+      "mass_title" in chunk && typeof chunk.mass_title === "string"
+        ? chunk.mass_title.trim()
+        : "";
+    passageLabel = massTitle || chunk.title || chunk.chunk_id;
   }
 
   return {

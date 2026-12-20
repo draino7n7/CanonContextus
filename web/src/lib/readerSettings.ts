@@ -1,9 +1,12 @@
 export type ReaderFontSize = "sm" | "md" | "lg" | "xl";
 
+export type MissalLanguage = "bilingual" | "english" | "latin";
+
 export interface ReaderSettings {
   fontSize: ReaderFontSize;
   showNumbers: boolean;
   showFootnotes: boolean;
+  missalLanguage: MissalLanguage;
 }
 
 export const READER_SETTINGS_STORAGE_KEY = "canon-contextus-reader-settings";
@@ -12,6 +15,7 @@ export const DEFAULT_READER_SETTINGS: ReaderSettings = {
   fontSize: "md",
   showNumbers: false,
   showFootnotes: true,
+  missalLanguage: "bilingual",
 };
 
 export const READER_FONT_SIZE_OPTIONS: ReadonlyArray<{
@@ -25,8 +29,26 @@ export const READER_FONT_SIZE_OPTIONS: ReadonlyArray<{
   { value: "xl", label: "Extra Large", shortLabel: "XL" },
 ];
 
+export const MISSAL_LANGUAGE_OPTIONS: ReadonlyArray<{
+  value: MissalLanguage;
+  label: string;
+  shortLabel: string;
+}> = [
+  {
+    value: "bilingual",
+    label: "Parallel Latin and English",
+    shortLabel: "Parallel",
+  },
+  { value: "english", label: "English only", shortLabel: "English" },
+  { value: "latin", label: "Latin only", shortLabel: "Latin" },
+];
+
 export function isReaderFontSize(value: unknown): value is ReaderFontSize {
   return value === "sm" || value === "md" || value === "lg" || value === "xl";
+}
+
+export function isMissalLanguage(value: unknown): value is MissalLanguage {
+  return value === "bilingual" || value === "english" || value === "latin";
 }
 
 export function sanitizeReaderSettings(raw: unknown): ReaderSettings {
@@ -46,6 +68,9 @@ export function sanitizeReaderSettings(raw: unknown): ReaderSettings {
       typeof candidate.showFootnotes === "boolean"
         ? candidate.showFootnotes
         : DEFAULT_READER_SETTINGS.showFootnotes,
+    missalLanguage: isMissalLanguage(candidate.missalLanguage)
+      ? candidate.missalLanguage
+      : DEFAULT_READER_SETTINGS.missalLanguage,
   };
 }
 
@@ -87,4 +112,5 @@ export function applyReaderSettingsToDocument(settings: ReaderSettings): void {
     return;
   }
   document.documentElement.dataset.readerFontSize = settings.fontSize;
+  document.documentElement.dataset.missalLanguage = settings.missalLanguage;
 }
