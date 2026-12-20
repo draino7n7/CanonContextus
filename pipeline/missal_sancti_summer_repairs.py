@@ -352,6 +352,7 @@ how sayest thou: The Son of man => how sayest thou, The Son of Man
 Who is this Son of man? => Who is this Son of Man?
 said to them: Yet => said to them, Yet
 whilst you have => whilst ye have
+Whilst you have => Whilst ye have
 that you may be => that ye may be
 These things Jesus spoke; and he went away, and hid himself from them. =>
 
@@ -362,7 +363,7 @@ who hath directed thee to the cutting off the head of the prince of our enemies.
 for that thou hast not spared thy life, => for whom thou hast not spared thy life
 
 [sancti.09_15_seven_sorrows_bvm.gospel]
-Now there stood by the cross of Jesus, his mother, and his mother's sister, => AT that time: There stood by the Cross of Jesus, His Mother, and His Mother's sister
+Now there stood by the cross of Jesus, his mother, and his mother’s sister, => AT that time: There stood by the Cross of Jesus, His Mother, and His Mother's sister
 Mary Magdalen. => Mary Magdalene.
 After that, he saith => After that He saith
 
@@ -373,14 +374,14 @@ But the Pharisees and scribes murmured, => And their Pharisees and Scribes murmu
 Why do you eat => Why do ye eat
 
 [sancti.09_21_st_matthew.gospel]
-And when Jesus passed on from hence, he saw a man sitting in the custom house, named Matthew; => AT that time: Jesus saw a man sitting in the custom-house, named Matthew.
+And when Jesus passed on from hence, he saw a man sitting in the custom house, named Matthew; and he saith to him: => AT that time: Jesus saw a man sitting in the custom-house, named Matthew. And He saith to him,
 But Jesus hearing it, said: => But Jesus hearing it, said,
 Go then and learn what this meaneth, I will have mercy and not sacrifice. => Go, then, and learn what this meaneth, 'I will have mercy, and not sacrifice.'
 just, but sinners. => just, but the sinners.
 
 [sancti.09_29_st_michael.lesson]
 The Revelation of Jesus Christ, which God gave unto him, to make known to his servants the things which must shortly come to pass: and signified, sending by his angel => IN those days: God signified the things which must shortly come to pass, sending by His Angel
-and washed us from our sins in his own blood. => and hath washed us from our sins in His own Blood.
+and washed us from our sins in his own blood, => and hath washed us from our sins in His own Blood.
 
 [sancti.09_29_st_michael.gospel]
 At that hour the disciples came to Jesus, saying: => AT that time: The disciples came to Jesus, saying,
@@ -919,7 +920,7 @@ gospel | reading | dr:John. 12:31-36
 offertory | chant | Protect Thy people, O Lord, by the sign of the holy Cross, from the snares of all enemies: that we may exhibit to Thee a pleasing service, and that our sacrifice may be acceptable. Allel. | Protege, Domine, plebem tuam per signum sanctae Crucis ab insidiis inimicorum omnium: ut tibi gratam exhibeamus servitutem, et acceptabile fiat sacrificium nostrum. Alleluia.
 secret | text | WE, who are about to be fed with the Body and Blood of Jesus Christ our Lord, by Whom the standard of the Cross was sanctified, beseech Thee, O Lord our God, that as we have been accounted worthy to worship Him, so we may for ever enjoy the effect of His salutary glory. Through the same &c. |  | Preface, No. 6, page 16.
 communion | chant | By the sign of the Cross deliver us from our enemies, O Thou our God. | Per signum Crucis de inimicis nostris libera nos, Deus noster.
-postcommunion | text | BE present with us, O Lord our God, and ever protect with the defence of the holy Cross those whom Thou makest Through &c. to rejoice in its honour.
+postcommunion | text | BE present with us, O Lord our God, and ever protect with the defence of the holy Cross those whom Thou makest to rejoice in its honour. Through &c.
 
 [sancti.09_15_seven_sorrows_bvm]
 introit | chant | THERE stood by the Cross of Jesus, His Mother and His Mother's sister Mary of Cleophas, and Salome, and Mary Magdalene. V. Woman, behold thy son, said Jesus: and to the disciple, Behold thy Mother. | STABANT juxta Crucem Jesu Mater ejus, et soror Matris ejus Maria Cleophas, et Salome, et Maria Magdalene. V. Mulier, ecce filius tuus, dixit Jesus: ad discipulum autem, Ecce mater tua. | On September 15 there is made in Low Masses a Commemoration of St. Nicomedes, as at the foot of p. 513.
@@ -965,7 +966,7 @@ collect | text | O GOD, Who, when Thine only-begotten Son was lifted up from the
 epistle | ref | Epistle, 1 Cor. 13, page 94, Brethren, if I speak, as far as the words 'or knowledge be destroyed,' in the 6th line, page 95.
 gradual | ref | Gradual, Domine, praevenisti, page 337, altering the V. at dagger to Oculus Dei.
 gospel | ref | Gospel, Matt. 22, as on 19th Sunday after Pentecost, page 273.
-offertory | chant | As for me, when they were troublesome to me, I clothed myself with sackcloth: I humbled my soul in fasting: and my my prayer shall be turned into my bosom. | Ego autem cum mihi molesti essent, induebar cilicio: humiliabam in jejunio animam meam; et oratio mea in sinu meo convertetur.
+offertory | chant | As for me, when they were troublesome to me, I clothed myself with sackcloth: I humbled my soul in fasting: and my prayer shall be turned into my bosom. | Ego autem cum mihi molesti essent, induebar cilicio: humiliabam in jejunio animam meam; et oratio mea in sinu meo convertetur.
 secret | ref | Secret, We offer unto Thee, page 333.
 communion | chant | I am poor and suffering: Thy salvation, O God, hath set me up. I will praise the Name of God with song: and magnify Him with praise. | Ego sum pauper et dolens: salus tua, Deus, suscepit me. Laudabo nomen Dei cum cantico, et magnificabo eum in laude.
 postcommunion | ref | P. Com., Refreshed, page 333.
@@ -1029,7 +1030,7 @@ lesson | reading | dr:Rev. 1:1-5
 gradual | chant | Bless the Lord, all ye His Angels: ye that are mighty in strength, that do His will. Bless the Lord, O my soul: and all that is within me, bless His holy Name. † Alleluia, alleluia. Holy Archangel Michael, defend us in the battle: that we may not perish in the tremendous judgment. Alleluia. | Benedicite Dominum, omnes Angeli ejus: potentes virtute, qui facitis verbum ejus. Benedic, anima mea, Dominum: et omnia interiora mea, nomen sanctum ejus. † Alleluia, alleluia. Sancte Michael Archangele, defende nos in proelio: ut non pereamus in tremendo judicio. Alleluia. | During Easter-time the Gradual is said from † only.
 alleluia | chant | The sea was moved, and the earth trembled: when the Archangel Michael descended from heaven. Allel. | Concussum est mare, et contremuit terra: ubi Archangelus Michael descendit de coelo. Alleluia. | During Easter-time the following Verse is added.
 gospel | reading | dr:Matt. 18:1-10
-offertory | chant | The Angel stood near the Altar of the Temple, having a golden censer in his hand; and there was given to him much incense, and the smoke of the perfume ascended before God. Alleluia. | Stetit Angelus juxta aram templi, habens thuribulum aureum in manu sua: et data sunt ei incensa multa, et ascendit fumus aromatum in conspectu Dei Alleluia.
+offertory | chant | The Angel stood near the Altar of the Temple, having a golden censer in his hand; and there was given to him much incense, and the smoke of the perfume ascended before God. Alleluia. | Stetit Angelus juxta aram templi, habens thuribulum aureum in manu sua: et data sunt ei incensa multa, et ascendit fumus aromatum in conspectu Dei. Alleluia.
 secret | text | WE offer Thee, O Lord, this Sacrifice of Praise, humbly beseeching, that by the suffrages of the Angels interceding for us, Thou wouldest both graciously accept it, and grant that it may conduce to our salvation. Through &c.
 communion | chant | All ye Angels of the Lord, bless ye the Lord: sing ye a hymn, and highly exalt Him for ever. (Allel.) | Benedicite, omnes Angeli Domini, Dominum: hymnum dicite et superexaltate eum in saecula. (Allel.)
 postcommunion | text | TRUSTING in the intercession of Thy blessed Archangel Michael, we humbly beseech Thee, O Lord, that what we have touched with our mouths, we may also receive into our souls. Through &c.

@@ -392,6 +392,34 @@ class TestStrictAuditorsAndWashbourneDiff(unittest.TestCase):
             ),
             1,
         )
+        # Adjacent duplicated 2-letter English function words (case-insensitive) must be flagged.
+        self.assertEqual(
+            len(
+                missal_page_helper.find_repeated_words(
+                    "roman-missal:sancti.09_18_st_joseph_of_cupertino.offertory",
+                    "text",
+                    "and my my prayer shall be turned into my bosom.",
+                )
+            ),
+            1,
+        )
+        self.assertEqual(
+            len(
+                missal_page_helper.find_repeated_words(
+                    "roman-missal:advent_2.gospel",
+                    "text",
+                    "when John had heard in In prison the works",
+                )
+            ),
+            1,
+        )
+        # 2-letter English duplicate rule must not fire on Latin fields.
+        self.assertEqual(
+            missal_page_helper.find_repeated_words(
+                nid, "latin_text", "in in nomine Domini"
+            ),
+            [],
+        )
         # Legitimate repetitions and short function words must not false-positive.
         for clean in (
             "He that hath said that that disciple should not die.",
@@ -412,11 +440,43 @@ class TestStrictAuditorsAndWashbourneDiff(unittest.TestCase):
 
     def test_find_period_lowercase_comma_nospace_80_and_invalid_hyphen(self) -> None:
         nid = "roman-missal:sancti.02_12_seven_holy_founders.collect"
-        for bad in ("as like. wise to share", "restored nature. both a remedy", "redemption. that, as"):
+        for bad in (
+            "as like. wise to share",
+            "restored nature. both a remedy",
+            "redemption. that, as",
+            "named Matthew. and he saith to him:",
+        ):
             hits = missal_page_helper.find_period_lowercase(nid, "text", bad)
             self.assertEqual(len(hits), 1, f"Expected period-lowercase hit for {bad!r}")
-        for good in ("See viz. page 12.", "i.e. on Sundays.", "e.g. during Lent.", "Commem. of St. Paul."):
+        for good in (
+            "See viz. page 12.",
+            "i.e. on Sundays.",
+            "e.g. during Lent.",
+            "Commem. of St. Paul.",
+            "St. John Bapt. de la Salle.",
+        ):
             self.assertEqual(missal_page_helper.find_period_lowercase(nid, "text", good), [], good)
+
+        # Mid-sentence "Through &c." followed by lowercase text.
+        self.assertEqual(
+            len(
+                missal_page_helper.find_mid_sentence_through_etc(
+                    "roman-missal:sancti.09_14_exaltation_of_holy_cross.postcommunion",
+                    "text",
+                    "those whom Thou makest Through &c. to rejoice in its honour.",
+                )
+            ),
+            1,
+        )
+        for clean_through in (
+            "those whom Thou makest to rejoice in its honour. Through &c.",
+            "Through &c. Preface, No. 6, page 16.",
+        ):
+            self.assertEqual(
+                missal_page_helper.find_mid_sentence_through_etc(nid, "text", clean_through),
+                [],
+                clean_through,
+            )
 
         self.assertEqual(
             len(
@@ -475,7 +535,7 @@ class TestStrictAuditorsAndWashbourneDiff(unittest.TestCase):
                 "nodes": [
                     {
                         "id": "roman-missal:sample_temp.collect",
-                        "text": "The The priest,went out. and prayed 80 to live.",
+                        "text": "The The priest,went out. and prayed 80 to live. Through &c. to live.",
                     }
                 ],
             },
@@ -484,12 +544,12 @@ class TestStrictAuditorsAndWashbourneDiff(unittest.TestCase):
                 "nodes": [
                     {
                         "id": "roman-missal:sancti.02_12_test.collect",
-                        "text": "As like. wise,nostri,in Their Their cap-es.",
+                        "text": "As like. wise,nostri,in Their Their cap-es. Through &c. to rejoice.",
                     }
                 ],
             },
         ]
-        en_vocab = {"like", "wise", "their", "cap", "as", "the", "priest", "went", "out", "and", "prayed", "to", "live"}
+        en_vocab = {"like", "wise", "their", "cap", "as", "the", "priest", "went", "out", "and", "prayed", "to", "live", "rejoice"}
         la_vocab = {"es", "nostri", "in"}
 
         default_hits = missal_page_helper.audit_strict_findings(
@@ -498,7 +558,9 @@ class TestStrictAuditorsAndWashbourneDiff(unittest.TestCase):
         default_cats = {(h.node_id, h.category) for h in default_hits}
         self.assertIn(("roman-missal:sample_temp.collect", "mid-sentence-80"), default_cats)
         self.assertNotIn(("roman-missal:sample_temp.collect", "period-lowercase"), default_cats)
+        self.assertNotIn(("roman-missal:sample_temp.collect", "mid-sentence-through-etc"), default_cats)
         self.assertIn(("roman-missal:sancti.02_12_test.collect", "period-lowercase"), default_cats)
+        self.assertIn(("roman-missal:sancti.02_12_test.collect", "mid-sentence-through-etc"), default_cats)
         self.assertIn(("roman-missal:sancti.02_12_test.collect", "comma-missing-space"), default_cats)
         self.assertIn(("roman-missal:sancti.02_12_test.collect", "repeated-word"), default_cats)
         self.assertIn(("roman-missal:sancti.02_12_test.collect", "invalid-hyphen"), default_cats)
@@ -511,6 +573,7 @@ class TestStrictAuditorsAndWashbourneDiff(unittest.TestCase):
         )
         opted_cats = {(h.node_id, h.category) for h in opted_in}
         self.assertIn(("roman-missal:sample_temp.collect", "period-lowercase"), opted_cats)
+        self.assertIn(("roman-missal:sample_temp.collect", "mid-sentence-through-etc"), opted_cats)
         self.assertIn(("roman-missal:sample_temp.collect", "comma-missing-space"), opted_cats)
         self.assertIn(("roman-missal:sample_temp.collect", "repeated-word"), opted_cats)
 
