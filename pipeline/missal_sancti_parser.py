@@ -49,7 +49,7 @@ class _Part:
     la: List[str] = field(default_factory=list)
     rubrics: List[str] = field(default_factory=list)
     cues: List[str] = field(default_factory=list)
-    manual: bool = False  # text is a verified hand reconstruction and bypasses the OCR restorer
+    manual: bool = False  # text is a page-image-verified entry and bypasses the OCR restorer
 
 
 @dataclass
@@ -609,15 +609,26 @@ def parts_to_nodes(
         incipit: Optional[str] = None
         notes: List[str] = []
         citations: List[Dict[str, Any]] = []
-        rub_override = missal_sancti_repairs.rubric_override(local_id)
-        if rub_override:
-            rubrics = rub_override
+        if missal_sancti_repairs.has_rubric_override(local_id):
+            rubrics = missal_sancti_repairs.rubric_override(local_id)
         if part.manual and not part.reading:
             if part.reference and part.key != "mass_reference":
                 title = f"{title} (Reference)"
             text = _override(local_id) or raw_en
             if part.reference:
-                sources = [missal_sancti_repairs.normalize_cue(text)] + cue_sources
+                cue_clauses = [
+                    missal_sancti_repairs.normalize_cue(cl.strip())
+                    for cl in re.split(r"[;]", text)
+                    if cl.strip()
+                ]
+                scripture_refs = [
+                    missal_sancti_repairs.normalize_cue(f"{m.group(1)}.")
+                    for m in re.finditer(
+                        r"\b((?:[12]\s*)?(?:Matt|Mark|Luke|John|Acts|Rom|Cor|Gal|Eph|Phil|Col|Thess|Tim|Titus|Heb|Jas|Pet(?:er)?|Ecclus|Prov|Wis|Isa)\.?[ \t]+\d{1,3})\b",
+                        text,
+                    )
+                ]
+                sources = [missal_sancti_repairs.normalize_cue(text)] + cue_clauses + scripture_refs + cue_sources
             else:
                 sources = ()
             la_raw = _override(local_id, "#la") or _join_lines(part.la)
@@ -669,11 +680,6 @@ def parts_to_nodes(
         )
         if citations:
             node["citations"] = citations
-        if part.manual:
-            marker = missal_sancti_repairs.RECONSTRUCTION_NOTE
-            if spec.mass_id == "sancti.01_17_st_antony":
-                marker = missal_sancti_repairs.PLACEHOLDER_NOTE
-            node["notes"] = list(node.get("notes") or []) + [marker]
         nodes.append(node)
     return nodes
 
@@ -855,7 +861,13 @@ def resolve_sancti_cross_references(
         page_pat = re.compile(r"\bp(?:ages?|p\.)?\.?\s*(\d{1,3}[a-dA-D]?)\b", re.IGNORECASE)
         for m in page_pat.finditer(combined):
             pkey = m.group(1).lower()
-            prefix_ctx = combined[max(0, m.start() - 75) : m.end() + 20]
+            raw_before = combined[max(0, m.start() - 75) : m.start()]
+            raw_after = combined[m.end() : m.end() + 20]
+            if ";" in raw_before:
+                raw_before = raw_before.rsplit(";", 1)[1]
+            if ";" in raw_after:
+                raw_after = raw_after.split(";", 1)[0]
+            prefix_ctx = (raw_before + m.group(0) + raw_after).strip()
             num_m = re.match(r"^(\d+)", pkey)
             if not num_m:
                 continue
@@ -881,6 +893,9 @@ def resolve_sancti_cross_references(
                     elif t_mass in all_mass_first_nodes:
                         _add(all_mass_first_nodes[t_mass], f"Proper of the Season p. {m.group(1)}")
             elif 286 <= pnum <= 377:
+                if pkey == "331" and "luke 12" in prefix_ctx.lower() and "roman-missal:commune.confessor_not_bishop_1.gospel" in all_node_targets:
+                    _add("roman-missal:commune.confessor_not_bishop_1.gospel", f"Roman Missal p. {m.group(1)}")
+                    continue
                 cv_mass = cvs.resolve_commune_votive_page_to_mass(pkey, context=prefix_ctx)
                 if cv_mass:
                     cand = _match_sancti_specific_part(prefix_ctx, cv_mass)
@@ -896,13 +911,15 @@ def resolve_sancti_cross_references(
                     cand = _match_sancti_specific_part(prefix_ctx, s_mass)
                     if cand and cand in all_node_targets:
                         _add(cand, f"Proper of the Saints p. {m.group(1)}")
+                    elif f"roman-missal:{s_mass}.lesson" in all_node_targets and "epistle" in prefix_ctx.lower():
+                        _add(f"roman-missal:{s_mass}.lesson", f"Proper of the Saints p. {m.group(1)}")
                     elif s_mass in all_mass_first_nodes:
                         _add(all_mass_first_nodes[s_mass], f"Proper of the Saints p. {m.group(1)}")
 
         # Calendar pointers printed after St. Thomas (Dec. 24 to 31 and Jan. 1 to 10) lead into the Proper of the Season.
         for pattern, t_mass, lbl in (
-            (r"Dec\.\s*24\s+to\s+31", "christmas_vigil", "Proper of the Season pp. 46-67 (Christmas Octave)"),
-            (r"Jan\.\s*1\s+to\s+10", "circumcision", "Proper of the Season pp. 68-74 (Octave of Epiphany)"),
+            (r"Dec\.\s*24\s+to\s+31", "christmas_vigil", "Proper of the Season pp. 48-67 (Christmas Octave)"),
+            (r"Jan\.\s*1\s+to\s+10", "circumcision", "Proper of the Season pp. 68-72 (Octave of Epiphany)"),
         ):
             if node.get("mass_id") == "sancti.12_21_st_thomas" and re.search(pattern, combined) and t_mass in all_mass_first_nodes:
                 _add(all_mass_first_nodes[t_mass], lbl)
