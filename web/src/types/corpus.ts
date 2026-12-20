@@ -131,7 +131,20 @@ export interface ChapterWorkTocData {
   books: TocBookEntry[];
 }
 
-export interface TocSectionEntry {
+export interface LiturgicalMetadataFields {
+  division?: string;
+  division_title?: string;
+  mass_id?: string;
+  mass_title?: string;
+  latin_incipit?: string;
+  liturgical_rank?: string;
+  liturgical_color?: string;
+  roman_station?: string;
+  feast_date?: string;
+  season?: string;
+}
+
+export interface TocSectionEntry extends LiturgicalMetadataFields {
   chunk_id: string;
   title: string;
   breadcrumb: string;
@@ -341,12 +354,16 @@ export interface CatechismCccNode extends ExternalCopyrightGuard {
   backlink_count: number;
 }
 
-export interface GenericPublicDomainNode {
+export interface GenericPublicDomainNode extends LiturgicalMetadataFields {
   id: string;
   label: string;
   title?: string;
   section_title?: string;
   breadcrumb?: string;
+  latin_text?: string;
+  rubrics?: string[];
+  poetry?: boolean;
+  stanza_start?: boolean;
   text: string;
   footnotes?: string[];
   notes?: string[];
@@ -425,7 +442,9 @@ export interface CatechismCccChunkData
   nodes: CatechismCccNode[];
 }
 
-export interface GenericPublicDomainChunkData extends ReaderChunkBase {
+export interface GenericPublicDomainChunkData
+  extends ReaderChunkBase,
+    LiturgicalMetadataFields {
   text_status: "public_domain";
   nodes: GenericPublicDomainNode[];
 }

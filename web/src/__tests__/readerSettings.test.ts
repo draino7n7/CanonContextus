@@ -13,6 +13,7 @@ describe("readerSettings", () => {
   beforeEach(() => {
     window.localStorage.clear();
     document.documentElement.dataset.readerFontSize = "";
+    document.documentElement.dataset.missalLanguage = "";
   });
 
   afterEach(() => {
@@ -24,6 +25,7 @@ describe("readerSettings", () => {
       fontSize: "md",
       showNumbers: false,
       showFootnotes: true,
+      missalLanguage: "bilingual",
     });
   });
 
@@ -32,6 +34,7 @@ describe("readerSettings", () => {
       fontSize: "lg" as const,
       showNumbers: true,
       showFootnotes: false,
+      missalLanguage: "latin" as const,
     };
     persistReaderSettings(custom);
 
@@ -39,6 +42,38 @@ describe("readerSettings", () => {
       window.localStorage.getItem(READER_SETTINGS_STORAGE_KEY),
     ).toBe(JSON.stringify(custom));
     expect(readStoredReaderSettings()).toEqual(custom);
+
+    const english = {
+      ...custom,
+      missalLanguage: "english" as const,
+    };
+    persistReaderSettings(english);
+    expect(readStoredReaderSettings()).toEqual(english);
+  });
+
+  it("migrates legacy stored settings without missalLanguage gracefully", () => {
+    const legacy = {
+      fontSize: "lg",
+      showNumbers: true,
+      showFootnotes: false,
+    };
+    window.localStorage.setItem(
+      READER_SETTINGS_STORAGE_KEY,
+      JSON.stringify(legacy),
+    );
+
+    expect(readStoredReaderSettings()).toEqual({
+      fontSize: "lg",
+      showNumbers: true,
+      showFootnotes: false,
+      missalLanguage: "bilingual",
+    });
+    expect(sanitizeReaderSettings(legacy)).toEqual({
+      fontSize: "lg",
+      showNumbers: true,
+      showFootnotes: false,
+      missalLanguage: "bilingual",
+    });
   });
 
   it("sanitizes invalid or partial stored JSON safely", () => {
@@ -51,18 +86,23 @@ describe("readerSettings", () => {
         fontSize: "huge",
         showNumbers: "yes",
         showFootnotes: false,
+        missalLanguage: "greek",
       }),
     );
     expect(readStoredReaderSettings()).toEqual({
       fontSize: "md",
       showNumbers: false,
       showFootnotes: false,
+      missalLanguage: "bilingual",
     });
 
+    expect(sanitizeReaderSettings({ missalLanguage: 123 })).toEqual(
+      DEFAULT_READER_SETTINGS,
+    );
     expect(sanitizeReaderSettings(null)).toEqual(DEFAULT_READER_SETTINGS);
   });
 
-  it("degrades safely when localStorage throws and applies fontSize to document", () => {
+  it("degrades safely when localStorage throws and applies fontSize and missalLanguage to document", () => {
     vi.spyOn(Storage.prototype, "getItem").mockImplementation(() => {
       throw new Error("Storage disabled");
     });
@@ -76,6 +116,7 @@ describe("readerSettings", () => {
         fontSize: "xl",
         showNumbers: true,
         showFootnotes: true,
+        missalLanguage: "latin",
       }),
     ).not.toThrow();
 
@@ -83,7 +124,9 @@ describe("readerSettings", () => {
       fontSize: "xl",
       showNumbers: true,
       showFootnotes: false,
+      missalLanguage: "latin",
     });
     expect(document.documentElement.dataset.readerFontSize).toBe("xl");
+    expect(document.documentElement.dataset.missalLanguage).toBe("latin");
   });
 });

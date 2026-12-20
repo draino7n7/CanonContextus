@@ -433,6 +433,10 @@ input {
   border-left-color: var(--work-ccc);
 }
 
+.jump-option--roman-missal {
+  border-left-color: var(--work-missal);
+}
+
 .jump-option--active,
 .jump-option:hover {
   border-color: var(--accent-primary);
@@ -845,6 +849,10 @@ input {
   border-top-color: var(--work-ccc);
 }
 
+.work-card--roman-missal {
+  border-top-color: var(--work-missal);
+}
+
 .work-card__header {
   display: flex;
   flex-direction: column;
@@ -982,6 +990,10 @@ input {
   border-top-color: var(--work-ccc);
 }
 
+.read-book__paper--roman-missal {
+  border-top-color: var(--work-missal);
+}
+
 .read-book__header {
   position: relative;
   padding: 1.25rem 1.65rem 1rem;
@@ -1056,6 +1068,11 @@ input {
   gap: 0.42rem;
 }
 
+.reader-appearance__section--divided {
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
 .reader-appearance__label {
   font-size: 0.72rem;
   font-weight: 700;
@@ -1070,7 +1087,14 @@ input {
   gap: 0.35rem;
 }
 
-.reader-appearance__size-btn {
+.reader-appearance__segments {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+
+.reader-appearance__size-btn,
+.reader-appearance__segment-btn {
   padding: 0.35rem 0.25rem;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-strong);
@@ -1083,12 +1107,20 @@ input {
   transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
 }
 
-.reader-appearance__size-btn:hover:not(.reader-appearance__size-btn--active) {
+.reader-appearance__segment-btn {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.reader-appearance__size-btn:hover:not(.reader-appearance__size-btn--active),
+.reader-appearance__segment-btn:hover:not(.reader-appearance__segment-btn--active) {
   border-color: var(--accent-primary);
   background-color: var(--bg-elevated);
 }
 
-.reader-appearance__size-btn--active {
+.reader-appearance__size-btn--active,
+.reader-appearance__segment-btn--active {
   background-color: var(--accent-primary);
   border-color: var(--accent-primary);
   color: var(--text-on-accent);
@@ -1643,6 +1675,10 @@ input {
   border-left-color: var(--work-ccc);
 }
 
+.chain-crumb--roman-missal {
+  border-left-color: var(--work-missal);
+}
+
 .chain-crumb--collapsed {
   border-style: dashed;
 }
@@ -1724,6 +1760,10 @@ input {
   border-left-color: var(--work-ccc);
 }
 
+.deck-spine--roman-missal {
+  border-left-color: var(--work-missal);
+}
+
 .deck-spine__index {
   width: 22px;
   height: 22px;
@@ -1803,6 +1843,10 @@ input {
 
 .study-card--catechism-ccc {
   border-top-color: var(--work-ccc);
+}
+
+.study-card--roman-missal {
+  border-top-color: var(--work-missal);
 }
 
 .study-card__header {
@@ -2541,6 +2585,10 @@ input {
 
 .link-peer-card--catechism-ccc {
   border-left-color: var(--work-ccc);
+}
+
+.link-peer-card--roman-missal {
+  border-left-color: var(--work-missal);
 }
 
 .link-peer-card__row {

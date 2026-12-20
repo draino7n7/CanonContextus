@@ -718,6 +718,28 @@ describe("Distraction-Free Read Mode E-Reader", () => {
       screen.getByRole("note", { name: "Versification Note" }),
     ).toHaveTextContent(/Psalm 22 corresponds to Psalm 23/i);
 
+    // Toggle Missal Language segmented selector to Latin
+    const missalGroup = within(dialog).getByRole("group", {
+      name: "Missal Language",
+    });
+    const parallelBtn = within(missalGroup).getByRole("button", {
+      name: "Missal language Parallel",
+    });
+    const englishBtn = within(missalGroup).getByRole("button", {
+      name: "Missal language English",
+    });
+    const latinBtn = within(missalGroup).getByRole("button", {
+      name: "Missal language Latin",
+    });
+    expect(parallelBtn).toHaveAttribute("aria-pressed", "true");
+    expect(englishBtn).toHaveAttribute("aria-pressed", "false");
+    expect(latinBtn).toHaveAttribute("aria-pressed", "false");
+
+    await user.click(latinBtn);
+    expect(latinBtn).toHaveAttribute("aria-pressed", "true");
+    expect(parallelBtn).toHaveAttribute("aria-pressed", "false");
+    expect(document.documentElement.dataset.missalLanguage).toBe("latin");
+
     // Check persistence in localStorage
     expect(
       JSON.parse(
@@ -727,6 +749,7 @@ describe("Distraction-Free Read Mode E-Reader", () => {
       fontSize: "xl",
       showNumbers: true,
       showFootnotes: false,
+      missalLanguage: "latin",
     });
 
     // Escape closes popover
