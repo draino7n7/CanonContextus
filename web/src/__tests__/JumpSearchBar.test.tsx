@@ -6,6 +6,7 @@ import { createDataClient } from "../data/client";
 import { createPagefindClient } from "../lib/pagefindClient";
 import {
   createExtendedFixtureMap,
+  createFiveWorkFixtureMap,
   createMockFetch,
 } from "../test/mockFixtures";
 import type { PagefindModule } from "../types/search";
@@ -332,6 +333,95 @@ describe("JumpSearchBar & App Integration", () => {
     await user.click(screen.getByText("John 6:54 (Douay-Rheims Vulgate)"));
     await waitFor(() => {
       expect(window.location.hash).toBe("#douay-rheims:John.6.54");
+    });
+  });
+
+  it("surfaces Roman Missal jump candidates and forwards the roman-missal Pagefind filter pill", async () => {
+    const user = userEvent.setup();
+    const searchSpy = vi.fn<PagefindModule["search"]>(async (term, options) => {
+      const requestedWork = Array.isArray(options?.filters?.work)
+        ? options.filters.work[0]
+        : options?.filters?.work;
+      if (
+        term.toLowerCase().includes("cibavit") &&
+        (!requestedWork || requestedWork === "roman-missal")
+      ) {
+        return {
+          results: [
+            {
+              id: "missal-hit-1",
+              data: async () => ({
+                url: "/roman-missal/corpus_christi.html",
+                filters: { work: ["roman-missal"] },
+                meta: {
+                  title: "Feast of Corpus Christi",
+                  work: "roman-missal",
+                  chunk: "corpus_christi",
+                },
+                excerpt: "<mark>Cibavit</mark> eos ex adipe frumenti.",
+                sub_results: [
+                  {
+                    title: "Feast of Corpus Christi: Introit",
+                    url: "/roman-missal/corpus_christi.html#roman-missal:corpus_christi.intro",
+                    anchor: {
+                      element: "h2",
+                      id: "roman-missal:corpus_christi.intro",
+                      text: "Feast of Corpus Christi: Introit",
+                      location: 1,
+                    },
+                    excerpt: "<mark>Cibavit</mark> eos ex adipe frumenti.",
+                  },
+                ],
+              }),
+            },
+          ],
+        };
+      }
+      return { results: [] };
+    });
+
+    const client = createDataClient({
+      baseUrl: "/data/",
+      fetchFn: createMockFetch(createFiveWorkFixtureMap()),
+    });
+
+    render(
+      <App
+        client={client}
+        searchClient={createMockSearchClient(searchSpy)}
+      />,
+    );
+    await screen.findByText("The Roman Missal (1913/1920 Westminster Edition)");
+
+    const searchInput = screen.getByRole("combobox", {
+      name: /Citation jump and full-text search/i,
+    });
+    await user.click(searchInput);
+    await user.type(searchInput, "Missal Aug 15");
+
+    expect(
+      await screen.findByText("The Assumption of the B. V. Mary"),
+    ).toBeInTheDocument();
+
+    await user.clear(searchInput);
+    await user.type(searchInput, "Ordo Canon");
+    expect(await screen.findByText("The Canon of the Mass")).toBeInTheDocument();
+
+    // Filter full-text search to Roman Missal and verify Latin hit forwarding
+    await user.clear(searchInput);
+    await user.click(screen.getByRole("button", { name: "Roman Missal" }));
+    await user.type(searchInput, "cibavit");
+
+    expect(
+      await screen.findByText("Feast of Corpus Christi: Introit"),
+    ).toBeInTheDocument();
+    expect(searchSpy).toHaveBeenCalledWith("cibavit", {
+      filters: { work: "roman-missal" },
+    });
+
+    await user.click(screen.getByText("Feast of Corpus Christi: Introit"));
+    await waitFor(() => {
+      expect(window.location.hash).toBe("#roman-missal:corpus_christi.intro");
     });
   });
 });
