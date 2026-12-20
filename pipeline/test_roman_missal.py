@@ -305,7 +305,7 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
 
         self.assertEqual(self.manifest["work_title"], entry["work_title"])
         self.assertEqual(self.manifest["division_count"], 8)
-        self.assertEqual(self.manifest["mass_count"], 224 + 21 + 22 + 18 + 15 + 16 + 26 + 25 + 29 + 33)
+        self.assertEqual(self.manifest["mass_count"], 224 + 21 + 22 + 18 + 15 + 16 + 26 + 25 + 29 + 33 + 24)
         self.assertEqual(self.manifest["node_count"], 2307 + len(self.sancti["nodes"]) + len(self.sancti_summer["nodes"]))
         self.assertEqual(entry["node_count"], self.manifest["node_count"])
         self.assertEqual(entry["division_count"], 8)
@@ -1541,10 +1541,11 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         import ingest_roman_missal as ingest
 
         mass_ids = [m["mass_id"] for m in self.sancti_summer["mass_index"]]
-        self.assertEqual(len(mass_ids), 62)
-        self.assertEqual(len(set(mass_ids)), 62)
+        self.assertEqual(len(mass_ids), 86)
+        self.assertEqual(len(set(mass_ids)), 86)
         self.assertEqual(sum(1 for m in mass_ids if m.startswith("sancti.07_")), 29)
         self.assertEqual(sum(1 for m in mass_ids if m.startswith("sancti.08_")), 33)
+        self.assertEqual(sum(1 for m in mass_ids if m.startswith("sancti.09_")), 24)
 
         by_id = {n["id"].split(":", 1)[1]: n for n in self.sancti_summer["nodes"]}
         # Jul. 1 Most Precious Blood
@@ -1653,6 +1654,167 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
             ("sancti.05_06_st_john_before_latin_gate.gospel", "roman-missal:sancti.07_25_st_james.gospel"),
         ):
             self.assertIn(expected, {c["target"] for c in s04[src].get("citations", [])})
+
+    def test_sancti_september_slice7_complete_and_verified(self) -> None:
+        by_id = {n["id"].split(":", 1)[1]: n for n in self.sancti_summer["nodes"]}
+        s04 = {n["id"].split(":", 1)[1]: n for n in self.sancti["nodes"]}
+        sep_masses = [m["mass_id"] for m in self.sancti_summer["mass_index"] if m["feast_date"].startswith("09-")]
+        self.assertEqual(len(sep_masses), 24)
+
+        # Sep. 2 drop-cap 'DO Thou' verified against leaf_0617.jpg
+        self.assertTrue(by_id["sancti.09_02_st_stephen_of_hungary.secret"]["text"].startswith("DO Thou, Almighty God"))
+
+        # Sep. 8 Nativity of the B.V.M.
+        nat_ref = by_id["sancti.09_08_nativity_bvm.mass_reference"]
+        nat_tgts = {c["target"] for c in nat_ref.get("citations", [])}
+        self.assertIn("roman-missal:sancti.07_02_visitation_bvm.introit", nat_tgts)
+        self.assertIn("roman-missal:commune.one_martyr_not_bishop_1.introit", nat_tgts)
+
+        # Sep. 12 Most Holy Name of Mary
+        hnm_ref = by_id["sancti.09_12_holy_name_of_mary.mass_reference"]
+        hnm_tgts = {c["target"] for c in hnm_ref.get("citations", [])}
+        self.assertIn("roman-missal:sancti.07_16_our_lady_of_mount_carmel.lesson", hnm_tgts)
+        self.assertIn("roman-missal:commune.bvm_pentecost_to_advent.gradual", hnm_tgts)
+        self.assertIn("roman-missal:commune.bvm_advent.gospel", hnm_tgts)
+        self.assertIn("roman-missal:ordo.prefaces.10_blessed_virgin", hnm_tgts)
+
+        # Sep. 14 Exaltation of the Holy Cross
+        self.assertIn("page 135", by_id["sancti.09_14_exaltation_of_holy_cross.epistle"]["text"])
+        self.assertIn("roman-missal:palm_sunday.epistle", {c["target"] for c in by_id["sancti.09_14_exaltation_of_holy_cross.epistle"].get("citations", [])})
+        self.assertIn("douay-rheims:John.12.31", {t for c in by_id["sancti.09_14_exaltation_of_holy_cross.gospel"]["citations"] for t in c.get("targets", [])})
+        self.assertNotIn("These things Jesus spoke", by_id["sancti.09_14_exaltation_of_holy_cross.gospel"]["text"])
+        self.assertIn("Whilst ye have the light", by_id["sancti.09_14_exaltation_of_holy_cross.gospel"]["text"])
+        self.assertNotIn("Whilst you have", by_id["sancti.09_14_exaltation_of_holy_cross.gospel"]["text"])
+        self.assertIn("roman-missal:ordo.prefaces.06_holy_cross", {c["target"] for c in by_id["sancti.09_14_exaltation_of_holy_cross.secret"].get("citations", [])})
+        self.assertTrue(
+            by_id["sancti.09_14_exaltation_of_holy_cross.postcommunion"]["text"].endswith(
+                "those whom Thou makest to rejoice in its honour. Through &c."
+            )
+        )
+        self.assertNotIn("Through &c. to rejoice", by_id["sancti.09_14_exaltation_of_holy_cross.postcommunion"]["text"])
+
+        # Sep. 15 Seven Sorrows of the B.V.M., full 10-stanza Stabat Mater, and post-Sequence parts
+        for i in range(1, 11):
+            st = by_id[f"sancti.09_15_seven_sorrows_bvm.sequence_{i:02d}"]
+            self.assertIs(st.get("poetry"), True)
+            self.assertIs(st.get("stanza_start"), True)
+            self.assertEqual(len(st["latin_text"].splitlines()), 6)
+            self.assertEqual(len(st["text"].splitlines()), 6)
+            if i == 1:
+                self.assertEqual(st.get("latin_incipit"), "Stabat Mater dolorosa")
+                self.assertTrue(st["latin_text"].startswith("STABAT Mater dolorosa"))
+            else:
+                self.assertNotIn("latin_incipit", st)
+        for part in ("gospel", "offertory", "secret", "communion", "postcommunion", "commemoration_collect", "commemoration_secret", "commemoration_postcommunion"):
+            self.assertIn(f"sancti.09_15_seven_sorrows_bvm.{part}", by_id)
+        self.assertIn("douay-rheims:Jdt.13.22", {t for c in by_id["sancti.09_15_seven_sorrows_bvm.lesson"]["citations"] for t in c.get("targets", [])})
+        self.assertIn("douay-rheims:John.19.25", {t for c in by_id["sancti.09_15_seven_sorrows_bvm.gospel"]["citations"] for t in c.get("targets", [])})
+        self.assertTrue(
+            by_id["sancti.09_15_seven_sorrows_bvm.gospel"]["text"].startswith(
+                "AT that time: There stood by the Cross of Jesus, His Mother, and His Mother's sister"
+            )
+        )
+
+        # Sep. 18 St. Joseph of Cupertino
+        self.assertIn("and my prayer shall be turned", by_id["sancti.09_18_st_joseph_of_cupertino.offertory"]["text"])
+        self.assertNotIn("my my", by_id["sancti.09_18_st_joseph_of_cupertino.offertory"]["text"])
+
+        # Sep. 21 St. Matthew
+        self.assertIn("Evangelist that what", by_id["sancti.09_21_st_matthew.collect"]["text"])
+        self.assertIn("douay-rheims:Matt.9.9", {t for c in by_id["sancti.09_21_st_matthew.gospel"]["citations"] for t in c.get("targets", [])})
+        self.assertIn("named Matthew. And He saith to him, Follow me.", by_id["sancti.09_21_st_matthew.gospel"]["text"])
+        self.assertIn("but the sinners.", by_id["sancti.09_21_st_matthew.gospel"]["text"])
+        self.assertIn("roman-missal:ordo.prefaces.11_apostles", {c["target"] for c in by_id["sancti.09_21_st_matthew.secret"].get("citations", [])})
+        self.assertIn("splendid teaching", by_id["sancti.09_21_st_matthew.secret"]["text"])
+
+        # Sep. 23 St. Linus / St. Thecla & Sep. 24 Ransom & Sep. 26 Cyprian & Justina & Sep. 30 St. Jerome
+        self.assertIn("roman-missal:commune.virgin_martyr_1.postcommunion", {c["target"] for c in by_id["sancti.09_23_st_linus.commemoration_secret"].get("citations", [])})
+        self.assertIn("roman-missal:commune.bvm_pentecost_to_advent.collect_ransom", {c["target"] for c in by_id["sancti.09_24_our_lady_of_ransom.mass_reference"].get("citations", [])})
+        self.assertIn("roman-missal:commune.many_martyrs_2.postcommunion", {c["target"] for c in by_id["sancti.09_26_sts_cyprian_and_justina.secret"].get("citations", [])})
+        self.assertIn("Epistle, No. 3, and Gradual, No. 1", by_id["sancti.09_30_st_jerome.mass_reference"]["text"])
+        self.assertIn("roman-missal:commune.doctors.epistle_3", {c["target"] for c in by_id["sancti.09_30_st_jerome.mass_reference"].get("citations", [])})
+
+        # Sep. 29 St. Michael the Archangel
+        self.assertIn("BENEDICITE Dominum", by_id["sancti.09_29_st_michael.introit"]["latin_text"])
+        self.assertIn("douay-rheims:Rev.1.1", {t for c in by_id["sancti.09_29_st_michael.lesson"]["citations"] for t in c.get("targets", [])})
+        self.assertTrue(
+            by_id["sancti.09_29_st_michael.lesson"]["text"].endswith(
+                "and hath washed us from our sins in His own Blood."
+            )
+        )
+        self.assertIn("douay-rheims:Matt.18.1", {t for c in by_id["sancti.09_29_st_michael.gospel"]["citations"] for t in c.get("targets", [])})
+        self.assertIn("scandalise", by_id["sancti.09_29_st_michael.gospel"]["text"])
+        self.assertIn("mill-stone", by_id["sancti.09_29_st_michael.gospel"]["text"])
+        self.assertIn("Stetit Angelus", by_id["sancti.09_29_st_michael.offertory"]["latin_text"])
+        self.assertTrue(
+            by_id["sancti.09_29_st_michael.offertory"]["latin_text"].endswith("in conspectu Dei. Alleluia.")
+        )
+
+        # Forward links activated from 04_ and 05_ August into September
+        for src, expected in (
+            ("sancti.03_18_st_gabriel.introit", "roman-missal:sancti.09_29_st_michael.introit"),
+            ("sancti.03_18_st_gabriel.offertory", "roman-missal:sancti.09_29_st_michael.offertory"),
+            ("sancti.03_18_st_gabriel.communion", "roman-missal:sancti.09_29_st_michael.communion"),
+            ("sancti.05_03_finding_of_holy_cross.gradual", "roman-missal:sancti.09_14_exaltation_of_holy_cross.gradual"),
+            ("sancti.05_08_apparition_of_st_michael.mass_reference", "roman-missal:sancti.09_29_st_michael.introit"),
+        ):
+            self.assertIn(expected, {c["target"] for c in s04[src].get("citations", [])})
+        self.assertIn("roman-missal:sancti.09_29_st_michael.gospel", {c["target"] for c in by_id["sancti.08_27_st_joseph_of_calasanz.gospel"].get("citations", [])})
+
+    def test_september_summer_errata_rules_all_match(self) -> None:
+        import missal_aligner as aligner
+        import missal_sancti_repairs as mr
+        import missal_sancti_summer_repairs as sr
+        from citations import CitationParser
+        from versification import VersificationCatalog
+
+        corpus = aligner.ReferenceCorpus(REPO_ROOT)
+        parser = CitationParser(catalog=VersificationCatalog(REPO_ROOT / "corpus" / "versification"))
+        raw_sections: dict[str, list[tuple[str, str]]] = {}
+        cur = ""
+        for raw_line in sr.SUMMER_ERRATA_TEXT.splitlines():
+            s = raw_line.strip()
+            if not s or s.startswith("#"):
+                continue
+            if s.startswith("[") and s.endswith("]"):
+                cur = s[1:-1]
+                raw_sections.setdefault(cur, [])
+                continue
+            if s.endswith(" =>"):
+                s += " "
+            bad, sep, good = s.partition(" => ")
+            if sep:
+                raw_sections[cur].append((bad.rstrip(), good))
+
+        sep_sections = {k: v for k, v in raw_sections.items() if k.startswith("sancti.09_")}
+        self.assertTrue(sep_sections)
+        dr_sources: dict[str, str] = {}
+        for mid, parts in sr._MANUAL.items():
+            if not mid.startswith("sancti.09_"):
+                continue
+            for part in parts:
+                if part[1] == "reading" and part[2].startswith("dr:"):
+                    dr_sources[f"{mid}.{part[0]}"] = part[2][3:].strip()
+
+        unmatched: list[str] = []
+        for lid, rules in sorted(sep_sections.items()):
+            self.assertIn(lid, dr_sources, f"September errata section has no dr: reading: {lid}")
+            cits = parser.parse_citations(dr_sources[lid], scheme="vulgate")
+            tgts = [t for c in cits for t in (c.targets or (c.target,))]
+            pieces: list[str] = []
+            for tgt in tgts:
+                parts_t = tgt.split(":", 1)[1].split(".")
+                if len(parts_t) == 3 and parts_t[1].isdigit() and parts_t[2].isdigit():
+                    vtxt = corpus.dr_verses.get((parts_t[0], int(parts_t[1]), int(parts_t[2])))
+                    if vtxt:
+                        pieces.append(vtxt)
+            txt = " ".join(pieces)
+            for bad, good in rules:
+                pat, repl = mr._compile(bad, good)
+                txt, count = pat.subn(repl, txt)
+                if count == 0:
+                    unmatched.append(f"{lid}: {bad!r} => {good!r}")
+        self.assertEqual(unmatched, [], f"Dead September SUMMER_ERRATA_TEXT rules: {unmatched}")
 
     def test_sancti_manual_part_and_node_override_mechanism(self) -> None:
         import missal_sancti_repairs as repairs

@@ -43,8 +43,8 @@ WORK_SLUG = "roman-missal"
 REPO_ROOT = Path(__file__).resolve().parent.parent  # overridden by --repo-root in main()
 # All 4 Winter-Spring slices (Nov 29 to Jun 30, 143 Masses).
 SANCTI_EMITTED_SLICES: Tuple[Tuple[int, Optional[Tuple[str, ...]]], ...] = ((1, None), (2, None), (3, None), (4, None))
-# Summer portion of Part II (Jul 1 to Aug 31, 62 printed Masses).
-SANCTI_SUMMER_EMITTED_SLICES: Tuple[Tuple[int, Optional[Tuple[str, ...]]], ...] = ((5, None), (6, None))
+# Summer-Autumn portion of Part II (Jul 1 to Sep 30, 86 printed Masses).
+SANCTI_SUMMER_EMITTED_SLICES: Tuple[Tuple[int, Optional[Tuple[str, ...]]], ...] = ((5, None), (6, None), (7, None))
 WORK_TITLE = "The Roman Missal (1913/1920 Westminster Edition)"
 EDITION_DESC = (
     "The Roman Missal Adapted to the Use of the Laity from the Missale Romanum, "
@@ -1176,7 +1176,7 @@ def ingest_sancti_summer_autumn(
         valid_dr_nodes=valid_dr_nodes,
         work_slug=WORK_SLUG,
         work_title=WORK_TITLE,
-        division_title="Proper of the Saints (Summer-Autumn: July 1 to August 31)",
+        division_title="Proper of the Saints (Summer-Autumn: July 1 to September 30)",
         division_file_id="sancti_summer_autumn",
         build_node_fn=_build_node,
         repo_root=REPO_ROOT,
@@ -1435,7 +1435,7 @@ def run_ocr_audit(
     issues: List[str] = []
     suspicious_chars = re.compile(r"[\u2014\u2013<>\\|^~•»«_\ufffd#$£äöüÄÖÜ¢¶éèêëàâïîôùûç]")
     digit_noise = re.compile(
-        r"\b(?!(?:[1-9]\d*(?:st|nd|rd|th)|[12]d|d[12][ao]?|d2a|n\d+|628a|192a|470b|552[ab]|570c|588c|596d|607a|607b|613[ab]|616a|623c|romanmissaladapt00unknuoft))\w*\d\w*\b",
+        r"\b(?!(?:[1-9]\d*(?:st|nd|rd|th)|[12]d|d[12][ao]?|d2a|n\d+|628a|192a|470b|526b|552[ab]|570c|588c|596d|607a|607b|613[ab]|616a|623c|romanmissaladapt00unknuoft))\w*\d\w*\b",
         re.IGNORECASE,
     )
     roman_page_ref_re = re.compile(

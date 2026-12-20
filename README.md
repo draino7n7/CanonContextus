@@ -8,7 +8,7 @@ An open-source Catholic digital library and cross-reference reader linking Sacre
 
 ## Project Highlights
 
-- **100% Plain-Text JSON Source of Truth:** All verified public-domain Catholic texts, footnotes, versification maps, and cross-reference datasets live in human-readable UTF-8 JSON under [`corpus/`](corpus/). Wave 1 includes all 4 planned foundational works: the complete **1899 Douay-Rheims Catholic Bible** (`douay-rheims`: 73 books, 35,813 verses and prologues with deterministic prose paragraph and psalter/poetry flow metadata, 1,943 Bishop Challoner footnotes, and 508 extracted footnote citations), the **1885 Baltimore Catechism No. 3** (`baltimore-catechism`: 38 section files covering 11 preliminary prayers, 37 lessons, 1,400 Q&As including 421 Third Plenary Council questions, 642 Kinkead 1891 explanation paragraphs, and 90 resolved `douay-rheims` Scripture citations), the **1923 Catechism of the Council of Trent** (`catechism-of-trent`: 5 division files covering Introductory and Parts I to IV across 42 chapters, 2,143 paragraph nodes, 1,751 translator/patristic footnotes, and 1,584 resolved `douay-rheims` Scripture citations), and the **1992 Catechism of the Catholic Church Citation Index** (`catechism-ccc`: zero-prose `external_copyrighted` factual index covering all 2,865 paragraphs across 5 division files, official `vatican.va` deep links, 4,277 resolved `douay-rheims` Scripture citations, and 3,158 internal `catechism-ccc` cross-references), plus 376,242 public-domain *Treasury of Scripture Knowledge* (`TSK`) cross-reference edges across 6 canonical division files under `corpus/links/`. Wave 2 liturgical ingestion adds **The Roman Missal (1913/1920 Westminster Edition)** (`roman-missal`: Introductory Notes, General Calendar, Ordinary and Canon of the Mass, the complete Proper of the Season from Advent through the 24th Sunday after Pentecost, the complete Proper of the Saints Winter-Spring across slices 1 to 4 with all 143 Masses and 747 nodes from November 29 to December 21 and January 11 to June 30 verified verbatim against Internet Archive IIIF page images `L475` to `L569`, the Proper of the Saints Summer-Autumn July and August across slices 5 and 6 with all 62 Masses and 356 nodes from July 1 (*Most Precious Blood*) through August 31 (*St. Raymund Nonnatus*), including the Visitation, St. James, St. Ignatius of Loyola, Transfiguration, St. Lawrence, and Assumption, verified verbatim against IIIF page images `L0570` to `L0617`, the Common of the Saints, and Votive Masses and Masses for the Dead across 8 division files (`00_` through `07_`, with September through November and the Appendix remaining), 429 `mass_id` sections, 3,410 nodes, and 1,725 resolved `douay-rheims` Scripture citations and internal cross-references, passing default strict OCR and structural audits with `0` hits across all 8 divisions).
+- **100% Plain-Text JSON Source of Truth:** All verified public-domain Catholic texts, footnotes, versification maps, and cross-reference datasets live in human-readable UTF-8 JSON under [`corpus/`](corpus/). Wave 1 includes all 4 planned foundational works: the complete **1899 Douay-Rheims Catholic Bible** (`douay-rheims`: 73 books, 35,813 verses and prologues with deterministic prose paragraph and psalter/poetry flow metadata, 1,943 Bishop Challoner footnotes, and 508 extracted footnote citations), the **1885 Baltimore Catechism No. 3** (`baltimore-catechism`: 38 section files covering 11 preliminary prayers, 37 lessons, 1,400 Q&As including 421 Third Plenary Council questions, 642 Kinkead 1891 explanation paragraphs, and 90 resolved `douay-rheims` Scripture citations), the **1923 Catechism of the Council of Trent** (`catechism-of-trent`: 5 division files covering Introductory and Parts I to IV across 42 chapters, 2,143 paragraph nodes, 1,751 translator/patristic footnotes, and 1,584 resolved `douay-rheims` Scripture citations), and the **1992 Catechism of the Catholic Church Citation Index** (`catechism-ccc`: zero-prose `external_copyrighted` factual index covering all 2,865 paragraphs across 5 division files, official `vatican.va` deep links, 4,277 resolved `douay-rheims` Scripture citations, and 3,158 internal `catechism-ccc` cross-references), plus 376,242 public-domain *Treasury of Scripture Knowledge* (`TSK`) cross-reference edges across 6 canonical division files under `corpus/links/`. Wave 2 liturgical ingestion adds **The Roman Missal (1913/1920 Westminster Edition)** (`roman-missal`: Introductory Notes, General Calendar, Ordinary and Canon of the Mass, the complete Proper of the Season from Advent through the 24th Sunday after Pentecost, the complete Proper of the Saints Winter-Spring across slices 1 to 4 with all 143 Masses and 747 nodes from November 29 to December 21 and January 11 to June 30 verified verbatim against Internet Archive IIIF page images `L475` to `L569`, the Proper of the Saints Summer-Autumn July through September across slices 5, 6, and 7 with all 86 Masses and 475 nodes from July 1 (*Most Precious Blood*) through September 30 (*St. Jerome*), including the Visitation, St. James, St. Ignatius of Loyola, Transfiguration, St. Lawrence, Assumption, Nativity of the B.V.M., Exaltation of the Holy Cross, Seven Sorrows of the B.V.M. (with the full 10-stanza bilingual *Stabat Mater dolorosa* Sequence), St. Matthew, and St. Michael, verified verbatim against IIIF page images `L0570` to `L0633`, the Common of the Saints, and Votive Masses and Masses for the Dead across 8 division files (`00_` through `07_`, with October through November and the Appendix remaining), 453 `mass_id` sections, 3,529 nodes, and 1,808 resolved `douay-rheims` Scripture citations and internal cross-references, passing default strict OCR and structural audits with `0` hits across all 8 divisions).
 - **Clear, Self-Explanatory Identifiers:** Works use readable names (`douay-rheims`, `catechism-of-trent`, `baltimore-catechism`, `catechism-ccc`, `roman-missal`) and carry explicit `"work_title"` labels in every JSON file.
 - **Vulgate & Modern Versification Bridge:** Preserves authentic 1899 Douay-Rheims (*Imprimatur*) text and Vulgate numbering while automatically bridging modern citations (such as mapping modern `Psalm 23:1` and `John 6:53` to Douay-Rheims `Psalm 22:1` and `John 6:54`).
 - **Strict Copyright & Provenance Verification:** Every text in `corpus/` has its pre-1931 edition, translator, *Imprimatur*, and primary archival scan verified in [`documents/references.md`](documents/references.md). Modern copyrighted works (such as the 1992 *Catechism of the Catholic Church*) store only factual structural metadata, citation edges, and official `vatican.va` deep links.
@@ -37,7 +37,7 @@ CanonContextus/
 │   │   ├── catechism-ccc/           # 1992 Catechism (CCC) zero-prose factual index (5 division JSONs)
 │   │   ├── catechism-of-trent/      # 1923 Catechism of the Council of Trent (5 division JSONs)
 │   │   ├── douay-rheims/            # 1899 Douay-Rheims (73 book JSONs + Challoner notes)
-│   │   └── roman-missal/            # 1913/1920 Westminster Roman Missal (8 divisions: Intro, Ordo, Temporal, Saints Nov 29-Aug 31, Common, Votive & Dead)
+│   │   └── roman-missal/            # 1913/1920 Westminster Roman Missal (8 divisions: Intro, Ordo, Temporal, Saints Nov 29-Sep 30, Common, Votive & Dead)
 │   └── links/                       # Standalone cross-reference datasets (6 TSK divisions)
 ├── documents/                       # Authoritative specifications and workflow guides
 │   ├── requirements.md              # Data schema, compiler, and reader UI specifications
@@ -66,15 +66,15 @@ CanonContextus/
 │   ├── missal_sancti_parser.py      # Proper of the Saints parser (hOCR geometry, fuzzy part labels, liturgical-order inference)
 │   ├── missal_sancti_repairs.py     # Compact Winter-Spring Proper of the Saints errata (garbled labels, rubrics, chants)
 │   ├── missal_sancti_spec.py        # 143-Mass Winter-Spring Sanctoral spec with calendar slices 1 to 4
-│   ├── missal_sancti_summer_repairs.py # Companion Summer Proper of the Saints errata and verified July-August Masses
-│   ├── missal_sancti_summer_spec.py # 62-Mass July-August Sanctoral spec with calendar slices 5 and 6
+│   ├── missal_sancti_summer_repairs.py # Companion Summer Proper of the Saints errata and verified July-September Masses
+│   ├── missal_sancti_summer_spec.py # 86-Mass July-September Sanctoral spec with calendar slices 5, 6, and 7
 │   ├── missal_tempora_parser.py     # Proper of the Season parser, Sequence & citation extractor
 │   ├── missal_tempora_repairs.py    # Leaf-level Proper of the Season OCR and phrase repairs
 │   ├── missal_tempora_spec.py       # Proper of the Season leaf/y-slice boundaries and Mass specs
 │   ├── versification.py             # 73-book catalog & Vulgate-to-Modern citation resolver
 │   ├── verify_corpus.py             # Automated schema, copyright, and provenance verifier
 │   ├── verify_dist.py               # Production web/dist artifact and REQ-ARCH-03 hygiene verifier
-│   └── test_*.py                    # Python unittest suites (162 unit & integration tests)
+│   └── test_*.py                    # Python unittest suites (164 unit & integration tests)
 └── web/                             # React + Vite + TypeScript horizontal card-deck reader & renderers
 ```
 
@@ -95,13 +95,13 @@ python -m unittest discover -s pipeline -p "test_*.py" -v
 ```
 
 ### Build Static Reader Index & Search Exports
-Compiles all 5 registered works, 73-book dual-versification metadata, O(1) routing maps, `2,214` granular reader chunks, `46,990` addressable nodes, and `396,477` deduplicated outgoing citations and reverse backlinks into gitignored `web/public/data/` without modifying `corpus/`:
+Compiles all 5 registered works, 73-book dual-versification metadata, O(1) routing maps, `2,238` granular reader chunks, `47,109` addressable nodes, and `396,592` deduplicated outgoing citations and reverse backlinks into gitignored `web/public/data/` without modifying `corpus/`:
 ```powershell
 python pipeline/build_index.py
 ```
 Optional flags:
 - `--output-dir <path>`: Write compiled bundles to a custom directory instead of `web/public/data/`.
-- `--search-records`: Emit `search_records.json` strictly for `public_domain` works (`42,789` records).
+- `--search-records`: Emit `search_records.json` strictly for `public_domain` works (`42,908` records).
 - `--pagefind-dir <path>`: Emit semantic Pagefind-ready HTML pages strictly for `public_domain` works.
 
 ### Web Reader Setup, Tests & Local Preview (`web/`)
@@ -115,7 +115,7 @@ python pipeline/verify_dist.py --dist-dir web/dist --pagefind-dir web/.pagefind-
 npm --prefix web run dev
 ```
 - `npm --prefix web run build:data`: Compiles static chunks, routes, TOCs, and versification JSON from `corpus/` into `web/public/data/`.
-- `npm --prefix web run build:search`: Compiles `web/public/data/` and public-domain Pagefind HTML into `web/.pagefind-src/` and builds the static Pagefind search index into `web/public/pagefind/` (`1,846` public-domain chunk pages, zero `catechism-ccc` prose).
+- `npm --prefix web run build:search`: Compiles `web/public/data/` and public-domain Pagefind HTML into `web/.pagefind-src/` and builds the static Pagefind search index into `web/public/pagefind/` (`1,870` public-domain chunk pages, zero `catechism-ccc` prose).
 - `npm --prefix web test`: Runs the `91` Vitest unit and component tests across `17` test files (`hashRouter`, `themeTokens`, `dataClient`, `citationJump`, `pagefindClient`, `readerMode`, `readerSettings`, `versificationNote`, `LibraryFooter`, `vite.config`, `App` shell, `CardDeck` + collapsible spines, `ReadModeShell`, `ReadModeReader`, `JumpSearchBar`, Wave 1 work renderers, and lazy `LinkDrawer`).
 - `npm --prefix web run build`: Runs strict TypeScript typechecking (`tsc -b`) and builds the production static bundle into `web/dist/` (`npm --prefix web run preview` serves the built bundle locally).
 - `python pipeline/verify_dist.py --dist-dir web/dist --pagefind-dir web/.pagefind-src`: Verifies `CNAME`, `.nojekyll`, `favicon.svg`, canonical/OG tags in `index.html`, compiled `data/` & `pagefind/` bundles, zero `.pagefind-src` leakage, and strict `REQ-ARCH-03` copyright separation across `web/dist/`.
@@ -123,7 +123,7 @@ npm --prefix web run dev
 ### GitHub Pages Deployment & CI Overview
 - **Live Site:** [`https://canoncontextus.org`](https://canoncontextus.org) (configured via `web/public/CNAME`, `web/public/.nojekyll`, canonical/Open Graph tags in `web/index.html`, and root Vite `base: "/"`).
 - **Repository GitHub Pages Setup:** Under repository **Settings -> Pages**, configure Build and deployment Source to **GitHub Actions**, Custom domain to `canoncontextus.org`, and **Enforce HTTPS** enabled.
-- **CI Verification (`.github/workflows/verify.yml`):** Runs on every pull request and push to `main`, executing all `162` Python unit tests, `pipeline/verify_corpus.py`, `npm --prefix web ci`, `npm --prefix web run build:search`, `npm --prefix web test` (`91` Vitest tests), `npm --prefix web run build`, and `pipeline/verify_dist.py` (checking out with `fetch-tags: true` so release tags at `HEAD` are accurately resolved).
+- **CI Verification (`.github/workflows/verify.yml`):** Runs on every pull request and push to `main`, executing all `164` Python unit tests, `pipeline/verify_corpus.py`, `npm --prefix web ci`, `npm --prefix web run build:search`, `npm --prefix web test` (`91` Vitest tests), `npm --prefix web run build`, and `pipeline/verify_dist.py` (checking out with `fetch-tags: true` so release tags at `HEAD` are accurately resolved).
 - **Automated Deployment (`.github/workflows/deploy.yml`):** Runs on pushes to `main` and `workflow_dispatch`, executing the full corpus verification, static index/Pagefind build, Vitest suite, Vite production build, and `pipeline/verify_dist.py` hygiene gate before publishing `web/dist` via `actions/configure-pages@v5`, `actions/upload-pages-artifact@v3`, and `actions/deploy-pages@v4`.
 
 ### Resolve & Parse Scripture Citations (CLI Helpers)

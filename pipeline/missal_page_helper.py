@@ -96,9 +96,14 @@ _CLAUSE_LABEL_CTX_RE = re.compile(
 
 # New line-wrap and punctuation OCR-glitch checks (Issue #59 review hardening).
 _REPEATED_WORD_RE = re.compile(r"\b([A-Za-z]{3,})\s+\1\b")
+_REPEATED_SHORT_EN_WORD_RE = re.compile(
+    r"\b(my|be|to|of|in|is|it|we|he|by|on|at|or|as|an|us|up|so|no|do|go)\s+\1\b",
+    re.IGNORECASE,
+)
 _REPEATED_ALLELUIA_PAIR_RE = re.compile(r"\b(alleluia,\s*alleluia\.?)\s+\1", re.IGNORECASE)
 _PREFIX_DUP_RE = re.compile(r"\b([A-Za-z]{2,4})\s+\1([a-z]{3,})\b")
-_PERIOD_LOWER_RE = re.compile(r"\b([a-z]{2,})\.\s+([a-z]{2,})\b")
+_PERIOD_LOWER_RE = re.compile(r"\b([A-Za-z]{2,})\.\s+([a-z]{2,})\b")
+_MID_SENTENCE_THROUGH_ETC_RE = re.compile(r"Through &c\.\s+[a-z]")
 _COMMA_MISSING_SPACE_RE = re.compile(r"[A-Za-z],[A-Za-z]")
 _MID_SENTENCE_80_RE = re.compile(r"\b80\s+[a-z]")
 _HYPHENATED_PAIR_RE = re.compile(r"\b([A-Za-z]+)-([A-Za-z]+)\b")
@@ -142,7 +147,7 @@ _ALLOWED_PERIOD_LOWER_ABBREVS: frozenset[str] = frozenset(
         "comm", "commem", "com", "offert", "grad", "allel", "epist", "introit",
         "coll", "secr", "pref", "suppl", "sun", "mon", "tue", "wed", "thu", "fri",
         "sat", "ap", "ev", "evang", "nat", "epiph", "pent", "adv", "ab", "arch",
-        "archang", "mm", "exod", "eccl", "ecclus", "prov", "cant", "gen", "lev",
+        "archang", "bapt", "mm", "exod", "eccl", "ecclus", "prov", "cant", "gen", "lev",
         "num", "deut", "jos", "jud", "reg", "esd", "tob", "est", "isa", "jer",
         "bar", "ezech", "dan", "os", "hab", "agg", "zach", "mal", "mach", "matt",
         "luc", "joan", "act", "rom", "cor", "gal", "eph", "phil", "col", "thess",
@@ -258,16 +263,16 @@ def resolve_sancti_leaves(
     month: Optional[str] = None,
 ) -> Tuple[List[int], List[missal_sancti_spec.SanctiMassSpec]]:
     """
-    Resolve a Sanctoral slice (`1..6`) and/or calendar month
-    (`11`, `12`, `01`..`08`) to sorted unique 0-based `chocr` leaf indices and
+    Resolve a Sanctoral slice (`1..7`) and/or calendar month
+    (`11`, `12`, `01`..`09`) to sorted unique 0-based `chocr` leaf indices and
     matching `SanctiMassSpec` records from `missal_sancti_spec` / `missal_sancti_summer_spec`.
     """
     if slice_no is None and month is None:
         raise ValueError("Provide at least one of slice_no or month.")
     norm_month: Optional[str] = normalize_month(month) if month is not None else None
     if slice_no is not None:
-        if slice_no not in (1, 2, 3, 4, 5, 6):
-            raise ValueError(f"Sanctoral slice must be 1 to 6, got {slice_no!r}.")
+        if slice_no not in (1, 2, 3, 4, 5, 6, 7):
+            raise ValueError(f"Sanctoral slice must be 1 to 7, got {slice_no!r}.")
         months_filter = (norm_month,) if norm_month is not None else None
         if slice_no <= 4:
             specs = list(missal_sancti_spec.specs_for_slice(slice_no, months=months_filter))
@@ -283,7 +288,7 @@ def resolve_sancti_leaves(
     if not specs:
         raise ValueError(
             f"No Sanctoral specs matched slice={slice_no!r}, month={norm_month!r}. "
-            "Available months: 11, 12, 01, 02, 03, 04, 05, 06, 07, 08."
+            "Available months: 11, 12, 01, 02, 03, 04, 05, 06, 07, 08, 09."
         )
     leaves = sorted({ls.leaf for s in specs for ls in s.slices})
     return leaves, specs
@@ -593,7 +598,7 @@ def find_reconstruction_notes(node_id: str, notes: Sequence[str]) -> List[Strict
 
 
 def find_repeated_words(node_id: str, field_name: str, text: str) -> List[StrictAuditFinding]:
-    """Detect duplicated adjacent words (`Their Their`), duplicated Alleluia pairs, and line-wrap prefix dups (`sub substance`, `ap appearance`)."""
+    """Detect duplicated adjacent words (`Their Their`, `my my`), duplicated Alleluia pairs, and line-wrap prefix dups (`sub substance`, `ap appearance`)."""
     findings: List[StrictAuditFinding] = []
     is_latin = field_name in ("latin_text", "latin_incipit")
     for m in _REPEATED_WORD_RE.finditer(text):
@@ -609,6 +614,17 @@ def find_repeated_words(node_id: str, field_name: str, text: str) -> List[Strict
                 snippet=repr(ctx),
             )
         )
+    if not is_latin:
+        for m in _REPEATED_SHORT_EN_WORD_RE.finditer(text):
+            ctx = text[max(0, m.start() - 12) : m.end() + 12]
+            findings.append(
+                StrictAuditFinding(
+                    node_id=node_id,
+                    field=field_name,
+                    category="repeated-word",
+                    snippet=repr(ctx),
+                )
+            )
     for m in _REPEATED_ALLELUIA_PAIR_RE.finditer(text):
         ctx = text[max(0, m.start() - 12) : m.end() + 12]
         findings.append(
@@ -638,10 +654,10 @@ def find_repeated_words(node_id: str, field_name: str, text: str) -> List[Strict
 
 
 def find_period_lowercase(node_id: str, field_name: str, text: str) -> List[StrictAuditFinding]:
-    """Detect a period followed by a space and lowercase word outside valid abbreviations (`like. wise`, `nature. both`)."""
+    """Detect a period followed by a space and lowercase word outside valid abbreviations (`like. wise`, `Matthew. and`)."""
     findings: List[StrictAuditFinding] = []
     for m in _PERIOD_LOWER_RE.finditer(text):
-        w1 = m.group(1)
+        w1 = m.group(1).lower()
         if w1 in _ALLOWED_PERIOD_LOWER_ABBREVS:
             continue
         if len(w1) <= 3 and w1.endswith("s") and w1[:-1] in _ALLOWED_PERIOD_LOWER_ABBREVS:
@@ -654,6 +670,26 @@ def find_period_lowercase(node_id: str, field_name: str, text: str) -> List[Stri
                 node_id=node_id,
                 field=field_name,
                 category="period-lowercase",
+                snippet=repr(ctx),
+            )
+        )
+    return findings
+
+
+def find_mid_sentence_through_etc(
+    node_id: str,
+    field_name: str,
+    text: str,
+) -> List[StrictAuditFinding]:
+    """Detect mid-sentence `Through &c.` followed by lowercase prose (`Through &c. to rejoice`)."""
+    findings: List[StrictAuditFinding] = []
+    for m in _MID_SENTENCE_THROUGH_ETC_RE.finditer(text):
+        ctx = text[max(0, m.start() - 12) : m.end() + 12]
+        findings.append(
+            StrictAuditFinding(
+                node_id=node_id,
+                field=field_name,
+                category="mid-sentence-through-etc",
                 snippet=repr(ctx),
             )
         )
@@ -993,10 +1029,10 @@ def audit_strict_findings(
     """Run all strict structural/drop-cap/page-range/reconstruction and OCR-glitch checks across division payloads.
 
     `mid-sentence-80` and `invalid-hyphen` (when vocabularies are supplied) run across all divisions.
-    `repeated-word`, `prefix-duplication`, `period-lowercase`, `comma-missing-space`,
-    `period-capital-missing-space`, `broken-hyphen-space` (when vocabularies are supplied), and
-    `boundary-duplication` run on `division == "sancti"` by default, and across all divisions
-    when `include_earlier_ocr_glitches=True`.
+    `repeated-word`, `prefix-duplication`, `period-lowercase`, `mid-sentence-through-etc`,
+    `comma-missing-space`, `period-capital-missing-space`, `broken-hyphen-space` (when
+    vocabularies are supplied), and `boundary-duplication` run on `division == "sancti"` by
+    default, and across all divisions when `include_earlier_ocr_glitches=True`.
     """
     findings: List[StrictAuditFinding] = []
     check_hyphens = en_vocab is not None and la_vocab is not None
@@ -1036,6 +1072,8 @@ def audit_strict_findings(
                     if check_punct_glitches:
                         findings.extend(find_repeated_words(nid, fld, val))
                         findings.extend(find_period_lowercase(nid, fld, val))
+                        if fld == "text":
+                            findings.extend(find_mid_sentence_through_etc(nid, fld, val))
                         findings.extend(find_comma_missing_space(nid, fld, val))
                         findings.extend(find_period_capital_missing_space(nid, fld, val))
                         findings.extend(find_bad_ordinals(nid, fld, val))
@@ -1105,6 +1143,7 @@ def audit_strict_findings(
                         if check_punct_glitches:
                             findings.extend(find_repeated_words(nid, "rubrics", rub))
                             findings.extend(find_period_lowercase(nid, "rubrics", rub))
+                            findings.extend(find_mid_sentence_through_etc(nid, "rubrics", rub))
                             findings.extend(find_comma_missing_space(nid, "rubrics", rub))
                             findings.extend(find_period_capital_missing_space(nid, "rubrics", rub))
                             findings.extend(find_bad_ordinals(nid, "rubrics", rub))
@@ -1152,6 +1191,7 @@ def audit_strict_findings(
                     if check_punct_glitches:
                         findings.extend(find_repeated_words(nid, "notes", n_text))
                         findings.extend(find_period_lowercase(nid, "notes", n_text))
+                        findings.extend(find_mid_sentence_through_etc(nid, "notes", n_text))
                         findings.extend(find_comma_missing_space(nid, "notes", n_text))
     return findings
 
@@ -1344,8 +1384,8 @@ def _build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--cache-dir", type=Path, default=None)
     parser.add_argument("--source-dir", type=Path, default=None)
     parser.add_argument("--leaves", default=None, help="0-based leaf list/range, e.g. 475-496 or 483,486.")
-    parser.add_argument("--sancti-slice", type=int, default=None, choices=(1, 2, 3, 4, 5, 6))
-    parser.add_argument("--sancti-month", default=None, help="Sanctoral month (11,12,01..08).")
+    parser.add_argument("--sancti-slice", type=int, default=None, choices=(1, 2, 3, 4, 5, 6, 7))
+    parser.add_argument("--sancti-month", default=None, help="Sanctoral month (11,12,01..09).")
     parser.add_argument("--skip-download", action="store_true")
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--ocr", action="store_true", help="Run local Tesseract 5 OCR on requested leaves.")
@@ -1381,9 +1421,9 @@ def _build_arg_parser() -> argparse.ArgumentParser:
         "--include-earlier-ocr-glitches",
         action="store_true",
         help=(
-            "Also apply repeated-word, prefix-duplication, period-lowercase, comma-missing-space, "
-            "period-capital-missing-space, broken-hyphen-space, and boundary-duplication checks "
-            "to non-sancti divisions (intro, ordo, tempora, commune, votive)."
+            "Also apply repeated-word, prefix-duplication, period-lowercase, mid-sentence-through-etc, "
+            "comma-missing-space, period-capital-missing-space, broken-hyphen-space, and "
+            "boundary-duplication checks to non-sancti divisions (intro, ordo, tempora, commune, votive)."
         ),
     )
     parser.add_argument("--json", action="store_true", help="Emit audit output as deterministic JSON.")

@@ -6755,6 +6755,37 @@ SANCTI_LATIN_WORDS = frozenset(
         "visionem", "visitasti", "visitare", "volo", "vosmetipsos", "immaculatum",
     }
 )
+# September Sanctoral Cycle (slice 7, pp. 510-526) verified English & Latin words.
+SANCTI_ENGLISH_WORDS = frozenset(
+    SANCTI_ENGLISH_WORDS
+    | {
+        "beholds", "bruis", "curs", "decays", "defil", "dolorosa", "geminianus",
+        "glow", "latest", "princedom", "scandalise", "transfixion", "tremendous", "untold", "whelm",
+    }
+)
+SANCTI_LATIN_WORDS = frozenset(
+    SANCTI_LATIN_WORDS
+    | {
+        "afflicta", "agas", "agnitione", "amando", "apparuerit", "aram", "archangele",
+        "archangelus", "ardeat", "aromatum", "auctor", "audiendam", "aureum", "cantico",
+        "cleophas", "complaceam", "concussum", "condolere", "consortem", "contemplari",
+        "contristari", "contristatam", "convertetur", "cordi", "crucifixi", "crucifixo",
+        "cruore", "defensus", "desidero", "desolatum", "dignati", "discipulum", "dolebat",
+        "dolens", "dolentem", "doloris", "dolorosa", "domina", "donetur", "dulcem", "eia", "emisit",
+        "essent", "exhibeamus", "exire", "felices", "fert", "fige", "flere", "fleret",
+        "fumus", "gementem", "gladius", "gratam", "habens", "hinc", "honorabilis", "humiliabam",
+        "incensa", "inclyti", "induebar", "inebriari", "insidiis", "judicii",
+        "lacrymabilis", "lugeam", "magnalium", "magnificabo", "martyrii", "meditabitur",
+        "meruerunt", "moerebat", "molesti", "morietur", "mulier", "palmam", "paradisi",
+        "pendebat", "pereamus", "pertransivit", "plagas", "plagis", "planctu", "plangere",
+        "poenas", "portem", "posset", "praeclara", "proelio", "recolere", "redemptoris",
+        "salome", "sentire", "sermonum", "servitutem", "sim", "sis", "sociare", "stabant",
+        "stans", "steteris", "subditum", "succensus", "supplicio", "supplicium",
+        "thuribulum", "tormentis", "tract", "transitis", "tremendo", "urar", "valide",
+        "victoriae", "videbat", "vidit", "vim", "visione", "visu", "vixero", "vulnerari",
+        "vulnerati",
+    }
+)
 MISSAL_ENGLISH_WORDS = frozenset(MISSAL_ENGLISH_WORDS | SANCTI_ENGLISH_WORDS)
 ENGLISH_EMBEDDED_LATIN_RUBRICS = frozenset(ENGLISH_EMBEDDED_LATIN_RUBRICS | SANCTI_EMBEDDED_LATIN_RUBRICS)
 MISSAL_LATIN_WORDS = frozenset(MISSAL_LATIN_WORDS | SANCTI_LATIN_WORDS)

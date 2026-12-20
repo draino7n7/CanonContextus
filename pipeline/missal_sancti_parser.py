@@ -52,6 +52,8 @@ class _Part:
     rubrics: List[str] = field(default_factory=list)
     cues: List[str] = field(default_factory=list)
     manual: bool = False  # text is a page-image-verified entry and bypasses the OCR restorer
+    poetry: bool = False
+    stanza_start: bool = False
 
 
 @dataclass
@@ -109,13 +111,13 @@ _REPAIR_CACHE: Dict[Tuple[str, bool], str] = {}
 
 
 def _line_errata(mass_id: str, text: str) -> str:
-    if mass_id.startswith(("sancti.07_", "sancti.08_")):
+    if mass_id.startswith(("sancti.07_", "sancti.08_", "sancti.09_")):
         return missal_sancti_summer_repairs.apply_line_errata(mass_id, text)
     return missal_sancti_repairs.apply_line_errata(mass_id, text)
 
 
 def _node_errata(local_id: str, text: str) -> str:
-    if local_id.startswith(("sancti.07_", "sancti.08_")):
+    if local_id.startswith(("sancti.07_", "sancti.08_", "sancti.09_")):
         return missal_sancti_summer_repairs.apply_node_errata(local_id, text)
     return missal_sancti_repairs.apply_node_errata(local_id, text)
 
@@ -127,19 +129,19 @@ def _phrase_errata(text: str, *, latin: bool = False, summer: bool = False) -> s
 
 
 def _manual_parts(mass_id: str) -> List[missal_sancti_repairs.ManualPart]:
-    if mass_id.startswith(("sancti.07_", "sancti.08_")):
+    if mass_id.startswith(("sancti.07_", "sancti.08_", "sancti.09_")):
         return missal_sancti_summer_repairs.manual_parts(mass_id)
     return missal_sancti_repairs.manual_parts(mass_id)
 
 
 def _has_rubric_override(local_id: str) -> bool:
-    if local_id.startswith(("sancti.07_", "sancti.08_")):
+    if local_id.startswith(("sancti.07_", "sancti.08_", "sancti.09_")):
         return missal_sancti_summer_repairs.has_rubric_override(local_id)
     return missal_sancti_repairs.has_rubric_override(local_id)
 
 
 def _rubric_override(local_id: str) -> List[str]:
-    if local_id.startswith(("sancti.07_", "sancti.08_")):
+    if local_id.startswith(("sancti.07_", "sancti.08_", "sancti.09_")):
         return missal_sancti_summer_repairs.rubric_override(local_id)
     return missal_sancti_repairs.rubric_override(local_id)
 
@@ -624,7 +626,7 @@ def _finish_punct(text: str) -> str:
 
 
 def _override(local_id: str, suffix: str = "") -> Optional[str]:
-    if local_id.startswith(("sancti.07_", "sancti.08_")):
+    if local_id.startswith(("sancti.07_", "sancti.08_", "sancti.09_")):
         return missal_sancti_summer_repairs.full_text_override(f"{local_id}{suffix}")
     return missal_sancti_repairs.full_text_override(f"{local_id}{suffix}")
 
@@ -674,7 +676,10 @@ def parts_to_nodes(
             la_raw = _override(local_id, "#la") or _join_lines(part.la)
             if la_raw:
                 latin_text = la_raw
-                incipit = mtp.extract_latin_incipit(latin_text)
+                if part.poetry:
+                    incipit = "Stabat Mater dolorosa" if part.key == "sequence_01" else None
+                else:
+                    incipit = mtp.extract_latin_incipit(latin_text)
         elif part.reference:
             if part.key != "mass_reference":
                 title = f"{title} (Reference)"
@@ -737,12 +742,14 @@ def parts_to_nodes(
             sources = ()
         node = build_node_fn(
             local_id=local_id, mass_id=spec.mass_id, title=title, text=text, latin_text=latin_text,
-            latin_incipit=incipit, rubrics=rubrics, notes=notes or None, citation_parser=citation_parser,
+            latin_incipit=incipit, rubrics=rubrics, notes=notes or None,
+            poetry=part.poetry, stanza_start=part.stanza_start,
+            citation_parser=citation_parser,
             valid_dr_nodes=valid_dr_nodes, citation_sources=sources,
         )
         if citations:
             node["citations"] = citations
-        elif local_id.startswith(("sancti.05_", "sancti.07_", "sancti.08_")) and node.get("citations"):
+        elif local_id.startswith(("sancti.05_", "sancti.07_", "sancti.08_", "sancti.09_")) and node.get("citations"):
             filtered = [
                 c for c in node["citations"]
                 if not (
@@ -759,15 +766,31 @@ def parts_to_nodes(
     return nodes
 
 
-def _manual_part(key: str, kind: str, en: str, la: str, rubrics: Sequence[str]) -> _Part:
+def _manual_part(
+    key: str,
+    kind: str,
+    en: str,
+    la: str,
+    rubrics: Sequence[str],
+    *,
+    mass_id: str = "",
+) -> _Part:
     base = re.sub(r"_\d+$", "", key)
     n = re.search(r"_(\d+)$", key)
-    title = _TITLES.get(base, base.replace("_", " ").title())
-    if n and int(n.group(1)) > 1:
-        title = f"{title} ({int(n.group(1))})"
+    is_seq = base == "sequence" and mass_id == "sancti.09_15_seven_sorrows_bvm"
+    if is_seq:
+        stanza_no = int(n.group(1)) if n else 1
+        title = f"Sequence: Stabat Mater dolorosa (Stanza {stanza_no})"
+        en = en.replace(" // ", "\n")
+        la = la.replace(" // ", "\n")
+    else:
+        title = _TITLES.get(base, base.replace("_", " ").title())
+        if n and int(n.group(1)) > 1:
+            title = f"{title} ({int(n.group(1))})"
     return _Part(
         key=key, title=title, chant=kind == "chant", reading=kind == "reading", reference=kind == "ref",
         en=[en] if en else [], la=[la] if la else [], rubrics=list(rubrics), manual=True,
+        poetry=is_seq, stanza_start=is_seq,
     )
 
 
@@ -781,7 +804,7 @@ def parse_sancti_mass(
 ) -> List[Dict[str, Any]]:
     manual = _manual_parts(spec.mass_id)
     if manual:
-        parts = [_manual_part(*m) for m in manual]
+        parts = [_manual_part(*m, mass_id=spec.mass_id) for m in manual]
     else:
         parts = [p for p in segment_mass(spec, raw_pages) if p.en or p.la or p.rubrics]
     nodes = parts_to_nodes(spec, parts, restorer, citation_parser, valid_dr_nodes, build_node_fn)
@@ -985,17 +1008,21 @@ def resolve_sancti_cross_references(
                 if nid.startswith("roman-missal:sancti.06_") and pkey == "235" and "i reckon" in prefix_ctx.lower() and "roman-missal:pentecost_4.epistle" in all_node_targets:
                     _add("roman-missal:pentecost_4.epistle", f"Proper of the Season p. {m.group(1)}")
                     continue
-                if nid.startswith(("roman-missal:sancti.07_", "roman-missal:sancti.08_")):
+                if nid.startswith(("roman-missal:sancti.07_", "roman-missal:sancti.08_", "roman-missal:sancti.09_")):
                     low_t = prefix_ctx.lower()
                     sa_temp_map: Tuple[Tuple[str, bool, str], ...] = (
                         ("57", "dec. 26" in low_t, "roman-missal:st_stephen.intro"),
+                        ("94", "1 cor. 13" in low_t or "if i speak" in low_t, "roman-missal:quinquagesima.epistle"),
+                        ("95", "knowledge be destroyed" in low_t or "6th line" in low_t, "roman-missal:quinquagesima.epistle"),
                         ("98", "vinegar" in low_t or "gospel" in low_t, "roman-missal:sexagesima_friday_passion.gospel"),
                         ("104", "exhibit" in low_t or "epistle" in low_t, "roman-missal:lent_1_sunday.epistle"),
                         ("116", "jesus took" in low_t or "gospel" in low_t, "roman-missal:lent_2_sunday.gospel"),
                         ("124", "passion sunday" in low_t or "heb. 9" in low_t, "roman-missal:passion_sunday.epistle"),
+                        ("135", "let this mind" in low_t or "epistle" in low_t, "roman-missal:palm_sunday.epistle"),
                         ("214", "acts 5" in low_t or "by the hands" in low_t, "roman-missal:pentecost_ember_wednesday.lesson_02"),
                         ("229", "wonder not" in low_t or "epistle" in low_t, "roman-missal:pentecost_2.epistle"),
                         ("255", "matt. 6" in low_t or "14th sunday" in low_t, "roman-missal:pentecost_14.gospel"),
+                        ("273", "matt. 22" in low_t or "19th sunday" in low_t, "roman-missal:pentecost_19.gospel"),
                     )
                     matched_sat = next((tgt for pk, cond, tgt in sa_temp_map if pkey == pk and cond and tgt in all_node_targets), None)
                     if matched_sat:
@@ -1174,16 +1201,48 @@ def resolve_sancti_cross_references(
                     if matched_jun:
                         _add(matched_jun, f"Roman Missal p. {m.group(1)}")
                         continue
-                if nid.startswith(("roman-missal:sancti.07_", "roman-missal:sancti.08_")):
+                if nid.startswith(("roman-missal:sancti.07_", "roman-missal:sancti.08_", "roman-missal:sancti.09_")):
                     low_sa = prefix_ctx.lower()
+                    if nid.startswith("roman-missal:sancti.09_24_our_lady_of_ransom") and pkey == "290" and "salve" in low_sa:
+                        for tgt in (
+                            "roman-missal:commune.bvm_pentecost_to_advent.introit",
+                            "roman-missal:commune.bvm_pentecost_to_advent.collect_ransom",
+                        ):
+                            _add(tgt, f"Roman Missal p. {m.group(1)}")
+                        continue
+                    if nid.startswith("roman-missal:sancti.09_23_st_linus") and pkey == "341" and "may the mysteries" in low_sa:
+                        for tgt in (
+                            "roman-missal:commune.virgin_martyr_1.secret",
+                            "roman-missal:commune.virgin_martyr_1.postcommunion",
+                        ):
+                            _add(tgt, f"Roman Missal p. {m.group(1)}")
+                        continue
+                    if nid.startswith("roman-missal:sancti.09_26_sts_cyprian_and_justina") and pkey == "313" and "we offer" in low_sa:
+                        for tgt in (
+                            "roman-missal:commune.many_martyrs_2.secret",
+                            "roman-missal:commune.many_martyrs_2.postcommunion",
+                        ):
+                            _add(tgt, f"Roman Missal p. {m.group(1)}")
+                        continue
+                    if nid.startswith("roman-missal:sancti.09_30_st_jerome") and pkey == "327" and "in medio" in low_sa:
+                        for tgt in (
+                            "roman-missal:commune.doctors.introit",
+                            "roman-missal:commune.doctors.epistle_3",
+                            "roman-missal:commune.doctors.gradual_1",
+                        ):
+                            _add(tgt, f"Roman Missal p. {m.group(1)}")
+                        continue
                     sa_cv_map: Tuple[Tuple[str, bool, str], ...] = (
+                        ("287", "luke 1" in low_sa, "roman-missal:commune.bvm_advent.gospel"),
                         ("290", "salve" in low_sa, "roman-missal:commune.bvm_pentecost_to_advent.introit"),
+                        ("292", "benedicta" in low_sa or "mass v" in low_sa, "roman-missal:commune.bvm_pentecost_to_advent.gradual"),
                         ("292", "luke 11" in low_sa, "roman-missal:commune.bvm_pentecost_to_advent.gospel"),
                         ("293", "beata viscera" in low_sa, "roman-missal:commune.bvm_pentecost_to_advent.communion"),
-                        ("293", "ego autem" in low_sa, "roman-missal:commune.vigil_of_apostle.introit"),
+                        ("293", "ego autem" in low_sa or "ego" in low_sa, "roman-missal:commune.vigil_of_apostle.introit"),
                         ("294", "john 15" in low_sa, "roman-missal:commune.many_martyrs_easter.gospel"),
                         ("295", "mihi autem" in low_sa, "roman-missal:commune.apostles.introit"),
                         ("295", "constitues" in low_sa, "roman-missal:commune.apostles.gradual_1"),
+                        ("295", "ezech. 1" in low_sa or "likeness" in low_sa, "roman-missal:commune.apostles.lesson"),
                         ("297", "in omnem" in low_sa or "no. 2" in low_sa, "roman-missal:commune.apostles.offertory_2"),
                         ("297", "luke 10" in low_sa or "lord appointed" in low_sa, "roman-missal:commune.apostles.gospel"),
                         ("298", "vos qui" in low_sa, "roman-missal:commune.apostles.communion"),
@@ -1208,12 +1267,15 @@ def resolve_sancti_cross_references(
                         ("312", "sapientiam" in low_sa, "roman-missal:commune.many_martyrs_2.introit"),
                         ("312", "anima nostra" in low_sa, "roman-missal:commune.many_martyrs_2.gradual"),
                         ("313", "salus" in low_sa, "roman-missal:commune.many_martyrs_3.introit"),
+                        ("313", "luke 6" in low_sa, "roman-missal:commune.many_martyrs_2.gospel"),
                         ("313", "commem" in low_sa, "roman-missal:commune.many_martyrs_2.secret"),
+                        ("314", "clamaverunt" in low_sa, "roman-missal:commune.many_martyrs_3.gradual"),
                         ("314", "heb. 10" in low_sa, "roman-missal:commune.many_martyrs_3.epistle"),
                         ("314", "sapientiam" in low_sa, "roman-missal:commune.many_martyrs_2.secret"),
                         ("316", "no. 4" in low_sa or "laudate" in low_sa, "roman-missal:commune.many_martyrs_supplements.introit_4"),
                         ("316", "no. 5" in low_sa or "clamaverunt" in low_sa, "roman-missal:commune.many_martyrs_supplements.introit_5"),
                         ("316", "no. 1" in low_sa, "roman-missal:commune.many_martyrs_supplements.epistle_1"),
+                        ("317", "apoc. 7" in low_sa or "no. 4" in low_sa, "roman-missal:commune.many_martyrs_supplements.lesson_4"),
                         ("317", "no. 2" in low_sa or "god rendered" in low_sa, "roman-missal:commune.many_martyrs_supplements.lesson_2"),
                         ("319", "no. 8" in low_sa or "these are men" in low_sa, "roman-missal:commune.many_martyrs_supplements.lesson_8"),
                         ("319", "no. 1" in low_sa, "roman-missal:commune.many_martyrs_supplements.gradual_1"),
@@ -1224,6 +1286,7 @@ def resolve_sancti_cross_references(
                         ("322", "no. 2" in low_sa or "laetamini" in low_sa, "roman-missal:commune.many_martyrs_supplements.offertory_2"),
                         ("322", "no. 3" in low_sa and "offert" in low_sa, "roman-missal:commune.many_martyrs_supplements.offertory_3"),
                         ("322", "no. 4" in low_sa or "exultabunt" in low_sa, "roman-missal:commune.many_martyrs_supplements.offertory_4"),
+                        ("322", "no. 5" in low_sa or "gloriabuntur" in low_sa, "roman-missal:commune.many_martyrs_supplements.offertory_5"),
                         ("322", "quicumque" in low_sa or "comm., no. 3" in low_sa, "roman-missal:commune.many_martyrs_supplements.communion_3"),
                         ("323", "justorum" in low_sa or "no. 5" in low_sa, "roman-missal:commune.many_martyrs_supplements.communion_5"),
                         ("323", "posuerunt" in low_sa or "no. 6" in low_sa, "roman-missal:commune.many_martyrs_supplements.communion_6"),
@@ -1240,6 +1303,8 @@ def resolve_sancti_cross_references(
                         ("331", "os justi" in low_sa, "roman-missal:commune.confessor_not_bishop_1.introit"),
                         ("332", "blessed is the man" in low_sa, "roman-missal:commune.confessor_not_bishop_1.lesson"),
                         ("332", "justus ut palma" in low_sa, "roman-missal:commune.confessor_not_bishop_1.gradual"),
+                        ("333", "we offer" in low_sa, "roman-missal:commune.confessor_not_bishop_1.secret"),
+                        ("333", "refreshed" in low_sa, "roman-missal:commune.confessor_not_bishop_1.postcommunion"),
                         ("333", "fidelis" in low_sa, "roman-missal:commune.confessor_bishop_1.communion"),
                         ("333", "commem" in low_sa, "roman-missal:commune.confessor_not_bishop_1.secret"),
                         ("334", "luke 19" in low_sa or "nobleman" in low_sa, "roman-missal:commune.confessor_not_bishop_1.gospel_2"),
@@ -1247,10 +1312,13 @@ def resolve_sancti_cross_references(
                         ("335", "os justi" in low_sa, "roman-missal:commune.confessor_not_bishop_2.gradual"),
                         ("336", "in virtute" in low_sa, "roman-missal:commune.confessor_not_bishop_2.offertory"),
                         ("337", "os justi" in low_sa, "roman-missal:commune.abbots.introit"),
+                        ("337", "domine, praevenisti" in low_sa, "roman-missal:commune.abbots.gradual"),
                         ("338", "matt. 19" in low_sa, "roman-missal:commune.abbots.gospel"),
                         ("339", "loquebar" in low_sa, "roman-missal:commune.virgin_martyr_1.introit"),
                         ("339", "ecclus. 51" in low_sa, "roman-missal:commune.virgin_martyr_1.lesson"),
                         ("339", "dilexisti" in low_sa, "roman-missal:commune.virgin_martyr_1.gradual"),
+                        ("341", "receive" in low_sa, "roman-missal:commune.virgin_martyr_1.secret"),
+                        ("341", "may the mysteries" in low_sa, "roman-missal:commune.virgin_martyr_1.postcommunion"),
                         ("341", "me expectaverunt" in low_sa, "roman-missal:commune.virgin_martyr_2.introit"),
                         ("341", "commem" in low_sa, "roman-missal:commune.virgin_martyr_2.secret"),
                         ("342", "matt. 13" in low_sa, "roman-missal:commune.virgin_martyr_2.gospel"),
@@ -1277,7 +1345,7 @@ def resolve_sancti_cross_references(
                         _add(f"roman-missal:{cv_mass}.lesson", f"Roman Missal p. {m.group(1)}")
                     elif cv_mass in all_mass_first_nodes:
                         _add(all_mass_first_nodes[cv_mass], f"Roman Missal p. {m.group(1)}")
-            elif 378 <= pnum <= 510:
+            elif 378 <= pnum <= 526:
                 if pnum >= 465:
                     sa_tgt_map: Tuple[Tuple[str, bool, str], ...] = (
                         ("467", True, "roman-missal:sancti.07_02_visitation_bvm.introit"),
@@ -1296,6 +1364,12 @@ def resolve_sancti_cross_references(
                         ("499", "assumption" in prefix_ctx.lower() or "gospel" in prefix_ctx.lower(), "roman-missal:sancti.08_15_assumption_bvm.gospel"),
                         ("499", "commem" in prefix_ctx.lower(), "roman-missal:sancti.08_15_assumption_bvm.secret"),
                         ("500", "dispersit" in prefix_ctx.lower(), "roman-missal:sancti.08_16_st_joachim.introit"),
+                        ("512", "september" in prefix_ctx.lower() or "gradual" in prefix_ctx.lower(), "roman-missal:sancti.09_14_exaltation_of_holy_cross.gradual"),
+                        ("513", "nicomedes" in prefix_ctx.lower(), "roman-missal:sancti.09_15_seven_sorrows_bvm.commemoration_collect"),
+                        ("523", "michael" in prefix_ctx.lower() or "benedicite" in prefix_ctx.lower(), "roman-missal:sancti.09_29_st_michael.introit"),
+                        ("524", "matt. 18" in prefix_ctx.lower() or "michaelmas" in prefix_ctx.lower(), "roman-missal:sancti.09_29_st_michael.gospel"),
+                        ("525", "stetit" in prefix_ctx.lower() or "offert" in prefix_ctx.lower(), "roman-missal:sancti.09_29_st_michael.offertory"),
+                        ("525", "benedicite" in prefix_ctx.lower() or "comm" in prefix_ctx.lower(), "roman-missal:sancti.09_29_st_michael.communion"),
                     )
                     matched_satgt = next((tgt for pk, cond, tgt in sa_tgt_map if pkey == pk and cond and tgt in all_node_targets), None)
                     if matched_satgt and not matched_satgt.startswith(f"roman-missal:{node.get('mass_id')}."):
@@ -1303,12 +1377,13 @@ def resolve_sancti_cross_references(
                         continue
                     s_mass = missal_sancti_summer_spec.resolve_sancti_summer_page_to_mass(pkey, context=prefix_ctx)
                 else:
-                    if nid.startswith(("roman-missal:sancti.07_", "roman-missal:sancti.08_")):
+                    if nid.startswith(("roman-missal:sancti.07_", "roman-missal:sancti.08_", "roman-missal:sancti.09_")):
                         low_ws = prefix_ctx.lower()
                         sa_ws_map: Tuple[Tuple[str, bool, str], ...] = (
                             ("384", "lord possessed" in low_ws, "roman-missal:sancti.12_08_immaculate_conception.lesson"),
                             ("389", "jan. 15" in low_ws or "justus" in low_ws, "roman-missal:sancti.01_15_st_paul_first_hermit.introit"),
                             ("419", "vultum tuum" in low_ws, "roman-missal:sancti.03_25_annunciation.introit"),
+                            ("432", "nos autem" in low_ws, "roman-missal:sancti.05_03_finding_of_holy_cross.introit"),
                             ("461", "june 29" in low_ws or "octave" in low_ws, "roman-missal:sancti.06_29_sts_peter_and_paul.collect"),
                             ("462", "constitues" in low_ws, "roman-missal:sancti.06_29_sts_peter_and_paul.gradual"),
                             ("464", "sanctify" in low_ws, "roman-missal:sancti.06_30_commem_of_st_paul.secret"),
