@@ -40,9 +40,9 @@ from versification import VersificationCatalog  # noqa: E402
 
 WORK_SLUG = "roman-missal"
 REPO_ROOT = Path(__file__).resolve().parent.parent  # overridden by --repo-root in main()
-# (slice, months) pairs emitted so far; None means the whole slice. February (slice 2b),
-# slices 3 and 4 are ingested by follow-up issues.
-SANCTI_EMITTED_SLICES: Tuple[Tuple[int, Optional[Tuple[str, ...]]], ...] = ((1, None), (2, ("01",)))
+# (slice, months) pairs emitted so far; None means the whole slice. Slices 3 and 4
+# (Mar to Jun) are ingested by follow-up issues.
+SANCTI_EMITTED_SLICES: Tuple[Tuple[int, Optional[Tuple[str, ...]]], ...] = ((1, None), (2, None))
 WORK_TITLE = "The Roman Missal (1913/1920 Westminster Edition)"
 EDITION_DESC = (
     "The Roman Missal Adapted to the Use of the Laity from the Missale Romanum, "
@@ -1399,7 +1399,7 @@ def run_ocr_audit(
         "st", "ss", "ps", "v", "r", "p", "pp", "c", "ch", "chap", "vv", "etc", "viz", "sq", "ff",
         "no", "nos", "jan", "feb", "mar", "apr", "aug", "sept", "oct", "nov", "dec",
         "sun", "mon", "tue", "wed", "thu", "fri", "sat", "nat", "epiph", "pent",
-        "ap", "ev", "evang", "ep", "epist", "introit", "grad", "offert", "secr", "comm", "com",
+        "ap", "ev", "evang", "ep", "epist", "introit", "grad", "offert", "secr", "comm", "commem", "com",
         "coll", "allel", "suppl", "adv", "advent", "concept", "coms", "exclus",
         "mm", "mart", "conf", "virg", "archang", "arch", "ab", "bapt", "assumpt", "oct",
         "mach", "e", "g", "b", "bl", "s", "m", "n", "k", "j", "d", "l",
@@ -1407,7 +1407,7 @@ def run_ocr_audit(
     issues: List[str] = []
     suspicious_chars = re.compile(r"[\u2014\u2013<>\\|^~•»«_\ufffd#$£]")
     digit_noise = re.compile(
-        r"\b(?!(?:[1-9]\d*(?:st|nd|rd|th)|[12]d|d[12][ao]?|d2a|n\d+|628a|192a|470b|romanmissaladapt00unknuoft))\w*\d\w*\b",
+        r"\b(?!(?:[1-9]\d*(?:st|nd|rd|th)|[12]d|d[12][ao]?|d2a|n\d+|628a|192a|470b|570c|607a|616a|romanmissaladapt00unknuoft))\w*\d\w*\b",
         re.IGNORECASE,
     )
     roman_page_ref_re = re.compile(
