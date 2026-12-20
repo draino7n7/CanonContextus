@@ -1,0 +1,435 @@
+#!/usr/bin/env python3
+"""
+Unit tests for `pipeline/missal_page_helper.py` and `--strict-dropcaps` integration
+in `pipeline/ingest_roman_missal.py`.
+
+Runs strictly offline using local temporary fixtures and `unittest.mock`:
+zero live HTTP calls and zero requirement for the `tesseract` binary in CI.
+"""
+
+from __future__ import annotations
+
+import io
+import json
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+PIPELINE_DIR = Path(__file__).resolve().parent
+if str(PIPELINE_DIR) not in sys.path:
+    sys.path.insert(0, str(PIPELINE_DIR))
+
+import ingest_roman_missal  # noqa: E402
+import missal_page_helper  # noqa: E402
+import missal_sancti_spec  # noqa: E402
+
+
+class TestIiifAndSanctiLeafMapping(unittest.TestCase):
+    """Test 0-based chOCR leaf to 1-based IIIF URL mapping and Sanctoral slice/month lookup."""
+
+    def test_iiif_url_mapping_converts_0based_to_1based(self) -> None:
+        self.assertEqual(
+            missal_page_helper.iiif_url_for_leaf(483),
+            "https://iiif.archive.org/iiif/romanmissaladapt00unknuoft$484/full/full/0/default.jpg",
+        )
+        self.assertEqual(
+            missal_page_helper.iiif_url_for_leaf(486),
+            "https://iiif.archive.org/iiif/romanmissaladapt00unknuoft$487/full/full/0/default.jpg",
+        )
+        self.assertEqual(
+            missal_page_helper.iiif_url_for_leaf(0),
+            "https://iiif.archive.org/iiif/romanmissaladapt00unknuoft$1/full/full/0/default.jpg",
+        )
+        with self.assertRaises(ValueError):
+            missal_page_helper.iiif_url_for_leaf(-1)
+        with self.assertRaises(ValueError):
+            missal_page_helper.iiif_url_for_leaf(True)  # type: ignore[arg-type]
+
+    def test_parse_leaf_spec_ranges_and_deduplication(self) -> None:
+        self.assertEqual(missal_page_helper.parse_leaf_spec("486,475-477,476"), [475, 476, 477, 486])
+        for bad in ("", "480-475", "abc", "-1"):
+            with self.assertRaises(ValueError):
+                missal_page_helper.parse_leaf_spec(bad)
+
+    def test_resolve_sancti_leaves_by_slice_and_month(self) -> None:
+        slice1_leaves, slice1_specs = missal_page_helper.resolve_sancti_leaves(slice_no=1)
+        expected_slice1 = missal_sancti_spec.specs_for_slice(1)
+        self.assertEqual(len(slice1_specs), len(expected_slice1))
+        self.assertEqual(slice1_leaves, list(range(475, 486)))
+
+        jan_leaves, jan_specs = missal_page_helper.resolve_sancti_leaves(slice_no=2, month="1")
+        self.assertTrue(all(s.feast_date.startswith("01-") for s in jan_specs))
+        self.assertEqual(jan_leaves[0], 485)
+        self.assertEqual(jan_leaves[-1], 497)
+
+        feb_leaves, feb_specs = missal_page_helper.resolve_sancti_leaves(month="02")
+        self.assertTrue(all(s.feast_date.startswith("02-") for s in feb_specs))
+        self.assertEqual(feb_leaves[0], 497)
+        self.assertEqual(feb_leaves[-1], 511)
+
+        with self.assertRaises(ValueError):
+            missal_page_helper.resolve_sancti_leaves(month="07")
+        with self.assertRaises(ValueError):
+            missal_page_helper.resolve_sancti_leaves(slice_no=5)
+        with self.assertRaises(ValueError):
+            missal_page_helper.resolve_sancti_leaves()
+
+
+class TestCacheAndTesseractRunner(unittest.TestCase):
+    """Test offline IIIF image caching, Washbourne download mocking, and Tesseract graceful failure."""
+
+    def test_fetch_iiif_page_image_uses_mocked_http_and_reuses_cache(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            cache_dir = Path(tmp) / "cache"
+            fake_bytes = b"\xff\xd8\xff\xe0FAKEJPEG"
+            resp_ctx = mock.MagicMock()
+            resp_ctx.__enter__.return_value = io.BytesIO(fake_bytes)
+            resp_ctx.__exit__.return_value = False
+
+            with mock.patch("missal_page_helper.urllib.request.urlopen", return_value=resp_ctx) as mock_open:
+                path1 = missal_page_helper.fetch_iiif_page_image(483, cache_dir)
+                self.assertEqual(path1, cache_dir / "pages" / "leaf_0483.jpg")
+                self.assertEqual(path1.read_bytes(), fake_bytes)
+                req_arg = mock_open.call_args.args[0]
+                self.assertEqual(
+                    req_arg.full_url,
+                    "https://iiif.archive.org/iiif/romanmissaladapt00unknuoft$484/full/full/0/default.jpg",
+                )
+                # Second call must reuse cache without calling urlopen again.
+                path2 = missal_page_helper.fetch_iiif_page_image(483, cache_dir)
+                self.assertEqual(path1, path2)
+                self.assertEqual(mock_open.call_count, 1)
+
+            with self.assertRaises(FileNotFoundError):
+                missal_page_helper.fetch_iiif_page_image(486, cache_dir, skip_download=True)
+
+    def test_download_washbourne_1910_caches_file(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            cache_dir = Path(tmp) / "cache"
+            sample = b"Sample Washbourne 1910 OCR text.\n"
+            resp_ctx = mock.MagicMock()
+            resp_ctx.__enter__.return_value = io.BytesIO(sample)
+            resp_ctx.__exit__.return_value = False
+
+            with mock.patch("missal_page_helper.urllib.request.urlopen", return_value=resp_ctx) as mock_open:
+                out = missal_page_helper.download_washbourne_1910(cache_dir)
+                self.assertEqual(out, cache_dir / "bwb_T5-CWQ-190_djvu.txt")
+                self.assertEqual(out.read_bytes(), sample)
+                req_arg = mock_open.call_args.args[0]
+                self.assertEqual(
+                    req_arg.full_url,
+                    "https://archive.org/download/bwb_T5-CWQ-190/bwb_T5-CWQ-190_djvu.txt",
+                )
+                # Cached call skips network.
+                missal_page_helper.download_washbourne_1910(cache_dir)
+                self.assertEqual(mock_open.call_count, 1)
+
+    def test_run_tesseract_missing_binary_fails_gracefully(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            cache_dir = Path(tmp) / "cache"
+            img = cache_dir / "pages" / "leaf_0483.jpg"
+            img.parent.mkdir(parents=True, exist_ok=True)
+            img.write_bytes(b"FAKEJPEG")
+
+            with mock.patch("missal_page_helper.shutil.which", return_value=None):
+                with self.assertRaises(RuntimeError) as ctx:
+                    missal_page_helper.run_tesseract_on_image(img, cache_dir, 483)
+                msg = str(ctx.exception)
+                self.assertIn("tesseract", msg.lower())
+                self.assertIn("eng+lat", msg)
+
+            # CLI also exits cleanly with code 1 and clear stderr message.
+            stderr_buf = io.StringIO()
+            with (
+                mock.patch("missal_page_helper.shutil.which", return_value=None),
+                mock.patch("sys.stderr", stderr_buf),
+            ):
+                rc = missal_page_helper.main(
+                    [
+                        "--cache-dir",
+                        str(cache_dir),
+                        "--leaves",
+                        "483",
+                        "--skip-download",
+                        "--ocr",
+                        "--no-chocr",
+                    ]
+                )
+            self.assertEqual(rc, 1)
+            self.assertIn("tesseract", stderr_buf.getvalue().lower())
+
+    def test_run_tesseract_invokes_eng_lat_and_caches_txt_and_hocr(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            cache_dir = Path(tmp) / "cache"
+            img = cache_dir / "pages" / "leaf_0483.jpg"
+            img.parent.mkdir(parents=True, exist_ok=True)
+            img.write_bytes(b"FAKEJPEG")
+
+            def fake_run(cmd: list[str], **_kwargs: object) -> subprocess.CompletedProcess[str]:
+                if "hocr" in cmd:
+                    return subprocess.CompletedProcess(cmd, 0, stdout='<div class="ocr_page">OK</div>', stderr="")
+                return subprocess.CompletedProcess(cmd, 0, stdout="O GOD, who on this day", stderr="")
+
+            with (
+                mock.patch("missal_page_helper.shutil.which", return_value="/usr/bin/tesseract"),
+                mock.patch("missal_page_helper.subprocess.run", side_effect=fake_run) as mock_run,
+            ):
+                txt_path, txt = missal_page_helper.run_tesseract_on_image(
+                    img, cache_dir, 483, output_hocr=True
+                )
+                self.assertEqual(txt, "O GOD, who on this day")
+                self.assertTrue(txt_path.is_file())
+                self.assertTrue((cache_dir / "tesseract" / "leaf_0483.hocr").is_file())
+                self.assertEqual(mock_run.call_count, 2)
+                self.assertEqual(mock_run.call_args_list[0].args[0], ["/usr/bin/tesseract", str(img), "stdout", "-l", "eng+lat"])
+                self.assertEqual(
+                    mock_run.call_args_list[1].args[0],
+                    ["/usr/bin/tesseract", str(img), "stdout", "-l", "eng+lat", "hocr"],
+                )
+
+                # Cached second call does not re-invoke subprocess.run.
+                _, cached_txt = missal_page_helper.run_tesseract_on_image(
+                    img, cache_dir, 483, output_hocr=True
+                )
+                self.assertEqual(cached_txt, "O GOD, who on this day")
+                self.assertEqual(mock_run.call_count, 2)
+
+
+class TestStrictAuditorsAndWashbourneDiff(unittest.TestCase):
+    """Test missing drop-cap, inline bleed, body page-8xx, reconstruction-note, and diff checks."""
+
+    def test_find_missing_dropcaps_english_and_latin(self) -> None:
+        bad_en = [
+            "GOD, Who on this day didst teach the hearts.",
+            "GOD, who to the Three Children didst render harmless the flames.",
+            "LORD, Thou hast been made our refuge.",
+            "LMIGHTY and everlasting God.",
+            "RAISE the Lord, all ye nations.",
+            "ERCIFULLY hear our prayers.",
+            "RANT, we beseech Thee, O Lord.",
+            "ECEIVE, O Lord, our offerings.",
+        ]
+        for sample in bad_en:
+            hits = missal_page_helper.find_missing_dropcaps("roman-missal:test.collect", "text", sample)
+            self.assertEqual(len(hits), 1, f"Expected missing-dropcap hit for {sample!r}")
+
+        bad_la = [
+            "EUS, qui hodierna die.",
+            "OMINE, Deus noster.",
+            "ONCEDE, quaesumus.",
+            "RAESTA, quaesumus, omnipotens Deus.",
+        ]
+        for sample in bad_la:
+            hits = missal_page_helper.find_missing_dropcaps("roman-missal:test.collect", "latin_text", sample)
+            self.assertEqual(len(hits), 1, f"Expected Latin missing-dropcap hit for {sample!r}")
+
+        # Legitimate openings must not false-positive.
+        good_en = [
+            "O GOD, Who on this day didst teach the hearts.",
+            "O LORD, Thou hast been made our refuge.",
+            "GOD, who at sundry times and in many ways, spoke to the fathers.",
+            "GOD in His holy place; God Who maketh men of one mind.",
+            "ALMIGHTY and everlasting God.",
+        ]
+        for sample in good_en:
+            self.assertEqual(
+                missal_page_helper.find_missing_dropcaps("roman-missal:test.epistle", "text", sample),
+                [],
+                f"Unexpected missing-dropcap hit for {sample!r}",
+            )
+
+    def test_find_inline_dropcap_bleed_and_false_positive_guards(self) -> None:
+        bad_cases = [
+            "With this yearly V/ expectation of our salvation.",
+            "Look graciously I/ hear our prayers.",
+            "We have received Thy i V mercy, O God.",
+            "Appeased, O Lord, by tin D prayers and offerings.",
+            "In the humility of Thy Son hast V raised up a fallen world.",
+            "People of Sion, behold A the Lord shall come.",
+            "All things were in f quiet silence.",
+        ]
+        for sample in bad_cases:
+            hits = missal_page_helper.find_inline_dropcap_bleed("roman-missal:test.collect", "text", sample)
+            self.assertGreaterEqual(len(hits), 1, f"Expected bleed hit for {sample!r}")
+
+        # Valid prose, Table of Clashing Feasts column labels, and intro clause ranges must pass cleanly.
+        self.assertEqual(
+            missal_page_helper.find_inline_dropcap_bleed(
+                "roman-missal:test.collect", "text", "When I was a child, O Lord, I spoke as a child."
+            ),
+            [],
+        )
+        self.assertEqual(
+            missal_page_helper.find_inline_dropcap_bleed(
+                "roman-missal:intro.precedence.clashing_table_and_key",
+                "text",
+                "But suppression of B during Lent and Mass of A.",
+            ),
+            [],
+        )
+        self.assertEqual(
+            missal_page_helper.find_inline_dropcap_bleed(
+                "roman-missal:intro.notes.note_10_masses_for_the_dead",
+                "text",
+                "See directions in clauses a to g of the Table.",
+            ),
+            [],
+        )
+
+    def test_find_body_page_8xx_skips_intro_and_appendix_refs(self) -> None:
+        self.assertEqual(
+            len(
+                missal_page_helper.find_body_page_8xx(
+                    "roman-missal:commune.virgin_not_martyr_2.gospel",
+                    "text",
+                    "Gospel: Matt. 13, page 842.",
+                    division="commune",
+                )
+            ),
+            1,
+        )
+        self.assertEqual(
+            len(
+                missal_page_helper.find_body_page_8xx(
+                    "roman-missal:sancti.02_03_st_blase.collect",
+                    "rubrics",
+                    "See p. 812 for the remainder.",
+                    division="sancti",
+                )
+            ),
+            1,
+        )
+        self.assertEqual(
+            missal_page_helper.find_body_page_8xx(
+                "roman-missal:intro.calendar.13_regional_and_clergy_appendices",
+                "text",
+                "United States of America (p. 821), Canada (p. 833).",
+                division="intro",
+            ),
+            [],
+        )
+        self.assertEqual(
+            missal_page_helper.find_body_page_8xx(
+                "roman-missal:sancti.02_26_st_ethelbert.mass_reference",
+                "notes",
+                "In England, see Appendix, p. 821.",
+                division="sancti",
+            ),
+            [],
+        )
+
+    def test_find_reconstruction_notes(self) -> None:
+        notes = [
+            "Transcription status: reconstructed. Rebuilt from surviving OCR.",
+            "Transcription status: placeholder for St. Antony.",
+            "Warning: this passage is not a verified transcription.",
+            "Verified directly against page image L0483.",
+        ]
+        hits = missal_page_helper.find_reconstruction_notes("roman-missal:sancti.01_17_st_antony.introit", notes)
+        self.assertEqual(len(hits), 3)
+
+    def test_diff_against_washbourne_text_flags_ocr_word_and_digit_swaps(self) -> None:
+        washbourne = (
+            "O God, who to the Three Children didst render harmless the flames of fire graciously grant. "
+            "Appeased, O Lord, by the prayers and offerings we bring. "
+            "Therefore, but we beseech Thee to hear our cry. "
+            "Gospel: Matt. 13, page 342."
+        )
+        payloads = [
+            {
+                "division": "tempora",
+                "nodes": [
+                    {
+                        "id": "roman-missal:test.swap",
+                        "text": (
+                            "O God, who to the Three Children didst render harmless the flames of lire graciously grant. "
+                            "Appeased, O Lord, by tin prayers and offerings we bring. "
+                            "Therefore, hut we beseech Thee to hear our cry. "
+                            "Gospel: Matt. 13, page 842."
+                        ),
+                    }
+                ],
+            }
+        ]
+        diffs = missal_page_helper.diff_against_washbourne_text(payloads, washbourne)
+        pairs = {(d.corpus_word, d.washbourne_word) for d in diffs}
+        self.assertIn(("lire", "fire"), pairs)
+        self.assertIn(("tin", "the"), pairs)
+        self.assertIn(("hut", "but"), pairs)
+        self.assertIn(("842", "342"), pairs)
+
+    def test_ingest_run_ocr_audit_gates_new_checks_behind_strict_dropcaps(self) -> None:
+        payloads = [
+            {
+                "division": "commune",
+                "nodes": [
+                    {
+                        "id": "roman-missal:commune.sample.collect",
+                        "mass_id": "commune.sample",
+                        "title": "Collect",
+                        "text": "GOD, Who on this day didst guide Thy Church, page 842.",
+                        "notes": ["Transcription status: reconstructed from surviving tokens."],
+                    }
+                ],
+            }
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_root = Path(tmp)
+            default_hits = ingest_roman_missal.run_ocr_audit(tmp_root, payloads)
+            strict_hits = ingest_roman_missal.run_ocr_audit(tmp_root, payloads, strict_dropcaps=True)
+            self.assertFalse(any("missing-dropcap" in h for h in default_hits))
+            self.assertFalse(any("body-page-8xx" in h for h in default_hits))
+            self.assertFalse(any("reconstruction-note" in h for h in default_hits))
+
+            self.assertTrue(any("missing-dropcap" in h for h in strict_hits))
+            self.assertTrue(any("body-page-8xx" in h for h in strict_hits))
+            self.assertTrue(any("reconstruction-note" in h for h in strict_hits))
+
+    def test_cli_audit_divisions_json_with_local_washbourne_fixture(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_root = Path(tmp)
+            work_dir = tmp_root / "corpus" / "works" / "roman-missal"
+            work_dir.mkdir(parents=True, exist_ok=True)
+            (work_dir / "06_Common-of-the-Saints.json").write_text(
+                json.dumps(
+                    {
+                        "division": "commune",
+                        "nodes": [
+                            {
+                                "id": "roman-missal:commune.test.collect",
+                                "text": "GOD, Who hast caused the flames of lire graciously to cool. Matt. 13, page 842.",
+                            }
+                        ],
+                    }
+                ),
+                encoding="utf-8",
+            )
+            wash_file = tmp_root / "bwb_T5-CWQ-190_djvu.txt"
+            wash_file.write_text(
+                "O God, Who hast caused the flames of fire graciously to cool. Matt. 13, page 342.",
+                encoding="utf-8",
+            )
+            stdout_buf = io.StringIO()
+            with mock.patch("sys.stdout", stdout_buf):
+                rc = missal_page_helper.main(
+                    [
+                        "--repo-root",
+                        str(tmp_root),
+                        "--audit-divisions",
+                        "commune",
+                        "--washbourne-path",
+                        str(wash_file),
+                        "--json",
+                    ]
+                )
+            self.assertEqual(rc, 0)
+            report = json.loads(stdout_buf.getvalue())
+            self.assertEqual(report["strict_hit_count"], 2)
+            self.assertEqual(report["washbourne_diff_count"], 2)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -30,6 +30,7 @@ import missal_commune_votive_spec  # noqa: E402
 import missal_hocr  # noqa: E402
 import missal_lexicon  # noqa: E402
 import missal_node_repairs  # noqa: E402
+import missal_page_helper  # noqa: E402
 import missal_repairs  # noqa: E402
 import missal_sancti_parser  # noqa: E402
 import missal_sancti_spec  # noqa: E402
@@ -1346,7 +1347,12 @@ def update_catalog(repo_root: Path, manifest: Dict[str, Any]) -> None:
     write_deterministic_json(catalog_path, catalog)
 
 
-def run_ocr_audit(repo_root: Path, division_payloads: Sequence[Dict[str, Any]]) -> List[str]:
+def run_ocr_audit(
+    repo_root: Path,
+    division_payloads: Sequence[Dict[str, Any]],
+    *,
+    strict_dropcaps: bool = False,
+) -> List[str]:
     """
     Audit emitted JSON nodes against clean public-domain Catholic lexicons
     (English + Ecclesiastical Latin) and strict character, spacing,
@@ -1635,6 +1641,8 @@ def run_ocr_audit(repo_root: Path, division_payloads: Sequence[Dict[str, Any]]) 
                                 issues.append(
                                     f"{nid} [{fld}] unknown-english: {tok!r} in {s[max(0, m.start() - 12):m.end() + 12]!r}"
                                 )
+    if strict_dropcaps:
+        issues.extend(missal_page_helper.audit_strict_defects(division_payloads))
     return issues
 
 
@@ -1646,6 +1654,14 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser.add_argument("--skip-download", action="store_true")
     parser.add_argument("--divisions", default="intro,ordo,tempora,sancti,commune,votive")
     parser.add_argument("--audit-ocr", action="store_true", help="Print any suspicious residual OCR tokens and exit.")
+    parser.add_argument(
+        "--strict-dropcaps",
+        action="store_true",
+        help=(
+            "Enable extended missing-dropcap, inline-dropcap-bleed, body page-8xx, and "
+            "reconstruction-note checks during --audit-ocr (implies --audit-ocr)."
+        ),
+    )
     args = parser.parse_args(argv)
 
     global REPO_ROOT
@@ -1719,8 +1735,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     update_catalog(repo_root, manifest)
 
     print(f"Ingested {WORK_SLUG}: {total_nodes} nodes across {len(files_meta)} divisions, {total_citations} Vulgate citations.")
-    if args.audit_ocr:
-        audit_hits = run_ocr_audit(repo_root, payloads)
+    if args.audit_ocr or args.strict_dropcaps:
+        audit_hits = run_ocr_audit(repo_root, payloads, strict_dropcaps=args.strict_dropcaps)
         print(f"OCR audit hits: {len(audit_hits)}")
         for hit in audit_hits[:120]:
             print("  AUDIT:", hit)

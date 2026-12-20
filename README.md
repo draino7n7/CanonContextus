@@ -61,6 +61,7 @@ CanonContextus/
 │   ├── missal_hocr.py               # Reusable two-column Latin/English hOCR geometric parser
 │   ├── missal_lexicon.py            # Deterministic Latin/English liturgical lexicon for OCR audit
 │   ├── missal_node_repairs.py       # Curated per-node Roman Missal OCR and rubric repair overrides
+│   ├── missal_page_helper.py        # Roman Missal IIIF page-image fetcher, Tesseract 5 runner, & strict OCR auditor
 │   ├── missal_repairs.py            # Verified ABBYY OCR repair maps and calendar/precedence tables
 │   ├── missal_sancti_parser.py      # Proper of the Saints parser (hOCR geometry, fuzzy part labels, liturgical-order inference)
 │   ├── missal_sancti_repairs.py     # Compact Proper of the Saints errata (garbled labels, rubrics, chants)
@@ -71,7 +72,7 @@ CanonContextus/
 │   ├── versification.py             # 73-book catalog & Vulgate-to-Modern citation resolver
 │   ├── verify_corpus.py             # Automated schema, copyright, and provenance verifier
 │   ├── verify_dist.py               # Production web/dist artifact and REQ-ARCH-03 hygiene verifier
-│   └── test_*.py                    # Python unittest suites (101 unit & integration tests)
+│   └── test_*.py                    # Python unittest suites (148 unit & integration tests)
 └── web/                             # React + Vite + TypeScript horizontal card-deck reader & renderers
 ```
 
@@ -120,7 +121,7 @@ npm --prefix web run dev
 ### GitHub Pages Deployment & CI Overview
 - **Live Site:** [`https://canoncontextus.org`](https://canoncontextus.org) (configured via `web/public/CNAME`, `web/public/.nojekyll`, canonical/Open Graph tags in `web/index.html`, and root Vite `base: "/"`).
 - **Repository GitHub Pages Setup:** Under repository **Settings -> Pages**, configure Build and deployment Source to **GitHub Actions**, Custom domain to `canoncontextus.org`, and **Enforce HTTPS** enabled.
-- **CI Verification (`.github/workflows/verify.yml`):** Runs on every pull request and push to `main`, executing all `101` Python unit tests, `pipeline/verify_corpus.py`, `npm --prefix web ci`, `npm --prefix web run build:search`, `npm --prefix web test` (`91` Vitest tests), `npm --prefix web run build`, and `pipeline/verify_dist.py` (checking out with `fetch-tags: true` so release tags at `HEAD` are accurately resolved).
+- **CI Verification (`.github/workflows/verify.yml`):** Runs on every pull request and push to `main`, executing all `148` Python unit tests, `pipeline/verify_corpus.py`, `npm --prefix web ci`, `npm --prefix web run build:search`, `npm --prefix web test` (`91` Vitest tests), `npm --prefix web run build`, and `pipeline/verify_dist.py` (checking out with `fetch-tags: true` so release tags at `HEAD` are accurately resolved).
 - **Automated Deployment (`.github/workflows/deploy.yml`):** Runs on pushes to `main` and `workflow_dispatch`, executing the full corpus verification, static index/Pagefind build, Vitest suite, Vite production build, and `pipeline/verify_dist.py` hygiene gate before publishing `web/dist` via `actions/configure-pages@v5`, `actions/upload-pages-artifact@v3`, and `actions/deploy-pages@v4`.
 
 ### Resolve & Parse Scripture Citations (CLI Helpers)
@@ -137,6 +138,7 @@ python pipeline/ingest_baltimore_catechism.py --source-dir .cache --skip-downloa
 python pipeline/ingest_catechism_of_trent.py --source-dir .cache --skip-download
 python pipeline/ingest_catechism_ccc.py --source-dir .cache/catechism-ccc --skip-download
 python pipeline/ingest_roman_missal.py --source-dir .cache --skip-download --audit-ocr
+python pipeline/missal_page_helper.py --audit-divisions
 ```
 
 ---
