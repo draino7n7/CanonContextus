@@ -68,7 +68,8 @@ _EN_MISSING_DROPCAP_RE = re.compile(
     r"LORD,|LORD\s+JESU\b|LORD\s+our\s+God\b|"
     r"(?:LMIGHTY|ERCIFULLY|RANT|ECEIVE|TERNAL|LESSED|EOPLE|NCLINE|URIFY|"
     r"EAVENLY|EJOICE|NTO|LORY|UMBLY|NSPIRES|ESEECH|OOKING|EHOLD)\b|"
-    r"RAISE\s+the\s+Lord\b"
+    r"RAISE\s+the\s+Lord\b|"
+    r"WILL\s+[a-z]"
     r")"
 )
 _EN_MISSING_DROPCAP_CI_EXCLUDE_RE = re.compile(r"^GOD,\s+who\s+at\s+sundry\s+times\b", re.IGNORECASE)
@@ -99,6 +100,9 @@ _PERIOD_LOWER_RE = re.compile(r"\b([a-z]{2,})\.\s+([a-z]{2,})\b")
 _COMMA_MISSING_SPACE_RE = re.compile(r"[A-Za-z],[A-Za-z]")
 _MID_SENTENCE_80_RE = re.compile(r"\b80\s+[a-z]")
 _HYPHENATED_PAIR_RE = re.compile(r"\b([A-Za-z]+)-([A-Za-z]+)\b")
+_HYPHEN_SPACE_RE = re.compile(r"\b([A-Za-z]{2,})-\s+([a-z]{2,})\b")
+_PERIOD_CAP_MISSING_SPACE_RE = re.compile(r"[a-z]{2,}\.[A-Z][a-z]")
+_BOUNDARY_WORD_RE = re.compile(r"[A-Za-z0-9']+")
 _ROMAN_FOLIO_TOKEN_RE = re.compile(r"^[ivxlcdm]+[a-h]?$", re.IGNORECASE)
 
 _ALLOWED_REPEATED_WORDS: frozenset[str] = frozenset(
@@ -701,6 +705,99 @@ def find_invalid_hyphenated_tokens(
     return findings
 
 
+def find_hyphen_space_breaks(
+    node_id: str,
+    field_name: str,
+    text: str,
+    *,
+    en_vocab: Set[str],
+    la_vocab: Set[str],
+    ordo_la_vocab: Optional[Set[str]] = None,
+    embedded_la_vocab: Optional[Set[str]] = None,
+) -> List[StrictAuditFinding]:
+    """Detect broken line-wrap hyphen+space pairs (`de- lighting`, `Do- minus`) whose joined form is a valid word."""
+    findings: List[StrictAuditFinding] = []
+    is_latin = field_name in ("latin_text", "latin_incipit")
+    is_ordo = node_id.startswith("roman-missal:ordo.")
+    if is_latin:
+        vocab: Set[str] = ordo_la_vocab if (is_ordo and ordo_la_vocab is not None) else la_vocab
+    else:
+        vocab = en_vocab | (embedded_la_vocab or set())
+    for m in _HYPHEN_SPACE_RE.finditer(text):
+        joined = (m.group(1) + m.group(2)).lower()
+        if joined in vocab:
+            ctx = text[max(0, m.start() - 12) : m.end() + 12]
+            findings.append(
+                StrictAuditFinding(
+                    node_id=node_id,
+                    field=field_name,
+                    category="broken-hyphen-space",
+                    snippet=repr(ctx),
+                )
+            )
+    return findings
+
+
+def find_period_capital_missing_space(
+    node_id: str,
+    field_name: str,
+    text: str,
+) -> List[StrictAuditFinding]:
+    """Detect missing space after a period before a capitalized word (`Alleluia.Ye`, `meus.Me`)."""
+    findings: List[StrictAuditFinding] = []
+    for m in _PERIOD_CAP_MISSING_SPACE_RE.finditer(text):
+        ctx = text[max(0, m.start() - 12) : m.end() + 12]
+        findings.append(
+            StrictAuditFinding(
+                node_id=node_id,
+                field=field_name,
+                category="period-capital-missing-space",
+                snippet=repr(ctx),
+            )
+        )
+    return findings
+
+
+def find_adjacent_boundary_duplications(
+    nodes: Sequence[Dict[str, Any]],
+    *,
+    fields: Sequence[str] = ("text", "latin_text"),
+    min_words: int = 6,
+    max_window: int = 40,
+) -> List[StrictAuditFinding]:
+    """Detect when a node's leading `min_words`+ tokens duplicate the immediately preceding node's trailing tokens in the same `mass_id`."""
+    findings: List[StrictAuditFinding] = []
+    prev_by_mass: Dict[str, Dict[str, Tuple[str, List[str]]]] = {}
+    for node in nodes:
+        nid = str(node.get("id") or "")
+        mid = str(node.get("mass_id") or "")
+        mass_prev = prev_by_mass.setdefault(mid, {})
+        for fld in fields:
+            val = node.get(fld)
+            if not isinstance(val, str) or not val.strip():
+                continue
+            curr_words = [w.lower() for w in _BOUNDARY_WORD_RE.findall(val)]
+            prev_entry = mass_prev.get(fld)
+            if prev_entry is not None and len(curr_words) >= min_words:
+                prev_nid, prev_words = prev_entry
+                if len(prev_words) >= min_words:
+                    upper = min(max_window, len(prev_words), len(curr_words))
+                    for k in range(upper, min_words - 1, -1):
+                        if prev_words[-k:] == curr_words[:k]:
+                            overlap = " ".join(curr_words[:k])
+                            findings.append(
+                                StrictAuditFinding(
+                                    node_id=nid,
+                                    field=fld,
+                                    category="boundary-duplication",
+                                    snippet=f"repeats {k} words from {prev_nid}: {overlap!r}",
+                                )
+                            )
+                            break
+            mass_prev[fld] = (nid, curr_words)
+    return findings
+
+
 def load_missal_audit_vocabs(
     repo_root: Path,
 ) -> Tuple[Set[str], Set[str], Set[str], Set[str]]:
@@ -747,15 +844,20 @@ def audit_strict_findings(
     """Run all strict structural/drop-cap/page-range/reconstruction and OCR-glitch checks across division payloads.
 
     `mid-sentence-80` and `invalid-hyphen` (when vocabularies are supplied) run across all divisions.
-    `repeated-word`, `prefix-duplication`, `period-lowercase`, and `comma-missing-space` run on
-    `division == "sancti"` by default, and across all divisions when `include_earlier_ocr_glitches=True`.
+    `repeated-word`, `prefix-duplication`, `period-lowercase`, `comma-missing-space`,
+    `period-capital-missing-space`, `broken-hyphen-space` (when vocabularies are supplied), and
+    `boundary-duplication` run on `division == "sancti"` by default, and across all divisions
+    when `include_earlier_ocr_glitches=True`.
     """
     findings: List[StrictAuditFinding] = []
     check_hyphens = en_vocab is not None and la_vocab is not None
     for payload in division_payloads:
         division = str(payload.get("division") or "")
         check_punct_glitches = include_earlier_ocr_glitches or division == "sancti"
-        for node in payload.get("nodes", []):
+        div_nodes = payload.get("nodes", [])
+        if check_punct_glitches:
+            findings.extend(find_adjacent_boundary_duplications(div_nodes))
+        for node in div_nodes:
             nid = str(node.get("id") or "")
             for fld in ("text", "latin_text"):
                 val = node.get(fld)
@@ -781,6 +883,20 @@ def audit_strict_findings(
                         findings.extend(find_repeated_words(nid, fld, val))
                         findings.extend(find_period_lowercase(nid, fld, val))
                         findings.extend(find_comma_missing_space(nid, fld, val))
+                        findings.extend(find_period_capital_missing_space(nid, fld, val))
+                        if check_hyphens:
+                            assert en_vocab is not None and la_vocab is not None
+                            findings.extend(
+                                find_hyphen_space_breaks(
+                                    nid,
+                                    fld,
+                                    val,
+                                    en_vocab=en_vocab,
+                                    la_vocab=la_vocab,
+                                    ordo_la_vocab=ordo_la_vocab,
+                                    embedded_la_vocab=embedded_la_vocab,
+                                )
+                            )
             incipit = node.get("latin_incipit")
             if isinstance(incipit, str):
                 findings.extend(find_mid_sentence_80(nid, "latin_incipit", incipit))
@@ -788,6 +904,20 @@ def audit_strict_findings(
                     findings.extend(find_repeated_words(nid, "latin_incipit", incipit))
                     findings.extend(find_period_lowercase(nid, "latin_incipit", incipit))
                     findings.extend(find_comma_missing_space(nid, "latin_incipit", incipit))
+                    findings.extend(find_period_capital_missing_space(nid, "latin_incipit", incipit))
+                    if check_hyphens:
+                        assert en_vocab is not None and la_vocab is not None
+                        findings.extend(
+                            find_hyphen_space_breaks(
+                                nid,
+                                "latin_incipit",
+                                incipit,
+                                en_vocab=en_vocab,
+                                la_vocab=la_vocab,
+                                ordo_la_vocab=ordo_la_vocab,
+                                embedded_la_vocab=embedded_la_vocab,
+                            )
+                        )
             rubrics = node.get("rubrics")
             if isinstance(rubrics, list):
                 for rub in rubrics:
@@ -812,6 +942,20 @@ def audit_strict_findings(
                             findings.extend(find_repeated_words(nid, "rubrics", rub))
                             findings.extend(find_period_lowercase(nid, "rubrics", rub))
                             findings.extend(find_comma_missing_space(nid, "rubrics", rub))
+                            findings.extend(find_period_capital_missing_space(nid, "rubrics", rub))
+                            if check_hyphens:
+                                assert en_vocab is not None and la_vocab is not None
+                                findings.extend(
+                                    find_hyphen_space_breaks(
+                                        nid,
+                                        "rubrics",
+                                        rub,
+                                        en_vocab=en_vocab,
+                                        la_vocab=la_vocab,
+                                        ordo_la_vocab=ordo_la_vocab,
+                                        embedded_la_vocab=embedded_la_vocab,
+                                    )
+                                )
             title = node.get("title")
             if isinstance(title, str):
                 findings.extend(find_body_page_8xx(nid, "title", title, division=division))
@@ -1067,8 +1211,9 @@ def _build_arg_parser() -> argparse.ArgumentParser:
         "--include-earlier-ocr-glitches",
         action="store_true",
         help=(
-            "Also apply repeated-word, prefix-duplication, period-lowercase, and "
-            "comma-missing-space checks to non-sancti divisions (intro, ordo, tempora, commune, votive)."
+            "Also apply repeated-word, prefix-duplication, period-lowercase, comma-missing-space, "
+            "period-capital-missing-space, broken-hyphen-space, and boundary-duplication checks "
+            "to non-sancti divisions (intro, ordo, tempora, commune, votive)."
         ),
     )
     parser.add_argument("--json", action="store_true", help="Emit audit output as deterministic JSON.")

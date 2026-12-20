@@ -211,6 +211,7 @@ class TestStrictAuditorsAndWashbourneDiff(unittest.TestCase):
             "ERCIFULLY hear our prayers.",
             "RANT, we beseech Thee, O Lord.",
             "ECEIVE, O Lord, our offerings.",
+            "WILL exult in Jerusalem, and rejoice in my people.",
         ]
         for sample in bad_en:
             hits = missal_page_helper.find_missing_dropcaps("roman-missal:test.collect", "text", sample)
@@ -233,6 +234,8 @@ class TestStrictAuditorsAndWashbourneDiff(unittest.TestCase):
             "GOD, who at sundry times and in many ways, spoke to the fathers.",
             "GOD in His holy place; God Who maketh men of one mind.",
             "ALMIGHTY and everlasting God.",
+            "I WILL exult in Jerusalem, and rejoice in my people.",
+            "WILL.",
         ]
         for sample in good_en:
             self.assertEqual(
@@ -490,6 +493,156 @@ class TestStrictAuditorsAndWashbourneDiff(unittest.TestCase):
         self.assertIn(("roman-missal:sample_temp.collect", "period-lowercase"), opted_cats)
         self.assertIn(("roman-missal:sample_temp.collect", "comma-missing-space"), opted_cats)
         self.assertIn(("roman-missal:sample_temp.collect", "repeated-word"), opted_cats)
+
+    def test_find_hyphen_space_period_cap_and_boundary_duplications(self) -> None:
+        en_vocab = {"delighting", "ever", "virgin", "only", "begotten", "whilst", "in"}
+        la_vocab = {"dominus", "misit", "quia"}
+        self.assertEqual(
+            len(
+                missal_page_helper.find_hyphen_space_breaks(
+                    "roman-missal:sancti.06_18_sts_marcus_and_marcellianus.postcommunion",
+                    "text",
+                    "whilst de- lighting in the taste",
+                    en_vocab=en_vocab,
+                    la_vocab=la_vocab,
+                )
+            ),
+            1,
+        )
+        self.assertEqual(
+            len(
+                missal_page_helper.find_hyphen_space_breaks(
+                    "roman-missal:sancti.06_29_sts_peter_and_paul.introit",
+                    "latin_text",
+                    "quia misit Do- minus Angelum suum",
+                    en_vocab=en_vocab,
+                    la_vocab=la_vocab,
+                )
+            ),
+            1,
+        )
+        self.assertEqual(
+            missal_page_helper.find_hyphen_space_breaks(
+                "roman-missal:test.collect",
+                "text",
+                "glorious ever- virgin Mother and only-begotten Son",
+                en_vocab=en_vocab,
+                la_vocab=la_vocab,
+            ),
+            [],
+        )
+
+        for bad in (
+            "Alleluia.Ye shall see, and your heart shall rejoice",
+            "protector meus.Me autem propter innocentiam",
+            "established me in Thy sight for ever.Allel., all.",
+        ):
+            self.assertEqual(
+                len(
+                    missal_page_helper.find_period_capital_missing_space(
+                        "roman-missal:sancti.06_21_st_aloysius_gonzaga.gradual",
+                        "text",
+                        bad,
+                    )
+                ),
+                1,
+                bad,
+            )
+        for clean in (
+            "Alleluia. Ye shall see, and your heart shall rejoice",
+            "Comm. Fidelis. p. 321.",
+            "i.e. on Sundays.",
+        ):
+            self.assertEqual(
+                missal_page_helper.find_period_capital_missing_space(
+                    "roman-missal:test.gradual",
+                    "text",
+                    clean,
+                ),
+                [],
+                clean,
+            )
+
+        dup_nodes = [
+            {
+                "id": "roman-missal:sancti.06_23.lesson",
+                "mass_id": "sancti.06_23",
+                "text": "to root up, and to pull down, and to waste, saith the Lord Almighty.",
+            },
+            {
+                "id": "roman-missal:sancti.06_23.gradual",
+                "mass_id": "sancti.06_23",
+                "text": "to root up, and to pull down, and to waste, saith the Lord Almighty. There was a man sent from God.",
+            },
+            {
+                "id": "roman-missal:sancti.06_24.introit",
+                "mass_id": "sancti.06_24",
+                "text": "There was a man sent from God, and his name was John.",
+            },
+        ]
+        dup_hits = missal_page_helper.find_adjacent_boundary_duplications(dup_nodes)
+        self.assertEqual(len(dup_hits), 1)
+        self.assertEqual(dup_hits[0].node_id, "roman-missal:sancti.06_23.gradual")
+        self.assertEqual(dup_hits[0].category, "boundary-duplication")
+
+        # Short overlap (< 6 words) must not flag.
+        short_nodes = [
+            {"id": "roman-missal:m1.a", "mass_id": "m1", "text": "one two three four five"},
+            {"id": "roman-missal:m1.b", "mass_id": "m1", "text": "one two three four five six"},
+        ]
+        self.assertEqual(missal_page_helper.find_adjacent_boundary_duplications(short_nodes), [])
+
+        # Confirm audit_strict_findings scopes these checks to sancti by default and enables them with opt-in.
+        payloads = [
+            {
+                "division": "tempora",
+                "nodes": [
+                    {
+                        "id": "roman-missal:temp.lesson",
+                        "mass_id": "temp",
+                        "text": "alpha beta gamma delta epsilon zeta.",
+                    },
+                    {
+                        "id": "roman-missal:temp.gradual",
+                        "mass_id": "temp",
+                        "text": "alpha beta gamma delta epsilon zeta. Whilst de- lighting.Alleluia.Ye",
+                    },
+                ],
+            },
+            {
+                "division": "sancti",
+                "nodes": [
+                    {
+                        "id": "roman-missal:sancti.06_05.introit",
+                        "mass_id": "sancti.06_05",
+                        "text": "WILL exult in Jerusalem. Whilst de- lighting.Alleluia.Ye",
+                    },
+                ],
+            },
+        ]
+        default_cats = {
+            (h.node_id, h.category)
+            for h in missal_page_helper.audit_strict_findings(payloads, en_vocab=en_vocab, la_vocab=la_vocab)
+        }
+        self.assertIn(("roman-missal:sancti.06_05.introit", "missing-dropcap"), default_cats)
+        self.assertIn(("roman-missal:sancti.06_05.introit", "broken-hyphen-space"), default_cats)
+        self.assertIn(("roman-missal:sancti.06_05.introit", "period-capital-missing-space"), default_cats)
+        self.assertNotIn(("roman-missal:temp.gradual", "boundary-duplication"), default_cats)
+        self.assertNotIn(("roman-missal:temp.gradual", "broken-hyphen-space"), default_cats)
+        self.assertNotIn(("roman-missal:temp.gradual", "period-capital-missing-space"), default_cats)
+
+        opt_in_cats = {
+            (h.node_id, h.category)
+            for h in missal_page_helper.audit_strict_findings(
+                payloads,
+                include_earlier_ocr_glitches=True,
+                en_vocab=en_vocab,
+                la_vocab=la_vocab,
+            )
+        }
+        self.assertIn(("roman-missal:temp.gradual", "boundary-duplication"), opt_in_cats)
+        self.assertIn(("roman-missal:temp.gradual", "broken-hyphen-space"), opt_in_cats)
+        self.assertIn(("roman-missal:temp.gradual", "period-capital-missing-space"), opt_in_cats)
 
     def test_diff_against_washbourne_text_flags_ocr_word_and_digit_swaps(self) -> None:
         washbourne = (

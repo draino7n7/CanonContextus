@@ -931,6 +931,9 @@ def resolve_sancti_cross_references(
                 if nid.startswith("roman-missal:sancti.05_") and pkey == "59" and "dec. 27" in prefix_ctx.lower() and "roman-missal:st_john_evangelist.intro" in all_node_targets:
                     _add("roman-missal:st_john_evangelist.intro", f"Proper of the Season p. {m.group(1)}")
                     continue
+                if nid.startswith("roman-missal:sancti.06_") and pkey == "235" and "i reckon" in prefix_ctx.lower() and "roman-missal:pentecost_4.epistle" in all_node_targets:
+                    _add("roman-missal:pentecost_4.epistle", f"Proper of the Season p. {m.group(1)}")
+                    continue
                 t_mass = mts.resolve_book_page_to_mass(pkey, context=prefix_ctx)
                 if t_mass:
                     cand = _match_sancti_specific_part(prefix_ctx, t_mass)
@@ -1036,6 +1039,74 @@ def resolve_sancti_cross_references(
                     if matched_may:
                         _add(matched_may, f"Roman Missal p. {m.group(1)}")
                         continue
+                if nid.startswith("roman-missal:sancti.06_"):
+                    low_ctx = prefix_ctx.lower()
+                    jun_map: Tuple[Tuple[str, bool, str], ...] = (
+                        ("295", "mihi autem" in low_ctx, "roman-missal:commune.apostles.introit"),
+                        ("296", "in omnem" in low_ctx or "no. 3" in low_ctx, "roman-missal:commune.apostles.gradual_3"),
+                        ("297", "constitues" in low_ctx or "no. 3" in low_ctx, "roman-missal:commune.apostles.offertory_3"),
+                        ("297", "unto me indeed" in low_ctx or "no. 1" in low_ctx, "roman-missal:commune.apostles.offertory_1"),
+                        ("298", "vos qui secuti" in low_ctx, "roman-missal:commune.apostles.communion"),
+                        ("298", "statuit" in low_ctx, "roman-missal:commune.one_martyr_bishop_1.introit"),
+                        ("299", "luke 14" in low_ctx, "roman-missal:commune.one_martyr_bishop_1.gospel"),
+                        ("300", "veritas" in low_ctx, "roman-missal:commune.one_martyr_bishop_1.offertory"),
+                        ("321", "fidelis" in low_ctx, "roman-missal:commune.confessor_bishop_1.communion"),
+                        ("309", "intret" in low_ctx, "roman-missal:commune.many_martyrs_1.introit"),
+                        ("310", "wisd. 3" in low_ctx, "roman-missal:commune.many_martyrs_1.lesson"),
+                        ("310", "gloriosus" in low_ctx, "roman-missal:commune.many_martyrs_1.gradual"),
+                        ("311", "luke 21" in low_ctx, "roman-missal:commune.many_martyrs_1.gospel"),
+                        ("312", "sapientiam" in low_ctx, "roman-missal:commune.many_martyrs_2.introit"),
+                        ("312", "wisd. 5" in low_ctx, "roman-missal:commune.many_martyrs_2.lesson"),
+                        ("313", "salus" in low_ctx, "roman-missal:commune.many_martyrs_3.introit"),
+                        ("313", "luke 6" in low_ctx, "roman-missal:commune.many_martyrs_2.gospel"),
+                        ("314", "clamaverunt" in low_ctx, "roman-missal:commune.many_martyrs_3.gradual"),
+                        ("314", "salus" in low_ctx, "roman-missal:commune.many_martyrs_3.collect"),
+                        ("314", "heb. 10" in low_ctx, "roman-missal:commune.many_martyrs_3.epistle"),
+                        ("314", "matt. 24" in low_ctx, "roman-missal:commune.many_martyrs_3.gospel"),
+                        ("316", "no. 2" in low_ctx or "multae" in low_ctx, "roman-missal:commune.many_martyrs_supplements.introit_2"),
+                        ("316", "no. 3" in low_ctx or "loquetur" in low_ctx, "roman-missal:commune.many_martyrs_supplements.introit_3"),
+                        ("316", "no. 5" in low_ctx or "clamaverunt" in low_ctx, "roman-missal:commune.many_martyrs_supplements.introit_5"),
+                        ("317", "no. 3" in low_ctx or "rom. 5" in low_ctx, "roman-missal:commune.many_martyrs_supplements.epistle_3"),
+                        ("318", "no. 6" in low_ctx, "roman-missal:commune.many_martyrs_supplements.epistle_6"),
+                        ("319", "no. 3" in low_ctx or "no. 8" in low_ctx or "these are men" in low_ctx, "roman-missal:commune.many_martyrs_supplements.lesson_8"),
+                        ("319", "no. 2" in low_ctx or "justorum" in low_ctx, "roman-missal:commune.many_martyrs_supplements.gradual_2"),
+                        ("320", "no. 3" in low_ctx or "confitebuntur" in low_ctx, "roman-missal:commune.many_martyrs_supplements.gradual_3"),
+                        ("320", "no. 4" in low_ctx or "exultabunt" in low_ctx, "roman-missal:commune.many_martyrs_supplements.gradual_4"),
+                        ("320", "no. 5" in low_ctx, "roman-missal:commune.many_martyrs_supplements.gradual_5"),
+                        ("321", "matt. 11" in low_ctx, "roman-missal:commune.many_martyrs_supplements.gospel_1"),
+                        ("321", "luke 11" in low_ctx, "roman-missal:commune.many_martyrs_supplements.gospel_2"),
+                        ("321", "luke 10" in low_ctx, "roman-missal:commune.many_martyrs_supplements.gospel_3"),
+                        ("321", "luke 12" in low_ctx, "roman-missal:commune.many_martyrs_supplements.gospel_4"),
+                        ("322", "anima nostra" in low_ctx or "no. 1" in low_ctx, "roman-missal:commune.many_martyrs_supplements.offertory_1"),
+                        ("322", "laetamini" in low_ctx or "offert., no 2" in low_ctx or "offert., no. 2" in low_ctx, "roman-missal:commune.many_martyrs_supplements.offertory_2"),
+                        ("322", "mirabilis" in low_ctx or "no. 3" in low_ctx, "roman-missal:commune.many_martyrs_supplements.offertory_3"),
+                        ("322", "no. 4" in low_ctx and "offert" in low_ctx, "roman-missal:commune.many_martyrs_supplements.offertory_4"),
+                        ("322", "gloriabuntur" in low_ctx or "no. 5" in low_ctx, "roman-missal:commune.many_martyrs_supplements.offertory_5"),
+                        ("322", "comm., no. 2" in low_ctx, "roman-missal:commune.many_martyrs_supplements.communion_2"),
+                        ("322", "ego vos" in low_ctx or "comm., no. 4" in low_ctx, "roman-missal:commune.many_martyrs_supplements.communion_4"),
+                        ("323", "justorum" in low_ctx or "no. 5" in low_ctx, "roman-missal:commune.many_martyrs_supplements.communion_5"),
+                        ("323", "posuerunt" in low_ctx or "no. 6" in low_ctx, "roman-missal:commune.many_martyrs_supplements.communion_6"),
+                        ("323", "et si coram" in low_ctx or "no. 8" in low_ctx, "roman-missal:commune.many_martyrs_supplements.communion_8"),
+                        ("323", "statuit" in low_ctx, "roman-missal:commune.confessor_bishop_1.introit"),
+                        ("324", "matt. 25" in low_ctx or "a man going" in low_ctx, "roman-missal:commune.confessor_bishop_1.gospel"),
+                        ("325", "sacerdotes" in low_ctx, "roman-missal:commune.confessor_bishop_2.introit"),
+                        ("326", "graciously hearken" in low_ctx, "roman-missal:commune.confessor_bishop_2.collect"),
+                        ("327", "in medio" in low_ctx, "roman-missal:commune.doctors.introit"),
+                        ("328", "no. 3" in low_ctx or "2 tim. 4" in low_ctx, "roman-missal:commune.doctors.epistle_3"),
+                        ("329", "os justi" in low_ctx, "roman-missal:commune.doctors.gradual_1"),
+                        ("331", "os justi" in low_ctx, "roman-missal:commune.confessor_not_bishop_1.introit"),
+                        ("332", "blessed is the man" in low_ctx, "roman-missal:commune.confessor_not_bishop_1.lesson"),
+                        ("332", "justus ut palma" in low_ctx, "roman-missal:commune.confessor_not_bishop_1.gradual"),
+                        ("333", "luke 12" in low_ctx or "let your loins" in low_ctx, "roman-missal:commune.confessor_not_bishop_1.gospel"),
+                        ("335", "spectacle" in low_ctx, "roman-missal:commune.confessor_not_bishop_2.epistle"),
+                        ("337", "os justi" in low_ctx, "roman-missal:commune.abbots.introit"),
+                        ("344", "dilexisti" in low_ctx, "roman-missal:commune.virgin_not_martyr_1.introit"),
+                        ("348", "cognovi" in low_ctx, "roman-missal:commune.holy_woman_not_martyr.introit"),
+                    )
+                    matched_jun = next((tgt for pk, cond, tgt in jun_map if pkey == pk and cond and tgt in all_node_targets), None)
+                    if matched_jun:
+                        _add(matched_jun, f"Roman Missal p. {m.group(1)}")
+                        continue
                 cv_mass = cvs.resolve_commune_votive_page_to_mass(pkey, context=prefix_ctx)
                 if cv_mass:
                     cand = _match_sancti_specific_part(prefix_ctx, cv_mass)
@@ -1046,6 +1117,23 @@ def resolve_sancti_cross_references(
                     elif cv_mass in all_mass_first_nodes:
                         _add(all_mass_first_nodes[cv_mass], f"Roman Missal p. {m.group(1)}")
             elif 378 <= pnum <= 464:
+                if nid.startswith("roman-missal:sancti.06_"):
+                    low_s = prefix_ctx.lower()
+                    jun_sancti_map: Tuple[Tuple[str, bool, str], ...] = (
+                        ("390", "delivering" in low_s, "roman-missal:sancti.01_18_st_peters_chair_at_rome.collect"),
+                        ("391", "may the prayer" in low_s, "roman-missal:sancti.01_18_st_peters_chair_at_rome.secret"),
+                        ("392", "st. peter" in low_s, "roman-missal:sancti.01_18_st_peters_chair_at_rome.postcommunion"),
+                        ("396", "scio cui" in low_s, "roman-missal:sancti.01_25_conversion_of_st_paul.introit"),
+                        ("449", "barnabas" in low_s or "matt. 10" in low_s, "roman-missal:sancti.06_11_st_barnabas.gospel"),
+                        ("456", ("octave" in low_s or "john" in low_s) and node.get("mass_id") != "sancti.06_24_nativity_of_st_john_the_baptist", "roman-missal:sancti.06_24_nativity_of_st_john_the_baptist.collect"),
+                        ("458", "we place" in low_s, "roman-missal:sancti.06_24_nativity_of_st_john_the_baptist.secret"),
+                        ("458", "john the baptist" in low_s and "we place" not in low_s, "roman-missal:sancti.06_24_nativity_of_st_john_the_baptist.postcommunion"),
+                        ("460", "vigil" in low_s, "roman-missal:sancti.06_28_vigil_of_sts_peter_and_paul.collect"),
+                    )
+                    matched_js = next((tgt for pk, cond, tgt in jun_sancti_map if pkey == pk and cond and tgt in all_node_targets), None)
+                    if matched_js:
+                        _add(matched_js, f"Proper of the Saints p. {m.group(1)}")
+                        continue
                 s_mass = missal_sancti_spec.resolve_sancti_page_to_mass(pkey, context=prefix_ctx)
                 if s_mass and s_mass != node.get("mass_id"):
                     cand = _match_sancti_specific_part(prefix_ctx, s_mass)
