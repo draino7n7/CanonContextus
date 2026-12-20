@@ -697,6 +697,78 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
             all_nodes["roman-missal:lent_1_ember_wednesday.gospel"]["text"],
         )
 
+    def test_issue_65_dropcap_bleed_and_page_ref_regressions(self) -> None:
+        all_nodes = {
+            n["id"]: n
+            for payload in (
+                self.intro,
+                self.ordo,
+                self.tempora_early,
+                self.tempora_late,
+                self.sancti,
+                self.commune,
+                self.votive,
+            )
+            for n in payload["nodes"]
+        }
+        # Ordinary thanksgiving drop-cap and inline bleed (IIIF L0077 / $78)
+        thanksgiving = all_nodes["roman-missal:ordo.concluding.05_thanksgiving_after_mass"]["text"]
+        self.assertIn("Ps. 150. O PRAISE the Lord in His holy places:", thanksgiving)
+        self.assertNotIn("Lord V in", thanksgiving)
+
+        # Advent, Christmas, Quinquagesima, Lent, and Easter drop-caps and inline bleed
+        self.assertTrue(
+            all_nodes["roman-missal:christmas_vigil.collect"]["text"].startswith(
+                "O GOD, who gladdenest us with this yearly expectation"
+            )
+        )
+        self.assertIn("by the prayers and offerings", all_nodes["roman-missal:advent_2.secret"]["text"])
+        self.assertNotIn("tin D", all_nodes["roman-missal:advent_2.secret"]["text"])
+        self.assertTrue(
+            all_nodes["roman-missal:advent_ember_saturday.collect"]["text"].startswith(
+                "O GOD, who to the Three Children didst render harmless the flames of fire:"
+            )
+        )
+        self.assertTrue(
+            all_nodes["roman-missal:quinquagesima.collect"]["text"].startswith(
+                "DO Thou, we beseech Thee, O Lord, graciously hear our prayers;"
+            )
+        )
+        self.assertIn("in Thy strength deliver me:", all_nodes["roman-missal:lent_4_monday.introit"]["text"])
+        self.assertTrue(
+            all_nodes["roman-missal:easter_sunday.collect"]["text"].startswith(
+                "O GOD, Who on this day, through Thine Only-begotten Son,"
+            )
+        )
+        self.assertIn("communion with Thee in this adorable Sacrament", all_nodes["roman-missal:pentecost_18.secret"]["text"])
+        self.assertTrue(
+            all_nodes["roman-missal:pentecost_18.secret"]["text"].startswith("O GOD, Who, by means of our communion with Thee")
+        )
+        self.assertIn("of Whose gift it cometh", all_nodes["roman-missal:pentecost_12.collect"]["text"])
+        self.assertIn("Through &c. Other Collects, page 5.", all_nodes["roman-missal:pentecost_12.collect"]["text"])
+        self.assertIn("haberet", all_nodes["roman-missal:sunday_within_christmas_octave.introit"]["latin_text"])
+        self.assertIn("Dominus fortitudine", all_nodes["roman-missal:sunday_within_christmas_octave.introit"]["latin_text"])
+        self.assertIn("things were in quiet silence", all_nodes["roman-missal:sunday_within_christmas_octave.introit"]["text"])
+
+        # Common page 842 -> 342 repair resolves internal citation to commune.virgin_martyr_2.gospel
+        virgin_gospel = all_nodes["roman-missal:commune.virgin_not_martyr_2.gospel"]
+        self.assertEqual(virgin_gospel["text"], "Gospel: Matt. 13, page 342.")
+        self.assertIn(
+            "roman-missal:commune.virgin_martyr_2.gospel",
+            {c["target"] for c in virgin_gospel.get("citations", [])},
+        )
+        self.assertIn("abound in us,", all_nodes["roman-missal:commune.one_martyr_bishop_2.epistle"]["text"])
+        self.assertTrue(
+            all_nodes["roman-missal:commune.many_martyrs_3.collect"]["text"].startswith(
+                "O GOD, Who year by year gladdenest us"
+            )
+        )
+        self.assertTrue(
+            all_nodes["roman-missal:votive.requiem.collect_2_pope"]["text"].startswith(
+                "O GOD, Who with ineffable providence"
+            )
+        )
+
     def test_commune_of_saints_completeness_and_canonical_formulars(self) -> None:
         self.assertEqual(self.commune["division"], "commune")
         self.assertEqual(len(self.commune["mass_index"]), 34)
@@ -1213,6 +1285,22 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         self.assertIn("latin-bleed", joined)
         self.assertIn("embedded-part-header", joined)
         self.assertIn("truncated-ending", joined)
+        # Strict drop-cap, inline-bleed, body page-8xx, and reconstruction-note checks run by default since #65.
+        strict_synthetic = {
+            "division": "commune",
+            "nodes": [
+                {
+                    "id": "roman-missal:commune.synthetic.collect",
+                    "title": "Collect",
+                    "text": "GOD, Who on this day didst guide Thy Church, page 842.",
+                    "notes": ["Transcription status: reconstructed from OCR."],
+                }
+            ],
+        }
+        strict_joined = "\n".join(ingest_roman_missal.run_ocr_audit(REPO_ROOT, [strict_synthetic]))
+        self.assertIn("missing-dropcap", strict_joined)
+        self.assertIn("body-page-8xx", strict_joined)
+        self.assertIn("reconstruction-note", strict_joined)
         # Victorian poetic elisions must not trigger false unknown-english warnings.
         self.assertNotIn("'er'", joined)
         self.assertNotIn("'Giv'", joined)

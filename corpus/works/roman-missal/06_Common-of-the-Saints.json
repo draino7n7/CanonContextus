@@ -1541,7 +1541,7 @@
       "id": "roman-missal:commune.one_martyr_bishop_2.epistle",
       "mass_id": "commune.one_martyr_bishop_2",
       "title": "Epistle",
-      "text": "BRETHREN: Blessed be the God and Father of our Lord Jesus Christ, the Father of mercies, and the God of all comfort, who comforteth us in all our tribulation; that we also may be able to comfort them that are in all distress, by the exhortation wherewith we also are exhorted by God. For as the sufferings of Christ abound in OH, so also by Christ doth our comfort abound. Now, whether we he in tribulation, it is for your exhortation and salvation; or whether we be comforted, it is for your consolation; or whether we be exhorted, it is for your exhortation and salvation, which worketh the enduring of the same sufferings which we also suffer. That our hope for you may be steadfast: knowing that as ye are partakers of the sufferings, so also shall ye be of the consolation, in Christ Jesus our Lord.",
+      "text": "BRETHREN: Blessed be the God and Father of our Lord Jesus Christ, the Father of mercies, and the God of all comfort, who comforteth us in all our tribulation; that we also may be able to comfort them that are in all distress, by the exhortation wherewith we also are exhorted by God. For as the sufferings of Christ abound in us, so also by Christ doth our comfort abound. Now, whether we he in tribulation, it is for your exhortation and salvation; or whether we be comforted, it is for your consolation; or whether we be exhorted, it is for your exhortation and salvation, which worketh the enduring of the same sufferings which we also suffer. That our hope for you may be steadfast: knowing that as ye are partakers of the sufferings, so also shall ye be of the consolation, in Christ Jesus our Lord.",
       "notes": [
         "Epistle: 2 Corinthians 1:3-7"
       ],
@@ -1582,7 +1582,7 @@
         "From Septuagesima to Easter the Gradual is said up to the asterisk, and then:"
       ],
       "latin_text": "Beatus vir qui timet Dominum; in mandatis ejus cupit nimis. Potens in terra erit semen ejus; generatio rectorum benedicetur. Gloria et divitiae in domo ejus; et justitia ejus manet in saeculum saeculi.",
-      "text": "Blessed is the man that feareth the Lord; in His commandments he hath great delight. Mighty on earth shall be his seed; the generation of the upright shall be blessed, Glory and wealth in hit house, and his justice endureth for ever and ever."
+      "text": "Blessed is the man that feareth the Lord; in His commandments he hath great delight. Mighty on earth shall be his seed; the generation of the upright shall be blessed, Glory and wealth in his house, and his justice endureth for ever and ever."
     },
     {
       "id": "roman-missal:commune.one_martyr_bishop_2.gospel",
@@ -2483,7 +2483,7 @@
       "id": "roman-missal:commune.many_martyrs_3.collect",
       "mass_id": "commune.many_martyrs_3",
       "title": "Collect",
-      "text": "GOD, Who year by year gladdenest us with the Solemnity of Thy holy Martyrs N. and N. (or, N. and his companions): mercifully grant that we, who rejoice in their merits, may be enkindled by their examples. Through &c."
+      "text": "O GOD, Who year by year gladdenest us with the Solemnity of Thy holy Martyrs N. and N. (or, N. and his companions): mercifully grant that we, who rejoice in their merits, may be enkindled by their examples. Through &c."
     },
     {
       "id": "roman-missal:commune.many_martyrs_3.epistle",
@@ -3675,7 +3675,7 @@
       "id": "roman-missal:commune.confessor_not_bishop_1.collect",
       "mass_id": "commune.confessor_not_bishop_1",
       "title": "Collect",
-      "text": "GOD, Who year by year dost gladden us with the solemnity of blessed N. Thy Confessor; mercifully grant, that we who celebrate his heavenly birthday, may also imitate his actions. Through &c."
+      "text": "O GOD, Who year by year dost gladden us with the solemnity of blessed N. Thy Confessor; mercifully grant, that we who celebrate his heavenly birthday, may also imitate his actions. Through &c."
     },
     {
       "id": "roman-missal:commune.confessor_not_bishop_1.lesson",
@@ -4638,7 +4638,7 @@
       "id": "roman-missal:commune.virgin_not_martyr_2.gospel",
       "mass_id": "commune.virgin_not_martyr_2",
       "title": "Gospel",
-      "text": "Gospel: Matt. 13, page 842.",
+      "text": "Gospel: Matt. 13, page 342.",
       "notes": [
         "Gospel: Matthew 13:44-52"
       ],
@@ -4663,6 +4663,12 @@
             "douay-rheims:Matt.13.51",
             "douay-rheims:Matt.13.52"
           ]
+        },
+        {
+          "raw": "page 342",
+          "label": "Roman Missal, p. 342",
+          "scheme": "roman-missal",
+          "target": "roman-missal:commune.virgin_martyr_2.gospel"
         }
       ]
     },

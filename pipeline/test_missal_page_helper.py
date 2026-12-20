@@ -361,7 +361,7 @@ class TestStrictAuditorsAndWashbourneDiff(unittest.TestCase):
         self.assertIn(("hut", "but"), pairs)
         self.assertIn(("842", "342"), pairs)
 
-    def test_ingest_run_ocr_audit_gates_new_checks_behind_strict_dropcaps(self) -> None:
+    def test_ingest_run_ocr_audit_enforces_strict_checks_by_default(self) -> None:
         payloads = [
             {
                 "division": "commune",
@@ -379,14 +379,14 @@ class TestStrictAuditorsAndWashbourneDiff(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             tmp_root = Path(tmp)
             default_hits = ingest_roman_missal.run_ocr_audit(tmp_root, payloads)
-            strict_hits = ingest_roman_missal.run_ocr_audit(tmp_root, payloads, strict_dropcaps=True)
-            self.assertFalse(any("missing-dropcap" in h for h in default_hits))
-            self.assertFalse(any("body-page-8xx" in h for h in default_hits))
-            self.assertFalse(any("reconstruction-note" in h for h in default_hits))
+            opt_out_hits = ingest_roman_missal.run_ocr_audit(tmp_root, payloads, strict_dropcaps=False)
+            self.assertTrue(any("missing-dropcap" in h for h in default_hits))
+            self.assertTrue(any("body-page-8xx" in h for h in default_hits))
+            self.assertTrue(any("reconstruction-note" in h for h in default_hits))
 
-            self.assertTrue(any("missing-dropcap" in h for h in strict_hits))
-            self.assertTrue(any("body-page-8xx" in h for h in strict_hits))
-            self.assertTrue(any("reconstruction-note" in h for h in strict_hits))
+            self.assertFalse(any("missing-dropcap" in h for h in opt_out_hits))
+            self.assertFalse(any("body-page-8xx" in h for h in opt_out_hits))
+            self.assertFalse(any("reconstruction-note" in h for h in opt_out_hits))
 
     def test_cli_audit_divisions_json_with_local_washbourne_fixture(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

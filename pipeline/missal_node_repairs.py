@@ -1056,7 +1056,8 @@ NODE_TEXT_REPAIRS: Dict[str, Tuple[Tuple[str, str], ...]] = {
          "exaudi nos in die qua invocaverimus te. Oremus. QUAESUMUS, omnipotens Deus, ut famulus tuus N., Rex noster, qui tua miseratione suscepit regni gubernacula, virtutum etiam omnium percipiat incrementa; quibus decenter ornatus, et vitiorum monstra devitare, et ad te, qui via, veritas, et vita es, gratiosus pervenire. Per Christum Dominum nostrum. Amen."),
     ),
     "ordo.concluding.05_thanksgiving_after_mass": (
-        ("Praise the Lord V in His", "Praise the Lord in His"),
+        ("Ps. 150. PRAISE the Lord V in His", "Ps. 150. O PRAISE the Lord in His"),
+        ("Praise the Lord V in His", "O Praise the Lord in His"),
         ("ITTE give Thee thanks, Father Almighty, that in Thy great VV goodness Thou hast ui:do us, Thine unworthy ser vants,",
          "WE give Thee thanks, Father Almighty, that in Thy great goodness Thou hast made us, Thine unworthy servants,"),
         ("of Th? Son, our Lord and Savioul- Jesus Christ.", "of Thy Son, our Lord and Saviour Jesus Christ."),
