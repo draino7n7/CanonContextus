@@ -6616,6 +6616,19 @@ SANCTI_LATIN_WORDS = frozenset(
        "relinquens", "reposita", "reprobabo", "revelatione", "sapientium", "scire", "sequamini",
        "stultitia", "tradidit", "vanae", "vivant", "vivunt"}
 )
+# Proper of the Saints (Winter-Spring, slice 4a, May): verified printed words.
+SANCTI_ENGLISH_WORDS = frozenset(
+    SANCTI_ENGLISH_WORDS
+    | {"achilles", "aldhelm", "benedicta", "conciliate", "confitebuntur", "domitilla", "dunstan",
+       "eng", "eventius", "fisher", "juvenal", "pole", "pontificate", "renouncing", "salve",
+       "theodulus", "virg", "virga"}
+)
+SANCTI_LATIN_WORDS = frozenset(
+    SANCTI_LATIN_WORDS
+    | {"cognovistis", "concaluit", "cordibus", "credis", "cucurri", "dilatasti", "dulcia",
+       "erudivit", "exardescet", "ferens", "inhabitantem", "mandatorum", "meditatione",
+       "ossibus", "philippe", "pondera", "sustinere", "tanto", "timentes", "timorem", "videt"}
+)
 MISSAL_ENGLISH_WORDS = frozenset(MISSAL_ENGLISH_WORDS | SANCTI_ENGLISH_WORDS)
 ENGLISH_EMBEDDED_LATIN_RUBRICS = frozenset(ENGLISH_EMBEDDED_LATIN_RUBRICS | SANCTI_EMBEDDED_LATIN_RUBRICS)
 MISSAL_LATIN_WORDS = frozenset(MISSAL_LATIN_WORDS | SANCTI_LATIN_WORDS)

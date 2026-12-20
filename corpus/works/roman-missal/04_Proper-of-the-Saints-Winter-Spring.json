@@ -1133,6 +1133,324 @@
       "liturgical_rank": "Double",
       "start_node": "roman-missal:sancti.04_30_st_catherine_of_sienna.mass_reference",
       "node_count": 4
+    },
+    {
+      "mass_id": "sancti.05_01_sts_philip_and_james",
+      "mass_title": "Sts. Philip and James, Apostles",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-01",
+      "liturgical_color": "Red",
+      "latin_incipit": "CLAMAVERUNT ad te Domine",
+      "liturgical_rank": "Double of the 2nd Class",
+      "start_node": "roman-missal:sancti.05_01_sts_philip_and_james.introit",
+      "node_count": 10
+    },
+    {
+      "mass_id": "sancti.05_02_st_athanasius",
+      "mass_title": "St. Athanasius, Bishop of Alexandria and Doctor of the Church",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-02",
+      "liturgical_color": "White",
+      "latin_incipit": "Allel allel Tu es",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.05_02_st_athanasius.introit",
+      "node_count": 10
+    },
+    {
+      "mass_id": "sancti.05_03_finding_of_holy_cross",
+      "mass_title": "The Finding of the Holy Cross (Commemoration of Sts. Alexander, Eventius, Theodulus, and Juvenal)",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-03",
+      "liturgical_color": "Red",
+      "latin_incipit": "NOS autem gloriari oportet",
+      "liturgical_rank": "Double of the 2nd Class",
+      "start_node": "roman-missal:sancti.05_03_finding_of_holy_cross.introit",
+      "node_count": 14
+    },
+    {
+      "mass_id": "sancti.05_04_st_monica",
+      "mass_title": "St. Monica, Widow",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-04",
+      "liturgical_color": "White",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.05_04_st_monica.mass_reference",
+      "node_count": 4
+    },
+    {
+      "mass_id": "sancti.05_05_st_pius_v",
+      "mass_title": "St. Pius V, Pope and Confessor",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-05",
+      "liturgical_color": "White",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.05_05_st_pius_v.mass_reference",
+      "node_count": 2
+    },
+    {
+      "mass_id": "sancti.05_06_st_john_before_latin_gate",
+      "mass_title": "St. John Before the Latin Gate",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-06",
+      "liturgical_color": "Red",
+      "latin_incipit": "Alleluia allel Justus ut",
+      "liturgical_rank": "Greater Double",
+      "start_node": "roman-missal:sancti.05_06_st_john_before_latin_gate.mass_reference",
+      "node_count": 7
+    },
+    {
+      "mass_id": "sancti.05_07_st_stanislas",
+      "mass_title": "St. Stanislas, Bishop of Cracow and Martyr",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-07",
+      "liturgical_color": "Red",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.05_07_st_stanislas.mass_reference",
+      "node_count": 2
+    },
+    {
+      "mass_id": "sancti.05_08_apparition_of_st_michael",
+      "mass_title": "Apparition of St. Michael the Archangel",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-08",
+      "liturgical_color": "White",
+      "liturgical_rank": "Greater Double",
+      "start_node": "roman-missal:sancti.05_08_apparition_of_st_michael.mass_reference",
+      "node_count": 1
+    },
+    {
+      "mass_id": "sancti.05_09_st_gregory_nazianzen",
+      "mass_title": "St. Gregory of Nazianzum, Bishop and Doctor of the Church",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-09",
+      "liturgical_color": "White",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.05_09_st_gregory_nazianzen.mass_reference",
+      "node_count": 1
+    },
+    {
+      "mass_id": "sancti.05_10_st_antoninus",
+      "mass_title": "St. Antoninus, Bishop of Florence (Commemoration of Sts. Gordian and Epimachus)",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-10",
+      "liturgical_color": "White",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.05_10_st_antoninus.mass_reference",
+      "node_count": 5
+    },
+    {
+      "mass_id": "sancti.05_12_sts_nereus_achilleus_domitilla_pancras",
+      "mass_title": "Sts. Nereus, Achilleus, Domitilla, and Pancras, Martyrs",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-12",
+      "liturgical_color": "Red",
+      "latin_incipit": "ECCE oculi Domini super",
+      "liturgical_rank": "Semidouble",
+      "start_node": "roman-missal:sancti.05_12_sts_nereus_achilleus_domitilla_pancras.introit",
+      "node_count": 9
+    },
+    {
+      "mass_id": "sancti.05_14_st_boniface_martyr",
+      "mass_title": "St. Boniface, Martyr",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-14",
+      "liturgical_color": "Red",
+      "liturgical_rank": "Simple",
+      "start_node": "roman-missal:sancti.05_14_st_boniface_martyr.mass_reference",
+      "node_count": 2
+    },
+    {
+      "mass_id": "sancti.05_15_st_john_baptist_de_la_salle",
+      "mass_title": "St. John Baptist de la Salle, Confessor",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-15",
+      "liturgical_color": "White",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.05_15_st_john_baptist_de_la_salle.mass_reference",
+      "node_count": 1
+    },
+    {
+      "mass_id": "sancti.05_16_st_ubald",
+      "mass_title": "St. Ubald, Bishop of Gubbio and Confessor",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-16",
+      "liturgical_color": "White",
+      "liturgical_rank": "Semidouble",
+      "start_node": "roman-missal:sancti.05_16_st_ubald.mass_reference",
+      "node_count": 2
+    },
+    {
+      "mass_id": "sancti.05_17_st_paschal_baylon",
+      "mass_title": "St. Paschal Baylon, Confessor",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-17",
+      "liturgical_color": "White",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.05_17_st_paschal_baylon.mass_reference",
+      "node_count": 2
+    },
+    {
+      "mass_id": "sancti.05_18_st_venantius",
+      "mass_title": "St. Venantius, Martyr",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-18",
+      "liturgical_color": "Red",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.05_18_st_venantius.mass_reference",
+      "node_count": 4
+    },
+    {
+      "mass_id": "sancti.05_19_st_peter_celestine",
+      "mass_title": "St. Peter Celestine, Pope and Confessor (Commemoration of St. Pudentiana)",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-19",
+      "liturgical_color": "White",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.05_19_st_peter_celestine.mass_reference",
+      "node_count": 4
+    },
+    {
+      "mass_id": "sancti.05_20_st_bernardine_of_sienna",
+      "mass_title": "St. Bernardine of Sienna, Confessor",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-20",
+      "liturgical_color": "White",
+      "liturgical_rank": "Semidouble",
+      "start_node": "roman-missal:sancti.05_20_st_bernardine_of_sienna.mass_reference",
+      "node_count": 3
+    },
+    {
+      "mass_id": "sancti.05_24_our_lady_help_of_christians",
+      "mass_title": "Our Lady, Help of Christians",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-24",
+      "liturgical_color": "White",
+      "liturgical_rank": "Greater Double",
+      "start_node": "roman-missal:sancti.05_24_our_lady_help_of_christians.mass_reference",
+      "node_count": 1
+    },
+    {
+      "mass_id": "sancti.05_25_st_gregory_vii",
+      "mass_title": "St. Gregory VII, Pope and Confessor (Commemoration of St. Urban)",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-25",
+      "liturgical_color": "White",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.05_25_st_gregory_vii.mass_reference",
+      "node_count": 6
+    },
+    {
+      "mass_id": "sancti.05_26_st_philip_neri",
+      "mass_title": "St. Philip Neri, Priest and Confessor (Commemoration of St. Eleutherius)",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-26",
+      "liturgical_color": "White",
+      "latin_incipit": "CARITAS Dei diffusa est",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.05_26_st_philip_neri.introit",
+      "node_count": 13
+    },
+    {
+      "mass_id": "sancti.05_27_st_bede",
+      "mass_title": "St. Bede the Venerable, Priest and Doctor of the Church (Commemoration of St. John I)",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-27",
+      "liturgical_color": "White",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.05_27_st_bede.mass_reference",
+      "node_count": 3
+    },
+    {
+      "mass_id": "sancti.05_28_st_augustine_of_canterbury",
+      "mass_title": "St. Augustine, Bishop of Canterbury and Confessor",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-28",
+      "liturgical_color": "White",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.05_28_st_augustine_of_canterbury.mass_reference",
+      "node_count": 6
+    },
+    {
+      "mass_id": "sancti.05_29_st_mary_magdalen_of_pazzi",
+      "mass_title": "St. Mary Magdalen of Pazzi, Virgin",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-29",
+      "liturgical_color": "White",
+      "liturgical_rank": "Semidouble",
+      "start_node": "roman-missal:sancti.05_29_st_mary_magdalen_of_pazzi.mass_reference",
+      "node_count": 2
+    },
+    {
+      "mass_id": "sancti.05_30_st_felix_i",
+      "mass_title": "St. Felix I, Pope and Martyr",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-30",
+      "liturgical_color": "Red",
+      "liturgical_rank": "Simple",
+      "start_node": "roman-missal:sancti.05_30_st_felix_i.mass_reference",
+      "node_count": 1
+    },
+    {
+      "mass_id": "sancti.05_31_st_angela_merici",
+      "mass_title": "St. Angela Merici, Virgin (Commemoration of St. Petronilla)",
+      "division": "sancti",
+      "division_title": "Proper of the Saints (Winter-Spring: November 29 to June 30)",
+      "season": "sancti",
+      "feast_date": "05-31",
+      "liturgical_color": "White",
+      "liturgical_rank": "Double",
+      "start_node": "roman-missal:sancti.05_31_st_angela_merici.mass_reference",
+      "node_count": 5
     }
   ],
   "nodes": [
@@ -5589,6 +5907,10 @@
           "targets": [
             "douay-rheims:Matt.10"
           ]
+        },
+        {
+          "target": "roman-missal:sancti.05_02_st_athanasius.gospel",
+          "label": "Proper of the Saints p. 431"
         }
       ]
     },
@@ -6899,6 +7221,1496 @@
       "mass_id": "sancti.04_30_st_catherine_of_sienna",
       "title": "Post-Communion",
       "text": "MAY the heavenly Table of which we have partaken, O Lord, confer upon us everlasting life: that Table which supported even the earthly life of blessed Catherine Thy Virgin. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_01_sts_philip_and_james.introit",
+      "mass_id": "sancti.05_01_sts_philip_and_james",
+      "title": "Introit",
+      "latin_incipit": "CLAMAVERUNT ad te Domine",
+      "rubrics": [
+        "The alleluias in brackets are said in Easter-time only."
+      ],
+      "latin_text": "CLAMAVERUNT ad te, Domine, in tempore afflictionis suae: et tu de coelo exaudisti eos. [Alleluia, allel.] Ps. Exultate, justi, in Domino: rectos decet collaudatio.",
+      "text": "UNTO Thee, O Lord, in the time of their trouble they cried: and Thou from heaven didst hearken unto them. [Alleluia, alleluia.] Ps. Rejoice, ye just, in the Lord: praise becometh the upright."
+    },
+    {
+      "id": "roman-missal:sancti.05_01_sts_philip_and_james.collect",
+      "mass_id": "sancti.05_01_sts_philip_and_james",
+      "title": "Collect",
+      "text": "O GOD, Who year by year dost gladden us with the solemnity of Thine Apostles Philip and James: grant, we beseech Thee, that we who rejoice in their merits, may seek instruction from their example. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_01_sts_philip_and_james.lesson",
+      "mass_id": "sancti.05_01_sts_philip_and_james",
+      "title": "Lesson (Reference)",
+      "text": "Lesson, The Just shall stand, page 306.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_easter.lesson",
+          "label": "Roman Missal p. 306"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_01_sts_philip_and_james.alleluia",
+      "mass_id": "sancti.05_01_sts_philip_and_james",
+      "title": "Alleluia",
+      "latin_incipit": "Alleluia alleluia Confitebuntur coeli",
+      "rubrics": [
+        "Should this feast be celebrated out of Easter-time, the Gradual, Constitues, page 295, is substituted for that part of the following verse which precedes the asterisk."
+      ],
+      "latin_text": "Alleluia, alleluia. Confitebuntur coeli mirabilia tua, Domine: etenim veritatem tuam in Ecclesia Sanctorum. Alleluia. Tanto tempore vobiscum sum, et non cognovistis me? Philippe, qui videt me, videt et Patrem meum. All.",
+      "text": "Alleluia, alleluia. The heavens shall praise Thy wondrous works, O Lord: even Thy truth in the Church of the Saints. Allel. So long a time have I been with you, and have ye not known me? Philip, he that seeth me, seeth my Father also. Alleluia.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.apostles.gradual_1",
+          "label": "Roman Missal p. 295"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_01_sts_philip_and_james.gospel",
+      "mass_id": "sancti.05_01_sts_philip_and_james",
+      "title": "Gospel",
+      "text": "AT that time, Jesus said to His disciples: Let not your heart be troubled: ye believe in God, believe also in me. In my Father's house are many mansions. If not, I would have told you, that I go to prepare a place for you. And if I go and prepare a place for you, I will come again, and will take you to myself, that where I am, there ye also may be. And whither I go, ye know, and the way ye know. Thomas saith to Him, Lord, we know not whither Thou goest; and how can we know the way? Jesus saith to him, I am the way, and the truth, and the life. No man cometh unto the Father, but by me. If ye had known me, ye would without doubt have known my Father also: and from henceforth ye shall know Him; and ye have seen Him. Philip saith to Him, Lord, show us the Father, and it is enough for us. Jesus saith to him, So long a time have I been with you, and have ye not known me? Philip, he that seeth me, seeth the Father also. How sayest thou, Show us the Father? Believe ye not that I am in the Father, and the Father is in me? The words that I speak to you, I speak not of myself. But the Father, Who abideth in me, He doeth the works. Believe ye not that I am in the Father, and the Father in me? Otherwise, believe for the very works' sake. Amen, amen, I say to you, he that believeth in me, the works that I do, he also shall do: and greater than these shall he do: because I go to the Father. And whatsoever ye shall ask the Father in my Name, that will I do.",
+      "notes": [
+        "Gospel: John 14:1-13"
+      ],
+      "citations": [
+        {
+          "raw": "John 14:1-13",
+          "label": "John 14:1-13",
+          "scheme": "vulgate",
+          "osis": "John",
+          "chapter": 14,
+          "verse": 1,
+          "verse_end": 13,
+          "target": "douay-rheims:John.14.1",
+          "targets": [
+            "douay-rheims:John.14.1",
+            "douay-rheims:John.14.2",
+            "douay-rheims:John.14.3",
+            "douay-rheims:John.14.4",
+            "douay-rheims:John.14.5",
+            "douay-rheims:John.14.6",
+            "douay-rheims:John.14.7",
+            "douay-rheims:John.14.8",
+            "douay-rheims:John.14.9",
+            "douay-rheims:John.14.10",
+            "douay-rheims:John.14.11",
+            "douay-rheims:John.14.12",
+            "douay-rheims:John.14.13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_01_sts_philip_and_james.offertory",
+      "mass_id": "sancti.05_01_sts_philip_and_james",
+      "title": "Offertory",
+      "latin_incipit": "Confitebuntur coeli mirabilia tua",
+      "latin_text": "Confitebuntur coeli mirabilia tua, Domine: et veritatem tuam in Ecclesia Sanctorum: (Allel., allel.)",
+      "text": "The heavens shall praise Thy wondrous works, O Lord: and Thy truth in the Church of the Saints: (Allel., allel.)"
+    },
+    {
+      "id": "roman-missal:sancti.05_01_sts_philip_and_james.secret",
+      "mass_id": "sancti.05_01_sts_philip_and_james",
+      "title": "Secret",
+      "text": "GRACIOUSLY receive, O Lord, the Offerings which we bring on the solemnity of Thine Apostles Philip and James, and turn aside all the evils which we deserve. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_01_sts_philip_and_james.preface",
+      "mass_id": "sancti.05_01_sts_philip_and_james",
+      "title": "Preface (Reference)",
+      "text": "Preface, No. 11, page 18.",
+      "citations": [
+        {
+          "target": "roman-missal:ordo.prefaces.11_apostles",
+          "label": "Ordinary of the Mass p. 18"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_01_sts_philip_and_james.communion",
+      "mass_id": "sancti.05_01_sts_philip_and_james",
+      "title": "Communion",
+      "latin_incipit": "Tanto tempore vobiscum sum",
+      "latin_text": "Tanto tempore vobiscum sum, et non cognovistis me? Philippe, qui videt me, videt et Patrem meum (alleluia): non credis quia ego in Patre, et Pater in me est. (Alleluia, alleluia.)",
+      "text": "So long a time have I been with you, and have ye not known me? Philip, he that seeth me, seeth my Father also (alleluia): believest thou not that I am in the Father, and the Father in me? (Alleluia, alleluia.)"
+    },
+    {
+      "id": "roman-missal:sancti.05_01_sts_philip_and_james.postcommunion",
+      "mass_id": "sancti.05_01_sts_philip_and_james",
+      "title": "Post-Communion",
+      "text": "REPLENISHED with these salutary Mysteries, we beseech Thee, O Lord, that we may be aided by the prayers of those whose festival we celebrate. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_02_st_athanasius.introit",
+      "mass_id": "sancti.05_02_st_athanasius",
+      "title": "Introit (Reference)",
+      "text": "Introit, In medio, page 327.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.doctors.introit",
+          "label": "Roman Missal p. 327"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_02_st_athanasius.collect",
+      "mass_id": "sancti.05_02_st_athanasius",
+      "title": "Collect (Reference)",
+      "text": "Collect, Graciously hearken, page 326 (Secret and P. Com. from the same Mass).",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_bishop_2.collect",
+          "label": "Roman Missal p. 326"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_02_st_athanasius.epistle",
+      "mass_id": "sancti.05_02_st_athanasius",
+      "title": "Epistle",
+      "text": "BRETHREN: We preach not ourselves, but Jesus Christ our Lord: and ourselves your servants through Jesus. For God, Who commanded the light to shine out of darkness, hath shined in our hearts, to give the light of the knowledge of the glory of God, in the face of Christ Jesus. But we have this treasure in earthen vessels, that the excellency may be of the power of God, and not of us. In all things we suffer tribulation, but are not distressed: we are straitened, but not destitute: we suffer persecution, but are not forsaken: we are cast down, but we perish not: always bearing about in our body the mortification of Jesus, that the life also of Jesus may be made manifest in our bodies. For we who live are always delivered unto death for Jesus' sake: that the life also of Jesus may be made manifest in our mortal flesh. So then death worketh in us, but life in you. But having the same spirit of faith, as it is written, I believed, wherefore also I have spoken: we also believe, for which cause we also speak. Knowing that He who raised up Jesus, will raise us up also with Jesus, and place us with you.",
+      "notes": [
+        "Epistle: 2 Corinthians 4:5-14"
+      ],
+      "citations": [
+        {
+          "raw": "2Cor. 4:5-14",
+          "label": "2 Corinthians 4:5-14",
+          "scheme": "vulgate",
+          "osis": "2Cor",
+          "chapter": 4,
+          "verse": 5,
+          "verse_end": 14,
+          "target": "douay-rheims:2Cor.4.5",
+          "targets": [
+            "douay-rheims:2Cor.4.5",
+            "douay-rheims:2Cor.4.6",
+            "douay-rheims:2Cor.4.7",
+            "douay-rheims:2Cor.4.8",
+            "douay-rheims:2Cor.4.9",
+            "douay-rheims:2Cor.4.10",
+            "douay-rheims:2Cor.4.11",
+            "douay-rheims:2Cor.4.12",
+            "douay-rheims:2Cor.4.13",
+            "douay-rheims:2Cor.4.14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_02_st_athanasius.alleluia",
+      "mass_id": "sancti.05_02_st_athanasius",
+      "title": "Alleluia",
+      "latin_incipit": "Allel allel Tu es",
+      "rubrics": [
+        "In Easter-time."
+      ],
+      "latin_text": "Allel., allel. Tu es Sacerdos in aeternum secundum ordinem Melchisedech. Alleluia. Beatus vir qui suffert tentationem: quoniam cum probatus fuerit, accipiet coronam vitae. Alleluia.",
+      "text": "Alleluia, alleluia. Thou art a Priest for ever, after the order of Melchisedech. Alleluia. Blessed is the man that endureth temptation: for when he hath been proved, he shall receive the crown of life. Alleluia."
+    },
+    {
+      "id": "roman-missal:sancti.05_02_st_athanasius.gradual",
+      "mass_id": "sancti.05_02_st_athanasius",
+      "title": "Gradual (Reference)",
+      "text": "Out of Easter, the Gradual, No. 2, Ecce sacerdos, page 329, is said: substituting at the dagger the above V., Beatus vir, for the V., Juravit.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.doctors.gradual_2",
+          "label": "Roman Missal p. 329"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_02_st_athanasius.gospel",
+      "mass_id": "sancti.05_02_st_athanasius",
+      "title": "Gospel",
+      "text": "AT that time, Jesus said to His disciples: When they shall persecute you in this city, flee into another. Amen I say to you, ye shall not finish all the cities of Israel, till the Son of Man come. The disciple is not above the master, nor the servant above his lord. It is enough for the disciple that he be as his master, and the servant as his lord. If they have called the master of the house Beelzebub, how much more shall they call them of his household? Therefore fear them not. For nothing is covered that shall not be revealed: nor hid, that shall not be known. What I tell you in darkness, speak ye in the light: and what ye hear in the ear, preach ye upon the house-tops. And fear not them that kill the body, but are not able to kill the soul: but rather fear Him that can destroy both soul and body in hell.",
+      "notes": [
+        "Gospel: Matthew 10:23-28"
+      ],
+      "citations": [
+        {
+          "raw": "Matt. 10:23-28",
+          "label": "Matthew 10:23-28",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 10,
+          "verse": 23,
+          "verse_end": 28,
+          "target": "douay-rheims:Matt.10.23",
+          "targets": [
+            "douay-rheims:Matt.10.23",
+            "douay-rheims:Matt.10.24",
+            "douay-rheims:Matt.10.25",
+            "douay-rheims:Matt.10.26",
+            "douay-rheims:Matt.10.27",
+            "douay-rheims:Matt.10.28"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_02_st_athanasius.offertory",
+      "mass_id": "sancti.05_02_st_athanasius",
+      "title": "Offertory",
+      "latin_incipit": "Inveni David servum meum",
+      "latin_text": "Inveni David servum meum, oleo sancto meo unxi eum: manus enim mea auxiliabitur ei, et brachium meum confortabit eum. (All.)",
+      "text": "I have found David my servant, with my holy oil have I anointed him: for my hand shall help him, and mine arm shall strengthen him. (Alleluia.)"
+    },
+    {
+      "id": "roman-missal:sancti.05_02_st_athanasius.secret",
+      "mass_id": "sancti.05_02_st_athanasius",
+      "title": "Secret (Reference)",
+      "text": "Secret, May the yearly festival, page 327.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_bishop_2.secret",
+          "label": "Roman Missal p. 327"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_02_st_athanasius.communion",
+      "mass_id": "sancti.05_02_st_athanasius",
+      "title": "Communion",
+      "latin_incipit": "Quod dico vobis in",
+      "latin_text": "Quod dico vobis in tenebris, dicite in lumine, dicit Dominus: et quod in aure auditis, praedicate super tecta. (Alleluia.)",
+      "text": "What I tell you in darkness, speak ye in the light, saith the Lord: and what ye hear in the ear, preach ye on the housetops. (Alleluia.)"
+    },
+    {
+      "id": "roman-missal:sancti.05_02_st_athanasius.postcommunion",
+      "mass_id": "sancti.05_02_st_athanasius",
+      "title": "Post-Communion (Reference)",
+      "text": "P. Com., O God, the Rewarder, page 327.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_bishop_2.postcommunion",
+          "label": "Roman Missal p. 327"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_03_finding_of_holy_cross.introit",
+      "mass_id": "sancti.05_03_finding_of_holy_cross",
+      "title": "Introit",
+      "latin_incipit": "NOS autem gloriari oportet",
+      "latin_text": "NOS autem gloriari oportet in Cruce Domini nostri Jesu Christi, in quo est salus, vita et resurrectio nostra: per quem salvati et liberati sumus. [Alleluia, alleluia.] Ps. Deus misereatur nostri, et benedicat nobis: illuminet vultum suum super nos, et misereatur nostri.",
+      "text": "BUT we ought to glory in the Cross of our Lord Jesus Christ, in Whom is our salvation, life and resurrection: by Whom we are saved. [Alleluia, alleluia.] Ps. God be merciful to us, and bless us: may He cause the light of His countenance to shine upon us, and have mercy on us."
+    },
+    {
+      "id": "roman-missal:sancti.05_03_finding_of_holy_cross.collect",
+      "mass_id": "sancti.05_03_finding_of_holy_cross",
+      "title": "Collect",
+      "text": "O GOD, Who in the memorable Finding of the Cross of our Redemption didst renew the wonders of Thy Passion: grant, that by means of the ransom paid on that Tree of Life, we may obtain help for life everlasting, O Thou that livest &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_03_finding_of_holy_cross.commemoration_collect",
+      "mass_id": "sancti.05_03_finding_of_holy_cross",
+      "title": "Commemoration Collect",
+      "rubrics": [
+        "In private Masses the following Comm. is made of Sts. Alexander, Eventius, and Theodulus, Martyrs, and of St. Juvenal, Bishop and Confessor."
+      ],
+      "text": "GRANT, we beseech Thee, Almighty God, that we who celebrate the heavenly birthday of Thy Saints Alexander, Eventius, Theodulus, and Juvenal, may by their intercession, be preserved from all impending evils. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_03_finding_of_holy_cross.epistle",
+      "mass_id": "sancti.05_03_finding_of_holy_cross",
+      "title": "Epistle (Reference)",
+      "text": "Epistle, Brethren, let this mind, page 135.",
+      "citations": [
+        {
+          "target": "roman-missal:palm_sunday.epistle",
+          "label": "Proper of the Season p. 135"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_03_finding_of_holy_cross.alleluia",
+      "mass_id": "sancti.05_03_finding_of_holy_cross",
+      "title": "Alleluia",
+      "latin_incipit": "Allel allel Dicite in",
+      "rubrics": [
+        "In Easter-time."
+      ],
+      "latin_text": "Allel., allel. Dicite in gentibus, quia Dominus regnavit a Ligno. Alleluia. Dulce Lignum, dulces clavos, dulcia ferens pondera: quae sola fuisti digna sustinere Regem coelorum et Dominum. All.",
+      "text": "Alleluia, alleluia. Tell ye among the Gentiles, the Lord hath reigned from the Tree. Alleluia. O Sweet Wood, that bearest such sweet nails, so sweet a burden: thou that wert alone worthy to bear the Lord and King of heaven. Alleluia."
+    },
+    {
+      "id": "roman-missal:sancti.05_03_finding_of_holy_cross.gradual",
+      "mass_id": "sancti.05_03_finding_of_holy_cross",
+      "title": "Gradual (Reference)",
+      "text": "Out of Easter: Gradual as on the 14th of September, page 512."
+    },
+    {
+      "id": "roman-missal:sancti.05_03_finding_of_holy_cross.gospel",
+      "mass_id": "sancti.05_03_finding_of_holy_cross",
+      "title": "Gospel",
+      "text": "AT that time: There was a man of the Pharisees, named Nicodemus, a ruler of the Jews. This man came unto Jesus by night, and said to Him, Rabbi, we know that thou art come a teacher from God: for no man can do these signs which thou doest, unless God be with him. Jesus answered and said to him, Amen, amen, I say unto thee, unless a man be born again, he cannot see the Kingdom of God. Nicodemus saith to Him, How can a man be born when he is old? Can he enter a second time into his mother's womb, and be born again? Jesus answered, Amen, amen, I say unto thee, unless a man be born again of water and the Holy Ghost, he cannot enter into the Kingdom of God. That which is born of the flesh, is flesh: and that which is born of the Spirit, is spirit. Marvel not, that I said to thee, Ye must be born again. The Spirit breatheth where he will: and thou hearest his voice, but knowest not whence he cometh or whither he goeth: so is every one that is born of the Spirit. Nicodemus answered, and said to Him, How can these things be done? Jesus answered and said to him, Art thou a master in Israel, and knowest not these things? Amen, amen, I say unto thee, that we speak what we know, and we testify what we have seen, and ye receive not our testimony. If I have spoken to you earthly things, and ye believe not, how will ye believe, if I speak to you heavenly things? And no man hath ascended into heaven, but He that came down from heaven, the Son of Man, Who is in heaven. And as Moses lifted up the serpent in the desert, even so must the Son of Man be lifted up, that whosoever believeth in Him may not perish, but have life everlasting.",
+      "notes": [
+        "Gospel: John 3:1-15"
+      ],
+      "citations": [
+        {
+          "raw": "John 3:1-15",
+          "label": "John 3:1-15",
+          "scheme": "vulgate",
+          "osis": "John",
+          "chapter": 3,
+          "verse": 1,
+          "verse_end": 15,
+          "target": "douay-rheims:John.3.1",
+          "targets": [
+            "douay-rheims:John.3.1",
+            "douay-rheims:John.3.2",
+            "douay-rheims:John.3.3",
+            "douay-rheims:John.3.4",
+            "douay-rheims:John.3.5",
+            "douay-rheims:John.3.6",
+            "douay-rheims:John.3.7",
+            "douay-rheims:John.3.8",
+            "douay-rheims:John.3.9",
+            "douay-rheims:John.3.10",
+            "douay-rheims:John.3.11",
+            "douay-rheims:John.3.12",
+            "douay-rheims:John.3.13",
+            "douay-rheims:John.3.14",
+            "douay-rheims:John.3.15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_03_finding_of_holy_cross.offertory",
+      "mass_id": "sancti.05_03_finding_of_holy_cross",
+      "title": "Offertory",
+      "latin_incipit": "Dextera Domini fecit virtutem",
+      "latin_text": "Dextera Domini fecit virtutem, dextera Domini exaltavit me: non moriar sed vivam, et narrabo opera Domini: (alleluia).",
+      "text": "The right hand of the Lord hath wrought strength, the right hand of the Lord hath exalted me: I shall not die, but live, and declare the works of the Lord: (alleluia)."
+    },
+    {
+      "id": "roman-missal:sancti.05_03_finding_of_holy_cross.secret",
+      "mass_id": "sancti.05_03_finding_of_holy_cross",
+      "title": "Secret",
+      "text": "LOOK down, O Lord, and be appeased by the Sacrifice which we offer unto Thee: that it may deliver us from all the evils of war, and, by the standard of Thy Son's holy Cross, establish us in the security of Thy protection, that we may overcome the snares of the powers that oppose us. Through the same &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_03_finding_of_holy_cross.commemoration_secret",
+      "mass_id": "sancti.05_03_finding_of_holy_cross",
+      "title": "Commemoration Secret",
+      "rubrics": [
+        "Of Sts. Alexander &c."
+      ],
+      "text": "MAY a plenteous blessing descend upon these Offerings, we beseech Thee, O Lord: and both mercifully work out our sanctification, and gladden us in the solemnity of these Thy Saints. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_03_finding_of_holy_cross.preface",
+      "mass_id": "sancti.05_03_finding_of_holy_cross",
+      "title": "Preface (Reference)",
+      "text": "Preface of the Cross, No. 6, page 16.",
+      "citations": [
+        {
+          "target": "roman-missal:ordo.prefaces.06_holy_cross",
+          "label": "Preface of the Cross, No"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_03_finding_of_holy_cross.communion",
+      "mass_id": "sancti.05_03_finding_of_holy_cross",
+      "title": "Communion",
+      "latin_incipit": "Per signum Crucis de",
+      "latin_text": "Per signum Crucis de inimicis nostris libera nos, Deus noster: (allel.)",
+      "text": "By the sign of the Cross, deliver us from our enemies, O Thou our God: (allel.)"
+    },
+    {
+      "id": "roman-missal:sancti.05_03_finding_of_holy_cross.postcommunion",
+      "mass_id": "sancti.05_03_finding_of_holy_cross",
+      "title": "Post-Communion",
+      "text": "FILLED with this heavenly Food, and refreshed by this spiritual Cup, we beseech Thee, Almighty God, to defend from the malignant foe, those whom Thou hast bid to triumph by the Wood of the holy Cross, that weapon of justice for the salvation of the world. Through the same our Lord &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_03_finding_of_holy_cross.commemoration_postcommunion",
+      "mass_id": "sancti.05_03_finding_of_holy_cross",
+      "title": "Commemoration Post-Communion",
+      "rubrics": [
+        "Of Sts. Alexander &c.",
+        "The Mass of Sts. Alexander &c., is, in Easter, Sancti tui, p. 308: out of Easter, Sapientiam, page 312: the Prayers as above."
+      ],
+      "text": "REFRESHED by participation in this sacred Gift, we beseech Thee, O Lord our God, that by the intercession of Thy Saints Alexander, Eventius, Theodulus and Juvenal, we may experience the effect of the worship which we perform. Through &c.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.many_martyrs_easter.introit",
+          "label": "Roman Missal p. 308"
+        },
+        {
+          "target": "roman-missal:commune.many_martyrs_2.introit",
+          "label": "Roman Missal p. 312"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_04_st_monica.mass_reference",
+      "mass_id": "sancti.05_04_st_monica",
+      "title": "Mass Reference",
+      "rubrics": [
+        "(In Eng., Bd. John Fisher, etc.; p. 613.)"
+      ],
+      "text": "Mass, Cognovi, p. 348.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.holy_woman_not_martyr.introit",
+          "label": "Roman Missal p. 348"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_04_st_monica.collect",
+      "mass_id": "sancti.05_04_st_monica",
+      "title": "Collect",
+      "text": "O GOD, the Comforter of the afflicted, and the salvation of them that hope in Thee: Thou Who didst mercifully receive the pious tears of blessed Monica for the conversion of her son Augustin: grant, that by their joint intercession, we may bewail our sins, and obtain Thine indulgent grace. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_04_st_monica.epistle",
+      "mass_id": "sancti.05_04_st_monica",
+      "title": "Epistle (Reference)",
+      "text": "Epistle, 1 Tim. 5, page 350.",
+      "citations": [
+        {
+          "raw": "1 Tim. 5",
+          "label": "1 Timothy 5",
+          "scheme": "vulgate",
+          "osis": "1Tim",
+          "chapter": 5,
+          "granularity": "chapter",
+          "target": "douay-rheims:1Tim.5",
+          "targets": [
+            "douay-rheims:1Tim.5"
+          ]
+        },
+        {
+          "target": "roman-missal:commune.holy_woman_not_martyr.epistle_2",
+          "label": "Roman Missal p. 350"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_04_st_monica.gospel",
+      "mass_id": "sancti.05_04_st_monica",
+      "title": "Gospel (Reference)",
+      "text": "Gospel, Luke 7, page 257.",
+      "citations": [
+        {
+          "raw": "Luke chap. 7",
+          "label": "Luke 7",
+          "scheme": "vulgate",
+          "osis": "Luke",
+          "chapter": 7,
+          "granularity": "chapter",
+          "target": "douay-rheims:Luke.7",
+          "targets": [
+            "douay-rheims:Luke.7"
+          ]
+        },
+        {
+          "target": "roman-missal:pentecost_15.gospel",
+          "label": "Proper of the Season p. 257"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_05_st_pius_v.mass_reference",
+      "mass_id": "sancti.05_05_st_pius_v",
+      "title": "Mass Reference",
+      "text": "Mass, Statuit, page 323, the Collect excepted.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_bishop_1.introit",
+          "label": "Roman Missal p. 323"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_05_st_pius_v.collect",
+      "mass_id": "sancti.05_05_st_pius_v",
+      "title": "Collect",
+      "text": "O GOD, Who for the overthrow of the enemies of Thy Church, and for the restoration of Divine Worship, wert pleased to choose as Thine instrument the Chief Pontiff blessed Pius: grant us the help of his protection: and so let us cleave unto Thy service, that overcoming all the plots of our enemies, we may rejoice in perpetual peace. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_06_st_john_before_latin_gate.mass_reference",
+      "mass_id": "sancti.05_06_st_john_before_latin_gate",
+      "title": "Mass Reference",
+      "text": "In Easter-time, Mass, Protexisti, page 306, excepting what follows below. Out of Easter: Mass as on Dec. 27, page 59: but the Prayers and Gospel as follows.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_easter.introit",
+          "label": "Roman Missal p. 306"
+        },
+        {
+          "target": "roman-missal:st_john_evangelist.intro",
+          "label": "Proper of the Season p. 59"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_06_st_john_before_latin_gate.collect",
+      "mass_id": "sancti.05_06_st_john_before_latin_gate",
+      "title": "Collect",
+      "text": "O GOD, Who seest that on every side our many ills do sorely grieve us: grant, we beseech Thee, that of blessed John Thine Apostle and Evangelist the glorious intercession may protect us. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_06_st_john_before_latin_gate.alleluia",
+      "mass_id": "sancti.05_06_st_john_before_latin_gate",
+      "title": "Alleluia",
+      "latin_incipit": "Alleluia allel Justus ut",
+      "latin_text": "Alleluia, allel. Justus ut palma florebit; sicut cedrus Libani multiplicabitur. Alleluia. Justus germinabit sicut lilium: et florebit in aeternum ante Dominum. Alleluia.",
+      "text": "Alleluia, allel. The Just man shall flourish like a palm tree: as a cedar of Libanus shall he be multiplied. Alleluia. The Just man shall bud forth like a lily: and flower for ever before the Lord. Alleluia."
+    },
+    {
+      "id": "roman-missal:sancti.05_06_st_john_before_latin_gate.gospel",
+      "mass_id": "sancti.05_06_st_john_before_latin_gate",
+      "title": "Gospel (Reference)",
+      "text": "Gospel, Matt. 20, as on July 25th, page 483.",
+      "citations": [
+        {
+          "raw": "Matt. 20",
+          "label": "Matthew 20",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 20,
+          "granularity": "chapter",
+          "target": "douay-rheims:Matt.20",
+          "targets": [
+            "douay-rheims:Matt.20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_06_st_john_before_latin_gate.secret",
+      "mass_id": "sancti.05_06_st_john_before_latin_gate",
+      "title": "Secret",
+      "text": "ACCEPT our Gifts and Offerings, we beseech Thee, O Lord: and do Thou both cleanse us by means of these heavenly Mysteries, and of Thy mercy hear us. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_06_st_john_before_latin_gate.preface",
+      "mass_id": "sancti.05_06_st_john_before_latin_gate",
+      "title": "Preface (Reference)",
+      "text": "Preface, No. 11, page 18.",
+      "citations": [
+        {
+          "target": "roman-missal:ordo.prefaces.11_apostles",
+          "label": "Ordinary of the Mass p. 18"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_06_st_john_before_latin_gate.postcommunion",
+      "mass_id": "sancti.05_06_st_john_before_latin_gate",
+      "title": "Post-Communion",
+      "text": "WE beseech Thee, O Lord, that the Heavenly Bread, with which we have been refreshed may sustain us unto life everlasting. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_07_st_stanislas.mass_reference",
+      "mass_id": "sancti.05_07_st_stanislas",
+      "title": "Mass Reference",
+      "text": "In Easter, the Mass, Protexisti, page 306; Collect as below. Out of Easter: Mass, Sacerdotes, page 301; but Collect as follows, and Gospel, Luke 14, page 299.",
+      "citations": [
+        {
+          "raw": "Luke chap. 14",
+          "label": "Luke 14",
+          "scheme": "vulgate",
+          "osis": "Luke",
+          "chapter": 14,
+          "granularity": "chapter",
+          "target": "douay-rheims:Luke.14",
+          "targets": [
+            "douay-rheims:Luke.14"
+          ]
+        },
+        {
+          "target": "roman-missal:commune.one_martyr_easter.introit",
+          "label": "Roman Missal p. 306"
+        },
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_2.collect",
+          "label": "Roman Missal p. 301"
+        },
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_1.gospel",
+          "label": "Roman Missal p. 299"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_07_st_stanislas.collect",
+      "mass_id": "sancti.05_07_st_stanislas",
+      "title": "Collect",
+      "rubrics": [
+        "Secret and P. Com., as at No. 2 for 'Martyr-Bishops.'"
+      ],
+      "text": "O GOD, for Whose honour the glorious Pontiff Stanislas fell beneath the swords of the wicked: grant, we beseech Thee, that all who implore his help, may obtain a salutary effect to their petitions. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_08_apparition_of_st_michael.mass_reference",
+      "mass_id": "sancti.05_08_apparition_of_st_michael",
+      "title": "Mass Reference",
+      "text": "Mass as on Michaelmas-day, page 523, but with the changes proper to the Paschal Season."
+    },
+    {
+      "id": "roman-missal:sancti.05_09_st_gregory_nazianzen.mass_reference",
+      "mass_id": "sancti.05_09_st_gregory_nazianzen",
+      "title": "Mass Reference",
+      "text": "Mass, In medio, page 327 (Lesson, No. 1, The just shall give; Gradual, for Easter-time, No. 4; and the first Offert. and Comm.).",
+      "citations": [
+        {
+          "target": "roman-missal:commune.doctors.introit",
+          "label": "Roman Missal p. 327"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_10_st_antoninus.mass_reference",
+      "mass_id": "sancti.05_10_st_antoninus",
+      "title": "Mass Reference",
+      "text": "Mass, Statuit, page 323.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_bishop_1.introit",
+          "label": "Roman Missal p. 323"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_10_st_antoninus.collect",
+      "mass_id": "sancti.05_10_st_antoninus",
+      "title": "Collect",
+      "text": "HELP us, O Lord, through the merits of blessed Antoninus Thy Confessor and Pontiff: that even as we proclaim Thee marvellous in him, so we may give glory unto Thee for Thy mercy unto ourselves. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_10_st_antoninus.commemoration_collect",
+      "mass_id": "sancti.05_10_st_antoninus",
+      "title": "Commemoration Collect",
+      "rubrics": [
+        "Commemoration of Sts. Gordian and Epimachus, Martyrs."
+      ],
+      "text": "GRANT, we beseech Thee, Almighty God, that we, who celebrate the festival of Thy blessed Martyrs Gordian and Epimachus, may have the help of their intercession with Thee. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_10_st_antoninus.commemoration_secret",
+      "mass_id": "sancti.05_10_st_antoninus",
+      "title": "Commemoration Secret",
+      "text": "ACCEPT graciously, O Lord, the Offerings dedicated unto Thee through the merits of Thy blessed Martyrs Gordian and Epimachus: and grant that they may conduce to our perpetual support. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_10_st_antoninus.commemoration_postcommunion",
+      "mass_id": "sancti.05_10_st_antoninus",
+      "title": "Commemoration Post-Communion",
+      "rubrics": [
+        "Where the Mass is of Sts. Gordian and Epimachus, it is Sancti tui, page 308, with the preceding Prayers, and the Lesson, Apoc. 19 No. 7, page 318."
+      ],
+      "text": "WE, who have partaken of this heavenly Food, beseech Thee, Almighty God, that, by the intercession of Thy holy Martyrs Gordian and Epimachus, we may thereby be protected against all adversities. Through &c.",
+      "citations": [
+        {
+          "raw": "Apoc. 19",
+          "label": "Apocalypse 19",
+          "scheme": "vulgate",
+          "osis": "Rev",
+          "chapter": 19,
+          "granularity": "chapter",
+          "target": "douay-rheims:Rev.19",
+          "targets": [
+            "douay-rheims:Rev.19"
+          ]
+        },
+        {
+          "target": "roman-missal:commune.many_martyrs_easter.introit",
+          "label": "Roman Missal p. 308"
+        },
+        {
+          "target": "roman-missal:commune.many_martyrs_supplements.lesson_7",
+          "label": "Roman Missal p. 318"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_12_sts_nereus_achilleus_domitilla_pancras.introit",
+      "mass_id": "sancti.05_12_sts_nereus_achilleus_domitilla_pancras",
+      "title": "Introit",
+      "latin_incipit": "ECCE oculi Domini super",
+      "latin_text": "ECCE oculi Domini super timentes eum, sperantes in misericordia ejus, alleluia: ut eripiat a morte animas eorum, quoniam adjutor et protector noster est: alleluia, alleluia. Ps. Exultate, justi, in Domino: rectos decet collaudatio.",
+      "text": "BEHOLD, the eyes of the Lord are on them that fear Him, that hope in His mercy, alleluia: that He may deliver their souls from death, because He is our helper and protector: alleluia, alleluia. Ps. Exult, ye just, in the Lord: praise becometh the upright."
+    },
+    {
+      "id": "roman-missal:sancti.05_12_sts_nereus_achilleus_domitilla_pancras.collect",
+      "mass_id": "sancti.05_12_sts_nereus_achilleus_domitilla_pancras",
+      "title": "Collect",
+      "text": "MAY Thy holy Martyrs Nereus, Achilles, Domitilla, and Pancras, whose solemnity we keep, ever protect us, we beseech Thee, O Lord, and render us worthy of Thy service. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_12_sts_nereus_achilleus_domitilla_pancras.lesson",
+      "mass_id": "sancti.05_12_sts_nereus_achilleus_domitilla_pancras",
+      "title": "Lesson (Reference)",
+      "text": "Lesson, The just shall stand &c., page 306.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_easter.lesson",
+          "label": "Roman Missal p. 306"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_12_sts_nereus_achilleus_domitilla_pancras.alleluia",
+      "mass_id": "sancti.05_12_sts_nereus_achilleus_domitilla_pancras",
+      "title": "Alleluia",
+      "latin_incipit": "Alleluia alleluia Haec est",
+      "latin_text": "Alleluia, alleluia. Haec est vera fraternitas quae vicit mundi crimina: Christum secuta est, inclyta tenens regna coelestia. Alleluia. Te Martyrum candidatus laudat exercitus, Domine. Alleluia.",
+      "text": "Alleluia, alleluia. This is the true brotherhood that vanquished the world's crimes: that followed Christ, and gained heaven's glorious realms. Allel. Thee the Martyrs' white-robed army praiseth, O Lord. Allel."
+    },
+    {
+      "id": "roman-missal:sancti.05_12_sts_nereus_achilleus_domitilla_pancras.gospel",
+      "mass_id": "sancti.05_12_sts_nereus_achilleus_domitilla_pancras",
+      "title": "Gospel (Reference)",
+      "text": "Gospel, John 4, page 276.",
+      "citations": [
+        {
+          "raw": "John chap. 4",
+          "label": "John 4",
+          "scheme": "vulgate",
+          "osis": "John",
+          "chapter": 4,
+          "granularity": "chapter",
+          "target": "douay-rheims:John.4",
+          "targets": [
+            "douay-rheims:John.4"
+          ]
+        },
+        {
+          "target": "roman-missal:pentecost_20.gospel",
+          "label": "Proper of the Season p. 276"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_12_sts_nereus_achilleus_domitilla_pancras.offertory",
+      "mass_id": "sancti.05_12_sts_nereus_achilleus_domitilla_pancras",
+      "title": "Offertory (Reference)",
+      "text": "Offert., Confitebuntur coeli, page 307.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_easter.offertory",
+          "label": "Roman Missal p. 307"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_12_sts_nereus_achilleus_domitilla_pancras.secret",
+      "mass_id": "sancti.05_12_sts_nereus_achilleus_domitilla_pancras",
+      "title": "Secret",
+      "text": "LET the confession of Thy holy Martyrs Nereus, Achilles, Domitilla and Pancras be pleasing unto Thee, O Lord: and both commend our Gifts, and ever implore for us Thy mercy. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_12_sts_nereus_achilleus_domitilla_pancras.communion",
+      "mass_id": "sancti.05_12_sts_nereus_achilleus_domitilla_pancras",
+      "title": "Communion (Reference)",
+      "text": "Comm., Gaudete, page 309.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.many_martyrs_easter.communion",
+          "label": "Roman Missal p. 309"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_12_sts_nereus_achilleus_domitilla_pancras.postcommunion",
+      "mass_id": "sancti.05_12_sts_nereus_achilleus_domitilla_pancras",
+      "title": "Post-Communion",
+      "rubrics": [
+        "Out of Easter-time the Mass is as follows: Introit, Salus, p. 313. Prayers as above. Epistle, No. 6, p. 318. Gradual, Gloriosus, p. 310, changing the V. at the dagger to Haec est vera. Gospel, John 4, p. 276. Offert., No. 1, and Comm. No. 2, p. 322."
+      ],
+      "text": "WE beseech Thee, O Lord, that by the prayers of Thy blessed Martyrs Nereus, Achilles, Domitilla, and Pancras, the holy Sacraments which we have received may profit us to the increase of Thy merciful indulgence. Through &c.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.many_martyrs_3.introit",
+          "label": "Roman Missal p. 313"
+        },
+        {
+          "target": "roman-missal:commune.many_martyrs_supplements.epistle_6",
+          "label": "Roman Missal p. 318"
+        },
+        {
+          "target": "roman-missal:commune.many_martyrs_1.gradual",
+          "label": "Roman Missal p. 310"
+        },
+        {
+          "target": "roman-missal:pentecost_20.gospel",
+          "label": "Proper of the Season p. 276"
+        },
+        {
+          "target": "roman-missal:commune.many_martyrs_supplements.offertory_1",
+          "label": "Roman Missal p. 322"
+        },
+        {
+          "target": "roman-missal:commune.many_martyrs_supplements.communion_2",
+          "label": "Roman Missal p. 322"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_14_st_boniface_martyr.mass_reference",
+      "mass_id": "sancti.05_14_st_boniface_martyr",
+      "title": "Mass Reference",
+      "text": "Mass, Protexisti, page 306.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_easter.introit",
+          "label": "Roman Missal p. 306"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_14_st_boniface_martyr.collect",
+      "mass_id": "sancti.05_14_st_boniface_martyr",
+      "title": "Collect",
+      "rubrics": [
+        "Secret and P. Com., No. 1, for a Martyr only."
+      ],
+      "text": "GRANT, we beseech Thee, Almighty God, that we who celebrate the festival of blessed Boniface, Thy Martyr, may be helped by his intercession with Thee. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_15_st_john_baptist_de_la_salle.mass_reference",
+      "mass_id": "sancti.05_15_st_john_baptist_de_la_salle",
+      "title": "Mass Reference",
+      "text": "St. John Bapt. de la Salle; page 552A."
+    },
+    {
+      "id": "roman-missal:sancti.05_16_st_ubald.mass_reference",
+      "mass_id": "sancti.05_16_st_ubald",
+      "title": "Mass Reference",
+      "text": "Mass, Statuit, page 323.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_bishop_1.introit",
+          "label": "Roman Missal p. 323"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_16_st_ubald.collect",
+      "mass_id": "sancti.05_16_st_ubald",
+      "title": "Collect",
+      "text": "DO Thou, we beseech Thee, O Lord, graciously impart unto us Thy help: and by the intercession of blessed Ubald Thy Confessor and Pontiff, stretch out over us, against all the malice of the devil, the right hand of Thy propitiation. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_17_st_paschal_baylon.mass_reference",
+      "mass_id": "sancti.05_17_st_paschal_baylon",
+      "title": "Mass Reference",
+      "text": "Mass, Os justi, page 331.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_not_bishop_1.introit",
+          "label": "Roman Missal p. 331"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_17_st_paschal_baylon.collect",
+      "mass_id": "sancti.05_17_st_paschal_baylon",
+      "title": "Collect",
+      "text": "O GOD, Who didst adorn blessed Paschal Thy Confessor with a wondrous love of the Mysteries of Thy Body and Blood: mercifully grant, that, from this divine Banquet, we also may deserve to derive the same spiritual richness which he obtained, O Thou that livest &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_18_st_venantius.mass_reference",
+      "mass_id": "sancti.05_18_st_venantius",
+      "title": "Mass Reference",
+      "text": "In Easter: Mass, Protexisti, page 306, the following Prayers excepted. Out of Easter: Mass, In virtute, page 302, the following Prayers, and the Gospel, Luke 14, page 299, excepted.",
+      "citations": [
+        {
+          "raw": "Luke chap. 14",
+          "label": "Luke 14",
+          "scheme": "vulgate",
+          "osis": "Luke",
+          "chapter": 14,
+          "granularity": "chapter",
+          "target": "douay-rheims:Luke.14",
+          "targets": [
+            "douay-rheims:Luke.14"
+          ]
+        },
+        {
+          "target": "roman-missal:commune.one_martyr_easter.introit",
+          "label": "Roman Missal p. 306"
+        },
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_2.collect",
+          "label": "Roman Missal p. 302"
+        },
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_1.gospel",
+          "label": "Roman Missal p. 299"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_18_st_venantius.collect",
+      "mass_id": "sancti.05_18_st_venantius",
+      "title": "Collect",
+      "text": "O GOD, Who hast consecrated this day by the triumph of blessed Venantius Thy Martyr, graciously hear the prayers of Thy people: and grant, that we who venerate his merits, may imitate the constancy of his faith. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_18_st_venantius.secret",
+      "mass_id": "sancti.05_18_st_venantius",
+      "title": "Secret",
+      "text": "MAY the merits of blessed Venantius render this Oblation acceptable unto Thee, Almighty God, that, supported by his help, we may become fellow-sharers of his glory. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_18_st_venantius.postcommunion",
+      "mass_id": "sancti.05_18_st_venantius",
+      "title": "Post-Communion",
+      "text": "HAVING partaken of the Sacraments of everlasting life, we humbly beseech Thee, O Lord, that by the intercession for us of blessed Venantius Thy Martyr we may by means of these Sacraments obtain both pardon and grace. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_19_st_peter_celestine.mass_reference",
+      "mass_id": "sancti.05_19_st_peter_celestine",
+      "title": "Mass Reference",
+      "rubrics": [
+        "(In England, St. Dunstan: see Appendix.)"
+      ],
+      "text": "Mass, Statuit, page 323, the Collect and Gospel excepted.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_bishop_1.introit",
+          "label": "Roman Missal p. 323"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_19_st_peter_celestine.collect",
+      "mass_id": "sancti.05_19_st_peter_celestine",
+      "title": "Collect",
+      "text": "O GOD, Who having uplifted blessed Peter Celestine to the height of the Supreme Pontificate, didst also teach him to renounce it for a lowly life: grant graciously, that we, following his example, may learn to despise all worldly things, and become worthy to arrive happily at the rewards promised unto the humble. Through."
+    },
+    {
+      "id": "roman-missal:sancti.05_19_st_peter_celestine.commemoration_collect",
+      "mass_id": "sancti.05_19_st_peter_celestine",
+      "title": "Commemoration Collect (Reference)",
+      "text": "Commemoration of St. Pudentiana, Virgin, from the Mass Dilexisti, page 344.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.virgin_not_martyr_1.introit",
+          "label": "Roman Missal p. 344"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_19_st_peter_celestine.gospel",
+      "mass_id": "sancti.05_19_st_peter_celestine",
+      "title": "Gospel (Reference)",
+      "text": "Gospel, Matt. 19, page 338.",
+      "citations": [
+        {
+          "raw": "Matt. 19",
+          "label": "Matthew 19",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 19,
+          "granularity": "chapter",
+          "target": "douay-rheims:Matt.19",
+          "targets": [
+            "douay-rheims:Matt.19"
+          ]
+        },
+        {
+          "target": "roman-missal:commune.abbots.gospel",
+          "label": "Roman Missal p. 338"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_20_st_bernardine_of_sienna.mass_reference",
+      "mass_id": "sancti.05_20_st_bernardine_of_sienna",
+      "title": "Mass Reference",
+      "text": "Mass, Os justi, page 331, the Collect and Gospel excepted.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_not_bishop_1.introit",
+          "label": "Roman Missal p. 331"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_20_st_bernardine_of_sienna.collect",
+      "mass_id": "sancti.05_20_st_bernardine_of_sienna",
+      "title": "Collect",
+      "text": "O LORD JESUS, Who unto blessed Bernardine Thy Confessor didst grant an eminent love of Thy holy Name: do Thou, we beseech Thee, by his merits and intercession, graciously pour down upon us the spirit of the love of Thee, Who livest and reignest &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_20_st_bernardine_of_sienna.gospel",
+      "mass_id": "sancti.05_20_st_bernardine_of_sienna",
+      "title": "Gospel (Reference)",
+      "text": "Gospel, Matt. 19, page 338.",
+      "citations": [
+        {
+          "raw": "Matt. 19",
+          "label": "Matthew 19",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 19,
+          "granularity": "chapter",
+          "target": "douay-rheims:Matt.19",
+          "targets": [
+            "douay-rheims:Matt.19"
+          ]
+        },
+        {
+          "target": "roman-missal:commune.abbots.gospel",
+          "label": "Roman Missal p. 338"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_24_our_lady_help_of_christians.mass_reference",
+      "mass_id": "sancti.05_24_our_lady_help_of_christians",
+      "title": "Mass Reference",
+      "rubrics": [
+        "Where authorized."
+      ],
+      "text": "Mass, Salve, No. V. (from Pentecost to Advent), page 290, but with the special Collect, Secret, and P. Com. there provided. In Easter-time the usual alleluias are added in the Introit, Offert., and Comm.; and instead of the Gradual, Benedicta, there is said the verse, Alleluia, alleluia, Virga Jesse &c., page 290.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.bvm_pentecost_to_advent.introit",
+          "label": "Roman Missal p. 290"
+        },
+        {
+          "target": "roman-missal:commune.bvm_pentecost_to_advent.collect_help_of_christians",
+          "label": "Roman Missal p. 290"
+        },
+        {
+          "target": "roman-missal:commune.bvm_pentecost_to_advent.secret_help_of_christians",
+          "label": "Roman Missal p. 290"
+        },
+        {
+          "target": "roman-missal:commune.bvm_pentecost_to_advent.postcommunion_help_of_christians",
+          "label": "Roman Missal p. 290"
+        },
+        {
+          "target": "roman-missal:commune.bvm_easter_to_pentecost.alleluia",
+          "label": "Roman Missal p. 290"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_25_st_gregory_vii.mass_reference",
+      "mass_id": "sancti.05_25_st_gregory_vii",
+      "title": "Mass Reference",
+      "rubrics": [
+        "(In England, St. Aldhelm: see Appendix.)"
+      ],
+      "text": "Mass, Statuit, page 323, the Collect and Gospel excepted.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_bishop_1.introit",
+          "label": "Roman Missal p. 323"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_25_st_gregory_vii.collect",
+      "mass_id": "sancti.05_25_st_gregory_vii",
+      "title": "Collect",
+      "text": "O GOD, the might of them that trust in Thee, Who didst strengthen blessed Gregory Thy Confessor and Pontiff with a valiant constancy for the defence of the liberty of the Church: grant us, through his example and prayers, to overcome valiantly all that is opposed to us. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_25_st_gregory_vii.gospel",
+      "mass_id": "sancti.05_25_st_gregory_vii",
+      "title": "Gospel (Reference)",
+      "text": "Gospel, Matt. 24, page 327.",
+      "citations": [
+        {
+          "raw": "Matt. 24",
+          "label": "Matthew 24",
+          "scheme": "vulgate",
+          "osis": "Matt",
+          "chapter": 24,
+          "granularity": "chapter",
+          "target": "douay-rheims:Matt.24",
+          "targets": [
+            "douay-rheims:Matt.24"
+          ]
+        },
+        {
+          "target": "roman-missal:commune.confessor_bishop_2.gospel",
+          "label": "Roman Missal p. 327"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_25_st_gregory_vii.commemoration_collect",
+      "mass_id": "sancti.05_25_st_gregory_vii",
+      "title": "Commemoration Collect",
+      "rubrics": [
+        "Commemoration of St. Urban I., Pope and Martyr."
+      ],
+      "text": "GRANT, we beseech Thee, Almighty God, that we who celebrate the festival of blessed Urban Thy Martyr and Pontiff, may have the help of his intercession with Thee. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_25_st_gregory_vii.commemoration_secret",
+      "mass_id": "sancti.05_25_st_gregory_vii",
+      "title": "Commemoration Secret",
+      "text": "MAY this Offering, we beseech Thee, O Lord, cleanse away our offences: and sanctify both the minds and bodies of Thy servants about to celebrate this Sacrifice. Through."
+    },
+    {
+      "id": "roman-missal:sancti.05_25_st_gregory_vii.commemoration_postcommunion",
+      "mass_id": "sancti.05_25_st_gregory_vii",
+      "title": "Commemoration Post-Communion",
+      "text": "REFRESHED by participation in this sacred Gift, we beseech Thee, O Lord our God, that blessed Urban Thy Martyr and Pontiff interceding, we may experience the effect of the worship which we perform. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_26_st_philip_neri.introit",
+      "mass_id": "sancti.05_26_st_philip_neri",
+      "title": "Introit",
+      "latin_incipit": "CARITAS Dei diffusa est",
+      "rubrics": [
+        "(In England, St. Augustin: see Appendix, page 611.)"
+      ],
+      "latin_text": "CARITAS Dei diffusa est in cordibus nostris per inhabitantem Spiritum ejus in nobis. [All., all.] Ps. Benedic, anima mea, Domino: et omnia quae intra me sunt, nomini sancto ejus.",
+      "text": "THE charity of God is poured abroad in our hearts by His indwelling Spirit within us. [Alleluia, alleluia.] Ps. Bless the Lord, O my soul: and all that is within me, bless His holy Name."
+    },
+    {
+      "id": "roman-missal:sancti.05_26_st_philip_neri.collect",
+      "mass_id": "sancti.05_26_st_philip_neri",
+      "title": "Collect",
+      "text": "O GOD, Who didst exalt blessed Philip Thy Confessor to the glory of Thy Saints: grant graciously, that we, who joyfully celebrate his festival, may profit by the example of his virtues. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_26_st_philip_neri.commemoration_collect",
+      "mass_id": "sancti.05_26_st_philip_neri",
+      "title": "Commemoration Collect (Reference)",
+      "text": "Commemoration of St. Eleutherius, Pope and Martyr, from the Mass, Statuit, page 298.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_1.collect",
+          "label": "Roman Missal p. 298"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_26_st_philip_neri.lesson",
+      "mass_id": "sancti.05_26_st_philip_neri",
+      "title": "Lesson (Reference)",
+      "text": "Lesson, No. 2, page 328, I desired, and there was given to me &c.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.doctors.lesson_2",
+          "label": "Roman Missal p. 328"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_26_st_philip_neri.gradual",
+      "mass_id": "sancti.05_26_st_philip_neri",
+      "title": "Gradual",
+      "latin_incipit": "Venite filii audite me",
+      "rubrics": [
+        "1. Grad., out of Easter."
+      ],
+      "latin_text": "Venite, filii, audite me: timorem Domini docebo vos. Accedite ad eum, et illuminamini, et facies vestrae non confundentur. Alleluia, alleluia. De excelso misit ignem in ossibus meis, et erudivit me. Alleluia.",
+      "text": "Come, children, hearken unto me: the fear of the Lord I will teach you. Come ye near to Him and be enlightened: and your faces shall not be confounded. Alleluia, allel. From above hath He sent fire into my bones, and instructed me. Alleluia."
+    },
+    {
+      "id": "roman-missal:sancti.05_26_st_philip_neri.alleluia",
+      "mass_id": "sancti.05_26_st_philip_neri",
+      "title": "Alleluia",
+      "latin_incipit": "Concaluit cor meum intra",
+      "rubrics": [
+        "2. In Easter-time the Gradual is said from the asterisk only, and then,"
+      ],
+      "latin_text": "Concaluit cor meum intra me: et in meditatione mea exardescet ignis. Alleluia.",
+      "text": "My heart hath grown hot within me: and in my musing shall a fire flame out. Alleluia."
+    },
+    {
+      "id": "roman-missal:sancti.05_26_st_philip_neri.gospel",
+      "mass_id": "sancti.05_26_st_philip_neri",
+      "title": "Gospel (Reference)",
+      "text": "Gospel, Luke 12, Let your loins, page 333.",
+      "citations": [
+        {
+          "raw": "Luke chap. 12",
+          "label": "Luke 12",
+          "scheme": "vulgate",
+          "osis": "Luke",
+          "chapter": 12,
+          "granularity": "chapter",
+          "target": "douay-rheims:Luke.12",
+          "targets": [
+            "douay-rheims:Luke.12"
+          ]
+        },
+        {
+          "target": "roman-missal:commune.confessor_not_bishop_1.gospel",
+          "label": "Roman Missal p. 333"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_26_st_philip_neri.offertory",
+      "mass_id": "sancti.05_26_st_philip_neri",
+      "title": "Offertory",
+      "latin_incipit": "Viam mandatorum tuorum cucurri",
+      "latin_text": "Viam mandatorum tuorum cucurri: cum dilatasti cor meum. (Alleluia.)",
+      "text": "I have run the way of Thy commandments: when Thou didst enlarge my heart. (All.)"
+    },
+    {
+      "id": "roman-missal:sancti.05_26_st_philip_neri.secret",
+      "mass_id": "sancti.05_26_st_philip_neri",
+      "title": "Secret",
+      "text": "LOOK down, we beseech Thee, O Lord, and be appeased by this Sacrifice: and grant that the Holy Ghost may inflame us with that fire wherewith He so marvellously pierced the heart of blessed Philip. Through our Lord... in the unity of the same H. G. &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_26_st_philip_neri.commemoration_secret",
+      "mass_id": "sancti.05_26_st_philip_neri",
+      "title": "Commemoration Secret (Reference)",
+      "text": "Comm., p. 300.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_1.secret",
+          "label": "Roman Missal p. 300"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_26_st_philip_neri.communion",
+      "mass_id": "sancti.05_26_st_philip_neri",
+      "title": "Communion",
+      "latin_incipit": "Cor meum et caro",
+      "latin_text": "Cor meum et caro mea exultaverunt in Deum vivum. (Alleluia.)",
+      "text": "My heart and my flesh have exulted towards the living God. (Alleluia.)"
+    },
+    {
+      "id": "roman-missal:sancti.05_26_st_philip_neri.postcommunion",
+      "mass_id": "sancti.05_26_st_philip_neri",
+      "title": "Post-Communion",
+      "text": "WE, who have been fed on the delights of heaven, beseech Thee, O Lord, that by the merits of blessed Philip Thy Confessor, and by imitation of him, we may ever desire those things on which we truly live. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_26_st_philip_neri.commemoration_postcommunion",
+      "mass_id": "sancti.05_26_st_philip_neri",
+      "title": "Commemoration Post-Communion (Reference)",
+      "text": "Commem., page 301.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_1.postcommunion",
+          "label": "Roman Missal p. 301"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_27_st_bede.mass_reference",
+      "mass_id": "sancti.05_27_st_bede",
+      "title": "Mass Reference",
+      "text": "Mass, In medio, page 327, the Collect excepted.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.doctors.introit",
+          "label": "Roman Missal p. 327"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_27_st_bede.collect",
+      "mass_id": "sancti.05_27_st_bede",
+      "title": "Collect",
+      "text": "O GOD, Who dost enlighten Thy Church by the learning of blessed Bede Thy Confessor and Doctor: mercifully grant, that we Thy servants may ever gain instruction from his wisdom, and be helped by his merits. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_27_st_bede.commemoration_collect",
+      "mass_id": "sancti.05_27_st_bede",
+      "title": "Commemoration Collect (Reference)",
+      "text": "Commemoration of St. John I., Pope and Martyr, from the Mass, Sacerdotes Dei, page 301. In Easter-time the Mass of St. John is Protexisti, p. 306, with the Prayers as at No. 2 for a Mart.-Bishop.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_2.introit",
+          "label": "Roman Missal p. 301"
+        },
+        {
+          "target": "roman-missal:commune.one_martyr_easter.introit",
+          "label": "Roman Missal p. 306"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_28_st_augustine_of_canterbury.mass_reference",
+      "mass_id": "sancti.05_28_st_augustine_of_canterbury",
+      "title": "Mass Reference",
+      "rubrics": [
+        "(In England, Bd. Margaret Pole.)"
+      ],
+      "text": "Introit, Grad., Offert., and Comm. from the Mass, Sacerdotes, p. 325.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.confessor_bishop_2.introit",
+          "label": "Roman Missal p. 325"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_28_st_augustine_of_canterbury.collect",
+      "mass_id": "sancti.05_28_st_augustine_of_canterbury",
+      "title": "Collect",
+      "text": "O GOD, Who, by the preaching and miracles of blessed Augustine Thy Confessor and Pontiff, wast pleased to spread the light of the true faith upon the people of England: grant, by his intercession, that the hearts of those who have wandered away may return to the unity of Thy Truth, and that we may all be of one mind in Thy will. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_28_st_augustine_of_canterbury.epistle",
+      "mass_id": "sancti.05_28_st_augustine_of_canterbury",
+      "title": "Epistle",
+      "text": "BRETHREN: We had confidence in our God, to speak unto you the Gospel of God in much carefulness. For our exhortation was not of error, nor of uncleanness, nor in deceit: but as we were approved by God that the Gospel should be committed to us, even so we speak, not as pleasing men, but God, Who proveth our hearts. For neither have we used, at any time, the speech of flattery, as ye know; nor taken an occasion of covetousness, God is witness; nor sought we glory of men, neither of you, nor of others; whereas we might have been burdensome to you, as the Apostles of Christ: but we became little ones in the midst of you, as if a nurse should cherish her children. So being desirous of you, we would gladly impart unto you not only the Gospel of God, but also our own souls: because ye were become most dear unto us. For ye remember, brethren, our labour and toil: working night and day, lest we should be chargeable to any of you, we preached among you the Gospel of God.",
+      "notes": [
+        "Epistle: 1 Thessalonians 2:2-9"
+      ],
+      "citations": [
+        {
+          "raw": "1Thess. 2:2-9",
+          "label": "1 Thessalonians 2:2-9",
+          "scheme": "vulgate",
+          "osis": "1Thess",
+          "chapter": 2,
+          "verse": 2,
+          "verse_end": 9,
+          "target": "douay-rheims:1Thess.2.2",
+          "targets": [
+            "douay-rheims:1Thess.2.2",
+            "douay-rheims:1Thess.2.3",
+            "douay-rheims:1Thess.2.4",
+            "douay-rheims:1Thess.2.5",
+            "douay-rheims:1Thess.2.6",
+            "douay-rheims:1Thess.2.7",
+            "douay-rheims:1Thess.2.8",
+            "douay-rheims:1Thess.2.9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_28_st_augustine_of_canterbury.gospel",
+      "mass_id": "sancti.05_28_st_augustine_of_canterbury",
+      "title": "Gospel (Reference)",
+      "text": "Gospel, Luke 10, The Lord appointed, page 297.",
+      "citations": [
+        {
+          "raw": "Luke chap. 10",
+          "label": "Luke 10",
+          "scheme": "vulgate",
+          "osis": "Luke",
+          "chapter": 10,
+          "granularity": "chapter",
+          "target": "douay-rheims:Luke.10",
+          "targets": [
+            "douay-rheims:Luke.10"
+          ]
+        },
+        {
+          "target": "roman-missal:commune.apostles.gospel",
+          "label": "Roman Missal p. 297"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_28_st_augustine_of_canterbury.secret",
+      "mass_id": "sancti.05_28_st_augustine_of_canterbury",
+      "title": "Secret",
+      "text": "WE offer this Sacrifice unto Thee, O Lord, on the festival of blessed Augustine thy Confessor and Pontiff, humbly beseeching that the lost sheep may be brought back to the one fold, and be fed from this salutary Food. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_28_st_augustine_of_canterbury.postcommunion",
+      "mass_id": "sancti.05_28_st_augustine_of_canterbury",
+      "title": "Post-Communion",
+      "text": "REFRESHED by this salutary Victim, we suppliantly beseech Thee, O Lord, that through the interceding prayers of blessed Augustine, It may in every place be duly offered up unto Thy Name. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_29_st_mary_magdalen_of_pazzi.mass_reference",
+      "mass_id": "sancti.05_29_st_mary_magdalen_of_pazzi",
+      "title": "Mass Reference",
+      "text": "Mass, Dilexisti, page 344.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.virgin_not_martyr_1.introit",
+          "label": "Roman Missal p. 344"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_29_st_mary_magdalen_of_pazzi.collect",
+      "mass_id": "sancti.05_29_st_mary_magdalen_of_pazzi",
+      "title": "Collect",
+      "text": "O GOD, the lover of Virginity, Who with heavenly gifts didst adorn blessed Mary Magdalen, that Virgin burning with Thy love: grant that we may imitate the purity and charity of her whose festival we joyfully celebrate. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_30_st_felix_i.mass_reference",
+      "mass_id": "sancti.05_30_st_felix_i",
+      "title": "Mass Reference",
+      "rubrics": [
+        "(In England, St. Eleutherius, Pope and Martyr. In Easter, Mass, Protexisti, p. 306, prayers, No. 1; out of Easter, Statuit, p. 298.)"
+      ],
+      "text": "Mass, in Easter-time, Protexisti, p. 306, prayers, No. 1. Out of Easter, Statuit, p. 298.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.one_martyr_easter.introit",
+          "label": "Roman Missal p. 306"
+        },
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_1.collect",
+          "label": "Roman Missal p. 298"
+        },
+        {
+          "target": "roman-missal:commune.one_martyr_bishop_1.introit",
+          "label": "Roman Missal p. 298"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_31_st_angela_merici.mass_reference",
+      "mass_id": "sancti.05_31_st_angela_merici",
+      "title": "Mass Reference",
+      "text": "Mass, Dilexisti, page 344.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.virgin_not_martyr_1.introit",
+          "label": "Roman Missal p. 344"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_31_st_angela_merici.collect",
+      "mass_id": "sancti.05_31_st_angela_merici",
+      "title": "Collect",
+      "text": "O GOD, Who wert pleased that by means of blessed Angela a new company of holy Virgins should flower forth in Thy Church: grant us, by her intercession, an angelic manner of life: that, renouncing all things earthly, we may worthily attain unto the joys of everlasting life. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_31_st_angela_merici.commemoration_collect",
+      "mass_id": "sancti.05_31_st_angela_merici",
+      "title": "Commemoration Collect (Reference)",
+      "text": "Commem. of St. Petronilla, Virg.; Mass, Vultum, p. 346.",
+      "citations": [
+        {
+          "target": "roman-missal:commune.virgin_not_martyr_2.introit",
+          "label": "Roman Missal p. 346"
+        }
+      ]
+    },
+    {
+      "id": "roman-missal:sancti.05_31_st_angela_merici.secret",
+      "mass_id": "sancti.05_31_st_angela_merici",
+      "title": "Secret",
+      "text": "MAY the Sacrifice which we offer unto Thee, O Lord, in honour of the memory of blessed Angela, both implore for us the pardon of our offences, and conciliate unto us the gifts of Thy grace. Through &c."
+    },
+    {
+      "id": "roman-missal:sancti.05_31_st_angela_merici.postcommunion",
+      "mass_id": "sancti.05_31_st_angela_merici",
+      "title": "Post-Communion",
+      "text": "REFRESHED by this heavenly Food, we suppliantly entreat Thee, O Lord, that, through the prayers of blessed Angela, and by imitation of her, we, cleansed from every stain, may please Thee both in mind and in body. Through &c."
     }
   ]
 }
