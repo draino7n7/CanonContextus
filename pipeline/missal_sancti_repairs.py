@@ -481,8 +481,9 @@ As I was yet speaking in prayer, behold => IN those days: Behold
 swiftly touched me => swiftly, touched me
 and said: O Daniel, => and said, O Daniel,
 came forth: and I am come => came forth; and I am come
+to shew it to thee => to shew it unto thee
 therefore do thou mark => do thou therefore mark
-and sin may have an end, and iniquity may be abolished; and everlasting justice may be brought; and vision and prophecy may be fulfilled; and the saint of saints may be anointed. => and sin have an end, and iniquity be abolished, and everlasting justice be brought, and vision and prophecy be fulfilled, and the Saint of Saints be anointed.
+and sin may have an end, and iniquity may be abolished; and everlasting justice may be brought; and vision and prophecy may be fulfilled; and the saint of saints may be anointed. => and sin have an end, and iniquity be abolished, and everlasting justice may be brought, and vision and prophecy be fulfilled, and the Saint of Saints be anointed.
 Christ the prince, there shall be seven weeks, and sixty-two weeks: => Christ the Prince, there shall be seven weeks, and threescore and two weeks:
 And after sixty-two weeks Christ shall be slain: and the people that shall deny him shall not be his. => And after threescore and two weeks shall Christ be slain: and the people that shall deny Him shall not be His.
 destroy the city and the sanctuary: => destroy the City and the Sanctuary:
@@ -499,6 +500,7 @@ said to them: I ask => said to them, I ask
 on the sabbath days => on the Sabbath-days
 to destroy? And => to destroy. And
 he said to the man: Stretch => He said to the man, Stretch
+and they talked one with another, => and talked one with another,
 
 [sancti.03_28_st_john_of_capistran.gospel]
 Then calling together the twelve apostles, he gave => AT that time: Calling together the twelve Apostles, Jesus gave
@@ -506,7 +508,7 @@ And he sent them => And He sent them
 kingdom of God, => Kingdom of God
 And he said to them: Take => And He said to them, Take
 journey; neither => journey, neither
-house you shall enter into, => house ye shall enter,
+And whatsoever house you shall enter into, abide there, => And into whatsoever house ye shall enter, there abide,
 dust of your feet, for a testimony => dust of your feet for a testimony
 And going out, they => And going out they
 preaching the gospel, and healing every where. => preaching the Gospel and healing everywhere.
@@ -919,7 +921,7 @@ postcommunion | text | HAVING partaken of the Mysteries of Thy Body and Blood, w
 introit | chant | THE Just man shall flourish like a palm-tree; as a cedar of Libanus shall he be multiplied: planted in the house of the Lord, in the courts of the house of our God. [Allel., allel.] Ps. It is good to give praise to the Lord: and to make melody unto Thy Name, O Most High. | JUSTUS ut palma florebit sicut cedrus Libani multiplicabitur: plantatus in domo Domini, in atriis domus Dei nostri. [Alleluia, alleluia.] Ps. Bonum est confiteri Domino: et psallere nomini tuo, Altissime. | See Note VII., Cl. 4, p. xvi.
 collect | text | WE beseech Thee, O Lord, to help us through the merits of the Spouse of Thy most holy Mother and what our own efforts cannot obtain, do Thou grant us through his intercession: O Thou that livest &c. |  | In Lent, Commem. thereof.
 lesson | ref | Lesson, Beloved of God, page 337, with the Gradual, Domine praevenisti, and the Tract, Beatus vir.
-alleluia | chant | Allel., allel. The Lord loved him and adorned him: with a robe of glory hath He invested him. Allel. The just man shall bud forth like a lily: and flourish for ever before the Lord. Alleluia. | Allel., allel. Amavit eum Dominus et ornavit eum: stolam gloriae induit eum. Alleluia. Justus germinabit sicut lilium: et florebit in aeternum ante Dominum. Alleluia. | But in Easter-time, instead of the above Gradual, is said,
+alleluia | chant | Alleluia, allel. The Lord loved him and adorned him: with a robe of glory hath He invested him. Allel. The just man shall bud forth like a lily: and flourish for ever before the Lord. Alleluia. | Allel., allel. Amavit eum Dominus et ornavit eum: stolam gloriae induit eum. Alleluia. Justus germinabit sicut lilium: et florebit in aeternum ante Dominum. Alleluia. | But in Easter-time, instead of the above Gradual, is said,
 gospel | ref | Gospel, When Mary the Mother of Jesus, page 49. |  | In Votive Masses said between Trinity Sunday and Septuagesima, the Gradual, Domine praevenisti, page 337, is said to the asterisk, and then the preceding verse, Allel., allel. Amavit &c. to the asterisk.
 offertory | chant | My truth and my mercy are with him: and in my Name shall his horn be exalted. | Veritas mea et misericordia mea cum ipso: et in nomine meo exaltabitur cornu ejus.
 secret | text | WE render unto Thee, O Lord, the duty of our service, and suppliantly entreat Thee to guard Thy Gifts within us, through the intercession of blessed Joseph, the Spouse of the Mother of Thy Son our Lord Jesus Christ: on whose venerated feast we offer unto Thee this Sacrifice of Praise. Through the same &c. |  | In Lent, Commem. thereof.
@@ -942,7 +944,7 @@ postcommunion | text | THROUGH the prayers of the blessed Pontiff Cyril, may the
 [sancti.03_25_annunciation]
 introit | chant | THY countenance shall all the rich among the people entreat: after her shall virgins be brought to the King: her neighbours shall be brought unto thee in joy and gladness. [Allel., allel.] Ps. My heart hath uttered a good word: I speak of my works to the King. | VULTUM tuum deprecabuntur omnes divites plebis: adducentur Regi virgines post eam: proximae ejus adducentur tibi in laetitia et exultatione. [Alleluia, alleluia.] Ps. Eructavit cor meum verbum bonum: dico ego opera mea Regi. | See Note VII., Cl. 4, p. xvi.
 mass_reference | ref | The rest of the Mass, the Gradual excepted, is taken from the Mass Rorate, page 286. |  | In Lent, Commem. thereof.
-gradual | chant | Grace is poured abroad in thy lips: therefore hath God blessed thee for ever. Because of truth, and meekness, and justice: and thy right hand shall lead thee marvellously. | Diffusa est gratia in labiis tuis: propterea benedixit te Deus in aeternum. Propter veritatem, et mansuetudinem, et justitiam: et deducet te mirabiliter dextera tua. | 1. In Lent.
+gradual | chant | Grace is poured abroad in thy lips: therefore hath God blessed thee for ever. Because of truth, and meekness, and justice: and thy right hand shall lead thee marvellously. | Diffusa est gratia in labiis tuis: propterea benedixit te Deus in aeternum. Propter veritatem et mansuetudinem et justitiam: et deducet te mirabiliter dextera tua. | 1. In Lent.
 tract | chant | Hearken, O daughter, and see, and incline thine ear; for the King hath greatly desired thy beauty. Thy countenance shall all the rich among the people entreat: the daughters of kings are in thine honour. After her shall virgins be brought to the King: her neighbours shall be brought to thee. They shall be brought with joy and gladness: they shall be brought into the temple of the King. | Audi, filia, et vide, et inclina aurem tuam: quia concupivit Rex speciem tuam. Vultum tuum deprecabuntur omnes divites plebis: filiae regum in honore tuo. Adducentur Regi virgines post eam: proximae ejus afferentur tibi. Adducentur in laetitia et exultatione: adducentur in templum Regis.
 alleluia | chant | Allel., allel. Hail Mary, full of grace, the Lord is with thee: blessed art thou among women. Allel. The rod of Jesse hath blossomed: the Virgin hath brought forth Him Who is God and Man: God hath restored peace, reconciling in Himself the lowest with the highest. Alleluia. | Alleluia, alleluia. Ave Maria, gratia plena, Dominus tecum: benedicta tu in mulieribus. Allel. Virga Jesse floruit: Virgo Deum et Hominem genuit: pacem Deus reddidit, in se reconcilians ima summis. Alleluia. | 2. In Easter-time.
 
