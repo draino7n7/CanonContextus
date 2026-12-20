@@ -286,6 +286,9 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         cls.sancti = json.loads(
             (cls.work_dir / "04_Proper-of-the-Saints-Winter-Spring.json").read_text(encoding="utf-8")
         )
+        cls.sancti_summer = json.loads(
+            (cls.work_dir / "05_Proper-of-the-Saints-Summer-Autumn.json").read_text(encoding="utf-8")
+        )
         cls.commune = json.loads((cls.work_dir / "06_Common-of-the-Saints.json").read_text(encoding="utf-8"))
         cls.votive = json.loads(
             (cls.work_dir / "07_Votive-Masses-and-Masses-for-the-Dead.json").read_text(encoding="utf-8")
@@ -301,17 +304,17 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         self.assertEqual(entry["citation_scheme"], "vulgate")
 
         self.assertEqual(self.manifest["work_title"], entry["work_title"])
-        self.assertEqual(self.manifest["division_count"], 7)
-        self.assertEqual(self.manifest["mass_count"], 224 + 21 + 22 + 18 + 15 + 16 + 26 + 25)
-        self.assertEqual(self.manifest["node_count"], 2307 + len(self.sancti["nodes"]))
+        self.assertEqual(self.manifest["division_count"], 8)
+        self.assertEqual(self.manifest["mass_count"], 224 + 21 + 22 + 18 + 15 + 16 + 26 + 25 + 29 + 33)
+        self.assertEqual(self.manifest["node_count"], 2307 + len(self.sancti["nodes"]) + len(self.sancti_summer["nodes"]))
         self.assertEqual(entry["node_count"], self.manifest["node_count"])
-        self.assertEqual(entry["division_count"], 7)
+        self.assertEqual(entry["division_count"], 8)
         self.assertEqual(
             self.manifest["citation_count"],
             sum(
                 len(n.get("citations", []))
                 for payload in (
-                    self.intro, self.ordo, self.tempora_early, self.tempora_late, self.sancti, self.commune, self.votive
+                    self.intro, self.ordo, self.tempora_early, self.tempora_late, self.sancti, self.sancti_summer, self.commune, self.votive
                 )
                 for n in payload["nodes"]
             ),
@@ -324,6 +327,7 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
                 "02_Proper-of-the-Season-Advent-to-Holy-Saturday.json",
                 "03_Proper-of-the-Season-Easter-to-Pentecost-24.json",
                 "04_Proper-of-the-Saints-Winter-Spring.json",
+                "05_Proper-of-the-Saints-Summer-Autumn.json",
                 "06_Common-of-the-Saints.json",
                 "07_Votive-Masses-and-Masses-for-the-Dead.json",
             ],
@@ -986,7 +990,7 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
     def _all_node_ids(self) -> set[str]:
         ids: set[str] = set()
         for payload in (
-            self.intro, self.ordo, self.tempora_early, self.tempora_late, self.sancti, self.commune, self.votive
+            self.intro, self.ordo, self.tempora_early, self.tempora_late, self.sancti, self.sancti_summer, self.commune, self.votive
         ):
             ids.update(n["id"] for n in payload["nodes"])
         return ids
@@ -1533,6 +1537,123 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         self.assertIn("given to me. The grace", paul_gr["text"])
         self.assertIn("always in me. Allel., allel.", paul_gr["text"])
 
+    def test_sancti_summer_july_and_august_complete_and_verified(self) -> None:
+        import ingest_roman_missal as ingest
+
+        mass_ids = [m["mass_id"] for m in self.sancti_summer["mass_index"]]
+        self.assertEqual(len(mass_ids), 62)
+        self.assertEqual(len(set(mass_ids)), 62)
+        self.assertEqual(sum(1 for m in mass_ids if m.startswith("sancti.07_")), 29)
+        self.assertEqual(sum(1 for m in mass_ids if m.startswith("sancti.08_")), 33)
+
+        by_id = {n["id"].split(":", 1)[1]: n for n in self.sancti_summer["nodes"]}
+        # Jul. 1 Most Precious Blood
+        self.assertIn("REDEMISTI nos, Domine", by_id["sancti.07_01_most_precious_blood.introit"]["latin_text"])
+        self.assertIn("Tres sunt qui testimonium dant in coelo", by_id["sancti.07_01_most_precious_blood.gradual"]["latin_text"])
+        self.assertIn("said up to the † only, and then:", by_id["sancti.07_01_most_precious_blood.gradual"]["rubrics"][0])
+        # Jul. 2 Visitation (full Gradual, Postcommunion, Preface 10, Lesson, Nativity Gospel)
+        self.assertIn("sancti.07_02_visitation_bvm.gospel_nativity", by_id)
+        vis_grad = by_id["sancti.07_02_visitation_bvm.gradual"]
+        self.assertIn("world cannot take: enclosed Himself in thy womb, being made man", vis_grad["text"])
+        self.assertIn("totus non capit orbis: in tua se clausit viscera factus homo", vis_grad["latin_text"])
+        self.assertNotIn("rubrics", vis_grad)
+        self.assertIn("obtain for us the remedies both of this, and of everlasting life", by_id["sancti.07_02_visitation_bvm.postcommunion"]["text"])
+        self.assertIn("For now is winter past", by_id["sancti.07_02_visitation_bvm.lesson"]["text"])
+        self.assertIn("peering through the lattices", by_id["sancti.07_02_visitation_bvm.lesson"]["text"])
+        self.assertIn("Manasses begot Amon", by_id["sancti.07_02_visitation_bvm.gospel_nativity"]["text"])
+        vis_sec_tgts = {c["target"] for c in by_id["sancti.07_02_visitation_bvm.secret"].get("citations", [])}
+        self.assertIn("roman-missal:ordo.prefaces.10_blessed_virgin", vis_sec_tgts)
+        self.assertNotIn("roman-missal:ordo.prefaces.09_pentecost", vis_sec_tgts)
+        self.assertIn("dico ego opera mea Regi.", by_id["sancti.07_02_visitation_bvm.introit"]["latin_text"])
+        self.assertIn("Everlasting Father's Son", by_id["sancti.07_02_visitation_bvm.communion"]["text"])
+        # Jul. 3 Preface 11 (not Common), Jul. 10 Offertory, Jul. 22, Jul. 25, Jul. 29
+        self.assertIn("roman-missal:ordo.prefaces.11_apostles", {c["target"] for c in by_id["sancti.07_03_octave_of_sts_peter_and_paul.gospel"].get("citations", [])})
+        self.assertEqual(by_id["sancti.07_10_seven_brothers.offertory"]["text"], "No. 1, page 322, Anima nostra.")
+        self.assertTrue(by_id["sancti.07_22_st_mary_magdalen.collect"]["text"].startswith("WE beseech Thee, O Lord"))
+        self.assertIn("when he was already", by_id["sancti.07_22_st_mary_magdalen.collect"]["text"])
+        self.assertIn("rendered acceptable unto Thee", by_id["sancti.07_22_st_mary_magdalen.secret"]["text"])
+        self.assertIn("prayers of blessed Mary Magdalen, we may be delivered from all evils", by_id["sancti.07_22_st_mary_magdalen.postcommunion"]["text"])
+        self.assertIn("sancti.07_25_st_james.gospel", by_id)
+        self.assertIn("came unto Jesus with her sons", by_id["sancti.07_25_st_james.gospel"]["text"])
+        self.assertIn("Sanctifier and Defender:", by_id["sancti.07_25_st_james.collect"]["text"])
+        self.assertIn("please Thee by their manner of life", by_id["sancti.07_25_st_james.collect"]["text"])
+        self.assertIn("rendered pleasing unto Thee through his prayers", by_id["sancti.07_25_st_james.secret"]["text"])
+        self.assertNotIn("gulf", by_id["sancti.07_25_st_james.postcommunion"]["text"].lower())
+        self.assertIn("Mass, Dilexisti, page 344", by_id["sancti.07_29_st_martha.mass_reference"]["text"])
+        # Jul. 31 St. Ignatius of Loyola
+        self.assertIn("reinforce Thy Church militant", by_id["sancti.07_31_st_ignatius_of_loyola.collect"]["text"])
+        self.assertIn("by following his example, and obtaining his help", by_id["sancti.07_31_st_ignatius_of_loyola.collect"]["text"])
+        self.assertTrue(by_id["sancti.07_31_st_ignatius_of_loyola.introit"]["latin_text"].endswith("justo."))
+        self.assertTrue(by_id["sancti.07_31_st_ignatius_of_loyola.offertory"]["text"].startswith("My truth"))
+        # Aug. 2 St. Alphonsus full Gradual & St. Stephen I Sacerdotes ejus
+        alph_gr = by_id["sancti.08_02_st_alphonsus_liguori.gradual"]
+        self.assertIn("I have not hid Thy justice within my heart: I have declared Thy truth and Thy salvation.", alph_gr["text"])
+        self.assertIn("strengthened godliness. Alleluia.", alph_gr["text"])
+        self.assertIn("veritatem tuam et salutare tuum dixi.", alph_gr["latin_text"])
+        self.assertIn("corroboravit pietatem. Alleluia.", alph_gr["latin_text"])
+        self.assertIn("SACERDOTES ejus induam salutari", by_id["sancti.08_02_st_stephen_i.introit"]["latin_text"])
+        # Aug. 4 St. Dominic restored Epistle & Gradual
+        self.assertIn("sancti.08_04_st_dominic.epistle", by_id)
+        self.assertIn("sancti.08_04_st_dominic.gradual", by_id)
+        # Aug. 6 Transfiguration (Preface No. 3 Nativity, not No. 8 Ascension)
+        self.assertIn("ILLUXERUNT coruscationes tuae", by_id["sancti.08_06_transfiguration.introit"]["latin_text"])
+        self.assertIn("roman-missal:ordo.prefaces.03_nativity", {c["target"] for c in by_id["sancti.08_06_transfiguration.secret"].get("citations", [])})
+        # Aug. 9 Vigil of St. Lawrence (3rd Secret -> Additional Secrets, Lesson -> p. 339)
+        self.assertIn("roman-missal:ordo.offertory.06_additional_secrets", {c["target"] for c in by_id["sancti.08_09_vigil_of_st_lawrence.secret"].get("citations", [])})
+        self.assertIn("page 339", by_id["sancti.08_09_vigil_of_st_lawrence.lesson"]["text"])
+        # Aug. 10 St. Lawrence
+        law_ep = by_id["sancti.08_10_st_lawrence.epistle"]
+        law_tgts = {t for c in law_ep.get("citations", []) for t in (c.get("targets") or [c["target"]])}
+        self.assertIn("douay-rheims:2Cor.9.6", law_tgts)
+        self.assertTrue(by_id["sancti.08_10_st_lawrence.communion"]["text"].startswith("He that ministereth to me"))
+        # Aug. 13 Sts. Hippolytus & Cassian, Aug. 14 Vigil Preface 2
+        self.assertTrue(by_id["sancti.08_13_sts_hippolytus_and_cassian.collect"]["text"].startswith("GRANT, we beseech Thee, Almighty God, that the worshipful solemnity"))
+        self.assertTrue(by_id["sancti.08_13_sts_hippolytus_and_cassian.postcommunion"]["text"].startswith("MAY the Communion of Thy Sacrament"))
+        self.assertIn("roman-missal:ordo.prefaces.02_common", {c["target"] for c in by_id["sancti.08_14_vigil_of_the_assumption.secret"].get("citations", [])})
+        # Aug. 15 Assumption (Sir. 24:11-13, 15-20 omits v. 14 and extra Sir. 24:11 opening)
+        assump_l = by_id["sancti.08_15_assumption_bvm.lesson"]
+        self.assertTrue(assump_l["text"].startswith("IN all things I sought rest, and I shall abide in the inheritance of the Lord."))
+        self.assertIn("Like cinnamon and aromatic balm I gave a sweet smell; like choice myrrh I yielded the sweetness of a perfume.", assump_l["text"])
+        assump_tgts = {t for c in assump_l.get("citations", []) for t in (c.get("targets") or [c["target"]])}
+        self.assertIn("douay-rheims:Sir.24.11", assump_tgts)
+        self.assertIn("douay-rheims:Sir.24.15", assump_tgts)
+        self.assertNotIn("douay-rheims:Sir.24.14", assump_tgts)
+        self.assertTrue(by_id["sancti.08_15_assumption_bvm.postcommunion"]["text"].startswith("WE who have been made partakers"))
+        # Aug. 27, Aug. 28, Aug. 29 Offertory
+        self.assertNotIn("rubrics", by_id["sancti.08_27_st_joseph_of_calasanz.communion"])
+        self.assertIn("page 303", by_id["sancti.08_27_st_joseph_of_calasanz.lesson"]["text"])
+        self.assertIn("strengthen blessed Hermes Thy Martyr with the virtue of constancy: grant that we,", by_id["sancti.08_28_st_augustine.commemoration_collect"]["text"])
+        aug29_off = by_id["sancti.08_29_beheading_of_st_john_the_baptist.offertory"]
+        self.assertNotIn("Alleluia", aug29_off["text"])
+        self.assertNotIn("Alleluia", aug29_off["latin_text"])
+        self.assertIn("just man delight, and in Thy salvation rejoice exceedingly", aug29_off["text"])
+
+        # Zero scan noise characters and zero broken internal or Scripture targets
+        valid_dr = ingest.load_douay_rheims_node_ids(REPO_ROOT)
+        node_ids = self._all_node_ids()
+        for node in self.sancti_summer["nodes"]:
+            for fld in ("title", "text", "latin_text", "latin_incipit", "rubrics", "notes"):
+                val = node.get(fld)
+                for s in val if isinstance(val, list) else ([val] if isinstance(val, str) else []):
+                    for ch in ("%", "@", "|", "^", "~", "*", "$", "#", "\u00b6"):
+                        self.assertNotIn(ch, s, f"Scan noise {ch!r} in {node['id']} [{fld}]")
+            for cit in node.get("citations", []):
+                for target in cit.get("targets") or [cit["target"]]:
+                    if target.startswith("roman-missal:"):
+                        self.assertIn(target, node_ids, f"broken edge from {node['id']}")
+                    else:
+                        self.assertIn(target, valid_dr, f"unknown Scripture target from {node['id']}")
+
+        # Newly activated forward links from 04_ Winter-Spring into 05_ July-August
+        s04 = {n["id"].split(":", 1)[1]: n for n in self.sancti["nodes"]}
+        for src, expected in (
+            ("sancti.12_07_st_ambrose.postcommunion", "roman-missal:sancti.07_02_visitation_bvm.gospel_nativity"),
+            ("sancti.01_23_espousal_bvm.mass_reference", "roman-missal:sancti.07_02_visitation_bvm.introit"),
+            ("sancti.02_01_st_ignatius_of_antioch.gospel", "roman-missal:sancti.08_10_st_lawrence.gospel"),
+            ("sancti.05_06_st_john_before_latin_gate.gospel", "roman-missal:sancti.07_25_st_james.gospel"),
+        ):
+            self.assertIn(expected, {c["target"] for c in s04[src].get("citations", [])})
+
     def test_sancti_manual_part_and_node_override_mechanism(self) -> None:
         import missal_sancti_repairs as repairs
 
@@ -1626,6 +1747,7 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
             self.tempora_early,
             self.tempora_late,
             self.sancti,
+            self.sancti_summer,
             self.commune,
             self.votive,
         ):
@@ -1732,7 +1854,7 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
     def test_hardened_ocr_audit_zero_hits_and_negative_detection(self) -> None:
         clean_hits = ingest_roman_missal.run_ocr_audit(
             REPO_ROOT,
-            [self.intro, self.ordo, self.tempora_early, self.tempora_late, self.sancti, self.commune, self.votive],
+            [self.intro, self.ordo, self.tempora_early, self.tempora_late, self.sancti, self.sancti_summer, self.commune, self.votive],
         )
         self.assertEqual(clean_hits, [], f"Expected 0 OCR audit hits, got: {clean_hits[:10]}")
 
@@ -1797,6 +1919,7 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
             self.tempora_early,
             self.tempora_late,
             self.sancti,
+            self.sancti_summer,
             self.commune,
             self.votive,
         ):

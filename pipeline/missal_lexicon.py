@@ -6535,7 +6535,7 @@ SANCTI_ENGLISH_WORDS: frozenset[str] = frozenset(
     {"seaside", "edmund", "campion", "indies", "modified", "birinus", "dorchester", "oxfordshire", "sported"}
 )
 SANCTI_EMBEDDED_LATIN_RUBRICS: frozenset[str] = frozenset(
-    {"honore", "veritas", "quinque", "laetabitur", "offerentur", "ecce", "sacerdos", "palma", "medio", "justi", "semel", "juravi", "principes", "inveni", "autem", "mihi", "nimis", "honorati", "constitues", "exspectaverunt", "dilexisti", "rorate", "loquebar", "justus", "domine", "statuit", "sacerdotes", "ego", "os", "gloria", "et", "mea", "ut", "in", "omnem", "germinabit", "gloriosus", "simile", "regnum"}
+    {"honore", "veritas", "quinque", "laetabitur", "offerentur", "ecce", "sacerdos", "palma", "medio", "justi", "semel", "juravi", "principes", "inveni", "autem", "mihi", "nimis", "honorati", "constitues", "exspectaverunt", "dilexisti", "rorate", "loquebar", "justus", "domine", "statuit", "sacerdotes", "ego", "os", "gloria", "et", "mea", "ut", "in", "omnem", "germinabit", "gloriosus", "simile", "regnum", "solve", "vult"}
 )
 SANCTI_LATIN_WORDS: frozenset[str] = frozenset(
     {
@@ -6649,6 +6649,111 @@ SANCTI_LATIN_WORDS = frozenset(
        "matris", "minuisti", "nunquam", "parare", "pars", "pauperibus", "potuit", "praeibis",
        "protexit", "requiescet", "sagittam", "sanctificavi", "sedi", "solve", "jubente", "catenas",
        "pateant", "tegumento", "tetigit", "torrentem", "vici", "violari", "vocaberis", "zelus"}
+)
+# Proper of the Saints (Summer-Autumn, July and August): verified printed words.
+SANCTI_ENGLISH_WORDS = frozenset(
+    SANCTI_ENGLISH_WORDS
+    | {
+        "abdon", "adauctus", "advancing", "affording", "agapitus", "aidan", "albano", "alexius",
+        "alphonsus", "amavit", "anniversary", "antony", "apollinaris", "arezzo", "assuming",
+        "assumption", "barnabites", "bartholomew", "beatrice", "befals", "befel", "benizi",
+        "bernard", "bonaventura", "bounteous", "cajetan", "calasanz", "camillus", "carmel",
+        "carmelite", "cassian", "celsus", "chantal", "christina", "christopher", "clare",
+        "sank", "allaying", "furies", "vanquish", "concede", "reinforce", "hereunto",
+        "regum", "feci", "judicium", "mans", "estis", "entiam", "rogavi", "animae",
+        "comm", "companions", "condescending", "corroboration", "cyriacus", "cyril",
+        "deacon", "deliverance", "dereliction", "dispensing", "dominic", "donatus",
+        "emiliani", "emperor", "enlarge", "entreat", "eructavit", "eusebius", "extinguish",
+        "faustinus", "felicissimus", "felix", "festal", "fidelis", "filiae", "forestall",
+        "fortified", "foundress", "fremiot", "fulgebunt", "german", "germain", "gualbert",
+        "helena", "henry", "hermes", "high-exalted", "hippo", "hippolytus", "hyacinth",
+        "ignatius", "imitation", "imparting", "indies", "infirmities", "iniquities",
+        "innocent", "interceding", "inveni", "jane", "jerome", "joachim", "joseph", "juravit",
+        "justus", "laetabitur", "largus", "lateran", "laudate", "laurence", "lazarist",
+        "lellis", "levite", "liberian", "liborius", "liguori", "lima", "loyola", "machabees",
+        "magdalen", "martinian", "methodius", "michaelmas", "militant", "mirabilis", "nabor",
+        "nazarius", "nonnatus", "nuns", "oswald", "pantaleon", "partakers", "patronage",
+        "pf", "pious", "praxedes", "predisposing", "prerogative", "processus", "propitiation",
+        "propitiously", "pueri", "raymund", "reconciling", "redemptorists", "repute",
+        "rewarder", "romanus", "rose", "rufina", "sabina", "sacerdotes", "sanctifier",
+        "sapientiam", "scourgings", "secunda", "sennen", "servants", "servite", "simplicius",
+        "slavonia", "smaragdus", "solace", "soldiery", "somascha", "specie", "stephen",
+        "subjugate", "suffering", "susanna", "swithin", "symphorian", "symphorosa",
+        "theatines", "tiburtius", "timothy", "titular", "torments", "transfiguration",
+        "translate", "tribute", "unhurt", "vallombrosa", "venerated", "victor", "vincentian",
+        "visitation", "vivify", "vouchsafed", "whereat", "withhold", "worshipful", "xystus",
+        "zaccaria", "zephyrinus", "zerobabel", "zorobabel", "dispersit", "befitting",
+        "blessedness", "exultation", "filii", "fructus", "germen", "ignem", "imitatores",
+        "immortality", "inexhaustible", "laurentius", "levita", "mansuetudinem", "memores",
+        "nomen", "obedience", "observate", "parvulos", "perfected", "peril", "pleasing",
+        "portaverunt", "praedicatio", "probasti", "proper", "recompense", "renewed",
+        "reprobate", "sanctified", "sanctification", "sermo", "sinite", "solemnize",
+        "strait", "strength", "superabounded", "tactu", "testimonies", "timete", "transmigrate",
+        "unspotted", "veritatem", "victims", "virtues", "wonderfully", "wondrously",
+        "trampling", "oneself", "rejoicest", "devoutness", "spurning",
+        "aromatic", "dedicating", "participants", "beauties", "fragrance",
+        "fore", "signify", "shining", "stains", "unclean", "cunningly",
+        "fables", "prophetical", "solicitous", "fragrant", "venerate",
+        "saintly", "franciscans", "commems", "conduced", "healings", "peering", "wake",
+    }
+)
+SANCTI_LATIN_WORDS = frozenset(
+    SANCTI_LATIN_WORDS
+    | {
+        "dant", "accipimus", "divitias", "communicatio", "perdita", "prolem",
+        "loquaris", "avertat", "indignationem",
+        "ostensione", "abundet", "sensu", "sinceri", "offensa", "estote",
+        "visitastis", "aquas", "abscondebas", "annuntiabo", "tres", "cupiam",
+        "consolatus", "tenuit", "ardens", "bonitatis", "sequentur", "habebunt",
+        "illuminavit", "gaudet", "conjux", "almae", "confer", "talium",
+        "aeternae", "iniquitas", "praeparationem", "audivit", "vitae", "cupit",
+        "induam", "exultabunt", "illuxerunt", "commota", "contremuit",
+        "tabernacula", "concupiscit", "deficit", "atria", "coruscationes",
+        "optimam", "partem", "elegit", "loquar", "loquetur", "exaudi",
+        "deprecatio", "deprecationem", "salutare", "vehementer", "animam",
+        "animae", "tribuisti", "capite", "lapide", "posuisti", "exultabit",
+        "confundebar", "meditabar", "mandatis", "dilexi", "bonum", "confiteri",
+        "psallere", "altissime", "benedicunt", "divitiae", "domo", "justitia",
+        "saeculum", "saeculi", "nemini", "dixeritis", "mortuis", "resurgat",
+        "aegros", "solve", "orbi", "vult",
+        "abominationem", "abscondi", "accendatur", "adauctus", "affectu", "aeterni",
+        "annae", "apud", "arundineto", "assumpta", "assumptione", "auferetur", "auris",
+        "benefac", "benefacere", "benedictionis", "caecos", "calix", "candor", "cantabo",
+        "canticum", "caritas", "christus", "christo", "collaudant", "collaudantes",
+        "commodat", "confessio", "congregatione", "congrua", "conspectu", "consuetudine",
+        "contritione", "contritos", "corroboravit", "coruscationes", "credunt", "custodire",
+        "daemonia", "decet", "dedit", "deest", "defectio", "deficient", "deficeret",
+        "derelinquebas", "derelinquentibus", "deriventur", "desiderium", "dignissima",
+        "dilectio", "dilecto", "directus", "discurrent", "disponet", "divide", "divinitus",
+        "dixeritis", "docebo", "ecclesiae", "effulgens", "effusum", "eguerunt", "ejicient",
+        "enixa", "esurierunt", "evangelizare", "exhaurienda", "exaltabitur", "exercitus",
+        "examinasti", "exaudivit", "expectantibus", "fama", "famulis", "fidem", "filii",
+        "flectatur", "foras", "formam", "formosus", "frangimus", "fructu", "frugum",
+        "fui", "fulgebunt", "generatio", "generationem", "genu", "gentis", "germinabit",
+        "gratificavit", "gubernavit", "habetis", "honora", "humanae", "igne", "illuxerunt",
+        "imago", "imitatores", "impietatis", "imponent", "infernorum", "infirmus",
+        "inquirentes", "intelligit", "jecur", "joachim", "jucundus", "judiciorum",
+        "justificati", "lactens", "laurentius", "laudem", "legem", "levita", "lingua",
+        "loco", "macula", "magnificentia", "magnum", "majorem", "majus", "mansuetudinis",
+        "martha", "meditabar", "memor", "mensuram", "misericordias", "miseretur", "mittere",
+        "munda", "natione", "nemo", "nimi", "nocte", "nonne", "nostram", "novum",
+        "oblatus", "observate", "obtinui", "obtuli", "opem", "oppidi", "orabas", "ore",
+        "parens", "participatio", "parvulos", "parvulus", "pauperibus", "pauperum",
+        "peccato", "peccatorum", "peccatoribus", "perfectionem", "perpetua", "persuasibilibus",
+        "pietatem", "plateis", "plebs", "poenitentiam", "ponat", "populo", "potens",
+        "potest", "potiora", "praedestinavit", "praedicatio", "praeparationem", "prandium",
+        "pretioso", "primitiis", "probetis", "prohibere", "prohibueritis", "proposuit",
+        "propitiationem", "psallam", "pudoris", "puerpera", "pulchritudo", "pupillos",
+        "quamdiu", "rectorum", "redemptionem", "redemisti", "regina", "religio",
+        "remissionem", "repleti", "resurgat", "salutari", "salutis", "sanare",
+        "sanctificatione", "sanctitas", "sanguinem", "scintillae", "secundo", "sepeliebas",
+        "sermo", "sicut", "signa", "sinite", "solemnitate", "speculum", "spes",
+        "spiritus", "substantia", "suffulsit", "superabundavit", "supplantabuntur",
+        "tactu", "terrestrium", "testimonium", "testis", "thus", "timentibus", "timete",
+        "timorem", "tribu", "tribulatione", "tritici", "tuarum", "tulit", "ubique",
+        "vales", "verbum", "veritatem", "vestra", "vidistis", "viduas", "visceribus",
+        "visionem", "visitasti", "visitare", "volo", "vosmetipsos", "immaculatum",
+    }
 )
 MISSAL_ENGLISH_WORDS = frozenset(MISSAL_ENGLISH_WORDS | SANCTI_ENGLISH_WORDS)
 ENGLISH_EMBEDDED_LATIN_RUBRICS = frozenset(ENGLISH_EMBEDDED_LATIN_RUBRICS | SANCTI_EMBEDDED_LATIN_RUBRICS)

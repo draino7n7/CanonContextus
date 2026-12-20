@@ -2470,6 +2470,10 @@
           "targets": [
             "douay-rheims:Matt.1"
           ]
+        },
+        {
+          "target": "roman-missal:sancti.07_02_visitation_bvm.gospel_nativity",
+          "label": "Proper of the Saints p. 469"
         }
       ]
     },
@@ -3507,7 +3511,7 @@
       "citations": [
         {
           "target": "roman-missal:ordo.prefaces.11_apostles",
-          "label": "Preface of the Apostles, No"
+          "label": "Preface of the Apostles, No. 11, page 18"
         }
       ]
     },
@@ -3954,6 +3958,10 @@
           "label": "Proper of the Saints p. 399"
         },
         {
+          "target": "roman-missal:sancti.07_02_visitation_bvm.introit",
+          "label": "Proper of the Saints p. 467"
+        },
+        {
           "target": "roman-missal:sancti.03_19_st_joseph.collect",
           "label": "Proper of the Saints p. 417"
         },
@@ -4007,7 +4015,7 @@
       "citations": [
         {
           "target": "roman-missal:ordo.prefaces.10_blessed_virgin",
-          "label": "Ordinary of the Mass p. 17"
+          "label": "Preface, No. 10, page 17, substituting Espousal for festival"
         }
       ]
     },
@@ -4170,12 +4178,12 @@
       "text": "Secret, Sanctify, O Lord, followed by Commem. of St. Peter, May the prayer, both on page 391. Preface, No. 11, page 18.",
       "citations": [
         {
-          "target": "roman-missal:sancti.01_18_st_peters_chair_at_rome.collect",
-          "label": "Proper of the Saints p. 391"
+          "target": "roman-missal:ordo.prefaces.11_apostles",
+          "label": "Preface, No. 11, page 18"
         },
         {
-          "target": "roman-missal:ordo.prefaces.11_apostles",
-          "label": "Ordinary of the Mass p. 18"
+          "target": "roman-missal:sancti.01_18_st_peters_chair_at_rome.collect",
+          "label": "Proper of the Saints p. 391"
         }
       ]
     },
@@ -4569,6 +4577,10 @@
           "targets": [
             "douay-rheims:John.12"
           ]
+        },
+        {
+          "target": "roman-missal:sancti.08_10_st_lawrence.gospel",
+          "label": "Proper of the Saints p. 496"
         }
       ]
     },
@@ -4821,7 +4833,7 @@
       "citations": [
         {
           "target": "roman-missal:ordo.prefaces.03_nativity",
-          "label": "Preface of the Nativity, No"
+          "label": "Preface of the Nativity, No. 3, page 16"
         }
       ]
     },
@@ -5514,7 +5526,7 @@
       "citations": [
         {
           "target": "roman-missal:ordo.prefaces.11_apostles",
-          "label": "Ordinary of the Mass p. 18"
+          "label": "Preface, No. 11, page 18"
         }
       ]
     },
@@ -7234,7 +7246,7 @@
       "citations": [
         {
           "target": "roman-missal:ordo.prefaces.11_apostles",
-          "label": "Ordinary of the Mass p. 18"
+          "label": "Preface, No. 11, page 18"
         }
       ]
     },
@@ -7645,7 +7657,7 @@
       "citations": [
         {
           "target": "roman-missal:ordo.prefaces.11_apostles",
-          "label": "Ordinary of the Mass p. 18"
+          "label": "Preface, No. 11, page 18"
         }
       ]
     },
@@ -7933,7 +7945,7 @@
       "citations": [
         {
           "target": "roman-missal:ordo.prefaces.06_holy_cross",
-          "label": "Preface of the Cross, No"
+          "label": "Preface of the Cross, No. 6, page 16"
         }
       ]
     },
@@ -8105,6 +8117,10 @@
           "targets": [
             "douay-rheims:Matt.20"
           ]
+        },
+        {
+          "target": "roman-missal:sancti.07_25_st_james.gospel",
+          "label": "Proper of the Saints p. 483"
         }
       ]
     },
@@ -8122,7 +8138,7 @@
       "citations": [
         {
           "target": "roman-missal:ordo.prefaces.11_apostles",
-          "label": "Ordinary of the Mass p. 18"
+          "label": "Preface, No. 11, page 18"
         }
       ]
     },
@@ -9672,7 +9688,7 @@
       "citations": [
         {
           "target": "roman-missal:ordo.prefaces.11_apostles",
-          "label": "Ordinary of the Mass p. 18"
+          "label": "Preface No. 11, page 18"
         }
       ]
     },
@@ -11242,7 +11258,7 @@
       "citations": [
         {
           "target": "roman-missal:ordo.prefaces.11_apostles",
-          "label": "Ordinary of the Mass p. 18"
+          "label": "Preface, No. 11, page 18"
         }
       ]
     },
