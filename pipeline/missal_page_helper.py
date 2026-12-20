@@ -100,6 +100,7 @@ _REPEATED_SHORT_EN_WORD_RE = re.compile(
     r"\b(my|be|to|of|in|is|it|we|he|by|on|at|or|as|an|us|up|so|no|do|go)\s+\1\b",
     re.IGNORECASE,
 )
+_REPEATED_I_I_RE = re.compile(r"\bI\s+I\b")
 _REPEATED_ALLELUIA_PAIR_RE = re.compile(r"\b(alleluia,\s*alleluia\.?)\s+\1", re.IGNORECASE)
 _PREFIX_DUP_RE = re.compile(r"\b([A-Za-z]{2,4})\s+\1([a-z]{3,})\b")
 _PERIOD_LOWER_RE = re.compile(r"\b([A-Za-z]{2,})\.\s+([a-z]{2,})\b")
@@ -127,6 +128,14 @@ _ALLOWED_MID_ALLCAPS: frozenset[str] = frozenset(
         "DR", "ST", "SS", "NO", "PS", "CH", "CL",
     }
 )
+_SANCTI_SHORT_DROPCAP_RE = re.compile(
+    r"^(?:O\s+Thou,\s+(?:we|in\s+Thy|graciously|mercifully|beseech)\b|E,\s+who\b)"
+)
+_STRAY_DOUBLE_QUOTE_RE = re.compile(r"''|'\"|\"'")
+_EMPTY_PARENS_DROPCAP_RE = re.compile(r"\(\)\s*[A-Z]")
+_MISSING_AMPERSAND_ETC_RE = re.compile(r"\s+c\.(?:\s|$)")
+_OCR_TYPO_EN_WORD_RE = re.compile(r"\b(?:ihe|im|ie)\b")
+_SPACE_AFTER_OPEN_QUOTE_RE = re.compile(r"(?:^|[\s(])'\s+[A-Za-z]")
 _PRE_SUMMER_SANCTI_ID_RE = re.compile(r":sancti\.(?:11|12|0[1-6])_")
 
 _ALLOWED_REPEATED_WORDS: frozenset[str] = frozenset(
@@ -625,6 +634,16 @@ def find_repeated_words(node_id: str, field_name: str, text: str) -> List[Strict
                     snippet=repr(ctx),
                 )
             )
+        for m in _REPEATED_I_I_RE.finditer(text):
+            ctx = text[max(0, m.start() - 12) : m.end() + 12]
+            findings.append(
+                StrictAuditFinding(
+                    node_id=node_id,
+                    field=field_name,
+                    category="repeated-word",
+                    snippet=repr(ctx),
+                )
+            )
     for m in _REPEATED_ALLELUIA_PAIR_RE.finditer(text):
         ctx = text[max(0, m.start() - 12) : m.end() + 12]
         findings.append(
@@ -861,6 +880,40 @@ def find_bad_ordinals(
     return findings
 
 
+def find_sancti_ocr_typos(
+    node_id: str,
+    field_name: str,
+    text: str,
+) -> List[StrictAuditFinding]:
+    """Detect dropped-initial and punctuation OCR typos (`O Thou`, `E, who`, `() LORD`, `Ghost c.`, stray `\"`/`''`, `ihe`/`im`/`ie`, `' word`)."""
+    findings: List[StrictAuditFinding] = []
+    is_latin = field_name in ("latin_text", "latin_incipit")
+    stripped = text.strip()
+    if field_name == "text" and _SANCTI_SHORT_DROPCAP_RE.search(stripped):
+        findings.append(StrictAuditFinding(node_id, field_name, "missing-dropcap", repr(stripped[:60])))
+    for m in _EMPTY_PARENS_DROPCAP_RE.finditer(text):
+        ctx = text[max(0, m.start() - 8) : m.end() + 12]
+        findings.append(StrictAuditFinding(node_id, field_name, "empty-parens-dropcap", repr(ctx)))
+    for m in _MISSING_AMPERSAND_ETC_RE.finditer(text):
+        ctx = text[max(0, m.start() - 12) : m.end() + 8]
+        findings.append(StrictAuditFinding(node_id, field_name, "missing-ampersand-etc", repr(ctx)))
+    for m in _STRAY_DOUBLE_QUOTE_RE.finditer(text):
+        ctx = text[max(0, m.start() - 12) : m.end() + 16]
+        findings.append(StrictAuditFinding(node_id, field_name, "stray-double-quote", repr(ctx)))
+    if '"' in text and (field_name != "rubrics" or text.count('"') % 2 == 1):
+        idx = text.find('"')
+        ctx = text[max(0, idx - 12) : idx + 16]
+        findings.append(StrictAuditFinding(node_id, field_name, "stray-double-quote", repr(ctx)))
+    if not is_latin:
+        for m in _OCR_TYPO_EN_WORD_RE.finditer(text):
+            ctx = text[max(0, m.start() - 12) : m.end() + 12]
+            findings.append(StrictAuditFinding(node_id, field_name, "ocr-typo-word", repr(ctx)))
+        for m in _SPACE_AFTER_OPEN_QUOTE_RE.finditer(text):
+            ctx = text[max(0, m.start() - 8) : m.end() + 14]
+            findings.append(StrictAuditFinding(node_id, field_name, "space-after-open-quote", repr(ctx)))
+    return findings
+
+
 def find_lowercase_start(
     node_id: str,
     field_name: str,
@@ -868,7 +921,7 @@ def find_lowercase_start(
     *,
     is_reference: bool = False,
 ) -> List[StrictAuditFinding]:
-    """Flag non-reference `text` or `latin_text` beginning with a lowercase letter (dropped full-word drop-cap)."""
+    """Flag non-reference `text` or `latin_text` (and `mass_reference` nodes) beginning with a lowercase letter."""
     if is_reference or field_name not in ("text", "latin_text"):
         return []
     stripped = text.strip()
@@ -1044,7 +1097,8 @@ def audit_strict_findings(
             findings.extend(find_adjacent_boundary_duplications(div_nodes))
         for node in div_nodes:
             nid = str(node.get("id") or "")
-            is_ref = str(node.get("title") or "").endswith("(Reference)") or nid.endswith(".mass_reference")
+            is_mass_ref = nid.endswith(".mass_reference")
+            is_ref = str(node.get("title") or "").endswith("(Reference)") or is_mass_ref
             check_sancti_strict = include_earlier_ocr_glitches or (
                 division == "sancti" and not _PRE_SUMMER_SANCTI_ID_RE.search(nid)
             )
@@ -1077,7 +1131,10 @@ def audit_strict_findings(
                         findings.extend(find_comma_missing_space(nid, fld, val))
                         findings.extend(find_period_capital_missing_space(nid, fld, val))
                         findings.extend(find_bad_ordinals(nid, fld, val))
-                        findings.extend(find_lowercase_start(nid, fld, val, is_reference=is_ref))
+                        findings.extend(find_sancti_ocr_typos(nid, fld, val))
+                        findings.extend(
+                            find_lowercase_start(nid, fld, val, is_reference=(is_ref and not is_mass_ref))
+                        )
                         findings.extend(find_unmatched_leading_quote(nid, fld, val))
                         findings.extend(find_mid_sentence_allcaps_bleed(nid, fld, val))
                         findings.extend(find_double_terminal_punct(nid, fld, val))
@@ -1147,6 +1204,7 @@ def audit_strict_findings(
                             findings.extend(find_comma_missing_space(nid, "rubrics", rub))
                             findings.extend(find_period_capital_missing_space(nid, "rubrics", rub))
                             findings.extend(find_bad_ordinals(nid, "rubrics", rub))
+                            findings.extend(find_sancti_ocr_typos(nid, "rubrics", rub))
                             findings.extend(find_unmatched_leading_quote(nid, "rubrics", rub))
                             findings.extend(find_mid_sentence_allcaps_bleed(nid, "rubrics", rub))
                             findings.extend(find_double_terminal_punct(nid, "rubrics", rub))

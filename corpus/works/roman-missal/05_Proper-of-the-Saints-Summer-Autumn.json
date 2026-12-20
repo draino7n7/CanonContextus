@@ -1248,7 +1248,7 @@
       "season": "sancti",
       "feast_date": "10-31",
       "liturgical_color": "Violet",
-      "latin_incipit": "JUDICANT gentes et dominantur",
+      "latin_incipit": "JUDICANT Sancti gentes et",
       "liturgical_rank": "Vigil",
       "start_node": "roman-missal:sancti.10_31_vigil_of_all_saints.introit",
       "node_count": 7
@@ -7819,10 +7819,10 @@
       "title": "Gradual",
       "latin_incipit": "Angelis suis Deus mandavit",
       "rubrics": [
-        "im Votive Masses from Septuagesima to Holy Week the above Gradual is said as far as †, and then the Tract, Benedicite Dominum, page 356. In Votive Masses during Easter-time the Gradual, No. 1, page 355, is said from †, with the additional Verse, No. 3, page 356."
+        "In Votive Masses from Septuagesima to Holy Week the above Gradual is said as far as †, and then the Tract, Benedicite Dominum, page 356. In Votive Masses during Easter-time the Gradual, No. 1, page 355, is said from †, with the additional Verse, No. 3, page 356."
       ],
       "latin_text": "Angelis suis Deus mandavit de te: ut custodiant te in omnibus viis tuis. In manibus portabunt te: ne umquam offendas ad lapidem pedem tuum. † Alleluia, alleluia. Benedicite Domino, omnes virtutes ejus: ministri ejus, qui facitis voluntatem ejus. Alleluia.",
-      "text": "God hath given His Angels charge over thee: that they keep thee in all thy ways. In their hands shall they bear thee up: lest thou ever dash thy foot against a stone. † Alleluia, alleluia. Bless the Lord, all ye His Hosts: ye ministers of His, that do His will Alleluia.",
+      "text": "God hath given His Angels charge over thee: that they keep thee in all thy ways. In their hands shall they bear thee up: lest thou ever dash thy foot against a stone. † Alleluia, alleluia. Bless the Lord, all ye His Hosts: ye ministers of His, that do His will. Alleluia.",
       "citations": [
         {
           "target": "roman-missal:votive.holy_angels.tract",
@@ -7902,6 +7902,9 @@
       "mass_id": "sancti.10_04_st_francis_of_assisi",
       "title": "Introit",
       "latin_incipit": "MIHI autem absit gloriari",
+      "rubrics": [
+        "(In Franciscan Churches &c., a special Mass: see the Appendix, p. 597.)"
+      ],
       "latin_text": "MIHI autem absit gloriari nisi in Cruce Domini nostri Jesu Christi: per quem mihi mundus crucifixus est, et ego mundo. Ps. Voce mea ad Dominum clamavi: voce mea ad Dominum deprecatus sum.",
       "text": "GOD forbid that I should glory, save in the Cross of our Lord Jesus Christ: by Whom the world is crucified unto me, and I unto the world. Ps. I have cried unto the Lord with my voice: with my voice have I made supplication unto Him."
     },
@@ -7915,7 +7918,7 @@
       "id": "roman-missal:sancti.10_04_st_francis_of_assisi.epistle",
       "mass_id": "sancti.10_04_st_francis_of_assisi",
       "title": "Epistle",
-      "text": "BRETHREN: God forbid that I should glory, save in the Cross of our Lord Jesus Christ: by Whom the world is crucified unto me, and I unto the world. For in Christ Jesus neither circumcision availeth any thing, nor uncircumcision, but a new creature. And as many as shall follow this rule, peace upon them, and mercy, and upon the Israel of God. From henceforth let no man be troublesome to me: for I bear in my body the marks of the Lord Jesus. The grace of our Lord Jesus Christ be with your spirit, Brethren. Amen.",
+      "text": "BRETHREN: God forbid that I should glory, save in the Cross of our Lord Jesus Christ, by Whom the world is crucified unto me, and I unto the world. For in Christ Jesus neither circumcision availeth any thing, nor uncircumcision, but a new creature. And as many as shall follow this rule, peace upon them, and mercy, and upon the Israel of God. From henceforth let no man be troublesome to me: for I bear in my body the marks of the Lord Jesus. The grace of our Lord Jesus Christ be with your spirit, Brethren. Amen.",
       "notes": [
         "Epistle: Galatians 6:14-18"
       ],
@@ -7945,7 +7948,7 @@
       "title": "Gradual",
       "latin_incipit": "Os justi meditabitur sapientiam",
       "latin_text": "Os justi meditabitur sapientiam, et lingua ejus loquetur judicium. Lex Dei ejus in corde ipsius: et non supplantabuntur gressus ejus. Allel., allel. Franciscus, pauper et humilis, coelum dives ingreditur: hymnis coelestibus honoratur. Alleluia.",
-      "text": "The mouth of the just shall meditate wisdom, and his tongue shall speak judgment. '\"he law of his God is in his heart: and his steps shall not be supplanted. Allel, alleluia. Francis, poor and humble, enters heaven rich: he is honoured with heavenly songs. Alleluia."
+      "text": "The mouth of the just shall meditate wisdom, and his tongue shall speak judgment. The law of his God is in his heart: and his steps shall not be supplanted. Allel., alleluia. Francis, poor and humble, enters heaven rich: he is honoured with heavenly songs. Alleluia."
     },
     {
       "id": "roman-missal:sancti.10_04_st_francis_of_assisi.gospel",
@@ -8003,11 +8006,11 @@
       "id": "roman-missal:sancti.10_05_sts_placid_and_companions.mass_reference",
       "mass_id": "sancti.10_05_sts_placid_and_companions",
       "title": "Mass Reference",
-      "text": "Mass, Salus autem, page 318, the Collect, Secret, and P. Com. excepted, which are taken from the Mass Sapientiam, page 312.",
+      "text": "Mass, Salus autem, page 313, the Collect, Secret, and P. Com. excepted, which are taken from the Mass Sapientiam, page 312.",
       "citations": [
         {
-          "target": "roman-missal:commune.many_martyrs_supplements.introit_1",
-          "label": "Roman Missal p. 318"
+          "target": "roman-missal:commune.many_martyrs_3.introit",
+          "label": "Roman Missal p. 313"
         },
         {
           "target": "roman-missal:commune.many_martyrs_2.collect",
@@ -8061,8 +8064,8 @@
       "rubrics": [
         "In Dominican Churches, a Special Mass: see page 576."
       ],
-      "latin_text": "GAUDEAMUS omnes in Domino, diem festum celebrantes sub honore beatae Mariae Virginis: de cujus solemnitate gaudent Angeli, et collaudant Filium Dei Ps. Eructavit cor meum verbum bonum: dico ego opera mea Regi.",
-      "text": "LET us all rejoice in the Lord, whilst celebrating this festal day in honour of the blessed Virgin Mary: on whose solemnity the Angels rejoice and praise the Son of God. Ps. My heart hath uttered a good word: I I speak of my works to the King."
+      "latin_text": "GAUDEAMUS omnes in Domino, diem festum celebrantes sub honore beatae Mariae Virginis: de cujus solemnitate gaudent Angeli, et collaudant Filium Dei. Ps. Eructavit cor meum verbum bonum: dico ego opera mea Regi.",
+      "text": "LET us all rejoice in the Lord, whilst celebrating this festal day in honour of the blessed Virgin Mary: on whose solemnity the Angels rejoice and praise the Son of God. Ps. My heart hath uttered a good word: I speak of my works to the King."
     },
     {
       "id": "roman-missal:sancti.10_07_most_holy_rosary.collect",
@@ -8074,7 +8077,7 @@
       "id": "roman-missal:sancti.10_07_most_holy_rosary.lesson",
       "mass_id": "sancti.10_07_most_holy_rosary",
       "title": "Lesson",
-      "text": "The Lord possessed me from the beginning of His ways, before He made any thing, from the beginning. From eternity was I established, and of old, before the earth was made. The depths were not as yet, and I was already conceived. Now, therefore, O children, hearken unto me, Blessed are they that keep my ways. Hear ye instruction, and be ye wise, and refuse it not. Blessed is the man that heareth me, and that watcheth daily at my gates, and waiteth at the posts of my doors. He that shall find me, shall find life, and shall draw salvation from the Lord.",
+      "text": "THE Lord possessed me from the beginning of His ways, before He made any thing, from the beginning. From eternity was I established, and of old, before the earth was made. The depths were not as yet, and I was already conceived. Now, therefore, O children, hearken unto me, Blessed are they that keep my ways. Hear ye instruction, and be ye wise, and refuse it not. Blessed is the man that heareth me, and that watcheth daily at my gates, and waiteth at the posts of my doors. He that shall find me, shall find life, and shall draw salvation from the Lord.",
       "notes": [
         "Lesson: Proverbs 8:22-24; Proverbs 8:32-35"
       ],
@@ -8117,7 +8120,7 @@
       "mass_id": "sancti.10_07_most_holy_rosary",
       "title": "Gradual",
       "latin_incipit": "Propter veritatem et mansuetudinem",
-      "latin_text": "Propter veritatem, et mansuetudinem et justitiam: et deducet te mirabiliter dextera tua. Audi, filia, et vide, et inclina aurem tuam: quia concupivit Rex speciem tuam. Alleluia, alleluia. Solemnitas gloriosae Virginis Mariae, ex semine Abrahae, orta de tribu Juda, clara ex stirpe David. Alleluia.",
+      "latin_text": "Propter veritatem, et mansuetudinem et justitiam: et deducet te mirabiliter dextera tua. Audi, filia, et vide, et inclina aurem tuam: quia concupivit Rex speciem tuam. Alleluia, alleluia. Solemnitas gloriosae Virginis Mariae, ex semine Abrahae, ortae de tribu Juda, clara ex stirpe David. Alleluia.",
       "text": "Because of truth and meekness, and justice: and thy right hand shall lead thee marvellously. Hearken, O daughter, and see, and incline thine ear: for the King hath greatly desired thy beauty. Alleluia, alleluia. It is a festival of the glorious Virgin Mary of the seed of Abraham; sprung from the tribe of Juda, from David's renowned lineage. Alleluia."
     },
     {
@@ -8157,9 +8160,9 @@
       "mass_id": "sancti.10_07_most_holy_rosary",
       "title": "Secret",
       "rubrics": [
-        "Preface No. 10, page 17; substituting 'on this solemnity\" or ''on this festival.\""
+        "Preface No. 10, page 17; substituting \"on this solemnity\" or \"on this festival.\""
       ],
-      "text": "O Thou, we beseech Thee, O Lord, render us fit suitably to offer up these Gifts: and by means of the Mysteries of the most holy Rosary, so to call back to mind the Life, the Passion, and the Glory of Thine only begotten Son, as to be made worthy of His promises: Who with Thee liveth and reigneth &c.",
+      "text": "DO Thou, we beseech Thee, O Lord, render us fit suitably to offer up these Gifts: and by means of the Mysteries of the most holy Rosary, so to call back to mind the Life, the Passion, and the Glory of Thine only begotten Son, as to be made worthy of His promises: Who with Thee liveth and reigneth &c.",
       "citations": [
         {
           "target": "roman-missal:ordo.prefaces.10_blessed_virgin",
@@ -8186,15 +8189,9 @@
       "mass_id": "sancti.10_07_most_holy_rosary",
       "title": "Commemoration Collect",
       "rubrics": [
-        "Commemoration of Sts. Sergius, Bacchus, Marcellus, and Apuleius, Martyrs. The Prayers here following, numbered 1, are of St. Mark; those numbered 2, of Sts. Sergius, &c. The 3rd Prayer is No. 6, page 6."
+        "Commemoration, in Low Masses, of St. Mark, Pope, and of Sts. Sergius, Bacchus, Marcellus, and Apuleius, Martyrs. The Prayers here following, numbered 1, are of St. Mark; those numbered 2, of Sts. Sergius, &c."
       ],
-      "text": "HEARKEN unto our prayers, O Lord: and blessed Mark Thy Confessor and Pontiff interceding, be Thou appeased, and grant us both pardon and peace. Through &c.",
-      "citations": [
-        {
-          "target": "roman-missal:ordo.preparatory.05_additional_collects",
-          "label": "Ordinary of the Mass p. 6"
-        }
-      ]
+      "text": "HEARKEN unto our prayers, O Lord: and blessed Mark Thy Confessor and Pontiff interceding, be Thou appeased, and grant us both pardon and peace. Through &c."
     },
     {
       "id": "roman-missal:sancti.10_07_most_holy_rosary.commemoration_collect_02",
@@ -8206,7 +8203,7 @@
       "id": "roman-missal:sancti.10_07_most_holy_rosary.commemoration_secret",
       "mass_id": "sancti.10_07_most_holy_rosary",
       "title": "Commemoration Secret",
-      "text": "MAY the Offering of Thy holy people be accepted by Thee, O Lord, in honour of Thy Saints: by whose merits they acknowledge to have obtained help in trouble. Through &c."
+      "text": "MAY the Offering of Thy holy people be accepted by Thee, O Lord, in honour of Thy Saints: by whose merits they acknowledge to have obtained help in trouble. Thro'."
     },
     {
       "id": "roman-missal:sancti.10_07_most_holy_rosary.commemoration_secret_02",
@@ -8225,10 +8222,14 @@
       "mass_id": "sancti.10_07_most_holy_rosary",
       "title": "Commemoration Post-Communion (2)",
       "rubrics": [
-        "The Mass of Sts. Sergius, &c., is Sapientiam, page 312, with the Prayers, No. 2, as above."
+        "The Mass of St. Mark is Sacerdotes, p. 325, with the Prayers No. 1 as above. The Mass of Sts. Sergius, &c., is Sapientiam, page 312, with the Prayers, No. 2, as above."
       ],
       "text": "MAY the Sacraments which we have received strengthen us, O Lord: and, by the intercession of Thy holy Martyrs Sergius, Bacchus, Marcellus, and Apuleius, shield us with a heavenly armour against all assailing iniquities.",
       "citations": [
+        {
+          "target": "roman-missal:commune.confessor_bishop_2.introit",
+          "label": "Roman Missal p. 325"
+        },
         {
           "target": "roman-missal:commune.many_martyrs_2.introit",
           "label": "Roman Missal p. 312"
@@ -8239,7 +8240,7 @@
       "id": "roman-missal:sancti.10_08_st_bridget.mass_reference",
       "mass_id": "sancti.10_08_st_bridget",
       "title": "Mass Reference",
-      "text": "Mass, Cognovi, page 348, the Collect and. Epistle excepted.",
+      "text": "Mass, Cognovi, page 348, the Collect and Epistle excepted.",
       "citations": [
         {
           "target": "roman-missal:commune.holy_woman_not_martyr.introit",
@@ -8251,7 +8252,7 @@
       "id": "roman-missal:sancti.10_08_st_bridget.collect",
       "mass_id": "sancti.10_08_st_bridget",
       "title": "Collect",
-      "text": "() LORD our God, Who by Thine only-begotten Son didst unto blessed Bridget disclose the hid: den things of heaven: grant, through her pious intercession, that we Thy servants may rejoice exceedingly in the revelation of Thine everlasting glory. Through the same &c."
+      "text": "O LORD our God, Who by Thine only-begotten Son didst unto blessed Bridget disclose the hidden things of heaven: grant, through her pious intercession, that we Thy servants may rejoice exceedingly in the revelation of Thine everlasting glory. Through the same &c."
     },
     {
       "id": "roman-missal:sancti.10_08_st_bridget.epistle",
@@ -8281,13 +8282,13 @@
       "id": "roman-missal:sancti.10_09_sts_denis_and_companions.collect",
       "mass_id": "sancti.10_09_sts_denis_and_companions",
       "title": "Collect",
-      "text": "O GOD, Who on this day didst give unto blessed Denis, Thy Martyr and Pontiff, the strength to endure his torments with constancy: and Who, for the preaching of Thy glory unto the Gentiles, wert pleased to give him Rusticus and Eleutherius as companions: grant, we beseech Thee, that we, in imitation of them, may, for ihe love of Thee, despise the prosperity of the world, and not dread any of its adversities. Through &c."
+      "text": "O GOD, Who on this day didst give unto blessed Denis, Thy Martyr and Pontiff, the strength to endure his torments with constancy: and Who, for the preaching of Thy glory unto the Gentiles, wert pleased to give him Rusticus and Eleutherius as companions: grant, we beseech Thee, that we, in imitation of them, may, for the love of Thee, despise the prosperity of the world, and not dread any of its adversities. Through &c."
     },
     {
       "id": "roman-missal:sancti.10_09_sts_denis_and_companions.lesson",
       "mass_id": "sancti.10_09_sts_denis_and_companions",
       "title": "Lesson",
-      "text": "IN those days: Paul standing in the midst of the Areopagus, said, Ye men of Athens, I perceive that in all things ye are too superstitious. For passing by, and seeing your idols, I found an altar also, on which was written, To the unknown God. What therefore ye worship without knowing it, that I preach to you. God, Who made the world and all things therein, seeing He is Lord of heaven and earth, dwelleth not in temples made with hands, neither is He served with men's hands, as though he needed any thing, seeing it is He Who giveth to all life, and breath, and all things; and hath made out of one, all mankind, to dwell upon the whole face of the earth, determining appointed times, and the limits of their habitation: that they should seek God, if haply they may feel after Him, or find Him, although He be not far from every one of us. For in Him we live, and move, and are: as some also of your own poets have said, For we are also His offspring. Being therefore the offspring of God, we must not suppose the Godhead to be like unto gold or silver, or stone, the graving of art and the device of man. And God indeed having winked at the times of this ignorance, now declareth unto men, that all should everywhere do penance, because He hath appointed a day wherein He will judge the world in equity, by the Man Whom He hath appointed, giving faith to all, by raising Him up from the dead. And when they had heard of the Resurrection of the Dead, some indeed mocked, but others said, We will hear thee again concerning this matter. So Paul went out from among them. But certain men adhering to him, did believe: among whom was also Dionysius the Areopagite, and a woman named Damaris, and others with them.",
+      "text": "IN those days: Paul standing in the midst of the Areopagus, said, Ye men of Athens, I perceive that in all things ye are too superstitious. For passing by, and seeing your idols, I found an altar also, on which was written, To the unknown God. What therefore ye worship without knowing it, that I preach to you. God, Who made the world and all things therein, seeing He is Lord of heaven and earth, dwelleth not in temples made with hands, neither is He served with men's hands, as though He needed any thing, seeing it is He Who giveth to all life, and breath, and all things; and hath made out of one, all mankind, to dwell upon the whole face of the earth, determining appointed times, and the limits of their habitation: that they should seek God, if haply they may feel after Him, or find Him, although He be not far from every one of us. For in Him we live, and move, and are: as some also of your own poets have said, For we are also His offspring. Being therefore the offspring of God, we must not suppose the Godhead to be like unto gold or silver, or stone, the graving of art and the device of man. And God indeed having winked at the times of this ignorance, now declareth unto men, that all should everywhere do penance, because He hath appointed a day wherein He will judge the world in equity, by the Man Whom He hath appointed, giving faith to all, by raising Him up from the dead. And when they had heard of the Resurrection of the Dead, some indeed mocked, but others said, We will hear thee again concerning this matter. So Paul went out from among them. But certain men adhering to him, did believe: among whom was also Dionysius the Areopagite, and a woman named Damaris, and others with them.",
       "notes": [
         "Lesson: Acts of the Apostles 17:22-34"
       ],
@@ -8353,13 +8354,16 @@
       "id": "roman-missal:sancti.10_09_sts_denis_and_companions.postcommunion",
       "mass_id": "sancti.10_09_sts_denis_and_companions",
       "title": "Post-Communion",
-      "text": "E, who have received Thy Sacraments, beseech Thee, O Lord, that by the intercession of Thy blessed Martyrs, Denis, Rusticus, and Eleutherius, we may advance more and more towards eternal salvation. Through."
+      "text": "WE, who have received Thy Sacraments, beseech Thee, O Lord, that by the intercession of Thy blessed Martyrs, Denis, Rusticus, and Eleutherius, we may advance more and more towards eternal salvation. Through."
     },
     {
       "id": "roman-missal:sancti.10_10_st_francis_borgia.mass_reference",
       "mass_id": "sancti.10_10_st_francis_borgia",
       "title": "Mass Reference",
-      "text": "Mass, Os justi (for Abbots), page 337, the Collect excepted. In the Secret substitute 'Saint Francis' for 'Thy holy Abbot N.'; and in the P. Com., ' blessed Francis' for 'the blessed Abbot N.'",
+      "rubrics": [
+        "(In England, St. Paulinus: see Appendix.)"
+      ],
+      "text": "Mass, Os justi (for Abbots), page 337, the Collect excepted. In the Secret substitute 'Saint Francis' for 'Thy holy Abbot N.'; and in the P. Com., 'blessed Francis' for 'the blessed Abbot N.'",
       "citations": [
         {
           "target": "roman-missal:commune.abbots.introit",
@@ -8372,7 +8376,7 @@
       "mass_id": "sancti.10_10_st_francis_borgia",
       "title": "Collect",
       "rubrics": [
-        "Oct. 12. --In England, St. Wilfrid: see Appendix."
+        "Oct. 12. In England, St. Wilfrid: see Appendix."
       ],
       "text": "O LORD JESUS CHRIST, Who art at once both the pattern and the reward of true humility: we beseech Thee, that as Thou didst enable blessed Francis to become a glorious imitator of Thee in the contempt of earthly honours, so Thou wouldest grant that we may both follow him in that imitation, and also share in his glory. O Thou that livest &c."
     },
@@ -8395,7 +8399,7 @@
       "id": "roman-missal:sancti.10_13_st_edward_the_confessor.collect",
       "mass_id": "sancti.10_13_st_edward_the_confessor",
       "title": "Collect",
-      "text": "O GOD, Who didst crown the blessed King Edward, Thy Confessor, with the glory of everlasting life: make us, we beseech Thee, go to venerate him on earth, as hereafter to reign with him in heaven. Through &c."
+      "text": "O GOD, Who didst crown the blessed King Edward, Thy Confessor, with the glory of everlasting life: make us, we beseech Thee, so to venerate him on earth, as hereafter to reign with him in heaven. Through &c."
     },
     {
       "id": "roman-missal:sancti.10_14_st_callistus_i.introit",
@@ -8446,7 +8450,7 @@
       "id": "roman-missal:sancti.10_14_st_callistus_i.gradual",
       "mass_id": "sancti.10_14_st_callistus_i",
       "title": "Gradual (Reference)",
-      "text": "Gradual, Inveni David, p. 299, but substituting at the V. Amavit.",
+      "text": "Gradual, Inveni David, p. 299, but substituting at † the V. Amavit.",
       "citations": [
         {
           "target": "roman-missal:commune.one_martyr_bishop_1.gradual",
@@ -8486,7 +8490,7 @@
       "id": "roman-missal:sancti.10_14_st_callistus_i.secret",
       "mass_id": "sancti.10_14_st_callistus_i",
       "title": "Secret",
-      "text": "MAY this mystical Oblation benefit us; O Lord: and both set us free from our offences, and confirm us in everlasting salvation. Through &c."
+      "text": "MAY this mystical Oblation benefit us, O Lord: and both set us free from our offences, and confirm us in everlasting salvation. Through &c."
     },
     {
       "id": "roman-missal:sancti.10_14_st_callistus_i.communion",
@@ -8611,7 +8615,7 @@
       "id": "roman-missal:sancti.10_18_st_luke.gradual",
       "mass_id": "sancti.10_18_st_luke",
       "title": "Gradual (Reference)",
-      "text": "Gradual, No. 8, page 296, In omnem terram; with the Gospel, Luke 10, and the Offertory, Mihi autem, No. 1, page 297.",
+      "text": "Gradual, No. 3, page 296, In omnem terram; with the Gospel, Luke 10, and the Offertory, Mihi autem, No. 1, page 297.",
       "citations": [
         {
           "raw": "Luke chap. 10",
@@ -8658,7 +8662,7 @@
       "id": "roman-missal:sancti.10_18_st_luke.postcommunion",
       "mass_id": "sancti.10_18_st_luke",
       "title": "Post-Communion",
-      "text": "GRANT, we beseech Thee, Almighty God, that what we have received from Thy holy Altar, may, by the prayers of blessed Luke Thine Evangelist, sanctify our souls, and so safeguard us from danger, \"Through &c."
+      "text": "GRANT, we beseech Thee, Almighty God, that what we have received from Thy holy Altar, may, by the prayers of blessed Luke Thine Evangelist, sanctify our souls, and so safeguard us from danger. Through &c."
     },
     {
       "id": "roman-missal:sancti.10_19_st_peter_of_alcantara.mass_reference",
@@ -8716,6 +8720,9 @@
       "mass_id": "sancti.10_20_st_john_cantius",
       "title": "Introit",
       "latin_incipit": "Miseratio hominis circa proximum",
+      "rubrics": [
+        "(West. City, Octave-day of St. Edward: Mass as on Oct. 13.)"
+      ],
       "latin_text": "Miseratio hominis circa proximum: misericordia autem Dei super omnem carnem. Qui misericordiam habet, docet, et erudit quasi pastor gregem suum. Ps. Beatus vir qui non abiit in consilio impiorum, et in via peccatorum non stetit: et in cathedra pestilentiae non sedit.",
       "text": "THE compassion of man is towards his neighbour, but the mercy of God is upon all flesh. He that hath mercy; teacheth and correcteth as doth a shepherd his flock. Ps. Blessed is the man that hath not walked in the council of the ungodly, nor stood in the way of sinners: nor sat in the chair of pestilence."
     },
@@ -8729,7 +8736,7 @@
       "id": "roman-missal:sancti.10_20_st_john_cantius.epistle",
       "mass_id": "sancti.10_20_st_john_cantius",
       "title": "Epistle",
-      "text": "So speak ye, and so do, as being to be judged by the law of liberty. For judgment without mercy to him that hath not done mercy: but mercy exalteth itself above judgment. What shall it profit, my brethren, if a man say he hath faith, but hath not works? Shall faith be able to save him? And if a brother or sister be naked, and want daily food, and one of you say to them, Go in peace, be ye warmed and filled: yet give them not those things that are necessary for the body: what shall it profit? So faith also, if it have not works, is dead in itself.",
+      "text": "So speak ye, and so do, as being to be judged by the law of liberty. For judgment without mercy unto him that hath not done mercy: but mercy exalteth itself above judgment. What shall it profit, my brethren, if a man say he hath faith, but hath not works? Shall faith be able to save him? And if a brother or sister be naked, and want daily food, and one of you say to them, Go in peace, be ye warmed and filled: yet give them not those things that are necessary for the body: what shall it profit? So faith also, if it have not works, is dead in itself.",
       "notes": [
         "Epistle: James 2:12-17"
       ],
@@ -8798,7 +8805,7 @@
       "id": "roman-missal:sancti.10_20_st_john_cantius.secret",
       "mass_id": "sancti.10_20_st_john_cantius",
       "title": "Secret",
-      "text": "O Thou, we beseech Thee, O Lord, by the merits of blessed John Thy Confessor, please accept this Sacrifice: and grant that, loving Thee above all things, and all men for Thy sake, we may please Thee in thought and in deed. Through &c."
+      "text": "DO Thou, we beseech Thee, O Lord, by the merits of blessed John Thy Confessor, graciously accept this Sacrifice: and grant that, loving Thee above all things, and all men for Thy sake, we may please Thee in thought and in deed. Through &c."
     },
     {
       "id": "roman-missal:sancti.10_20_st_john_cantius.communion",
@@ -8812,37 +8819,25 @@
       "id": "roman-missal:sancti.10_20_st_john_cantius.postcommunion",
       "mass_id": "sancti.10_20_st_john_cantius",
       "title": "Post-Communion",
-      "text": "E, who have feasted on the sweetness of Thy precious Body and Blood, O Lord, suppliantly entreat Thy clemency, that by the merits and example of blessed John Thy Confessor, we may, by becoming imitators of his charity, become also fellow-sharers of his glory. O Thou that livest &c."
+      "text": "WE, who have feasted on the sweetness of Thy precious Body and Blood, O Lord, suppliantly entreat Thy clemency, that by the merits and example of blessed John Thy Confessor, we may, by becoming imitators of his charity, become also fellow-sharers of his glory. O Thou that livest &c."
     },
     {
       "id": "roman-missal:sancti.10_21_st_hilarion.mass_reference",
       "mass_id": "sancti.10_21_st_hilarion",
       "title": "Mass Reference",
-      "text": "Mass, Loquebar, page 339, excepting the Prayers, which are as for 'Many Virgins who are Martyrs,' page 348; and the Epistle, which is 1 Cor. 7, page 346.",
+      "text": "Mass, Os justi (for Abbots), page 337. Commemoration of Sts. Ursula and her Companions, Virgins and Martyrs. Prayers as for 'Many Virgins who are Martyrs,' page 343. 3rd Prayer, No. 6, page 6.",
       "citations": [
         {
-          "raw": "1 Cor. 7",
-          "label": "1 Corinthians 7",
-          "scheme": "vulgate",
-          "osis": "1Cor",
-          "chapter": 7,
-          "granularity": "chapter",
-          "target": "douay-rheims:1Cor.7",
-          "targets": [
-            "douay-rheims:1Cor.7"
-          ]
+          "target": "roman-missal:commune.abbots.introit",
+          "label": "Roman Missal p. 337"
         },
         {
-          "target": "roman-missal:commune.virgin_martyr_1.introit",
-          "label": "Roman Missal p. 339"
+          "target": "roman-missal:commune.virgin_martyr_2.offertory",
+          "label": "Roman Missal p. 343"
         },
         {
-          "target": "roman-missal:commune.holy_woman_not_martyr.collect",
-          "label": "Roman Missal p. 348"
-        },
-        {
-          "target": "roman-missal:commune.virgin_not_martyr_2.epistle",
-          "label": "Roman Missal p. 346"
+          "target": "roman-missal:ordo.preparatory.05_additional_collects",
+          "label": "Ordinary of the Mass p. 6"
         }
       ]
     },
@@ -8895,14 +8890,14 @@
       "mass_id": "sancti.10_23_most_holy_redeemer",
       "title": "Gradual",
       "latin_incipit": "Omnes gentes quascumque fecisti",
-      "latin_text": "Omnes gentes quascumque fecisti venient: et adorabunt coram te, Domine, et glorificabunt nomen tuum. Quoniam magnus es tu, et faciens mirabilia: tu es Deus solus. Alleluia, alleluia. Deus autem Rex noster ante saecula: operatus est salutem in medio terrae.",
-      "text": "All the nations Thou hast made, shall come: and adore before Thee, O Lord, and glorify Thy Name. For Thou art great, and doest wondrous things: Thou art God alone. Alleluia, alleluia. God is our King before the ages: He hath wrought salvation in the midst of the earth. Alleluia."
+      "latin_text": "Omnes gentes quascumque fecisti venient: et adorabunt coram te, Domine, et glorificabunt nomen tuum. Quoniam magnus es tu, et faciens mirabilia: tu es Deus solus. Alleluia, alleluia. Deus autem Rex noster ante saecula: operatus est salutem in medio terrae. Alleluia.",
+      "text": "All the nations Thou hast made, shall come: and adore before Thee, O Lord, and glorify Thy Name. For Thou art great, and doest wondrous things: Thou art God alone. Alleluia, allel. But God is our King before the ages: He hath wrought salvation in the midst of the earth. Alleluia."
     },
     {
       "id": "roman-missal:sancti.10_23_most_holy_redeemer.gospel",
       "mass_id": "sancti.10_23_most_holy_redeemer",
       "title": "Gospel",
-      "text": "AT that time: Jesus said to Nicodemus, No man hath ascended into heaven, but He that descended from heaven, the Son of Man, Who is in heaven. And as Moses lifted up the serpent in the desert, so must the Son of Man be lifted up: That whosoever believeth in Him may not perish, but have life everlasting. For God sent not his Son into the world, to judge the world, but that the world may be saved by Him. He that believeth in Him is not judged: but he that believeth not, is judged already: because he believeth not in the Name of the only-begotten Son of God.",
+      "text": "AT that time: Jesus said to Nicodemus, No man hath ascended into heaven, but He that descended from heaven, the Son of Man, Who is in heaven. And as Moses lifted up the serpent in the desert, so must the Son of Man be lifted up: That whosoever believeth in Him may not perish, but have life everlasting. For God sent not His Son into the world to judge the world, but that the world may be saved by Him. He that believeth in Him is not judged: but he that believeth not, is judged already: because he believeth not in the Name of the only-begotten Son of God.",
       "notes": [
         "Gospel: John 3:13-15; John 3:17-18"
       ],
@@ -8965,8 +8960,8 @@
       "id": "roman-missal:sancti.10_23_most_holy_redeemer.communion",
       "mass_id": "sancti.10_23_most_holy_redeemer",
       "title": "Communion",
-      "latin_incipit": "Confiteantur Domino misericordia ejus",
-      "latin_text": "Confiteantur Domino misericordia ejus: et mirabilia ejus filiis hominum. Alleluia.",
+      "latin_incipit": "Confiteantur Domino misericordiae ejus",
+      "latin_text": "Confiteantur Domino misericordiae ejus: et mirabilia ejus filiis hominum. Alleluia.",
       "text": "Let the mercies of the Lord give glory to Him: and His wonderful works to the children of men. Alleluia."
     },
     {
@@ -9061,7 +9056,13 @@
       "id": "roman-missal:sancti.10_24_st_raphael.offertory",
       "mass_id": "sancti.10_24_st_raphael",
       "title": "Offertory (Reference)",
-      "text": "Offert. (without alleluia), Secret and Com. as on Sept. 29, p. 595."
+      "text": "Offert. (without alleluia), Secret and Com. as on Sept. 29, p. 525.",
+      "citations": [
+        {
+          "target": "roman-missal:sancti.09_29_st_michael.offertory",
+          "label": "Proper of the Saints p. 525"
+        }
+      ]
     },
     {
       "id": "roman-missal:sancti.10_24_st_raphael.postcommunion",
@@ -9148,13 +9149,13 @@
       "id": "roman-missal:sancti.10_25_sts_chrysanthus_and_daria.postcommunion",
       "mass_id": "sancti.10_25_sts_chrysanthus_and_daria",
       "title": "Post-Communion",
-      "text": "WE, who are filled with these mystical Offerings and we beseech Thee, O Lord, to grant that, by the intercession of Thy holy Martyrs Chrysanthus and Daria, we may obtain a spiritual effect to the temporal act we have performed. Through &c."
+      "text": "WE, who are filled with these mystical Offerings and joys, beseech Thee, O Lord, to grant that, by the intercession of Thy holy Martyrs Chrysanthus and Daria, we may obtain a spiritual effect to the temporal act we have performed. Through &c."
     },
     {
       "id": "roman-missal:sancti.10_26_st_evaristus.mass_reference",
       "mass_id": "sancti.10_26_st_evaristus",
       "title": "Mass Reference",
-      "text": "Mass, Statuit, page 298. Oct. 21.",
+      "text": "Mass, Statuit, page 298.",
       "citations": [
         {
           "target": "roman-missal:commune.one_martyr_bishop_1.introit",
@@ -9181,7 +9182,7 @@
       "id": "roman-missal:sancti.10_27_vigil_of_sts_simon_and_jude.collect",
       "mass_id": "sancti.10_27_vigil_of_sts_simon_and_jude",
       "title": "Collect",
-      "text": "GRANT, we beseech Thee, Almighty God, that even as we approach the glorious birthday to heaven of Thine Apostles Simon and Jude: so they also may approach Thy Majesty, and implore for us the grace to render ourselves worthy of Thy benefits. Through &c. For 2nd and 3rd. Prayers, see 'Vigils,' page 5.",
+      "text": "GRANT, we beseech Thee, Almighty God, that even as we approach the glorious birthday to heaven of Thine Apostles Simon and Jude: so they also may approach Thy Majesty, and implore for us the grace to render ourselves worthy of Thy benefits. Through &c. For 2nd and 3rd Prayers, see 'Vigils,' page 5.",
       "citations": [
         {
           "target": "roman-missal:ordo.preparatory.05_additional_collects",
@@ -9393,12 +9394,12 @@
       "id": "roman-missal:sancti.10_31_vigil_of_all_saints.introit",
       "mass_id": "sancti.10_31_vigil_of_all_saints",
       "title": "Introit",
-      "latin_incipit": "JUDICANT gentes et dominantur",
+      "latin_incipit": "JUDICANT Sancti gentes et",
       "rubrics": [
-        "See Notes V., Cl. 4, p. xiii; VI., Cl. 2, p. xv; VIII, p. xvii."
+        "See Notes V., Cl. 4, p. xiii; VI., Cl. 2, p. xv; VIII., p. xvii."
       ],
-      "latin_text": "JUDICANT gentes, et dominantur: et regnabit Dominus Deus illorum in perpetuum. Ps. Exultate, justi, in Domino: rectos decet collaudatio.",
-      "text": "THE Saints judge the nations, and rule over the people: and the Lord their God reign for ever. Ps. Rejoice in the Lord, ye just: praise becometh the upright."
+      "latin_text": "JUDICANT Sancti gentes, et dominantur populis: et regnabit Dominus Deus illorum in perpetuum. Ps. Exultate, justi, in Domino: rectos decet collaudatio.",
+      "text": "THE Saints judge the nations, and rule over the people: and the Lord their God shall reign for ever. Ps. Rejoice in the Lord, ye just: praise becometh the upright."
     },
     {
       "id": "roman-missal:sancti.10_31_vigil_of_all_saints.collect",
@@ -9407,7 +9408,7 @@
       "rubrics": [
         "Gloria in excelsis is not said."
       ],
-      "text": "O LORD our God, multiply upon us Thy grace: and grant that by our holy profession, we may follow on to the joy of those whose glorious solemnity we anticipate. Through &c. For other Collects, see ' Vigils,' p. 5.",
+      "text": "O LORD our God, multiply upon us Thy grace: and grant that by our holy profession, we may follow on to the joy of those whose glorious solemnity we anticipate. Through &c. For other Collects, see 'Vigils,' p. 5.",
       "citations": [
         {
           "target": "roman-missal:ordo.preparatory.05_additional_collects",
@@ -9518,8 +9519,8 @@
       "mass_id": "sancti.11_01_all_saints",
       "title": "Introit",
       "latin_incipit": "GAUDEAMUS omnes in Domino",
-      "latin_text": "GAUDEAMUS omnes in Domino, diem festum celebrantes sub honore Sanctorum omnium: de quorum solemnitate gaudent Angeli et collaudant Filium Dei Ps, Exultate, justi, in Domino: rectos decet collaudatio.",
-      "text": "LET us all rejoice in the Lord, whilst celebrating this feast in honour of all the Saints: at whose solemnity the Angels rejoice, and praise the Son of God. Ps. Rejoice in the Lord, ye just praise becometh the upright."
+      "latin_text": "GAUDEAMUS omnes in Domino, diem festum celebrantes sub honore Sanctorum omnium: de quorum solemnitate gaudent Angeli et collaudant Filium Dei. Ps. Exultate, justi, in Domino: rectos decet collaudatio.",
+      "text": "LET us all rejoice in the Lord, whilst celebrating this feast in honour of all the Saints: at whose solemnity the Angels rejoice, and praise the Son of God. Ps. Rejoice in the Lord, ye just: praise becometh the upright."
     },
     {
       "id": "roman-missal:sancti.11_01_all_saints.collect",
@@ -9566,8 +9567,8 @@
       "mass_id": "sancti.11_01_all_saints",
       "title": "Gradual",
       "latin_incipit": "Timete Dominum omnes Sancti",
-      "latin_text": "Timete Dominum, omnes Sancti ejus: quoniam nihil deest timentibus eum. Inquirentes autem Dominum non deficient omni bono. Alleluia, alleluia. Venite ad me omnes qui laboratis, et onerati estis: et ego reficiam vos. Alleluia.",
-      "text": "O fear the Lord, all ye His Saints: for there is no want unto them that fear Him. But they that seek the Lord shall not want any good. Alleluia, alleluia. Come unto me, all ye that labour and are heavy laden: and I will refresh you. Alleluia."
+      "latin_text": "Timete Dominum, omnes Sancti ejus: quoniam nihil deest timentibus eum. Inquirentes autem Dominum non deficient omni bono. Allel., allel. Venite ad me omnes qui laboratis, et onerati estis: et ego reficiam vos. Alleluia.",
+      "text": "O fear the Lord, all ye His Saints: for there is no want unto them that fear Him. But they that seek the Lord shall not want any good. Alleluia, allel. Come unto me, all ye that labour and are heavy laden: and I will refresh you. Alleluia."
     },
     {
       "id": "roman-missal:sancti.11_01_all_saints.gospel",
@@ -9672,7 +9673,7 @@
       "id": "roman-missal:sancti.11_04_st_charles_borromeo.collect",
       "mass_id": "sancti.11_04_st_charles_borromeo",
       "title": "Collect",
-      "text": "LET the watchful care of blessed Charles, Thy Confessor and Pontiff, be a continual protection unto Thy Church: that even as his pastoral solicitude brought him glory, so his intercession may ever keep us fervent in Thy love. Through, &c."
+      "text": "LET the watchful care of blessed Charles, Thy Confessor and Pontiff, continue to be a protection unto Thy Church: that even as his pastoral solicitude brought him glory, so his intercession may ever keep us fervent in Thy love. Through, &c."
     },
     {
       "id": "roman-missal:sancti.11_04_st_charles_borromeo.commemoration_collect",
@@ -9859,11 +9860,15 @@
       "id": "roman-missal:sancti.11_10_st_andrew_avellino.commemoration_secret",
       "mass_id": "sancti.11_10_st_andrew_avellino",
       "title": "Commemoration Secret (Reference)",
-      "text": "Secret, We offer, and P. Com., Grant us, page 318. The Mass of these Saints is: Introit No. 5, p. 316, Clamaverunt. Prayers as above. Epistle, as on 4th Sunday after Pentecost, p. 235. Gradual, No. 5, p. 320, Vindica, with V. at +, altered to Pretiosa. Gospel, No. 4, p. 321. Offert., No. 2, and Comm., No. 3, p. 322. (In England, Commem. also of St. Justus, Bp. of Canterbury, from Mass Sacerdotes, page 325.)",
+      "text": "Secret, We offer, and P. Com., Grant us, page 313. The Mass of these Saints is: Introit No. 5, p. 316, Clamaverunt. Prayers as above. Epistle, as on 4th Sunday after Pentecost, p. 235. Gradual, No. 5, p. 320, Vindica, with V. at †, altered to Pretiosa. Gospel, No. 4, p. 321. Offert., No. 2, and Comm., No. 3, p. 322.",
       "citations": [
         {
-          "target": "roman-missal:commune.many_martyrs_supplements.introit_1",
-          "label": "Roman Missal p. 318"
+          "target": "roman-missal:commune.many_martyrs_2.secret",
+          "label": "Roman Missal p. 313"
+        },
+        {
+          "target": "roman-missal:commune.many_martyrs_2.postcommunion",
+          "label": "Roman Missal p. 313"
         },
         {
           "target": "roman-missal:commune.many_martyrs_supplements.introit_5",
@@ -9888,10 +9893,6 @@
         {
           "target": "roman-missal:commune.many_martyrs_supplements.communion_3",
           "label": "Roman Missal p. 322"
-        },
-        {
-          "target": "roman-missal:commune.confessor_bishop_2.introit",
-          "label": "Roman Missal p. 325"
         }
       ]
     },
@@ -9936,7 +9937,7 @@
       "mass_id": "sancti.11_11_st_martin_of_tours",
       "title": "Gradual",
       "latin_incipit": "Ecce Sacerdos magnus qui",
-      "latin_text": "Ecce Sacerdos magnus: qui in diebus suis placuit Deo. Non est inventus similis illi: qui conservaret legem Excelsi. Alleluia, alleluia. Beatus vir, Sanctus Martinus Urbis Turonis Episcopus requievit: quem susceperunt Angeli atque Archangeli, Throni, Dominationes et Virtutes. Alleluia.",
+      "latin_text": "Ecce Sacerdos magnus: qui in diebus suis placuit Deo. Non est inventus similis illi: qui conservaret legem Excelsi. Alleluia, allel. Beatus vir, Sanctus Martinus Urbis Turonis Episcopus requievit: quem susceperunt Angeli atque Archangeli, Throni, Dominationes et Virtutes. Alleluia.",
       "text": "Behold a great Priest: who in his days pleased God. There was not found one like him: that kept the law of the Most High. Alleluia, alleluia. That blessed man, Saint Martin, Bishop of Tours-city, went to his rest: him Angels and Archangels, Thrones, Dominations, and Powers received into heaven. Alleluia."
     },
     {
@@ -10091,13 +10092,13 @@
       "id": "roman-missal:sancti.11_14_st_josaphat.collect",
       "mass_id": "sancti.11_14_st_josaphat",
       "title": "Collect",
-      "text": "STIR up in Thy Church, we beseech Thee, O Lord, that Spirit, which so filled blessed Josaphat Thy Martyr and Pontiff, that he laid down his life for the sheep: that, by his intercession, we likewise, moved and strengthened by that Spirit, may not fear to lay down our lives for the brethren, Through our Lord, in the unity of the same Holy Ghost c."
+      "text": "STIR up in Thy Church, we beseech Thee, O Lord, that Spirit, which so filled blessed Josaphat Thy Martyr and Pontiff, that he laid down his life for the sheep: that, by his intercession, we likewise, moved and strengthened by that Spirit, may not fear to lay down our lives for the brethren. Through our Lord... in the unity of the same Holy Ghost &c."
     },
     {
       "id": "roman-missal:sancti.11_14_st_josaphat.epistle",
       "mass_id": "sancti.11_14_st_josaphat",
       "title": "Epistle (Reference)",
-      "text": "Epistle, Heb. 5, Brethren, Every High Priest, page 68.",
+      "text": "Epistle, Heb. 5, Brethren, Every High Priest, page 63.",
       "citations": [
         {
           "raw": "Heb. 5",
@@ -10112,8 +10113,8 @@
           ]
         },
         {
-          "target": "roman-missal:circumcision.epistle",
-          "label": "Proper of the Season p. 68"
+          "target": "roman-missal:st_thomas_of_canterbury.epistle",
+          "label": "Proper of the Season p. 63"
         }
       ]
     },
@@ -10173,7 +10174,7 @@
       "title": "Communion",
       "latin_incipit": "Ego sum pastor bonus",
       "latin_text": "Ego sum pastor bonus: et cognosco oves meas, et cognoscunt me meae.",
-      "text": "I am the Good Shepherd: and I know my sheep, and mine know ie."
+      "text": "I am the Good Shepherd: and I know my sheep, and mine know me."
     },
     {
       "id": "roman-missal:sancti.11_14_st_josaphat.postcommunion",
@@ -10206,7 +10207,10 @@
       "id": "roman-missal:sancti.11_17_st_gregory_the_wonderworker.mass_reference",
       "mass_id": "sancti.11_17_st_gregory_the_wonderworker",
       "title": "Mass Reference",
-      "text": "Mass, Statuit, page 323; the Gospel excepted, which is Mark 11 page 361, as far as the asterisk only.",
+      "rubrics": [
+        "(In England, St. Hugh of Lincoln: see Appendix.)"
+      ],
+      "text": "Mass, Statuit, page 323; the Gospel excepted, which is Mark 11, page 361, as far as the asterisk only.",
       "citations": [
         {
           "raw": "Mark chap. 11",
@@ -10234,7 +10238,7 @@
       "id": "roman-missal:sancti.11_18_dedication_of_sts_peter_and_paul.mass_reference",
       "mass_id": "sancti.11_18_dedication_of_sts_peter_and_paul",
       "title": "Mass Reference",
-      "text": "THE WALLS. Mass, Terribilis, page 351.",
+      "text": "Mass, Terribilis, page 351.",
       "citations": [
         {
           "target": "roman-missal:commune.dedication_of_church_day.intro",
@@ -10247,7 +10251,7 @@
       "mass_id": "sancti.11_19_st_elizabeth_of_hungary",
       "title": "Mass Reference",
       "rubrics": [
-        "(Mass for Franciscan. Churches, page 601 A.)"
+        "(Mass for Franciscan Churches, page 601A.)"
       ],
       "text": "Mass, Cognovi, page 348, the Collect excepted.",
       "citations": [
@@ -10262,9 +10266,9 @@
       "mass_id": "sancti.11_19_st_elizabeth_of_hungary",
       "title": "Collect",
       "rubrics": [
-        "Commemoration of St. Pontian, Pope and Martyr, from the Mass Statuit, page 208. The Mass of St. Pontian is Statuit, page 298, but with Gospel, Matt. 10, page 305."
+        "Commemoration of St. Pontian, Pope and Martyr, from the Mass Statuit, page 298. The Mass of St. Pontian is Statuit, page 298, but with Gospel, Matt. 10, page 305."
       ],
-      "text": "O Thou, in Thy mercy, O God, enlighten the hearts of Thy faithful people; and by the glorious prayers of blessed Elizabeth, teach us to despise the prosperity of the world, and ever to rejoice in Thy heavenly comfort. Through &c.",
+      "text": "DO Thou, in Thy mercy, O God, enlighten the hearts of Thy faithful people; and by the glorious prayers of blessed Elizabeth, teach us to despise the prosperity of the world, and ever to rejoice in Thy heavenly comfort. Through &c.",
       "citations": [
         {
           "raw": "Matt. 10",
@@ -10277,10 +10281,6 @@
           "targets": [
             "douay-rheims:Matt.10"
           ]
-        },
-        {
-          "target": "roman-missal:pentecost.collect",
-          "label": "Proper of the Season p. 208"
         },
         {
           "target": "roman-missal:commune.one_martyr_bishop_1.introit",
@@ -10317,11 +10317,15 @@
       "id": "roman-missal:sancti.11_21_presentation_bvm.mass_reference",
       "mass_id": "sancti.11_21_presentation_bvm",
       "title": "Mass Reference",
-      "text": "provided. In the Preface, No. 10, page 17, insert, 'on the Presentation.'",
+      "text": "Mass, Salve, No. V., page 290, but with the proper Collect there provided. In the Preface, No. 10, page 17, insert, 'on the Presentation.'",
       "citations": [
         {
           "target": "roman-missal:ordo.prefaces.10_blessed_virgin",
           "label": "Preface, No. 10, page 17, insert, 'on the Presentation"
+        },
+        {
+          "target": "roman-missal:commune.bvm_pentecost_to_advent.introit",
+          "label": "Roman Missal p. 290"
         }
       ]
     },
@@ -10435,14 +10439,14 @@
       "id": "roman-missal:sancti.11_23_st_clement_i.collect",
       "mass_id": "sancti.11_23_st_clement_i",
       "title": "Collect",
-      "text": "O GOD, Who dost gladden us by the yearly solemnity of blessed Clement Thy Martyr and Pontiff: grant graciously, that we who celebrate his heavenly birthday, may likewise imitate his constancy in suffering Through &c."
+      "text": "O GOD, Who dost gladden us by the yearly solemnity of blessed Clement Thy Martyr and Pontiff: grant graciously, that we who celebrate his heavenly birthday, may likewise imitate his constancy in suffering. Through &c."
     },
     {
       "id": "roman-missal:sancti.11_23_st_clement_i.commemoration_collect",
       "mass_id": "sancti.11_23_st_clement_i",
       "title": "Commemoration Collect",
       "rubrics": [
-        "Commem. of St. Felicity. Martyr."
+        "Commem. of St. Felicity, Martyr."
       ],
       "text": "GRANT, we beseech Thee, Almighty God, that celebrating the solemnities of blessed Felicity Thy Martyr, we may be protected by her merits and prayers. Through &c."
     },
@@ -10463,8 +10467,8 @@
       "mass_id": "sancti.11_23_st_clement_i",
       "title": "Gradual",
       "latin_incipit": "Juravit Dominus et non",
-      "latin_text": "Juravit Dominus, et non poenitebit eum: Tu es Sacerdos in aeternum secundum ordinem Melchisedech. Dixit Dominus Domino meo: Sede a dextris meis. Alleluia, alleluia. Hic est Sacerdos, quem coronavit Dominus. Alleluia.",
-      "text": "The Lord hath sworn, and will not repent: Thou art a Priest for ever, after the order of Melchisedech. The Lord said unto my Lord: Sit Thou at my right hand. Alleluia, alleluia. This is a Priest whom the Lord hath crowned. Alleluia."
+      "latin_text": "Juravit Dominus, et non poenitebit eum: Tu es Sacerdos in aeternum secundum ordinem Melchisedech. Dixit Dominus Domino meo: Sede a dextris meis. Alleluia, allel. Hic est Sacerdos, quem coronavit Dominus. Alleluia.",
+      "text": "The Lord hath sworn, and will not repent: Thou art a Priest for ever, after the order of Melchisedech. The Lord said unto my Lord: Sit Thou at my right hand. Allel., allel. This is a Priest whom the Lord hath crowned. Alleluia."
     },
     {
       "id": "roman-missal:sancti.11_23_st_clement_i.gospel",
@@ -10656,7 +10660,7 @@
       "id": "roman-missal:sancti.11_26_st_silvester_abbot.secret",
       "mass_id": "sancti.11_26_st_silvester_abbot",
       "title": "Secret",
-      "text": "WE who now reverently offer these Gifts unto Thy Divine Majesty, beseech Thee, O Lord, to grant that we, having by a pious preparation of mind and a fitting purity of heart become imitators of blessed Silvester the Abbot, may receive devoutly the Body and Blood of Thy Son: Who with Thee liveth &c.",
+      "text": "WE, who now reverently offer these Gifts unto Thy Divine Majesty, beseech Thee, O Lord, to grant that we, having by a pious preparation of mind and a fitting purity of heart become imitators of blessed Silvester the Abbot, may receive devoutly the Body and Blood of Thy Son: Who with Thee liveth &c.",
       "notes": [
         "Transcribed from the 1910 Fifteenth Edition R. and T. Washbourne sibling scan (p. 552) for the single spread omitted by the Twenty-first Edition camera scan."
       ]

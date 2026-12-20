@@ -1879,6 +1879,49 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         self.assertIn("page 343", by_id["sancti.11_22_st_cecilia.lesson"]["text"])
         self.assertTrue(by_id["sancti.11_22_st_cecilia.gradual"]["text"].endswith("Lord. Alleluia."))
 
+        # PR #76 primary-scan visual-audit regressions (Oct-Nov)
+        self.assertEqual(
+            by_id["sancti.10_21_st_hilarion.mass_reference"]["text"],
+            "Mass, Os justi (for Abbots), page 337. Commemoration of Sts. Ursula and her Companions, Virgins and Martyrs. Prayers as for 'Many Virgins who are Martyrs,' page 343. 3rd Prayer, No. 6, page 6.",
+        )
+        self.assertEqual(
+            by_id["sancti.11_21_presentation_bvm.mass_reference"]["text"],
+            "Mass, Salve, No. V., page 290, but with the proper Collect there provided. In the Preface, No. 10, page 17, insert, 'on the Presentation.'",
+        )
+        self.assertEqual(
+            by_id["sancti.11_18_dedication_of_sts_peter_and_paul.mass_reference"]["text"],
+            "Mass, Terribilis, page 351.",
+        )
+        self.assertEqual(
+            by_id["sancti.10_26_st_evaristus.mass_reference"]["text"],
+            "Mass, Statuit, page 298.",
+        )
+        self.assertIn("JUDICANT Sancti gentes, et dominantur populis:", by_id["sancti.10_31_vigil_of_all_saints.introit"]["latin_text"])
+        self.assertIn("Lord their God shall reign for ever.", by_id["sancti.10_31_vigil_of_all_saints.introit"]["text"])
+        self.assertIn("see 'Vigils,' p. 5.", by_id["sancti.10_31_vigil_of_all_saints.collect"]["text"])
+        self.assertIn("continue to be a protection unto Thy Church", by_id["sancti.11_04_st_charles_borromeo.collect"]["text"])
+        self.assertIn("ortae de tribu Juda", by_id["sancti.10_07_most_holy_rosary.gradual"]["latin_text"])
+        self.assertIn('substituting "on this solemnity" or "on this festival."', by_id["sancti.10_07_most_holy_rosary.secret"]["rubrics"][0])
+        self.assertTrue(by_id["sancti.10_07_most_holy_rosary.secret"]["text"].startswith("DO Thou, we beseech Thee"))
+        self.assertNotIn("3rd Prayer", " ".join(by_id["sancti.10_07_most_holy_rosary.commemoration_collect"].get("rubrics", [])))
+        self.assertIn("St. Mark is Sacerdotes, p. 325", " ".join(by_id["sancti.10_07_most_holy_rosary.commemoration_postcommunion_02"].get("rubrics", [])))
+        self.assertIn("I speak of my works", by_id["sancti.10_07_most_holy_rosary.introit"]["text"])
+        self.assertIn("Filium Dei. Ps.", by_id["sancti.10_07_most_holy_rosary.introit"]["latin_text"])
+        self.assertIn("page 313", by_id["sancti.10_05_sts_placid_and_companions.mass_reference"]["text"])
+        self.assertIn("Gradual, No. 3, page 296", by_id["sancti.10_18_st_luke.gradual"]["text"])
+        self.assertIn("from danger. Through &c.", by_id["sancti.10_18_st_luke.postcommunion"]["text"])
+        self.assertIn("graciously accept this Sacrifice:", by_id["sancti.10_20_st_john_cantius.secret"]["text"])
+        self.assertTrue(by_id["sancti.10_20_st_john_cantius.postcommunion"]["text"].startswith("WE, who have feasted"))
+        self.assertIn("Oct. 13.", " ".join(by_id["sancti.10_20_st_john_cantius.introit"].get("rubrics", [])))
+        self.assertIn("p. 525.", by_id["sancti.10_24_st_raphael.offertory"]["text"])
+        self.assertIn("mystical Offerings and joys, beseech Thee", by_id["sancti.10_25_sts_chrysanthus_and_daria.postcommunion"]["text"])
+        self.assertIn("page 313.", by_id["sancti.11_10_st_andrew_avellino.commemoration_secret"]["text"])
+        self.assertNotIn("St. Justus", by_id["sancti.11_10_st_andrew_avellino.commemoration_secret"]["text"])
+        self.assertIn("page 63.", by_id["sancti.11_14_st_josaphat.epistle"]["text"])
+        self.assertIn("and mine know me.", by_id["sancti.11_14_st_josaphat.communion"]["text"])
+        self.assertIn("page 298.", " ".join(by_id["sancti.11_19_st_elizabeth_of_hungary.collect"].get("rubrics", [])))
+        self.assertIn("WE, who now reverently offer", by_id["sancti.11_26_st_silvester_abbot.secret"]["text"])
+
         # Option A skipped-spread pp. 552-552A archival notes and clean citations
         crys_sec = by_id["sancti.11_24_st_john_of_the_cross.commemoration_secret"]
         self.assertEqual(

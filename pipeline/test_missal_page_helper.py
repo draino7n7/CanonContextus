@@ -819,6 +819,98 @@ class TestStrictAuditorsAndWashbourneDiff(unittest.TestCase):
             [],
         )
 
+    def test_pr76_hardened_audit_rules_catch_oct_nov_defect_classes(self) -> None:
+        bad_payload = [
+            {
+                "division": "sancti",
+                "nodes": [
+                    {
+                        "id": "roman-missal:sancti.10_07_sample.secret",
+                        "mass_id": "sancti.10_07_sample",
+                        "title": "Secret",
+                        "text": "O Thou, we beseech Thee, O Lord, render us fit.",
+                        "rubrics": ["substituting 'on this solemnity\" or ''on this festival.\""],
+                    },
+                    {
+                        "id": "roman-missal:sancti.10_09_sample.postcommunion",
+                        "mass_id": "sancti.10_09_sample",
+                        "title": "Post-Communion",
+                        "text": "E, who have received Thy Sacraments, for ihe love of Thee.",
+                    },
+                    {
+                        "id": "roman-missal:sancti.10_08_sample.collect",
+                        "mass_id": "sancti.10_08_sample",
+                        "title": "Collect",
+                        "text": "() LORD our God, I I speak of my works, Ghost c. ' blessed Francis'.",
+                    },
+                    {
+                        "id": "roman-missal:sancti.11_21_sample.mass_reference",
+                        "mass_id": "sancti.11_21_sample",
+                        "title": "Mass Reference",
+                        "text": "provided. In the Preface, No. 10, page 17, insert, 'on the Presentation.'",
+                        "rubrics": ["im Votive Masses"],
+                    },
+                    {
+                        "id": "roman-missal:sancti.11_14_sample.communion",
+                        "mass_id": "sancti.11_14_sample",
+                        "title": "Communion",
+                        "text": "I know mine, and mine know ie.",
+                    },
+                    {
+                        "id": "roman-missal:sancti.10_04_sample.gradual",
+                        "mass_id": "sancti.10_04_sample",
+                        "title": "Gradual",
+                        "text": "'\"he law of his God is in his heart.",
+                    },
+                ],
+            }
+        ]
+        cats = {
+            (h.node_id, h.field, h.category)
+            for h in missal_page_helper.audit_strict_findings(bad_payload)
+        }
+        self.assertIn(("roman-missal:sancti.10_07_sample.secret", "text", "missing-dropcap"), cats)
+        self.assertIn(("roman-missal:sancti.10_07_sample.secret", "rubrics", "stray-double-quote"), cats)
+        self.assertIn(("roman-missal:sancti.10_09_sample.postcommunion", "text", "missing-dropcap"), cats)
+        self.assertIn(("roman-missal:sancti.10_09_sample.postcommunion", "text", "ocr-typo-word"), cats)
+        self.assertIn(("roman-missal:sancti.10_08_sample.collect", "text", "empty-parens-dropcap"), cats)
+        self.assertIn(("roman-missal:sancti.10_08_sample.collect", "text", "repeated-word"), cats)
+        self.assertIn(("roman-missal:sancti.10_08_sample.collect", "text", "missing-ampersand-etc"), cats)
+        self.assertIn(("roman-missal:sancti.10_08_sample.collect", "text", "space-after-open-quote"), cats)
+        self.assertIn(("roman-missal:sancti.11_21_sample.mass_reference", "text", "lowercase-start"), cats)
+        self.assertIn(("roman-missal:sancti.11_21_sample.mass_reference", "rubrics", "ocr-typo-word"), cats)
+        self.assertIn(("roman-missal:sancti.11_14_sample.communion", "text", "ocr-typo-word"), cats)
+        self.assertIn(("roman-missal:sancti.10_04_sample.gradual", "text", "stray-double-quote"), cats)
+
+        # Clean mass_reference and valid apostrophe forms must pass cleanly.
+        clean_payload = [
+            {
+                "division": "sancti",
+                "nodes": [
+                    {
+                        "id": "roman-missal:sancti.11_21_clean.mass_reference",
+                        "mass_id": "sancti.11_21_clean",
+                        "title": "Mass Reference",
+                        "text": "Mass, Salve, No. V., page 290. See 'Notes,' and the Apostles' prayer.",
+                    },
+                    {
+                        "id": "roman-missal:sancti.10_20_clean.secret",
+                        "mass_id": "sancti.10_20_clean",
+                        "title": "Secret",
+                        "text": "DO Thou, we beseech Thee, O Lord, graciously accept this Sacrifice. Through &c.",
+                        "rubrics": ['Preface No. 10, page 17; substituting "on this solemnity" or "on this festival."'],
+                    },
+                    {
+                        "id": "roman-missal:sancti.07_24_clean.gospel",
+                        "mass_id": "sancti.07_24_clean",
+                        "title": "Gospel (Reference)",
+                        "text": "page 298, Vos qui secuti.",
+                    },
+                ],
+            }
+        ]
+        self.assertEqual(missal_page_helper.audit_strict_findings(clean_payload), [])
+
     def test_diff_against_washbourne_text_flags_ocr_word_and_digit_swaps(self) -> None:
         washbourne = (
             "O God, who to the Three Children didst render harmless the flames of fire graciously grant. "

@@ -6791,9 +6791,9 @@ SANCTI_ENGLISH_WORDS = frozenset(
     SANCTI_ENGLISH_WORDS
     | {
         "agricola", "apuleius", "arduous", "beverley", "camera", "carpophorus", "flowered",
-        "fructify", "haply", "hereford", "hindrances", "intercessors", "lineage", "loftiest",
+        "fructify", "haply", "hereford", "hindrances", "hugh", "intercessors", "lineage", "lincoln", "loftiest",
         "metropolitan", "nympha", "respecting", "respicius", "reuben", "righteously",
-        "rusticus", "severianus", "severus", "sibling", "summit", "transcribed", "victorinus",
+        "rusticus", "severianus", "severus", "sibling", "summit", "thro", "transcribed", "victorinus",
         "washbourne", "wilfrid", "winefride",
     }
 )
@@ -6813,7 +6813,7 @@ SANCTI_LATIN_WORDS = frozenset(
         "reficiam", "requievit", "rivos", "rosam", "satiavit", "sinum", "solemnitas", "stirpe",
         "supereffluentem", "susceperunt", "tribu", "turonis", "urbis", "vestimento", "vestivi",
         "videbunt", "vocabuntur", "rosa", "vias", "dominationes", "coelestibus",
-        "coelum", "saecula", "operibus", "ortam", "orta", "clara", "exaltabitur", "cornu",
+        "coelum", "saecula", "operibus", "ortam", "orta", "ortae", "clara", "exaltabitur", "cornu",
         "melchisedech", "sed", "non", "est", "quos", "munera", "accepta", "altare", "meum",
         "deficient", "sermones", "omnis", "spes", "vitae", "virtutis", "viae", "gratia",
         "veritatis", "quasi", "liliis", "lilium", "odorem", "date", "et", "in", "suis",
