@@ -40,9 +40,9 @@ from versification import VersificationCatalog  # noqa: E402
 
 WORK_SLUG = "roman-missal"
 REPO_ROOT = Path(__file__).resolve().parent.parent  # overridden by --repo-root in main()
-# (slice, months) pairs emitted so far; None means the whole slice. Slices 3b (Apr)
-# and 4 (May to Jun) are ingested by follow-up issues.
-SANCTI_EMITTED_SLICES: Tuple[Tuple[int, Optional[Tuple[str, ...]]], ...] = ((1, None), (2, None), (3, ("03",)))
+# (slice, months) pairs emitted so far; None means the whole slice. Slice 4 (May to Jun)
+# is ingested by a follow-up issue.
+SANCTI_EMITTED_SLICES: Tuple[Tuple[int, Optional[Tuple[str, ...]]], ...] = ((1, None), (2, None), (3, None))
 WORK_TITLE = "The Roman Missal (1913/1920 Westminster Edition)"
 EDITION_DESC = (
     "The Roman Missal Adapted to the Use of the Laity from the Missale Romanum, "
@@ -1407,7 +1407,7 @@ def run_ocr_audit(
     issues: List[str] = []
     suspicious_chars = re.compile(r"[\u2014\u2013<>\\|^~•»«_\ufffd#$£]")
     digit_noise = re.compile(
-        r"\b(?!(?:[1-9]\d*(?:st|nd|rd|th)|[12]d|d[12][ao]?|d2a|n\d+|628a|192a|470b|570c|607a|616a|romanmissaladapt00unknuoft))\w*\d\w*\b",
+        r"\b(?!(?:[1-9]\d*(?:st|nd|rd|th)|[12]d|d[12][ao]?|d2a|n\d+|628a|192a|470b|570c|607a|607b|616a|romanmissaladapt00unknuoft))\w*\d\w*\b",
         re.IGNORECASE,
     )
     roman_page_ref_re = re.compile(
@@ -1530,7 +1530,7 @@ def run_ocr_audit(
                             pos, cpk, _ctitle, _cbody, _cch = split_hit
                             frag = s[pos : pos + 100]
                             if not re.search(
-                                r"\b(?:as\s+on|as\s+in|page\s+\d+|p\.\s*\d+|always\s+taken\s+from|vary\s+each\s+Sunday)\b",
+                                r"\b(?:as\s+on|as\s+in|as\s+below|page\s+\d+|p\.\s*\d+|always\s+taken\s+from|vary\s+each\s+Sunday)\b",
                                 frag,
                                 re.IGNORECASE,
                             ):

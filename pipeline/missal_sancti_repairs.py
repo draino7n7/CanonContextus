@@ -512,6 +512,21 @@ And whatsoever house you shall enter into, abide there, => And into whatsoever h
 dust of your feet, for a testimony => dust of your feet for a testimony
 And going out, they => And going out they
 preaching the gospel, and healing every where. => preaching the Gospel and healing everywhere.
+
+# ---- Slice 3b (April): Westminster-vs-DR diff errata for `dr:` readings ----
+[sancti.04_28_st_paul_of_the_cross.epistle]
+For Christ sent me => BRETHREN: Christ sent me
+preach the gospel: => preach the Gospel:
+cross of Christ => Cross of Christ
+word of the cross, to them => word of the Cross, unto them
+but to them that are saved, that is, to us, => but unto them that are saved, that is, unto us,
+it is written: I will => it is written, I will
+wisdom: But we preach => wisdom: but we preach
+Christ crucified, unto the Jews => Christ crucified: unto the Jews
+stumblingblock, and unto the Gentiles foolishness: But unto => stumbling-block, and unto the Gentiles, foolishness: but unto
+foolishness of God is wiser than men; and the weakness of God is stronger than men. => foolishness of God, is wiser than men: and the weakness of God, is stronger than men. (The next sentence is only added on the Feast of St. Justin, April 14.)
+But of him are you in Christ Jesus, who of God => But of Him are ye in Christ Jesus, Who of God
+redemption: => redemption.
 """
 
 
@@ -975,6 +990,109 @@ offertory | chant | He called upon the Most High, mighty to fight against the en
 secret | text | LOOK down, O Lord, graciously on the Sacrifice which we offer: that, by the intercession of blessed John Thy Confessor, it may establish us in Thy secure protection, so that we may safely defeat the snares of our enemies. Through &c.
 communion | chant | They sang Thy Holy Name, O Lord, and praised Thy victorious hand. | Decantaverunt, Domine, nomen sanctum tuum, et victricem manum tuam laudaverunt.
 postcommunion | text | FILLED with this heavenly Food, and refreshed by this spiritual Cup, we beseech Thee, Almighty God; that, blessed John Thy Confessor interceding, Thou wouldest both defend us from the malignant foe, and keep Thy Church in perpetual peace. Through &c.
+
+# ---- Slice 3b: April ----
+[sancti.04_02_st_francis_of_paula]
+mass_reference | ref | Mass, Justus ut palma, page 335, the following excepted.
+collect | text | O GOD, the lifter-up of the humble, Who didst exalt blessed Francis Thy Confessor to the glory of Thy Saints, grant, that through his merits, and by imitation of him, we may happily obtain the rewards promised unto the humble. Through &c. |  | In Lent, Commem. thereof.
+epistle | ref | Epistle, Brethren, The things that were gain, page 334.
+secret | text | THROUGH the merits of blessed Francis, may these, the Gifts of a devout people, which we place upon Thine Altar, be rendered pleasing unto Thee O Lord: and, by Thy mercy, salutary unto ourselves. Through &c. |  | (Comm. of Lent.)
+postcommunion | text | WE pray, O Lord, that the heavenly Sacraments of which we have partaken, may, by the intercession of blessed Francis Thy Confessor, confer upon us help both for this present, and for everlasting life. Through &c. |  | (Comm. of Lent.)
+
+[sancti.04_04_st_isidore]
+mass_reference | ref | Mass, In medio, page 327. (3rd Epistle, 1st Gradual, Offert., and Comm.) |  | In Lent, Commem. thereof.
+
+[sancti.04_05_st_vincent_ferrer]
+mass_reference | ref | Mass, Os justi, page 331, except the Collect.
+collect | text | O GOD, Who wert pleased to shed lustre on Thy Church by the merits and preaching of blessed Vincent Thy Confessor, grant that we Thy servants may both derive instruction from his example, and by his patronage be delivered from all adversity. Through &c. |  | In Lent, Commem. thereof.
+
+[sancti.04_11_st_leo_i]
+introit | ref | Introit, In medio, page 327.
+collect | ref | Collect, Secret, Comm., and P. Com. from the Mass, Sacerdotes, page 326. |  | In Lent, Commem. thereof.
+lesson | ref | Lesson, No. 1, page 328, The just shall give; with the Gradual, Os justi, No. 1, page 329, or, in Easter-time, No. 4, page 330.
+gospel | ref | Gospel, Matt. 16, as on June 29th, page 462.
+offertory | ref | Offert., Inveni David, p. 325.
+communion | ref | Comm., Beatus servus, p. 327.
+
+[sancti.04_13_st_hermenegild]
+mass_reference | ref | In Easter-time: Mass, Protexisti, page 306, except the Collect, as below, and the Gospel, Luke 14, page 299. The Secret and P. Com. are No. 1, 'Mart. only,' pages 307 and 308. Out of Easter: Mass, In virtute, page 302, but Collect, as below; and Gospel, Luke 14, page 299.
+collect | text | O GOD, Who didst teach blessed Hermenegild Thy Martyr to discard an earthly for a heavenly kingdom, grant, we beseech Thee, that, following his example, we also may despise the things that pass by, and seek after those which are eternal. Through &c. |  | In Lent, Commem. thereof.
+
+[sancti.04_14_st_justin]
+introit | chant | THE wicked have told me fables, yet not as Thy law: but I spoke of Thy testimonies in the sight of kings and was not put to shame. [Alleluia, allel.] Ps. Blessed are the undefiled in the way: that walk in the law of the Lord. | NARRAVERUNT mihi iniqui fabulationes, sed non ut lex tua: ego autem loquebar de testimoniis tuis in conspectu regum, et non confundebar. [Alleluia, alleluia.] Ps. Beati immaculati in via: qui ambulant in lege Domini. | Commem. of Sts. Tiburtius, Valerian, and Maximus, Martyrs.
+collect | text | O GOD, Who through the foolishness of the Cross didst marvellously teach blessed Justin the Martyr the surpassing knowledge of Jesus Christ: do Thou, through his intercession, grant, that, rejecting the errors that surround us, we may attain unto the firmness of Thy faith. Through the same &c. |  | In Lent, Commem. thereof.
+commemoration_collect | text | GRANT, we beseech Thee, Almighty God, that we, who celebrate the festival of Thy holy Martyrs Tiburtius, Valerian, and Maximus, may also imitate their virtues. Through &c. |  | Of Sts. Tiburtius &c.
+epistle | ref | Epistle, Brethren, The word of the Cross, as at the asterisk in the third line of the Epistle for April 28, page 426.
+alleluia | chant | Alleluia, alleluia. The wisdom of this world is foolishness with God: for it is written, The Lord knoweth the thoughts of the wise, that they are vain. Alleluia. Yea, doubtless, and I count all things but loss, for the surpassing knowledge of Christ Jesus my Lord. Allel. | Alleluia, alleluia. Sapientia hujus mundi stultitia est apud Deum: scriptum est enim, Dominus novit cogitationes sapientium, quoniam vanae sunt. Alleluia. Verumtamen existimo omnia detrimentum esse propter eminentem scientiam Jesu Christi Domini mei. Allel. | In Easter.
+gradual | chant | I will destroy the wisdom of the wise, and reject the understanding of the prudent. | Perdam sapientiam sapientium, et prudentiam prudentium reprobabo. | If the feast be celebrated between Septuagesima and Easter, the Gradual is as follows: the preceding verse, Sapientia, up to the asterisk, then the verse:
+tract | chant | I judged not myself to know anything among you, save Jesus Christ, and Him crucified. We speak the wisdom of God in a mystery, a hidden wisdom which God ordained before the world unto our glory. Which none of the princes of this world knew: for had they known it, they had never crucified the Lord of glory. | Non judicavi me scire aliquid inter vos nisi Jesum Christum, et hunc crucifixum. Loquimur Dei sapientiam in mysterio, quae abscondita est, quam praedestinavit Deus ante saecula in gloriam nostram. Quam nemo principum hujus saeculi, cognovit: si enim cognovissent, numquam Dominum gloriae crucifixissent.
+gospel | ref | Gospel, Luke 12. At that time: Jesus said to His disciples, There is nothing covered &c., as from the asterisk in the 3rd line of Gospel, No. 4, page 321.
+offertory | chant | For I judged not myself to know anything among you, save Jesus Christ, and Him crucified. [Alleluia.] | Non enim judicavi me scire aliquid inter vos, nisi Jesum Christum, et hunc crucifixum. [Alleluia.]
+secret | text | DO Thou, O Lord God, graciously receive our Gifts: the admirable Mystery of which the holy Martyr Justin did strenuously defend against the calumnies of the wicked. Through &c. |  | (Commem. of Lent.)
+commemoration_secret | text | WE beseech Thee, O Lord, that this Sacrifice which we offer while commemorating the heavenly birthday of these Thy holy Martyrs, may both free us from the bonds of our depraved nature, and obtain for us the gifts of Thy mercy. Through &c. |  | Of Sts. Tiburtius &c.
+communion | chant | There is laid up for me a crown of justice, which the Lord, the just judge, will render to me in that day. [All.] | Reposita est mihi corona justitiae, quam reddet mihi Dominus in illa die, justus judex. [Alleluia.]
+postcommunion | text | REFRESHED with this celestial Food, we suppliantly beseech Thee, O Lord, that according to the counsels of blessed Justin Thy Martyr, we may ever abide in thanksgiving for the Gifts which we have received. Through &c. |  | (Commem. of Lent.)
+commemoration_postcommunion | text | FILLED with the sacred Gift, we suppliantly beseech Thee, O Lord, that what we celebrate in fulfilment of our bounden duty, we may feel to be unto us an increase of Thy salvation. Through &c. |  | Of Sts. Tiburtius &c. ¶ Where the feast of Sts. Tiburtius &c. is kept solemnly, the Mass, in Easter-time, is Sancti tui, page 308, with the Lesson and Gospel from Mass, Protexisti, page 306, the Prayers being as above.
+
+[sancti.04_17_st_anicetus]
+mass_reference | ref | In Lent, Commem. only. Out of Easter, Mass Sacerdotes Dei, p. 301. In Easter, Mass, Protexisti, p. 306; Prayers, No. 2, for a Martyr-Bishop; Gospel, At that time Jesus said to His disciples, Amen, amen, I say to you, that you shall weep, from the 7th line of page 192. |  | (In England, St. Stephen Harding: see Appendix, page 607b.)
+
+[sancti.04_21_st_anselm]
+mass_reference | ref | Mass, In medio, page 327 (Epistle, No. 3, Dearly beloved, I charge thee; Gradual, No. 4; 1st Offert. and Comm.).
+[sancti.04_22_sts_soter_and_caius]
+mass_reference | ref | In Easter: Mass, Sancti tui, page 308; but Lesson, No. 7, Apoc. 19, page 318. Prayers from the Mass, Intret, page 309. Out of Easter: Mass, Intret, page 309.
+
+[sancti.04_23_st_george]
+mass_reference | ref | Mass, Protexisti, page 306, except as follows:
+collect | text | O GOD, Who dost gladden us by the merits and intercession of blessed George Thy Martyr, mercifully grant, that we who beg Thy benefits through him, may obtain them by the gift of Thy grace. Through.
+epistle | ref | Epistle, Dearly beloved, Be mindful, page 305.
+secret | text | SANCTIFY, O Lord, the Gifts which we offer: and, blessed George Thy Martyr interceding, cleanse us by means of them from the stains of our sins. Through &c.
+postcommunion | text | WE suppliantly beseech Thee, Almighty God, that they whom Thou refreshest with Thy Sacraments, may, blessed George Thy Martyr interceding, also worthily serve Thee by a manner of life pleasing unto Thee. Through &c. |  | In England, a Commemoration of the Octave of St. George is made daily from the 24th to the 29th of April, the 25th excepted.
+
+[sancti.04_24_st_fidelis_of_sigmaringen]
+mass_reference | ref | In Easter: Mass, Protexisti, page 306, the Collect excepted.
+collect | text | O GOD, Who, with the palm of martyrdom and with glorious miracles, wert pleased to adorn blessed Fidelis, kindled as he was with a seraphic ardour of spirit for the propagation of the true faith: we beseech Thee, that through his merits and prayers, Thou wouldest so confirm us by Thy grace in faith and charity, that in Thy service we may deserve to be found faithful even unto death. Through &c. |  | Secret, and P. Com., No. 1, for a Martyr only. ¶ Out of Easter: Mass, In virtute, page 302; but Collect as above, and Gospel, Luke 14, page 299. ¶ In England, St. Mellitus. See the Appendix for England.
+
+[sancti.04_25_st_mark]
+mass_reference | ref | As to the Litany and Procession, see page 198. At the Procession the Mass of the Rogations is said, page 198, without a Commemoration of St. Mark, unless only one Mass be said. For the Feast, the Mass in Easter is Protexisti, page 306; excepting the Prayers, Epistle and Gospel as below. Out of Easter, the Mass, Mihi autem, page 295 (Gradual, No. 3, Offert., No. 1); but the Prayers, Epistle and Gospel as below. |  | The Station in Rome is at St. Peter's.
+collect | text | O GOD, Who didst uplift blessed Mark Thine Evangelist unto the grace of preaching the Gospel: grant, we beseech Thee, that we may ever both profit by his teaching, and be defended by his prayers. Through &c.
+lesson | ref | Lesson, Ezech. 1, As for the likeness, page 295.
+gospel | ref | Gospel, Luke 10, The Lord appointed, page 297.
+secret | text | WE, who offer our Gifts unto Thee on this festival of blessed Mark Thine Evangelist, beseech Thee, O Lord, that he, whom the preaching of the Gospel made glorious, may by his intercession render us, both in word and in deed, acceptable unto Thee. Through &c.
+preface | ref | Preface, No. 11, page 18.
+postcommunion | text | MAY Thy holy Mysteries, we beseech Thee, O Lord, afford us a continual protection: such as, through the prayers of blessed Mark Thine Evangelist, may ever defend us from all adversity. Through &c.
+
+[sancti.04_26_sts_cletus_and_marcellinus]
+mass_reference | ref | In Easter: Mass, Sancti tui, page 308, but Collect as below. Secret and P. Com., No. 1. Out of Easter: Mass, Intret, p. 309.
+collect | text | MAY the precious confession of Thy blessed Martyrs and Pontiffs Cletus and Marcellinus be an encouragement to us, O Lord: and their pious intercession a continual defence. Through &c.
+
+[sancti.04_28_st_paul_of_the_cross]
+introit | chant | WITH Christ am I nailed unto the Cross: yet I live, now not I, but Christ liveth in me: in the faith live I of the Son of God Who loved me, and delivered Himself for me. [Allel., all.] Ps. Blessed is the man that understandeth concerning the needy and the poor: the Lord will deliver him in the evil day. | CHRISTO confixus sum Cruci: vivo autem jam non ego: vivit vero in me Christus: in fide vivo Filii Dei qui dilexit me, et tradidit semetipsum pro me. [Alleluia, alleluia.] Ps. Beatus qui intelligit super egenum et pauperem: in die mala liberabit eum Dominus.
+collect | text | O LORD JESUS CHRIST, Who didst bestow upon blessed Paul an especial love for the preaching of the Mystery of Thy Cross, and wert pleased that through him a new household should flourish forth in Thy Church: grant, through his intercession, that by ever recalling to our minds Thy Passion on earth, we may deserve to reap the fruit thereof in heaven, O Thou that livest &c.
+commemoration_collect | ref | Commem. of St. Vitalis, Martyr: Collect, Grant, page 303.
+epistle | reading | dr:1Cor. 1:17-25, 30
+alleluia | chant | Alleluia, allel. Christ died for all, that they also that live, may now not live to themselves, but unto Him Who for them died, and rose again. Alleluia. If sons, then heirs also: heirs indeed of God, and joint-heirs with Christ: yet so if we suffer with Him, that we may also be glorified with Him. Alleluia. | Alleluia, alleluia. Pro omnibus mortuus est Christus, ut et qui vivunt, jam non sibi vivant, sed ei qui pro ipsis mortuus est et resurrexit. Allel. Si filii, et heredes: heredes quidem Dei, coheredes autem Christi: si tamen compatimur, ut et conglorificemur. Alleluia. | 1. In Easter-time.
+gradual | chant | But God forbid that I should glory, save in the Cross of our Lord Jesus Christ, by Whom the world is crucified unto me, and I to the world. I judged not myself to know anything among you, save Jesus Christ, and Him crucified. Alleluia, alleluia. Christ suffered for us, leaving you an example that ye should follow His steps. Alleluia. | Mihi autem absit gloriari, nisi in Cruce Domini nostri Jesu Christi: per quem mihi mundus crucifixus est, et ego mundo. Non judicavi me scire aliquid inter vos, nisi Jesum Christum, et hunc crucifixum. Allel., all. Christus passus est pro nobis, vobis relinquens exemplum, ut sequamini vestigia ejus. Allel. | 2. If the feast is transferred to after Trinity Sunday.
+gospel | ref | Gospel, Luke 10, The Lord appointed, page 297.
+offertory | chant | Walk ye in love, as Christ also loved us, and delivered Himself for us an oblation and a sacrifice to God, for an odour of sweetness. [Alleluia.] | Ambulate in dilectione, sicut et Christus dilexit nos, et tradidit semetipsum pro nobis oblationem et hostiam Deo, in odorem suavitatis. [Allel.]
+secret | text | MAY these Mysteries of Thy Passion and Death confer upon us, O Lord, a heavenly fervour: a fervour like unto that wherewith blessed Paul, when offering these Mysteries, tendered his body as a sacrifice, living, holy, and pleasing unto Thee: Who livest and reignest &c.
+commemoration_secret | ref | Commem., Receive, page 304.
+communion | chant | If ye partake of the sufferings of Christ, rejoice: that when His glory is revealed, ye may also be glad with exceeding joy. [Alleluia.] | Communicantes Christi passionibus, gaudete: ut in revelatione gloriae ejus gaudeatis exultantes. [Alleluia.]
+postcommunion | text | WE have received, O Lord, the Divine Sacrament, that perpetual memorial of Thy boundless love: grant, we beseech Thee, that, by the merits of blessed Paul, and by imitation of him, we may draw from Thy fountains the water that springeth up unto everlasting life, and by our manner of life keep impressed in our hearts the most holy Passion of Thee: Who livest &c.
+commemoration_postcommunion | ref | P. Com., Grant, p. 304. |  | Where the Mass is of St. Vitalis, it is Protexisti, page 306: with the Prayers, No. 1, for a Martyr only.
+
+[sancti.04_29_st_peter_martyr]
+mass_reference | ref | In Easter: Mass, Protexisti, page 306, the Prayers and Epistle excepted. Out of Easter: Mass, Laetabitur, page 304, but Prayers as follows and Gospel, Matt. 16, page 302.
+collect | text | GRANT us, we beseech Thee, Almighty God, to honour with due devotion the faith of blessed Peter Thy Martyr: he, who, in the spreading of that faith, deserved to obtain the palm of martyrdom. Through &c.
+epistle | ref | Epistle, Dearly beloved, be mindful &c., page 305.
+secret | text | DO Thou, O Lord, through the intercession of blessed Peter Thy Martyr, mercifully hearken unto the prayers which we offer unto Thee: and keep under Thy protection those who sally forth in defence of the faith. Through &c.
+postcommunion | text | MAY the Sacraments which we have received keep Thy faithful people, O Lord: and blessed Peter Thy Martyr interceding, protect them from every hostile attack. Through &c.
+
+[sancti.04_30_st_catherine_of_sienna]
+mass_reference | ref | Mass, Dilexisti, page 344, the Prayers excepted. |  | (In Dominican Churches, a special Mass, page 586.) ¶ (In England, Octave of St. George: Mass as on 23rd April, p. 424.)
+collect | text | GRANT, we beseech Thee, Almighty God, that we who celebrate the heavenly birthday of blessed Catherine Thy Virgin, may both rejoice on this solemn anniversary, and also profit by the example of so great a virtue. Through &c.
+secret | text | UNTO Thee, O Lord, may the prayers ascend which we offer on the solemnity of blessed Catherine: as also this salutary Offering, redolent with a virginal fragrance. Through &c.
+postcommunion | text | MAY the heavenly Table of which we have partaken, O Lord, confer upon us everlasting life: that Table which supported even the earthly life of blessed Catherine Thy Virgin. Through &c.
 """
 
 _MANUAL = _parse_manual(MANUAL_MASSES_TEXT)

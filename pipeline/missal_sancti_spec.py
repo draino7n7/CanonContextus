@@ -871,6 +871,7 @@ SANCTI_WINTER_SPRING_SPECS: Tuple[SanctiMassSpec, ...] = (
         mass_title="St. Mark the Evangelist ('The Greater Litanies')",
         liturgical_rank="Double of the 2nd Class",
         liturgical_color="Red",
+        roman_station="St. Peter's",
         slices=(LeafSlice(529, 1905, None), LeafSlice(530, 0, 1230)),
     ),
     SanctiMassSpec(
@@ -1531,8 +1532,9 @@ _PAGE_CANDIDATE_RULES: Dict[str, Tuple[Tuple[Optional[str], str], ...]] = {
         (None, "sancti.04_14_st_justin"),
     ),
     "424": (
-        (r"fidelis|24", "sancti.04_24_st_fidelis_of_sigmaringen"),
-        (r"mark|25", "sancti.04_25_st_mark"),
+        (r"george|\b23(?:rd)?\b", "sancti.04_23_st_george"),
+        (r"fidelis|\b24\b", "sancti.04_24_st_fidelis_of_sigmaringen"),
+        (r"mark|\b25\b", "sancti.04_25_st_mark"),
         (None, "sancti.04_23_st_george"),
     ),
     "425": (
