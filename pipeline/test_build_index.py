@@ -1126,7 +1126,7 @@ class TestBuildIndexWave1Integration(unittest.TestCase):
     def test_wave1_build_statistics_and_zero_broken_links(self) -> None:
         self.assertEqual(self._stats["work_count"], 5)
         self.assertEqual(self._stats["chunk_count"], 2214)
-        self.assertEqual(self._stats["node_count"], 46987)
+        self.assertEqual(self._stats["node_count"], 46990)
         self.assertEqual(self._stats["link_set_count"], 6)
         self.assertGreater(self._stats["outgoing_edge_count"], 395700)
         self.assertEqual(
@@ -1254,16 +1254,16 @@ class TestBuildIndexWave1Integration(unittest.TestCase):
                             self.assertNotIn(forbidden, edge)
 
         # Verify search_records.json contains zero catechism-ccc records
-        # (35,813 Douay-Rheims verses + 1,423 Baltimore + 2,143 Trent + 3,407 Roman Missal = 42,786)
+        # (35,813 Douay-Rheims verses + 1,423 Baltimore + 2,143 Trent + 3,410 Roman Missal = 42,789)
         search_payload = json.loads(
             (self._out_dir / "search_records.json").read_text(encoding="utf-8")
         )
-        self.assertEqual(search_payload["record_count"], 42786)
+        self.assertEqual(search_payload["record_count"], 42789)
         self.assertTrue(
             all(r["work"] != "catechism-ccc" for r in search_payload["records"])
         )
         missal_records = [r for r in search_payload["records"] if r["work"] == "roman-missal"]
-        self.assertEqual(len(missal_records), 3407)
+        self.assertEqual(len(missal_records), 3410)
 
         # Verify every compiled chunk has valid links_path and UTF-8 without BOM / LF endings
         toc_master = json.loads((self._out_dir / "toc.json").read_text(encoding="utf-8"))

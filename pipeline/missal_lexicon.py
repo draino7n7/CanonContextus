@@ -6694,7 +6694,7 @@ SANCTI_ENGLISH_WORDS = frozenset(
         "aromatic", "dedicating", "participants", "beauties", "fragrance",
         "fore", "signify", "shining", "stains", "unclean", "cunningly",
         "fables", "prophetical", "solicitous", "fragrant", "venerate",
-        "saintly", "franciscans", "commems", "conduced",
+        "saintly", "franciscans", "commems", "conduced", "healings", "peering", "wake",
     }
 )
 SANCTI_LATIN_WORDS = frozenset(
@@ -6752,7 +6752,7 @@ SANCTI_LATIN_WORDS = frozenset(
         "tactu", "terrestrium", "testimonium", "testis", "thus", "timentibus", "timete",
         "timorem", "tribu", "tribulatione", "tritici", "tuarum", "tulit", "ubique",
         "vales", "verbum", "veritatem", "vestra", "vidistis", "viduas", "visceribus",
-        "visionem", "visitasti", "visitare", "volo", "vosmetipsos",
+        "visionem", "visitasti", "visitare", "volo", "vosmetipsos", "immaculatum",
     }
 )
 MISSAL_ENGLISH_WORDS = frozenset(MISSAL_ENGLISH_WORDS | SANCTI_ENGLISH_WORDS)

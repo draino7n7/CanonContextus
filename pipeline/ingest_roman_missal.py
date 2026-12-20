@@ -1433,7 +1433,7 @@ def run_ocr_audit(
         "eng", "mach", "commun", "e", "g", "b", "bl", "s", "m", "n", "k", "j", "d", "l",
     }
     issues: List[str] = []
-    suspicious_chars = re.compile(r"[\u2014\u2013<>\\|^~•»«_\ufffd#$£]")
+    suspicious_chars = re.compile(r"[\u2014\u2013<>\\|^~•»«_\ufffd#$£äöüÄÖÜ¢¶éèêëàâïîôùûç]")
     digit_noise = re.compile(
         r"\b(?!(?:[1-9]\d*(?:st|nd|rd|th)|[12]d|d[12][ao]?|d2a|n\d+|628a|192a|470b|552[ab]|570c|588c|596d|607a|607b|613[ab]|616a|623c|romanmissaladapt00unknuoft))\w*\d\w*\b",
         re.IGNORECASE,

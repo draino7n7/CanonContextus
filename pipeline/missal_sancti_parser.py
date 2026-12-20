@@ -849,6 +849,13 @@ def build_sancti_division(
 
 def _normalize_sancti_preface_target(context: str) -> Optional[str]:
     low = context.lower()
+    m_num = re.search(r"\bno\.?\s*(\d{1,2})\b", low)
+    if m_num:
+        num = int(m_num.group(1))
+        if num in cvs.ORDO_PREFACE_NUM_TO_NODE:
+            return cvs.ORDO_PREFACE_NUM_TO_NODE[num]
+    if "b.v.m" in low or "b. v. m." in low or "virgin" in low or "immaculate" in low or "espousal" in low or "mary" in low or "lourdes" in low or "expectation" in low:
+        return cvs.ORDO_PREFACE_NUM_TO_NODE[10]
     if "nativity" in low:
         return cvs.ORDO_PREFACE_NUM_TO_NODE[3]
     if "epiphany" in low:
@@ -863,19 +870,12 @@ def _normalize_sancti_preface_target(context: str) -> Optional[str]:
         return cvs.ORDO_PREFACE_NUM_TO_NODE[8]
     if "pentecost" in low or "whitsun" in low or "holy ghost" in low:
         return cvs.ORDO_PREFACE_NUM_TO_NODE[9]
-    if "virgin" in low or "b.v.m" in low or "b. v. m." in low or "immaculate" in low or "espousal" in low or "mary" in low or "lourdes" in low or "expectation" in low:
-        return cvs.ORDO_PREFACE_NUM_TO_NODE[10]
     if "apostle" in low:
         return cvs.ORDO_PREFACE_NUM_TO_NODE[11]
     if "joseph" in low:
         return cvs.ORDO_PREFACE_NUM_TO_NODE[12]
     if "common" in low:
         return cvs.ORDO_PREFACE_NUM_TO_NODE[2]
-    m_num = re.search(r"\bno\.?\s*(\d{1,2})\b", low)
-    if m_num:
-        num = int(m_num.group(1))
-        if num in cvs.ORDO_PREFACE_NUM_TO_NODE:
-            return cvs.ORDO_PREFACE_NUM_TO_NODE[num]
     return None
 
 
@@ -928,7 +928,11 @@ def resolve_sancti_cross_references(
             seen.add(target)
             existing.append({"target": target, "label": label})
 
-        for m in re.finditer(r"\bPreface\b[^.\n;]{0,65}(?:\b(?:No\.?|page|p\.)\s*[0-9IVX]+)?", combined, re.IGNORECASE):
+        for m in re.finditer(
+            r"\bPreface\b(?:[^;\n.?!]|\.(?=\s*(?:V\.|M\.|No\.|\d|p\.|pp\.)|[A-Z]\.))*(?:\b(?:No\.?|page|p\.)\s*[0-9IVX]+(?:,\s*(?:page|p\.)\s*\d+)?)?",
+            combined,
+            re.IGNORECASE,
+        ):
             pref_tgt = _normalize_sancti_preface_target(m.group(0))
             if pref_tgt:
                 _add(pref_tgt, m.group(0).strip(" .,;:"))
@@ -951,10 +955,17 @@ def resolve_sancti_cross_references(
                 continue
 
             if 1 <= pnum <= 32:
-                if pnum >= 14 and "preface" in prefix_ctx.lower():
-                    pref_tgt = _normalize_sancti_preface_target(prefix_ctx)
+                low_pctx = prefix_ctx.lower()
+                if pnum >= 14 and "preface" in low_pctx:
+                    pref_slice = prefix_ctx[low_pctx.rfind("preface"):]
+                    pref_tgt = _normalize_sancti_preface_target(pref_slice)
                     if pref_tgt:
                         _add(pref_tgt, f"Ordinary of the Mass p. {m.group(1)}")
+                        continue
+                if pnum == 18 and "secret" in low_pctx and "preface" not in low_pctx:
+                    ordo_sec = "roman-missal:ordo.offertory.06_additional_secrets"
+                    if ordo_sec in all_node_targets:
+                        _add(ordo_sec, f"Ordinary of the Mass p. {m.group(1)}")
                         continue
                 ordo_tgt = cvs.resolve_ordo_page_target(pnum, context=prefix_ctx)
                 if ordo_tgt:

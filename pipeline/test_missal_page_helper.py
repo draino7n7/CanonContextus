@@ -658,6 +658,86 @@ class TestStrictAuditorsAndWashbourneDiff(unittest.TestCase):
         self.assertIn(("roman-missal:temp.gradual", "broken-hyphen-space"), opt_in_cats)
         self.assertIn(("roman-missal:temp.gradual", "period-capital-missing-space"), opt_in_cats)
 
+    def test_sancti_blind_spot_audit_rules_catch_pr74_defect_classes(self) -> None:
+        en_vocab, la_vocab, _, _ = missal_page_helper.load_missal_audit_vocabs(PIPELINE_DIR.parent)
+        bad_payload = [
+            {
+                "division": "sancti",
+                "nodes": [
+                    {
+                        "id": "roman-missal:sancti.07_25_sample.collect",
+                        "mass_id": "sancti.07_25_sample",
+                        "title": "Collect",
+                        "text": "beseech Thee, their Sanctifier BE and Defender.",
+                        "rubrics": ["On the feast, is said the", "Epistle, No. 1. e 316."],
+                    },
+                    {
+                        "id": "roman-missal:sancti.07_31_sample.introit",
+                        "mass_id": "sancti.07_31_sample",
+                        "title": "Introit",
+                        "text": '"My truth and my mercy are with him.',
+                        "latin_text": "Tu benedices justo.!",
+                        "rubrics": ["'Sacrament, beseech Thee, O by the"],
+                    },
+                    {
+                        "id": "roman-missal:sancti.08_19_sample.mass_reference",
+                        "mass_id": "sancti.08_19_sample",
+                        "title": "Mass Reference",
+                        "text": "2nd and 8rd Prayers. Through the same éc. gulf 26. St. Anne, füother.",
+                        "rubrics": ["In private Masses,"],
+                    },
+                    {
+                        "id": "roman-missal:sancti.08_11_sample.secret",
+                        "mass_id": "sancti.08_11_sample",
+                        "title": "Secret",
+                        "text": "Gifts of Thy people: R that what is offered be pleasing.",
+                    },
+                ],
+            }
+        ]
+        cats = {
+            (h.node_id, h.field, h.category)
+            for h in missal_page_helper.audit_strict_findings(bad_payload, en_vocab=en_vocab, la_vocab=la_vocab)
+        }
+        self.assertIn(("roman-missal:sancti.07_25_sample.collect", "text", "lowercase-start"), cats)
+        self.assertIn(("roman-missal:sancti.07_25_sample.collect", "text", "mid-allcaps-bleed"), cats)
+        self.assertIn(("roman-missal:sancti.07_25_sample.collect", "rubrics", "dangling-ending"), cats)
+        self.assertIn(("roman-missal:sancti.07_25_sample.collect", "rubrics", "stray-page-letter"), cats)
+        self.assertIn(("roman-missal:sancti.07_31_sample.introit", "text", "unmatched-leading-quote"), cats)
+        self.assertIn(("roman-missal:sancti.07_31_sample.introit", "latin_text", "double-terminal-punct"), cats)
+        self.assertIn(("roman-missal:sancti.07_31_sample.introit", "rubrics", "leaked-prayer-rubric"), cats)
+        self.assertIn(("roman-missal:sancti.08_19_sample.mass_reference", "text", "bad-ordinal"), cats)
+        self.assertIn(("roman-missal:sancti.08_19_sample.mass_reference", "text", "ocr-diacritic-garbage"), cats)
+        self.assertIn(("roman-missal:sancti.08_19_sample.mass_reference", "text", "ocr-gulf-date"), cats)
+        self.assertIn(("roman-missal:sancti.08_19_sample.mass_reference", "rubrics", "missing-terminal-punct"), cats)
+        self.assertIn(("roman-missal:sancti.08_11_sample.secret", "text", "mid-allcaps-bleed"), cats)
+
+        # Clean Winter-Spring / Summer-Autumn prose and valid ordinals/quotes must pass cleanly.
+        clean_payload = [
+            {
+                "division": "sancti",
+                "nodes": [
+                    {
+                        "id": "roman-missal:sancti.08_19_clean.mass_reference",
+                        "mass_id": "sancti.08_19_clean",
+                        "title": "Mass Reference",
+                        "text": "2nd and 3rd Prayers, see page 5 'Octaves.'",
+                        "rubrics": ["On the 8th Sept., of St. Adrian, Martyr: page 302."],
+                    },
+                    {
+                        "id": "roman-missal:sancti.07_24_clean.gospel",
+                        "mass_id": "sancti.07_24_clean",
+                        "title": "Gospel (Reference)",
+                        "text": "page 298, Vos qui secuti.",
+                    },
+                ],
+            }
+        ]
+        self.assertEqual(
+            missal_page_helper.audit_strict_findings(clean_payload, en_vocab=en_vocab, la_vocab=la_vocab),
+            [],
+        )
+
     def test_diff_against_washbourne_text_flags_ocr_word_and_digit_swaps(self) -> None:
         washbourne = (
             "O God, who to the Three Children didst render harmless the flames of fire graciously grant. "

@@ -106,6 +106,23 @@ _HYPHEN_SPACE_RE = re.compile(r"\b([A-Za-z]{2,})-\s+([a-z]{2,})\b")
 _PERIOD_CAP_MISSING_SPACE_RE = re.compile(r"[a-z]{2,}\.[A-Z][a-z]")
 _BOUNDARY_WORD_RE = re.compile(r"[A-Za-z0-9']+")
 _ROMAN_FOLIO_TOKEN_RE = re.compile(r"^[ivxlcdm]+[a-h]?$", re.IGNORECASE)
+_DIACRITIC_OCR_GARBAGE_RE = re.compile(r"[äöüÄÖÜ¢¶éèêëàâïîôùûç]")
+_GULF_DATE_RE = re.compile(r"\bgulf\s+\d{1,2}\b", re.IGNORECASE)
+_STRAY_PAGE_LETTER_RE = re.compile(r"(?:^|[.,;:\s\]])([b-z])\s+(\d{2,3})\b")
+_LEAKED_PRAYER_RUBRIC_RE = re.compile(r"(?:^['\"]?[A-Za-z]+,\s+beseech\s+Thee\b|\bbeseech\s+Thee,\s+O\s+[a-z])")
+_ORDINAL_TOKEN_RE = re.compile(r"\b(\d+)(st|nd|rd|th)\b", re.IGNORECASE)
+_DOUBLE_TERM_PUNCT_RE = re.compile(r"\.!|\.\?")
+_DANGLING_END_WORD_RE = re.compile(r"\b(?:the|a|an|of|in|to|and|or|for|with|from|by|as|at)$", re.IGNORECASE)
+_VALID_TERM_PUNCT_RE = re.compile(r"[.?!:)\]]['\"\u201d\u2019]*$")
+_UNMATCHED_QUOTE_START_RE = re.compile(r"(?:^|[.?!:]\s+)(['\"])([A-Za-z])")
+_MID_SENTENCE_ALLCAPS_BLEED_RE = re.compile(r"\b[A-Za-z][a-z]+[:;,]?\s+([A-Z]{1,3})\s+[a-z]{2,}\b")
+_ALLOWED_MID_ALLCAPS: frozenset[str] = frozenset(
+    {
+        "I", "O", "A", "II", "III", "IV", "VI", "VII", "VIII", "IX", "XI", "XII",
+        "DR", "ST", "SS", "NO", "PS", "CH", "CL",
+    }
+)
+_PRE_SUMMER_SANCTI_ID_RE = re.compile(r":sancti\.(?:11|12|0[1-6])_")
 
 _ALLOWED_REPEATED_WORDS: frozenset[str] = frozenset(
     {"that", "deus", "domine", "alleluia", "holy", "sanctus", "lord", "amen"}
@@ -763,6 +780,133 @@ def find_period_capital_missing_space(
     return findings
 
 
+def find_ocr_garbage(
+    node_id: str,
+    field_name: str,
+    text: str,
+) -> List[StrictAuditFinding]:
+    """Detect OCR garbage tokens (`gulf 26`, umlauts/diacritics/`¢`/`¶`, `e 316.`, leaked prayer rubrics)."""
+    findings: List[StrictAuditFinding] = []
+    for m in _DIACRITIC_OCR_GARBAGE_RE.finditer(text):
+        ctx = text[max(0, m.start() - 12) : m.end() + 12]
+        findings.append(StrictAuditFinding(node_id, field_name, "ocr-diacritic-garbage", repr(ctx)))
+    for m in _GULF_DATE_RE.finditer(text):
+        ctx = text[max(0, m.start() - 12) : m.end() + 12]
+        findings.append(StrictAuditFinding(node_id, field_name, "ocr-gulf-date", repr(ctx)))
+    for m in _STRAY_PAGE_LETTER_RE.finditer(text):
+        letter = m.group(1)
+        if letter in {"p", "v", "c", "n", "f", "s", "l", "i", "x"}:
+            continue
+        if letter == "e" and m.start() >= 2 and text[max(0, m.start() - 2) : m.start() + 1].endswith("i."):
+            continue
+        ctx = text[max(0, m.start() - 8) : m.end() + 8]
+        findings.append(StrictAuditFinding(node_id, field_name, "stray-page-letter", repr(ctx)))
+    if field_name == "rubrics":
+        for m in _LEAKED_PRAYER_RUBRIC_RE.finditer(text):
+            ctx = text[max(0, m.start() - 8) : m.end() + 20]
+            findings.append(StrictAuditFinding(node_id, field_name, "leaked-prayer-rubric", repr(ctx)))
+    return findings
+
+
+def find_bad_ordinals(
+    node_id: str,
+    field_name: str,
+    text: str,
+) -> List[StrictAuditFinding]:
+    """Detect impossible ordinal suffixes such as `8rd`, `8nd`, `8st`, `1th`, `2th`, `3th`."""
+    findings: List[StrictAuditFinding] = []
+    for m in _ORDINAL_TOKEN_RE.finditer(text):
+        num = int(m.group(1))
+        suf = m.group(2).lower()
+        expected = "th" if 11 <= (num % 100) <= 13 else {1: "st", 2: "nd", 3: "rd"}.get(num % 10, "th")
+        if suf != expected:
+            ctx = text[max(0, m.start() - 10) : m.end() + 10]
+            findings.append(StrictAuditFinding(node_id, field_name, "bad-ordinal", repr(ctx)))
+    return findings
+
+
+def find_lowercase_start(
+    node_id: str,
+    field_name: str,
+    text: str,
+    *,
+    is_reference: bool = False,
+) -> List[StrictAuditFinding]:
+    """Flag non-reference `text` or `latin_text` beginning with a lowercase letter (dropped full-word drop-cap)."""
+    if is_reference or field_name not in ("text", "latin_text"):
+        return []
+    stripped = text.strip()
+    if stripped and stripped[0].islower():
+        return [StrictAuditFinding(node_id, field_name, "lowercase-start", repr(stripped[:50]))]
+    return []
+
+
+def find_unmatched_leading_quote(
+    node_id: str,
+    field_name: str,
+    text: str,
+) -> List[StrictAuditFinding]:
+    """Flag strings or sentences starting with `'` or `\"` before a letter when no matching closing quote appears."""
+    findings: List[StrictAuditFinding] = []
+    for m in _UNMATCHED_QUOTE_START_RE.finditer(text):
+        q = m.group(1)
+        rest = text[m.start(2) :]
+        if q not in rest:
+            ctx = text[max(0, m.start() - 8) : m.end() + 35]
+            findings.append(StrictAuditFinding(node_id, field_name, "unmatched-leading-quote", repr(ctx)))
+    return findings
+
+
+def find_truncated_or_dangling(
+    node_id: str,
+    field_name: str,
+    text: str,
+    *,
+    is_reference: bool = False,
+) -> List[StrictAuditFinding]:
+    """Flag non-reference prose or rubrics lacking valid terminal punctuation or ending on a dangling word."""
+    if is_reference:
+        return []
+    stripped = text.strip()
+    if not stripped:
+        return []
+    findings: List[StrictAuditFinding] = []
+    if _DANGLING_END_WORD_RE.search(stripped):
+        findings.append(StrictAuditFinding(node_id, field_name, "dangling-ending", repr(stripped[-50:])))
+    elif not _VALID_TERM_PUNCT_RE.search(stripped):
+        findings.append(StrictAuditFinding(node_id, field_name, "missing-terminal-punct", repr(stripped[-50:])))
+    return findings
+
+
+def find_mid_sentence_allcaps_bleed(
+    node_id: str,
+    field_name: str,
+    text: str,
+) -> List[StrictAuditFinding]:
+    """Flag mid-sentence 1-to-3-letter all-caps drop-cap bleed words (`Sanctifier BE and`, `people: R that`)."""
+    findings: List[StrictAuditFinding] = []
+    for m in _MID_SENTENCE_ALLCAPS_BLEED_RE.finditer(text):
+        tok = m.group(1)
+        if tok in _ALLOWED_MID_ALLCAPS:
+            continue
+        ctx = text[max(0, m.start() - 8) : m.end() + 8]
+        findings.append(StrictAuditFinding(node_id, field_name, "mid-allcaps-bleed", repr(ctx)))
+    return findings
+
+
+def find_double_terminal_punct(
+    node_id: str,
+    field_name: str,
+    text: str,
+) -> List[StrictAuditFinding]:
+    """Flag malformed `.!` or `.?` sequences such as `justo.!`."""
+    findings: List[StrictAuditFinding] = []
+    for m in _DOUBLE_TERM_PUNCT_RE.finditer(text):
+        ctx = text[max(0, m.start() - 16) : m.end() + 8]
+        findings.append(StrictAuditFinding(node_id, field_name, "double-terminal-punct", repr(ctx)))
+    return findings
+
+
 def find_adjacent_boundary_duplications(
     nodes: Sequence[Dict[str, Any]],
     *,
@@ -864,6 +1008,10 @@ def audit_strict_findings(
             findings.extend(find_adjacent_boundary_duplications(div_nodes))
         for node in div_nodes:
             nid = str(node.get("id") or "")
+            is_ref = str(node.get("title") or "").endswith("(Reference)") or nid.endswith(".mass_reference")
+            check_sancti_strict = include_earlier_ocr_glitches or (
+                division == "sancti" and not _PRE_SUMMER_SANCTI_ID_RE.search(nid)
+            )
             for fld in ("text", "latin_text"):
                 val = node.get(fld)
                 if isinstance(val, str):
@@ -871,6 +1019,7 @@ def audit_strict_findings(
                     findings.extend(find_inline_dropcap_bleed(nid, fld, val))
                     findings.extend(find_body_page_8xx(nid, fld, val, division=division))
                     findings.extend(find_mid_sentence_80(nid, fld, val))
+                    findings.extend(find_ocr_garbage(nid, fld, val))
                     if check_hyphens:
                         assert en_vocab is not None and la_vocab is not None
                         findings.extend(
@@ -889,6 +1038,13 @@ def audit_strict_findings(
                         findings.extend(find_period_lowercase(nid, fld, val))
                         findings.extend(find_comma_missing_space(nid, fld, val))
                         findings.extend(find_period_capital_missing_space(nid, fld, val))
+                        findings.extend(find_bad_ordinals(nid, fld, val))
+                        findings.extend(find_lowercase_start(nid, fld, val, is_reference=is_ref))
+                        findings.extend(find_unmatched_leading_quote(nid, fld, val))
+                        findings.extend(find_mid_sentence_allcaps_bleed(nid, fld, val))
+                        findings.extend(find_double_terminal_punct(nid, fld, val))
+                        if check_sancti_strict:
+                            findings.extend(find_truncated_or_dangling(nid, fld, val, is_reference=is_ref))
                         if check_hyphens:
                             assert en_vocab is not None and la_vocab is not None
                             findings.extend(
@@ -905,11 +1061,13 @@ def audit_strict_findings(
             incipit = node.get("latin_incipit")
             if isinstance(incipit, str):
                 findings.extend(find_mid_sentence_80(nid, "latin_incipit", incipit))
+                findings.extend(find_ocr_garbage(nid, "latin_incipit", incipit))
                 if check_punct_glitches:
                     findings.extend(find_repeated_words(nid, "latin_incipit", incipit))
                     findings.extend(find_period_lowercase(nid, "latin_incipit", incipit))
                     findings.extend(find_comma_missing_space(nid, "latin_incipit", incipit))
                     findings.extend(find_period_capital_missing_space(nid, "latin_incipit", incipit))
+                    findings.extend(find_double_terminal_punct(nid, "latin_incipit", incipit))
                     if check_hyphens:
                         assert en_vocab is not None and la_vocab is not None
                         findings.extend(
@@ -930,6 +1088,7 @@ def audit_strict_findings(
                         findings.extend(find_inline_dropcap_bleed(nid, "rubrics", rub))
                         findings.extend(find_body_page_8xx(nid, "rubrics", rub, division=division))
                         findings.extend(find_mid_sentence_80(nid, "rubrics", rub))
+                        findings.extend(find_ocr_garbage(nid, "rubrics", rub))
                         if check_hyphens:
                             assert en_vocab is not None and la_vocab is not None
                             findings.extend(
@@ -948,6 +1107,12 @@ def audit_strict_findings(
                             findings.extend(find_period_lowercase(nid, "rubrics", rub))
                             findings.extend(find_comma_missing_space(nid, "rubrics", rub))
                             findings.extend(find_period_capital_missing_space(nid, "rubrics", rub))
+                            findings.extend(find_bad_ordinals(nid, "rubrics", rub))
+                            findings.extend(find_unmatched_leading_quote(nid, "rubrics", rub))
+                            findings.extend(find_mid_sentence_allcaps_bleed(nid, "rubrics", rub))
+                            findings.extend(find_double_terminal_punct(nid, "rubrics", rub))
+                            if check_sancti_strict:
+                                findings.extend(find_truncated_or_dangling(nid, "rubrics", rub, is_reference=False))
                             if check_hyphens:
                                 assert en_vocab is not None and la_vocab is not None
                                 findings.extend(
