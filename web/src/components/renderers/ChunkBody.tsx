@@ -12,6 +12,7 @@ import { BaltimoreCatechismRenderer } from "./BaltimoreCatechismRenderer";
 import { CatechismCccRenderer } from "./CatechismCccRenderer";
 import { CatechismOfTrentRenderer } from "./CatechismOfTrentRenderer";
 import { DouayRheimsRenderer } from "./DouayRheimsRenderer";
+import { RomanMissalRenderer } from "./RomanMissalRenderer";
 import {
   CitationChipList,
   NodeLinkBadge,
@@ -53,6 +54,12 @@ function isExternalChunk(
   chunk: ReaderChunkData,
 ): chunk is CatechismCccChunkData {
   return chunk.text_status === "external_copyrighted";
+}
+
+function isRomanMissalChunk(
+  chunk: ReaderChunkData,
+): chunk is GenericPublicDomainChunkData {
+  return chunk.work === "roman-missal" && chunk.text_status === "public_domain";
 }
 
 function GenericPublicDomainRenderer({
@@ -180,6 +187,7 @@ export function ChunkBody({
   activeLinksNodeId,
   mode = "study",
   readerSettings = DEFAULT_READER_SETTINGS,
+  onChangeReaderSettings,
   setFocusedElement,
   onFocusNode,
   onOpenAfterCard,
@@ -248,6 +256,23 @@ export function ChunkBody({
         onOpenAfterCard={onOpenAfterCard}
         onInspectLinks={onInspectLinks}
         onSwitchToStudyMode={onSwitchToStudyMode}
+      />
+    );
+  }
+  if (isRomanMissalChunk(chunk)) {
+    return (
+      <RomanMissalRenderer
+        chunk={chunk}
+        cardIndex={cardIndex}
+        focusNodeId={focusNodeId}
+        activeLinksNodeId={activeLinksNodeId}
+        mode={mode}
+        readerSettings={readerSettings}
+        onChangeReaderSettings={onChangeReaderSettings}
+        setFocusedElement={setFocusedElement}
+        onFocusNode={onFocusNode}
+        onOpenAfterCard={onOpenAfterCard}
+        onInspectLinks={onInspectLinks}
       />
     );
   }

@@ -241,8 +241,9 @@ export interface ResolvedNodeRoute {
 
 export interface ScriptureCitation {
   raw?: string;
-  label: string;
-  scheme?: VersificationScheme;
+  label?: string;
+  display?: string;
+  scheme?: VersificationScheme | string;
   osis?: string;
   chapter?: number | string;
   chapter_end?: number | string;
@@ -261,7 +262,7 @@ export interface ScriptureCitation {
   paragraph?: number;
   relationship?: string;
   target: string;
-  targets: string[];
+  targets?: string[];
 }
 
 export interface ModernVerseRef {

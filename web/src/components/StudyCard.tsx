@@ -1,5 +1,11 @@
-import { useCallback, useEffect, useRef } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import type { StaticDataClient } from "../data/client";
+import {
+  applyReaderSettingsToDocument,
+  getInitialReaderSettings,
+  persistReaderSettings,
+  type ReaderSettings,
+} from "../lib/readerSettings";
 import { useChunkLoader } from "../lib/useChunkLoader";
 import { getWorkDisplayMeta, type CardSummaryInfo } from "../lib/workMeta";
 import { LinkDrawer } from "./LinkDrawer";
@@ -12,6 +18,8 @@ export interface StudyCardProps {
   isCollapsedLeft?: boolean;
   cardRef?: (el: HTMLElement | null) => void;
   client: StaticDataClient;
+  readerSettings?: ReaderSettings;
+  onChangeReaderSettings?: (next: ReaderSettings) => void;
   onActivate: (index: number) => void;
   onClose: (index: number) => void;
   onReplaceNode: (index: number, nodeId: string) => void;
@@ -26,12 +34,32 @@ export function StudyCard({
   isCollapsedLeft = false,
   cardRef,
   client,
+  readerSettings: controlledSettings,
+  onChangeReaderSettings,
   onActivate,
   onClose,
   onReplaceNode,
   onOpenAfterCard,
   onSummaryLoaded,
 }: StudyCardProps) {
+  const [internalSettings, setInternalSettings] = useState<ReaderSettings>(() =>
+    getInitialReaderSettings(),
+  );
+  const readerSettings = controlledSettings ?? internalSettings;
+
+  const handleChangeSettings = useCallback(
+    (next: ReaderSettings) => {
+      if (onChangeReaderSettings) {
+        onChangeReaderSettings(next);
+        return;
+      }
+      setInternalSettings(next);
+      persistReaderSettings(next);
+      applyReaderSettingsToDocument(next);
+    },
+    [onChangeReaderSettings],
+  );
+
   const {
     state,
     workHint,
@@ -216,6 +244,8 @@ export function StudyCard({
             cardIndex={cardIndex}
             focusNodeId={focusNodeId}
             activeLinksNodeId={activeLinksTarget?.nodeId ?? null}
+            readerSettings={readerSettings}
+            onChangeReaderSettings={handleChangeSettings}
             setFocusedElement={setFocusedElement}
             onFocusNode={handleFocusNode}
             onOpenAfterCard={onOpenAfterCard}

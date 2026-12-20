@@ -192,6 +192,7 @@ export function ReadBookFrame({
       <article
         ref={bookTopRef}
         data-font-size={readerSettings.fontSize}
+        data-missal-language={readerSettings.missalLanguage}
         className={`read-book__paper read-book__paper--${chunk?.work ?? workHint}`}
         aria-label={chunk ? `${chunk.work_title}: ${chunk.title}` : canonicalId}
       >
@@ -267,6 +268,7 @@ export function ReadBookFrame({
               activeLinksNodeId={activeLinksTarget?.nodeId ?? null}
               mode="read"
               readerSettings={readerSettings}
+              onChangeReaderSettings={handleChangeSettings}
               setFocusedElement={setFocusedElement}
               onFocusNode={handleFocusNode}
               onOpenAfterCard={onOpenAfterCard}
