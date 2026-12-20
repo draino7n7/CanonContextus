@@ -9392,6 +9392,10 @@
           "targets": [
             "douay-rheims:Matt.5"
           ]
+        },
+        {
+          "target": "roman-missal:sancti.11_01_all_saints.gospel",
+          "label": "Proper of the Saints p. 543"
         }
       ]
     },

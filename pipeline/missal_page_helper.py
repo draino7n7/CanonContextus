@@ -263,16 +263,16 @@ def resolve_sancti_leaves(
     month: Optional[str] = None,
 ) -> Tuple[List[int], List[missal_sancti_spec.SanctiMassSpec]]:
     """
-    Resolve a Sanctoral slice (`1..7`) and/or calendar month
-    (`11`, `12`, `01`..`09`) to sorted unique 0-based `chocr` leaf indices and
+    Resolve a Sanctoral slice (`1..9`) and/or calendar month
+    (`11`, `12`, `01`..`11`) to sorted unique 0-based `chocr` leaf indices and
     matching `SanctiMassSpec` records from `missal_sancti_spec` / `missal_sancti_summer_spec`.
     """
     if slice_no is None and month is None:
         raise ValueError("Provide at least one of slice_no or month.")
     norm_month: Optional[str] = normalize_month(month) if month is not None else None
     if slice_no is not None:
-        if slice_no not in (1, 2, 3, 4, 5, 6, 7):
-            raise ValueError(f"Sanctoral slice must be 1 to 7, got {slice_no!r}.")
+        if slice_no not in (1, 2, 3, 4, 5, 6, 7, 8, 9):
+            raise ValueError(f"Sanctoral slice must be 1 to 9, got {slice_no!r}.")
         months_filter = (norm_month,) if norm_month is not None else None
         if slice_no <= 4:
             specs = list(missal_sancti_spec.specs_for_slice(slice_no, months=months_filter))
@@ -288,7 +288,7 @@ def resolve_sancti_leaves(
     if not specs:
         raise ValueError(
             f"No Sanctoral specs matched slice={slice_no!r}, month={norm_month!r}. "
-            "Available months: 11, 12, 01, 02, 03, 04, 05, 06, 07, 08, 09."
+            "Available months: 01..12."
         )
     leaves = sorted({ls.leaf for s in specs for ls in s.slices})
     return leaves, specs
@@ -1384,8 +1384,8 @@ def _build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument("--cache-dir", type=Path, default=None)
     parser.add_argument("--source-dir", type=Path, default=None)
     parser.add_argument("--leaves", default=None, help="0-based leaf list/range, e.g. 475-496 or 483,486.")
-    parser.add_argument("--sancti-slice", type=int, default=None, choices=(1, 2, 3, 4, 5, 6, 7))
-    parser.add_argument("--sancti-month", default=None, help="Sanctoral month (11,12,01..09).")
+    parser.add_argument("--sancti-slice", type=int, default=None, choices=(1, 2, 3, 4, 5, 6, 7, 8, 9))
+    parser.add_argument("--sancti-month", default=None, help="Sanctoral month (01..12).")
     parser.add_argument("--skip-download", action="store_true")
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--ocr", action="store_true", help="Run local Tesseract 5 OCR on requested leaves.")

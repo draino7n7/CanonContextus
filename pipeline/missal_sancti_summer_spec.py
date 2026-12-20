@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
 """
-Structural specification of the Summer portion (July 1 to August 31) of Part II
-(Summer-Autumn) of the Proper of the Saints (`05_Proper-of-the-Saints-Summer-Autumn.json`,
-`division: "sancti"`) for the pre-1931 Westminster Roman Missal (`romanmissaladapt00unknuoft`).
+Structural specification of Part II (Summer-Autumn: July 1 to November 28) of the
+Proper of the Saints (`05_Proper-of-the-Saints-Summer-Autumn.json`, `division: "sancti"`)
+for the pre-1931 Westminster Roman Missal (`romanmissaladapt00unknuoft`).
 
-Covers leaves 570..633 (printed pages 465..526, including tipped-in pages 470a and 470b),
-containing all 86 printed Masses from the Feast of the Most Precious Blood (July 1) through
-St. Jerome (September 30): 29 July, 33 August, and 24 September Masses. Both August 2
-(St. Alphonsus Liguori and St. Stephen I) and August 17 (St. Hyacinth and Octave-day of
-St. Lawrence) carry two separately headed Masses with unique `mass_id` values, matching the
-June 28 precedent in Winter-Spring.
+Covers leaves 570..661 (printed pages 465..552b, including tipped-in pages 470a/470b
+and 526a/526b; skipping the single camera-omitted spread pp. 552-552a supplemented from
+the verified pre-1931 sibling 1910 Washbourne Fifteenth Edition `bwb_T5-CWQ-190`),
+containing all 133 printed Masses from the Feast of the Most Precious Blood (July 1)
+through St. Silvester, Abbot (November 26, with Nov. 27/28 England pointers): 29 July,
+33 August, 24 September, 24 October, and 23 November Masses. Both August 2 (St. Alphonsus
+Liguori and St. Stephen I) and August 17 (St. Hyacinth and Octave-day of St. Laurence)
+carry two separately headed Masses with unique `mass_id` values, matching the June 28
+precedent in Winter-Spring.
 """
 
 from __future__ import annotations
@@ -20,12 +23,16 @@ from typing import Dict, Optional, Sequence, Tuple
 from missal_sancti_spec import SanctiMassSpec
 from missal_tempora_spec import LeafSlice
 
-# Printed book page -> hOCR raw_pages leaf index for July-September Sanctoral cycle.
+# Printed book page -> hOCR raw_pages leaf index for July-November Sanctoral cycle.
+# Note: pp. 552 and 552a are absent from `romanmissaladapt00unknuoft` (camera-skipped spread).
 SANCTI_SA_PAGE_TO_LEAF: Dict[str, int] = {
     **{str(p): p + 105 for p in range(465, 471)},
     "470a": 576,
     "470b": 577,
     **{str(p): p + 107 for p in range(471, 527)},
+    "526a": 634,
+    "526b": 635,
+    **{str(p): p + 109 for p in range(527, 552)},
 }
 
 
@@ -731,6 +738,388 @@ SANCTI_SUMMER_AUTUMN_SPECS: Tuple[SanctiMassSpec, ...] = (
         liturgical_color="White",
         slices=(LeafSlice(632, 0, None), LeafSlice(633, 0, None)),
     ),
+    # ================= OCTOBER =================
+    SanctiMassSpec(
+        mass_id="sancti.10_01_st_remigius",
+        feast_date="10-01",
+        slice=8,
+        mass_title="St. Remigius, Bishop of Rheims",
+        liturgical_color="White",
+        slices=(LeafSlice(635, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_02_guardian_angels",
+        feast_date="10-02",
+        slice=8,
+        mass_title="The Guardian Angels",
+        liturgical_color="White",
+        slices=(LeafSlice(635, 0, None), LeafSlice(636, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_04_st_francis_of_assisi",
+        feast_date="10-04",
+        slice=8,
+        mass_title="St. Francis of Assisi, Deacon: Founder of the Friars Minor",
+        liturgical_color="White",
+        slices=(LeafSlice(636, 0, None), LeafSlice(637, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_05_sts_placid_and_companions",
+        feast_date="10-05",
+        slice=8,
+        mass_title="Sts. Placid and his Companions, Marts.",
+        liturgical_color="Red",
+        slices=(LeafSlice(637, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_06_st_bruno",
+        feast_date="10-06",
+        slice=8,
+        mass_title="St. Bruno, Priest: Founder of the Carthusians",
+        liturgical_color="White",
+        slices=(LeafSlice(638, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_07_most_holy_rosary",
+        feast_date="10-07",
+        slice=8,
+        mass_title="The Most Holy Rosary of the B. V. Mary",
+        liturgical_color="White",
+        slices=(LeafSlice(633, 0, None), LeafSlice(634, 0, None), LeafSlice(638, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_08_st_bridget",
+        feast_date="10-08",
+        slice=8,
+        mass_title="St. Bridget, Widow",
+        liturgical_color="White",
+        slices=(LeafSlice(638, 0, None), LeafSlice(639, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_09_sts_denis_and_companions",
+        feast_date="10-09",
+        slice=8,
+        mass_title="St. Denis, First Bishop of Paris, and his Companions, Eleutherius, a Priest, and Rusticus, a Deacon: all Martyrs",
+        liturgical_color="Red",
+        slices=(LeafSlice(639, 0, None), LeafSlice(640, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_10_st_francis_borgia",
+        feast_date="10-10",
+        slice=8,
+        mass_title="St. Francis Borgia, Priest",
+        liturgical_color="White",
+        slices=(LeafSlice(640, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_13_st_edward_the_confessor",
+        feast_date="10-13",
+        slice=8,
+        mass_title="St. Edward the Confessor: King of England",
+        liturgical_color="White",
+        slices=(LeafSlice(640, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_14_st_callistus_i",
+        feast_date="10-14",
+        slice=8,
+        mass_title="St. Callistus I, Pope and Martyr",
+        liturgical_color="Red",
+        slices=(LeafSlice(641, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_15_st_theresa",
+        feast_date="10-15",
+        slice=8,
+        mass_title="St. Theresa, Virgin: Reformer of the Carmelite Order",
+        liturgical_color="White",
+        slices=(LeafSlice(641, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_17_st_hedwige",
+        feast_date="10-17",
+        slice=8,
+        mass_title="St. Hedwige, Queen of Poland, Widow",
+        liturgical_color="White",
+        slices=(LeafSlice(641, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_18_st_luke",
+        feast_date="10-18",
+        slice=8,
+        mass_title="St. Luke the Evangelist",
+        liturgical_color="Red",
+        slices=(LeafSlice(642, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_19_st_peter_of_alcantara",
+        feast_date="10-19",
+        slice=8,
+        mass_title="St. Peter of Alcantara, Priest",
+        liturgical_color="White",
+        slices=(LeafSlice(642, 0, None), LeafSlice(643, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_20_st_john_cantius",
+        feast_date="10-20",
+        slice=8,
+        mass_title="St. John Cantius, Priest",
+        liturgical_color="White",
+        slices=(LeafSlice(643, 0, None), LeafSlice(644, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_21_st_hilarion",
+        feast_date="10-21",
+        slice=8,
+        mass_title="St. Hilarion, Abbot",
+        liturgical_color="White",
+        slices=(LeafSlice(644, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_23_most_holy_redeemer",
+        feast_date="10-23",
+        slice=8,
+        mass_title="Our Most Holy Redeemer (Where authorized)",
+        liturgical_color="White",
+        slices=(LeafSlice(644, 0, None), LeafSlice(645, 0, None), LeafSlice(646, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_24_st_raphael",
+        feast_date="10-24",
+        slice=8,
+        mass_title="St. Raphael the Archangel (Where authorized)",
+        liturgical_color="White",
+        slices=(LeafSlice(646, 0, None), LeafSlice(647, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_25_sts_chrysanthus_and_daria",
+        feast_date="10-25",
+        slice=8,
+        mass_title="St. Chrysanthus and His Wife St. Daria, MM.",
+        liturgical_color="Red",
+        slices=(LeafSlice(647, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_26_st_evaristus",
+        feast_date="10-26",
+        slice=8,
+        mass_title="St. Evaristus, Pope and Martyr",
+        liturgical_color="Red",
+        slices=(LeafSlice(648, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_27_vigil_of_sts_simon_and_jude",
+        feast_date="10-27",
+        slice=8,
+        mass_title="Vigil of Sts. Simon and Jude the Apostles",
+        liturgical_rank="Vigil",
+        liturgical_color="Violet",
+        slices=(LeafSlice(648, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_28_sts_simon_and_jude",
+        feast_date="10-28",
+        slice=8,
+        mass_title="St. Simon and St. Jude, the Apostles",
+        liturgical_color="Red",
+        slices=(LeafSlice(648, 0, None), LeafSlice(649, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.10_31_vigil_of_all_saints",
+        feast_date="10-31",
+        slice=8,
+        mass_title="Vigil of All Saints",
+        liturgical_rank="Vigil",
+        liturgical_color="Violet",
+        slices=(LeafSlice(649, 0, None), LeafSlice(650, 0, None)),
+    ),
+    # ================= NOVEMBER =================
+    SanctiMassSpec(
+        mass_id="sancti.11_01_all_saints",
+        feast_date="11-01",
+        slice=9,
+        mass_title="The Feast of All Saints",
+        liturgical_color="White",
+        slices=(LeafSlice(650, 0, None), LeafSlice(651, 0, None), LeafSlice(652, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_02_all_souls",
+        feast_date="11-02",
+        slice=9,
+        mass_title="All Souls' Day: Solemn Commemoration of all the Faithful Departed",
+        liturgical_color="Black",
+        slices=(LeafSlice(653, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_03_octave_of_all_saints",
+        feast_date="11-03",
+        slice=9,
+        mass_title="Of the Octave of All Saints",
+        liturgical_color="White",
+        slices=(LeafSlice(653, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_04_st_charles_borromeo",
+        feast_date="11-04",
+        slice=9,
+        mass_title="St. Charles Borromeo, Bishop of Milan, and Cardinal",
+        liturgical_color="White",
+        slices=(LeafSlice(653, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_05_octave_of_all_saints_days_5_to_7",
+        feast_date="11-05",
+        slice=9,
+        mass_title="Of the Octave of All Saints (Nov. 5, 6 and 7)",
+        liturgical_color="White",
+        slices=(LeafSlice(653, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_08_octave_day_of_all_saints",
+        feast_date="11-08",
+        slice=9,
+        mass_title="Octave-Day of All Saints",
+        liturgical_color="White",
+        slices=(LeafSlice(654, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_09_dedication_of_st_saviour",
+        feast_date="11-09",
+        slice=9,
+        mass_title="Dedication of the Basilica of St. Saviour",
+        liturgical_color="White",
+        slices=(LeafSlice(654, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_10_st_andrew_avellino",
+        feast_date="11-10",
+        slice=9,
+        mass_title="St. Andrew Avellino, Priest",
+        liturgical_color="White",
+        slices=(LeafSlice(654, 0, None), LeafSlice(655, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_11_st_martin_of_tours",
+        feast_date="11-11",
+        slice=9,
+        mass_title="St. Martin, Bishop of Tours",
+        liturgical_color="White",
+        slices=(LeafSlice(655, 0, None), LeafSlice(656, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_12_st_martin_i",
+        feast_date="11-12",
+        slice=9,
+        mass_title="St. Martin I, Pope and Martyr",
+        liturgical_color="Red",
+        slices=(LeafSlice(656, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_13_st_didacus",
+        feast_date="11-13",
+        slice=9,
+        mass_title="St. Didacus (or Diego)",
+        liturgical_color="White",
+        slices=(LeafSlice(656, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_14_st_josaphat",
+        feast_date="11-14",
+        slice=9,
+        mass_title="St. Josaphat, Bp. of Polotsk, Mart.",
+        liturgical_color="Red",
+        slices=(LeafSlice(656, 0, None), LeafSlice(657, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_15_st_gertrude",
+        feast_date="11-15",
+        slice=9,
+        mass_title="St. Gertrude, Virgin",
+        liturgical_color="White",
+        slices=(LeafSlice(657, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_17_st_gregory_the_wonderworker",
+        feast_date="11-17",
+        slice=9,
+        mass_title="St. Gregory 'The Wonderworker', Bishop of Neo-Caesarea in Pontus",
+        liturgical_color="White",
+        slices=(LeafSlice(657, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_18_dedication_of_sts_peter_and_paul",
+        feast_date="11-18",
+        slice=9,
+        mass_title="Dedication of the Basilicas of St. Peter's on the Vatican, and of St. Paul's Outside the Walls",
+        liturgical_color="White",
+        slices=(LeafSlice(658, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_19_st_elizabeth_of_hungary",
+        feast_date="11-19",
+        slice=9,
+        mass_title="St. Elizabeth of Hungary, Widow of one of the Landgraves of Thuringia",
+        liturgical_color="White",
+        slices=(LeafSlice(658, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_20_st_felix_of_valois",
+        feast_date="11-20",
+        slice=9,
+        mass_title="St. Felix of Valois, Priest: Co-founder of the Trinitarians",
+        liturgical_color="White",
+        slices=(LeafSlice(658, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_21_presentation_bvm",
+        feast_date="11-21",
+        slice=9,
+        mass_title="The Presentation of the B. V. Mary",
+        liturgical_color="White",
+        slices=(LeafSlice(658, 0, None),),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_22_st_cecilia",
+        feast_date="11-22",
+        slice=9,
+        mass_title="St. Cecilia, Virgin and Martyr",
+        liturgical_color="Red",
+        slices=(LeafSlice(658, 0, None), LeafSlice(659, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_23_st_clement_i",
+        feast_date="11-23",
+        slice=9,
+        mass_title="St. Clement, Pope and Martyr",
+        liturgical_color="Red",
+        slices=(LeafSlice(659, 0, None), LeafSlice(660, 0, None)),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_24_st_john_of_the_cross",
+        feast_date="11-24",
+        slice=9,
+        mass_title="St. John of the Cross, Priest: Co-reformer of the Carmelite Order",
+        liturgical_color="White",
+        slices=(LeafSlice(660, 0, None),),
+    ),
+    # pp. 552-552a (camera-skipped spread in romanmissaladapt00unknuoft) supplemented from
+    # verified pre-1931 sibling scan bwb_T5-CWQ-190 (1910 Fifteenth Edition, R. & T. Washbourne).
+    SanctiMassSpec(
+        mass_id="sancti.11_25_st_catherine",
+        feast_date="11-25",
+        slice=9,
+        mass_title="St. Catherine, Virgin and Martyr",
+        liturgical_color="Red",
+        slices=(),
+    ),
+    SanctiMassSpec(
+        mass_id="sancti.11_26_st_silvester_abbot",
+        feast_date="11-26",
+        slice=9,
+        mass_title="St. Silvester, Abbot, Founder of the Silvestrine Congregation, under the Rule of St. Benedict",
+        liturgical_color="White",
+        slices=(),
+    ),
 )
 
 _SA_PAGE_CANDIDATE_RULES: Dict[str, Tuple[Tuple[Optional[str], str], ...]] = {
@@ -957,12 +1346,133 @@ _SA_PAGE_CANDIDATE_RULES: Dict[str, Tuple[Tuple[Optional[str], str], ...]] = {
         (r"jerome|30", "sancti.09_30_st_jerome"),
         (None, "sancti.09_29_st_michael"),
     ),
-    "526": ((None, "sancti.09_30_st_jerome"),),
+    "526": (
+        (r"rosary|gaudeamus|october 7|526\b", "sancti.10_07_most_holy_rosary"),
+        (None, "sancti.09_30_st_jerome"),
+    ),
+    "526a": ((None, "sancti.10_07_most_holy_rosary"),),
+    "526b": (
+        (r"guardian|angel|2", "sancti.10_02_guardian_angels"),
+        (None, "sancti.10_01_st_remigius"),
+    ),
+    "527": (
+        (r"francis|mihi autem|4", "sancti.10_04_st_francis_of_assisi"),
+        (None, "sancti.10_02_guardian_angels"),
+    ),
+    "528": (
+        (r"placid|5", "sancti.10_05_sts_placid_and_companions"),
+        (None, "sancti.10_04_st_francis_of_assisi"),
+    ),
+    "529": (
+        (r"rosary|mark|sergius|7", "sancti.10_07_most_holy_rosary"),
+        (r"bridget|8", "sancti.10_08_st_bridget"),
+        (None, "sancti.10_06_st_bruno"),
+    ),
+    "530": (
+        (r"denis|9", "sancti.10_09_sts_denis_and_companions"),
+        (None, "sancti.10_08_st_bridget"),
+    ),
+    "531": (
+        (r"borgia|10", "sancti.10_10_st_francis_borgia"),
+        (r"edward|13", "sancti.10_13_st_edward_the_confessor"),
+        (None, "sancti.10_09_sts_denis_and_companions"),
+    ),
+    "532": (
+        (r"theresa|15", "sancti.10_15_st_theresa"),
+        (r"hedwige|17", "sancti.10_17_st_hedwige"),
+        (None, "sancti.10_14_st_callistus_i"),
+    ),
+    "533": (
+        (r"alcantara|19", "sancti.10_19_st_peter_of_alcantara"),
+        (None, "sancti.10_18_st_luke"),
+    ),
+    "534": (
+        (r"cantius|20", "sancti.10_20_st_john_cantius"),
+        (None, "sancti.10_19_st_peter_of_alcantara"),
+    ),
+    "535": (
+        (r"hilarion|21", "sancti.10_21_st_hilarion"),
+        (r"redeemer|23", "sancti.10_23_most_holy_redeemer"),
+        (None, "sancti.10_20_st_john_cantius"),
+    ),
+    "536": ((None, "sancti.10_23_most_holy_redeemer"),),
+    "537": (
+        (r"raphael|24", "sancti.10_24_st_raphael"),
+        (None, "sancti.10_23_most_holy_redeemer"),
+    ),
+    "538": (
+        (r"chrysanthus|daria|25", "sancti.10_25_sts_chrysanthus_and_daria"),
+        (None, "sancti.10_24_st_raphael"),
+    ),
+    "539": (
+        (r"vigil|27", "sancti.10_27_vigil_of_sts_simon_and_jude"),
+        (r"simon|jude|28", "sancti.10_28_sts_simon_and_jude"),
+        (None, "sancti.10_26_st_evaristus"),
+    ),
+    "540": (
+        (r"vigil|all saints|31", "sancti.10_31_vigil_of_all_saints"),
+        (None, "sancti.10_28_sts_simon_and_jude"),
+    ),
+    "541": (
+        (r"all saints|gaudeamus|nov\.?\s*1", "sancti.11_01_all_saints"),
+        (None, "sancti.10_31_vigil_of_all_saints"),
+    ),
+    "542": ((None, "sancti.11_01_all_saints"),),
+    "543": ((None, "sancti.11_01_all_saints"),),
+    "544": (
+        (r"all souls|2\b", "sancti.11_02_all_souls"),
+        (r"charles|borromeo|vitalis|4", "sancti.11_04_st_charles_borromeo"),
+        (r"5,\s*6", "sancti.11_05_octave_of_all_saints_days_5_to_7"),
+        (None, "sancti.11_03_octave_of_all_saints"),
+    ),
+    "545": (
+        (r"saviour|lateran|theodore|9", "sancti.11_09_dedication_of_st_saviour"),
+        (r"avellino|10", "sancti.11_10_st_andrew_avellino"),
+        (None, "sancti.11_08_octave_day_of_all_saints"),
+    ),
+    "546": (
+        (r"martin|11", "sancti.11_11_st_martin_of_tours"),
+        (None, "sancti.11_10_st_andrew_avellino"),
+    ),
+    "547": (
+        (r"martin i\b|12", "sancti.11_12_st_martin_i"),
+        (r"didacus|diego|13", "sancti.11_13_st_didacus"),
+        (r"josaphat|14", "sancti.11_14_st_josaphat"),
+        (None, "sancti.11_11_st_martin_of_tours"),
+    ),
+    "548": (
+        (r"gertrude|15", "sancti.11_15_st_gertrude"),
+        (r"gregory|wonderworker|17", "sancti.11_17_st_gregory_the_wonderworker"),
+        (None, "sancti.11_14_st_josaphat"),
+    ),
+    "549": (
+        (r"elizabeth|19", "sancti.11_19_st_elizabeth_of_hungary"),
+        (r"felix|valois|20", "sancti.11_20_st_felix_of_valois"),
+        (r"presentation|21", "sancti.11_21_presentation_bvm"),
+        (r"cecilia|22", "sancti.11_22_st_cecilia"),
+        (None, "sancti.11_18_dedication_of_sts_peter_and_paul"),
+    ),
+    "550": (
+        (r"clement|felicity|23", "sancti.11_23_st_clement_i"),
+        (None, "sancti.11_22_st_cecilia"),
+    ),
+    "551": (
+        (r"john of the cross|chrysogonus|24", "sancti.11_24_st_john_of_the_cross"),
+        (None, "sancti.11_23_st_clement_i"),
+    ),
+    "552": (
+        (r"silvester|26", "sancti.11_26_st_silvester_abbot"),
+        (None, "sancti.11_25_st_catherine"),
+    ),
+    "552a": (
+        (r"de la salle|john bapt", "sancti.05_15_st_john_baptist_de_la_salle"),
+        (None, "sancti.11_26_st_silvester_abbot"),
+    ),
 }
 
 
 def resolve_sancti_summer_page_to_mass(page_key: str, context: str = "") -> Optional[str]:
-    """Resolve a printed Summer-Autumn Sanctoral page reference (`465`..`526`, `470a/b`) to `mass_id`."""
+    """Resolve a printed Summer-Autumn Sanctoral page reference (`465`..`552a`, `470a/b`, `526a/b`) to `mass_id`."""
     norm = re.sub(r"\s+", "", str(page_key or "").strip().lower())
     cands = _SA_PAGE_CANDIDATE_RULES.get(norm)
     if not cands:
@@ -977,7 +1487,7 @@ def resolve_sancti_summer_page_to_mass(page_key: str, context: str = "") -> Opti
 
 
 def specs_for_slice(slice_no: int, months: Optional[Sequence[str]] = None) -> Tuple[SanctiMassSpec, ...]:
-    """Return the Summer-Autumn Masses assigned to one calendar slice (5 = July, 6 = August, 7 = September)."""
+    """Return the Summer-Autumn Masses assigned to one calendar slice (5=Jul, 6=Aug, 7=Sep, 8=Oct, 9=Nov)."""
     return tuple(
         s for s in SANCTI_SUMMER_AUTUMN_SPECS
         if s.slice == slice_no and (months is None or s.feast_date[:2] in months)

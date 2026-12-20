@@ -305,7 +305,8 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
 
         self.assertEqual(self.manifest["work_title"], entry["work_title"])
         self.assertEqual(self.manifest["division_count"], 8)
-        self.assertEqual(self.manifest["mass_count"], 224 + 21 + 22 + 18 + 15 + 16 + 26 + 25 + 29 + 33 + 24)
+        self.assertEqual(self.manifest["mass_count"], 224 + 21 + 22 + 18 + 15 + 16 + 26 + 25 + 29 + 33 + 24 + 24 + 23)
+        self.assertIn("https://archive.org/details/bwb_T5-CWQ-190", self.manifest["primary_sources"])
         self.assertEqual(self.manifest["node_count"], 2307 + len(self.sancti["nodes"]) + len(self.sancti_summer["nodes"]))
         self.assertEqual(entry["node_count"], self.manifest["node_count"])
         self.assertEqual(entry["division_count"], 8)
@@ -1541,11 +1542,13 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
         import ingest_roman_missal as ingest
 
         mass_ids = [m["mass_id"] for m in self.sancti_summer["mass_index"]]
-        self.assertEqual(len(mass_ids), 86)
-        self.assertEqual(len(set(mass_ids)), 86)
+        self.assertEqual(len(mass_ids), 133)
+        self.assertEqual(len(set(mass_ids)), 133)
         self.assertEqual(sum(1 for m in mass_ids if m.startswith("sancti.07_")), 29)
         self.assertEqual(sum(1 for m in mass_ids if m.startswith("sancti.08_")), 33)
         self.assertEqual(sum(1 for m in mass_ids if m.startswith("sancti.09_")), 24)
+        self.assertEqual(sum(1 for m in mass_ids if m.startswith("sancti.10_")), 24)
+        self.assertEqual(sum(1 for m in mass_ids if m.startswith("sancti.11_")), 23)
 
         by_id = {n["id"].split(":", 1)[1]: n for n in self.sancti_summer["nodes"]}
         # Jul. 1 Most Precious Blood
@@ -1786,19 +1789,23 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
             if sep:
                 raw_sections[cur].append((bad.rstrip(), good))
 
-        sep_sections = {k: v for k, v in raw_sections.items() if k.startswith("sancti.09_")}
-        self.assertTrue(sep_sections)
+        sep_oct_nov_sections = {
+            k: v
+            for k, v in raw_sections.items()
+            if k.startswith(("sancti.09_", "sancti.10_", "sancti.11_"))
+        }
+        self.assertGreaterEqual(len(sep_oct_nov_sections), 21)
         dr_sources: dict[str, str] = {}
         for mid, parts in sr._MANUAL.items():
-            if not mid.startswith("sancti.09_"):
+            if not mid.startswith(("sancti.09_", "sancti.10_", "sancti.11_")):
                 continue
             for part in parts:
                 if part[1] == "reading" and part[2].startswith("dr:"):
                     dr_sources[f"{mid}.{part[0]}"] = part[2][3:].strip()
 
         unmatched: list[str] = []
-        for lid, rules in sorted(sep_sections.items()):
-            self.assertIn(lid, dr_sources, f"September errata section has no dr: reading: {lid}")
+        for lid, rules in sorted(sep_oct_nov_sections.items()):
+            self.assertIn(lid, dr_sources, f"Summer-Autumn errata section has no dr: reading: {lid}")
             cits = parser.parse_citations(dr_sources[lid], scheme="vulgate")
             tgts = [t for c in cits for t in (c.targets or (c.target,))]
             pieces: list[str] = []
@@ -1814,7 +1821,114 @@ class TestRomanMissalCorpusOutput(unittest.TestCase):
                 txt, count = pat.subn(repl, txt)
                 if count == 0:
                     unmatched.append(f"{lid}: {bad!r} => {good!r}")
-        self.assertEqual(unmatched, [], f"Dead September SUMMER_ERRATA_TEXT rules: {unmatched}")
+        self.assertEqual(unmatched, [], f"Dead Sep/Oct/Nov SUMMER_ERRATA_TEXT rules: {unmatched}")
+
+    def test_sancti_oct_nov_and_full_8_file_corpus_complete(self) -> None:
+        by_id = {n["id"].split(":", 1)[1]: n for n in self.sancti_summer["nodes"]}
+        s04 = {n["id"].split(":", 1)[1]: n for n in self.sancti["nodes"]}
+        oct_masses = [m["mass_id"] for m in self.sancti_summer["mass_index"] if m["feast_date"].startswith("10-")]
+        nov_masses = [m["mass_id"] for m in self.sancti_summer["mass_index"] if m["feast_date"].startswith("11-")]
+        self.assertEqual(len(oct_masses), 24)
+        self.assertEqual(len(nov_masses), 23)
+        self.assertEqual(self.manifest["mass_count"], 500)
+        self.assertEqual(self.manifest["division_count"], 8)
+        self.assertEqual(self.sancti_summer["division_title"], "Proper of the Saints (Summer-Autumn: July 1 to November 28)")
+
+        # Oct. 2 Holy Guardian Angels
+        angels_lesson = by_id["sancti.10_02_guardian_angels.lesson"]
+        self.assertIn("douay-rheims:Exod.23.20", {t for c in angels_lesson["citations"] for t in c.get("targets", [])})
+        self.assertTrue(angels_lesson["text"].endswith("and mine Angel shall go before thee."))
+
+        # Oct. 7 Most Holy Rosary
+        rosary_lesson = by_id["sancti.10_07_most_holy_rosary.lesson"]
+        self.assertIn("douay-rheims:Prov.8.22", {t for c in rosary_lesson["citations"] for t in c.get("targets", [])})
+        self.assertIn("roman-missal:ordo.prefaces.10_blessed_virgin", {c["target"] for c in by_id["sancti.10_07_most_holy_rosary.secret"].get("citations", [])})
+        self.assertIn("ex semine Abrahae", by_id["sancti.10_07_most_holy_rosary.gradual"]["latin_text"])
+        self.assertNotIn("shall]", by_id["sancti.10_07_most_holy_rosary.gradual"]["text"])
+
+        # Oct. 18 St. Luke
+        luke_ep = by_id["sancti.10_18_st_luke.epistle"]
+        self.assertIn("douay-rheims:2Cor.8.16", {t for c in luke_ep["citations"] for t in c.get("targets", [])})
+        self.assertIn("page 298.", " ".join(by_id["sancti.10_18_st_luke.secret"].get("rubrics", [])))
+
+        # Oct. 23 Most Holy Redeemer (John 3:13-15, 17-18 omits v. 16)
+        red_gospel = by_id["sancti.10_23_most_holy_redeemer.gospel"]
+        red_tgts = {t for c in red_gospel["citations"] for t in c.get("targets", [])}
+        self.assertIn("douay-rheims:John.3.15", red_tgts)
+        self.assertNotIn("douay-rheims:John.3.16", red_tgts)
+        self.assertIn("douay-rheims:John.3.17", red_tgts)
+        self.assertIn("raiment of salvation, and covered me with the vesture of justice", by_id["sancti.10_23_most_holy_redeemer.introit"]["text"])
+
+        # Oct. 28 Sts. Simon and Jude
+        sj_gospel = by_id["sancti.10_28_sts_simon_and_jude.gospel"]
+        self.assertIn("douay-rheims:John.15.17", {t for c in sj_gospel["citations"] for t in c.get("targets", [])})
+        self.assertIn("roman-missal:ordo.prefaces.11_apostles", {c["target"] for c in by_id["sancti.10_28_sts_simon_and_jude.secret"].get("citations", [])})
+
+        # Nov. 1 All Saints & Nov. 2 All Souls pointer
+        as_lesson = by_id["sancti.11_01_all_saints.lesson"]
+        as_gospel = by_id["sancti.11_01_all_saints.gospel"]
+        self.assertIn("douay-rheims:Rev.7.2", {t for c in as_lesson["citations"] for t in c.get("targets", [])})
+        self.assertIn("douay-rheims:Matt.5.1", {t for c in as_gospel["citations"] for t in c.get("targets", [])})
+        self.assertTrue(as_gospel["text"].endswith("reward is very great in heaven."))
+        self.assertIn("quoniam nihil deest", by_id["sancti.11_01_all_saints.gradual"]["latin_text"])
+        self.assertIn("roman-missal:votive.all_souls_day.intro", {c["target"] for c in by_id["sancti.11_02_all_souls.mass_reference"].get("citations", [])})
+
+        # Nov. 9 Dedication of Our Saviour & Nov. 22 St. Cecilia
+        self.assertIn("St. John's Lateran", by_id["sancti.11_09_dedication_of_st_saviour.mass_reference"]["text"])
+        self.assertTrue(by_id["sancti.11_09_dedication_of_st_saviour.commemoration_postcommunion"]["text"].endswith("Through."))
+        self.assertIn("page 343", by_id["sancti.11_22_st_cecilia.lesson"]["text"])
+        self.assertTrue(by_id["sancti.11_22_st_cecilia.gradual"]["text"].endswith("Lord. Alleluia."))
+
+        # Option A skipped-spread pp. 552-552A archival notes and clean citations
+        crys_sec = by_id["sancti.11_24_st_john_of_the_cross.commemoration_secret"]
+        self.assertEqual(
+            crys_sec.get("notes"),
+            ["Transcribed from the 1910 Fifteenth Edition R. and T. Washbourne sibling scan (p. 552) for the single spread omitted by the Twenty-first Edition camera scan."],
+        )
+        self.assertIsNone(crys_sec.get("citations"))
+        silv_ref = by_id["sancti.11_26_st_silvester_abbot.mass_reference"]
+        self.assertEqual(
+            silv_ref.get("notes"),
+            ["Transcribed from the 1910 Fifteenth Edition R. and T. Washbourne sibling scan (p. 552) for the single spread omitted by the Twenty-first Edition camera scan."],
+        )
+        self.assertEqual(
+            {c["target"] for c in silv_ref.get("citations", [])},
+            {"roman-missal:commune.abbots.introit"},
+        )
+        silv_pc = by_id["sancti.11_26_st_silvester_abbot.postcommunion"]
+        self.assertIn("p. 552A", silv_pc["notes"][0])
+        self.assertIn("Nov. 27. In England", silv_pc["rubrics"][0])
+        self.assertIn("Nov. 28. In England", silv_pc["rubrics"][0])
+
+        # Active forward intra-Sanctoral links into Oct-Nov; no false 05_15 -> 11_26 link
+        self.assertIn(
+            "roman-missal:sancti.11_01_all_saints.gospel",
+            {c["target"] for c in s04["sancti.06_05_st_boniface_of_mainz.gospel"].get("citations", [])},
+        )
+        self.assertNotIn(
+            "roman-missal:sancti.11_26_st_silvester_abbot.mass_reference",
+            {c["target"] for c in s04["sancti.05_15_st_john_baptist_de_la_salle.mass_reference"].get("citations", [])},
+        )
+        self.assertIn(
+            "roman-missal:sancti.11_01_all_saints.gospel",
+            {c["target"] for c in by_id["sancti.07_30_sts_abdon_and_sennen.gospel"].get("citations", [])},
+        )
+        self.assertIn(
+            "roman-missal:sancti.10_04_st_francis_of_assisi.introit",
+            {c["target"] for c in by_id["sancti.09_17_stigmata_of_st_francis.introit"].get("citations", [])},
+        )
+        self.assertIn(
+            "roman-missal:sancti.10_04_st_francis_of_assisi.epistle",
+            {c["target"] for c in by_id["sancti.09_17_stigmata_of_st_francis.mass_reference"].get("citations", [])},
+        )
+        self.assertIn(
+            "roman-missal:sancti.10_04_st_francis_of_assisi.offertory",
+            {c["target"] for c in by_id["sancti.09_17_stigmata_of_st_francis.mass_reference"].get("citations", [])},
+        )
+        self.assertIn(
+            "roman-missal:sancti.10_01_st_remigius.mass_reference",
+            {c["target"] for c in by_id["sancti.09_30_st_jerome.postcommunion"].get("citations", [])},
+        )
 
     def test_sancti_manual_part_and_node_override_mechanism(self) -> None:
         import missal_sancti_repairs as repairs
