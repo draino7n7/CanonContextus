@@ -1,6 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { StaticDataClient } from "../data/client";
 import {
+  applyReaderSettingsToDocument,
+  getInitialReaderSettings,
+  persistReaderSettings,
+  type ReaderSettings,
+} from "../lib/readerSettings";
+import {
   formatFallbackCardSummary,
   type CardSummaryInfo,
 } from "../lib/workMeta";
@@ -10,6 +16,8 @@ export interface CardDeckProps {
   chain: readonly string[];
   activeIndex: number;
   client: StaticDataClient;
+  readerSettings?: ReaderSettings;
+  onChangeReaderSettings?: (next: ReaderSettings) => void;
   onActivate: (index: number) => void;
   onCloseCard: (index: number) => void;
   onReplaceNode: (index: number, nodeId: string) => void;
@@ -28,12 +36,32 @@ export function CardDeck({
   chain,
   activeIndex,
   client,
+  readerSettings: controlledSettings,
+  onChangeReaderSettings,
   onActivate,
   onCloseCard,
   onReplaceNode,
   onOpenAfterCard,
   onClearChain,
 }: CardDeckProps) {
+  const [internalSettings, setInternalSettings] = useState<ReaderSettings>(() =>
+    getInitialReaderSettings(),
+  );
+  const readerSettings = controlledSettings ?? internalSettings;
+
+  const handleChangeSettings = useCallback(
+    (next: ReaderSettings) => {
+      if (onChangeReaderSettings) {
+        onChangeReaderSettings(next);
+        return;
+      }
+      setInternalSettings(next);
+      persistReaderSettings(next);
+      applyReaderSettingsToDocument(next);
+    },
+    [onChangeReaderSettings],
+  );
+
   const trackRef = useRef<HTMLDivElement | null>(null);
   const cardRefs = useRef<Array<HTMLElement | null>>([]);
   const [collapsedLeft, setCollapsedLeft] = useState<number[]>([]);
@@ -322,6 +350,8 @@ export function CardDeck({
                 cardRefs.current[idx] = el;
               }}
               client={client}
+              readerSettings={readerSettings}
+              onChangeReaderSettings={handleChangeSettings}
               onActivate={onActivate}
               onClose={onCloseCard}
               onReplaceNode={onReplaceNode}

@@ -10,6 +10,7 @@ export interface NodeRendererContextProps {
   activeLinksNodeId: string | null;
   mode?: ReaderMode;
   readerSettings?: ReaderSettings;
+  onChangeReaderSettings?: (next: ReaderSettings) => void;
   onFocusNode: (nodeId: string) => void;
   onOpenAfterCard: (cardIndex: number, nodeId: string) => void;
   onInspectLinks: (nodeId: string, label: string) => void;
@@ -38,7 +39,11 @@ export function CitationChipList({
       {heading && <span className="citations-heading">{heading}</span>}
       {citations.map((cit, idx) => {
         const isInternalCcc = cit.target_work === "catechism-ccc";
-        const chipLabel = cit.dual_label ?? cit.label;
+        const isInternalMissal =
+          cit.target_work === "roman-missal" ||
+          cit.target.startsWith("roman-missal:");
+        const chipLabel =
+          cit.dual_label ?? cit.label ?? cit.display ?? cit.raw ?? cit.target;
         const tooltipParts = [
           cit.qualifier ? `${cit.qualifier}.` : null,
           cit.scheme === "modern" ? "Modern ref" : null,
@@ -51,7 +56,7 @@ export function CitationChipList({
             type="button"
             className={`citation-chip ${
               isInternalCcc ? "citation-chip--ccc" : ""
-            }`}
+            } ${isInternalMissal ? "citation-chip--missal" : ""}`}
             title={
               tooltipParts.length > 0
                 ? `${chipLabel} (${tooltipParts.join(" | ")})`
@@ -123,7 +128,7 @@ export interface ExpandableNotesProps {
   title: string;
   items?: readonly string[];
   defaultOpen: boolean;
-  variant: "challoner" | "kinkead" | "trent";
+  variant: "challoner" | "kinkead" | "trent" | "missal";
 }
 
 export function ExpandableNotes({

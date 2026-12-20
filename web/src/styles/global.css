@@ -1287,7 +1287,8 @@ input {
 .read-bc-qa.read-verse--focused,
 .read-bc-prayer.read-verse--focused,
 .read-bc-intro.read-verse--focused,
-.read-ccc-item.read-verse--focused {
+.read-ccc-item.read-verse--focused,
+.missal-node--read.read-verse--focused {
   padding: 0.25rem 0.5rem;
   margin-left: -0.5rem;
   margin-right: -0.5rem;
@@ -1300,7 +1301,8 @@ input {
 [data-theme="dark"] .read-bc-qa.read-verse--focused,
 [data-theme="dark"] .read-bc-prayer.read-verse--focused,
 [data-theme="dark"] .read-bc-intro.read-verse--focused,
-[data-theme="dark"] .read-ccc-item.read-verse--focused {
+[data-theme="dark"] .read-ccc-item.read-verse--focused,
+[data-theme="dark"] .missal-node--read.read-verse--focused {
   border-left-color: var(--accent-primary);
 }
 
@@ -2087,6 +2089,10 @@ input {
   background-color: var(--work-ccc-soft);
 }
 
+.citation-chip--missal {
+  border-color: var(--work-missal);
+}
+
 .study-node__external-link {
   margin-top: 0.6rem;
 }
@@ -2450,6 +2456,463 @@ input {
 
 .ccc-paragraph-badge:hover {
   border-color: var(--accent-primary);
+}
+
+/* Roman Missal Bilingual Liturgical Renderer */
+.read-flow--roman-missal {
+  gap: 1.05rem;
+}
+
+.renderer-roman-missal--study {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.missal-banner {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.65rem 1rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--work-missal);
+  background-color: var(--bg-inset);
+}
+
+.renderer-roman-missal--study .missal-banner {
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 0.65rem 0.75rem;
+}
+
+.missal-banner__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+  min-width: 0;
+  flex: 1 1 220px;
+}
+
+.renderer-roman-missal--study .missal-banner__info {
+  flex: 0 0 auto;
+  width: 100%;
+}
+
+.missal-banner__incipit {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.98rem;
+  line-height: 1.38;
+  color: var(--work-missal);
+}
+
+.missal-banner__pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.missal-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.16rem 0.52rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 0.73rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.missal-pill--rank {
+  border-color: var(--border-strong);
+}
+
+.missal-pill--station {
+  color: var(--text-secondary);
+}
+
+.missal-color-dot {
+  width: 0.58rem;
+  height: 0.58rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  flex-shrink: 0;
+}
+
+.missal-color-dot--white {
+  background-color: #f8f4ea;
+}
+
+.missal-color-dot--red {
+  background-color: #9e1b1b;
+  border-color: #7b1515;
+}
+
+[data-theme="dark"] .missal-color-dot--red {
+  background-color: #c94a3c;
+  border-color: #e67353;
+}
+
+.missal-color-dot--violet {
+  background-color: #5c2a6b;
+  border-color: #461f52;
+}
+
+[data-theme="dark"] .missal-color-dot--violet {
+  background-color: #9167a8;
+  border-color: #b491c9;
+}
+
+.missal-color-dot--black {
+  background-color: #1f1a14;
+  border-color: #574d41;
+}
+
+[data-theme="dark"] .missal-color-dot--black {
+  background-color: #0b0a09;
+  border-color: #948a78;
+}
+
+.missal-color-dot--green {
+  background-color: #2f5d42;
+  border-color: #224430;
+}
+
+[data-theme="dark"] .missal-color-dot--green {
+  background-color: #5e9674;
+  border-color: #89b482;
+}
+
+.missal-color-dot--rose {
+  background-color: #8f4753;
+  border-color: #6b343d;
+}
+
+[data-theme="dark"] .missal-color-dot--rose {
+  background-color: #c98672;
+  border-color: #e0a592;
+}
+
+.missal-color-dot--neutral {
+  background-color: var(--bg-elevated);
+}
+
+.missal-banner__controls {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-shrink: 0;
+}
+
+.renderer-roman-missal--study .missal-banner__controls {
+  width: 100%;
+  justify-content: space-between;
+}
+
+.missal-banner__toggle-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+}
+
+.missal-lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-surface);
+}
+
+.missal-lang-toggle__btn {
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  padding: 0.24rem 0.58rem;
+  border-radius: calc(var(--radius-sm) - 2px);
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.missal-lang-toggle__btn:hover:not(.missal-lang-toggle__btn--active) {
+  color: var(--text-primary);
+  background-color: var(--bg-inset);
+}
+
+.missal-lang-toggle__btn--active {
+  background-color: var(--accent-primary);
+  color: var(--text-on-accent);
+}
+
+.missal-spread-headers {
+  display: none;
+}
+
+.missal-read-nodes {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  min-width: 0;
+}
+
+.missal-study-nodes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  min-width: 0;
+}
+
+.missal-node {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.missal-node--read {
+  padding-bottom: 0.95rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.missal-node--read:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.missal-node--poetry.missal-node--read {
+  padding-bottom: 0.45rem;
+  border-bottom: none;
+}
+
+.missal-node--poetry-cont.missal-node--read {
+  margin-top: -0.35rem;
+}
+
+.missal-node__header {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+.missal-node__title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 0.75rem;
+}
+
+.missal-node__heading {
+  margin: 0;
+  padding-bottom: 0.18rem;
+  border-bottom: none;
+  font-size: calc(var(--reader-font-size, var(--reader-font-size-md)) * 1.05);
+  color: var(--work-missal);
+}
+
+.missal-sequence-heading {
+  grid-column: 1 / -1;
+  margin: 0.5rem 0 0;
+  color: var(--work-missal);
+}
+
+.missal-node__incipit {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.missal-node__focus-btn {
+  color: var(--work-missal);
+}
+
+.missal-rubrics {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+  padding: 0.42rem 0.68rem;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  border-left: 2px solid var(--missal-rubric);
+  background-color: var(--bg-inset);
+}
+
+.missal-rubrics__item {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--missal-rubric);
+}
+
+.missal-node--read .missal-rubrics__item {
+  font-size: calc(var(--reader-font-size, var(--reader-font-size-md)) * 0.9);
+}
+
+.missal-node__columns {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.missal-node__columns--single {
+  grid-column: 1 / -1;
+}
+
+.missal-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.missal-node__columns--parallel .missal-col--latin {
+  padding-bottom: 0.6rem;
+  border-bottom: 1px dashed var(--border-subtle);
+}
+
+.missal-col__label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.missal-fallback-tag {
+  width: fit-content;
+  font-size: 0.69rem;
+  font-weight: 600;
+  padding: 0.1rem 0.46rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-inset);
+  color: var(--text-secondary);
+}
+
+.missal-prose {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.missal-prose__para {
+  margin: 0;
+  font-family: var(--font-serif);
+  color: var(--text-primary);
+}
+
+.missal-node--read .missal-prose__para {
+  font-size: var(--reader-font-size, var(--reader-font-size-md));
+  line-height: var(--reader-line-height);
+}
+
+.missal-node--study .missal-prose__para {
+  font-size: 0.99rem;
+  line-height: 1.64;
+}
+
+.missal-poetry__stanza {
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+  font-family: var(--font-serif);
+  color: var(--text-primary);
+}
+
+.missal-node--read .missal-poetry__stanza {
+  font-size: var(--reader-font-size, var(--reader-font-size-md));
+  line-height: var(--reader-poetry-line-height);
+}
+
+.missal-node--study .missal-poetry__stanza {
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+.missal-poetry__line {
+  display: block;
+  padding-left: 1.25rem;
+  text-indent: -1.25rem;
+}
+
+.missal-poetry__gap {
+  height: 0.45rem;
+}
+
+.missal-versicle {
+  font-weight: 700;
+  color: var(--missal-rubric);
+}
+
+[data-theme="dark"] .study-node--focused .missal-versicle,
+[data-theme="dark"] .read-verse--focused .missal-versicle {
+  color: #f28e6d;
+}
+
+@media (min-width: 768px) {
+  .read-book__paper--roman-missal[data-missal-language="bilingual"] {
+    max-width: 92ch;
+  }
+
+  .read-book__paper--roman-missal[data-missal-language="bilingual"] .missal-spread-headers {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 1.75rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--border-strong);
+  }
+
+  .missal-spread-headers__col {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-secondary);
+  }
+
+  .missal-spread-headers__col:last-child {
+    padding-left: 1.5rem;
+  }
+
+  .read-book__paper--roman-missal[data-missal-language="bilingual"] .missal-node--read.missal-node--parallel .missal-node__columns--parallel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0.75rem 1.75rem;
+    align-items: start;
+  }
+
+  .read-book__paper--roman-missal[data-missal-language="bilingual"] .missal-node--read.missal-node--parallel .missal-col--latin {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .read-book__paper--roman-missal[data-missal-language="bilingual"] .missal-node--read.missal-node--parallel .missal-col--english {
+    border-left: 1px solid var(--border-subtle);
+    padding-left: 1.5rem;
+  }
+
+  .read-book__paper--roman-missal[data-missal-language="bilingual"] .missal-node--read .missal-col__label {
+    display: none;
+  }
 }
 
 /* Lazy Citation & Backlink Drawer */
