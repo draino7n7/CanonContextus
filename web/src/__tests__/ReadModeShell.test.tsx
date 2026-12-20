@@ -6,6 +6,7 @@ import { createDataClient } from "../data/client";
 import { READER_MODE_STORAGE_KEY } from "../lib/readerMode";
 import {
   createExtendedFixtureMap,
+  createFiveWorkFixtureMap,
   createMockFetch,
 } from "../test/mockFixtures";
 
@@ -325,5 +326,49 @@ describe("Read Mode & Study Mode Shell", () => {
     expect(
       screen.getByRole("heading", { name: "Library Bookshelf" }),
     ).toBeInTheDocument();
+  });
+
+  it("renders 5-work Read Mode Bookshelf with Browse Masses on Roman Missal and balanced grid", async () => {
+    const user = userEvent.setup();
+    Object.defineProperty(window, "innerWidth", {
+      value: 390,
+      writable: true,
+      configurable: true,
+    });
+
+    const client = createDataClient({
+      baseUrl: "/data/",
+      fetchFn: createMockFetch(createFiveWorkFixtureMap()),
+    });
+
+    render(<App client={client} />);
+
+    expect(
+      await screen.findByText("The Roman Missal (1913/1920 Westminster Edition)"),
+    ).toBeInTheDocument();
+    const worksGrid = document.querySelector(".works-grid--read");
+    expect(worksGrid).toHaveClass("works-grid--5");
+    expect(worksGrid).toHaveAttribute("data-work-count", "5");
+
+    expect(screen.getAllByRole("button", { name: "Start Reading" })).toHaveLength(
+      4,
+    );
+    expect(screen.getAllByRole("button", { name: "Browse Chapters" })).toHaveLength(
+      3,
+    );
+    const browseMassesBtn = screen.getByRole("button", {
+      name: "Browse Masses",
+    });
+    await user.click(browseMassesBtn);
+
+    expect(
+      await screen.findByRole("dialog", { name: "Table of Contents" }),
+    ).toBeInTheDocument();
+    expect(
+      await screen.findByRole("button", { name: /Proper of the Saints/i }),
+    ).toBeInTheDocument();
+    expect(
+      screen.queryByRole("button", { name: /\+ Add/i }),
+    ).not.toBeInTheDocument();
   });
 });

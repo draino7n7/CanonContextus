@@ -32,12 +32,13 @@ const STARTER_STUDY_CHAINS: readonly StarterChainSpec[] = [
     ],
   },
   {
-    id: "eucharist-4",
-    title: "Full Wave 1 Eucharistic Study Chain",
+    id: "eucharist-5",
+    title: "Complete 5-Work Eucharistic Study Chain",
     description:
-      "Read across all four Wave 1 works side by side: Douay-Rheims, Trent (1923), Baltimore Catechism No. 3 (1885), and CCC index.",
+      "Read across all five library works side by side: Douay-Rheims, the Roman Missal (Corpus Christi Gospel), Trent (1923), Baltimore Catechism No. 3 (1885), and the CCC index.",
     nodes: [
       "douay-rheims:John.6.54",
+      "roman-missal:corpus_christi.gospel",
       "catechism-of-trent:2.4.25",
       "baltimore-catechism:L23.Q905",
       "catechism-ccc:1384",
@@ -168,7 +169,11 @@ function WelcomeWorkCard({
               className="btn btn--sm"
               onClick={() => onBrowseWork(work.work)}
             >
-              {isReadMode ? "Browse Chapters" : "Browse TOC"}
+              {isReadMode
+                ? work.work === "roman-missal"
+                  ? "Browse Masses"
+                  : "Browse Chapters"
+                : "Browse TOC"}
             </button>
             {hasExternalUrl && (
               <a
@@ -198,6 +203,7 @@ export function WelcomeShelf({
   onSwitchMode,
 }: WelcomeShelfProps) {
   const isReadMode = readerMode === "read";
+  const worksList = catalog?.works ?? [];
 
   return (
     <div className={`welcome-shelf ${isReadMode ? "welcome-shelf--read" : ""}`}>
@@ -215,8 +221,8 @@ export function WelcomeShelf({
         </h1>
         <p className="welcome-lead">
           {isReadMode
-            ? "Read pre-1931 public-domain Catholic Scripture and classic catechisms in a calm, distraction-free book layout."
-            : "Explore pre-1931 public-domain Catholic Scripture and catechetical sources alongside a structural citation index to the Catechism of the Catholic Church. Open any passage or curated study chain to read connected works side by side with shareable URL hash routing."}
+            ? "Read pre-1931 public-domain Catholic Scripture, the Roman Missal, and classic catechisms in a calm, distraction-free book layout."
+            : "Explore pre-1931 public-domain Catholic Scripture, the bilingual Roman Missal, and catechetical sources alongside a structural citation index to the Catechism of the Catholic Church. Open any passage or curated study chain to read connected works side by side with shareable URL hash routing."}
         </p>
 
         <div className="welcome-cta-row">
@@ -313,7 +319,7 @@ export function WelcomeShelf({
 
       <section aria-labelledby="library-works-heading">
         <h2 id="library-works-heading" className="section-heading">
-          {isReadMode ? "Library Bookshelf" : "Wave 1 Library Works"}
+          {isReadMode ? "Library Bookshelf" : "Library Works"}
         </h2>
         <p className="section-caption">
           {isReadMode
@@ -321,8 +327,13 @@ export function WelcomeShelf({
             : "Public-domain texts store full pre-1931 prose; copyrighted works expose only factual structural metadata, citation edges, and official external links."}
         </p>
 
-        <div className={`works-grid ${isReadMode ? "works-grid--read" : ""}`}>
-          {(catalog?.works ?? []).map((work) => (
+        <div
+          className={`works-grid ${isReadMode ? "works-grid--read" : ""} ${
+            worksList.length === 5 ? "works-grid--5" : ""
+          }`}
+          data-work-count={worksList.length}
+        >
+          {worksList.map((work) => (
             <WelcomeWorkCard
               key={work.work}
               work={work}

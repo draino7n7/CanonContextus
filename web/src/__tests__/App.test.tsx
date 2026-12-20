@@ -4,7 +4,11 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import App from "../App";
 import { createDataClient } from "../data/client";
 import { formatReleaseTag, REPOSITORY_URL } from "../lib/releaseVersion";
-import { createFixtureMap, createMockFetch } from "../test/mockFixtures";
+import {
+  createFiveWorkFixtureMap,
+  createFixtureMap,
+  createMockFetch,
+} from "../test/mockFixtures";
 
 describe("Reader Shell App", () => {
   beforeEach(() => {
@@ -321,5 +325,42 @@ describe("Reader Shell App", () => {
     expect(
       screen.getByRole("heading", { name: "Curated Starter Study Chains" }),
     ).toBeInTheDocument();
+  });
+
+  it("renders 5-work WelcomeShelf with balanced grid class and launches the 5-work Eucharistic study chain", async () => {
+    const user = userEvent.setup();
+    const client = createDataClient({
+      baseUrl: "/data/",
+      fetchFn: createMockFetch(createFiveWorkFixtureMap()),
+    });
+
+    render(<App client={client} />);
+
+    expect(
+      await screen.findByText("The Roman Missal (1913/1920 Westminster Edition)"),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", { name: "Library Works" }),
+    ).toBeInTheDocument();
+    expect(screen.getByText("396,872")).toBeInTheDocument();
+
+    const worksGrid = document.querySelector(".works-grid");
+    expect(worksGrid).toHaveClass("works-grid--5");
+    expect(worksGrid).toHaveAttribute("data-work-count", "5");
+
+    const openFiveCardBtn = screen.getByRole("button", {
+      name: "Open Study Chain (5 cards)",
+    });
+    await user.click(openFiveCardBtn);
+
+    await waitFor(() => {
+      expect(window.location.hash).toBe(
+        "#douay-rheims:John.6.54|roman-missal:corpus_christi.gospel|catechism-of-trent:2.4.25|baltimore-catechism:L23.Q905|catechism-ccc:1384",
+      );
+    });
+    expect(
+      await screen.findByText(/My Flesh is meat indeed/i),
+    ).toBeInTheDocument();
+    expect(screen.getByText("5 cards")).toBeInTheDocument();
   });
 });

@@ -1,11 +1,18 @@
 import { useEffect, useMemo, useState } from "react";
 import type { StaticDataClient } from "../data/client";
 import {
+  formatMissalTocDateLabel,
+  groupRomanMissalSections,
+  matchesMissalSectionQuery,
+} from "../lib/missalToc";
+import {
   isChapterWorkToc,
   type CatalogWorkSummary,
   type TocBookEntry,
+  type TocSectionEntry,
   type WorkTocData,
 } from "../types/corpus";
+import { getLiturgicalColorSlug } from "./renderers/RomanMissalRenderer";
 
 export interface TocDrawerProps {
   isOpen: boolean;
@@ -23,6 +30,7 @@ const FALLBACK_WORK_TABS: Array<{ work: string; work_title: string }> = [
   { work: "baltimore-catechism", work_title: "Baltimore Catechism No. 3 (1885)" },
   { work: "catechism-of-trent", work_title: "Catechism of the Council of Trent (1923)" },
   { work: "catechism-ccc", work_title: "Catechism of the Catholic Church (1992 Citation Index)" },
+  { work: "roman-missal", work_title: "The Roman Missal (1913/1920 Westminster Edition)" },
 ];
 
 export function TocDrawer({
@@ -40,6 +48,12 @@ export function TocDrawer({
   const [error, setError] = useState<string | null>(null);
   const [filterText, setFilterText] = useState<string>("");
   const [expandedBooks, setExpandedBooks] = useState<Record<string, boolean>>({});
+  const [expandedMissalGroups, setExpandedMissalGroups] = useState<
+    Record<string, boolean>
+  >({});
+  const [expandedMissalSubgroups, setExpandedMissalSubgroups] = useState<
+    Record<string, boolean>
+  >({});
 
   useEffect(() => {
     if (!isOpen) {
@@ -120,12 +134,19 @@ export function TocDrawer({
     };
   }, [tocData, query]);
 
+  const isRomanMissal = selectedWork === "roman-missal";
+
   const filteredSections = useMemo(() => {
     if (!tocData || isChapterWorkToc(tocData)) {
       return [];
     }
     if (!query) {
       return tocData.sections;
+    }
+    if (isRomanMissal) {
+      return tocData.sections.filter((sec) =>
+        matchesMissalSectionQuery(sec, filterText),
+      );
     }
     return tocData.sections.filter((sec) => {
       return (
@@ -135,7 +156,14 @@ export function TocDrawer({
         sec.first_node_id.toLowerCase().includes(query)
       );
     });
-  }, [tocData, query]);
+  }, [tocData, query, isRomanMissal, filterText]);
+
+  const missalGroups = useMemo(() => {
+    if (!isRomanMissal || !tocData || isChapterWorkToc(tocData)) {
+      return [];
+    }
+    return groupRomanMissalSections(filteredSections);
+  }, [isRomanMissal, tocData, filteredSections]);
 
   if (!isOpen) {
     return null;
@@ -146,6 +174,88 @@ export function TocDrawer({
       ...prev,
       [osis]: !prev[osis],
     }));
+  };
+
+  const toggleMissalGroup = (groupKey: string) => {
+    setExpandedMissalGroups((prev) => ({
+      ...prev,
+      [groupKey]: !prev[groupKey],
+    }));
+  };
+
+  const toggleMissalSubgroup = (subgroupKey: string) => {
+    setExpandedMissalSubgroups((prev) => ({
+      ...prev,
+      [subgroupKey]: !prev[subgroupKey],
+    }));
+  };
+
+  const renderMissalSectionRow = (sec: TocSectionEntry) => {
+    const title = sec.mass_title ?? sec.title;
+    const dateInfo = formatMissalTocDateLabel(sec.feast_date);
+    const colorSlug = getLiturgicalColorSlug(sec.liturgical_color);
+    const hasMetaLine = Boolean(
+      sec.latin_incipit || sec.liturgical_color || sec.liturgical_rank,
+    );
+
+    return (
+      <div key={sec.chunk_id} className="toc-section-row toc-missal-row">
+        <button
+          type="button"
+          className="toc-section-btn toc-missal-row__btn"
+          onClick={() => {
+            onSelectNode(sec.first_node_id, "open");
+            onClose();
+          }}
+        >
+          <span className="toc-missal-row__top">
+            {dateInfo && (
+              <span
+                className="toc-missal-date-badge"
+                title={dateInfo.title}
+              >
+                {dateInfo.display}
+              </span>
+            )}
+            <span className="toc-section-btn__title">{title}</span>
+          </span>
+          {hasMetaLine && (
+            <span className="toc-missal-row__meta">
+              {sec.latin_incipit && (
+                <span className="toc-missal-incipit" lang="la">
+                  {sec.latin_incipit}
+                </span>
+              )}
+              {sec.liturgical_color && (
+                <span className="toc-missal-color">
+                  <span
+                    className={`missal-color-dot missal-color-dot--${colorSlug}`}
+                    aria-hidden="true"
+                  />
+                  {sec.liturgical_color}
+                </span>
+              )}
+              {sec.liturgical_rank && (
+                <span className="toc-missal-rank">{sec.liturgical_rank}</span>
+              )}
+            </span>
+          )}
+        </button>
+        {hasActiveChain && (
+          <button
+            type="button"
+            className="btn btn--sm"
+            aria-label={`Add ${title} to study chain`}
+            onClick={() => {
+              onSelectNode(sec.first_node_id, "append");
+              onClose();
+            }}
+          >
+            + Add
+          </button>
+        )}
+      </div>
+    );
   };
 
   const renderBookGroup = (heading: string, books: TocBookEntry[]) => {
@@ -256,7 +366,11 @@ export function TocDrawer({
             type="search"
             className="toc-filter-input"
             aria-label="Filter Table of Contents"
-            placeholder="Filter books, lessons, chapters, or CCC paragraphs..."
+            placeholder={
+              isRomanMissal
+                ? "Filter Masses, incipits, or dates (08-15)..."
+                : "Filter books, lessons, chapters, or CCC paragraphs..."
+            }
             value={filterText}
             onChange={(event) => setFilterText(event.target.value)}
           />
@@ -280,7 +394,128 @@ export function TocDrawer({
             </>
           )}
 
-          {!loading && !error && tocData && !isChapterWorkToc(tocData) && (
+          {!loading && !error && tocData && !isChapterWorkToc(tocData) && isRomanMissal && (
+            <div className="toc-missal-groups">
+              {query && (
+                <p className="toc-filter-summary" role="status">
+                  Showing {filteredSections.length} of {tocData.sections.length}{" "}
+                  Masses and sections
+                </p>
+              )}
+              {missalGroups.map((group) => {
+                const isGroupExpanded =
+                  Boolean(expandedMissalGroups[group.key]) || Boolean(query);
+                const groupPanelId = `${group.key}-panel`;
+                return (
+                  <section
+                    key={group.key}
+                    className="toc-missal-group"
+                    aria-label={group.label}
+                  >
+                    <button
+                      type="button"
+                      className="toc-missal-group__trigger"
+                      aria-expanded={isGroupExpanded}
+                      aria-controls={groupPanelId}
+                      onClick={() => toggleMissalGroup(group.key)}
+                    >
+                      <span className="toc-missal-group__title-wrap">
+                        <span
+                          className="toc-missal-chevron"
+                          aria-hidden="true"
+                        >
+                          {isGroupExpanded ? "▾" : "▸"}
+                        </span>
+                        <span className="toc-missal-group__title">
+                          {group.label}
+                        </span>
+                      </span>
+                      <span className="toc-missal-count">
+                        {group.totalCount}
+                      </span>
+                    </button>
+
+                    {isGroupExpanded && (
+                      <div
+                        id={groupPanelId}
+                        className="toc-missal-group__body"
+                      >
+                        {group.volumes.length > 0
+                          ? group.volumes.map((volume) => (
+                              <div
+                                key={volume.key}
+                                className="toc-missal-volume"
+                              >
+                                {volume.label && (
+                                  <h3 className="toc-missal-volume-heading">
+                                    <span>{volume.label}</span>
+                                    <span className="toc-missal-volume-count">
+                                      {volume.totalCount}
+                                    </span>
+                                  </h3>
+                                )}
+                                {volume.subgroups.map((sub) => {
+                                  const isSubExpanded =
+                                    Boolean(expandedMissalSubgroups[sub.key]) ||
+                                    Boolean(query);
+                                  const subPanelId = `${sub.key}-panel`;
+                                  return (
+                                    <div
+                                      key={sub.key}
+                                      className="toc-missal-subgroup"
+                                    >
+                                      <button
+                                        type="button"
+                                        className="toc-missal-subgroup__trigger"
+                                        aria-expanded={isSubExpanded}
+                                        aria-controls={subPanelId}
+                                        onClick={() =>
+                                          toggleMissalSubgroup(sub.key)
+                                        }
+                                      >
+                                        <span className="toc-missal-group__title-wrap">
+                                          <span
+                                            className="toc-missal-chevron"
+                                            aria-hidden="true"
+                                          >
+                                            {isSubExpanded ? "▾" : "▸"}
+                                          </span>
+                                          <span className="toc-missal-subgroup__title">
+                                            {sub.label}
+                                          </span>
+                                        </span>
+                                        <span className="toc-missal-count">
+                                          {sub.sections.length}
+                                        </span>
+                                      </button>
+                                      {isSubExpanded && (
+                                        <div
+                                          id={subPanelId}
+                                          className="toc-missal-subgroup__list"
+                                        >
+                                          {sub.sections.map(
+                                            renderMissalSectionRow,
+                                          )}
+                                        </div>
+                                      )}
+                                    </div>
+                                  );
+                                })}
+                              </div>
+                            ))
+                          : group.sections.map(renderMissalSectionRow)}
+                      </div>
+                    )}
+                  </section>
+                );
+              })}
+              {filteredSections.length === 0 && (
+                <p>No Masses or sections match "{filterText}".</p>
+              )}
+            </div>
+          )}
+
+          {!loading && !error && tocData && !isChapterWorkToc(tocData) && !isRomanMissal && (
             <div className="toc-section-list">
               {tocData.text_status === "external_copyrighted" && (
                 <div className="external-notice">
